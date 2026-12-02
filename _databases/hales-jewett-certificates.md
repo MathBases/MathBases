@@ -20,8 +20,9 @@ short_description: "Interactive explorer and verified machine-checkable certific
 authors:
   - name: Younes Mouhib
 references:
-  - arxiv: 2606.22155
-  - arxiv: 2611.22205
+  - arxiv: "2606.22155"
+  - arxiv: "2611.22205"
+  - arxiv: "2612.00469"
   - doi: 10.5281/zenodo.24297573
   - doi: 10.5281/zenodo.21537624
   - url: "https://github.com/ysmouhib/hj-vdw-reproducibility"

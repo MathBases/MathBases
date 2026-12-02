@@ -7,7 +7,13 @@ area:
   - combinatorics
   - number theory
 license: "MIT"
-code_location: "https://github.com/ysmouhib/hj-vdw-reproducibility"
+num_datasets: 4
+code_location:
+  - "https://github.com/ysmouhib/hj-vdw-reproducibility"
+  - "https://github.com/ysmouhib/hales-jewett-explorer"
+  - "https://github.com/ysmouhib/ramsey-vdw-upper-bounds"
+  - "https://github.com/ysmouhib/vdw-exact-research"
+  - "https://github.com/ysmouhib/ramsey-bounds-repo"
 start_date: 2026
 searchable: true
 short_description: "Interactive explorer and verified machine-checkable certificate archives for Hales–Jewett, van der Waerden, Gallai, Rado, and small Ramsey numbers."
@@ -16,18 +22,32 @@ authors:
 references:
   - arxiv: 2606.22155
   - arxiv: 2611.22205
+  - doi: 10.5281/zenodo.24297573
   - doi: 10.5281/zenodo.21537624
   - url: "https://github.com/ysmouhib/hj-vdw-reproducibility"
+  - url: "https://github.com/ysmouhib/hales-jewett-explorer"
   - url: "https://github.com/ysmouhib/ramsey-vdw-upper-bounds"
   - url: "https://github.com/ysmouhib/vdw-exact-research"
   - url: "https://github.com/ysmouhib/ramsey-bounds-repo"
 tags:
   - Ramsey theory
+  - Hales-Jewett numbers
+  - van der Waerden numbers
+  - SAT certificates
+badges:
+  - has_license
+  - downloadable
+  - citable
+  - content_documentation
+  - fm_connection
+  - has_code
 ---
 
 An indexed web explorer and verified open archive of combinatorial witness objects, lower-bound colourings, and exact-arithmetic / Lean 4 certificates across Hales–Jewett, van der Waerden, Gallai, Rado, and small Ramsey theory:
 
-- **Hales–Jewett certificates ([`hj-vdw-reproducibility`](https://github.com/ysmouhib/hj-vdw-reproducibility)):** 46 generalised Rabung modular colourings (including 10 Proposition 3 extensions contributed by Alexander LaVerdi), 40 power-residue polychromatic simplex blocks, 16 `m`-fold cyclic zippers, off-diagonal Hales–Jewett SAT/UNSAT witnesses (`HJ(10, 2) ≥ 8`, `HJ(3,3,2,2;4) ≥ 12`), and a pure-kernel Lean 4 formal library (`HJBounds`).
+- **Hales–Jewett certificates ([`hj-vdw-reproducibility`](https://github.com/ysmouhib/hj-vdw-reproducibility)):** 46 generalised Rabung modular colourings (including 10 Proposition 3 extensions contributed by Alexander LaVerdi), 44 power-residue polychromatic simplex blocks (`h = 3..9`) and 50 decoupled blow-ups up to `HJ(18, 9) >= 1.12 × 10²⁴`, 16 `m`-fold cyclic zippers, off-diagonal Hales–Jewett SAT/UNSAT witnesses (`HJ(10, 2) >= 8`, `HJ(3, 3, 2, 2; 4) >= 12`, exact `HJ_sym(4, 3) = 8`, `HJ(7, 3) >= 15`), zero-float SDP/SOS upper-bound certificates (`14 <= HJ(4, 2) <= 94`, `14 <= HJ_sym(4, 2) <= 37`, restricted-gap symmetric bounds `HJ_sym^[20](4, 2) <= 483`, `<= 448`, and `<= 280`, exact 3-colour 2D collapse `kappa_all(3, 3) = kappa_sym(3, 3) <= 137` with sharp `HJ_sym^[138](3, 3) <= 51,626`, `HJ_sym^[142](3, 3) <= 7,578`, and `HJ_sym^[160](3, 3) <= 1,839`), and a 17-module pure-kernel Lean 4 formal library (`HJBounds`).
 - **Ramsey / VdW upper-bound duals ([`ramsey-vdw-upper-bounds`](https://github.com/ysmouhib/ramsey-vdw-upper-bounds)):** Exact-integer Farkas LP duals, Flag-SDP certificates, rational Cepstral/Potts SOS duals, and DRUP proofs (`82` manifest files, Python stdlib verifier).
 - **Exact VdW / Rado / off-diagonal witnesses ([`vdw-exact-research`](https://github.com/ysmouhib/vdw-exact-research)):** 40 cyclic VdW, Rado, Gallai, and off-diagonal `w(22..31; 2^t, 3, 3)` certificates with Lean 4 (`VdwCerts`) and SAT audits.
 - **Book & diagonal Ramsey graphs ([`ramsey-bounds-repo`](https://github.com/ysmouhib/ramsey-bounds-repo)):** 27 JSON graph certificates (`R(B_20, B_22) = 85`, `R(B_21, B_23) = 89`, `R(B_22, B_24) = 93`, `R(5,5) >= 43`, `R(6,6)..R(9,9)`, `R(K_4-e, K_3..K_8)`) with pure-kernel Lean 4 proofs (`RamseyProofs`).
+
+**Definitions and notation:** `HJ(t, r)` is the Hales–Jewett number (least `n` forcing a monochromatic combinatorial line in every `r`-colouring of `[t]^n`); `HJ(t_1, ..., t_r; t)` is its off-diagonal analogue where colour `i` forbids combinatorial lines of length `t_i`. On the symmetric quotient simplex $T_n^{(t)} = \{ a \in \mathbb{Z}_{\ge 0}^t : \sum_{j=1}^t a_j = n \}$ (identifying `S_n`-invariant colourings), `HJ_sym(t, r)` is the least `n` forcing a monochromatic corner $\{ a + k e_i : 0 \le i < t \}$ ($k \ge 1$), and `HJ^[K](t, r)`, `HJ_sym^[K](t, r)` restrict active wildcard multiplicity / corner step size to $1 \le k \le K$. The phase-transition thresholds $\kappa_{\mathrm{all}}(t, r) = \sup\{ K : \mathrm{HJ}^{[K]}(t, r) = \infty \}$ and $\kappa_{\mathrm{sym}}(t, r) = \sup\{ K : \mathrm{HJ}_{\mathrm{sym}}^{[K]}(t, r) = \infty \}$ coincide for $t = 3$ ($\kappa_{\mathrm{all}}(3, r) = \kappa_{\mathrm{sym}}(3, r)$). Here `w(...)` denotes van der Waerden numbers and `R(B_p, B_q)` denotes Ramsey numbers of book graphs $B_m = K_2 + \overline{K_m}$.

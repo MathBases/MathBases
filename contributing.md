@@ -37,7 +37,7 @@ Thanks for taking the time to contribute! Once you open a pull request, CI autom
 make test
 ```
 
-(or equivalently, `ruby validate.rb`).
+(or `ruby validate.rb` to check only the entries, without the validator's own tests).
 
 ## Joining the community
 

@@ -20,6 +20,7 @@ clean:
 	rm -r _site
 
 test:
+	ruby validate_test.rb
 	ruby validate.rb
 
 print-%:

@@ -15,6 +15,7 @@ class DatabaseEntryValidator
   FRONTMATTER_RE = /\A---\s*\n(.*?)\n---\s*(\n.*)?\z/m
   ID_RE = /\A[a-z0-9-]+\z/
   REQUIRED_FIELDS = %w[id location title area].freeze
+  STRING_FIELDS = %w[id location title].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml')
     @databases_dir = databases_dir
@@ -26,7 +27,7 @@ class DatabaseEntryValidator
   end
 
   def run
-    Dir.glob(File.join(@databases_dir, '*')).sort.each do |f|
+    Dir.glob(File.join(@databases_dir, '**', '*')).sort.each do |f|
       next if File.directory?(f)
 
       @files_checked += 1
@@ -47,14 +48,18 @@ class DatabaseEntryValidator
     false
   end
 
+  def text?(value)
+    value.is_a?(String) && !blank?(value)
+  end
+
   def validate_file(path)
-    filename = File.basename(path)
+    filename = path.delete_prefix("#{@databases_dir}/")
 
     unless filename.end_with?('.md')
       @errors << "#{filename}: must use a .md extension"
     end
 
-    content = File.read(path)
+    content = File.read(path, encoding: 'UTF-8')
 
     match = content.match(FRONTMATTER_RE)
     unless match
@@ -78,22 +83,22 @@ class DatabaseEntryValidator
 
     check_duplicate_keys(filename, frontmatter_text)
     check_required_fields(filename, fm)
+    check_string_fields(filename, fm)
     check_id(filename, fm)
     check_area(filename, fm)
     check_authors(filename, fm)
     check_id_matches_filename(filename, fm)
 
     id = fm['id']
-    @ids_to_files[id] << filename unless blank?(id)
+    @ids_to_files[id] << filename if text?(id)
   end
 
   def check_duplicate_keys(filename, frontmatter_text)
-    root = Psych.parse(frontmatter_text).root
-    return unless root.is_a?(Psych::Nodes::Mapping)
-
-    keys = root.children.each_slice(2).map { |k, _v| k.value if k.respond_to?(:value) }.compact
-    keys.tally.each do |key, count|
-      @errors << "#{filename}: duplicate key '#{key}' in frontmatter" if count > 1
+    Psych.parse(frontmatter_text).grep(Psych::Nodes::Mapping).each do |mapping|
+      keys = mapping.children.each_slice(2).map { |k, _v| k.value if k.respond_to?(:value) }.compact
+      keys.tally.each do |key, count|
+        @errors << "#{filename}: duplicate key '#{key}' in frontmatter" if count > 1
+      end
     end
   end
 
@@ -103,11 +108,20 @@ class DatabaseEntryValidator
     end
   end
 
+  def check_string_fields(filename, fm)
+    STRING_FIELDS.each do |field|
+      value = fm[field]
+      next if blank?(value) || value.is_a?(String)
+
+      @errors << "#{filename}: '#{field}' must be a string (quote it if it looks like a number, boolean or date)"
+    end
+  end
+
   def check_id(filename, fm)
     id = fm['id']
-    return if blank?(id)
+    return unless text?(id)
 
-    @errors << "#{filename}: invalid id '#{id}' (use lowercase letters, digits, hyphens)" unless id.to_s.match?(ID_RE)
+    @errors << "#{filename}: invalid id '#{id}' (use lowercase letters, digits, hyphens)" unless id.match?(ID_RE)
   end
 
   def check_area(filename, fm)
@@ -134,18 +148,18 @@ class DatabaseEntryValidator
     end
 
     authors.each_with_index do |author, i|
-      unless author.is_a?(Hash) && author.key?('name')
-        @errors << "#{filename}: author #{i + 1} must be a mapping with a 'name'"
+      unless author.is_a?(Hash) && text?(author['name'])
+        @errors << "#{filename}: author #{i + 1} must be a mapping with a nonempty string 'name'"
       end
     end
   end
 
   def check_id_matches_filename(filename, fm)
     id = fm['id']
-    return if blank?(id)
+    return unless text?(id)
 
     expected = "#{id}.md"
-    @warnings << "#{filename}: id '#{id}' does not match filename (expected #{expected})" unless filename == expected
+    @warnings << "#{filename}: id '#{id}' does not match filename (expected #{expected})" unless File.basename(filename) == expected
   end
 
   def check_duplicate_ids

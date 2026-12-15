@@ -1,24 +1,30 @@
 ---
 authors:
 - name: "Benjamin Hutz"
-num_datasets: 1
 id: dynabase
-location: http://dynabase.org
-num_objects: 592
+location: https://dynabase.org
+license: "CC BY 4.0"
+code_location: https://github.com/bhutz/DynaBase
+num_objects: 623
+references:
+- arxiv: "2611.26727"
 tags:
 - arithmetic dynamics
-title: Dynabase: A Database of Extreme Examples in Arithmetic Dynamics 
-short_description: Rational Preperiodic Points, Postcrticially finite, Small Canonical Heights, Automorphism Groups for algebraic dynamical systems.
+title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
+short_description: "Examples of arithmetic dynamics on the projective line over number fields, with data on preperiodic graphs, postcritically finite maps, small canonical height ratios, and automorphism groups."
 area:
-- arithmetic dynamics
+- dynamical systems
+- number theory
 ---
 
-* Distinct Rational Preperiodic Graphs organized by degree of map, type of map, and field of definition.
+Dynabase collects maps of the projective line over number fields, including:
 
-* All known postcritically finite maps organized by degree of map, type of map, and field of definition
+* Distinct rational preperiodic graphs, organized by degree of map, type of map, and the number field over which the points are rational. This field can be larger than the map's field of definition, so one map can contribute different graphs over different fields.
 
-* Smallest known canonical height ratio organized by degree of map and type of map
+* Representatives of postcritically finite conjugacy classes, organized by degree, map type, and number field, with complete lists for the subproblems marked proven.
 
-* Maps with non-trivial automorphism groups
+* Small canonical height ratios, organized by degree of map and type of map.
 
-* Current status of the subproblems (proven, conjectural, experimenal, open)
+* Maps with nontrivial automorphism groups.
+
+* Current status of the subproblems (proven, conjectural, experimental, uncomputed, open).

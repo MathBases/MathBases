@@ -5,7 +5,7 @@ authors:
 - homepage: http://manolopoulos.chem.ox.ac.uk/
   name: David Manolopoulos
 id: fullerenes
-location: "ISBN:9780198557876"
+location: https://openlibrary.org/books/OL1098372M
 references:
 - isbn: 9780198557876
 title: An atlas of fullerenes

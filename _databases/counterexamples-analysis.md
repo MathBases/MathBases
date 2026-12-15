@@ -1,6 +1,6 @@
 ---
 id: counterexamples-analysis
-location: "ISBN:9780486428758"
+location: https://openlibrary.org/books/OL7639008M
 title: "Counterexamples in Analysis"
 searchable: false
 short_description: "Counterexamples, arranged according to difficulty, mostly related to real variables"
@@ -9,6 +9,8 @@ authors:
   - name: John M. H. Olmsted
 badges:
   - citable
+references:
+  - isbn: 9780486428758
 area:
 - classical analysis and ODEs
 ---

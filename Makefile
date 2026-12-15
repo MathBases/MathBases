@@ -19,9 +19,13 @@ build: _site
 clean:
 	rm -r _site
 
+test:
+	ruby validate_test.rb
+	ruby validate.rb
+
 print-%:
 	@echo '$*=$($*)'
 
-.PHONY: all serve bootstrap build clean sortkeys
+.PHONY: all serve bootstrap build clean sortkeys test
 
 

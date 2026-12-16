@@ -11,6 +11,8 @@ To add a new dataset to the index, you just need to create a new file in the [_d
 
 The index can be filtered by kind, how the data was compiled, how it can be accessed, the software it works with, and audience.  Set the `kind`, `compiled_by`, `access`, `software` and `audience` fields described in the template so that your entry shows up under the right filters; the allowed values and their meanings are listed in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml).
 
+Entries can also carry [badges](badges) for good practices the project follows, such as stating a license, offering a bulk download or documenting its schema.  Each badge has a bronze, silver and gold level; list the highest level whose criterion the project meets.
+
 ### Licenses
 
 Record the license of the data in the `license` field as its [SPDX identifier](https://spdx.org/licenses/), spelled exactly as in the Identifier column there: `CC-BY-4.0`, not "CC BY 4.0" or a link to the license text.  Identifiers carry the version, and for the GNU licenses an `-only` or `-or-later` suffix.  The identifiers in use so far are listed under `license` in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml); if the one you need is on the SPDX list but missing from that file, add a line for it in the same pull request.  For terms with no SPDX identifier (custom terms, "free for academic use"), set `license: other` and state the terms in `license_note`.  Leave `license` out when the database states no terms.
@@ -37,7 +39,7 @@ If you know of a conference or workshop focused on mathematical databases, pleas
 
 ## Validation
 
-Thanks for taking the time to contribute! Once you open a pull request, CI automatically checks every entry in `_databases`: it confirms the file has proper YAML frontmatter, that the required fields (`id`, `location`, `title`, `area`) are present, that `area` only uses values listed in `_data/areas.yml`, that the filter fields, `format`, `verification`, `license` and `related` only use values listed in `_data/facets.yml`, that dates follow ISO 8601 (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), and that every field name appears in the template. Changes to the template's fields are recorded in [CHANGES.md](https://github.com/MathBases/MathBases/blob/main/CHANGES.md). You're welcome to run the same checks locally before opening a PR:
+Thanks for taking the time to contribute! Once you open a pull request, CI automatically checks every entry in `_databases`: it confirms the file has proper YAML frontmatter, that the required fields (`id`, `location`, `title`, `area`) are present, that `area` only uses values listed in `_data/areas.yml`, that the filter fields, `format`, `verification`, `license` and `related` only use values listed in `_data/facets.yml`, that `badges` only uses badges and levels listed in `_data/badges.yml`, that dates follow ISO 8601 (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), and that every field name appears in the template. Changes to the template's fields are recorded in [CHANGES.md](https://github.com/MathBases/MathBases/blob/main/CHANGES.md). You're welcome to run the same checks locally before opening a PR:
 
 ```
 make test

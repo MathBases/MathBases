@@ -53,7 +53,7 @@ classes: index-page
             {%- elsif successor -%}{%- assign status = "superseded" -%}
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
-            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable" %}|download{% endif %}{%- endcapture -%}
+            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% assign badge_list = p.badges | join: "|" %}{% if badge_list contains "downloadable" %}|download{% endif %}{%- endcapture -%}
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
                 <td class="centered-td"><a href="{{ p.id }}"><i class="fas fa-info-circle"></i></a></td>
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>

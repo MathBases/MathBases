@@ -364,9 +364,35 @@ h1, h2 {
   font-size: 0.78em;
   color: #0a1045;
   border: 1px solid #b9b09c;
+  border-left-width: 4px;
   border-radius: 3px;
-  text-transform: capitalize;
+  text-decoration: none;
 }
+.ds-badge-tier {
+  font-size: 0.85em;
+  color: #6b6558;
+}
+.ds-badge--bronze, .badge-tier--bronze { border-left-color: #b0703c; }
+.ds-badge--silver, .badge-tier--silver { border-left-color: #9aa1a9; }
+.ds-badge--gold, .badge-tier--gold { border-left-color: #d4a017; }
+
+.badge-table {
+  width: 100%;
+  margin-bottom: 28px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.badge-table th, .badge-table td {
+  padding: 8px 10px;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 1px solid #e6dcc9;
+}
+.badge-table th[class^="badge-tier"], .badge-table td[class^="badge-tier"] {
+  border-left: 4px solid;
+}
+.badge-table code { font-size: 0.85em; }
+.badge-table tr:target { background: #f4efe6; }
 
 .ds-completeness {
   padding: 9px 13px;

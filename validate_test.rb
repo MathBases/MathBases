@@ -9,6 +9,7 @@ require_relative 'validate'
 class DatabaseEntryValidatorTest < Minitest::Test
   AREAS_FILE = File.join(__dir__, '_data/areas.yml')
   FACETS_FILE = File.join(__dir__, '_data/facets.yml')
+  BADGES_FILE = File.join(__dir__, '_data/badges.yml')
 
   def entry(id: 'sample', location: 'https://example.org', title: 'Sample', extra: '')
     <<~ENTRY
@@ -31,7 +32,8 @@ class DatabaseEntryValidatorTest < Minitest::Test
         File.write(path, content)
       end
       ok = nil
-      out, = capture_io { ok = DatabaseEntryValidator.new(databases_dir: dir, areas_file: AREAS_FILE, facets_file: FACETS_FILE).run }
+      out, = capture_io { ok = DatabaseEntryValidator.new(databases_dir: dir, areas_file: AREAS_FILE, facets_file: FACETS_FILE,
+                                                              badges_file: BADGES_FILE).run }
       [ok, out]
     end
   end
@@ -200,6 +202,28 @@ class DatabaseEntryValidatorTest < Minitest::Test
     ok, out = validate('sample.md' => entry(extra: "authors:\n  - name: The Sample collaboration\n    type: organization\n  - name: A Person\n    type: person"))
     assert ok, out
     assert_rejected "author 1 has invalid type 'group'", 'sample.md' => entry(extra: "authors:\n  - name: Sample\n    type: group")
+  end
+
+  def test_badges
+    ok, out = validate('sample.md' => entry(extra: 'badges: [citable, schema3, has_code1]'))
+    assert ok, out
+    assert_rejected "'badges' must be a list", 'sample.md' => entry(extra: 'badges: citable')
+    assert_rejected "invalid badge 'shiny'", 'sample.md' => entry(extra: 'badges: [shiny]')
+    assert_rejected "invalid badge 'citable4'", 'sample.md' => entry(extra: 'badges: [citable4]')
+    assert_rejected "invalid badge 'citable0'", 'sample.md' => entry(extra: 'badges: [citable0]')
+    assert_rejected "badge 'citable' is listed more than once", 'sample.md' => entry(extra: 'badges: [citable, citable2]')
+  end
+
+  def test_badge_definitions
+    data = YAML.load_file(BADGES_FILE)
+    groups = data['groups'].map { |g| g['key'] }
+    keys = data['badges'].map { |b| b['key'] }
+    assert_equal keys.uniq, keys
+    data['badges'].each do |badge|
+      assert_equal data['levels'].size, badge['levels'].size, badge['key']
+      assert_includes groups, badge['group'], badge['key']
+      refute_match(/\d\z/, badge['key'])
+    end
   end
 
   def test_duplicate_keys

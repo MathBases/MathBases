@@ -1,3 +1,156 @@
+# Badges an entry can list under `badges`, in display order.
+#
+# Every badge has one criterion per level, and a level includes the ones below
+# it. An entry names the level with a suffix: `citable` or `citable1` is
+# bronze, `citable2` silver, `citable3` gold. validate.rb rejects badges not
+# listed here.
+levels:
+  - bronze
+  - silver
+  - gold
+
+groups:
+  - key: find
+    label: Find and cite
+  - key: access
+    label: Access
+  - key: reuse
+    label: Reuse
+  - key: trust
+    label: Trust
+  - key: sustain
+    label: Sustainability
+
 badges:
-  - badge1:
-    - name: "Badge1"
+  - key: citable
+    name: Citable
+    group: find
+    description: "Users can tell how to cite the database."
+    levels:
+      - "The site states how to cite the database."
+      - "The database itself has a persistent identifier such as a DOI, separate from any paper about it."
+      - "Each release has its own identifier, and the citation is offered in a machine-readable form (BibTeX, CITATION.cff)."
+  - key: versioned
+    name: Versioned
+    group: find
+    description: "A result that used the data can say which state of the data it used."
+    levels:
+      - "Releases are numbered or dated."
+      - "A changelog records what each release added and corrected."
+      - "Earlier releases remain retrievable."
+  - key: has_labels
+    name: Labels
+    group: find
+    description: "Each object has an identifier that others can quote."
+    levels:
+      - "Every object has an identifier."
+      - "Identifiers never change or get reused, and each has a permanent URL."
+      - "The labelling scheme is documented, and retired or merged labels still resolve."
+
+  - key: downloadable
+    name: Downloadable
+    group: access
+    description: "The data can be taken away rather than only viewed."
+    levels:
+      - "Individual objects or search results can be downloaded."
+      - "The full data can be downloaded in bulk."
+      - "The bulk download is in a documented, non-proprietary, machine-readable format."
+  - key: has_api
+    name: API
+    group: access
+    description: "Programs can query the data."
+    levels:
+      - "Each object can be fetched in a machine-readable form at a predictable URL."
+      - "A query interface for programs is documented."
+      - "The interface is versioned, and changes to it are announced."
+  - key: cas_connection
+    name: CAS connection
+    group: access
+    description: "The data can be used from inside a computer algebra system."
+    levels:
+      - "The data is distributed in files a computer algebra system reads directly."
+      - "A package for a computer algebra system gives access to the data."
+      - "The package ships with the system or installs through its package manager, and follows new releases of the data."
+  - key: fm_connection
+    name: Formal connection
+    group: access
+    description: "The data is linked to a library of formalized mathematics such as mathlib."
+    levels:
+      - "Objects or definitions link to the corresponding declarations in a formal library."
+      - "The data can be loaded into a proof assistant as formal objects."
+      - "Claims the database makes about its objects come with machine-checked proofs."
+
+  - key: has_license
+    name: License
+    group: reuse
+    description: "Users know what they are allowed to do with the data."
+    levels:
+      - "The terms of use are stated explicitly."
+      - "The license permits reuse and redistribution (CC0, CC-BY, CC-BY-SA, ODbL and the like)."
+      - "The license travels with the data: it is named in each download or in its metadata."
+  - key: has_code
+    name: Code
+    group: reuse
+    description: "The code that generated the data is available."
+    levels:
+      - "The code is public."
+      - "The code is in a public version-controlled repository under an open-source license."
+      - "The code is documented and has tests."
+  - key: reproducible
+    name: Reproducible
+    group: reuse
+    description: "A stranger could get from the code to the published data. Named proprietary dependencies are allowed."
+    levels:
+      - "The code covers every step from inputs to the released files, with the commands to run, the dependencies and their versions, and the source of any external input."
+      - "Each release names the commit that produced it, and the compute time and memory needed are stated."
+      - "Regeneration is automated (one command, a container or a workflow), or the data has been regenerated independently."
+
+  - key: content_documentation
+    name: Content documentation
+    group: trust
+    description: "The mathematics behind the data is explained."
+    levels:
+      - "The site says what the objects are."
+      - "Every kind of object and every invariant is defined, on the site or by a precise reference."
+      - "Conventions and normalizations are stated, so values can be compared with other sources."
+  - key: schema
+    name: Schema
+    group: trust
+    description: "The layout of the data is described."
+    levels:
+      - "The columns or fields are named."
+      - "The type and meaning of each column is given."
+      - "A machine-readable schema is published."
+  - key: completeness_guarantee
+    name: Completeness
+    group: trust
+    description: "Users know when a search that finds nothing proves there is nothing. Fill in the `completeness` field as well."
+    levels:
+      - "The site states the range the data is meant to cover."
+      - "The site states exactly which range is complete, and under which hypotheses."
+      - "Completeness is proved or certified, with a reference."
+  - key: provenance
+    name: Provenance
+    group: trust
+    description: "Users can trace where the data came from."
+    levels:
+      - "The site says how the data as a whole was computed or where it was collected from."
+      - "Each table or dataset names its source or method."
+      - "Each record names its source, contributor or method."
+
+  - key: archived
+    name: Archived
+    group: sustain
+    description: "The data would survive the loss of its website."
+    levels:
+      - "A full copy is held somewhere independent of the main site."
+      - "A copy is deposited in a long-term archive (Zenodo, an institutional repository, Software Heritage)."
+      - "Every release is deposited."
+  - key: collaborative
+    name: Collaborative
+    group: sustain
+    description: "The project is open to new contributors."
+    levels:
+      - "There is a public channel for reporting errors."
+      - "The site documents how an outsider can contribute data or corrections, and the project accepts them."
+      - "Contributions are reviewed by a documented process, and contributors are credited."

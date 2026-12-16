@@ -3,9 +3,9 @@
 
 # Validates every entry in the _databases collection.
 #
-# Note: tags (_data/tags.yml) and badges (_data/badges.yml) are intentionally
-# NOT validated here. Those files are currently placeholder stubs with no real
-# data, so there is no source of truth to check entries against yet.
+# Note: tags (_data/tags.yml) are intentionally NOT validated here. That file
+# is currently a placeholder stub with no real data, so there is no source of
+# truth to check entries against yet.
 
 require 'yaml'
 require 'set'
@@ -33,7 +33,8 @@ class DatabaseEntryValidator
     companion_papers references tags badges
   ].freeze
 
-  def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml')
+  def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',
+                 badges_file: '_data/badges.yml')
     @databases_dir = databases_dir
     @areas = Set.new(YAML.load_file(areas_file)['areas'])
     facets = YAML.load_file(facets_file)
@@ -42,6 +43,9 @@ class DatabaseEntryValidator
     %w[verification format].each { |field| @facet_values[field] = vocabulary(facets, field) }
     @relations = vocabulary(facets, 'relation')
     @licenses = vocabulary(facets, 'license')
+    badges = YAML.load_file(badges_file)
+    @badge_keys = Set.new(badges['badges'].map { |b| b['key'] })
+    @badge_levels = badges['levels'].size
     @related = {}
     @errors = []
     @warnings = []
@@ -119,6 +123,7 @@ class DatabaseEntryValidator
     check_authors(filename, fm)
     check_removed_fields(filename, fm)
     check_license(filename, fm)
+    check_badges(filename, fm)
     check_mirrors(filename, fm)
     check_unknown_fields(filename, fm)
     check_record_dates(filename, fm)
@@ -237,6 +242,36 @@ class DatabaseEntryValidator
     if license == 'other' && !text?(fm['license_note'])
       @errors << "#{filename}: license 'other' needs a 'license_note' stating the terms"
     end
+  end
+
+  def check_badges(filename, fm)
+    return unless fm.key?('badges')
+
+    badges = fm['badges']
+    unless badges.is_a?(Array)
+      @errors << "#{filename}: 'badges' must be a list"
+      return
+    end
+
+    seen = Set.new
+    badges.each do |badge|
+      key = badge_key(badge)
+      if key.nil?
+        @errors << "#{filename}: invalid badge '#{badge}' (see _data/badges.yml)"
+      elsif !seen.add?(key)
+        @errors << "#{filename}: badge '#{key}' is listed more than once; keep the highest level"
+      end
+    end
+  end
+
+  # A badge is a key from badges.yml, optionally followed by a level digit.
+  def badge_key(badge)
+    return nil unless badge.is_a?(String)
+    return badge if @badge_keys.include?(badge)
+
+    key = badge[0...-1]
+    level = badge[-1].to_i
+    key if @badge_keys.include?(key) && level.between?(1, @badge_levels)
   end
 
   def check_mirrors(filename, fm)

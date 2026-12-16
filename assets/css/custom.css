@@ -61,6 +61,19 @@ ul.authors-list li:last-child:after {
 .greedy-nav a {
   color: #ffca76;
 }
+.greedy-nav a.site-logo {
+  border-bottom: none;
+}
+/* Once open, the page overlay lightens the masthead, so the close icon stays navy. */
+.greedy-nav__toggle:not(.close) .navicon,
+.greedy-nav__toggle:not(.close) .navicon::before,
+.greedy-nav__toggle:not(.close) .navicon::after {
+  background: #ffca76;
+}
+.greedy-nav .hidden-links a,
+.greedy-nav .hidden-links a:hover {
+  color: #0a1045;
+}
 .initial-content {
   background: #fffcf7;
 }

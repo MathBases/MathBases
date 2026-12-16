@@ -1,6 +1,6 @@
 ---
 id: operadia
-location: "https://operadia.pythonanywhere.com/"
+location: "https://operadia.pages.math.unistra.fr"
 title: "Operadia"
 area:
   - algebraic topology

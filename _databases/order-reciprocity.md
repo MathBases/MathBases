@@ -2,9 +2,17 @@
 id: order-reciprocity
 location: https://github.com/gkorpal/order-reciprocity
 title: Pairs of primes with small order reciprocity
+access:
+- download
+format:
+- CSV
 license: MIT
+size: 112188908
+is_compressed: true
 start_date: 2025
+last_checked: 2026-12-16
 searchable: false
+short_description: "All (k,k')-prime pairs with small order reciprocity among primes up to 2·10^8, computed with PARI/GP."
 authors:
 - name: Craig Costello
   homepage: https://www.craigcostello.com.au/

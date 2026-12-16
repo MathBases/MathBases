@@ -1,11 +1,22 @@
 ---
 id: difference-sets
-location: "https://www.dmgordon.org/diffset/"
+location: "https://dmgordon.org/difference-sets/"
+mirrors:
+  - "https://github.com/dmgordo/difference-sets"
+  - "https://doi.org/10.5281/zenodo.10775931"
+last_checked: 2026-12-16
 title: Difference Sets
 area:
   - combinatorics
 compiled_by: curated
-searchable: true
+searchable: false
+access:
+  - download
+format:
+  - JSON
+software:
+  - Python
+license: CC-BY-4.0
 short_description: Parameter tables and known examples of (v,k,lambda)-difference sets in abelian groups with v < 100,000.
 authors:
   - name: Daniel M. Gordon

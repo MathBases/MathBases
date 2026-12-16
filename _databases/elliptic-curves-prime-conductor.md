@@ -5,14 +5,25 @@ title: Elliptic Curves of Prime Conductor
 area:
   - number theory
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
 num_objects: 310716
+size: 29000000
 start_date: 1989
 end_date: 1990
+related:
+  - id: lmfdb
+    relation: superseded by
+last_checked: 2026-12-16
 short_description: The 310,716 elliptic curves of prime conductor less than 10^8 found by Brumer and McGuinness in computations at Fordham University in 1989-90.
 authors:
   - name: Armand Brumer
   - name: Oisin McGuinness
     homepage: "https://www.math.columbia.edu/~om/"
+companion_papers:
+  - "10.1090/S0273-0979-1990-15937-3"
 references:
   - paper: "A. Brumer, O. McGuinness, The behavior of the Mordell-Weil group of elliptic curves, Bull. Amer. Math. Soc. (N.S.) 23 (1990), no. 2, 375-382 (MR 91b:11076)"
 tags:

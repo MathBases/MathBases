@@ -6,6 +6,12 @@ area:
   - number theory
 kind: record table
 compiled_by: curated
+format:
+  - HTML
+related:
+  - id: elliptic-curve-rank-leaderboard
+    relation: overlaps
+last_checked: 2026-12-16
 short_description: Record tables of elliptic curves over Q of highest known Mordell-Weil rank for each of the 15 possible torsion groups.
 authors:
   - name: Andrej Dujella

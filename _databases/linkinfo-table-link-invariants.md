@@ -5,18 +5,28 @@ authors:
 - homepage: https://people.vcu.edu/~moorea14/
   name: Allison Moore
 id: linkinfo-table-link-invariants
-location: https://linkinfo.math.indiana.edu/index.php
+location: https://knotinfo.org/linkinfo/
 title: 'LinkInfo: Table of Link Invariants'
 area:
 - geometric topology
 compiled_by: computed
+access:
+- download
+software:
+- Python
+- SageMath
+format:
+- images
+- Excel
+mirrors:
+- https://linkinfo.sitehost.iu.edu/
+last_checked: 2026-12-16
 tags:
 - knot invariant
 - knot theory
 searchable: true
 badges:
-- collaboriative
-
+- collaborative
 ---
 
 Search for links by specifying various attributes.

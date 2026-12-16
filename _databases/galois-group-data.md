@@ -1,11 +1,18 @@
 ---
 id: galois-group-data
 location: https://hobbes.la.asu.edu/Groups/
-title: Galois Group Data
+title: Transitive Group Data
 area:
   - group theory
   - number theory
 compiled_by: computed
+num_objects: 4952
+format:
+  - HTML
+related:
+  - id: lmfdb
+    relation: feeds
+last_checked: 2026-12-16
 short_description: Data on the transitive permutation groups that arise as Galois groups of number fields.
 authors:
   - name: John Jones

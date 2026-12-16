@@ -7,9 +7,11 @@ authors:
 - homepage: http://www.math.uah.edu/~siegrist/
   name: Kyle Siegrist
 id: distributome
-location: http://www.distributome.org/
-references:
-- doi: 10.1007/s00180-015-0594-6
+location: https://distributome.org/
+last_checked: 2026-12-16
+searchable: true
+companion_papers:
+- "10.1007/s00180-015-0594-6"
 area:
 - probability
 kind: knowledge base

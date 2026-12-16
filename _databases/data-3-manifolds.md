@@ -1,10 +1,19 @@
 ---
 id: data-3-manifolds
 location: "https://people.dm.unipi.it/petronio/data.html"
+last_checked: 2026-12-16
 title: Computer data on 3-manifolds
 area:
   - geometric topology
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+  - PostScript
+software:
+  - SnapPy
+verification: proven
 end_date: 2002
 short_description: Census data from the classification of closed orientable irreducible 3-manifolds of complexity at most 9 and of small hyperbolic 3-manifolds with geodesic boundary.
 authors:
@@ -14,6 +23,9 @@ authors:
     homepage: "https://people.dm.unipi.it/martelli/"
   - name: Roberto Frigerio
     homepage: "https://people.dm.unipi.it/frigerio/"
+companion_papers:
+  - "math/0005104"
+  - "math/0211425"
 references:
   - paper: B. Martelli, C. Petronio, Three-manifolds having complexity at most 9, Experimental Math. 10 (2001), 207-237
   - paper: R. Frigerio, B. Martelli, C. Petronio, Small hyperbolic 3-manifolds with geodesic boundary, Experiment. Math. 13 (2004), 171-184

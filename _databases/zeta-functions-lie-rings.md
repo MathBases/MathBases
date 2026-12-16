@@ -8,7 +8,11 @@ authors:
 area:
 - rings and algebras
 compiled_by: computed
-
+access:
+- PDF
+format:
+- PDF
+last_checked: 2026-12-16
 ---
 
 Each PDF file contains the local zeta functions, the functional equation they satisfy (if there is one), the abscissa of convergence of the global zeta function and the order of the pole, the ghost zeta function, and the natural boundary if it has one.

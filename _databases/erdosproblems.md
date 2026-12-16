@@ -9,14 +9,19 @@ area:
 kind: knowledge base
 compiled_by: community
 license: Apache-2.0
-num_objects: 992
+num_objects: 1221
 is_compressed: false
 code_location: "https://github.com/teorth/erdosproblems"
 start_date: 2025
-accessible: true
-completeness: "Contains 992 mathematical problems inspired by Paul Erdős."
+access:
+  - search
+  - download
+last_checked: 2026-12-16
+completeness: "Contains 1221 mathematical problems inspired by Paul Erdős."
 short_description: "A collaborative database of mathematical problems inspired by Paul Erdős."
 contact_email: erdosproblemsonline@gmail.com
 references:
   - url: "https://terrytao.wordpress.com/2025/08/31/a-crowdsourced-project-to-link-up-erdosproblems-com-to-the-oeis/"
+format:
+  - YAML
 ---

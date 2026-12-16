@@ -10,6 +10,7 @@ references:
 area:
 - combinatorics
 compiled_by: computed
+last_checked: 2026-12-16
 tags:
 - graph theory
 title: An Atlas of Graphs

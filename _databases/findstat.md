@@ -1,13 +1,14 @@
 ---
 id: findstat
-location: http://www.findstat.org/
+location: https://www.findstat.org/
 authors:
 - name: The FindStat collaboration
   homepage: https://www.findstat.org/Contributors/
-num_objects: 1345
+num_objects: 1997
 area:
 - combinatorics
 compiled_by: community
+last_checked: 2026-12-16
 tags:
 - combinatorial statistic
 title: FindStat (The Combinatorial Statistic Finder)
@@ -15,7 +16,6 @@ contact_email: info@findstat.org
 searchable: true
 badges:
   - collaborative
-
 ---
 
 This collaborative project is

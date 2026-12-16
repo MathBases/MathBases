@@ -6,15 +6,20 @@ area:
   - number theory
   - combinatorics
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
 num_objects: 750
 size: 15451643
 is_compressed: true
+last_checked: 2026-12-16
 short_description: The partition class polynomials H_n(X) for 1 <= n <= 750, whose traces encode the partition numbers p(n).
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
-references:
-  - arxiv: 1301.5672
+companion_papers:
+  - "1301.5672"
 tags:
   - partitions
   - class polynomials

@@ -5,9 +5,10 @@ authors:
 - homepage: https://www.physik.uni-siegen.de/tqo/members/wyderka/index.xml
   name: Nikolai Wyderka
 id: ame-states
-location: http://www.ametable.net
-references:
-- doi: 10.1088/1751-8121/aaade5
+location: https://huberfe.github.io/ame
+companion_papers:
+- "1708.06298"
+last_checked: 2026-12-16
 title: Table of AME states
 area:
 - mathematical physics

@@ -7,6 +7,9 @@ authors:
 area:
 - combinatorics
 compiled_by: computed
+num_objects: 309600
+num_datasets: 2
+last_checked: 2026-12-16
 tags:
 - graph theory
 title: ARG Database

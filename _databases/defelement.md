@@ -3,8 +3,10 @@ id: defelement
 location: "https://defelement.org/"
 title: "DefElement"
 license: CC-BY-4.0
+num_objects: 67
 code_location: "https://github.com/DefElement/DefElement"
-accessible: true
+start_date: 2020
+last_checked: 2026-12-16
 short_description: "An encyclopedia of finite element definitions"
 contact_email: defelement@mscroggs.co.uk
 authors:
@@ -18,6 +20,8 @@ authors:
     homepage: "https://jsdokken.com/"
   - name: India Marsden
     email: marsden@maths.ox.ac.uk
+companion_papers:
+  - "10.1007/s44207-026-00011-0"
 area:
   - analysis of PDEs
 kind: knowledge base

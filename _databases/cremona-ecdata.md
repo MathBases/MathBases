@@ -1,10 +1,17 @@
 ---
 id: cremona-ecdata
 location: "https://johncremona.github.io/ecdata/"
+mirrors:
+  - "https://github.com/JohnCremona/ecdata"
+last_checked: 2026-12-16
 title: Elliptic Curve Data
 area:
   - number theory
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
 related:
   - id: lmfdb
     relation: superseded by

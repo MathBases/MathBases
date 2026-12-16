@@ -6,6 +6,9 @@ area:
 - algebraic geometry
 - linear algebra
 compiled_by: computed
+format:
+- HTML
+verification: heuristic
 tags:
 - syzygy
 authors:
@@ -17,13 +20,13 @@ authors:
   homepage: https://dsi.wisc.edu/staff/goldstein-steve/
 - name: Jay Yang
   homepage: https://www.math.wustl.edu/~jayy/
-references:
-- arxiv: "1711.03513"
+companion_papers:
+- "1711.03513"
 license: CC-BY-3.0
 start_date: 2017
 end_date: 2017
 searchable: false
-
+last_checked: 2026-12-16
 ---
 
 The goal of this project is to use numerical linear algebra and high throughput, distributed computing to systematically gather new examples of Betti tables of Veronese embeddings of Pn.

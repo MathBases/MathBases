@@ -14,6 +14,7 @@ searchable: true
 badges:
 - citable
 start_date: 1997
+last_checked: 2026-12-16
 ---
 
 Initiated in 1997, at the Materials Laboratory of the University of the Basque Country, Spain, the Bilbao Crystallographic Server has since been offering its crystallographic and solid state programs and utilities, free of charge.

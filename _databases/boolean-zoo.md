@@ -4,6 +4,10 @@ authors:
   name: Renan Gross
 id: boolean-zoo
 location: https://booleanzoo.weizmann.ac.il/index.php/Main_Page
+accessible: false
+mirrors:
+- "http://web.archive.org/web/20250616033920/https://booleanzoo.weizmann.ac.il/index.php/Main_Page"
+last_checked: 2026-12-16
 title: Boolean Zoo
 area:
 - functional analysis

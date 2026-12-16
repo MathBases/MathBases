@@ -1,6 +1,7 @@
 ---
 id: prime-pages
 location: https://t5k.org/
+last_checked: 2026-12-16
 code_location: https://github.com/t5kowner/t5k.org
 authors:
 - name: Reginald McLean

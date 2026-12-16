@@ -5,14 +5,17 @@ authors:
 id: triangle-cubics
 location: http://bernard-gibert.fr/
 contact_email: bg42@orange.fr
-num_objects: 1090
+num_objects: 1477
 area:
 - metric geometry
 compiled_by: curated
+format:
+- HTML
 tags:
 - triangle cubic
 - triangle center
 title: Catalogue of Triangle Cubics
+last_checked: 2026-12-16
 badges:
 - has_labels
 

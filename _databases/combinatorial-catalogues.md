@@ -10,6 +10,10 @@ area:
 kind: collection
 compiled_by: computed
 accessible: false
+mirrors:
+- "https://web.archive.org/web/20171109090724/http://staffhome.ecm.uwa.edu.au/~00013890/data.html"
+last_checked: 2026-12-16
+short_description: "Gordon Royle's catalogues of graphs, finite geometries, designs and small groups."
 
 ---
 

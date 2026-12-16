@@ -1,9 +1,9 @@
 ---
 authors:
-- homepage: https://www.win.tue.nl/~aeb/
+- homepage: https://aeb.win.tue.nl/
   name: Andries Brouwer
 id: parameters-strongly-regular-graphs
-location: https://www.win.tue.nl/~aeb/graphs/srg/srgtab.html
+location: https://aeb.win.tue.nl/graphs/srg/srgtab.html
 area:
 - combinatorics
 kind: record table
@@ -11,6 +11,7 @@ compiled_by: curated
 tags:
 - graph theory
 title: Parameters of Strongly Regular Graphs
-
+last_checked: 2026-12-16
+short_description: "Feasible parameter sets of strongly regular graphs on up to 1300 vertices, with what is known about existence of each."
 ---
 

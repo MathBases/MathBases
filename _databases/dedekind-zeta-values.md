@@ -1,10 +1,14 @@
 ---
 id: dedekind-zeta-values
 location: "https://www.math.mcgill.ca/goren/ZetaValues/zeta.html"
+last_checked: 2026-12-16
 title: Tables of Values of Dedekind Zeta Functions
 area:
   - number theory
 compiled_by: computed
+format:
+  - HTML
+verification: heuristic
 short_description: Tables of special values zeta_K(1-2i) at negative odd integers for the Riemann zeta function and Dedekind zeta functions of totally real fields of small degree.
 authors:
   - name: Eyal Goren

@@ -5,13 +5,19 @@ authors:
 - homepage: http://magma.maths.usyd.edu.au/~kasprzyk/
   name: Alexander Kasprzyk
 id: graded-ring
-location: http://www.grdb.co.uk/
+location: https://www.grdb.co.uk/
 num_contributors: 14
-num_datasets: 17
+num_datasets: 18
 area:
 - algebraic geometry
 kind: collection
 compiled_by: computed
+access:
+- download
+format:
+- plain text
+searchable: true
+last_checked: 2026-12-16
 tags:
 - graded ring
 title: Graded Ring Database

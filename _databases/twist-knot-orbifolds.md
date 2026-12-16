@@ -6,14 +6,18 @@ area:
   - geometric topology
   - number theory
 compiled_by: computed
+access:
+  - download
+last_checked: 2026-12-16
 short_description: Magma code and data on congruence covers of twist-knot orbifolds and on pro-p completions of the closed SnapPea census manifolds.
 authors:
   - name: Frank Calegari
     homepage: "https://math.uchicago.edu/~fcale/"
   - name: Nathan Dunfield
     homepage: "https://nmd.web.illinois.edu/"
+companion_papers:
+  - "math/0508271"
 references:
-  - arxiv: math/0508271
   - paper: "F. Calegari and N. M. Dunfield, Automorphic forms and rational homology 3-spheres, Geometry & Topology 10 (2006), 295-329"
 tags:
   - 3-manifolds

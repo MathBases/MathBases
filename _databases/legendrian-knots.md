@@ -2,8 +2,10 @@
 id: legendrian-knots
 location: "https://www.math.lsu.edu/~knotatlas/legendrian/"
 title: "Legendrian Knot Atlas"
-accessible: true
+last_checked: 2026-12-16
 searchable: false
+access:
+- download
 contact_email: a.wu@bucknell.edu
 area:
 - geometric topology
@@ -19,7 +21,8 @@ authors:
   homepage: https://vela-vick.com/
 - name: Angela Wu
   homepage: https://angelamath.com/
-
+format:
+  - Excel
 ---
 
 This database is preliminary work on creating a database of Legendrian knots

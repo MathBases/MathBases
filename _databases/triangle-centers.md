@@ -3,15 +3,18 @@ authors:
 - homepage: http://faculty.evansville.edu/ck6/
   name: Clark Kimberling
 id: triangle-centers
-location: http://faculty.evansville.edu/ck6/encyclopedia/ETC.html
-num_objects: 68441
+location: https://faculty.evansville.edu/ck6/encyclopedia/ETC.html
+num_objects: 73450
 area:
 - metric geometry
 compiled_by: curated
+format:
+- HTML
 tags:
 - triangle center
 title: Encyclopedia of Triangle Centers
 start_date: 1998
+last_checked: 2026-12-16
 badges:
 - collaborative
 - has_labels

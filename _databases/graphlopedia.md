@@ -20,6 +20,8 @@ area:
 tags:
 - graph theory
 accessible: false
+code_location: https://github.com/graphletes/graphlopedia
+last_checked: 2026-12-16
 
 ---
 

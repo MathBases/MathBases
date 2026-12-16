@@ -10,10 +10,16 @@ area:
 - number theory
 - group theory
 compiled_by: computed
+related:
+- id: number-fields-jr
+  relation: feeds
 tags:
 - number fields
 title: A Database for Number Fields
-
+searchable: true
+short_description: "Defining polynomials of number fields of degree up to 23 for every transitive Galois group except M23, including fields of minimal discriminant up to degree 7."
+companion_papers:
+- "10.1112/S1461157000000851"
 ---
 
 The database contains polynomials for all transitive groups up to degree 19, even for most of the possible combinations of signature and Galois group. Up to degree 7 the fields with minimal (absolute) discriminant with given Galois group and signature have been included. In degree 8 the minimal fields for all imprimitive groups and some of the primitive cases are also available.

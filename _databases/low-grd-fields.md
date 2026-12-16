@@ -5,6 +5,18 @@ title: Fields with Small Galois Root Discriminant
 area:
   - number theory
 compiled_by: computed
+access:
+  - download
+software:
+  - PARI/GP
+format:
+  - PARI/GP
+  - PDF
+related:
+  - id: number-fields-jr
+    relation: superseded by
+end_date: 2015
+last_checked: 2026-12-16
 short_description: Tables of number fields with small Galois root discriminant, organized by Galois group.
 authors:
   - name: John Jones

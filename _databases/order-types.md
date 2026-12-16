@@ -6,6 +6,11 @@ area:
   - combinatorics
   - metric geometry
 compiled_by: computed
+access:
+  - download
+format:
+  - binary
+verification: proven
 license: other
 license_note: "Free for non-commercial, non-governmental and non-military purposes"
 num_objects: 2348984743
@@ -14,8 +19,9 @@ authors:
   - name: Oswin Aichholzer
     homepage: "http://www.ist.tugraz.at/staff/aichholzer/"
   - name: Hannes Krasser
+companion_papers:
+  - "10.1023/A:1021231927255"
 references:
-  - doi: "10.1023/A:1021231927255"
   - paper: "O. Aichholzer, H. Krasser, The point set order type data base: a collection of applications and results, Proc. 13th Canadian Conference on Computational Geometry (CCCG 2001), 17-20"
   - paper: "O. Aichholzer, H. Krasser, Abstract order type extension and new results on the rectilinear crossing number, Computational Geometry: Theory and Applications 36(1) (2006), 2-15"
 tags:

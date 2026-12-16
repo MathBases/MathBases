@@ -1,10 +1,14 @@
 ---
 id: error-correction-zoo
-location: "http://errorcorrectionzoo.org/"
+location: "https://errorcorrectionzoo.org/"
 title: Error Correction Zoo
 code_location: "https://github.com/errorcorrectionzoo"
 start_date: 2021
-accessible: true
+num_objects: 1182
+access:
+  - search
+  - download
+last_checked: 2026-12-16
 searchable: true
 license: CC-BY-SA-4.0
 short_description: "Repository and taxonomy of schemes to robustly store and process classical or quantum information."
@@ -17,17 +21,19 @@ area:
 - combinatorics
 kind: knowledge base
 compiled_by: community
-tags: # OPTIONAL, see _data/tags.yml for a list of valid tags
+tags:
   - coding theory
   - website
   - enumeration
-references:
-  - arxiv: 2606.11484
-badges: # OPTIONAL, see _data/badges.yml for a list of valid badges
+companion_papers:
+  - "2606.11484"
+badges:
   - collaborative
   - downloadable
   - citable
   - content_documentation
-  - schema2 # schema description quality: 2/3
-  - has_code # code that generates the data is available
+  - schema2
+  - has_code
+format:
+  - YAML
 ---

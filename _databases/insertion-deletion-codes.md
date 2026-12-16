@@ -9,9 +9,13 @@ authors:
 area:
   - combinatorics
 compiled_by: computed
+kind: record table
+format:
+  - HTML
 tags:
   - coding theory
-accessible: true
+mirrors:
+  - "https://web.archive.org/web/20250821232451/https://www.cosc.brocku.ca/~houghten/insdel.html"
 searchable: false
 ---
 

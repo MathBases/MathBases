@@ -4,6 +4,8 @@ authors:
   homepage: http://www.mathe2.uni-bayreuth.de/markus/markus.html
 id: regular-graphs
 location: http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
+last_checked: 2026-12-16
+start_date: 1997
 area:
 - combinatorics
 compiled_by: computed

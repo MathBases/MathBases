@@ -9,9 +9,10 @@ area:
 kind: record table
 compiled_by: community
 license: Apache-2.0
+num_objects: 145
 code_location: "https://github.com/teorth/optimizationproblems"
 start_date: 2026
-accessible: true
+last_checked: 2026-12-16
 completeness: >
   A curated collection focused on recording the best known upper and lower bounds 
   on constants that have an active literature. Includes constants arising from 
@@ -24,6 +25,8 @@ authors:
   - name: Paata Ivanisvili
 references:
   - url: "https://terrytao.wordpress.com/2026/01/22/a-crowdsourced-repository-for-optimization-constants/"
+format:
+  - Markdown
 ---
 
 This database collects best known upper and lower bounds for optimization constants in mathematics.

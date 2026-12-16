@@ -7,6 +7,7 @@ area:
 - algebraic geometry
 kind: record table
 compiled_by: curated
+last_checked: 2026-12-16
 tags:
 - curve
 - point counting

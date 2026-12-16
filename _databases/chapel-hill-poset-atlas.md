@@ -8,6 +8,14 @@ title: Chapel Hill Poset Atlas
 area:
  - combinatorics
 compiled_by: computed
+access:
+ - download
+software:
+ - Mathematica
+format:
+ - Mathematica
+start_date: 2005
+last_checked: 2026-12-16
 tags:
  - posets
 

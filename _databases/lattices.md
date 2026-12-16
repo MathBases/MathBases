@@ -10,10 +10,14 @@ num_objects: 160000
 area:
 - linear algebra
 compiled_by: curated
+access:
+- download
+format:
+- plain text
+last_checked: 2026-12-16
 tags:
 - lattice (group)
 title: A Catalogue of Lattices
-
 ---
 
 The project's aim is to give information about all the interesting lattices in "low" dimensions

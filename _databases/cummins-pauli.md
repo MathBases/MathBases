@@ -1,6 +1,7 @@
 ---
 id: cummins-pauli
-location: https://math-sites.uncg.edu/sites/pauli/congruence/
+location: https://mat112.uncg.edu/tables/congruence/
+last_checked: 2026-12-16
 title: Congruence Subgroups of PSL(2,Z)
 authors:
 - name: Chris Cummins
@@ -11,6 +12,16 @@ area:
 - number theory
 - group theory
 compiled_by: computed
+access:
+- download
+format:
+- HTML
+- Magma
+software:
+- Magma
+verification: proven
+companion_papers:
+- "10.1080/10586458.2003.10504495"
 tags:
 - congruence subgroup
 - modular curve

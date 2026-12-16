@@ -5,9 +5,21 @@ title: Elliptic Curve Rank Leaderboard
 area:
   - number theory
 kind: record table
-compiled_by: curated
-num_objects: 245
+compiled_by: community
+access:
+  - search
+  - download
+  - API
+format:
+  - JSON
+verification: certified
+num_objects: 9058
+related:
+  - id: elliptic-curve-rank-records
+    relation: overlaps
+last_checked: 2026-12-16
 code_location: "https://github.com/icarm/elliptic-rank"
+start_date: 2026
 searchable: true
 short_description: A leaderboard of certified elliptic curves over Q of high Mordell-Weil rank relative to their size, measured by conductor, height, or discriminant.
 tags:

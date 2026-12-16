@@ -7,6 +7,10 @@ area:
 - number theory
 - algebraic geometry
 compiled_by: computed
+access:
+- download
+format:
+- binary
 tags:
 - isogeny
 - elliptic curve
@@ -18,6 +22,9 @@ references:
 - arxiv: "1909.07779"
 - doi: "10.1109/MS.2020.3029994"
 license: ODC-By-1.0
+mirrors:
+- "https://doi.org/10.5281/zenodo.4303870"
+last_checked: 2026-12-16
 start_date: 2020
 end_date: 2020
 badges:

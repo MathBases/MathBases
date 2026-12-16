@@ -15,6 +15,7 @@ tags:
 - polyhedron
 title: The Encyclopedia of Polyhedra
 start_date: 1996
+last_checked: 2026-12-16
 short_description: A collection of thousands of virtual reality polyhedra
 
 ---

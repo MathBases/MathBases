@@ -7,7 +7,7 @@ code_location:
   - "https://github.com/jessetvogel/adjectives-project"
   - "https://github.com/jessetvogel/adjectives-project-data"
 start_date: 2024
-accessible: true
+last_checked: 2026-12-16
 searchable: true
 short_description: "Examples of schemes and morphisms based on combinations of adjectives"
 authors:

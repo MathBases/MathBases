@@ -4,6 +4,11 @@ location: https://rlbenedetto.people.amherst.edu/quadratdata/
 title: Small Height Points for Quadratic Rational Functions
 start_date: 2011
 searchable: false
+access:
+- download
+format:
+- plain text
+last_checked: 2026-12-16
 authors:
 - name: Rob Benedetto
   homepage: https://rlbenedetto.people.amherst.edu/
@@ -11,6 +16,8 @@ authors:
 - name: Trevor Hyde
 - name: Yordanka Kovacheva
 - name: Colin White
+companion_papers:
+- "1312.0491"
 area:
 - dynamical systems
 - number theory

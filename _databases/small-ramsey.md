@@ -4,9 +4,16 @@ location: https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS1
 title: Small Ramsey Numbers
 start_date: 1994
 searchable: false
+access:
+- PDF
+format:
+- PDF
+last_checked: 2026-12-16
 authors:
 - name: Stanisław Radziszowski
   homepage: https://www.cs.rit.edu/~spr/
+companion_papers:
+- "10.37236/21"
 area:
 - combinatorics
 kind: record table

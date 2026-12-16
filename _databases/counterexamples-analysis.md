@@ -1,6 +1,7 @@
 ---
 id: counterexamples-analysis
 location: https://openlibrary.org/books/OL7639008M
+last_checked: 2026-12-16
 title: "Counterexamples in Analysis"
 searchable: false
 short_description: "Counterexamples, arranged according to difficulty, mostly related to real variables"

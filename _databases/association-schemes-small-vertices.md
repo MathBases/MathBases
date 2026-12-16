@@ -8,6 +8,9 @@ area:
 - combinatorics
 - group theory
 compiled_by: computed
+access:
+- download
+short_description: "Classification of association schemes (homogeneous coherent configurations) on up to 34 points, and on 38 points"
 tags:
 - association schemes
 title: Classification of association schemes with small vertices

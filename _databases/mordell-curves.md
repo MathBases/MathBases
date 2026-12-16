@@ -5,14 +5,20 @@ title: Data for Mordell curves
 area:
   - number theory
 compiled_by: computed
+access:
+  - PDF
+format:
+  - PDF
+verification: proven
 num_objects: 20000000
+last_checked: 2026-12-16
 short_description: "Complete lists of integer solutions to the Mordell equations Y^2 = X^3 + k for all nonzero k with |k| <= 10^7."
 authors:
   - name: Michael Bennett
     homepage: "https://personal.math.ubc.ca/~bennett/"
-references:
-  - doi: 10.1112/S1461157015000182
-  - arxiv: 1311.7077
+  - name: Amir Ghadermarzi
+companion_papers:
+  - "1311.7077"
 tags:
   - mordell curves
   - integral points

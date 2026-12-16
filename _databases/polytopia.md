@@ -1,10 +1,11 @@
 ---
 id: polytopia
 location: https://www.polytopia.eu/en/
+last_checked: 2026-12-16
 authors:
 - name: The Polytopia collaboration
   homepage: https://www.polytopia.eu/en/impressum
-num_objects: 2907
+num_objects: 5907
 area:
 - metric geometry
 tags:

@@ -5,6 +5,9 @@ title: Tables of Iwasawa invariants of elliptic curves
 area:
   - number theory
 compiled_by: computed
+format:
+  - plain text
+last_checked: 2026-12-16
 short_description: Tables of the Iwasawa invariants mu and lambda of elliptic curves of conductor up to 5000 at the primes 2, 3, 5, 7, 11 and 13.
 authors:
   - name: Robert Pollack

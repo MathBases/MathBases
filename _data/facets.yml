@@ -64,6 +64,7 @@ facets:
       - name: Maple
       - name: Python
       - name: Julia
+      - name: MATLAB
       - name: Regina
       - name: SnapPy
       - name: Lean
@@ -138,7 +139,12 @@ vocabularies:
     - name: CSV
     - name: JSON
     - name: XML
+    - name: YAML
+    - name: RDF
     - name: SQL
+    - name: SQLite
+    - name: Excel
+    - name: Matrix Market
     - name: graph6
       description: "Including sparse6 and digraph6"
     - name: GAP
@@ -152,7 +158,9 @@ vocabularies:
     - name: Lean
     - name: HTML
       description: "Readable only as web pages"
+    - name: Markdown
     - name: PDF
+    - name: PostScript
     - name: images
     - name: binary
   # SPDX identifiers (https://spdx.org/licenses/). Add a line here when an

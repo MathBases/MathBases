@@ -4,6 +4,7 @@ authors:
   name: Eric Zhi Chen
 id: quasi-cyclic-codes
 location: http://www.tec.hkr.se/~chen/research/codes/qc.htm
+last_checked: 2026-12-16
 title: Quasi-Cyclic Codes
 area:
 - combinatorics

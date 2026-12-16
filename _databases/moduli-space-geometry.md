@@ -6,7 +6,11 @@ area:
   - algebraic geometry
 kind: knowledge base
 compiled_by: curated
+license: CC-BY-4.0
 code_location: "https://github.com/pbelmans/mgnbar"
+mirrors:
+  - "https://doi.org/10.5281/zenodo.21296960"
+last_checked: 2026-12-16
 searchable: true
 short_description: Interactive overview of what is known about the geometry of the moduli spaces of stable n-pointed genus-g curves and their interiors.
 authors:

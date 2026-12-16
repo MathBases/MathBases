@@ -7,10 +7,22 @@ location: https://smallcats.info/
 area:
 - category theory
 title: SmallCategories
+kind: dataset
+compiled_by: computed
+searchable: true
+access:
+- search
+- download
+format:
+- plain text
+verification: proven
 license: Unlicense
+code_location: https://github.com/diracdeltafunk/SmallCategories
+last_checked: 2026-12-16
+completeness: "All isomorphism classes of finite categories with at most 8 morphisms"
+short_description: "A searchable database of isomorphism classes of small finite categories, with their multiplication tables and properties."
 badges:
 - has_license
-
 ---
 
 The SmallCategories Project aims to build a useful, useable database of small finite categories.

@@ -6,18 +6,27 @@ authors:
     name: Steven Clontz
 id: pi-base
 location: https://topology.pi-base.org
-title: "\u03C0-Base"
+title: "π-Base"
 ascii_name: "pi-base"
-license: CC-BY-SA-4.0
+kind: knowledge base
+access:
+  - search
+  - download
+format:
+  - JSON
+license: CC-BY-4.0
+num_objects: 227
 code_location: "https://github.com/pi-base/web"
 start_date: 2014
-accessible: true
+mirrors:
+  - "https://github.com/pi-base/data"
+  - "https://doi.org/10.5281/zenodo.15850332"
+last_checked: 2026-12-16
 searchable: true
 short_description: A community database of topological counterexamples
 area:
 - general topology
 compiled_by: community
-
 ---
 
 A community database of topological counterexamples

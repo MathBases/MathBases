@@ -1,18 +1,29 @@
 ---
 id: combinatorial-3-spheres-4-polytopes
 location: "https://firsching.ch/polys/inscribe/"
+mirrors:
+  - "https://github.com/mo271/polytope-data"
+last_checked: 2026-12-16
 title: Combinatorial 3-spheres and 4-polytopes with up to 9 vertices
 area:
   - combinatorics
   - metric geometry
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+verification:
+  - proven
+  - certified
+license: Apache-2.0
 short_description: Complete classifications of combinatorial 3-spheres and 4-polytopes with up to 9 vertices, with realizations or non-realizability certificates, plus inscriptions and neighborly-polytope realizations.
 authors:
   - name: Moritz Firsching
     homepage: "https://firsching.ch/"
-references:
-  - arxiv: 1508.02531
-  - arxiv: 1803.05205
+companion_papers:
+  - "1803.05205"
+  - "1508.02531"
 tags:
   - polytopes
   - spheres

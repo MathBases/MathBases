@@ -5,7 +5,8 @@ authors:
 - name: Akihiro Munemasa
   homepage: https://www.math.is.tohoku.ac.jp/~munemasa/index-e.html
 id: self-dual-codes
-location: https://www.math.is.tohoku.ac.jp/~munemasa/selfdualcodes.htm
+location: https://www.math.is.tohoku.ac.jp/~mharada/selfdualcodes.htm
+last_checked: 2026-12-16
 title: Database of self-dual codes
 area:
 - combinatorics
@@ -13,6 +14,11 @@ compiled_by: computed
 tags:
 - coding theory
 start_date: 2007
-accessible: true
 searchable: false
+access:
+- download
+software:
+- Magma
+format:
+- Magma
 ---

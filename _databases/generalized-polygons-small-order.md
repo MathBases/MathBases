@@ -5,7 +5,12 @@ title: Generalised Polygons of Small Order
 area:
   - combinatorics
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
 end_date: 2003
+last_checked: 2026-12-16
 short_description: Lists of all known generalised quadrangles, hexagons and octagons of small order, with incidence data and automorphism group generators.
 authors:
   - name: G. Eric Moorhouse

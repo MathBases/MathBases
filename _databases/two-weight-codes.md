@@ -4,6 +4,8 @@ authors:
   name: Eric Zhi Chen
 id: two-weight-codes
 location: http://www.tec.hkr.se/~chen/research/2-weight-codes/index.htm
+accessible: false
+last_checked: 2026-12-16
 title: Two-Weight Codes
 area:
 - combinatorics

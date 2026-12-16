@@ -1,15 +1,26 @@
 ---
 id: signed-difference-sets
-location: "https://www.dmgordon.org/signed-difference-sets/"
+location: "https://dmgordon.org/signed-difference-sets/"
 title: Signed Difference Sets
 area:
   - combinatorics
 compiled_by: computed
+access:
+  - download
+software:
+  - SageMath
+format:
+  - JSON
 license: CC-BY-4.0
+mirrors:
+  - "https://github.com/dmgordo/signed-difference-sets"
+last_checked: 2026-12-16
 short_description: Dataset of signed (v,k,lambda)-difference sets in finite groups, distributed as a Jupyter notebook with accompanying code.
 authors:
   - name: Daniel M. Gordon
     homepage: "https://www.dmgordon.org/"
+companion_papers:
+  - "2212.10630"
 references:
   - doi: 10.5281/zenodo.7473882
 tags:

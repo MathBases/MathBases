@@ -4,6 +4,11 @@ location: https://rlbenedetto.people.amherst.edu/cubicdata/
 title: Small Height Points for Cubic Polynomials
 start_date: 2007
 searchable: false
+access:
+- download
+format:
+- plain text
+last_checked: 2026-12-16
 authors:
 - name: Rob Benedetto
   homepage: https://rlbenedetto.people.amherst.edu/
@@ -12,8 +17,8 @@ authors:
 - name: Ben Krause
 - name: Dan Rubin
 - name: Xinwen Zhou
-references:
-- arxiv: "0807.0468"
+companion_papers:
+- "0807.0468"
 area:
 - dynamical systems
 - number theory

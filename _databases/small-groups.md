@@ -17,6 +17,12 @@ license: Artistic-2.0
 software:
   - GAP
   - Magma
-
+format:
+  - GAP
+mirrors:
+  - "https://github.com/gap-packages/smallgrp"
+last_checked: 2026-12-16
+companion_papers:
+  - "10.1142/S0218196702001115"
 ---
 

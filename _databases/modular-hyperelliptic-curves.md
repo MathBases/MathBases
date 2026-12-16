@@ -6,13 +6,14 @@ area:
   - number theory
   - algebraic geometry
 compiled_by: computed
+last_checked: 2026-12-16
 short_description: Tables of new modular hyperelliptic curves over Q of genus 2 to 6, organized by genus and by the decomposition of the Jacobian.
 authors:
   - name: Enrique González-Jiménez
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
-references:
-  - doi: 10.1090/S0025-5718-02-01458-8
-  - paper: M. H. Baker, E. González-Jiménez, J. González, B. Poonen, Finiteness results for modular curves of genus at least 2, Amer. J. Math. 127 (2005), no. 6, 1325-1387
+companion_papers:
+  - "math/0105232"
+  - "math/0211394"
 tags:
   - modular curves
   - hyperelliptic curves

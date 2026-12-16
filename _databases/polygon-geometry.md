@@ -3,7 +3,8 @@ authors:
 - name: Chris van Tienhoven
   homepage: https://chrisvantienhoven.nl/
 id: polygon-geometry
-location: https://chrisvantienhoven.nl/mathematics/encyclopedia-of-poly-geometry
+location: https://www.chrisvantienhoven.nl/epg/
+last_checked: 2026-12-16
 num_objects: 15
 references:
 - isbn: 9789082750027
@@ -12,7 +13,7 @@ area:
 compiled_by: curated
 tags:
 - polygon geometry
-title: Encyclopedia of Polygon Geometry
+title: Encyclopedia of Poly Geometry
 
 ---
 

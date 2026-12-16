@@ -8,19 +8,35 @@ authors:
   name: Scott Kolodziej
 id: suitesparse-matrix-collection
 location: https://sparse.tamu.edu/
-num_objects: 2893
+num_objects: 2904
 area:
 - linear algebra
-compiled_by: computed
+compiled_by: curated
 tags:
 - matrix
 title: SuiteSparse Matrix Collection
 searchable: true
+access:
+- search
+- download
+- API
+software:
+- Mathematica
+- Julia
+- Python
+- MATLAB
+license: CC-BY-4.0
+last_checked: 2026-12-16
+companion_papers:
+- "10.1145/2049662.2049663"
+references:
+- doi: 10.21105/joss.01244
 badges:
 - citable
 - has_labels
 - downloadable
-
+format:
+  - Matrix Market
 ---
 
 A large and actively growing set of sparse matrices that arise in real applications. The Collection is widely used by the numerical linear algebra community for the development and performance evaluation of sparse matrix algorithms.

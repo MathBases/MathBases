@@ -5,7 +5,7 @@ title: "Hierarchy of Parameters"
 license: MIT
 code_location: "https://github.com/vaclavblazej/parameters"
 start_date: 2023
-accessible: true
+last_checked: 2026-12-16
 searchable: false
 short_description: "Hierarchy of invariants in graph theory focused on parameterized complexity"
 authors:

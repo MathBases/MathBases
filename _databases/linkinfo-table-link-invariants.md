@@ -14,7 +14,7 @@ tags:
 - knot theory
 searchable: true
 badges:
-- collaboriative
+- collaborative
 
 ---
 

@@ -37,4 +37,4 @@ Interactive features that depend on Javascript need a tool that drives a real br
 
 # Monitoring
 
-Tests tell you whether a change is safe; they do not tell you that the server ran out of disk space on Saturday night.  For a dynamic site, use a monitoring service that requests a page every few minutes and sends you an email if it fails.  [Healthchecks](https://healthchecks.io/) is an open source option, and there are many commercial ones with free plans.
+Tests tell you whether a change is safe; they do not tell you that the server ran out of disk space on Saturday night.  For a dynamic site, use a monitoring service that requests a page every few minutes and sends you an email if it fails.  [Uptime Kuma](https://github.com/louislam/uptime-kuma) is an open source option, and there are many commercial ones with free plans.  [Healthchecks](https://healthchecks.io/) does the complementary job of alerting you when a scheduled task, such as a nightly backup, fails to report in.

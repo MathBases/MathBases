@@ -36,7 +36,7 @@ Run tests progressively.  Finding a bug before you have spent a great deal of ti
 
 # Tell your users
 
-Describe the tests that were run, to give users justified confidence in the data.  State just as clearly what is not rigorous: results that depend on unproven conjectures (and whether they are marked as such in the data), randomized algorithms, heuristics, and floating-point computations without error bounds.  When your data includes floating point values, be explicit about their precision; working this out afterward can be painful.
+Describe the tests that were run, to give users justified confidence in the data.  State just as clearly what is not rigorous: results that depend on unproven conjectures (and whether they are marked as such in the data), probabilistic or heuristic results that have not been checked, and floating-point computations without error bounds.  Randomness alone does not make a result unproven.  FLINT's [documentation](https://flintlib.org/doc/guide/correctness/guarantees.html#randomised-algorithms) draws the distinction: a Las Vegas algorithm always returns a correct answer and only its running time is random, a randomized search may produce a certificate that is then verified deterministically, and a Monte Carlo algorithm has a probability of error, which you should state.  When your data includes floating point values, be explicit about their precision; working this out afterward can be painful.
 
 The LMFDB's reliability pages, such as those for [number fields](https://www.lmfdb.org/NumberField/Reliability) and [genus 2 curves](https://www.lmfdb.org/Genus2Curve/Q/Reliability), are examples of how to say this in half a page.
 

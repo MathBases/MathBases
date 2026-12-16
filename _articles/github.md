@@ -35,4 +35,4 @@ Git was designed for source code, and handles large files badly.  Github [warns]
 
 # Citation
 
-Add a [`CITATION.cff`](https://citation-file-format.github.io/) file to your repository, and Github will display a "Cite this repository" button with the citation [formatted for you](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files).  Connecting the repository to Zenodo gives each release a [DOI](/a/archiving).
+Add a [`CITATION.cff`](https://citation-file-format.github.io/) file to your repository, and Github will display a "Cite this repository" button with the citation [formatted for you](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files).  Connecting the repository to Zenodo gives each release a [DOI](/a/archiving), covering the contents of the repository but not files attached to the release.

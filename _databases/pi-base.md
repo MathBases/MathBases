@@ -16,6 +16,7 @@ searchable: true
 short_description: A community database of topological counterexamples
 area:
 - general topology
+compiled_by: community
 
 ---
 

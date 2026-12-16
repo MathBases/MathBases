@@ -10,6 +10,11 @@ area:
   - combinatorics
   - number theory
   - linear algebra
+kind: knowledge base
+compiled_by: curated
+audience:
+  - research
+  - education
 num_objects: 18783
 is_compressed: false
 start_date: 2023

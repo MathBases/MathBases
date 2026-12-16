@@ -9,6 +9,7 @@ title: Design Database
 short_description: A collections of (binary, connected) block designs.
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - block designs
 

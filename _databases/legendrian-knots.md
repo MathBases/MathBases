@@ -7,6 +7,7 @@ searchable: false
 contact_email: a.wu@bucknell.edu
 area:
 - geometric topology
+compiled_by: computed
 tags:
 - knot theory
 authors:

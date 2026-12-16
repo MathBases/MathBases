@@ -5,6 +5,7 @@ title: New modular non-hyperelliptic genus 3 curves
 area:
   - number theory
   - algebraic geometry
+compiled_by: computed
 num_objects: 44
 short_description: Table of new modular non-hyperelliptic genus-3 curves over Q (smooth plane quartics) with defining equations.
 authors:

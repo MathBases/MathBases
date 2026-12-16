@@ -10,6 +10,8 @@ area:
 - complex variables
 - numerical analysis
 - number theory
+kind: knowledge base
+compiled_by: curated
 title: NIST Digital Library of Mathematical Functions
 start_date: 1964
 searchable: false

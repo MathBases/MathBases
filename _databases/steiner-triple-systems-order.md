@@ -13,6 +13,7 @@ references:
 - doi: 10.1090/S0025-5718-04-01626-6
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - Steiner triple system
 - block design

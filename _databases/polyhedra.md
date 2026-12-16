@@ -6,6 +6,11 @@ id: polyhedra
 location: http://www.georgehart.com/virtual-polyhedra/vp.html
 area:
 - metric geometry
+kind: gallery
+compiled_by: curated
+audience:
+  - research
+  - education
 tags:
 - polyhedron
 title: The Encyclopedia of Polyhedra

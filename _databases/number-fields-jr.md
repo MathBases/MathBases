@@ -10,6 +10,7 @@ references:
 - doi: 10.1112/S1461157014000424
 area:
 - number theory
+compiled_by: computed
 tags:
 - number fields
 title: Database of Number Fields

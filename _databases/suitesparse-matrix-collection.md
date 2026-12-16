@@ -11,6 +11,7 @@ location: https://sparse.tamu.edu/
 num_objects: 2893
 area:
 - linear algebra
+compiled_by: computed
 tags:
 - matrix
 title: SuiteSparse Matrix Collection

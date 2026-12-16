@@ -9,6 +9,7 @@ references:
 - isbn: 0198526504
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - graph theory
 title: An Atlas of Graphs

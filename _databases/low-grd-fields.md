@@ -4,6 +4,7 @@ location: https://hobbes.la.asu.edu/lowgrd/
 title: Fields with Small Galois Root Discriminant
 area:
   - number theory
+compiled_by: computed
 short_description: Tables of number fields with small Galois root discriminant, organized by Galois group.
 authors:
   - name: John Jones

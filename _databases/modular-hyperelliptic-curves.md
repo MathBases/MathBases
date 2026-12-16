@@ -5,6 +5,7 @@ title: Tables of New Modular Hyperelliptic Curves
 area:
   - number theory
   - algebraic geometry
+compiled_by: computed
 short_description: Tables of new modular hyperelliptic curves over Q of genus 2 to 6, organized by genus and by the decomposition of the Jacobian.
 authors:
   - name: Enrique González-Jiménez

@@ -20,6 +20,8 @@ references:
   - blog: https://terrytao.wordpress.com/2025/01/28/new-exponent-pairs-zero-density-estimates-and-zero-additive-energy-estimates-a-systematic-approach/
 area:
   - number theory
+kind: knowledge base
+compiled_by: community
 badges: # OPTIONAL, see _data/badges.yml for a list of valid badges
   - collaborative
   - has_license

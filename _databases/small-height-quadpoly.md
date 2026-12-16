@@ -14,6 +14,7 @@ authors:
 area:
 - dynamical systems
 - number theory
+compiled_by: computed
 tags:
 - arithmetic dynamics
 - canonical height

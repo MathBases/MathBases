@@ -23,6 +23,7 @@ references:
   - arxiv: 2506.19768
 area:
   - combinatorics
+compiled_by: computed
 tags:
   - graph theory
 badges:

@@ -8,6 +8,7 @@ id: knot-invariants
 location: https://knotinfo.org
 area:
 - geometric topology
+compiled_by: computed
 tags:
 - knot invariant
 - knot theory

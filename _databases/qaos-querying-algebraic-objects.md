@@ -9,6 +9,7 @@ title: QaoS - Querying Algebraic Objects System
 accessible: false
 area:
 - number theory
+kind: collection
 
 ---
 

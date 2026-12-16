@@ -7,6 +7,7 @@ location: http://lists-of-posets.math.unc.edu/
 title: Chapel Hill Poset Atlas
 area:
  - combinatorics
+compiled_by: computed
 tags:
  - posets
 

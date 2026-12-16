@@ -23,6 +23,7 @@ area:
 - number theory
 - rings and algebras
 - group theory
+compiled_by: computed
 badges:
   - collaborative
   - downloadable

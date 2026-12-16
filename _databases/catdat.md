@@ -4,6 +4,7 @@ location: 'https://catdat.app'
 title: 'CatDat'
 area:
     - category theory
+compiled_by: community
 license: 'MIT'
 code_location: 'https://github.com/ScriptRaccoon/CatDat'
 start_date: 2025

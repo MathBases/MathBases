@@ -4,6 +4,8 @@ location: "https://www.dmgordon.org/cwm/"
 title: Circulant Weighing Matrices
 area:
   - combinatorics
+kind: record table
+compiled_by: curated
 searchable: true
 short_description: "Database of existence and nonexistence results for circulant weighing matrices CW(n,k), extending Strassler's 1997 table."
 authors:

@@ -14,6 +14,7 @@ references:
 area:
 - metric geometry
 - group theory
+compiled_by: computed
 tags:
 - abstract polytope
 title: The Atlas of Small Chiral Polytopes

@@ -11,6 +11,7 @@ authors:
   email: rafaelvonkanel@gmail.com
 area:
 - number theory
+compiled_by: computed
 references:
 - arxiv: "1605.06079"
 license: "CC BY-NC 3.0"

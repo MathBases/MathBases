@@ -4,6 +4,8 @@ location: "https://math.mit.edu/~primegaps/"
 title: Narrow admissible tuples
 area:
   - number theory
+kind: record table
+compiled_by: community
 num_objects: 4999
 start_date: 2013
 end_date: 2019

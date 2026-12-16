@@ -4,6 +4,7 @@ location: https://doi.org/10.5281/zenodo.14735633
 title: Relative Difference Sets
 area:
   - combinatorics
+compiled_by: computed
 short_description: The La Jolla relative difference sets repository — computational data on relative difference sets.
 authors:
   - name: Daniel M. Gordon

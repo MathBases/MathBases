@@ -12,6 +12,11 @@ references:
 - doi: 10.1007/s00180-015-0594-6
 area:
 - probability
+kind: knowledge base
+compiled_by: community
+audience:
+  - research
+  - education
 tags:
 - probability distributions
 title: Distributome

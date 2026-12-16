@@ -6,6 +6,7 @@ authors:
 location: https://groupnames.org
 area:
 - group theory
+compiled_by: computed
 title: GroupNames
 
 ---

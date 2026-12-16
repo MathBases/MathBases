@@ -4,6 +4,7 @@ location: "https://nmd.web.illinois.edu/virtual_haken/index.html"
 title: Data and programs on the Virtual Haken Conjecture
 area:
   - geometric topology
+compiled_by: computed
 num_objects: 10986
 short_description: "Data and code accompanying Dunfield-Thurston's experimental verification of the virtual Haken conjecture for the 10,986 closed hyperbolic 3-manifolds of the Hodgson-Weeks census."
 authors:

@@ -16,6 +16,7 @@ area:
 - combinatorics
 - algebraic geometry
 - differential geometry
+compiled_by: computed
 title: Calabi-Yau data
 
 ---

@@ -6,6 +6,11 @@ authors:
   homepage: http://hydra.nat.uni-magdeburg.de/
 area:
 - metric geometry
+kind: record table
+compiled_by: curated
+audience:
+  - research
+  - recreational
 title: Packomania
 searchable: false
 short_description: Packing circles in other shapes

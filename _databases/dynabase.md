@@ -15,6 +15,7 @@ short_description: "Examples of arithmetic dynamics on the projective line over 
 area:
 - dynamical systems
 - number theory
+compiled_by: computed
 ---
 
 Dynabase collects maps of the projective line over number fields, including:

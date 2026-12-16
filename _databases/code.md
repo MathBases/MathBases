@@ -9,6 +9,8 @@ references:
 title: Code Tables
 area:
 - combinatorics
+kind: record table
+compiled_by: curated
 tags:
 - coding theory
 

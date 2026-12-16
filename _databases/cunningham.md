@@ -9,6 +9,7 @@ authors:
 - name: Herbert J. Woodall
 area:
 - number theory
+compiled_by: computed
 tags:
 - integer factorization
 short_description: Factors of $b^n \pm 1$ for $b \le 12$

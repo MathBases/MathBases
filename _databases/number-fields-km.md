@@ -9,6 +9,7 @@ location: http://galoisdb.math.upb.de/
 area:
 - number theory
 - group theory
+compiled_by: computed
 tags:
 - number fields
 title: A Database for Number Fields

@@ -6,6 +6,7 @@ ascii_name: "hyperkaehler.info: the geography of compact hyperkaehler varieties"
 area:
   - algebraic geometry
   - differential geometry
+compiled_by: curated
 license: CC-BY-4.0
 code_location: "https://github.com/pbelmans/hyperkaehler-info"
 short_description: "Collects deformation-invariant data on the known deformation types of compact hyperkähler varieties: K3 surfaces, K3^[n]-type, Kum^n-type, OG6 and OG10."

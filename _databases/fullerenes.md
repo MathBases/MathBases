@@ -11,6 +11,7 @@ references:
 title: An atlas of fullerenes
 area:
 - metric geometry
+compiled_by: computed
 tags:
 - polyhedra
 ---

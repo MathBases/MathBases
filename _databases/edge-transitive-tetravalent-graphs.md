@@ -11,6 +11,7 @@ references:
 - arxiv: '1608.04158'
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - graph theory
 title: A Census of Edge-Transitive Tetravalent Graphs

@@ -5,6 +5,7 @@ title: The Markov Bases Database
 area:
   - algebraic geometry
   - statistics
+compiled_by: computed
 short_description: A collection of computed Markov bases of the toric ideals arising in algebraic statistics.
 authors:
   - name: Thomas Kahle

@@ -7,6 +7,7 @@ location: http://www.tec.hkr.se/~chen/research/codes/qc.htm
 title: Quasi-Cyclic Codes
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - coding theory
 

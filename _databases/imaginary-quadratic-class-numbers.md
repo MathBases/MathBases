@@ -4,6 +4,8 @@ location: "http://www.numbertheory.org/classnos/"
 title: Tables of imaginary quadratic fields with small class numbers
 area:
   - number theory
+compiled_by: computed
+superseded_by: lmfdb
 num_objects: 629
 end_date: 2007
 short_description: Lists of all imaginary quadratic fields with class number h for h = 1-7 and every odd h up to 23, compiled from published determinations.

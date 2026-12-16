@@ -6,6 +6,7 @@ id: regular-graphs
 location: http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - graph theory
 title: Regular Graphs

@@ -10,6 +10,7 @@ authors:
 area:
 - number theory
 - group theory
+compiled_by: computed
 tags:
 - congruence subgroup
 - modular curve

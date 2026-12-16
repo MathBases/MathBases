@@ -13,6 +13,7 @@ references:
     doi: 10.1007/PL00013837
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - lattice (order)
 title: Unlabeled lattices on <=15 nodes

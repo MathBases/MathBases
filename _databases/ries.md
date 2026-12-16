@@ -4,6 +4,10 @@ location: https://thomasahle.com/ries/
 title: RIES
 area:
   - number theory
+kind: tool
+audience:
+  - research
+  - recreational
 searchable: true
 short_description: An inverse symbolic calculator that finds simple closed-form equations satisfied by a given number.
 authors:

@@ -4,6 +4,7 @@ location: "https://people.dm.unipi.it/petronio/data.html"
 title: Computer data on 3-manifolds
 area:
   - geometric topology
+compiled_by: computed
 end_date: 2002
 short_description: Census data from the classification of closed orientable irreducible 3-manifolds of complexity at most 9 and of small hyperbolic 3-manifolds with geodesic boundary.
 authors:

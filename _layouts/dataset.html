@@ -87,8 +87,22 @@ layout: single
   </dl>
 
   {%- if page.badges.size > 0 -%}
-    <div class="ds-badges" title="dataset badges">
-      {%- for badge in page.badges -%}<span class="ds-badge">{{ badge | replace: '_', ' ' }}</span>{%- endfor -%}
+    <div class="ds-badges">
+      {%- for badge in page.badges -%}
+        {%- comment -%} A trailing digit is the level; a non-digit gives 0 under `plus`. {%- endcomment -%}
+        {%- assign level = badge | slice: -1 | plus: 0 -%}
+        {%- if level > 0 -%}
+          {%- assign key_size = badge | size | minus: 1 -%}
+          {%- assign key = badge | slice: 0, key_size -%}
+        {%- else -%}
+          {%- assign key = badge -%}
+          {%- assign level = 1 -%}
+        {%- endif -%}
+        {%- assign def = site.data.badges.badges | where: "key", key | first -%}
+        {%- assign i = level | minus: 1 -%}
+        {%- assign tier = site.data.badges.levels[i] -%}
+        <a class="ds-badge ds-badge--{{ tier }}" href="/badges#{{ key }}" title="{{ def.levels[i] | escape }}">{{ def.name | default: key }} <span class="ds-badge-tier">{{ tier }}</span></a>
+      {%- endfor -%}
     </div>
   {%- endif -%}
 </aside>

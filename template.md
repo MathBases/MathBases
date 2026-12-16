@@ -11,7 +11,7 @@ kind: dataset # OPTIONAL, one of dataset, collection, record table, knowledge ba
 compiled_by: computed # ENCOURAGED, computed, curated or community (may be a list); see _data/facets.yml
 audience: # OPTIONAL, any of research, education, recreational (defaults to research)
   - research
-access: # OPTIONAL, any of search, download, API, PDF; search and download are also inferred from `searchable` and the badges below
+access: # OPTIONAL, any of search, download, API, PDF; search and download are also inferred from `searchable` and the `downloadable` badge
   - download
 software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, SageMath, ...); see _data/facets.yml
   - GAP
@@ -63,18 +63,14 @@ references: # OPTIONAL, anything else worth citing; include as many as you like
 tags: # OPTIONAL, see _data/tags.yml for a list of valid tags
   - arXiv.NT
   - csv
-badges: # OPTIONAL, see _data/badges.yml for a list of valid badges
-  - collaborative
-  - has_license
-  - downloadable
-  - citable
+badges: # OPTIONAL, good practices the project follows; see _data/badges.yml for the badges and the criterion for each level
+  - citable # no suffix (or 1) is bronze
+  - downloadable2 # 2 is silver
+  - schema3 # 3 is gold
+  - has_license2
+  - has_code
   - completeness_guarantee
-  - cas_connection
-  - fm_connection
-  - content_documentation
-  - schema3 # schema description quality: 3/3
-  - has_labels
-  - has_code # code that generates the data is available
+  - collaborative
 ---
 
 This database contains the best work of Noether and Euler, in one corpus.

@@ -6,7 +6,7 @@ layout: plain
 <h2>Use of this site</h2>
 <ul>
   <li>Datasets added to this site must be publicly available.</li>
-  <li>If a dataset becomes unavailailable, it should remain on the site but have "accessible" set to false.</li>
+  <li>If a dataset becomes unavailailable, it should remain on the site but have "accessible" set to false, with an archived copy listed under "mirrors" when one exists.</li>
 </ul>
 
 <h2>Scope of this site</h2>

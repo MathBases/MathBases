@@ -77,18 +77,68 @@ class DatabaseEntryValidatorTest < Minitest::Test
   end
 
   def test_facet_fields
-    ok, out = validate('sample.md' => entry(extra: "kind: record table\naudience: [research, education]\naccess: CAS"))
+    ok, out = validate('sample.md' => entry(extra: "kind: record table\naudience: [research, education]\naccess: API\nsoftware: [GAP, Magma]"))
     assert ok, out
     assert_rejected "invalid kind 'zoo'", 'sample.md' => entry(extra: 'kind: zoo')
     assert_rejected "'kind' must be a single value", 'sample.md' => entry(extra: 'kind: [dataset, tool]')
     assert_rejected "invalid audience 'everyone'", 'sample.md' => entry(extra: 'audience: [research, everyone]')
+    assert_rejected "invalid access 'CAS'", 'sample.md' => entry(extra: 'access: CAS')
+    assert_rejected "invalid software 'Excel'", 'sample.md' => entry(extra: 'software: Excel')
   end
 
-  def test_superseded_by
-    ok, out = validate('sample.md' => entry(extra: 'superseded_by: other'), 'other.md' => entry(id: 'other'))
+  def test_vocabulary_fields
+    ok, out = validate('sample.md' => entry(extra: "verification: [proven, conditional]\nformat: graph6"))
     assert ok, out
-    assert_rejected "superseded_by 'missing' is not the id of another entry",
-                    'sample.md' => entry(extra: 'superseded_by: missing')
+    assert_rejected "invalid verification 'probably'", 'sample.md' => entry(extra: 'verification: probably')
+    assert_rejected "invalid format 'floppy'", 'sample.md' => entry(extra: 'format: [CSV, floppy]')
+  end
+
+  def test_related
+    related = "related:\n  - id: other\n    relation: superseded by"
+    ok, out = validate('sample.md' => entry(extra: related), 'other.md' => entry(id: 'other'))
+    assert ok, out
+    assert_rejected "related id 'other' is not the id of another entry", 'sample.md' => entry(extra: related)
+    assert_rejected "invalid relation 'rival of'",
+                    'sample.md' => entry(extra: "related:\n  - id: other\n    relation: rival of"),
+                    'other.md' => entry(id: 'other')
+    assert_rejected 'cannot be related to itself',
+                    'sample.md' => entry(extra: "related:\n  - id: sample\n    relation: overlaps")
+    assert_rejected "related item 1 must be a mapping", 'sample.md' => entry(extra: 'related: [other]')
+  end
+
+  def test_removed_fields
+    assert_rejected "'superseded_by' was replaced by a `related` item with relation 'superseded by'",
+                    'sample.md' => entry(extra: 'superseded_by: other'), 'other.md' => entry(id: 'other')
+    assert_rejected "'parent_dataset' was replaced", 'sample.md' => entry(extra: 'parent_dataset: other')
+  end
+
+  def test_license
+    ok, out = validate('sample.md' => entry(extra: "license: other\nlicense_note: free for academic use"))
+    assert ok, out
+    assert_rejected "invalid license 'CC BY 4.0'", 'sample.md' => entry(extra: 'license: CC BY 4.0')
+    assert_rejected "license 'other' needs a 'license_note'", 'sample.md' => entry(extra: 'license: other')
+  end
+
+  def test_mirrors
+    ok, out = validate('sample.md' => entry(extra: 'mirrors: ["https://web.archive.org/web/2020/https://example.org"]'))
+    assert ok, out
+    assert_rejected "'mirrors' must be a list of http(s) URLs", 'sample.md' => entry(extra: 'mirrors: example.org')
+  end
+
+  def test_last_checked
+    ok, out = validate('sample.md' => entry(extra: 'last_checked: 2026-12-16'))
+    assert ok, out
+    assert_rejected "'last_checked' must be a date", 'sample.md' => entry(extra: 'last_checked: December 2026')
+    assert_rejected "'last_checked' is in the future", 'sample.md' => entry(extra: 'last_checked: 2999-01-01')
+  end
+
+  def test_companion_papers
+    papers = 'companion_papers: ["2403.16147", "math/0309285", "10.1023/A:1021231927255"]'
+    ok, out = validate('sample.md' => entry(extra: papers))
+    assert ok, out
+    assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: [2403.16147]')
+    assert_rejected 'must be a quoted arXiv identifier or DOI',
+                    'sample.md' => entry(extra: 'companion_papers: ["https://arxiv.org/abs/2403.16147"]')
   end
 
   def test_duplicate_keys

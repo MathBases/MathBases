@@ -7,7 +7,7 @@ location: https://smallcats.info/
 area:
 - category theory
 title: SmallCategories
-license: The Unlicense
+license: Unlicense
 badges:
 - has_license
 

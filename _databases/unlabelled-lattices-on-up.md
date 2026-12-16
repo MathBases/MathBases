@@ -14,6 +14,6 @@ compiled_by: computed
 tags:
 - lattice (order)
 title: Catalogue of unlabelled lattices on up to 16 elements
-license: "CC BY-NC-SA 3.0"
+license: CC-BY-NC-SA-3.0
 ---
 

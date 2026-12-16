@@ -16,13 +16,21 @@ class DatabaseEntryValidator
   ID_RE = /\A[a-z0-9-]+\z/
   REQUIRED_FIELDS = %w[id location title area].freeze
   STRING_FIELDS = %w[id location title].freeze
+  REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
+  URL_RE = %r{\Ahttps?://\S+\z}
+  ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})\z}
+  DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml')
     @databases_dir = databases_dir
     @areas = Set.new(YAML.load_file(areas_file)['areas'])
-    @facet_values = YAML.load_file(facets_file)['facets'].select { |f| f['field'] }
-                        .to_h { |f| [f['field'], f['values'].map { |v| v['name'] }] }
-    @superseded_by = {}
+    facets = YAML.load_file(facets_file)
+    @facet_values = facets['facets'].select { |f| f['field'] }
+                                    .to_h { |f| [f['field'], f['values'].map { |v| v['name'] }] }
+    %w[verification format].each { |field| @facet_values[field] = vocabulary(facets, field) }
+    @relations = vocabulary(facets, 'relation')
+    @licenses = vocabulary(facets, 'license')
+    @related = {}
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
@@ -38,11 +46,15 @@ class DatabaseEntryValidator
     end
 
     check_duplicate_ids
-    check_superseded_by
+    check_related_ids
     report
   end
 
   private
+
+  def vocabulary(facets, name)
+    facets['vocabularies'][name].map { |v| v['name'] }
+  end
 
   def blank?(value)
     return true if value.nil?
@@ -92,11 +104,16 @@ class DatabaseEntryValidator
     check_area(filename, fm)
     check_facets(filename, fm)
     check_authors(filename, fm)
+    check_removed_fields(filename, fm)
+    check_license(filename, fm)
+    check_mirrors(filename, fm)
+    check_last_checked(filename, fm)
+    check_companion_papers(filename, fm)
+    check_related(filename, fm)
     check_id_matches_filename(filename, fm)
 
     id = fm['id']
     @ids_to_files[id] << filename if text?(id)
-    @superseded_by[filename] = fm['superseded_by'] if fm.key?('superseded_by')
   end
 
   def check_duplicate_keys(filename, frontmatter_text)
@@ -176,6 +193,85 @@ class DatabaseEntryValidator
     end
   end
 
+  def check_removed_fields(filename, fm)
+    REMOVED_FIELDS.each do |field, relation|
+      next unless fm.key?(field)
+
+      @errors << "#{filename}: '#{field}' was replaced by a `related` item with relation '#{relation}'"
+    end
+  end
+
+  def check_license(filename, fm)
+    return unless fm.key?('license')
+
+    license = fm['license']
+    unless @licenses.include?(license)
+      @errors << "#{filename}: invalid license '#{license}' (use an SPDX identifier listed in _data/facets.yml)"
+    end
+    if license == 'other' && !text?(fm['license_note'])
+      @errors << "#{filename}: license 'other' needs a 'license_note' stating the terms"
+    end
+  end
+
+  def check_mirrors(filename, fm)
+    return unless fm.key?('mirrors')
+
+    mirrors = fm['mirrors']
+    unless mirrors.is_a?(Array) && mirrors.all? { |m| m.is_a?(String) && m.match?(URL_RE) }
+      @errors << "#{filename}: 'mirrors' must be a list of http(s) URLs"
+    end
+  end
+
+  def check_last_checked(filename, fm)
+    return unless fm.key?('last_checked')
+
+    date = fm['last_checked']
+    if !date.is_a?(Date)
+      @errors << "#{filename}: 'last_checked' must be a date written YYYY-MM-DD"
+    elsif date > Date.today + 1
+      @errors << "#{filename}: 'last_checked' is in the future"
+    end
+  end
+
+  def check_companion_papers(filename, fm)
+    return unless fm.key?('companion_papers')
+
+    papers = fm['companion_papers']
+    unless papers.is_a?(Array)
+      @errors << "#{filename}: 'companion_papers' must be a list"
+      return
+    end
+
+    papers.each do |paper|
+      next if paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE))
+
+      @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI"
+    end
+  end
+
+  def check_related(filename, fm)
+    return unless fm.key?('related')
+
+    related = fm['related']
+    unless related.is_a?(Array)
+      @errors << "#{filename}: 'related' must be a list"
+      return
+    end
+
+    related.each_with_index do |item, i|
+      unless item.is_a?(Hash) && text?(item['id']) && text?(item['relation'])
+        @errors << "#{filename}: related item #{i + 1} must be a mapping with 'id' and 'relation'"
+        next
+      end
+
+      unless @relations.include?(item['relation'])
+        @errors << "#{filename}: invalid relation '#{item['relation']}' (see _data/facets.yml)"
+      end
+      @errors << "#{filename}: an entry cannot be related to itself" if item['id'] == fm['id']
+      (@related[filename] ||= []) << item['id']
+    end
+  end
+
   def check_id_matches_filename(filename, fm)
     id = fm['id']
     return unless text?(id)
@@ -192,11 +288,13 @@ class DatabaseEntryValidator
     end
   end
 
-  def check_superseded_by
-    @superseded_by.each do |filename, id|
-      next if @ids_to_files.key?(id)
+  def check_related_ids
+    @related.each do |filename, ids|
+      ids.each do |id|
+        next if @ids_to_files.key?(id)
 
-      @errors << "#{filename}: superseded_by '#{id}' is not the id of another entry"
+        @errors << "#{filename}: related id '#{id}' is not the id of another entry"
+      end
     end
   end
 

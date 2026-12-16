@@ -11,12 +11,20 @@ kind: dataset # OPTIONAL, one of dataset, collection, record table, knowledge ba
 compiled_by: computed # ENCOURAGED, computed, curated or community (may be a list); see _data/facets.yml
 audience: # OPTIONAL, any of research, education, recreational (defaults to research)
   - research
-access: # OPTIONAL, any of search, download, API, CAS, PDF; search, download and CAS are also inferred from `searchable` and the badges below
+access: # OPTIONAL, any of search, download, API, PDF; search and download are also inferred from `searchable` and the badges below
   - download
-license: "CC BY-SA 4.0" # ENCOURAGED, the license under which the data may be used
+software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, SageMath, ...); see _data/facets.yml
+  - GAP
+format: # OPTIONAL, file formats the data comes in (plain text, CSV, JSON, graph6, ...); see _data/facets.yml
+  - CSV
+verification: proven # OPTIONAL, how far the data can be trusted: proven, formally verified, certified, conditional, heuristic or unverified (may be a list); see _data/facets.yml
+license: CC-BY-SA-4.0 # ENCOURAGED, the SPDX identifier of the license under which the data may be used; see _data/facets.yml
+license_note: "Free for academic use" # REQUIRED IFF license is `other`: the terms, in a sentence
 num_objects: 123456 # OPTIONAL, number of objects in the dataset
 num_datasets: 4 # OPTIONAL, number of collections of different objects; omit if equal to 1
-parent_dataset: lmfdb # OPTIONAL, the id of another dataset of which this is a part
+related: # OPTIONAL, links to other entries; relation is one of part of, superseded by, overlaps, feeds, derived from
+  - id: lmfdb
+    relation: part of
 num_contributors: 123 # OPTIONAL, for large collaborative projects where authors aren't listed
 size: 87654321 # OPTIONAL, the approximate size in bytes
 is_compressed: true # OPTIONAL, whether the size refers to a compressed file
@@ -24,8 +32,10 @@ generation_time: 99999 # OPTIONAL, the approximate total time spent in generatin
 code_location: "https://github.org/my-favorite-database-code" # OPTIONAL, location of the code used to generate the data
 start_date: 1879 # OPTIONAL, approximate year when the project started
 end_date: 1935 # OPTIONAL, approximate date when the project was last updated (omit if the project seems to be ongoing)
-superseded_by: lmfdb # OPTIONAL, the id of another dataset that now contains this one
 accessible: true # OPTIONAL, data can still be accessed at location above (defaults to true)
+mirrors: # OPTIONAL, other URLs holding the same data; when accessible is false, list an archived copy first
+  - "https://web.archive.org/web/2024/https://my-favorite-database.org"
+last_checked: 2026-12-16 # ENCOURAGED, the date (YYYY-MM-DD) someone last confirmed the location and the fields here
 completeness: >
   We include all foo up to order 42
   and all bar of order up to 5077 # OPTIONAL, a string describing the data's completeness, encouraged if it has the completeness_guarantee badge
@@ -39,7 +49,10 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
   - name: Leonhard Euler
     email: euler@unibas.ch
   - name: Nameless Undergrad
-references: # OPTIONAL, include as many as you like
+companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv identifiers or DOIs
+  - "9999.54321"
+  - "10.0000/0000"
+references: # OPTIONAL, anything else worth citing; include as many as you like
   - url: "https://other_databaase.com"
   - doi: 10.0000/0000
   - arxiv: 9999.54321

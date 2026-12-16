@@ -6,7 +6,8 @@ area:
   - combinatorics
   - metric geometry
 compiled_by: computed
-license: free for non-commercial, non-governmental and non-military purposes
+license: other
+license_note: "Free for non-commercial, non-governmental and non-military purposes"
 num_objects: 2348984743
 short_description: Database of all combinatorially inequivalent point configurations (order types) of up to 11 points in the plane, with precomputed properties of each set.
 authors:

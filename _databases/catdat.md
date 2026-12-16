@@ -5,7 +5,7 @@ title: 'CatDat'
 area:
     - category theory
 compiled_by: community
-license: 'MIT'
+license: MIT
 code_location: 'https://github.com/ScriptRaccoon/CatDat'
 start_date: 2025
 searchable: true

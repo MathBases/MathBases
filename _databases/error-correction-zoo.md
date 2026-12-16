@@ -6,7 +6,7 @@ code_location: "https://github.com/errorcorrectionzoo"
 start_date: 2021
 accessible: true
 searchable: true
-license: "CC-BY-SA 4.0"
+license: CC-BY-SA-4.0
 short_description: "Repository and taxonomy of schemes to robustly store and process classical or quantum information."
 authors:
   - name: Victor V. Albert

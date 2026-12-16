@@ -7,8 +7,10 @@ area:
   - combinatorics
 kind: knowledge base
 compiled_by: computed
-license: "CC0 1.0 Universal"
-parent_dataset: erdosproblems
+license: CC0-1.0
+related:
+  - id: erdosproblems
+    relation: part of
 code_location: "https://github.com/neelsomani/gpt-erdos"
 start_date: 2026
 accessible: true

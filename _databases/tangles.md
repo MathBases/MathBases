@@ -7,7 +7,7 @@ area:
   - geometric topology
 # ascii_name: "My Favorite Database" # REQUIRED IFF title contains a non-standard character
 compiled_by: computed
-license: "CC BY-SA 4.0" # ENCOURAGED, the license under which the data may be used
+license: CC-BY-SA-4.0
 # num_objects: 123456 # OPTIONAL, number of objects in the dataset
 # num_datasets: 4 # OPTIONAL, number of collections of different objects; omit if equal to 1
 # num_contributors: 123 # OPTIONAL, for large collaborative projects where authors aren't listed

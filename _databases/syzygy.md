@@ -19,7 +19,7 @@ authors:
   homepage: https://www.math.wustl.edu/~jayy/
 references:
 - arxiv: "1711.03513"
-license: "CC BY 3.0"
+license: CC-BY-3.0
 start_date: 2017
 end_date: 2017
 searchable: false

@@ -10,7 +10,7 @@ area:
 - algebraic topology
 compiled_by: computed
 title: The cohomology of the mod 2 Steenrod algebra
-license: "CC-BY 4.0"
+license: CC-BY-4.0
 badges:
 - citable
 - has_license

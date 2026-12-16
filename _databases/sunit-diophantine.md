@@ -14,7 +14,7 @@ area:
 compiled_by: computed
 references:
 - arxiv: "1605.06079"
-license: "CC BY-NC 3.0"
+license: CC-BY-NC-3.0
 ---
 
  * Elliptic curves with good reduction outside S

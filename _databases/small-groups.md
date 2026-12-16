@@ -13,7 +13,10 @@ badges:
 - cas_connection
 - has_license
 - has_labels
-license: Artistic License 2.0
+license: Artistic-2.0
+software:
+  - GAP
+  - Magma
 
 ---
 

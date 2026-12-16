@@ -46,17 +46,18 @@ layout: plain
         {%- for pair in sorted_pairs -%}
             {%- assign idx = pair | split: "@@@" | last | times: 1 -%}
             {%- assign p = site.databases[idx] -%}
+            {%- assign successor = p.related | where: "relation", "superseded by" | first -%}
             {%- if p.accessible == false -%}{%- assign status = "offline" -%}
-            {%- elsif p.superseded_by -%}{%- assign status = "superseded" -%}
+            {%- elsif successor -%}{%- assign status = "superseded" -%}
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
-            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable" %}|download{% endif %}{% if p.badges contains "cas_connection" %}|CAS{% endif %}{%- endcapture -%}
-            <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
+            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable" %}|download{% endif %}{%- endcapture -%}
+            <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
                 <td class="centered-td"><a href="{{ p.id }}"><i class="fas fa-info-circle"></i></a></td>
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 <td>
                     {%- if p.accessible != null and p.accessible == false -%}
-                    {{ p.title }} (no longer online)
+                    {{ p.title }} (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
                     <a href="{{ p.location }}" target="_blank">
                         {{ p.title }}
@@ -64,7 +65,7 @@ layout: plain
                     </a>
                     {%- endif -%}
                     {%- if p.kind and p.kind != "dataset" %} <span class="kind-badge">{{ p.kind }}</span>{% endif -%}
-                    {%- if p.superseded_by %} <span class="kind-badge">superseded</span>{% endif -%}
+                    {%- if successor %} <span class="kind-badge">superseded</span>{% endif -%}
                     {%- if p.authors -%}
                         {%- assign authors = p.authors -%}
                         <ul class="authors-list">

@@ -2,7 +2,7 @@
 id: defelement
 location: "https://defelement.org/"
 title: "DefElement"
-license: "CC BY 4.0"
+license: CC-BY-4.0
 code_location: "https://github.com/DefElement/DefElement"
 accessible: true
 short_description: "An encyclopedia of finite element definitions"

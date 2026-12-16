@@ -3,7 +3,7 @@
 id: equational-theories # REQUIRED, SAME AS FILE NAME
 location: "https://teorth.github.io/equational_theories/" # REQUIRED, can be url, issn, etc
 title: "Equational theories database" # REQUIRED, the display name
-license: "Apache 2.0" # ENCOURAGED, the license under which the data may be used
+license: Apache-2.0
 num_objects: 4694 # OPTIONAL, number of objects in the dataset
 code_location: "https://github.com/teorth/equational_theories" # OPTIONAL, location of the code used to generate the data
 start_date: 2024 # OPTIONAL, approximate year when the project started

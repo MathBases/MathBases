@@ -17,7 +17,7 @@ authors:
 references:
 - arxiv: "1909.07779"
 - doi: "10.1109/MS.2020.3029994"
-license: "ODC-By 1.0"
+license: ODC-By-1.0
 start_date: 2020
 end_date: 2020
 badges:

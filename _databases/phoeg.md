@@ -11,7 +11,7 @@ authors:
   homepage: https://lavendthomas.github.io/
 area:
   - combinatorics
-kind: tool
+kind: dataset
 compiled_by: computed
 audience:
   - research

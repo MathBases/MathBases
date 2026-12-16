@@ -12,7 +12,7 @@ The best account we know of what this looks like for a small site, and of which 
 
 # Why the traditional tools are not enough
 
-A [`robots.txt`](https://www.rfc-editor.org/rfc/rfc9309.html) file tells crawlers which parts of a site they should not visit and how fast they may go.  You should have one, disallowing your search and API pages, and well-behaved crawlers such as those of search engines will respect it.  The [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) project maintains a list of known AI crawlers.  But compliance is voluntary, and many of the crawlers causing problems ignore the file.
+A [`robots.txt`](https://www.rfc-editor.org/rfc/rfc9309.html) file tells crawlers which parts of a site they should not visit.  Some crawlers also honor a `Crawl-delay` line limiting how fast they go, but it is not part of the standard and Google [ignores it](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec).  You should have one, disallowing your search and API pages, and well-behaved crawlers such as those of search engines will respect it.  The [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) project maintains a list of known AI crawlers.  But compliance is voluntary, and many of the crawlers causing problems ignore the file.
 
 Rate limiting by IP address (for example with nginx's [`limit_req`](https://nginx.org/en/docs/http/ngx_http_limit_req_module.html)) stops a single misbehaving client.  The current generation of crawlers, however, distributes requests over tens of thousands of addresses, each making only a few, with browser-like identification, so that no single address stands out.
 

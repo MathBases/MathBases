@@ -17,7 +17,7 @@ Open source licenses fall into two categories.
  * *Permissive* licenses, such as [MIT](https://opensource.org/license/mit), [BSD](https://opensource.org/license/bsd-3-clause) and [Apache](https://opensource.org/license/apache-2-0), allow any use as long as the copyright notice is preserved.
  * *Copyleft* licenses, chiefly the [GPL](https://www.gnu.org/licenses/gpl-3.0.en.html), additionally require that derivative works be distributed under the same license.
 
-The practical constraint is compatibility with the software you build on.  SageMath, GAP, Pari and Singular are all distributed under the GPL, so code that is distributed as part of them, or that incorporates their source, must be as well.  If you use a closed source system such as Magma, your own scripts can carry any license you like, but users will need their own copy of the system to run them.
+The practical constraint is compatibility with the software you build on.  SageMath, GAP, Pari and Singular are all distributed under the GPL, so code that incorporates their source must be as well.  A separately licensed package or component needs only a license compatible with the GPL: GAP's [guidance for package authors](https://www.gap-system.org/packages/create/#choosing-a-license), for example, accepts MIT and BSD licenses.  If you use a closed source system such as Magma, your own scripts can carry any license you like, but users will need their own copy of the system to run them.
 
 # Data
 

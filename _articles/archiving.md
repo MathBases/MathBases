@@ -10,7 +10,7 @@ Datasets do not fit easily into this framework, since they are not published in 
 
 # What to archive
 
-A website cannot be archived in any useful way, but the data behind it can.  Plan to deposit
+A snapshot of a website does not preserve the full dataset or anything computed on the server, so archive the underlying data and code as well.  Plan to deposit
 
  * the data itself, in a format that can be read without your software (see [below](#formats));
  * a description of the format: the [schema](/a/schema), and the mathematical conventions needed to interpret it;
@@ -23,7 +23,7 @@ The test to apply is whether a mathematician in thirty years, with none of your 
 
 [Zenodo](https://zenodo.org/) is operated by CERN and provides long term storage for scientific datasets.  A record can hold up to 100 files and 50GB in total, with larger quotas on request, and receives a DOI.  Its [policies](https://about.zenodo.org/policies/) commit to retaining deposits for the lifetime of CERN.  Zenodo records are versioned, so you can deposit a new snapshot with each release of your database.  Consider submitting a copy of your data to Zenodo even if you are actively hosting it elsewhere.
 
-If your code or data is on [Github](/a/github), you can [connect the repository to Zenodo](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content), which will then archive each release automatically and issue a DOI for it.
+If your code or data is on [Github](/a/github), you can [connect the repository to Zenodo](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content), which will then archive a snapshot of the repository at each release and issue a DOI for it.  Files attached to a Github release are [not included](https://github.com/zenodo/zenodo/issues/1235) in that snapshot, so data distributed as release attachments must be uploaded to Zenodo separately.  Check that the deposited files include the data.
 
 [Software Heritage](https://www.softwareheritage.org/save-reference-research-software/) archives source code, including its full version history, and will archive any public repository on request.  Di Cosmo's [guidelines and walkthrough](https://arxiv.org/abs/1909.10760) explains how to deposit code and how to cite the result.
 

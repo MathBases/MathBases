@@ -36,7 +36,7 @@ If you must store passwords, follow the OWASP [password storage](https://cheatsh
 
 # Personal data
 
-Once you store names and email addresses, you hold personal data, and if any of your users are in Europe the GDPR applies to you.  For a small academic project the obligations are manageable: collect only what you need, say what you do with it, and delete it on request.  The European Commission has [guidance for organizations](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations_en), and your university will have a data protection office that can advise.
+Once you store names and email addresses, you hold personal data, and the GDPR may apply to you.  The European Commission's [explanation](https://commission.europa.eu/law/law-topic/data-protection/data-protection-explained_en) gives the criteria: it applies to an organization established in the EU, and to one outside the EU that offers goods or services to people in the EU or monitors their behavior there.  For a small academic project the obligations are manageable: collect only what you need, say what you do with it, and delete it on request.  The Commission also has [guidance for organizations](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations_en), and your university will have a data protection office that can advise.
 
 # Credit and licensing
 

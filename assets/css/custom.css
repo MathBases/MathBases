@@ -83,21 +83,34 @@ h1, h2 {
 .facet-panel[hidden], .facet-toolbar[hidden], .facet-active[hidden],
 .facet-more[hidden], .facet-clear[hidden] { display: none; }
 
+/* The panel sits on the page's left edge; the list column lines up with the
+   masthead's 1280px content box once the window is wide enough for both. */
+.index-page #main { max-width: none; margin-top: 0; padding: 0; }
+.index-page .page__footer { margin-top: 0; }
 .facet-layout {
+  --panel-width: 250px;
   display: grid;
-  grid-template-columns: 215px minmax(0, 1fr);
-  gap: 24px;
-  align-items: start;
-  margin-top: 10px;
+  grid-template-columns:
+    var(--panel-width)
+    minmax(2em, calc(50% - 640px + 1em - var(--panel-width)))
+    minmax(0, 1fr)
+    minmax(1em, calc(50% - 640px + 1em));
 }
+.facet-results { grid-column: 3; padding: 1em 0 2em; }
 /* The table is hidden behind an unbuilt panel's column until JS reveals it. */
-.facet-panel[hidden] + .facet-results { grid-column: 1 / -1; }
+.facet-panel[hidden] + .facet-results { grid-column: 2 / -2; }
 /* Other tables tuck their search box up beside the page title. */
 .facet-results .dataTables_wrapper { margin-top: 0; }
 /* The panel takes a column, so let long tags and areas wrap. */
 .facet-results ul.area-list, .facet-results ul.tag-list { white-space: normal; }
 
-.facet-panel { font-size: 0.8em; }
+.facet-panel {
+  grid-column: 1;
+  font-size: 0.8em;
+  padding: 1.5em 14px 2em;
+  background: #f8f1e4;
+  border-right: 1px solid #e6dcc9;
+}
 .facet-group { border-top: 1px solid #e6dcc9; padding: 6px 0 8px; }
 .facet-group:first-child { border-top: none; padding-top: 0; }
 .facet-group summary {
@@ -117,7 +130,31 @@ h1, h2 {
   font-weight: normal;
 }
 .facet-opt:hover { background: #FBE6C5; }
-.facet-opt input { margin: 0; flex: none; }
+.facet-opt input {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  border: 1.5px solid #0a1045;
+  border-radius: 3px;
+  background: #fffcf7;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+}
+.facet-opt input:checked { background: #0a1045; }
+.facet-opt input:checked::after {
+  content: "";
+  width: 4px;
+  height: 8px;
+  margin-top: -2px;
+  border: solid #ffca76;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.facet-opt input:focus-visible { outline: 2px solid #3743a9; outline-offset: 2px; }
 .facet-opt-name { flex: 1 1 auto; }
 .facet-opt-count { color: #777; font-size: 0.9em; font-variant-numeric: tabular-nums; }
 .facet-opt.is-empty .facet-opt-name { color: #999; }
@@ -202,11 +239,20 @@ h1, h2 {
 }
 
 @media (max-width: 900px) {
-  .facet-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .facet-layout { grid-template-columns: minmax(0, 1fr); padding: 1em; }
   .facet-panel-toggle { display: inline-block; }
-  .facet-panel { display: none; order: 2; margin-bottom: 12px; font-size: 0.9em; }
+  .facet-panel {
+    display: none;
+    grid-column: 1;
+    order: 2;
+    margin-bottom: 12px;
+    padding: 10px 12px;
+    border: 1px solid #e6dcc9;
+    border-radius: 6px;
+    font-size: 0.9em;
+  }
   .facet-panel.is-open { display: block; }
-  .facet-results { display: contents; }
+  .facet-results, .facet-panel[hidden] + .facet-results { display: contents; }
   .facet-toolbar { order: 1; }
   .facet-active { order: 3; }
   .facet-results .dataTables_wrapper { order: 4; }

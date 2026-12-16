@@ -1,7 +1,7 @@
 ---
 layout: plain
+classes: index-page
 ---
-<h1 class="smallcaps" id="imdb_title">Index of Mathematical DataBases</h1>
 {%- comment -%} Filter vocabulary for assets/js/index-facets.js, which builds the
     panel, presets and chips below. Without JS they stay hidden and the table
     shows every entry. {%- endcomment -%}
@@ -11,6 +11,7 @@ layout: plain
 <div class="facet-layout">
 <aside id="facet-panel" class="facet-panel" aria-label="Filters" hidden></aside>
 <div class="facet-results">
+<h1 class="smallcaps" id="imdb_title">Index of Mathematical DataBases</h1>
 <div id="facet-toolbar" class="facet-toolbar" hidden>
     <button type="button" id="facet-panel-toggle" class="facet-panel-toggle" aria-expanded="false" aria-controls="facet-panel">Filters</button>
     <div id="facet-presets" class="facet-presets" role="group" aria-label="Quick selections"></div>

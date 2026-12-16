@@ -65,11 +65,7 @@
                 if (!v.length && f.default) { v = [f.default]; }
                 vals[f.key] = v;
             });
-            // Cells with a data-search attribute come back as objects.
-            const text = table.row(tr).data()
-                .map(c => typeof c === 'string' ? c : (c && c.display) || '')
-                .join(' ').replace(/<[^>]*>/g, ' ').toLowerCase();
-            return { tr: tr, vals: vals, text: text };
+            return { tr: tr, vals: vals };
         });
         const rowOf = new Map(rows.map(r => [r.tr, r]));
 
@@ -99,7 +95,6 @@
         function isEmpty(s) { return facets.every(f => !s[f.key].length); }
 
         const defaultPreset = config.presets.find(p => p.default) || { filters: {} };
-        const defaultState = stateFrom(defaultPreset.filters);
 
         // A link's query string wins, then the visitor's last selection, then
         // the default preset. "?show=all" is the explicit empty selection.
@@ -118,11 +113,16 @@
         }
         let state = initialState();
 
+        // A bare URL means "whatever this visitor last chose", so once a
+        // selection is made the URL always spells it out, default included.
+        let explicit = window.location.search.length > 1;
+
         function persist() {
             try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+            if (!explicit) { return; }
             const params = new URLSearchParams();
             if (isEmpty(state)) { params.set('show', 'all'); }
-            else if (!sameState(state, defaultState)) {
+            else {
                 facets.forEach(f => { if (state[f.key].length) { params.set(f.key, state[f.key].join(',')); } });
             }
             const query = params.toString();
@@ -134,11 +134,18 @@
                 state[f.key].some(v => row.vals[f.key].includes(v)));
         }
 
+        // DataTables calls this only for rows that passed the search box, so
+        // the rows seen in one filtering pass are the text matches the facet
+        // counts need; `search` fires when the pass ends.
+        let searched = rows;
+        let seen = [];
         DataTable.ext.search.push(function (settings, data, dataIndex) {
             if (settings.nTable !== tableEl) { return true; }
             const row = rowOf.get(table.row(dataIndex).node());
+            if (row) { seen.push(row); }
             return !row || matches(row);
         });
+        table.on('search', function () { searched = seen; seen = []; });
 
         // Build the panel: one collapsible group per facet.
         const options = []; // { facet, value, input, label, count }
@@ -156,6 +163,7 @@
                 const count = el('span', { class: 'facet-opt-count' });
                 label.appendChild(count);
                 input.addEventListener('change', function () {
+                    explicit = true;
                     state[f.key] = state[f.key].filter(x => x !== v.name);
                     if (input.checked) { state[f.key].push(v.name); }
                     table.draw();
@@ -183,21 +191,18 @@
 
         const presetButtons = config.presets.map(p => {
             const btn = el('button', { type: 'button', class: 'facet-preset' }, p.label);
-            btn.addEventListener('click', function () { state = stateFrom(p.filters); table.draw(); });
+            btn.addEventListener('click', function () { explicit = true; state = stateFrom(p.filters); table.draw(); });
             presetsEl.appendChild(btn);
             return { preset: p, btn: btn, state: stateFrom(p.filters) };
         });
 
-        clearEl.addEventListener('click', function () { state = emptyState(); table.draw(); });
+        clearEl.addEventListener('click', function () { explicit = true; state = emptyState(); table.draw(); });
         panelToggle.addEventListener('click', function () {
             const open = panel.classList.toggle('is-open');
             panelToggle.setAttribute('aria-expanded', String(open));
         });
 
         function render() {
-            const terms = table.search().toLowerCase().split(/\s+/).filter(Boolean);
-            const searched = rows.filter(r => terms.every(t => r.text.includes(t)));
-
             // Each count is what ticking that box would add or keep, given the
             // search box and the other facets.
             options.forEach(o => {
@@ -221,6 +226,7 @@
                         (value && value.label) || name);
                     chip.appendChild(el('span', { class: 'facet-chip-x', 'aria-hidden': 'true' }, '×'));
                     chip.addEventListener('click', function () {
+                        explicit = true;
                         state[f.key] = state[f.key].filter(x => x !== name);
                         table.draw();
                     });
@@ -229,7 +235,7 @@
             });
             clearEl.hidden = isEmpty(state);
 
-            const shown = searched.filter(r => matches(r)).length;
+            const shown = table.rows({ search: 'applied' }).count();
             countEl.textContent = shown + ' of ' + rows.length + ' resources';
             const active = facets.reduce((n, f) => n + state[f.key].length, 0);
             panelToggle.textContent = active ? 'Filters (' + active + ')' : 'Filters';

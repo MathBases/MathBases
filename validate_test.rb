@@ -89,6 +89,8 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert ok, out
     assert_rejected "superseded_by 'missing' is not the id of another entry",
                     'sample.md' => entry(extra: 'superseded_by: missing')
+    assert_rejected "superseded_by 'sample' is not the id of another entry",
+                    'sample.md' => entry(extra: 'superseded_by: sample')
   end
 
   def test_duplicate_keys

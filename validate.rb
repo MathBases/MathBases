@@ -194,7 +194,7 @@ class DatabaseEntryValidator
 
   def check_superseded_by
     @superseded_by.each do |filename, id|
-      next if @ids_to_files.key?(id)
+      next if @ids_to_files.key?(id) && !@ids_to_files[id].include?(filename)
 
       @errors << "#{filename}: superseded_by '#{id}' is not the id of another entry"
     end

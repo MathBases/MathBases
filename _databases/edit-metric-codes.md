@@ -4,7 +4,7 @@ location: https://www.cosc.brocku.ca/~shoughten/edit.html
 title: Optimal Edit-Metric Codes
 kind: record table
 start_date: 2005
-end_date: 2008
+end_date: 2024
 authors:
   - name: Sheridan Houghten
     homepage: https://www.cosc.brocku.ca/~shoughten/

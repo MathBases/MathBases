@@ -78,8 +78,11 @@ classes: index-page
                     {%- endif -%}
                 </td>
                 <td>
-                    {%- if p.references or p.companion_papers -%}
+                    {%- if p.references or p.companion_papers or p.doi -%}
                         <ul class="reference-list">
+                        {%- if p.doi -%}
+                            <li><a href="https://doi.org/{{ p.doi }}" target="_blank">DOI</a></li>
+                        {%- endif -%}
                         {%- for c in p.companion_papers -%}
                             {%- assign head = c | slice: 0, 3 -%}
                             <li>

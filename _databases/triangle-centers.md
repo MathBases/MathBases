@@ -16,7 +16,7 @@ title: Encyclopedia of Triangle Centers
 start_date: 1998
 last_checked: 2026-12-16
 badges:
-- collaborative
+- collaborative2
 - has_labels
 
 ---

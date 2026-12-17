@@ -15,9 +15,9 @@ contact_email: scriptraccoon@gmail.com
 authors:
     - name: Martin Brandenburg
 badges:
-    - collaborative
-    - has_license
-    - has_code
+    - collaborative2
+    - has_license2
+    - has_code3
 format:
   - YAML
   - SQLite

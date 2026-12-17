@@ -22,8 +22,8 @@ area:
 - number theory
 compiled_by: computed
 badges:
-- has_code
-- downloadable
+- has_code2
+- downloadable2
 references:
 - eprint: 2025/150
 ---

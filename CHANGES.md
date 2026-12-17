@@ -1,0 +1,34 @@
+# Changes to the entry schema
+
+Changes to the front-matter fields of `_databases` entries (`template.md`,
+`validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
+
+## 2026-12-17
+
+- Added `doi`, the dataset's own DOI. DOIs previously listed under `mirrors` moved here.
+- Added `version`, `version_date` and `changelog` for the database's current release.
+- Added `date_added`, backfilled from the repository history.
+- Added `msc` for MSC2020 codes.
+- `start_date`, `end_date` and `version_date` must be ISO 8601: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`.
+- Fields not listed in `template.md` are rejected.
+- `license` values, and the list in `_data/facets.yml`, must have the form of an SPDX identifier.
+
+## 2026-12-16
+
+- Added `kind`, `compiled_by`, `audience`, `access` and `software`, the index filters.
+- Added `format`, `verification`, `mirrors`, `last_checked` and `companion_papers`.
+- Added `license` (SPDX identifier) and `license_note`.
+- Added `related`, replacing `parent_dataset` and `superseded_by`.
+
+## 2025-08-07
+
+- Added `orcid` to `authors`.
+
+## 2025-05-09
+
+- `area` became required, with values from `_data/areas.yml`.
+- `authors` items gained `homepage`.
+
+## 2023-12-07
+
+- First version of the template.

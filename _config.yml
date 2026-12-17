@@ -36,6 +36,7 @@ repository: "MathBases/MathBases"
 exclude:
   - "DATA.md"
   - "template.md"
+  - "CHANGES.md"
   - "split_data.py"
   - "validate.rb"
   - "validate_test.rb"

@@ -27,6 +27,10 @@ short_description: A conjecture discovery system for extremal graphs
 companion_papers:
 - "1712.07861"
 - "2603.27242"
+badges:
+- has_api
+- content_documentation2
+- schema2
 ---
 
 Plots pairs of graph invariants (chosen from 47 options) against each other, possibly with constraints on other invariants.  Invariants are computed and shown among graphs with a specified number of vertices.

@@ -27,6 +27,12 @@ tags:
 - lattice (order)
 title: Unlabeled lattices on <=15 nodes
 
+badges:
+- downloadable
+- content_documentation
+- schema2
+- completeness_guarantee
+- provenance
 ---
 
 The unlabeled lattices on 15 or fewer nodes, up to isomorphism, are given in the following files as lists of cover relations. Each line of each file is the list of cover relations for a single lattice, and the cover relation [a,b] means b covers a. These files were generated with a Sage implementation of the algorithm of Heitzig and Reinhold.

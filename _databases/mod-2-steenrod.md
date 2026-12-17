@@ -15,7 +15,12 @@ access:
 - download
 badges:
 - citable2
-- has_license2
+- versioned
+- downloadable2
+- has_license3
+- content_documentation
+- completeness_guarantee
+- archived2
 size: 9535162032
 start_date: 2021
 last_checked: 2026-12-16

@@ -21,4 +21,11 @@ software:
 - Magma
 format:
 - Magma
+badges:
+- downloadable2
+- cas_connection
+- content_documentation
+- completeness_guarantee2
+- provenance2
+- data_validation
 ---

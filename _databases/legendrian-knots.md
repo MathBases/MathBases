@@ -23,6 +23,11 @@ authors:
   homepage: https://angelamath.com/
 format:
   - Excel
+badges:
+- downloadable
+- has_code
+- content_documentation
+- provenance
 ---
 
 This database is preliminary work on creating a database of Legendrian knots

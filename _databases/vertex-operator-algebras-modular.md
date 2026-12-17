@@ -18,5 +18,13 @@ compiled_by:
 searchable: false
 short_description: "Catalogue of unitary rational vertex operator algebras and modular tensor categories"
 last_checked: 2026-12-16
+badges:
+- versioned
+- downloadable
+- content_documentation2
+- schema2
+- completeness_guarantee
+- data_validation
+- collaborative2
 ---
 

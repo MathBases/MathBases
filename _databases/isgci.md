@@ -18,9 +18,12 @@ start_date: 1999
 searchable: true
 last_checked: 2026-12-16
 badges:
-- collaborative2
 - citable
+- downloadable
 - cas_connection2
+- content_documentation2
+- provenance
+- collaborative2
 
 ---
 

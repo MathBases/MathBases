@@ -15,6 +15,12 @@ tags:
 - Lie groups
 title: Atlas of Lie Groups and Representations
 badges:
+- downloadable
+- has_code2
+- content_documentation2
+- completeness_guarantee
+- provenance
+- data_validation
 - collaborative
 ---
 

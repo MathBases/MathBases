@@ -26,8 +26,15 @@ last_checked: 2026-12-16
 tags:
 - abstract polytope
 badges:
+- versioned
+- has_labels
+- downloadable3
+- cas_connection
+- has_license
+- has_code2
+- content_documentation
+- schema2
 - collaborative
-- downloadable
 ---
 
 The SymbolicData project ended in 2018, but an archived version is still available.  Its goals were

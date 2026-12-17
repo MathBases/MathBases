@@ -23,5 +23,8 @@ short_description: All primitive geometries of rank two obtained from the 12 sma
 references:
 - doi: 10.14288/1.0044865
 
+badges:
+- completeness_guarantee
+- provenance
 ---
 

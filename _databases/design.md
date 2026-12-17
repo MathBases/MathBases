@@ -18,6 +18,11 @@ format:
 tags:
 - block designs
 
+badges:
+- downloadable3
+- content_documentation2
+- schema2
+- completeness_guarantee2
 ---
 
 * block designs with given (v,b,k)

@@ -28,6 +28,16 @@ contact_email: atlas@gregas.eu
 references:
 - issn: "2335-2825"
 
+badges:
+- citable
+- has_labels
+- downloadable
+- has_license
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance
+- collaborative
 ---
 
 Encyclopedia of Graphs is an online encyclopedia of graph collections aiming to help researchers find and use data about different families of graphs.

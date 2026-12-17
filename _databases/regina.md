@@ -30,6 +30,18 @@ format:
 companion_papers:
 - "10.4230/LIPIcs.SoCG.2020.25"
 - "0909.4625"
+badges:
+- citable
+- has_labels
+- downloadable2
+- cas_connection2
+- has_code2
+- content_documentation2
+- schema2
+- completeness_guarantee2
+- provenance2
+- data_validation
+- collaborative
 ---
 
 Supporting data for Regina, an open source package for low-dimensional topology.  In particular, it includes

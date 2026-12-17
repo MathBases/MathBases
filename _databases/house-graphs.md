@@ -26,8 +26,13 @@ companion_papers:
 - "2210.17253"
 - "10.1016/j.dam.2012.07.018"
 badges:
-- collaborative2
 - citable
+- has_labels2
+- downloadable
+- content_documentation
+- provenance
+- data_validation
+- collaborative2
 
 ---
 

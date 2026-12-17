@@ -23,6 +23,17 @@ compiled_by: computed
 tags:
 - lattice (order)
 title: Lists of finite lattices (modular, semimodular, graded and geometric)
+badges:
+- citable2
+- versioned
+- downloadable3
+- has_license3
+- has_code
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance
+- archived3
 ---
 
 Listings of finite lattices in four families, stored in xz-compressed digraph6 format:

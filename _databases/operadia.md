@@ -20,6 +20,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-0140-2824"
   - name: Paul Laubie
     orcid: https://orcid.org/0009-0007-1713-4514
+badges:
+- content_documentation2
+- provenance
 ---
 
 This database contains some of the most studied operads, mostly

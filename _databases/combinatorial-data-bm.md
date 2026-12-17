@@ -17,5 +17,13 @@ format:
 license: CC-BY-4.0
 short_description: "Collections of graphs, digraphs, trees, Latin squares, Hadamard matrices and other combinatorial objects, mostly in graph6/sparse6 format."
 
+badges:
+- downloadable3
+- has_license2
+- has_code
+- content_documentation2
+- schema2
+- completeness_guarantee2
+- provenance
 ---
 

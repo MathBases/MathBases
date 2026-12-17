@@ -32,11 +32,17 @@ tags:
   - arXiv.MG
   - arXiv.FA
 badges:
-  - collaborative2
-  - has_license2
-  - downloadable3
-  - citable
-  - content_documentation2
+- citable
+- has_labels
+- downloadable3
+- has_license2
+- has_code
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance3
+- data_validation
+- collaborative3
 ---
 
 A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible.

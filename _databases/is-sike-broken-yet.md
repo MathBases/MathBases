@@ -14,6 +14,13 @@ tags:
   - post-quantum cryptography
   - isogenies
   - elliptic curves
+badges:
+- downloadable3
+- has_code
+- content_documentation
+- schema
+- provenance2
+- collaborative2
 ---
 
 Tracks the security status of isogeny-based cryptographic schemes — SIDH, SIKE, CSIDH and others — listing the underlying hardness assumptions and the best known classical and quantum attacks against each.

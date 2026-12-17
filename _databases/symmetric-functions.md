@@ -14,6 +14,15 @@ area:
 - combinatorics
 tags:
 - symmetric functions
+badges:
+- citable
+- versioned
+- downloadable
+- has_code
+- content_documentation2
+- provenance2
+- archived
+- collaborative2
 ---
 
 An overview of symmetric functions and related topics

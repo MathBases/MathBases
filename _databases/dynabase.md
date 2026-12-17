@@ -25,6 +25,19 @@ area:
 - dynamical systems
 - number theory
 compiled_by: computed
+badges:
+- citable3
+- versioned
+- has_labels
+- downloadable2
+- cas_connection
+- has_license2
+- has_code2
+- content_documentation2
+- completeness_guarantee2
+- provenance3
+- archived2
+- collaborative2
 ---
 
 Dynabase collects maps of the projective line over number fields, including:

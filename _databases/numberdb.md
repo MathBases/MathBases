@@ -24,6 +24,20 @@ searchable: true
 short_description: "A collaborative database of numbers (real, complex, p-adic and polynomials), searchable by their first digits."
 format:
   - YAML
+badges:
+- citable
+- versioned2
+- has_labels2
+- downloadable
+- has_api2
+- cas_connection2
+- has_license2
+- has_code2
+- content_documentation2
+- schema2
+- provenance
+- data_validation
+- collaborative3
 ---
 
 NumberDB is a collaborative database of numbers. The underlying idea is that in practise, numbers are determined by their first 10 digits. That makes them searchable. NumberDB attempts to be a tool to identify numbers, and to show known descriptions. Which numbers are stored depends on their simplicity and their relevance.

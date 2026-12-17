@@ -12,6 +12,10 @@ compiled_by: computed
 tags:
 - coding theory
 
+badges:
+- content_documentation
+- provenance
+- collaborative2
 ---
 
 Quasi-cyclic(QC) codes are a generalization of cyclic codes whereby a cyclic shift of a codeword by p positions results in another codeword.  Therefore, cyclic codes are QC codes with p = 1.

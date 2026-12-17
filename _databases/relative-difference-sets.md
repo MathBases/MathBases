@@ -25,6 +25,19 @@ companion_papers:
 tags:
   - difference sets
   - combinatorial designs
+badges:
+- citable3
+- versioned
+- has_labels
+- downloadable2
+- has_license3
+- has_code
+- content_documentation
+- schema2
+- completeness_guarantee
+- provenance3
+- archived2
+- collaborative
 ---
 
 The La Jolla Relative Difference Sets Repository: computational tools and tables for constructing and analysing relative difference sets, archived on Zenodo.

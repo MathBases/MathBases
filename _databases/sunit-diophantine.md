@@ -25,6 +25,18 @@ format:
 mirrors:
 - "https://github.com/bmatschke/solving-classical-diophantine-equations"
 last_checked: 2026-12-16
+badges:
+- citable
+- versioned
+- downloadable2
+- cas_connection
+- has_license
+- has_code
+- content_documentation2
+- completeness_guarantee2
+- provenance
+- data_validation
+- collaborative
 ---
 
  * Elliptic curves with good reduction outside S

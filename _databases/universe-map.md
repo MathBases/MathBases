@@ -13,6 +13,11 @@ start_date: 2013
 last_checked: 2026-12-16
 num_objects: 88
 short_description: Visual categorization of properties that theories can satisfy
+badges:
+- versioned2
+- content_documentation2
+- provenance3
+- collaborative
 ---
 
 Gives a map whose regions correspond to properties of theories (together with the known implications between these properties), with clickable dots giving examples of theories satisfying those properties.

@@ -31,6 +31,11 @@ last_checked: 2026-12-16
 tags:
 - group representations
 title: ATLAS of Finite Group Representations
+badges:
+- versioned
+- downloadable
+- cas_connection2
+- content_documentation
 ---
 
 Provides group representations of sporadic groups, alternating groups, linear groups, classical groups, exceptional groups of Lie type and a few miscellaneous groups.

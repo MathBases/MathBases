@@ -13,6 +13,11 @@ access:
 format:
 - PDF
 last_checked: 2026-12-16
+badges:
+- has_labels
+- content_documentation2
+- provenance3
+- collaborative
 ---
 
 Each PDF file contains the local zeta functions, the functional equation they satisfy (if there is one), the abscissa of convergence of the global zeta function and the order of the pole, the ghost zeta function, and the natural boundary if it has one.

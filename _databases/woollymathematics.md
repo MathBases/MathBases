@@ -25,4 +25,12 @@ short_description: "A searchable database of 19th–20th century mathematical pr
 contact_email: "woollymathematics@gmail.com"
 companion_papers:
   - "10.1007/s00283-025-10467-1"
+badges:
+- has_labels2
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance3
+- data_validation
+- collaborative
 ---

@@ -28,6 +28,13 @@ title: polyDB
 contact_email: paffenholz@opt.tu-darmstadt.de
 companion_papers:
 - "1711.02936"
+badges:
+- has_api2
+- cas_connection2
+- content_documentation
+- schema2
+- provenance
+- collaborative2
 ---
 
 A database for objects in discrete geometry and related areas, accessible from polymake.  Includes lattice polytopes, combinatorial polytopes, geometric polytopes, tropical oriented matroids, quartic curves, Schlaefli Fan, polytropes, self-dual matroids, small matroids, and combinatorial manifolds.

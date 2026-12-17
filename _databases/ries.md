@@ -21,6 +21,11 @@ references:
   - url: https://mrob.com/pub/ries/index.html
 tags:
   - inverse symbolic calculator
+badges:
+- has_license
+- has_code2
+- content_documentation
+- collaborative
 ---
 
 RIES takes a number and searches for simple closed-form equations that the number approximately satisfies — an "inverse symbolic calculator." It was originally written as a command-line program by Robert Munafo; this page provides a web interface by Thomas Ahle.

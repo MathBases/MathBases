@@ -29,6 +29,9 @@ tags:
   - knot theory
   - mutant knots
   - symmetry groups
+badges:
+- has_code2
+- provenance
 ---
 
 This database contains algebraic tangles and their symmetry groups with up to 14 crossings. 

@@ -22,7 +22,20 @@ last_checked: 2026-12-16
 completeness: "All isomorphism classes of finite categories with at most 8 morphisms"
 short_description: "A searchable database of isomorphism classes of small finite categories, with their multiplication tables and properties."
 badges:
+- citable
+- versioned
+- has_labels
+- downloadable3
 - has_license2
+- has_code3
+- reproducible
+- content_documentation2
+- schema2
+- completeness_guarantee2
+- provenance
+- data_validation
+- archived
+- collaborative
 ---
 
 The SmallCategories Project aims to build a useful, useable database of small finite categories.

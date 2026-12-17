@@ -26,6 +26,16 @@ tags:
 - knot theory
 searchable: true
 badges:
+- citable
+- versioned
+- has_labels
+- downloadable2
+- cas_connection2
+- content_documentation2
+- schema
+- provenance2
+- data_validation
+- archived
 - collaborative
 ---
 

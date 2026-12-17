@@ -15,5 +15,13 @@ tags:
 - polygon geometry
 title: Encyclopedia of Poly Geometry
 
+badges:
+- citable
+- has_labels
+- downloadable
+- has_license
+- content_documentation
+- provenance
+- collaborative
 ---
 

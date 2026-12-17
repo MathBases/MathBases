@@ -18,6 +18,14 @@ access:
 tags:
 - coding theory
 
+badges:
+- citable
+- has_labels2
+- cas_connection
+- content_documentation
+- completeness_guarantee
+- provenance3
+- collaborative2
 ---
 
 Bounds on the parameters of various types of codes: linear block codes, quantum error-correcting codes, entanglement-assisted quantum error-correcting codes.

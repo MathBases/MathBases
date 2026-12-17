@@ -27,6 +27,13 @@ short_description: "A database of Erdős problems and candidate proofs generated
 authors:
   - name: Neel Somani
     homepage: "https://www.ocf.berkeley.edu/~neel/"
+badges:
+- downloadable2
+- has_license2
+- has_code2
+- content_documentation
+- provenance
+- collaborative
 ---
 
 This database documents candidate solutions for Erdős problems produced via LLM-driven proof search and autoformalization.

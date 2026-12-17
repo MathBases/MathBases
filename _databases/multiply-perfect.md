@@ -25,6 +25,17 @@ num_objects: 5932
 size: 1121000
 is_compressed: true
 start_date: 1995
+badges:
+- versioned
+- has_labels
+- downloadable3
+- has_code
+- content_documentation
+- schema2
+- completeness_guarantee2
+- provenance3
+- data_validation
+- collaborative2
 ---
 
 Let $\sigma(n)$ be the number theoretic function which denotes the sum of all divisors of a natural number $n$. If $\sigma(n)$ is an integral multiply of $n$, then $n$ is denoted as a multiply perfect number or $k$-fold perfect number.  As of the end of 2022 there are 5932 multiply perfect numbers known.

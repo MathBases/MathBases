@@ -15,5 +15,11 @@ title: Database of Permutation Pattern Avoidance
 searchable: true
 last_checked: 2026-12-16
 short_description: "Phenomena characterized by avoiding a finite set of permutation patterns, searchable by pattern or keyword."
+badges:
+- has_labels
+- content_documentation
+- schema
+- provenance3
+- collaborative2
 ---
 

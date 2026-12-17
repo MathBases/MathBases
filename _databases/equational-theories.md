@@ -35,13 +35,20 @@ area:
   - group theory
 compiled_by: computed
 badges:
-  - collaborative3
-  - has_license2
-  - downloadable2
-  - completeness_guarantee3
-  - schema3
-  - has_code3
-  - fm_connection2
+- citable
+- versioned
+- has_labels
+- downloadable3
+- fm_connection3
+- has_license2
+- has_code3
+- reproducible
+- content_documentation3
+- schema3
+- completeness_guarantee3
+- provenance3
+- data_validation3
+- collaborative3
 ---
 
 This database contains the complete set of implications between the 4694 equational laws for magmas involving at most four operations.  These implications are formally verified in the proof assistant language Lean.

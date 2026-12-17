@@ -22,6 +22,15 @@ tags:
 - graded ring
 title: Graded Ring Database
 
+badges:
+- citable
+- downloadable
+- has_code
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance2
+- collaborative
 ---
 
 A database of graded rings in algebraic geometry, including classifications of toric varieties, polarised K3 surfaces, and Fano 3-folds and 4-folds.

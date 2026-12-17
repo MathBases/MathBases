@@ -17,6 +17,11 @@ audience:
 title: Erich's Packing Center
 searchable: false
 short_description: Packing shapes in other shapes and related problems
+badges:
+- content_documentation
+- completeness_guarantee
+- provenance3
+- collaborative2
 ---
 
 Contains records on

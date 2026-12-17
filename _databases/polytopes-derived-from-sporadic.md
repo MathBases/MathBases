@@ -24,6 +24,11 @@ tags:
 - abstract polytope
 title: Polytopes Derived from Sporadic Simple Groups
 
+badges:
+- downloadable2
+- cas_connection
+- content_documentation
+- completeness_guarantee
 ---
 
 Regular polytopes whose automorphism groups are sporadic simple groups, with order up to and including that of the Held group

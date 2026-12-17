@@ -13,6 +13,8 @@ short_description: Applications of group theory to crystallography
 searchable: true
 badges:
 - citable
+- content_documentation
+- collaborative
 start_date: 1997
 last_checked: 2026-12-16
 ---

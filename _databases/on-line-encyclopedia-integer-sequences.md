@@ -23,9 +23,18 @@ tags:
 - integer sequences
 title: The On-Line Encyclopedia of Integer Sequences
 badges:
-- collaborative3
-- has_license3
+- citable
+- versioned
+- has_labels3
 - downloadable3
+- has_api
+- cas_connection2
+- has_license3
+- content_documentation2
+- schema2
+- provenance3
+- archived
+- collaborative3
 license: CC-BY-SA-4.0
 start_date: 1964
 last_checked: 2026-12-16

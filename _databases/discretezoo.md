@@ -22,6 +22,14 @@ related:
 
 format:
   - SQLite
+badges:
+- downloadable2
+- cas_connection2
+- has_code
+- content_documentation
+- completeness_guarantee2
+- provenance2
+- collaborative
 ---
 
 A central repository of discrete objects with a website front-end and extensions for software packages like Sage.

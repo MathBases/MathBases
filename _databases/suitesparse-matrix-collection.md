@@ -37,6 +37,13 @@ badges:
 - citable
 - has_labels
 - downloadable3
+- has_api
+- has_license2
+- has_code2
+- content_documentation
+- schema
+- provenance3
+- collaborative2
 format:
   - Matrix Market
 ---

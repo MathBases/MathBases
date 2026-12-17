@@ -20,6 +20,14 @@ tags:
 short_description: Factors of $b^n \pm 1$ for $b \le 12$
 start_date: 1925
 searchable: false
+badges:
+- versioned
+- has_labels
+- downloadable2
+- content_documentation
+- completeness_guarantee
+- provenance2
+- collaborative
 ---
 
 Ongoing project to factor the integers of the form

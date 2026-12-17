@@ -15,6 +15,11 @@ area:
 kind: record table
 compiled_by: curated
 
+badges:
+- citable
+- content_documentation
+- provenance3
+- collaborative
 ---
 
 Table on the existence of absolutely maximally entangled states (AME) of n parties with D levels each.

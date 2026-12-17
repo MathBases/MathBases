@@ -20,8 +20,13 @@ last_checked: 2026-12-16
 short_description: Examples of nonperiodic substitution tilings
 license: CC-BY-NC-SA-2.0
 badges:
-- has_license
 - citable
+- downloadable
+- has_license
+- content_documentation2
+- schema
+- provenance3
+- collaborative
 ---
 
 Examples of nonperiodic substitution tilings together with a glossary and list of people who have discovered tilings.

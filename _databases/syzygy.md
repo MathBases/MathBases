@@ -27,6 +27,13 @@ start_date: 2017
 end_date: 2017
 searchable: false
 last_checked: 2026-12-16
+badges:
+- cas_connection2
+- has_license2
+- content_documentation2
+- completeness_guarantee
+- provenance
+- data_validation
 ---
 
 The goal of this project is to use numerical linear algebra and high throughput, distributed computing to systematically gather new examples of Betti tables of Veronese embeddings of Pn.

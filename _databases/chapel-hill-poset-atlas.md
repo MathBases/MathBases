@@ -19,6 +19,17 @@ last_checked: 2026-12-16
 tags:
  - posets
 
+badges:
+- citable
+- versioned
+- has_labels
+- downloadable2
+- cas_connection
+- has_code
+- content_documentation2
+- schema2
+- completeness_guarantee2
+- provenance
 ---
 
 This site contains lists of the following kinds of posets with up to m elements:

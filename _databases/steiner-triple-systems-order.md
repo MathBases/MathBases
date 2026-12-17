@@ -27,5 +27,12 @@ tags:
 - Steiner triple system
 - block design
 title: Steiner Triple Systems of order 19
+badges:
+- citable
+- downloadable2
+- has_code
+- content_documentation
+- completeness_guarantee3
+- provenance
 ---
 

@@ -18,6 +18,8 @@ title: Catalogue of Triangle Cubics
 last_checked: 2026-12-16
 badges:
 - has_labels
+- content_documentation2
+- schema
 
 ---
 

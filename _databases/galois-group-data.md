@@ -20,6 +20,12 @@ authors:
 tags:
   - Galois groups
   - transitive groups
+badges:
+- has_labels2
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance
 ---
 
 Tables of the transitive subgroups of the symmetric groups S_n for small n — names, orders, generators and related invariants — as used when they arise as Galois groups of number fields. Much of this data has since been incorporated into the LMFDB, though this remains a standalone resource.

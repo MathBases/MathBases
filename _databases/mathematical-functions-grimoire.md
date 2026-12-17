@@ -17,6 +17,14 @@ last_checked: 2026-12-16
 short_description: An open source library of formulas for mathematical functions
 num_objects: 3669
 license: MIT
+badges:
+- has_labels
+- downloadable
+- has_license2
+- has_code2
+- content_documentation2
+- schema
+- collaborative
 ---
 
 The Mathematical Functions Grimoire (Fungrim) is an open source library of formulas and data for special functions.

@@ -15,6 +15,13 @@ tags:
 - coding theory
 last_checked: 2026-12-16
 searchable: false
+badges:
+- versioned
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance2
+- collaborative
 ---
 
 Let n_q(k,d) be the minimum length for which a linear code of dimension k and minimum Hamming distance d over the field of q elements GF(q) exists.  The Griesmer bound gives a lower bound on n_q(k,d), and this database records known values of n_q(k,d).

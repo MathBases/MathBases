@@ -20,6 +20,14 @@ kind: record table
 compiled_by: curated
 tags:
 - Ramsey theory
+badges:
+- citable
+- versioned
+- content_documentation
+- completeness_guarantee
+- provenance3
+- archived
+- collaborative2
 ---
 
 This dynamic survey article includes known nontrivial values and bounds for specific graph, hypergraph and multicolor Ramsey numbers.

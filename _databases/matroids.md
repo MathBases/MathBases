@@ -30,5 +30,15 @@ short_description: "Python package holding the Matsumoto–Moriyama–Imai–Bre
 tags:
 - matroid
 title: Database of Matroids
+badges:
+- versioned
+- downloadable
+- cas_connection2
+- has_license3
+- has_code2
+- content_documentation
+- provenance
+- archived
+- collaborative
 ---
 

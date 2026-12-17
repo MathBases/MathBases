@@ -26,6 +26,11 @@ authors:
 tags:
   - number fields
   - root discriminant
+badges:
+- downloadable
+- content_documentation
+- completeness_guarantee2
+- provenance2
 ---
 
 Tables of number fields with small Galois root discriminant, organized by Galois group, giving defining polynomials and discriminant data. Not all of these fields appear in the LMFDB.

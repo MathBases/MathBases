@@ -25,6 +25,12 @@ compiled_by: computed
 tags:
 - arithmetic dynamics
 - canonical height
+badges:
+- downloadable2
+- content_documentation2
+- schema2
+- completeness_guarantee
+- provenance
 ---
 
 Computes the set of non-pre-periodic, small height points for polynomials of the form z^2 - c with c between -10 and -3/4 with denominator n^2 for 1 < n < 60061.

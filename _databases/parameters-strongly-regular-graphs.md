@@ -13,5 +13,10 @@ tags:
 title: Parameters of Strongly Regular Graphs
 last_checked: 2026-12-16
 short_description: "Feasible parameter sets of strongly regular graphs on up to 1300 vertices, with what is known about existence of each."
+badges:
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance
 ---
 

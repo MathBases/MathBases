@@ -17,5 +17,12 @@ format:
 - plain text
 verification: proven
 
+badges:
+- has_labels
+- downloadable2
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance
 ---
 

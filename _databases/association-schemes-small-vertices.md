@@ -15,5 +15,14 @@ tags:
 - association schemes
 title: Classification of association schemes with small vertices
 
+badges:
+- versioned
+- has_labels
+- downloadable2
+- cas_connection2
+- has_code
+- content_documentation
+- completeness_guarantee2
+- provenance2
 ---
 

@@ -20,6 +20,9 @@ title: Database of Number Fields
 searchable: true
 accessible: false
 last_checked: 2026-12-16
+badges:
+- downloadable
+- cas_connection
 ---
 
 This database is offline indefinitely. It may return in the future, but there is no timeline. Most of its number fields are available within the LMFDB at https://www.lmfdb.org/NumberField/

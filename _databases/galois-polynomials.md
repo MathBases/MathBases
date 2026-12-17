@@ -20,6 +20,15 @@ area:
 tags:
 - Galois polynomials
 title: A Database of Galois polynomials
+badges:
+- versioned
+- downloadable2
+- cas_connection2
+- has_license2
+- content_documentation
+- completeness_guarantee2
+- provenance
+- collaborative
 ---
 
 This is a database of polynomials defining Galois extensions of the rationals representing all abstract groups of order up to 143 for both signatures.

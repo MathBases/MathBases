@@ -22,8 +22,17 @@ area:
 - number theory
 compiled_by: computed
 badges:
-- has_code2
+- citable
+- versioned
 - downloadable2
+- has_license2
+- has_code2
+- reproducible
+- content_documentation
+- schema
+- completeness_guarantee2
+- provenance2
+- collaborative
 references:
 - eprint: 2025/150
 ---

@@ -140,9 +140,9 @@ badges:
     group: trust
     description: "Users can trace where the data came from."
     levels:
-      - "The overall source of the data or the method used to compute it is described."
-      - "Sources or methods are identified for each table, sub-dataset or batch as applicable."
-      - "The source or derivation of each record can be recovered, including through authoritative inherited table or batch metadata."
+      - "The site describes where the collection as a whole comes from: its sources, or the method used to compute it."
+      - "Each table, sub-dataset or batch has its own stated source or method."
+      - "The specific source or computation behind any individual record can be identified, either from the record itself or because its table's stated source applies to every record in it."
   - key: data_validation
     name: Data checks
     group: trust

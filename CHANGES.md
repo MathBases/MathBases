@@ -3,6 +3,10 @@
 Changes to the front-matter fields of `_databases` entries (`template.md`,
 `validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
 
+## 2026-12-21
+
+- Added `redirect_from`, the entry's former addresses. An `id` is permanent once merged.
+
 ## 2026-12-19
 
 - `companion_papers` items are records with the fields of a `citation` item, from which the

@@ -137,7 +137,7 @@ h1, h2 {
 .facet-opt:hover { background: #FBE6C5; }
 .facet-opt input { margin: 0; flex: none; }
 .facet-opt-name { flex: 1 1 auto; }
-.facet-opt-count { color: #777; font-size: 0.9em; font-variant-numeric: tabular-nums; }
+.facet-opt-count { color: #6B6558; font-size: 0.9em; font-variant-numeric: tabular-nums; }
 .facet-opt.is-empty .facet-opt-name { color: #999; }
 .facet-more-toggle, .facet-clear {
   font: inherit;
@@ -183,7 +183,7 @@ h1, h2 {
   margin-bottom: 8px;
   font-size: 0.8em;
 }
-.facet-count { margin-right: 6px; color: #555; }
+.facet-count { margin-right: 6px; color: #6B6558; }
 .facet-chips { display: inline-flex; flex-wrap: wrap; gap: 6px; }
 .facet-chip {
   font: inherit;
@@ -233,7 +233,7 @@ h1, h2 {
   color: #333;
   margin: 0 0 6px 0;
 }
-.ds-byline { margin: 0 0 18px 0; color: #555; }
+.ds-byline { margin: 0 0 18px 0; color: #6B6558; }
 .ds-orcid { color: #a6ce39; }
 
 /* Reclaim the theme's empty right-sidebar gutter on dataset pages, so the card
@@ -273,9 +273,9 @@ h1, h2 {
 .ds-offline {
   margin: 0 0 4px 0;
   font-weight: 600;
-  color: #A15E33;
+  color: #91362F;
 }
-.ds-offline .fa-fw { color: #A15E33; }
+.ds-offline .fa-fw { color: #91362F; }
 
 .ds-facts {
   margin: 12px 0 0 0;
@@ -287,7 +287,7 @@ h1, h2 {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #8a7f6a;
+  color: #6B6558;
   margin-top: 9px;
 }
 .ds-facts dt:first-child { margin-top: 0; }

@@ -1,0 +1,19 @@
+---
+id: categorical-examples
+location: "https://categoricalexamples.math.leidenuniv.nl/"
+title: "Categorical Examples"
+area:
+  - commutative algebra
+  - algebraic geometry
+kind: knowledge base
+accessible: false
+mirrors:
+  - "https://web.archive.org/web/20221002040804/https://categoricalexamples.math.leidenuniv.nl/"
+last_checked: 2026-12-17
+short_description: "Former Leiden website for finding examples of rings, modules, schemes and morphisms between them with given properties."
+---
+
+A website hosted at Leiden University for finding examples of rings, modules, schemes and morphisms
+between them having given properties, with search, advanced search, documentation and a form for
+proposing examples. The domain no longer resolves, and the only archived copy (October 2022) holds the
+front page and scripts, not the examples themselves.

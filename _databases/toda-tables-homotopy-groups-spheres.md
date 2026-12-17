@@ -1,0 +1,27 @@
+---
+id: toda-tables-homotopy-groups-spheres
+location: "https://www.math.nus.edu.sg/~matwujie/homotopy_groups_sphere.html"
+title: "Table of the homotopy groups of spheres"
+area:
+  - algebraic topology
+kind: record table
+compiled_by: curated
+format:
+  - HTML
+mirrors:
+  - "https://web.archive.org/web/20190924040923/http://www.math.nus.edu.sg/~matwujie/homotopy_groups_sphere.html"
+short_description: "A table of the homotopy groups pi_{n+k}(S^n) for k up to 19 and n from 2 to 20, taken from Toda's book."
+authors:
+  - name: Jie Wu
+badges:
+  - content_documentation
+  - provenance
+---
+
+A single HTML table of the homotopy groups pi_{n+k}(S^n) of spheres for k = 1 to 19 and n = 2 to 20,
+plus the stable value (n > k+1), taken from Toda's book "Composition Methods in Homotopy Groups of
+Spheres". Groups are written as sums of cyclic groups: an integer m stands for Z/m, "infty" for Z,
+and m^k for k copies of Z/m.
+
+The page also links to a table of homotopy groups of suspensions of the real projective plane and
+states the Cohen-Moore-Neisendorfer theorem and Wu's combinatorial description of pi_n(S^3).

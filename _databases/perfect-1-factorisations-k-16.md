@@ -1,0 +1,49 @@
+---
+id: perfect-1-factorisations-k-16
+location: "https://users.monash.edu.au/~iwanless/data/P1F/newP1F.html"
+title: "Perfect 1-factorisations"
+area:
+  - combinatorics
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+verification: proven
+last_checked: 2026-12-17
+completeness: >
+  All 3155 perfect 1-factorisations of K_16 up to isomorphism; all P1Fs of K_{7,7} (2), K_{9,9} (37)
+  and K_{11,11} (687121) up to isomorphism. The lists of new orders of P1Fs of K_n are additions to
+  tables in Wanless's 2005 paper, not complete.
+short_description: "All perfect 1-factorisations of K_16, K_{7,7}, K_{9,9} and K_{11,11} up to isomorphism, with new orders of perfect 1-factorisations of complete graphs."
+authors:
+  - name: Ian Wanless
+    homepage: "https://users.monash.edu.au/~iwanless/"
+  - name: Michael Gill
+  - name: Jack Allsop
+related:
+  - id: combinatorial-data-iw
+    relation: part of
+companion_papers:
+  - "1905.07535"
+  - "2506.02455"
+  - "2211.13826"
+badges:
+  - downloadable2
+  - content_documentation
+  - schema
+  - completeness_guarantee2
+  - provenance2
+---
+
+The 3155 perfect 1-factorisations (P1Fs) of K_16 up to isomorphism, 89 of them with non-trivial
+automorphism group, from Gill and Wanless. Each line lists the 15 one-factors, each as 8 edges on
+vertices a to p; every P1F is the lexicographically least representative of its class containing two
+fixed factors, and the list is sorted by decreasing automorphism group order.
+
+The page also lists new orders q for which P1Fs of K_{q+1} were found with the construction of
+Wanless's paper on atomic Latin squares (orders p^3+1 and p^5+1, dated 2006 and 2007), a summary of
+known existence results, and, from joint work with Allsop, all P1Fs of K_{7,7}, K_{9,9} and
+K_{11,11} written as row-Hamiltonian Latin squares (687121 for K_{11,11}, 2657 with non-trivial
+automorphisms), with the 687115 species of row-Hamiltonian Latin squares of order 11.

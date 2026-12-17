@@ -1,0 +1,39 @@
+---
+id: zeros-selberg-zeta-function-psl
+location: "https://people.maths.bris.ac.uk/~madjp/Datasets/Selberg.txt"
+title: 'Zeros of the Selberg zeta function for PSL(2,Z)\H'
+area:
+  - number theory
+  - spectral theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+verification: proven
+num_objects: 2184
+size: 52018
+is_compressed: false
+last_checked: 2026-12-17
+completeness: >
+  All zeros of the Selberg zeta function for PSL(2,Z)\H with imaginary part below 175.75; the file header
+  states that no zeros are missing and that each is simple.
+short_description: "The first 2184 zeros of the Selberg zeta function for the modular surface, all those below 175.75, each to within one unit in the 20th decimal place."
+authors:
+  - name: David J. Platt
+    homepage: "https://people.maths.bris.ac.uk/~madjp/"
+badges:
+  - downloadable3
+  - content_documentation
+  - completeness_guarantee2
+  - data_validation
+---
+
+A single text file from David Platt's list of datasets. Its header states that it holds the first 2184 zeros
+of the Selberg zeta function for PSL(2,Z)\H, namely those below 175.75, that each zero is simple and is
+correct to plus or minus one in the last place, and that no zeros are missing.
+
+The zeros are given one per line as integers equal to the zero multiplied by 10^20; the first is
+9.53369526135355755434. They correspond to the Laplace eigenvalues of the Maass cusp forms for PSL(2,Z).
+No paper or method is cited in the file.

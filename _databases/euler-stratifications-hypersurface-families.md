@@ -1,0 +1,59 @@
+---
+id: euler-stratifications-hypersurface-families
+location: "https://mathrepo.mis.mpg.de/EulerStratifications/index.html"
+title: "Euler stratifications of hypersurface families"
+area:
+  - algebraic geometry
+  - mathematical physics
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - OSCAR
+  - Julia
+format:
+  - plain text
+  - JSON
+license: CC-BY-4.0
+num_objects: 182
+num_datasets: 2
+code_location: "https://github.com/maximilianwiesmann/EulerStratifications.jl"
+start_date: 2024
+last_checked: 2026-12-17
+completeness: >
+  The complete Euler stratification of binary octics in C* (182 strata) and of the GKZ families of five
+  toric Fano polytopes, as computed in the paper.
+related:
+  - id: mathrepo
+    relation: part of
+short_description: "Ideals of all strata of the Euler stratification of binary octics, labelled by decorated partitions and loadable into OSCAR, and of the GKZ families of five toric Fano polytopes, with the Julia package that computes them."
+authors:
+  - name: Simon Telen
+  - name: Maximilian Wiesmann
+companion_papers:
+  - "2407.18176"
+badges:
+  - has_labels
+  - downloadable2
+  - cas_connection2
+  - has_license2
+  - has_code2
+  - content_documentation2
+  - completeness_guarantee
+  - provenance2
+---
+
+Data for "Euler Stratifications of Hypersurface Families", which stratifies families of projective and very
+affine hypersurfaces by topological Euler characteristic, relevant to master integrals in particle physics
+and to maximum likelihood degrees in algebraic statistics.
+
+- Binary octics in C*: the ideals of all 182 strata of the complete Euler stratification, each as a `.txt`
+  file of generators and a `.json` file that loads into OSCAR (version 0.14) with `Oscar.load`. A stratum is
+  labelled by a decorated partition (lambda, m_0, m_inf): a root of multiplicity m_0 at zero, one of
+  multiplicity m_inf at infinity, and roots in the torus with multiplicities given by the partition lambda.
+- Toric Fano varieties: text files of generators of every ideal in the Euler stratifications of the GKZ
+  families of five polytopes (`Fano_3`, `Fano_4a`, `Fano_4b`, `Fano_4c`, `Fano_5a`).
+
+The algorithms are implemented in the Julia package EulerStratifications.jl, and the page shows how to
+reproduce each example of the paper. Code is MIT-licensed; all other content of the page is CC BY 4.0.

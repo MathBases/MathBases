@@ -1,0 +1,56 @@
+---
+id: transgrp-transitive-groups-library
+location: "https://www.math.colostate.edu/~hulpke/transgrp/"
+title: "TransGrp: Transitive Groups Library"
+area:
+  - group theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - GAP
+  - Magma
+format:
+  - GAP
+license: Artistic-2.0
+code_location: "https://github.com/hulpke/transgrp"
+related:
+  - id: transitive-groups-degree-48
+    relation: overlaps
+  - id: galois-group-data
+    relation: overlaps
+last_checked: 2026-12-17
+completeness: >
+  Representatives of all transitive permutation groups up to conjugacy in the symmetric group, of degree up
+  to 47; degree 48 (195,826,352 groups) can be added from a separate Zenodo deposit. Degree 32 (almost 3
+  million groups) is a separate download.
+short_description: "GAP package containing all transitive permutation groups of degree up to 47 up to conjugacy, with names and identification, plus separate downloads for degrees 32 and 48."
+authors:
+  - name: Alexander Hulpke
+    homepage: "https://www.math.colostate.edu/~hulpke"
+badges:
+  - versioned
+  - has_labels
+  - downloadable2
+  - cas_connection2
+  - has_license2
+  - has_code2
+  - content_documentation2
+  - completeness_guarantee2
+  - provenance2
+  - collaborative
+---
+
+The GAP library of transitive permutation groups, created by Alexander Hulpke, with groups and generating
+sets due to Gregory Butler, John McKay, Gordon Royle, Alexander Hulpke, John Cannon, Gareth Tracey and Derek
+Holt. The manual names the source for each range of degrees: up to 11 (Butler and McKay), 12 (Royle), 14
+and 15 (Butler), 16 to 30 (Hulpke), 32 (Cannon and Holt), 34 to 46 (Holt and Royle) and 48 (Holt, Royle and
+Tracey).
+
+Groups of each degree are numbered in order of size and retrieved with `TransitiveGroup(deg, nr)`; the
+numbering is meant to agree with Magma's, and `TransitiveIdentification` finds the number of a given group
+of degree up to 30. For degrees up to 15 the arrangement and names follow Conway, Hulpke and McKay. The
+package home is a directory listing with the package releases (3.1 to 3.6.5) and the degree 32 archive
+(266 MB); the degree 48 data (195,826,352 groups) is distributed through Zenodo. The arrangement and storage
+of the data are licensed under the Artistic License 2.0, and the access functions under the GPL.

@@ -1,0 +1,37 @@
+---
+id: esicup-cutting-packing-data-sets
+location: "https://github.com/ESICUP/datasets"
+title: "ESICUP cutting and packing datasets"
+area:
+  - optimization and control
+kind: collection
+compiled_by: community
+access:
+  - download
+license: CC0-1.0
+last_checked: 2026-12-17
+short_description: "Benchmark instances for cutting and packing problems (bin packing, cutting stock, rectangular and irregular nesting, container loading) collected by the EURO working group ESICUP"
+references:
+  - url: "https://www.euro-online.org/websites/esicup/data-sets/"
+badges:
+  - versioned
+  - downloadable2
+  - has_license2
+  - content_documentation
+  - provenance2
+  - collaborative2
+---
+
+Datasets for academic research on cutting and packing, maintained by the EURO Special Interest Group on
+Cutting and Packing (ESICUP). They were previously hosted on the ESICUP web site, which now points to this
+GitHub repository. Data are grouped into folders:
+
+- `1d`: one-dimensional bin packing and cutting stock sets (8 listed, e.g. Falkenauer, hard28);
+- `2d_rectangular`: two-dimensional rectangular problems (23 listed);
+- `2d_irregular`: nesting instances such as albano, dagli, jakobs, shapes, shirts, swim, trousers (19 listed);
+- `3d_rectangular` (4 listed) and `3d_irregular` (a table of sets from several publications);
+- `misc`: other problems, such as combined vehicle routing and container loading.
+
+Each folder README gives the source publication with DOI and a short description for every dataset, and
+each dataset folder documents its file format. Contributions are made by pull request; the repository is
+released under CC0 1.0.

@@ -1,0 +1,50 @@
+---
+id: elsenhans-jahnel-data-cubic-surfaces-k3
+location: "http://www.uni-math.gwdg.de/jahnel/linkstopapers.html"
+title: "Elsenhans-Jahnel data on cubic surfaces, K3 surfaces and sums of three cubes"
+area:
+  - algebraic geometry
+  - number theory
+kind: collection
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+  - Magma
+accessible: false
+mirrors:
+  - "http://web.archive.org/web/20221006043506/http://www.uni-math.gwdg.de/jahnel/linkstopapers.html"
+last_checked: 2026-12-17
+completeness: >
+  Sums of three cubes: the 14288 essentially different integer vectors (a,b,c) found in 2006/07 with
+  0 < a^3+b^3+c^3 < 1000, excluding values that are a cube or twice a cube; 14 values below 1000
+  remained open at the time. Cubic surfaces: one explicit example over Q for each of the 350
+  conjugacy classes of subgroups of W(E6).
+short_description: "Data files and Magma code from Jörg Jahnel's research page: cubic surfaces over Q for every subgroup of W(E6), raw data from K3 and Brauer-Manin experiments, and 14288 sums of three cubes below 1000."
+authors:
+  - name: Andreas-Stephan Elsenhans
+  - name: Jörg Jahnel
+companion_papers:
+  - "10.1090/S0002-9947-2015-06277-1"
+  - "10.1090/S0025-5718-08-02168-6"
+badges:
+  - downloadable
+  - has_code
+  - content_documentation
+  - provenance
+---
+
+The research page (in German) of Jörg Jahnel at Göttingen, which offered data files and Magma code alongside
+the papers of Andreas-Stephan Elsenhans and Jahnel. The Göttingen server no longer answers; the page and most
+of the linked files survive in the Internet Archive.
+
+- Cubic surfaces: explicit cubic surfaces over Q realising each of the 350 conjugacy classes of subgroups of
+  W(E6) as the Galois group acting on the 27 lines, split into lists by what the subgroup stabilises (a six, a
+  double-six, a pair of Steiner trihedra, a line, the rest), with Magma examples for the construction and for a
+  Brauer-Manin computation.
+- Sums of three cubes: the list `threecubes_20070419` of 14288 essentially different solutions of
+  a^3+b^3+c^3 = n with 0 < n < 1000, found with a version of Elkies' method, and its source code.
+- Raw data and full-resolution histograms from experiments on K3 surfaces (Frobenius trace distributions,
+  Kummer surfaces, the transcendental Brauer-Manin obstruction), and Magma code for the Hasse principle for
+  lines on del Pezzo surfaces and for 2-adic point counting on K3 surfaces.

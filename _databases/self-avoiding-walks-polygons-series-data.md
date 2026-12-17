@@ -1,0 +1,51 @@
+---
+id: self-avoiding-walks-polygons-series-data
+location: "https://github.com/IwanJensen/Self-avoiding-walks-and-polygons"
+title: "Self-avoiding walks and polygons series data (Jensen)"
+area:
+  - combinatorics
+  - mathematical physics
+  - probability
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+  - Maple
+software:
+  - Maple
+code_location: "https://github.com/IwanJensen/Self-avoiding-walks-and-polygons/tree/WCAS(H)"
+start_date: 2022
+authors:
+  - name: Iwan Jensen
+related:
+  - id: series-expansions-lattice-models
+    relation: overlaps
+companion_papers:
+  - "2208.06744"
+  - "2207.09731"
+last_checked: 2026-12-17
+short_description: "Exact enumeration series for self-avoiding walks and polygons on the square, triangular, hexagonal and other lattices, including walks and polygons crossing a domain."
+badges:
+  - downloadable2
+  - has_code
+  - content_documentation
+  - schema
+  - provenance
+---
+
+Series expansion data from exact enumerations of self-avoiding walks (SAW) and self-avoiding
+polygons (SAP), kept in one GitHub repository with a separate branch per lattice or project.
+
+- `SquareLattice`: number of SAWs (to length 79), their mean-square end-to-end distance, radius
+  of gyration and mean monomer distance, the complete end-to-end distribution, worms, and SAPs
+  counted by perimeter (to perimeter 130), by area, and their radius of gyration.
+- `TriangularLattice`: end-to-end distribution of SAWs and worms.
+- `Other-Lattices`: SAWs on a double layer of the cubic lattice, by length and number of crossings
+  between the layers.
+- `WCAS(H)`: walks and polygons crossing or spanning a square, rhombus or triangle on the square and
+  hexagonal lattices, with exact terms followed by approximate terms, a Maple worksheet for the
+  numerical analysis, and the Fortran (including OpenMP) enumeration code for the rhombus case.
+
+Each file is a plain-text list of coefficients by size; the branch READMEs describe the files.

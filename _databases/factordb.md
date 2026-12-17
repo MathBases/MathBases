@@ -1,0 +1,41 @@
+---
+id: factordb
+location: "https://factordb.com/"
+title: "factordb"
+area:
+  - number theory
+kind: dataset
+compiled_by:
+  - community
+  - computed
+access:
+  - search
+  - download
+  - API
+format:
+  - JSON
+num_objects: 16368298106
+start_date: 2008
+searchable: true
+last_checked: 2026-12-17
+short_description: "A public database of integer factorizations and primality status, searchable by number or expression, with sequences, lists of composites and probable primes, and a JSON-RPC API."
+authors:
+  - name: Markus Tervooren
+badges:
+  - has_labels
+  - downloadable
+  - has_api2
+  - collaborative2
+---
+
+factordb stores integers together with their known factors and primality status. Numbers can be entered
+directly or as expressions (such as 10^n+1 over a range of n) and are looked up or added; the database
+also tracks aliquot sequences, lists numbers by type and size, and holds primality certificates. Its
+status page counted 16,368,298,106 numbers in December 2026: about 2.7 billion proven primes, 1.6 million
+probable primes, 12.7 billion composites with a known factor, 812 million composites with no known factor
+and 146 million not yet tested.
+
+Users report factors and certificates through the site or the API, and factors found by other projects are
+imported regularly. The download page gives batches of composites, probable primes or untested numbers
+(up to 50,000 per batch) for further work. The JSON-RPC 2.0 API is documented with examples and usage
+limits, alongside a simpler legacy `/api?query=N` endpoint.

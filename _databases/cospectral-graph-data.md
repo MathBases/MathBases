@@ -1,0 +1,35 @@
+---
+id: cospectral-graph-data
+location: "https://www.maths.gla.ac.uk/~es/cospec/cospec.php"
+title: "Cospectral graph data (Spence)"
+area:
+  - combinatorics
+  - spectral theory
+kind: dataset
+compiled_by: computed
+format:
+  - HTML
+num_datasets: 4
+related:
+  - id: number-cospectral-graphs
+    relation: overlaps
+last_checked: 2026-12-17
+short_description: "Numbers of graphs, characteristic polynomials and graphs with a cospectral mate on up to 12 vertices, by number of edges, for the adjacency, Laplacian and signless Laplacian matrices."
+authors:
+  - name: Ted Spence
+    homepage: "https://www.maths.gla.ac.uk/~es/index.php"
+companion_papers:
+  - "10.1016/S0195-6698(03)00100-8"
+badges:
+  - content_documentation
+---
+
+Tables from the enumeration of cospectral graphs by Haemers and Spence. For each n from 4 to 12 the
+main page gives the number of graphs, the number of distinct characteristic polynomials of the adjacency
+matrix, the number of graphs with a cospectral mate and the largest family size, first in total
+(for n = 12: 165,091,172,592 graphs, of which 31,067,572,481 have a cospectral mate) and then broken
+down by number of edges.
+
+Companion pages give the same statistics with respect to the Laplacian, the signless Laplacian, and
+for graphs G such that both G and its complement have cospectral mates. Only counts are given, not
+the graphs.

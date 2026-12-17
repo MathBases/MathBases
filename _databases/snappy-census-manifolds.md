@@ -1,0 +1,76 @@
+---
+id: snappy-census-manifolds
+location: "https://snappy.computop.org/censuses.html"
+title: "SnapPy census manifolds"
+area:
+  - geometric topology
+kind: collection
+compiled_by: computed
+access:
+  - download
+software:
+  - SnapPy
+  - Python
+format:
+  - CSV
+  - SQLite
+license: GPL-2.0-or-later
+code_location: "https://github.com/3-manifolds/snappy_manifolds"
+mirrors:
+  - "https://github.com/3-manifolds/snappy_manifolds"
+last_checked: 2026-12-17
+completeness: >
+  OrientableCuspedCensus is described as all orientable cusped hyperbolic 3-manifolds that can be
+  triangulated with at most 10 ideal tetrahedra, and NonorientableCuspedCensus as all nonorientable ones
+  with at most 5; the closed censuses are the Hodgson-Weeks lists, and the knot and link tables are
+  bounded by crossing number as stated for each table.
+short_description: "The libraries of 3-manifolds shipped with SnapPy: cusped and closed hyperbolic censuses, census knots, Rolfsen and Hoste-Thistlethwaite knot and link exteriors, ribbon links and Platonic manifolds."
+authors:
+  - name: Marc Culler
+    homepage: "http://math.uic.edu/~culler"
+  - name: Nathan Dunfield
+    homepage: "http://dunfield.info"
+  - name: Matthias Goerner
+    homepage: "http://www.unhyperbolic.org/"
+  - name: Jeffrey Weeks
+companion_papers:
+  - "1502.00383"
+related:
+  - id: complete-10-tetrahedra-census-orientable-cusped
+    relation: overlaps
+  - id: census-tetrahedral-hyperbolic-manifolds
+    relation: overlaps
+badges:
+  - citable
+  - versioned
+  - has_labels
+  - downloadable2
+  - cas_connection2
+  - has_license2
+  - has_code2
+  - content_documentation2
+  - schema
+  - completeness_guarantee
+  - provenance2
+  - collaborative
+---
+
+The manifold tables distributed with SnapPy, available in Python as iterable, sliceable and searchable
+tables with `identify` and filtering methods. The raw tables are stored as CSV files of triangulations in
+Burton's isosig format in the `snappy_manifolds` repository and are packaged as SQLite tables.
+
+- OrientableCuspedCensus: orientable cusped hyperbolic manifolds with at most 10 ideal tetrahedra.
+- NonorientableCuspedCensus: nonorientable cusped hyperbolic manifolds with at most 5 ideal tetrahedra.
+- OrientableClosedCensus (11,031 manifolds) and NonorientableClosedCensus (17 manifolds) from the
+  Hodgson-Weeks census.
+- CensusKnots: the 3,116 knot exteriors triangulable with at most 10 ideal tetrahedra.
+- LinkExteriors: Rolfsen-table knots up to 11 crossings and links up to 10 crossings, triangulated by
+  Joe Christy.
+- HTLinkExteriors: Hoste-Thistlethwaite knots and links up to 14 crossings, optionally with the 253,293
+  knots of 15 crossings.
+- AlternatingKnotExteriors and NonalternatingKnotExteriors: Hoste-Thistlethwaite knot exteriors through
+  16 crossings.
+- RibbonLinks: ribbon links from Dunfield and Gong, each with a certificate describing the ribbon disks.
+- Censuses of Platonic manifolds: tetrahedral, octahedral, cubical, icosahedral and dodecahedral
+  manifolds, orientable and nonorientable, cusped and closed (for example 25,194 nonorientable
+  tetrahedral cusped manifolds up to 21 tetrahedra).

@@ -1,0 +1,41 @@
+---
+id: flinders-hamiltonian-cycle-project
+location: "https://sites.flinders.edu.au/flinders-hamiltonian-cycle-project/fhcp-challenge-set/"
+title: "FHCP Challenge Set (Flinders Hamiltonian Cycle Project)"
+area:
+  - combinatorics
+  - optimization and control
+kind: dataset
+compiled_by: curated
+access:
+  - download
+format:
+  - plain text
+num_objects: 1001
+start_date: 2015
+last_checked: 2026-12-17
+short_description: "A set of 1001 Hamiltonian graphs with 66 to 9528 vertices, built to be hard for standard Hamiltonian cycle heuristics, with a file of solutions."
+authors:
+  - name: Michael Haythorpe
+references:
+  - paper: "M. Haythorpe. FHCP Challenge Set: The first set of structurally difficult instances of the Hamiltonian cycle problem. Bulletin of the ICA 83 (2018) 98-107."
+  - url: "https://sites.flinders.edu.au/flinders-hamiltonian-cycle-project/"
+badges:
+  - citable
+  - downloadable2
+  - content_documentation
+  - schema
+---
+
+The FHCP Challenge Set, from the Flinders Hamiltonian Cycle Project at Flinders University, is a
+collection of 1001 instances of the Hamiltonian cycle problem, ranging from 66 to 9528 vertices with an
+average of just over 3000. All instances are designed to be difficult for standard heuristics, and every
+graph is known to be Hamiltonian.
+
+The set was released for a competition that ran from September 2015 to September 2016; the best
+submission, by Nathann Cohen and David Coudert, found Hamiltonian cycles in 985 graphs. The graphs are
+provided as one 7z archive in the HCP format (a TSPLIB-style header followed by an edge list), which the
+page describes, and a second archive holds tour files with solutions. The page asks users to cite
+Haythorpe's paper in the Bulletin of the ICA.
+
+The project site also describes the group's algorithmic approaches to the Hamiltonian cycle problem.

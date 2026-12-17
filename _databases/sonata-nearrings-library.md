@@ -1,0 +1,51 @@
+---
+id: sonata-nearrings-library
+location: "https://gap-packages.github.io/sonata/"
+title: "SONATA: System of nearrings and their applications"
+area:
+  - rings and algebras
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - GAP
+format:
+  - GAP
+license: GPL-2.0-or-later
+code_location: "https://github.com/gap-packages/sonata"
+last_checked: 2026-12-17
+completeness: >
+  All nearrings up to order 15 and all nearrings with identity up to order 31.
+short_description: "GAP package for finite nearrings with a library of all nearrings of order up to 15 and all nearrings with identity of order up to 31"
+authors:
+  - name: Erhard Aichinger
+    homepage: "https://www.jku.at/institut-fuer-algebra/team/erhard-aichinger/"
+  - name: Franz Binder
+    homepage: "http://www.algebra.uni-linz.ac.at/~xbx/"
+  - name: Jürgen Ecker
+    homepage: "http://research.fh-ooe.at/en/staff/113"
+  - name: Peter Mayr
+    homepage: "https://www.colorado.edu/math/peter-mayr"
+  - name: Christof Nöbauer
+badges:
+  - citable
+  - versioned2
+  - has_labels
+  - downloadable2
+  - cas_connection3
+  - has_license3
+  - has_code2
+  - content_documentation2
+  - completeness_guarantee2
+  - collaborative
+---
+
+A GAP package for the construction and analysis of finite nearrings, with a nearring library that
+contains all nearrings up to order 15 and all nearrings with identity up to order 31.
+
+Library nearrings are indexed by their additive group (a predefined group such as `GTW14_2`) and a
+number: `LibraryNearRing(G, num)` and `LibraryNearRingWithOne(G, num)` retrieve them, and
+`IdLibraryNearRing` identifies a given nearring in the library. `LibraryNearRingInfo` prints stored
+information such as multiplication tables and ideals. For example, there are 1821 nearrings on the
+group `GTW14_2`.

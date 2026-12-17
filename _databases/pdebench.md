@@ -1,0 +1,61 @@
+---
+id: pdebench
+location: "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986"
+title: PDEBench
+area:
+  - analysis of PDEs
+  - numerical analysis
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - Python
+verification: heuristic
+license: CC-BY-4.0
+size: 3902903970421
+code_location: "https://github.com/pdebench/PDEBench"
+start_date: 2022
+last_checked: 2026-12-17
+short_description: "Benchmark datasets of numerically simulated solutions of time-dependent PDEs for scientific machine learning."
+authors:
+  - name: Makoto Takamoto
+    orcid: "https://orcid.org/0000-0001-7192-1956"
+  - name: Timothy Praditia
+    orcid: "https://orcid.org/0000-0003-3619-9122"
+  - name: Raphael Leiteritz
+    orcid: "https://orcid.org/0000-0001-8070-2384"
+  - name: Dan MacKinlay
+    orcid: "https://orcid.org/0000-0001-6077-2684"
+  - name: Francesco Alesiani
+    orcid: "https://orcid.org/0000-0003-4413-7247"
+  - name: Dirk Pflüger
+    orcid: "https://orcid.org/0000-0002-4360-0212"
+  - name: Mathias Niepert
+    orcid: "https://orcid.org/0000-0002-8401-3751"
+companion_papers:
+  - "2210.07182"
+badges:
+  - citable2
+  - versioned
+  - downloadable3
+  - has_license3
+  - has_code2
+  - reproducible
+  - content_documentation2
+  - schema
+  - provenance2
+  - archived2
+  - collaborative
+---
+
+PDEBench is a benchmark for scientific machine learning made of numerically simulated solutions of
+PDEs: 1D advection, 1D Burgers, 1D and 2D diffusion-reaction, 1D diffusion-sorption, 1D, 2D and 3D
+compressible Navier-Stokes, 2D Darcy flow and the 2D shallow-water equations, over ranges of initial
+and boundary conditions and PDE parameters, for forward and inverse problems.
+
+The data is deposited on DaRUS (University of Stuttgart) as 336 files totalling about 3.9 TB,
+version 8.0, under CC BY 4.0. Files are in HDF5, with arrays laid out as [batch, time, x1, ..., xd,
+variables]. The GitHub repository holds the generation scripts for each equation, download scripts
+with a metadata table, and code to train and evaluate baseline models; pretrained models are a
+separate DaRUS deposit.

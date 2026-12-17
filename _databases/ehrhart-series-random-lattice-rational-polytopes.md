@@ -1,0 +1,62 @@
+---
+id: ehrhart-series-random-lattice-rational-polytopes
+location: "https://doi.org/10.5281/zenodo.6614821"
+title: "Ehrhart series coefficients for random lattice and rational polytopes"
+area:
+  - combinatorics
+  - algebraic geometry
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+license: CC0-1.0
+num_objects: 86918
+num_datasets: 2
+size: 1970000000
+is_compressed: true
+start_date: 2022
+last_checked: 2026-12-17
+completeness: >
+  Random samples, not classifications: 2,918 lattice polytopes of dimensions 2 to 8, and 84,000
+  rational polytopes of dimensions 2 to 4 with quasi-period 2 to 15 (2,000 for each pair of
+  dimension and quasi-period).
+short_description: "Ehrhart data for 2,918 random lattice polytopes (dimensions 2-8) and 84,000 random rational polytopes (dimensions 2-4, quasi-period 2-15), made for machine learning the dimension of a polytope."
+authors:
+  - name: Tom Coates
+    orcid: "https://orcid.org/0000-0003-0779-9735"
+  - name: Johannes Hofscheier
+    orcid: "https://orcid.org/0000-0001-8642-3984"
+  - name: Alexander Kasprzyk
+    orcid: "https://orcid.org/0000-0003-2340-5257"
+companion_papers:
+  - "2207.07717"
+references:
+  - doi: 10.5281/zenodo.6614829
+badges:
+  - citable2
+  - versioned
+  - downloadable2
+  - has_license3
+  - has_code
+  - content_documentation
+  - schema
+  - completeness_guarantee
+  - provenance
+  - archived2
+---
+
+Two Zenodo records made for "Machine Learning the Dimension of a Polytope" (Coates, Hofscheier and
+Kasprzyk). The first (doi:10.5281/zenodo.6614821, 70 MB) holds Ehrhart data for 2,918 randomly
+generated lattice polytopes of dimensions 2 to 8 (431, 787, 812, 399, 181, 195 and 113 in dimensions
+2 to 8), built by choosing random lattice points in a box. Each record gives an ID, the dimension, the
+normalized volume, the Ehrhart δ-vector, Ehrhart coefficients and their logarithms.
+
+The second (doi:10.5281/zenodo.6614829, 1.9 GB) holds Ehrhart data for 84,000 randomly generated
+rational polytopes of dimensions 2 to 4 with quasi-periods 2 to 15, 2,000 for each pair of dimension
+and quasi-period. Each record gives the dimension, quasi-period, lattice-normalized volume, Ehrhart
+δ-vector, the numbers of lattice points in dilations and their logarithms.
+
+The data is in gzipped text files with a README; each record also includes a Magma script
+and the Jupyter notebooks and Python scripts used for the machine-learning experiments.

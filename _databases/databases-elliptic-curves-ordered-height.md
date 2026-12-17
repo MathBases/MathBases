@@ -1,0 +1,52 @@
+---
+id: databases-elliptic-curves-ordered-height
+location: "https://www.lmfdb.org/EllipticCurve/Q/BHKSSW"
+title: "Databases of elliptic curves ordered by height (BHKSSW)"
+area:
+  - number theory
+  - algebraic geometry
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+num_objects: 238764310
+completeness: "All elliptic curves y^2 = x^3 + Ax + B over Q with naive height up to 2.7·10^10."
+related:
+  - id: lmfdb
+    relation: part of
+last_checked: 2026-12-17
+short_description: "All 238,764,310 elliptic curves over Q of naive height up to 2.7·10^10, with conductor, torsion, Tamagawa product, 2-Selmer rank, root number and rank."
+authors:
+  - name: Jennifer S. Balakrishnan
+  - name: Wei Ho
+  - name: Nathan Kaplan
+  - name: Simon Spicer
+  - name: William Stein
+  - name: James Weigandt
+companion_papers:
+  - "1602.01894"
+references:
+  - url: "https://wstein.org/papers/2016-height/"
+badges:
+  - downloadable2
+  - content_documentation2
+  - schema2
+  - completeness_guarantee2
+  - provenance
+---
+
+The database from Balakrishnan, Ho, Kaplan, Spicer, Stein and Weigandt, "Databases of elliptic curves
+ordered by height and distributions of Selmer groups and ranks" (LMS J. Comput. Math. 2016). It holds
+every elliptic curve y^2 = x^3 + Ax + B over Q of naive height up to 2.7·10^10. The authors used it to
+compare rank and 2-Selmer statistics with theoretical results, and observed that the average rank
+eventually decreases as the height grows.
+
+The LMFDB hosts the data as 2,700 text files, indexed by k from 0 to 2699 and split by height, and has a
+form for fetching any one of them. Each line describes one curve with |-separated columns: naive
+height, a-invariants of the reduced minimal model, the Weierstrass parameters, conductor, Tamagawa
+product, torsion structure, 2-Selmer rank, root number, an analytic rank upper bound and its
+parameter, mwrank bounds and timing, an occasional Magma rank, the rank, and a CM flag. The LMFDB page
+documents each column, and a column that was not computed is left empty. The paper's own page
+(wstein.org) pointed to a Box folder, which no longer resolves.

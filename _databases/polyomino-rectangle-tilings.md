@@ -1,0 +1,27 @@
+---
+id: polyomino-rectangle-tilings
+location: "https://www.cflmath.com/Polyomino/"
+title: "Michael Reid's polyomino page"
+area:
+  - combinatorics
+kind: record table
+format:
+  - HTML
+accessible: false
+mirrors:
+  - "http://web.archive.org/web/20221015174022/https://cflmath.com/Polyomino/"
+end_date: 2007
+last_checked: 2026-12-17
+short_description: "Known prime rectangles tiled by rectifiable polyominoes of sizes 3 to 15, with a bibliography of rectifiable polyominoes and a collection of boxable polycubes."
+authors:
+  - name: Michael Reid
+---
+
+Michael Reid's pages on tiling rectangles and boxes with copies of a single polyomino. The
+rectifiable polyomino section lists, for polyominoes of sizes 3 to 12, 14 and 15 that tile some
+rectangle, the known prime rectangles, one page per polyomino,
+together with a comprehensive bibliography. A box collection lists boxable polycubes in ASCII form. The page also links Reid's papers on Klarner systems,
+tile homotopy groups, tiling with similar polyominoes and related problems.
+
+The pages were last updated between 2005 and 2007. The domain now redirects to an unrelated
+advertising site; the Internet Archive holds copies of the pages.

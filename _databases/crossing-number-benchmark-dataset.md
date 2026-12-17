@@ -1,0 +1,45 @@
+---
+id: crossing-number-benchmark-dataset
+location: "https://github.com/Newcombe-math/crossing-number-benchmark"
+title: "Crossing Number Benchmark Dataset"
+area:
+  - combinatorics
+kind: dataset
+compiled_by: curated
+access:
+  - download
+format:
+  - plain text
+  - XML
+verification: proven
+license: CC-BY-4.0
+num_objects: 4750
+start_date: 2026
+last_checked: 2026-12-17
+short_description: "Benchmark graphs from many families whose crossing numbers are known exactly, as edge lists and GraphML."
+authors:
+  - name: Alex Newcombe
+  - name: Michael Haythorpe
+references:
+  - paper: "Kieran Clancy, Michael Haythorpe, Alex Newcombe. A survey of graphs with known or bounded crossing numbers. Australas. J. Combin. 78(2) (2019), 209-296."
+badges:
+  - citable
+  - versioned
+  - has_labels
+  - downloadable3
+  - has_license3
+  - content_documentation2
+  - schema
+  - provenance
+---
+
+Benchmark instances for the crossing number problem, all with known optimal crossing numbers, collected
+from the results summarised (with references to the original proofs) in the survey of Clancy, Haythorpe
+and Newcombe. Each instance is given both as an edge list (`benchmark_set_el`) and in GraphML
+(`benchmark_set_gml`); the repository has 4750 files in each.
+
+Instances are named `TYPE_VERTS_EDGES_CR`, giving the number of vertices, the number of edges and the
+known crossing number. The types are Cartesian products of small graphs on 4 to 7 vertices with paths,
+cycles and stars (C4 to C7), circulant graphs (CI), complete multipartite graphs (CM), other Cartesian
+products (CP), generalized Petersen graphs (GP), join products (JP), miscellaneous families (MI),
+extended Sierpiński graphs (SI) and strong products (SP).

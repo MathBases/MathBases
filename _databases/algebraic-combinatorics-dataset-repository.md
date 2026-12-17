@@ -1,0 +1,68 @@
+---
+id: algebraic-combinatorics-dataset-repository
+location: "https://github.com/pnnl/ML4AlgComb"
+title: "Algebraic Combinatorics Dataset Repository (ACD Repo)"
+area:
+  - combinatorics
+  - representation theory
+  - algebraic geometry
+kind: collection
+compiled_by: computed
+access:
+  - download
+  - API
+software:
+  - Python
+license: CC-BY-2.0
+num_datasets: 9
+code_location: "https://github.com/pnnl/ML4AlgComb"
+mirrors:
+  - "https://huggingface.co/ACDRepo"
+last_checked: 2026-12-17
+short_description: "Nine machine-learning datasets from algebraic combinatorics, on open problems and on classical results, with train/test splits and background for each."
+contact_email: acbenchdataset@gmail.com
+authors:
+  - name: Herman Chau
+    homepage: "https://sites.math.washington.edu/~hchau/"
+  - name: Helen Jenne
+    homepage: "https://hjenne.github.io"
+  - name: Henry Kvinge
+    homepage: "https://hkvinge.github.io"
+  - name: Davis Brown
+    homepage: "https://davisrbrown.com"
+  - name: Sara Billey
+    homepage: "https://sites.math.washington.edu/~billey/"
+  - name: Jackson Warley
+  - name: Jesse He
+    homepage: "https://he-jesse.github.io"
+companion_papers:
+  - "2503.06366"
+badges:
+  - versioned
+  - downloadable2
+  - has_api
+  - has_license2
+  - has_code
+  - content_documentation2
+  - schema
+  - provenance2
+  - collaborative
+---
+
+A collection of datasets from algebraic combinatorics prepared for machine learning, each with official
+train/test splits, a README explaining the mathematics and the task, baseline results and, in most cases, the
+Sage or Python code that generated it. The data itself is hosted on Hugging Face (organisation ACDRepo), split
+by parameter into 22 datasets that load with the `datasets` library.
+
+Datasets on open problems:
+
+- Grassmannian cluster algebras (which semistandard Young tableaux give cluster variables);
+- coefficients of Kazhdan-Lusztig polynomials P_{x,w} for permutations of 5, 6 and 7;
+- partial orders on lattice paths;
+- mutation equivalence of quivers;
+- structure constants of Schubert polynomials, in three sizes;
+- weaving patterns.
+
+Datasets on known results: the mHeight function, the Robinson-Schensted-Knuth correspondence, and characters of
+the symmetric groups S_18, S_20 and S_22 (for S_22 about 950,000 instances). A January 2026 update corrected the
+weaving-pattern files.

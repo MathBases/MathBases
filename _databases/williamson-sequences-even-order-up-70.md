@@ -1,0 +1,52 @@
+---
+id: williamson-sequences-even-order-up-70
+location: "https://uwaterloo.ca/mathcheck/download/williamson-sequences"
+title: "Williamson sequences of orders divisible by 2 or 3 up to 70"
+area:
+  - combinatorics
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+license: CC-BY-4.0
+num_objects: 130773
+num_datasets: 47
+start_date: 2018
+mirrors:
+  - "https://doi.org/10.5281/zenodo.1195693"
+last_checked: 2026-12-17
+completeness: "All inequivalent Williamson sequences of every order n <= 70 divisible by 2 or 3, under the equivalence operations listed on the page."
+short_description: "All inequivalent Williamson sequences of each order up to 70 divisible by 2 or 3, one text file per order, found with a SAT+CAS search."
+authors:
+  - name: Curtis Bright
+    homepage: "https://cs.uwaterloo.ca/~cbright/"
+  - name: Ilias Kotsireas
+  - name: Vijay Ganesh
+companion_papers:
+  - "1804.01172"
+references:
+  - doi: 10.1016/j.jsc.2019.07.024
+related:
+  - id: mathcheck-data
+    relation: part of
+badges:
+  - citable2
+  - versioned
+  - downloadable2
+  - has_license2
+  - content_documentation2
+  - schema
+  - completeness_guarantee2
+  - provenance
+  - archived2
+---
+
+The MathCheck project's enumeration of Williamson sequences, constructed with a method combining SAT
+solvers and computer algebra. For each of the 47 orders n <= 70 divisible by 2 or 3 there is a text
+file with one inequivalent Williamson sequence per line: the four members A, B, C, D separated by
+spaces, entries written as `+` and `-`. The page lists the equivalence operations used.
+
+The page gives the number of sequences per order, from 1 for small orders to 69,960 for order 64
+(18 MB file); the total is 130,773. The files are deposited on Zenodo (version 2, CC BY 4.0).

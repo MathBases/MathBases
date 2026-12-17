@@ -1,0 +1,52 @@
+---
+id: finite-index-subgroups-psl2-up-conjugacy
+location: "https://github.com/vendramin/subgroups"
+title: "Finite index subgroups of PSL2(Z) up to conjugacy"
+area:
+  - group theory
+  - number theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - GAP
+format:
+  - GAP
+num_objects: 16382
+num_datasets: 2
+code_location: "https://github.com/vendramin/subgroups"
+mirrors:
+  - "https://doi.org/10.5281/zenodo.8113635"
+last_checked: 2026-12-17
+completeness: >
+  Kulkarni diagrams of all subgroups of index at most 20, up to conjugation in SL2(Z)
+  and, separately, in GL2(Z).
+short_description: "GAP database of Kulkarni diagrams of the finite index subgroups of PSL2(Z) of index up to 20, up to conjugation in SL2(Z) and in GL2(Z)."
+authors:
+  - name: Nicolás Mayorga Uruburu
+  - name: Ariel Pacetti
+  - name: Leandro Vendramin
+    homepage: "https://vendramin.github.io/"
+companion_papers:
+  - "2307.01826"
+badges:
+  - citable2
+  - downloadable2
+  - cas_connection
+  - has_code
+  - content_documentation
+  - completeness_guarantee
+  - collaborative
+---
+
+Code and database for the paper "On computing finite index subgroups of PSL2(Z)" by Mayorga
+Uruburu, Pacetti and Vendramin (arXiv 2307.01826). The folder `data/` contains GAP files
+`uptoSL2_n.g` and `uptoGL2_n.g` with the Kulkarni diagrams of subgroups of index n up to 20,
+up to conjugation in SL2(Z) and in GL2(Z) respectively.
+
+The logs in the repository give the number of classes for each index: 16,382 up to
+conjugation in SL2(Z) and 8,854 up to conjugation in GL2(Z) for indices 1 to 20, for
+example 6,931 and 3,679 at index 20. The README shows how to compute passports and
+generalized Farey symbols from the diagrams with `kulkarni.g` and the GAP package
+congruence.

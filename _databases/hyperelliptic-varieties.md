@@ -1,0 +1,57 @@
+---
+id: hyperelliptic-varieties
+location: "https://hyperelliptic.ncag.info/"
+title: "hyperelliptic(.ncag).info"
+area:
+  - algebraic geometry
+compiled_by: computed
+access:
+  - search
+  - download
+software:
+  - OSCAR
+format:
+  - YAML
+license: CC-BY-4.0
+num_objects: 511
+num_datasets: 3
+code_location: "https://github.com/pbelmans/hyperelliptic.info"
+mirrors:
+  - "https://github.com/pbelmans/hyperelliptic.info"
+last_checked: 2026-12-17
+searchable: true
+completeness: "All hyperelliptic varieties in dimensions 2, 3 and 4 by the published classifications: the 7 Bagnera-De Franchis types of surfaces, 17 holonomy groups in dimension 3 and 79 in dimension 4. The tangent representations are enumerated from necessary conditions, so the dimension-4 list contains every hyperelliptic fourfold but may contain representations that are not realised."
+short_description: "The classification of hyperelliptic varieties (free quotients of complex tori) in dimensions 2, 3 and 4, with Hodge numbers, order of the canonical bundle, moduli and other invariants computed from the tangent representation."
+authors:
+  - name: Pieter Belmans
+    homepage: "https://pbelmans.ncag.info"
+references:
+  - arxiv: 2211.07998
+badges:
+  - citable
+  - downloadable2
+  - has_license3
+  - has_code
+  - content_documentation2
+  - completeness_guarantee2
+  - provenance2
+  - data_validation
+  - archived
+  - collaborative
+---
+
+A hyperelliptic variety is a quotient of a complex torus by a finite group acting freely and without
+translations. The site collects the classification of these varieties in dimensions 2, 3 and 4: the seven
+Bagnera-De Franchis types of bielliptic surfaces, the 17 holonomy groups of hyperelliptic threefolds and the 79
+hyperelliptic groups in dimension 4. For each holonomy group it lists the admissible tangent representations
+(511 in all, up to automorphisms of the group and Galois conjugation) with their invariants: Hodge diamond,
+irregularity, order of the canonical bundle, number of moduli, polyvector fields, twisted Hodge numbers,
+Hochschild cohomology, and whether the derived category is indecomposable. Group pages give the character table
+and a presentation.
+
+The numerical invariants are computed from the character theory of the representation by Julia scripts using
+OSCAR, which check themselves against the published classifications before writing the data. The generated data
+(`data/computed.yml`) and hand-maintained facts on the surfaces are in the public GitHub repository. A search page
+filters representations by ranges of their invariants, and explanatory pages describe the mathematics and the
+sources (Bagnera-De Franchis; Uchida-Yoshihara, Lange and Catanese-Demleitner; Demleitner and Demleitner-Gleissner).
+The site was launched in July 2026.

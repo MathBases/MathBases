@@ -1,0 +1,54 @@
+---
+id: catalogue-mutually-orthogonal-latin-squares-order
+location: "https://users.monash.edu.au/~iwanless/data/MOLS/"
+title: "Data on mutually orthogonal Latin squares (MOLS)"
+area:
+  - combinatorics
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+verification: proven
+last_checked: 2026-12-17
+completeness: >
+  Exhaustive lists of species representatives of sets of k MOLS of order n for 1 < k < n <= 9, split
+  into maximal and non-maximal sets, except that for n = 9 and k <= 2 only counts are given (and the
+  257012 species of maximal pairs of MOLS of order 9 with non-trivial symmetry). Examples of larger
+  orders are not complete.
+short_description: "Catalogues of species representatives of sets of mutually orthogonal Latin squares of order up to 9, with examples of orders 10 to 23 from papers on MOLS."
+authors:
+  - name: Ian Wanless
+    homepage: "https://users.monash.edu.au/~iwanless/"
+  - name: Judith Egan
+  - name: Michael Gill
+related:
+  - id: combinatorial-data-iw
+    relation: part of
+companion_papers:
+  - "1406.3681"
+  - "2204.10996"
+  - "1703.04764"
+badges:
+  - citable
+  - downloadable2
+  - content_documentation
+  - schema
+  - completeness_guarantee2
+  - provenance2
+---
+
+Catalogues from Egan and Wanless, "Enumeration of MOLS of small order" (Math. Comp. 85 (2016)), which
+the page asks users to cite. For each order n up to 9 and each k there is a file of species
+representatives of maximal and of non-maximal sets of k MOLS, for example 281633 species of maximal
+1-MOLS of order 8 and 2127 species of maximal pairs of order 8. For order 9 the numbers of maximal
+single squares (18922355489) and maximal pairs (91845941) are only reported; the page gives the
+257012 species of maximal pairs with non-trivial symmetry and a file of mate counts instead.
+
+Further files hold random pairs of MOLS of order 10, a pair of order 10 sharing 7 common transversals,
+non-extendible pairs of orders 10, 14 and 18, sets of MOLS realising every possible parity (from
+Francetić, Herke and Wanless), and the 18526320 species of pairs of MOLS of order 10 satisfying a
+non-trivial relation, with the templates and decompression program from Gill and Wanless. Files use
+Wanless's Latin square text format; nothing in a file marks where one set of MOLS ends and the next
+begins.

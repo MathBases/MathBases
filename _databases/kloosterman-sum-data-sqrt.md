@@ -1,0 +1,35 @@
+---
+id: kloosterman-sum-data-sqrt
+location: "https://people.maths.bris.ac.uk/~maarb/papers/klsum/"
+title: "Kloosterman sum calculations"
+area:
+  - number theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - binary
+verification: heuristic
+size: 20000008
+is_compressed: false
+code_location: "https://people.maths.bris.ac.uk/~maarb/papers/klsum/klsum.c"
+last_checked: 2026-12-17
+short_description: "Normalised Kloosterman sums S(1,1;p)/sqrt(p) over primes p, as a binary file of IEEE doubles, with the C and NASM code that computed them."
+authors:
+  - name: Andrew R. Booker
+    homepage: "http://www.maths.bris.ac.uk/~maarb/"
+companion_papers:
+  - "10.1080/10586458.2000.10504660"
+badges:
+  - downloadable
+  - has_code
+---
+
+Data and source code accompanying Booker's paper "A test for identifying Fourier coefficients of automorphic
+forms and application to Kloosterman sums" (Experimental Mathematics, 2000). The data file holds the
+normalised Kloosterman sums S(1,1;p)/sqrt(p) for primes p in order, stored as little-endian IEEE double
+precision numbers (about 20 MB).
+
+The page also gives the C and NASM source (`klsum.c`, `util.nasm`) used to compute the sums and `check.c`
+for computing the test statistic S_Y of the paper. The page does not state the range of primes covered.

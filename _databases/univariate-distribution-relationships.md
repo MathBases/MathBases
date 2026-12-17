@@ -1,0 +1,53 @@
+---
+id: univariate-distribution-relationships
+location: "https://www.math.wm.edu/~leemis/chart/UDR/UDR.html"
+title: "Univariate Distribution Relationships"
+area:
+  - probability
+  - statistics
+kind: knowledge base
+compiled_by: curated
+audience:
+  - research
+  - education
+access:
+  - PDF
+format:
+  - HTML
+  - PDF
+num_objects: 76
+related:
+  - id: distributome
+    relation: overlaps
+last_checked: 2026-12-17
+completeness: >
+  76 univariate distributions (19 discrete, 57 continuous); the About page lists
+  known errors, unproven properties and relationships, and distributions not on the chart.
+short_description: "An interactive chart of 76 univariate probability distributions and the special-case, transformation, limiting and Bayesian relationships between them."
+authors:
+  - name: Lawrence Leemis
+  - name: Daniel Luckett
+  - name: Austin Powell
+  - name: Jackie Taber
+  - name: Peter Vermeer
+references:
+  - doi: 10.1198/000313008X270448
+badges:
+  - content_documentation2
+  - completeness_guarantee
+  - provenance
+  - data_validation
+  - collaborative
+---
+
+An interactive version of the chart of univariate distribution relationships by Leemis and McQueston
+(The American Statistician, 2008), developed at William & Mary. The chart shows 76 distributions, 19
+discrete and 57 continuous. Solid arrows mark special cases and transformations, dashed arrows limiting
+relationships and dotted arrows Bayesian relationships; letters under each name flag closure properties
+(convolution, memorylessness, inverse, linear combination, minimum, product, residual, scaling, variate
+generation, maximum).
+
+Each distribution links to a PDF sheet with alternative functional forms and its mean, variance, skewness
+and kurtosis, and arrows and properties link to PDF proofs where one exists. The About page lists
+incorrect and unproven properties and relationships found since publication, and a partial list of
+distributions not on the chart.

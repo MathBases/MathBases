@@ -1,0 +1,62 @@
+---
+id: foster-census-cubic-edge-transitive-graphs
+location: "https://fostercensus.graphsym.net/"
+title: "Foster Census: census of cubic edge-transitive graphs"
+area:
+  - combinatorics
+  - group theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - graph6
+  - Magma
+  - plain text
+software:
+  - Magma
+license: CC-BY-4.0
+num_objects: 4858
+num_datasets: 2
+mirrors:
+  - "https://doi.org/10.5281/zenodo.20609902"
+last_checked: 2026-12-17
+completeness: "All cubic edge-transitive graphs (arc-transitive and semisymmetric) on at most 10000 vertices."
+short_description: "All cubic arc-transitive and semisymmetric graphs on at most 10000 vertices, in sparse6, as Magma packages, and as LCF codes, with tables of invariants."
+authors:
+  - name: Marston Conder
+    homepage: "https://www.math.auckland.ac.nz/~conder/"
+  - name: Primož Potočnik
+    homepage: "https://users.fmf.uni-lj.si/potocnik/"
+companion_papers:
+  - "2502.02250"
+  - "2606.21941"
+references:
+  - doi: "10.1016/j.jalgebra.2025.07.035"
+badges:
+  - citable2
+  - has_labels
+  - downloadable3
+  - cas_connection2
+  - has_license2
+  - content_documentation2
+  - schema
+  - completeness_guarantee2
+  - provenance
+  - archived2
+---
+
+The list of all cubic edge-transitive graphs on at most 10000 vertices: 3815 arc-transitive graphs,
+named CAT(n,i), and 1043 semisymmetric graphs, named CSS(n,i), where n is the order and i an index.
+The census extends Foster's collection, the Conder-Dobcsányi census up to 768 vertices, and the
+census of cubic semisymmetric graphs up to 768 vertices by Conder, Malnič, Marušič and Potočnik.
+
+The graphs are available as a zip file of sparse6 files `CAT_n.s6` and `CSS_n.s6` (one graph per line,
+written by nauty 2.8.8), and as two Magma packages with usage instructions. Two further files give an
+LCF code for every Hamiltonian graph (all except the Petersen and Coxeter graphs), marked `!` when the
+code is proved to show the largest possible rotational symmetry and `?` otherwise (98 arc-transitive
+graphs, the smallest on 2304 vertices). Tables list the bipartiteness, girth, diameter, Cayley
+property, vertex-stabiliser order and type of each graph.
+
+The same graphs and LCF codes, with semiregular automorphism data, are deposited on Zenodo (CC BY 4.0)
+by Conder, Gregor Potočnik and Primož Potočnik.

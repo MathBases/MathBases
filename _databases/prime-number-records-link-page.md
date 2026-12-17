@@ -1,0 +1,25 @@
+---
+id: prime-number-records-link-page
+location: "https://irvinemclean.com/maths/pfrecs.htm"
+title: "Prime Number Records"
+area:
+  - number theory
+kind: link list
+compiled_by: curated
+audience:
+  - research
+  - recreational
+last_checked: 2026-12-17
+short_description: "A page of links to the Prime Pages top-twenty lists and specialist sites tracking record primes of particular forms."
+---
+
+A single page that directs readers to the sites keeping records for particular kinds of primes,
+rather than keeping its own tables. For each category it links the Prime Pages top-twenty list
+and, where one exists, a specialist project page.
+
+The categories are primes in general, Mersenne, Proth, generalized Fermat, twin, Cullen and
+Woodall (and generalized versions), Sophie Germain and Cunningham primes, Cunningham chains,
+bi-twins, factorial, multifactorial and primorial primes, primes in arithmetic progression and
+consecutive primes in arithmetic progression, prime gaps, probable primes, and numbers of the form
+x^y + y^x. Many of the links point to addresses that have since moved (the Prime Pages links use
+the old primes.utm.edu host); the server reports the page as last modified in 2013.

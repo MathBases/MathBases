@@ -1,0 +1,57 @@
+---
+id: permpal-permutation-pattern-avoidance-library
+location: "https://permpal.com/"
+title: "PermPAL: the Permutation Pattern Avoidance Library"
+area:
+  - combinatorics
+kind: dataset
+compiled_by: computed
+access:
+  - search
+  - download
+searchable: true
+format:
+  - JSON
+verification: proven
+num_objects: 24454
+code_location: "https://github.com/PermutaTriangle/Tilings"
+last_checked: 2026-12-17
+short_description: "A database of 24,454 permutation classes with automatically found combinatorial specifications, generating functions and counting sequences."
+authors:
+  - name: Michael H. Albert
+  - name: Christian Bean
+  - name: Anders Claesson
+  - name: Émile Nadeau
+  - name: Jay Pantone
+  - name: Henning Ulfarsson
+companion_papers:
+  - "2202.07715"
+related:
+  - id: permutation-pattern-avoidance
+    relation: overlaps
+badges:
+  - citable
+  - has_labels
+  - downloadable
+  - cas_connection
+  - has_code2
+  - content_documentation
+  - provenance2
+  - collaborative
+---
+
+PermPAL is a database of theorems about permutation classes Av(B) found by the Combinatorial Exploration
+framework, which produces rigorously verified combinatorial specifications. The site states that it holds
+24,454 permutation classes with automatically found specifications, including all 56 symmetry classes
+avoiding two patterns of length 4, all 317 symmetry classes avoiding three patterns of length 4, and 6
+of the 7 principal classes of length 4.
+
+Each class has a page, addressed by its basis, with the first terms of the counting sequence (with a link
+to search the OEIS), a heatmap of uniformly sampled permutations, and one or more specifications. For
+each specification the page records the strategy pack used, the date it was found and the time taken,
+the proof tree, and the system of equations for the generating function, which can be copied as LaTeX,
+Maple or SymPy; the specification itself can be copied as JSON, and raw data for each class can be
+viewed. The search lets users look up classes by basis and find Wilf-equivalent classes.
+
+The code is in the open-source Python packages comb_spec_searcher and Tilings (BSD-3-Clause). The home
+page asks users to cite the Memoirs of the AMS paper on Combinatorial Exploration and the library itself.

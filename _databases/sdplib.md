@@ -1,0 +1,45 @@
+---
+id: sdplib
+location: "http://euler.nmt.edu/~brian/sdplib/sdplib.html"
+title: SDPLIB
+area:
+  - optimization and control
+kind: dataset
+compiled_by: curated
+access:
+  - download
+format:
+  - plain text
+num_objects: 92
+mirrors:
+  - "https://github.com/vsdp/SDPLIB"
+last_checked: 2026-12-17
+completeness: >
+  Version 1.2 (June 1999): 92 problems; hinf37 was removed as identical to hinf9.
+short_description: "A library of 92 semidefinite programming test problems in SDPA sparse format, with optimal objective values."
+authors:
+  - name: Brian Borchers
+companion_papers:
+  - "10.1080/10556789908805769"
+badges:
+  - citable
+  - versioned2
+  - downloadable3
+  - content_documentation2
+  - schema2
+  - provenance2
+  - data_validation
+  - archived
+  - collaborative
+---
+
+SDPLIB 1.2 is a collection of 92 semidefinite programming test problems, all stored in the SDPA
+sparse format, which the library documents. A table gives, for each problem, the number of
+constraints m, the matrix size n and the optimal objective value computed by SDPA and cross-checked
+against results from the problem originators; four problems are primal or dual infeasible.
+
+The problems come from truss topology design, control and system theory, graph equipartition and
+partitioning, max cut, Lovász theta, quadratic assignment, box-constrained quadratic programming
+relaxations, and linear matrix inequalities; notes give the contributor and source of each family.
+The whole library can be downloaded as one archive, and a page of solutions is provided. The GitHub
+mirror `vsdp/SDPLIB` presents the same problems and records a corrected optimal value for `qap10`.

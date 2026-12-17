@@ -1,0 +1,35 @@
+---
+id: john-burkardt-datasets
+location: "https://people.math.sc.edu/Burkardt/datasets/datasets.html"
+title: "John Burkardt's datasets"
+area:
+  - numerical analysis
+  - statistics
+kind: collection
+compiled_by: curated
+audience:
+  - research
+  - education
+access:
+  - download
+format:
+  - plain text
+num_datasets: 158
+last_checked: 2026-12-17
+short_description: "158 small dataset directories for testing numerical software: quadrature rules, sparse grids, quasi-random sequences, meshes, optimization test problems and assorted data."
+authors:
+  - name: John Burkardt
+badges:
+  - downloadable
+  - content_documentation
+---
+
+An index of 158 dataset directories assembled by John Burkardt, each with its own page describing the files and their format. Most are small text files intended for testing and teaching numerical software. They include:
+
+- quadrature rules: 22 directories of one- and multidimensional rules (Gauss-Legendre, Hermite, Laguerre, Jacobi, Gegenbauer, Clenshaw-Curtis, Patterson, rules on triangles, tetrahedra, pyramids and wedges), stored as weight, abscissa and region files;
+- sparse grid rules of many types and sphere rules (Lebedev, designs, maximum-determinant points);
+- quasi-random and space-filling point sets (Halton, Hammersley, Faure, Sobol, Niederreiter, van der Corput, Latin hypercube, centroidal Voronoi tessellations);
+- meshes and triangulations, and test problems for knapsack, bin packing, subset sum, TSP and other optimization problems;
+- non-mathematical data (images, text, census and historical data) for statistics and teaching.
+
+The index was last revised on 24 April 2019. Individual directory pages state their own licensing; the quadrature-rule directory, for example, says its files are distributed under the GNU LGPL.

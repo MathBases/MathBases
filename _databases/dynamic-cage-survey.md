@@ -1,0 +1,45 @@
+---
+id: dynamic-cage-survey
+location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS16"
+title: "Dynamic Cage Survey"
+area:
+  - combinatorics
+kind: record table
+compiled_by: curated
+access:
+  - PDF
+format:
+  - PDF
+start_date: 2008
+last_checked: 2026-12-17
+short_description: "Survey of (k,g)-cages listing all known cages and tables of the current best lower and upper bounds on cage orders n(k,g)."
+authors:
+  - name: Geoffrey Exoo
+  - name: Robert Jajcay
+companion_papers:
+  - "10.37236/37"
+related:
+  - id: electronic-journal-combinatorics-dynamic-surveys
+    relation: part of
+  - id: cages
+    relation: overlaps
+completeness: >
+  Lists all cages known at the time of the 2013 edition; bound tables cover trivalent cages of girth up
+  to 32, girth-5 and girth-6 cages, and a summary of upper bounds for n(k,g).
+badges:
+  - citable
+  - versioned
+  - content_documentation
+  - completeness_guarantee
+  - provenance2
+---
+
+A (k,g)-cage is a k-regular graph of girth g of minimum order. This Dynamic Survey of the Electronic
+Journal of Combinatorics presents the main theorems, lists all known cages (with descriptions of the
+small ones such as the Petersen, Heawood, McGee, Tutte-Coxeter, Balaban, Benson, Robertson and
+Hoffman-Singleton graphs), and describes most of the relevant constructions.
+
+Its tables give known trivalent cages and known girth-5 cages with the number of cages of each order,
+lower and upper bounds for trivalent cages up to girth 32 with the source of each upper bound, bounds
+for girth 5 and girth 6, a summary of upper bounds for n(k,g), and cubic vertex-transitive and Cayley
+cages. The third version (Jul 26, 2013) is a 55-page PDF; earlier versions date from 2008 and 2011.

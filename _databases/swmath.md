@@ -1,0 +1,27 @@
+---
+id: swmath
+location: "https://zbmath.org/software/"
+title: "swMATH"
+area:
+  - general mathematics
+kind: link list
+compiled_by: curated
+access:
+  - search
+searchable: true
+short_description: "Information service for mathematical software, now part of zbMATH Open, linking each software package to the publications in zbMATH Open that use or cite it."
+companion_papers:
+  - "1306.1036"
+references:
+  - url: "https://swmath.org/"
+related:
+  - id: zbmath-open
+    relation: part of
+---
+
+swMATH indexes mathematical software. Each package has a record with its homepage, authors, keywords, MSC
+classification, related software and the zbMATH Open documents that refer to it. The service was introduced in
+2013 by Bönisch, Brickenstein, Chrapary, Greuel and coauthors.
+
+The former address swmath.org now redirects to the software search of zbMATH Open, where swMATH has been integrated.
+The Oberwolfach References on Mathematical Software (orms.mfo.de) redirects to the same place.

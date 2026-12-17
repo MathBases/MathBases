@@ -1,0 +1,37 @@
+---
+id: diophantine-rational-sextuples-lists
+location: "https://doi.org/10.5281/zenodo.13362704"
+title: "2001 Diophantine Sextuples of Low Height"
+area:
+  - number theory
+kind: dataset
+compiled_by:
+  - computed
+  - curated
+access:
+  - download
+format:
+  - plain text
+num_objects: 2001
+size: 255100
+start_date: 2024
+last_checked: 2026-12-17
+short_description: "A list of 2001 rational Diophantine sextuples of low height (six rationals such that the product of any two, plus one, is a square), with a classification and the discoverer of each."
+authors:
+  - name: Randall Rathbun
+    orcid: "https://orcid.org/0000-0002-8404-1576"
+badges:
+  - citable2
+  - versioned
+  - downloadable2
+  - provenance2
+  - archived2
+---
+
+A rational Diophantine sextuple is a set of six rationals such that the product of any two of them, plus
+one, is a square, for example {5/4, 5/36, 32/9, 189/4, 665/1521, 3213/676}. This deposit collects 2001
+such sextuples of low height, both previously known ones (from searches by Phil Gibbs, Andrej Dujella and
+others) and newly found ones, in a single plain-text file of about 255 kB. Each sextuple is given with a
+classification and the name of its discoverer.
+
+The record states no license and no paper.

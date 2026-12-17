@@ -1,0 +1,18 @@
+---
+id: lifewiki
+location: "https://conwaylife.com/wiki/Main_Page"
+title: "LifeWiki"
+area:
+  - combinatorics
+  - dynamical systems
+kind: knowledge base
+compiled_by: community
+audience:
+  - research
+  - recreational
+short_description: "Community wiki about Conway's Game of Life and other cellular automata, with articles on individual patterns."
+---
+
+LifeWiki is the wiki of the ConwayLife.com community, with articles on Conway's Game of Life, other
+cellular automata, and individual patterns. Catagolue, for example, links to its article on the history of
+Catagolue and its tutorial on contributing to Catagolue.

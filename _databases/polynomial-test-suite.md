@@ -1,0 +1,43 @@
+---
+id: polynomial-test-suite
+location: "https://www-sop.inria.fr/saga/POL/"
+title: "Polynomial test suite"
+area:
+  - commutative algebra
+  - numerical analysis
+kind: collection
+compiled_by: curated
+access:
+  - download
+software:
+  - Maple
+format:
+  - Maple
+  - PostScript
+  - HTML
+num_objects: 65
+num_datasets: 3
+last_checked: 2026-12-17
+short_description: "Benchmark collection of univariate and multivariate polynomial systems, including the PoSSo test suite, each with its origin and references, in LaTeX, PostScript and Maple formats."
+authors:
+  - name: Dario Bini
+  - name: Bernard Mourrain
+badges:
+  - downloadable
+  - content_documentation
+  - provenance2
+---
+
+A collection of polynomial equations and systems for illustrating, comparing and evaluating methods for
+solving polynomial systems, assembled under the European FRISCO project. It has three lists:
+
+- univariate polynomials (16 entries, such as Wilkinson's, Mignotte-like and Kameny polynomials, and
+  polynomials with large coefficients or clustered roots);
+- multivariate polynomial systems (17 entries, such as cyclic n-roots, Katsura, Caprasse, the cyclohexane,
+  parallel robots and Schubert conditions);
+- further multivariate examples from the PoSSo test suite (32 entries, marked as still needing fixes).
+
+Each entry has a page giving its characteristics, the problem, a solution where known, and references for
+its origin. Entries come with LaTeX, PostScript or DVI descriptions, and many have the equations in Maple
+format. The counts above were
+read off the index pages.

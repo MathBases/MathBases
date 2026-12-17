@@ -1,0 +1,52 @@
+---
+id: miplib-2017
+location: "https://miplib.zib.de/"
+title: "MIPLIB 2017 - The Mixed Integer Programming Library"
+area:
+  - optimization and control
+kind: record table
+compiled_by:
+  - curated
+  - community
+access:
+  - download
+num_objects: 1065
+size: 3500000000
+is_compressed: true
+contact_email: miplibsolutions@zib.de
+authors:
+  - name: Ambros Gleixner
+    homepage: "https://www.zib.de/gleixner"
+  - name: Mark Turner
+    homepage: "https://www.zib.de/de/members/turner"
+companion_papers:
+  - "10.1007/s12532-020-00194-3"
+last_checked: 2026-12-17
+short_description: "The sixth edition of the standard library of mixed integer programming instances, with 1065 instances, a 240-instance benchmark set, and best known solutions updated as records fall."
+badges:
+  - citable
+  - versioned2
+  - has_labels
+  - downloadable2
+  - has_code
+  - content_documentation2
+  - schema
+  - provenance2
+  - data_validation
+  - collaborative2
+---
+
+MIPLIB is the standard test library of pure and mixed integer linear programs, started in 1992 by
+Bixby, Boyd and Indovina. The 2017 edition, compiled by ZIB with academic and commercial solver
+developers, has a Collection Set of 1065 instances and a Benchmark Set of 240 instances solvable
+by current codes; the selection methodology is described in the companion paper.
+
+Each instance has a page with its size statistics, submitter, group, tags, status (easy, hard,
+open, infeasible) and objective value, with the model and known solutions available for download.
+The download page provides the full collection (3.5 GB zip) and benchmark set, test files listing
+the instances of each subset, versioned `.solu` files of optimal or best known objective values,
+run scripts and a solution checker.
+
+New solutions to open instances are collected by email and released as periodic updates; the
+news log and changelog record each release (version 38 of the solution file in December 2026).
+The site notes that some data was converted or typed in by hand and asks users to report errors.

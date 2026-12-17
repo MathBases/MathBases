@@ -1,0 +1,46 @@
+---
+id: openimage-explicit-adelic-images-elliptic-curves
+location: "https://github.com/davidzywina/OpenImage"
+title: "OpenImage: explicit adelic images for elliptic curves over Q"
+area:
+  - number theory
+  - group theory
+kind: tool
+compiled_by: computed
+access:
+  - download
+software:
+  - Magma
+format:
+  - Magma
+license: MIT
+related:
+  - id: modular-curves-prime-power-level-infinitely
+    relation: derived from
+start_date: 2022
+last_checked: 2026-12-17
+short_description: "Magma code and precomputed modular curve data that compute the adelic Galois image of any non-CM elliptic curve over Q."
+authors:
+  - name: David Zywina
+companion_papers:
+  - "2206.14959"
+badges:
+  - downloadable
+  - cas_connection2
+  - has_license2
+  - has_code2
+  - content_documentation
+  - provenance2
+  - collaborative
+---
+
+Code for "Explicit open images for elliptic curves over Q". The function `FindOpenImage` takes a
+non-CM elliptic curve E over Q and returns its adelic Galois image as an open subgroup of
+GL(2, Zhat), given by its image in GL(2, Z/NZ) at its level N, with its index and its intersection
+with SL(2, Zhat). Magma 2.27 or later is needed to read the data files.
+
+The precomputed data files hold agreeable groups and models of the associated modular curves,
+agreeable closures and Galois images for the 81 exceptional j-invariants, and Frobenius data for
+primes up to 101. The `SZ-data` folder holds the groups of prime-power level from Sutherland and
+Zywina's "Modular curves of prime-power level with infinitely many rational points", used as a
+starting point; the precomputation folders document how each data file was produced.

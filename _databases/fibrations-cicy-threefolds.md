@@ -1,0 +1,52 @@
+---
+id: fibrations-cicy-threefolds
+location: "http://www1.phys.vt.edu/cicydata/"
+title: "The favorable CICY list and its fibrations"
+area:
+  - algebraic geometry
+  - mathematical physics
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - Mathematica
+format:
+  - Mathematica
+num_datasets: 2
+size: 15528304
+start_date: 2017
+last_checked: 2026-12-17
+completeness: "Favorable descriptions for all 7,890 CICY threefolds except 48, which are given in products of almost del Pezzo surfaces; obvious fibrations for 7,868 configurations, the 22 direct product CICYs being excluded."
+short_description: "Favorable configuration matrices, Hodge data and second Chern classes for the complete intersection Calabi-Yau threefolds, and their obvious genus one and K3 fibrations."
+authors:
+  - name: Lara B. Anderson
+  - name: Xin Gao
+  - name: James Gray
+  - name: Seung-Joo Lee
+companion_papers:
+  - "1708.07907"
+references:
+  - doi: 10.1007/JHEP10(2017)077
+related:
+  - id: list-complete-intersection-calabi-yau-three
+    relation: derived from
+badges:
+  - citable
+  - downloadable2
+  - content_documentation
+  - completeness_guarantee
+  - provenance
+---
+
+Data for "Fibrations in CICY threefolds" by Anderson, Gao, Gray and Lee. The favorable CICY list (a
+Mathematica-readable text file, about 3 MB) replaces non-favorable configuration matrices of the
+complete intersection Calabi-Yau threefolds by favorable ones; a favorable configuration was found for
+all but 48 CICYs, which are instead described in products of almost del Pezzo surfaces. Hodge data and
+the second Chern class are included, with a flag for whether the Kähler cone is the one induced from
+the ambient space.
+
+A second file (about 12.5 MB) lists the obvious fibrations visible from the configuration matrices:
+elliptic (genus one) and K3 fibrations and their nestings, for 7,868 configurations. Its format is
+described in Appendix E of the paper. According to the paper there are 139,597 obvious genus one
+fibrations, 30,974 obvious K3 fibrations and 208,987 nested combinations.

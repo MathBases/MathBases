@@ -1,0 +1,51 @@
+---
+id: alphaevolve-repository-problems
+location: "https://github.com/google-deepmind/alphaevolve_repository_of_problems"
+title: "Mathematical Problem Repository for AlphaEvolve"
+area:
+  - combinatorics
+  - classical analysis and ODEs
+  - metric geometry
+  - number theory
+kind: record table
+compiled_by: computed
+access:
+  - download
+software:
+  - Python
+format:
+  - HTML
+  - JSON
+  - Python
+num_objects: 67
+code_location: "https://github.com/google-deepmind/alphaevolve_repository_of_problems"
+mirrors:
+  - "https://google-deepmind.github.io/alphaevolve_repository_of_problems/"
+start_date: 2025
+last_checked: 2026-12-17
+short_description: "Problem pages and Colab notebooks for the 67 problems in analysis, combinatorics, geometry and number theory attacked with AlphaEvolve, with the evolved programs, verification code and a status table against the literature."
+authors:
+  - name: Bogdan Georgiev
+  - name: Javier Gómez-Serrano
+  - name: Terence Tao
+  - name: Adam Zsolt Wagner
+companion_papers:
+  - "2511.02864"
+badges:
+  - citable
+  - has_license
+  - has_code2
+  - content_documentation
+  - data_validation
+  - collaborative2
+---
+
+Companion repository of "Mathematical exploration and discovery at scale". It has a web page for each of the
+67 problems considered in the paper, and Colab notebooks for many of them containing the prompt, the
+verification code, the initial program, the final evolved programs and analysis code. The constructions are
+mostly contained in these notebooks. The file `status.json` sorts the problems into categories such as
+"world record" and "former record" against the literature, summarised in a status graphic.
+
+The repository describes itself as live and expects to grow; comments and pull requests are invited, and
+contributions are reviewed under Google's contributor licence agreement. Software is under Apache-2.0 and other
+materials under CC-BY-4.0. The code to run AlphaEvolve itself is not included.

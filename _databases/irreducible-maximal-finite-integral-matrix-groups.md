@@ -1,0 +1,51 @@
+---
+id: irreducible-maximal-finite-integral-matrix-groups
+location: "https://docs.gap-system.org/doc/ref/chap50.html"
+title: "GAP library of irreducible maximal finite integral matrix groups"
+area:
+  - group theory
+  - number theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - GAP
+format:
+  - GAP
+license: GPL-2.0-or-later
+code_location: "https://github.com/gap-system/gap/tree/master/grp"
+last_checked: 2026-12-17
+completeness: >
+  Q-class representatives of all irreducible maximal finite integral matrix groups of dimension at most
+  31, and Z-class representatives for dimension at most 11 and for dimensions 13, 17, 19 and 23.
+short_description: "Library in the GAP core system of the irreducible maximal finite subgroups of GL_n(Z) for n at most 31, by Plesken, Pohst, Souvignier and Nebe"
+authors:
+  - name: Wilhelm Plesken
+  - name: Michael Pohst
+  - name: Bernd Souvignier
+  - name: Gabriele Nebe
+badges:
+  - has_labels
+  - downloadable2
+  - cas_connection2
+  - has_license3
+  - content_documentation2
+  - schema
+  - completeness_guarantee2
+  - provenance2
+  - collaborative
+---
+
+A library in the GAP core system (section 50.7 of the reference manual) of irreducible maximal finite
+(i.m.f.) integral matrix groups. It contains Q-class representatives of all such groups of dimension at
+most 31, and Z-class representatives for those of dimension at most 11 or of dimension 13, 17, 19 or 23.
+Each group is given as the automorphism group of a positive definite integral quadratic form on a lattice.
+
+The manual records the source of each range: Plesken and Pohst's 1979 computations for dimensions 2 to
+9, Souvignier for the Z-classes in dimension 10, recomputation from Plesken's circulant Gram matrices
+for dimensions 11, 13 and 17, Plesken for dimensions 19 and 23, and Nebe for the Q-classes of non-prime
+dimensions 12 to 24 and of dimensions 25 to 31. `ImfMatrixGroup` constructs a group, and `ImfInvariants`
+and `DisplayImfInvariants` return Z-class invariants such as group size, isomorphism type, elementary
+divisors of the Gram matrix, minimal norm and orbit sizes of short vectors, without constructing the
+group. The data files are `grp/imf*.grp` in the GAP source.

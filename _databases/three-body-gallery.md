@@ -1,0 +1,46 @@
+---
+id: three-body-gallery
+location: "http://suki.ipb.ac.rs/3body/"
+title: "Three-Body Gallery"
+area:
+  - dynamical systems
+  - mathematical physics
+kind: gallery
+compiled_by: computed
+license: other
+license_note: "Images and data from the gallery may be copied and used, with credit given by citing the gallery page and Šuvakov and Dmitrašinović, Phys. Rev. Lett. 110 (2013) 114301."
+start_date: 2013
+accessible: false
+mirrors:
+  - "https://web.archive.org/web/20260606193512/http://three-body.ipb.ac.rs/"
+last_checked: 2026-12-17
+short_description: "Gallery of planar periodic three-body orbits with initial conditions, periods, free-group words and animations on the shape sphere and in real space."
+authors:
+  - name: Milovan Šuvakov
+    homepage: "https://milovan.suvakov.com/"
+    orcid: "https://orcid.org/0000-0002-5839-9611"
+  - name: V. Dmitrašinović
+companion_papers:
+  - "1303.0181"
+  - "1312.7002"
+  - "1705.03728"
+badges:
+  - citable
+  - has_license
+  - content_documentation
+  - provenance2
+---
+
+A gallery from the Institute of Physics Belgrade of periodic orbits of the planar Newtonian
+three-body problem. Each orbit page gives its name, year of discovery, free-group
+element (the topological class of the orbit on the shape sphere), period, energy, angular momentum,
+initial positions and velocities, and a reference, with animations on the shape sphere and in real
+space. The main page lists the figure-eight orbit, the families found by Šuvakov and Dmitrašinović
+(butterfly, moth, dragonfly, bumblebee, goggles, yarn, yin-yang and others), and further pages on
+B-H-H orbits, orbit sequences (arXiv:1705.03728) and orbits found by
+Matthew Sheen.
+
+The gallery moved from suki.ipb.ac.rs/3body to three-body.ipb.ac.rs. On 2026-12-17 the old
+address redirected to Šuvakov's personal home page, where /3body/ was an empty page, and
+three-body.ipb.ac.rs redirected to an unrelated site; archived copies remain on the Wayback
+Machine.

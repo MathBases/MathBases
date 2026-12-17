@@ -1,0 +1,40 @@
+---
+id: bounds-mixed-binary-ternary-codes
+location: "https://aeb.win.tue.nl/codes/23codes.html"
+title: "Bounds on mixed binary/ternary codes"
+area:
+  - combinatorics
+  - information theory
+kind: record table
+compiled_by: curated
+format:
+  - HTML
+last_checked: 2026-12-17
+completeness: >
+  Lower and upper bounds on N(m,n,d) for m > 0 binary and n > 0 ternary coordinates, minimum distance d = 3 to 10, and
+  m + n at most 14. The cases d at most 2 and d at least m+n-1 are settled and not tabulated.
+short_description: "Tables of lower and upper bounds on N(m,n,d), the largest size of a code with m binary and n ternary coordinates and minimum distance d, for d = 3 to 10 and m + n up to 14."
+authors:
+  - name: Andries Brouwer
+    homepage: "https://aeb.win.tue.nl/"
+  - name: Harri Hämäläinen
+  - name: Patric Östergård
+  - name: Neil Sloane
+companion_papers:
+  - "10.1109/18.651001"
+references:
+  - arxiv: "1606.06930"
+badges:
+  - content_documentation2
+  - completeness_guarantee
+  - provenance2
+---
+
+N(m,n,d) is the maximum number of vectors of length m+n, with m binary and n ternary coordinates, at mutual Hamming
+distance at least d. The tables copy those of Brouwer, Hämäläinen, Östergård and Sloane (IEEE Trans. Inf. Th. 1998) and
+add later improvements, with one table per minimum distance d = 3, ..., 10, rows indexed by m and columns by n.
+
+Colours mark the source of each value: corrected lower bounds after two errors found in the 1998 paper, improved lower
+bounds from explicit constructions (many from a Spanish football-pool forum), and upper bounds from Litjens's semidefinite
+programming bounds; the values for m + n = 14 were added later. Notes under each table explain the changes. Purely binary
+and purely ternary codes are covered on separate pages.

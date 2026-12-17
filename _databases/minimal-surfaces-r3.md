@@ -1,0 +1,33 @@
+---
+id: minimal-surfaces-r3
+location: "https://home.hiroshima-u.ac.jp/fujimori/min_inR3.html"
+title: "Minimal Surfaces in R^3 (Minimal Surface Gallery)"
+area:
+  - differential geometry
+kind: gallery
+compiled_by: curated
+audience:
+  - research
+  - education
+format:
+  - HTML
+num_objects: 29
+last_checked: 2026-12-17
+short_description: "Gallery of 29 classical and recent minimal surfaces in R^3, each with its Weierstrass data and an interactive 3D model."
+authors:
+  - name: Shoichi Fujimori
+badges:
+  - content_documentation2
+---
+
+A gallery of minimal surfaces in Euclidean 3-space, arranged by the century in which they were found (18th to
+21st). It starts from the Weierstrass representation and gives, for each surface, the Riemann surface M and the
+Weierstrass data (g, η), together with one or more interactive X3D models that can be rotated and scaled in the
+browser.
+
+The 29 pages include the catenoid and helicoid; Scherk's five surfaces and their associate family, the Enneper
+and Riemann surfaces and the Schwarz P family; non-orientable examples (Möbius strips, Kusner's projective
+planes, López-Martín Klein bottles); Jorge-Meeks n-noids, Xu's icosahedral surface, finite Riemann examples,
+the Chen-Gackstatter, Costa-Hoffman-Meeks and double Enneper families; Karcher saddle towers, Wei's surface and
+Schoen's I-WP surface; and two 21st-century examples by Fujimori with Shoda and with Weber. An older gallery by
+the same author is linked from the page.

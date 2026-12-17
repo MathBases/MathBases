@@ -1,0 +1,35 @@
+---
+id: minimal-lennard-jones-potential-clusters
+location: "http://neilsloane.com/lennardjones/index.html"
+title: "Arrangements of points on a sphere with minimal Lennard-Jones potential"
+area:
+  - metric geometry
+  - mathematical physics
+kind: record table
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+verification: heuristic
+num_objects: 72
+last_checked: 2026-12-17
+short_description: "The best arrangements found by Hardin and Sloane of n = 4 to 75 points on the sphere in 3 dimensions minimising the Lennard-Jones potential, with coordinates."
+authors:
+  - name: R. H. Hardin
+  - name: N. J. A. Sloane
+    homepage: "http://NeilSloane.com/"
+related:
+  - id: cambridge-energy-landscape-database
+    relation: superseded by
+references:
+  - doi: "10.1007/BF02570704"
+badges:
+  - downloadable2
+  - content_documentation
+  - provenance
+---
+
+A library of the best ways known to Hardin and Sloane to place n points on a sphere in 3 dimensions so as to minimise the Lennard-Jones potential, the sum over pairs of dist(P_i, P_j)^(-12) − 2 dist(P_i, P_j)^(-6), for n from 4 to 75. The index page lists the potential for each n (copyright 1994), and the `dim3/` directory has one text file of coordinates per configuration (`lj.3.n.txt`). The page cites the paper on minimal-energy clusters of hard spheres by Sloane, Hardin, Duff and Conway.
+
+Henry Cohn, who now maintains Sloane's tables of point configurations on spheres, states that the Coulomb and Lennard-Jones tables have been superseded by the Cambridge Energy Landscape Database.

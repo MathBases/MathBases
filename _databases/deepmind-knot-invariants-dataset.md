@@ -1,0 +1,54 @@
+---
+id: deepmind-knot-invariants-dataset
+location: "https://storage.googleapis.com/storage/v1/b/maths_conjectures/o?prefix=knot_theory/"
+title: "DeepMind knot invariants dataset (signature and cusp geometry)"
+area:
+  - geometric topology
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - Python
+format:
+  - CSV
+  - binary
+license: CC-BY-4.0
+num_datasets: 7
+size: 1332346599
+start_date: 2021
+end_date: 2021
+code_location: "https://github.com/google-deepmind/mathematics_conjectures"
+last_checked: 2026-12-17
+short_description: "Hyperbolic invariants and signatures of large samples of knots, used with machine learning to discover the natural slope inequality."
+authors:
+  - name: Alex Davies
+  - name: András Juhász
+  - name: Marc Lackenby
+  - name: Nenad Tomasev
+companion_papers:
+  - "2111.15323"
+  - "10.1038/s41586-021-04086-x"
+references:
+  - doi: 10.2140/gt.2024.28.2313
+badges:
+  - downloadable2
+  - has_license2
+  - has_code2
+  - schema
+  - provenance
+---
+
+A public Google Cloud Storage folder with the knot theory data behind "Advancing mathematics by guiding
+human intuition with AI" (Nature, 2021) and "The signature and cusp geometry of hyperbolic knots". The
+main file, `knot_theory_invariants.csv` (about 51 MB), has one row per knot with geometric invariants
+(volume, Chern-Simons invariant, cusp volume, longitudinal and meridional translations, injectivity
+radius, short geodesic, torsion degrees, symmetry group indicators) and the signature, which the paper's
+network was trained to predict.
+
+The folder also holds `regina_dataset.csv` (about 626 MB), `random_large_v2.csv`,
+`generated_hyperbolic_and_homology_invariants_small.csv`, `homology_and_hyperbolic_invariants.csv` and
+two Python pickles `knots_random_extended*.pickle`, about 1.3 GB in all. The colab notebook
+`knot_theory.ipynb` in the GitHub repository loads the main CSV and reproduces the paper's analysis; it
+refers to KnotInfo for definitions of the invariants. The repository README states that all data are
+licensed under CC BY 4.0.

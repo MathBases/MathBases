@@ -1,0 +1,57 @@
+---
+id: tomlib-gap-library-tables-marks
+location: "https://gap-packages.github.io/tomlib/"
+title: "TomLib: The GAP Library of Tables of Marks"
+area:
+  - group theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - GAP
+format:
+  - GAP
+license: GPL-2.0-or-later
+code_location: "https://github.com/gap-packages/tomlib"
+mirrors:
+  - "https://github.com/gap-packages/tomlib"
+last_checked: 2026-12-17
+completeness: >
+  Tables of marks of the alternating groups A5 to A13, the symmetric groups S4 to S13,
+  L2(n) for the values of n up to 125 listed in the manual, several further linear and
+  unitary groups, and the sporadic groups Co3, HS, McL, He, J1, J2, J3, M11, M12, M22,
+  M23 and M24, together with tables of many of their maximal subgroups and automorphism
+  groups.
+short_description: "GAP package containing the Burnside tables of marks of several hundred finite groups, mainly almost simple groups and their maximal subgroups."
+authors:
+  - name: Thomas Merkwitz
+  - name: Liam Naughton
+  - name: Götz Pfeiffer
+badges:
+  - citable
+  - versioned2
+  - has_labels
+  - downloadable2
+  - cas_connection3
+  - has_license3
+  - has_code2
+  - content_documentation2
+  - completeness_guarantee
+  - collaborative
+---
+
+TomLib is a GAP package holding the library of tables of marks. The table of marks of a
+finite group G has rows and columns indexed by the conjugacy classes of subgroups of G; the
+(H, K) entry is the number of fixed points of K on the cosets of H. It describes the
+permutation representations of G and, in compact form, its subgroup lattice.
+
+The manual states that the library contains several hundred tables of marks: alternating
+groups A5 to A13, symmetric groups S4 to S13, many groups L2(q) with q up to 125, several
+other linear and unitary groups such as L3(4), U4(3) and U5(2), and twelve sporadic groups
+(Co3, HS, McL, He, J1, J2, J3 and the Mathieu groups), together with many of their maximal
+subgroups and automorphism groups. Tables are named following the ATLAS of Group
+Representations, and fusions to the GAP character table library can be retrieved.
+
+Tables are loaded in GAP with `TableOfMarks("<name>")`; `AllLibTomNames()` lists the
+contents.

@@ -1,0 +1,63 @@
+---
+id: sloane-tables-spherical-point-configurations
+location: "https://cohn.mit.edu/sloane/"
+title: "Sloane's tables of point configurations on spheres"
+area:
+  - metric geometry
+  - combinatorics
+kind: record table
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+num_datasets: 7
+mirrors:
+  - "https://hdl.handle.net/1721.1/147004"
+last_checked: 2026-12-17
+completeness: >
+  Putatively optimal configurations on the 2-sphere: coverings for N = 4 to 130, spherical t-designs for
+  N up to 100, maximal-volume arrangements, minimal-energy hard-sphere clusters in dimensions 3 and 4,
+  and packings, coverings and maximal-volume arrangements with icosahedral symmetry up to tens of
+  thousands of points. Optimality is not claimed to be proved.
+short_description: "Coordinates of putatively optimal coverings, spherical designs, maximal-volume arrangements, hard-sphere clusters and icosahedral configurations of points on the sphere, from N. J. A. Sloane's tables, now maintained by Henry Cohn."
+authors:
+  - name: N. J. A. Sloane
+  - name: R. H. Hardin
+  - name: W. D. Smith
+  - name: Henry Cohn
+    homepage: "https://cohn.mit.edu/"
+related:
+  - id: henry-cohn-data-tables
+    relation: part of
+  - id: spherical-designs
+    relation: overlaps
+companion_papers:
+  - "math/0207211"
+  - "10.1007/BF02570704"
+badges:
+  - has_labels
+  - downloadable2
+  - content_documentation2
+  - completeness_guarantee
+  - provenance2
+  - data_validation
+  - archived2
+---
+
+Tables of point configurations on spheres created by N. J. A. Sloane with R. H. Hardin, W. D. Smith and others,
+now maintained by Henry Cohn, who credits later improvements in a reference column. Each table gives the
+value of the configuration and names the coordinate file:
+
+- coverings of the 2-sphere by N spherical caps, N = 4 to 130 (`cov3-N.txt`);
+- N-point spherical t-designs in 3 dimensions for N up to 100, with symmetry group and description
+  (`des3-N-t.txt`);
+- maximal-volume arrangements of N points (`maxvol3-N.txt`);
+- minimal-energy clusters of hard spheres in dimensions 3 and 4 (`clust-n-N.txt`);
+- packings, coverings and maximal-volume arrangements with icosahedral symmetry, with one point per orbit
+  (`ipack3-N.txt`, `icov3-N-i-j.txt`, `imaxvol3-N-i-j.txt`).
+
+All numbers are rounded in the unfavourable direction (packing distances down, covering radii up). The files
+list one point per line with comma-separated coordinates and are available together as a ZIP file in MIT's
+DSpace repository. The former tables of packings now live at spherical-codes.org, and the Coulomb and
+Lennard-Jones tables were superseded by the Cambridge Energy Landscape Database.

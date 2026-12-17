@@ -1,0 +1,50 @@
+---
+id: primitive-solutions-x3-y3-a4-b4
+location: "https://doi.org/10.5281/zenodo.25042264"
+title: "All primitive solutions of X^3+Y^3=A^4+B^4 with max(A,B) <= 5*10^7"
+area:
+  - number theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - CSV
+license: CC-BY-4.0
+num_objects: 22209
+size: 2100000
+is_compressed: true
+code_location: "https://github.com/cavedave/diophantine"
+start_date: 2026
+last_checked: 2026-12-17
+mirrors:
+  - "https://github.com/cavedave/diophantine/tree/main/results"
+completeness: >
+  The 22,209 solutions in positive integers with gcd(X,Y,A,B) = 1, no term shared between the two sides,
+  X >= Y, A >= B and max(A,B) <= 5*10^7.
+short_description: "The 22,209 primitive solutions in positive integers of X^3+Y^3=A^4+B^4 with max(A,B) <= 5*10^7, with counts at intermediate bounds."
+authors:
+  - name: David Curran
+    orcid: "https://orcid.org/0009-0004-9343-6846"
+references:
+  - paper: "S. S. Wagstaff, Jr. Equal Sums of Two Distinct Like Powers. J. Integer Sequences 25 (2022)."
+  - arxiv: "2402.06567"
+badges:
+  - citable2
+  - versioned
+  - downloadable2
+  - has_license3
+  - has_code
+  - schema
+  - completeness_guarantee
+  - archived2
+---
+
+The census lists the 22,209 solutions in positive integers of X^3 + Y^3 = A^4 + B^4 with
+gcd(X, Y, A, B) = 1, no term shared between the two sides, X >= Y, A >= B and max(A, B) <= 5*10^7, in the
+CSV file `data/mixed34_census_M5e7.csv` (columns X, Y, A, B and sign). The record gives the number of
+solutions at intermediate bounds, from 75 at 10^4 to 22,209 at 5*10^7; earlier published tables (Wagstaff
+2022, Ulas 2026) stopped at 10^4 and 10^5. The largest common value has 32 digits.
+
+The author's GitHub repository holds the C++ and Python search code and further censuses of
+x^3 +- y^3 = a^k +- b^k for k from 4 to 15, and of equal sums of like powers.

@@ -1,0 +1,34 @@
+---
+id: encyclopaedia-cubature-formulas
+location: "https://nines.cs.kuleuven.be/ecf/"
+title: "Encyclopaedia of Cubature Formulas"
+area:
+  - numerical analysis
+  - classical analysis and ODEs
+kind: dataset
+compiled_by: curated
+start_date: 1997
+last_checked: 2026-12-17
+completeness: >
+  Aims to list all known cubature rules for the hypercube, the hypersphere (ball), the simplex,
+  and the whole space with weights exp(-r) and exp(-r^2), in dimensions 2-4 (2-5 for exp(-r^2))
+  and in general dimension. Rules of degree 2m-1 with more than m^n points are excluded unless
+  they have special properties; non-western literature is mostly not covered.
+short_description: "Tables of known cubature rules for the cube, ball, simplex and whole space with Gaussian-type weights, with references and (on request) points and weights."
+authors:
+  - name: Ronald Cools
+companion_papers:
+  - "10.1016/S0885-064X(03)00011-6"
+references:
+  - doi: 10.1016/S0377-0427(99)00229-0
+  - paper: "R. Cools and P. Rabinowitz. Monomial cubature rules since Stroud: a compilation. J. Comput. Appl. Math. 48 (1993), 309-326."
+badges:
+  - citable
+  - content_documentation2
+  - completeness_guarantee
+  - provenance2
+---
+
+The Encyclopaedia of Cubature Formulas, maintained at the Department of Computer Science of KU Leuven, continues Stroud's 1971 book and the Cools-Rabinowitz compilations of monomial cubature rules. It covers rules for four kinds of region: the hypercube, the hypersphere (ball) and the simplex with weight 1, and the whole space with weights exp(-r) and exp(-r^2).
+
+There is a table for each region in dimensions 2, 3 and 4 (up to 5 for exp(-r^2)) and one for general dimension, usually with a separate table of fully or partially embedded sequences. For each rule the tables give the degree, the number of points, a quality code of one or two letters (the first says whether the weights are all positive, all equal, or include negative values) and the literature references. Pages on the regions, the selection criteria and the table format explain the conventions. The actual points and weights are password-protected; researchers can ask the maintainer for access.

@@ -6,3 +6,9 @@ This work is licensed under the Creative Commons Attribution-ShareAlike 4.0
 International License. To view a copy of this license, visit
 https://creativecommons.org/licenses/by-sa/4.0/ or send a letter to
 Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+
+The license above covers the content: the database entries, articles and other
+text. The code that validates and builds the site (validate.rb,
+validate_test.rb, split_data.py, the Makefile, and everything under bin/,
+_layouts/, _includes/, assets/css/, assets/js/ and .github/workflows/) is
+licensed under the MIT License; see LICENSE-CODE.

@@ -1,0 +1,25 @@
+# MathBases
+
+> An index of mathematical databases (tables and enumerations of mathematical objects, record tables, knowledge bases) and a set of articles on how to create one. Maintained on GitHub at https://github.com/MathBases/MathBases; content is CC BY-SA 4.0.
+
+## For agents
+
+- [Reading the index from a program](https://mathbases.org/agents/index-api.md): the whole index as one JSON file, with field definitions and examples
+- [Adding a dataset to the index](https://mathbases.org/agents/add-dataset.md): how to write an entry and submit it as a pull request
+- [Helping someone create a mathematical dataset](https://mathbases.org/agents/create.md): what to ask, propose, build and check at each step
+  - [Planning](https://mathbases.org/agents/create/planning.md)
+  - [Building](https://mathbases.org/agents/create/building.md)
+  - [Interface, access and documentation](https://mathbases.org/agents/create/interface.md)
+  - [Maintenance](https://mathbases.org/agents/create/maintenance.md)
+
+## Data
+
+- [databases.json](https://mathbases.org/api/databases.json): every entry of the index
+- [vocabulary.json](https://mathbases.org/api/vocabulary.json): allowed values of the controlled fields
+
+## For people
+
+- [Index](https://mathbases.org/): searchable table of databases
+- [Creating a database](https://mathbases.org/create): the step-by-step guide the agent guides follow
+- [Contributing](https://mathbases.org/contributing)
+- [Policies](https://mathbases.org/policies): what is in scope

@@ -4,18 +4,33 @@ location: "https://math.mit.edu/~drew/ClassicalModPolys.html"
 title: Classical modular polynomials
 area:
   - number theory
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
 num_objects: 490
+date_added: 2026-07-14
+last_checked: 2026-12-16
 short_description: Classical modular polynomials for the modular curves X_0(N), for all levels N <= 400 and all prime levels N <= 1000.
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
-references:
-  - arxiv: 1001.0402
-  - arxiv: 1301.5672
+companion_papers:
+  - "1001.0402"
+  - "1301.5672"
 tags:
   - modular polynomials
   - elliptic curves
   - isogenies
+completeness: "Covers Phi_N for all levels N<=400 and all prime levels N<=1000; no larger composite levels are included."
+badges:
+- has_labels
+- downloadable2
+- content_documentation2
+- schema2
+- completeness_guarantee
+- provenance2
 ---
 
 Coefficient files for the classical modular polynomials Phi_N(X,Y), canonical equations for the modular curves X_0(N) that parameterize pairs of elliptic curves related by a cyclic N-isogeny. Polynomials are provided for all levels N <= 400 and all prime levels N <= 1000 (490 in total), computed with the isogeny-volcano and CRT algorithms of the two cited papers. Each file lists the nonzero coefficients of Phi_N, one per line, up to the X-Y symmetry.

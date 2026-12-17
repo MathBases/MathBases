@@ -2,7 +2,8 @@
 id: chemichull
 location: "https://phoeg.umons.ac.be/chemichull/"
 title: "ChemicHull"
-accessible: true
+date_added: 2025-10-23
+last_checked: 2026-12-16
 short_description: "Polyhedral description of chemical graphs of maximum degree 3"
 num_objects: 100
 num_contributors: 6
@@ -19,14 +20,21 @@ authors:
   - name: David Schindl
     email: david.schindl@unifr.ch
     orcid: "https://orcid.org/0000-0002-7009-5530"
-references:
-  - arxiv: 2506.19768
+companion_papers:
+  - "2506.19768"
+  - "2511.20249"
 area:
   - combinatorics
+compiled_by: computed
 tags:
   - graph theory
+completeness: "The polytopes give a complete polyhedral description of chemical graphs (connected, maximum degree at most 3) for every order n and size m, as shown in the companion paper; the database itself lists only the instances that have been computed."
 badges:
-  - completeness_guarantee
+- downloadable
+- has_api
+- content_documentation
+- completeness_guarantee2
+- provenance
 ---
 
 The database contains the list of polytopes corresponding to any chemical graph of maximum degree at most 3. The search tool allows to navigate the database with specified number of edges and vertices, and also to find maximizing or minimizing graphs according to a given topological index.

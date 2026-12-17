@@ -7,10 +7,24 @@ id: small-graph
 location: https://github.com/jasongrout/graph_database
 area:
 - combinatorics
+compiled_by: computed
+access:
+- download
+format:
+- SQL
+date_added: 2023-12-06
+last_checked: 2026-12-16
+short_description: "All graphs on at most 8 vertices, plus some extra graphs, with precomputed properties, as an SQL dump."
 tags:
 - graph theory
 title: Small Graph Database
-
+completeness: "Contains all graphs on at most 8 vertices, plus some unspecified extra graphs."
+badges:
+- downloadable2
+- content_documentation
+- schema
+- completeness_guarantee
+- collaborative
 ---
 
 Database of all graphs with 8 or fewer vertices, plus some extra graphs.  For each graph, we record a number of pieces of data, so you can filter for all graphs having certain characteristics.

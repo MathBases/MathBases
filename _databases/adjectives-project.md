@@ -2,12 +2,13 @@
 id: adjectives-project
 location: "https://adjectivesproject.org/"
 title: "Adjectives Project"
-license: "MIT"
+license: MIT
 code_location:
   - "https://github.com/jessetvogel/adjectives-project"
   - "https://github.com/jessetvogel/adjectives-project-data"
 start_date: 2024
-accessible: true
+date_added: 2024-07-06
+last_checked: 2026-12-16
 searchable: true
 short_description: "Examples of schemes and morphisms based on combinations of adjectives"
 authors:
@@ -17,9 +18,16 @@ authors:
     homepage: "https://www.davidholmes.nl"
 area:
 - algebraic geometry
+compiled_by: community
 badges:
-  - collaborative
-  - has_code
+- has_labels
+- downloadable3
+- has_license2
+- has_code2
+- content_documentation
+- schema2
+- provenance
+- collaborative2
 ---
 
 Examples of schemes and morphisms based on combinations of adjectives

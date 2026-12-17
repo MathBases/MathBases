@@ -2,19 +2,30 @@
 id: hops
 location: "https://vaclavblazej.github.io/parameters/"
 title: "Hierarchy of Parameters"
-license: "MIT"
-code_location: "https://github.com/vaclavblazej/parameters"
+license: MIT
+code_location: "https://github.com/vaclavblazej/parameters-code"
 start_date: 2023
-accessible: true
+date_added: 2025-01-01
+last_checked: 2026-12-16
 searchable: false
 short_description: "Hierarchy of invariants in graph theory focused on parameterized complexity"
 authors:
   - name: Václav Blazej
     homepage: "https://vaclavblazej.github.io/"
 badges:
-  - has_code
+- citable
+- has_labels
+- downloadable
+- has_license2
+- has_code2
+- content_documentation2
+- schema
+- provenance3
+- collaborative2
 area:
 - combinatorics
+kind: knowledge base
+compiled_by: curated
 tags:
 - graph theory
 ---

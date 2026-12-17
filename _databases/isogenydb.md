@@ -6,6 +6,11 @@ title: Isogeny database
 area:
 - number theory
 - algebraic geometry
+compiled_by: computed
+access:
+- download
+format:
+- binary
 tags:
 - isogeny
 - elliptic curve
@@ -16,12 +21,26 @@ authors:
 references:
 - arxiv: "1909.07779"
 - doi: "10.1109/MS.2020.3029994"
-license: "ODC-By 1.0"
+license: ODC-By-1.0
+doi: 10.5281/zenodo.4303870
+date_added: 2025-05-09
+last_checked: 2026-12-16
 start_date: 2020
 end_date: 2020
+completeness: "All supersingular isogeny graphs for primes from 13 to 29989 (characteristic up to 30,000) and isogeny degrees 2 through 11."
 badges:
-- downloadable
-- citable
+- citable3
+- versioned
+- has_labels
+- downloadable3
+- has_license3
+- has_code2
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance
+- archived3
+- collaborative
 ---
 
 This database contains a collection of data on graphs of supersingular elliptic curves. In the future, we expect to add higher-genus analogues of these graphs.

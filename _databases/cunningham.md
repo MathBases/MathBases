@@ -1,6 +1,8 @@
 ---
 id: cunningham
 location: https://homes.cerias.purdue.edu/~ssw/cun/
+date_added: 2025-06-06
+last_checked: 2026-12-16
 title: The Cunningham Project
 authors:
 - name: Sam Wagstaff
@@ -9,11 +11,25 @@ authors:
 - name: Herbert J. Woodall
 area:
 - number theory
+compiled_by: computed
+access:
+- download
+format:
+- plain text
 tags:
 - integer factorization
 short_description: Factors of $b^n \pm 1$ for $b \le 12$
 start_date: 1925
 searchable: false
+completeness: "Factorizations of b^n-1 and b^n+1 for b = 2,3,5,6,7,10,11,12 up to per-table bounds (e.g. 2^n-1, n odd, n<1500; 12^n+1, n<=400), plus Aurifeuillian L,M parts; some numbers in range remain unfactored (listed as holes)."
+badges:
+- versioned
+- has_labels
+- downloadable2
+- content_documentation
+- completeness_guarantee
+- provenance2
+- collaborative
 ---
 
 Ongoing project to factor the integers of the form

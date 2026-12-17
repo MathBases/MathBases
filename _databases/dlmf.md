@@ -1,8 +1,11 @@
 ---
 id: dlmf
 location: https://dlmf.nist.gov/
+date_added: 2025-06-06
+last_checked: 2026-12-16
 authors:
 - name: The DLMF Staff
+  type: organization
   homepage: https://dlmf.nist.gov/about/staff
 area:
 - functional analysis
@@ -10,12 +13,20 @@ area:
 - complex variables
 - numerical analysis
 - number theory
+kind: knowledge base
+compiled_by: curated
 title: NIST Digital Library of Mathematical Functions
 start_date: 1964
-searchable: false
+searchable: true
 short_description: Special functions from both pure and applied math
 badges:
 - citable
+- versioned2
+- has_labels2
+- has_license
+- content_documentation3
+- provenance2
+- collaborative
 ---
 
 In 1964 the National Institute of Standards and Technology1 published the Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables, edited by Milton Abramowitz and Irene A. Stegun. That 1046-page tome proved to be an invaluable reference for the many scientists and engineers who use the special functions of applied mathematics in their day-to-day work, so much so that it became the most widely distributed and most highly cited NIST publication in the first 100 years of the institution’s existence.2 The success of the original handbook, widely referred to as “Abramowitz and Stegun” (“A&S”), derived not only from the fact that it provided critically useful scientific data in a highly accessible format, but also because it served to standardize definitions and notations for special functions. The provision of standard reference data of this type is a core function of NIST.

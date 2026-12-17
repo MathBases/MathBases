@@ -7,14 +7,24 @@ authors:
   homepage: https://www.graphclasses.org/about.html
 area:
 - combinatorics
+kind: knowledge base
+compiled_by: curated
+software:
+  - SageMath
 tags:
 - graph theory
-num_objects: 318772
+num_objects: 326846
 start_date: 1999
+searchable: true
+date_added: 2025-05-09
+last_checked: 2026-12-16
 badges:
-- collaborative
 - citable
-- cas_connection
+- downloadable
+- cas_connection2
+- content_documentation2
+- provenance
+- collaborative2
 
 ---
 

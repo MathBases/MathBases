@@ -61,6 +61,19 @@ ul.authors-list li:last-child:after {
 .greedy-nav a {
   color: #ffca76;
 }
+.greedy-nav a.site-logo {
+  border-bottom: none;
+}
+/* Once open, the page overlay lightens the masthead, so the close icon stays navy. */
+.greedy-nav__toggle:not(.close) .navicon,
+.greedy-nav__toggle:not(.close) .navicon::before,
+.greedy-nav__toggle:not(.close) .navicon::after {
+  background: #ffca76;
+}
+.greedy-nav .hidden-links a,
+.greedy-nav .hidden-links a:hover {
+  color: #0a1045;
+}
 .initial-content {
   background: #fffcf7;
 }
@@ -69,81 +82,162 @@ table.datatable thead {
   border-bottom: 2px solid #0a1045;
 }
 #main .dataTables_wrapper .dataTables_filter input, #main .dataTables_wrapper .dataTables_length select {
-  border: 1px solid #e2dae7;
+  border: 1px solid #E6DCC9;
   background-color: #FBE6C5;
 }
 h1, h2 {
   color: #0a1045;
 }
 .datatable a, .datatable a:visited, page__content a, page__content a:visited {
-  color: #3743a9;
+  color: #335E86;
 }
 
-/* "Filter by area" control on the index page (issue #86) */
-/* Keep the [hidden] attribute working despite the display rules below
-   (a class's `display` would otherwise override [hidden]'s display:none). */
-.area-filter-control[hidden],
-.area-filter-menu[hidden],
-.area-filter-chips-row[hidden] { display: none; }
+/* Faceted filters on the index page (assets/js/index-facets.js) */
+.facet-panel[hidden], .facet-toolbar[hidden], .facet-active[hidden],
+.facet-more[hidden], .facet-clear[hidden] { display: none; }
 
-/* JS moves the filter control + the DataTables search box into this toolbar,
-   right-aligned on the title line so nothing below shifts down. */
-.index-toolbar {
+/* The panel sits on the page's left edge; the list column lines up with the
+   masthead's 1280px content box once the window is wide enough for both. */
+.index-page #main { max-width: none; margin-top: 0; padding: 0; }
+.index-page .page__footer { margin-top: 0; }
+.facet-layout {
+  --panel-width: 250px;
+  display: grid;
+  grid-template-columns:
+    var(--panel-width)
+    minmax(2em, calc(50% - 640px + 1em - var(--panel-width)))
+    minmax(0, 1fr)
+    minmax(1em, calc(50% - 640px + 1em));
+}
+.facet-layout { grid-template-rows: auto auto auto 1fr; align-items: start; }
+.facet-layout > * { grid-column: 3; }
+.facet-layout > #imdb_title { grid-row: 1; margin-top: 20px; }
+.facet-toolbar { grid-row: 2; }
+.facet-active { grid-row: 3; }
+.facet-layout > .dataTables_wrapper, .facet-layout > table { grid-row: 4; margin-bottom: 2em; }
+/* Without JS the panel stays hidden and the table takes the full width. */
+.facet-layout:has(> .facet-panel[hidden]) > * { grid-column: 2 / -2; }
+/* Other tables tuck their search box up beside the page title. */
+.facet-layout .dataTables_wrapper { margin-top: 0; }
+/* The panel takes a column, so let long tags and areas wrap. */
+.facet-layout ul.area-list, .facet-layout ul.tag-list { white-space: normal; }
+
+.facet-panel {
+  grid-column: 1;
+  grid-row: 1 / -1;
+  align-self: stretch;
+  font-size: 0.8em;
+  padding: 1.5em 14px 2em;
+  background: #F4EFE6;
+  border-right: 1px solid #e6dcc9;
+}
+.facet-group { border-top: 1px solid #e6dcc9; padding: 6px 0 8px; }
+.facet-group:first-child { border-top: none; padding-top: 0; }
+.facet-group summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #0a1045;
+  padding: 2px 0 4px;
+}
+.facet-opt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 2px 4px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: normal;
+}
+.facet-opt:hover { background: #FBE6C5; }
+.facet-opt input {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  border: 1.5px solid #0a1045;
+  border-radius: 3px;
+  background: #fffcf7;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+}
+.facet-opt input:checked { background: #0a1045; }
+.facet-opt input:checked::after {
+  content: "";
+  width: 4px;
+  height: 8px;
+  margin-top: -2px;
+  border: solid #ffca76;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.facet-opt input:focus-visible { outline: 2px solid #335E86; outline-offset: 2px; }
+.facet-opt-name { flex: 1 1 auto; }
+.facet-opt-count { color: #6B6558; font-size: 0.9em; font-variant-numeric: tabular-nums; }
+.facet-opt.is-empty .facet-opt-name { color: #999; }
+.facet-more-toggle, .facet-clear {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #335E86;
+  text-decoration: underline;
+  padding: 2px 4px;
+}
+
+.facet-toolbar {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-end;
   align-items: center;
   gap: 8px;
+  margin-bottom: 8px;
 }
-.index-toolbar .dataTables_filter { margin: 0; text-align: right; }
-/* Pin both controls to the same height so they line up (the theme's own input
-   height is inconsistent across renders). */
-.index-toolbar .dataTables_filter input { height: 34px; box-sizing: border-box; margin-bottom: 8px; }
-
-.area-filter-control { position: relative; }
-.area-filter-toggle {
+.facet-presets { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; }
+.facet-preset, .facet-panel-toggle {
   font: inherit;
+  font-size: 0.85em;
   cursor: pointer;
-  height: 34px;          /* match the search input */
-  margin: 0 0 8px 0;     /* match the search input's bottom margin */
+  height: 34px;
   padding: 0 12px;
   color: #0a1045;
-  background: #FBE6C5;
+  background: #fffcf7;
   border: 1px solid #0a1045;
   border-radius: 4px;
-  box-sizing: border-box;
   white-space: nowrap;
 }
-.area-filter-toggle.has-selection { background: #ffca76; }
-.area-filter-caret { font-size: 0.8em; }
+.facet-preset:hover { background: #FBE6C5; }
+.facet-preset.is-active { background: #ffca76; }
+.facet-panel-toggle { display: none; background: #FBE6C5; }
+.facet-toolbar .dataTables_filter { float: none; margin: 0; }
+.facet-toolbar .dataTables_filter input { height: 34px; box-sizing: border-box; margin: 0; }
 
-/* Selected areas, on their own row below the toolbar. */
-.area-filter-chips-row {
+.facet-active {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  margin: 0 0 8px 0;
+  margin-bottom: 8px;
+  font-size: 0.8em;
 }
-.area-filter-chips {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.area-filter-chip {
+.facet-count { margin-right: 6px; color: #6B6558; }
+.facet-chips { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.facet-chip {
   font: inherit;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 3px 8px 3px 10px;
+  padding: 2px 6px 2px 10px;
   color: #0a1045;
   background: #ffca76;
   border: 1px solid #0a1045;
   border-radius: 12px;
   line-height: 1.3;
 }
-.area-filter-chip-x {
+.facet-chip-x {
   font-weight: bold;
   width: 16px;
   height: 16px;
@@ -152,73 +246,30 @@ h1, h2 {
   align-items: center;
   justify-content: center;
 }
-.area-filter-chip:hover .area-filter-chip-x {
-  background: #0a1045;
-  color: #ffca76;
-}
-.area-filter-clear {
-  font: inherit;
-  cursor: pointer;
-  background: none;
-  border: none;
-  color: #3743a9;
-  text-decoration: underline;
-  padding: 0 4px;
-}
+.facet-chip:hover .facet-chip-x { background: #0a1045; color: #ffca76; }
 
-/* Right-aligned dropdown (the control sits at the top-right), capped so it
-   never runs off either edge of the viewport. */
-.area-filter-menu {
-  position: absolute;
-  top: 100%;
-  right: 0;
-  margin-top: 4px;
-  z-index: 10;
-  background: #fffcf7;
-  border: 1px solid #0a1045;
-  border-radius: 4px;
-  box-shadow: 0 4px 14px rgba(10, 16, 69, 0.25);
-  padding: 6px;
-  max-height: 340px;
-  overflow-x: hidden;
-  overflow-y: auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1px 8px;
-  width: 660px;
-  max-width: calc(100vw - 24px);
-}
-.area-filter-opt {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0;
-  padding: 4px 8px;
-  border-radius: 3px;
-  cursor: pointer;
+.kind-badge {
+  display: inline-block;
+  padding: 0 7px;
+  font-size: 0.8em;
+  color: #0a1045;
+  background: #DCE6EF;
+  border-radius: 10px;
   white-space: nowrap;
 }
-.area-filter-opt:hover { background: #FBE6C5; }
-.area-filter-opt input { margin: 0; }
-.area-filter-name { flex: 1 1 auto; }
-.area-filter-cnt {
-  color: #777;
-  font-size: 0.85em;
-  font-variant-numeric: tabular-nums;
-}
 
-/* Narrow screens: the title wraps and there's no room to tuck the toolbar up
-   beside it, so let it flow below the title and stack the controls/menu. */
-@media (max-width: 800px) {
-  #imdb_table_wrapper { margin-top: 0; }
-  .index-toolbar { justify-content: flex-start; }
-}
-@media (max-width: 640px) {
-  .area-filter-menu {
-    grid-template-columns: 1fr;
-    left: 0;
-    right: auto;
+@media (max-width: 900px) {
+  .facet-layout { display: block; padding: 0 1em; }
+  .facet-panel-toggle { display: inline-block; }
+  .facet-panel {
+    display: none;
+    margin-bottom: 12px;
+    padding: 10px 12px;
+    border: 1px solid #e6dcc9;
+    border-radius: 6px;
+    font-size: 0.9em;
   }
+  .facet-panel.is-open { display: block; }
 }
 
 /* Dataset homepage layout (dataset.html) */
@@ -228,7 +279,7 @@ h1, h2 {
   color: #333;
   margin: 0 0 6px 0;
 }
-.ds-byline { margin: 0 0 18px 0; color: #555; }
+.ds-byline { margin: 0 0 18px 0; color: #6B6558; }
 .ds-orcid { color: #a6ce39; }
 
 /* Reclaim the theme's empty right-sidebar gutter on dataset pages, so the card
@@ -268,9 +319,9 @@ h1, h2 {
 .ds-offline {
   margin: 0 0 4px 0;
   font-weight: 600;
-  color: #a4243b;
+  color: #91362F;
 }
-.ds-offline .fa-fw { color: #a4243b; }
+.ds-offline .fa-fw { color: #91362F; }
 
 .ds-facts {
   margin: 12px 0 0 0;
@@ -282,7 +333,7 @@ h1, h2 {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #8a7f6a;
+  color: #6B6558;
   margin-top: 9px;
 }
 .ds-facts dt:first-child { margin-top: 0; }
@@ -298,7 +349,7 @@ h1, h2 {
   border-radius: 10px;
   white-space: nowrap;
 }
-.ds-chip--tag { background: #ece6f2; }
+.ds-chip--tag { background: #DCE6EF; }
 
 .ds-badges {
   display: flex;
@@ -308,14 +359,206 @@ h1, h2 {
   padding-top: 10px;
   border-top: 1px solid #e6dcc9;
 }
-.ds-badge {
-  padding: 2px 8px;
-  font-size: 0.78em;
-  color: #0a1045;
-  border: 1px solid #b9b09c;
-  border-radius: 3px;
-  text-transform: capitalize;
+.ds-badges-h {
+  width: 100%;
+  margin: 0;
+  font-size: 0.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
+.ds-badge-list {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9em;
+}
+.ds-badge-list li { margin: 0; }
+.ds-badge-tier { font-size: 0.85em; color: #6b6558; }
+
+/* Badge grid (_includes/badge-grid.html, assets/js/badge-grid.js). Rows of
+   pointy-top hexagons interlock: each row is pulled up by a quarter of the
+   hexagon height, and the short row sits half a slot in from the long ones. */
+.bgrid { display: inline-flex; flex-direction: column; align-items: center; line-height: 0; }
+.bgrid-row { display: flex; }
+
+.bgrid--mini .bgrid-row { gap: 2px; }
+.bgrid--mini .bgrid-row + .bgrid-row { margin-top: -2px; }
+.bhex {
+  position: relative;
+  width: 13px;
+  height: 15px;
+  background: #E6DCC9;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+/* A second cue besides colour, matching the medal rims: the hexagon fills
+   from the bottom as the level rises. */
+.bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #E6DCC9 40%); }
+.bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #E6DCC9 70%); }
+.bhex--gold { background: #E0A53E; }
+
+.bfp {
+  padding: 3px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.bfp:hover, .bfp[aria-expanded="true"] { border-color: #b9b09c; background: #fffcf7; }
+.bfp:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
+td.badge-cell { vertical-align: middle; }
+
+.bgrid--full { --bmedal: 44px; }
+/* The drawing leaves a margin at each side of its box, so boxes overlap a
+   little across and by about a quarter of the hexagon down. */
+.bgrid--full .bmedal + .bmedal { margin-left: calc(var(--bmedal) * -0.08); }
+.bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.21); }
+.bmedal, .bmedal:hover { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; border-bottom: 0; }
+.bmedal .mb-badge { --badge-size: var(--bmedal); display: block; transition: transform 0.1s; }
+.bmedal--none .mb-badge { opacity: 0.55; }
+.bmedal:hover .mb-badge, .bmedal:focus-visible .mb-badge { transform: scale(1.12); opacity: 1; }
+.bmedal:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
+
+/* Medal drawings (assets/badges/mathbases-badges.svg): state and optical
+   master are set on the outer <svg> and reach the sprite as custom properties. */
+.mb-badge {
+  display: inline-block;
+  flex: none;
+  width: var(--badge-size, 32px);
+  height: var(--badge-size, 32px);
+  vertical-align: middle;
+  overflow: visible;
+  --badge-ink: #6B6558;
+  --badge-surface: #FFFCF7;
+  --badge-edge: #0A1045;
+  --badge-rim-rest: #FFFCF7;
+  --badge-neutral-surface: #F4EFE6;
+  --badge-neutral-edge: #6B6558;
+  --badge-earned-display: none;
+  --badge-unrecorded-display: inline;
+  --badge-bottom-display: none;
+  --badge-middle-display: none;
+  --badge-top-display: none;
+  --badge-small-display: inline;
+  --badge-large-display: none;
+  --badge-glyph-display: inline;
+}
+.mb-badge[data-state="bronze"],
+.mb-badge[data-state="silver"],
+.mb-badge[data-state="gold"] {
+  --badge-ink: #0A1045;
+  --badge-earned-display: inline;
+  --badge-unrecorded-display: none;
+  --badge-bottom-display: inline;
+}
+.mb-badge[data-state="bronze"] { --badge-rim: #A15E33; }
+.mb-badge[data-state="silver"] {
+  --badge-rim: #90A1B1;
+  --badge-middle-display: inline;
+}
+.mb-badge[data-state="gold"] {
+  --badge-rim: #E0A53E;
+  --badge-middle-display: inline;
+  --badge-top-display: inline;
+}
+.mb-badge[data-master="large"] {
+  --badge-small-display: none;
+  --badge-large-display: inline;
+}
+.mb-badge[data-mode="fingerprint"] { --badge-glyph-display: none; }
+
+.bpanel {
+  position: absolute;
+  z-index: 50;
+  width: 316px;
+  padding: 12px;
+  color: #0a1045;
+  background: #fffcf7;
+  border: 1px solid #b9b09c;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(10, 16, 69, 0.18);
+  text-align: center;
+}
+.bcap {
+  min-height: 5.5em;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e6dcc9;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: left;
+}
+.bcap p { margin: 0 0 4px 0; }
+.bcap-hint { color: #6b6558; }
+.bcap-tier {
+  margin-left: 6px;
+  padding: 0 6px;
+  font-size: 0.9em;
+  border-radius: 8px;
+  background: #E6DCC9;
+}
+.bcap-tier--bronze { background: #E8CFC0; }
+.bcap-tier--silver { background: #DCE6EF; }
+.bcap-tier--gold { background: #FBE6C5; }
+.bcap-list { margin: 0; padding-left: 1.2em; }
+.bcap-list li { margin: 0 0 2px 0; }
+
+.ds-badges .bgrid--full { --bmedal: 40px; }
+.ds-badges .bgrid-host { width: 100%; text-align: center; }
+/* Caption beside the grid. badge-grid.js reserves the height of the tallest
+   caption, so the tables below do not move as the pointer crosses the medals. */
+.bgrid-host--legend {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  margin: 0 0 24px;
+}
+.bgrid-host--legend .bgrid { flex: none; }
+.bgrid-host--legend .bcap {
+  flex: 1 1 0;
+  max-width: 520px;
+  margin-top: 0;
+  padding: 0 0 0 20px;
+  border-top: 0;
+  border-left: 1px solid #e6dcc9;
+  font-size: 0.85rem;
+}
+@media (max-width: 767px) {
+  .bgrid-host--legend { flex-direction: column; align-items: center; gap: 10px; }
+  .bgrid-host--legend .bcap { flex: none; width: 100%; max-width: none; padding: 8px 0 0; border-left: 0; border-top: 1px solid #e6dcc9; }
+}
+.bgrid-host--legend .bgrid--full { --bmedal: 56px; }
+
+.badge-table {
+  display: table;
+  width: 100%;
+  margin-bottom: 28px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.badge-table th, .badge-table td {
+  padding: 8px 10px;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 1px solid #e6dcc9;
+}
+.badge-table tbody th { font-weight: normal; }
+.badge-table th:first-child { width: 19%; }
+.badge-table th + th { width: 27%; }
+.badge-table td { position: relative; padding-left: 66px; height: 64px; }
+.badge-table-img { position: absolute; left: 10px; top: 8px; --badge-size: 48px; }
+.badge-table-tier { display: none; font-weight: bold; }
+@media (max-width: 767px) {
+  .badge-table thead { display: none; }
+  .badge-table, .badge-table tbody, .badge-table tr, .badge-table th, .badge-table td { display: block; }
+  .badge-table th:first-child, .badge-table th + th { width: auto; }
+  .badge-table td { height: auto; min-height: 64px; }
+  .badge-table-tier { display: block; }
+}
+.badge-table code { font-size: 0.85em; }
+.badge-table tr:target { background: #f4efe6; }
 
 .ds-completeness {
   padding: 9px 13px;
@@ -338,3 +581,58 @@ h1, h2 {
   .ds-body { flex-direction: column; }
   .ds-card { flex-basis: auto; order: -1; margin-bottom: 18px; }
 }
+
+/* One page-title style: the theme's titles take the small caps of the plain pages,
+   and plain pages take the theme's gap under the masthead. */
+.page__title { font-variant: small-caps; }
+.layout--plain:not(.index-page) #main > h1:first-child { margin-top: 1rem; }
+
+/* Entry and article pages start at the logo's edge, where the theme reserves
+   an unused sidebar column; prose keeps a readable measure. */
+#main > .page { float: none; width: 100%; padding-right: 0; }
+.layout--article .page__inner-wrap,
+.layout--conference .page__inner-wrap,
+.layout--idea .page__inner-wrap { max-width: 44em; }
+
+/* Index rows: the title leads, the authors recede. */
+.datatable .entry-title { font-weight: 600; font-size: 1.15em; }
+.datatable .entry-meta { margin-top: 3px; font-size: 0.92em; color: #6B6558; }
+.datatable .entry-meta ul.authors-list { display: inline; margin: 0; }
+.datatable .entry-meta ul.authors-list::after { content: "\00b7"; margin: 0 0.4em; }
+.datatable ul.authors-list a, .datatable ul.authors-list a:visited { color: inherit; }
+
+/* Areas are pills in the index as on entry pages. */
+.datatable ul.area-list { display: flex; flex-wrap: wrap; gap: 3px; }
+.datatable ul.area-list li {
+  padding: 0 8px;
+  font-size: 0.9em;
+  color: #0a1045;
+  background: #FBE6C5;
+  border-radius: 10px;
+}
+.facet-chip { border-radius: 10px; }
+
+/* Footer: the tagline and the site-wide links, on every page. */
+.page__footer footer { margin-top: 0; padding: 1.25em 1em; }
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5em 2em;
+  font-size: 0.8em;
+}
+.site-footer__tagline { margin: 0; }
+.site-footer__links { display: flex; flex-wrap: wrap; gap: 0.25em 1.5em; margin: 0; padding: 0; list-style: none; }
+.page__footer .site-footer__links a, .page__footer .site-footer__links a:visited { color: #ffca76; }
+
+/* Index: one text size for the panel, the count line and the table; the
+   count above the table stands in for DataTables' line below it. */
+@media (min-width: 901px) { .facet-panel, .facet-active { font-size: 0.75em; } }
+.facet-layout .dataTables_info { display: none; }
+
+/* Prose on plain pages keeps the same measure as articles. */
+.layout--plain:not(.index-page) #main > :is(p, ul, ol, blockquote) { max-width: 44em; }
+
+/* The card's links are one group, so they sit closer than paragraphs. */
+.ds-card .ds-access-note { margin: 4px 0; }

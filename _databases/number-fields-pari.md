@@ -4,11 +4,24 @@ location: "https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/"
 title: Bordeaux number field tables (nftables)
 area:
   - number theory
+compiled_by: computed
+access:
+  - download
+software:
+  - PARI/GP
+format:
+  - PARI/GP
 num_objects: 1153447
+license: GPL-2.0-or-later
+related:
+  - id: number-fields-jr
+    relation: feeds
 size: 8392692
 is_compressed: true
 start_date: 1995
 end_date: 2008
+date_added: 2026-07-14
+last_checked: 2026-12-16
 short_description: "The corrected Bordeaux ('megrez') tables of 1.15 million number fields of degrees 2-7, with discriminant, defining polynomial, class number and class group."
 authors:
   - name: Henri Cohen
@@ -23,6 +36,17 @@ tags:
   - number fields
   - class groups
   - discriminants
+completeness: "Number fields of degree 2 to 7, one table per signature, with discriminant bounds from |disc| < 2*10^5 (T60) to < 1.5*10^8 (T77), 1,153,447 fields in all; the README does not state a completeness claim."
+badges:
+- versioned2
+- downloadable3
+- cas_connection2
+- has_license2
+- content_documentation2
+- schema2
+- completeness_guarantee
+- provenance
+- data_validation
 ---
 
 GP-format tables (one file per degree and signature, readable directly by PARI/GP) of number fields of degrees 2 through 7 within signature-dependent discriminant bounds, totalling 1,153,447 fields. Each entry records the discriminant, defining polynomial coefficients, class number and class group elementary divisors. This is a stripped-down, corrected version (with an explicit erratum list) of the tables computed by the Bordeaux computational number theory group around 1995, repackaged for the PARI group in 2007. These ranges are largely subsumed by the LMFDB global number field database.

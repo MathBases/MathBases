@@ -5,14 +5,21 @@ title: "GPT-Erdos"
 area:
   - number theory
   - combinatorics
-  - graph theory
-license: "CC0 1.0 Universal"
-parent_dataset: erdosproblems
+kind: knowledge base
+compiled_by: computed
+format:
+  - JSON
+  - Lean
+license: CC0-1.0
+related:
+  - id: erdosproblems
+    relation: derived from
 code_location: "https://github.com/neelsomani/gpt-erdos"
 start_date: 2026
-accessible: true
+date_added: 2026-02-02
+last_checked: 2026-12-16
 completeness: >
-  Contains candidate solutions and autoformalizations for Erdős problems produced 
+  Contains candidate solutions and autoformalizations for Erdős problems produced
   via LLM-driven proof search (specifically GPT 5.2 Pro and Deep Research).
   Classifies results into categories such as "New proofs", "Exact literature solutions",
   and "Subtle errors".
@@ -21,6 +28,13 @@ short_description: "A database of Erdős problems and candidate proofs generated
 authors:
   - name: Neel Somani
     homepage: "https://www.ocf.berkeley.edu/~neel/"
+badges:
+- downloadable2
+- has_license2
+- has_code2
+- content_documentation
+- provenance
+- collaborative
 ---
 
 This database documents candidate solutions for Erdős problems produced via LLM-driven proof search and autoformalization.

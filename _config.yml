@@ -27,6 +27,7 @@ plugins:
   - jekyll-last-modified-at
 
 title: MathBases
+logo: /assets/images/mathbases-mark-on-navy.svg
 description: Of, by, and for mathematical databases
 url: "https://mathbases.org"
 # name-with-owner of the production repo. jekyll-github-metadata (loaded by the
@@ -35,8 +36,12 @@ url: "https://mathbases.org"
 repository: "MathBases/MathBases"
 exclude:
   - "DATA.md"
+  - "COLORS.md"
   - "template.md"
+  - "CHANGES.md"
   - "split_data.py"
+  - "validate.rb"
+  - "validate_test.rb"
   # Jekyll's default excludes (a custom `exclude:` replaces the defaults rather
   # than merging, so they must be restated). Without vendor/bundle/ here, the
   # Actions build tries to render files inside the bundler-installed gems and

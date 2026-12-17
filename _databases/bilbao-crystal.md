@@ -1,18 +1,24 @@
 ---
 id: bilbao-crystal
-location: https://www.cryst.ehu.es/
+location: https://www.cryst.ehu.eus/
 title: Bilbao crystallographic server
 area:
 - group theory
 - representation theory
+kind: collection
 authors:
 - name: The Bilbao crystallographic collaboration
+  type: organization
   homepage: https://www.cryst.ehu.es/wiki/index.php/About_the_Bilbao_Crystallographic_Server
 short_description: Applications of group theory to crystallography
 searchable: true
 badges:
 - citable
+- content_documentation
+- collaborative
 start_date: 1997
+date_added: 2025-06-06
+last_checked: 2026-12-16
 ---
 
 Initiated in 1997, at the Materials Laboratory of the University of the Basque Country, Spain, the Bilbao Crystallographic Server has since been offering its crystallographic and solid state programs and utilities, free of charge.

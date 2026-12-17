@@ -10,14 +10,24 @@ authors:
   homepage: http://www.mathematicians.org.uk/eoh/
 area:
 - metric geometry
+kind: gallery
+compiled_by: curated
 title: Tilings Encyclopedia
 contact_email: tilings@math.uni-bielefeld.de
-num_objects: 241
+num_objects: 257
+searchable: true
+date_added: 2025-06-06
+last_checked: 2026-12-16
 short_description: Examples of nonperiodic substitution tilings
-license: "CC-BY-NC-SA 2.0"
+license: CC-BY-NC-SA-2.0
 badges:
-- has_license
 - citable
+- downloadable
+- has_license
+- content_documentation2
+- schema
+- provenance3
+- collaborative
 ---
 
 Examples of nonperiodic substitution tilings together with a glossary and list of people who have discovered tilings.

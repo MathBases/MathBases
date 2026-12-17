@@ -1,26 +1,46 @@
 ---
 id: lmfdb
-location: http://www.lmfdb.org/
+location: https://www.lmfdb.org/
 authors:
 - name: The LMFDB collaboration
+  type: organization
   homepage: https://www.lmfdb.org/acknowledgment
 area:
 - number theory
 - algebraic geometry
 - group theory
 - rings and algebras
+kind: collection
+compiled_by: computed
+access:
+  - API
+  - download
 title: LMFDB, the L-functions and modular forms database
 num_objects: 2904196308
 size: 2068983000000
+code_location: https://github.com/LMFDB/lmfdb
+date_added: 2023-12-06
+last_checked: 2026-12-16
 contact_email: lmfdb-support@googlegroups.com
+completeness: "Completeness is stated per section; e.g. elliptic curves over Q include all curves of conductor < 500,000, all curves of 7-smooth conductor, and all curves of prime conductor <= 300,000,000. Other sections state their own ranges or none."
 badges:
-- collaborative
 - citable
+- has_labels
+- downloadable2
+- has_api
+- cas_connection
+- has_license2
+- has_code2
+- content_documentation3
+- schema
+- completeness_guarantee2
+- provenance2
+- data_validation
+- collaborative2
 is_compressed: false
 start_date: 2007
 searchable: true
-contributors: 117
-
+num_contributors: 117
 ---
 
 The LMFDB is a database of mathematical objects arising in number theory and arithmetic geometry that illustrates some of the mathematical connections predicted by the Langlands program.  It contains the following sections:

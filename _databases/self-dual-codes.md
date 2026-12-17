@@ -5,13 +5,29 @@ authors:
 - name: Akihiro Munemasa
   homepage: https://www.math.is.tohoku.ac.jp/~munemasa/index-e.html
 id: self-dual-codes
-location: https://www.math.is.tohoku.ac.jp/~munemasa/selfdualcodes.htm
+location: https://www.math.is.tohoku.ac.jp/~mharada/selfdualcodes.htm
+date_added: 2025-05-09
+last_checked: 2026-12-16
 title: Database of self-dual codes
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - coding theory
 start_date: 2007
-accessible: true
 searchable: false
+access:
+- download
+software:
+- Magma
+format:
+- Magma
+completeness: "The downloadable binary self-dual codes are complete for every length up to 36 (519,492 codes at length 36, citing the Harada-Munemasa classification). Length 38 gives only the 2744 codes of minimum weight 8, and length 40 only Type I codes of minimum weight 8 and Type II codes of minimum weight 4 and 8. Other alphabets were not checked."
+badges:
+- downloadable2
+- cas_connection
+- content_documentation
+- completeness_guarantee2
+- provenance2
+- data_validation
 ---

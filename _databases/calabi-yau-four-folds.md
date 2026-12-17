@@ -8,7 +8,8 @@ size: 149900000
 is_compressed: true
 code_location: "http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
 start_date: 2013
-accessible: true
+date_added: 2023-12-08
+last_checked: 2026-12-16
 completeness: "The complete list of Calabi-Yau four-folds defined as complete intersections in products of projective spaces"
 searchable: false
 short_description: "The complete list of Calabi-Yau four-folds"
@@ -25,20 +26,30 @@ authors:
 area:
   - algebraic geometry
   - mathematical physics
+compiled_by: computed
+access:
+  - download
+software:
+  - Mathematica
+format:
+  - plain text
+  - Mathematica
+verification: proven
 tags:
   - Calabi-Yau
   - manifolds
-references:
-  - arxiv: '1303.1832'
-  - arxiv: '1405.2073'
-badges: # OPTIONAL, see _data/badges.yml for a list of valid badges
-  - collaborative
-  - downloadable
-  - citable
-  - completeness_guarantee
-  - content_documentation
-  - schema2 # schema description quality: 3/3
-  - has_code # code that generates the data is available
+companion_papers:
+  - "1303.1832"
+  - "1405.2073"
+badges:
+- citable
+- downloadable2
+- cas_connection
+- has_code
+- content_documentation2
+- schema2
+- completeness_guarantee3
+- provenance2
 ---
 
 The basic classification of complete intersection Calabi-Yau four-folds, together with a computation of Euler numbers. Further data includes all Hodge numbers, Chern classes and elliptic fibrations.

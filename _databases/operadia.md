@@ -1,16 +1,15 @@
 ---
 id: operadia
-location: "https://operadia.pythonanywhere.com/"
+location: "https://operadia.pages.math.unistra.fr/"
 title: "Operadia"
 area:
   - algebraic topology
   - combinatorics
-num_objects: 126
-num_datasets: 1
+num_objects: 132
 num_contributors: 3
-code_location: "https://github.com/pbelmans/operadia"
 start_date: 2023
-accessible: true
+date_added: 2025-07-01
+last_checked: 2026-12-16
 searchable: true
 short_description: "A database of operads in sets and vector spaces"
 authors:
@@ -22,6 +21,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-0140-2824"
   - name: Paul Laubie
     orcid: https://orcid.org/0009-0007-1713-4514
+badges:
+- content_documentation2
+- provenance
 ---
 
 This database contains some of the most studied operads, mostly

@@ -1,14 +1,21 @@
 ---
-# Fill in the content below, move into _databases folder
 id: game-of-sloanes
 location: "https://github.com/gnikylime/GameofSloanes"
 title: "Game of Sloanes"
 area:
   - algebraic geometry
   - number theory
-license: "CC BY-SA 4.0"
+kind: record table
+compiled_by: community
+license: CC-BY-4.0
 num_objects: 369
 start_date: 2019
+access:
+  - download
+format:
+  - plain text
+date_added: 2025-09-07
+last_checked: 2026-12-16
 short_description: "A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible."
 contact_email: asongofvectorsandangles@gmail.com
 authors:
@@ -20,18 +27,24 @@ authors:
     orcid: "https://orcid.org/0000-0002-4099-3401"
   - name: Dustin G. Mixon
     homepage: "https://people.math.osu.edu/mixon.23/"
-references:
-  - arxiv: 1907.07848
-  - doi: 10.1117/12.2527956
+companion_papers:
+  - "1907.07848"
 tags:
   - arXiv.MG
   - arXiv.FA
+completeness: "Best submitted packings of n lines in C^d for 2 <= d <= 7 and d+2 <= n <= 49, plus some sporadic cases; entries are marked provably or conjecturally optimal where known, and the table is not claimed to be optimal or complete."
 badges:
-  - collaborative
-  - has_license
-  - downloadable
-  - citable
-  - content_documentation
+- citable
+- has_labels
+- downloadable3
+- has_license2
+- has_code
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance3
+- data_validation
+- collaborative3
 ---
 
 A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible.

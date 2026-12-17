@@ -2,11 +2,15 @@
 id: legendrian-knots
 location: "https://www.math.lsu.edu/~knotatlas/legendrian/"
 title: "Legendrian Knot Atlas"
-accessible: true
+date_added: 2024-09-27
+last_checked: 2026-12-16
 searchable: false
+access:
+- download
 contact_email: a.wu@bucknell.edu
 area:
 - geometric topology
+compiled_by: computed
 tags:
 - knot theory
 authors:
@@ -18,7 +22,13 @@ authors:
   homepage: https://vela-vick.com/
 - name: Angela Wu
   homepage: https://angelamath.com/
-
+format:
+  - Excel
+badges:
+- downloadable
+- has_code
+- content_documentation
+- provenance
 ---
 
 This database is preliminary work on creating a database of Legendrian knots

@@ -6,15 +6,36 @@ ascii_name: "Erdos Problems database"
 area:
   - combinatorics
   - number theory
-license: "Apache-2.0"
-num_objects: 992
+kind: knowledge base
+compiled_by: community
+license: Apache-2.0
+num_objects: 1221
 is_compressed: false
 code_location: "https://github.com/teorth/erdosproblems"
 start_date: 2025
-accessible: true
-completeness: "Contains 992 mathematical problems inspired by Paul Erdős."
+access:
+  - search
+  - download
+date_added: 2025-09-01
+last_checked: 2026-12-16
+completeness: "Contains 1221 mathematical problems inspired by Paul Erdős."
 short_description: "A collaborative database of mathematical problems inspired by Paul Erdős."
 contact_email: erdosproblemsonline@gmail.com
 references:
   - url: "https://terrytao.wordpress.com/2025/08/31/a-crowdsourced-project-to-link-up-erdosproblems-com-to-the-oeis/"
+format:
+  - YAML
+badges:
+- citable
+- has_labels
+- downloadable3
+- fm_connection
+- has_license2
+- has_code3
+- content_documentation
+- schema3
+- completeness_guarantee
+- provenance
+- data_validation
+- collaborative2
 ---

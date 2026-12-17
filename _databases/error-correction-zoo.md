@@ -1,12 +1,17 @@
 ---
 id: error-correction-zoo
-location: "http://errorcorrectionzoo.org/"
+location: "https://errorcorrectionzoo.org/"
 title: Error Correction Zoo
 code_location: "https://github.com/errorcorrectionzoo"
 start_date: 2021
-accessible: true
+num_objects: 1182
+access:
+  - search
+  - download
+date_added: 2024-04-21
+last_checked: 2026-12-16
 searchable: true
-license: "CC-BY-SA 4.0"
+license: CC-BY-SA-4.0
 short_description: "Repository and taxonomy of schemes to robustly store and process classical or quantum information."
 authors:
   - name: Victor V. Albert
@@ -15,17 +20,24 @@ authors:
     homepage: https://scholar.google.com/citations?user=rdeNGqMAAAAJ
 area:
 - combinatorics
-tags: # OPTIONAL, see _data/tags.yml for a list of valid tags
+kind: knowledge base
+compiled_by: community
+tags:
   - coding theory
   - website
   - enumeration
-references:
-  - arxiv: 2606.11484
-badges: # OPTIONAL, see _data/badges.yml for a list of valid badges
-  - collaborative
-  - downloadable
-  - citable
-  - content_documentation
-  - schema2 # schema description quality: 2/3
-  - has_code # code that generates the data is available
+companion_papers:
+  - "2606.11484"
+badges:
+- citable
+- has_labels2
+- downloadable3
+- has_license3
+- has_code
+- content_documentation2
+- schema3
+- provenance2
+- collaborative3
+format:
+  - YAML
 ---

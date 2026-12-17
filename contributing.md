@@ -9,6 +9,20 @@ We welcome contributions!  When possible, please submit a [pull request](https:/
 
 To add a new dataset to the index, you just need to create a new file in the [_databases folder](https://github.com/MathBases/MathBases/tree/main/_databases) following the [template for additions](https://raw.githubusercontent.com/MathBases/MathBases/main/template.md).  If you don't feel comfortable doing so, feel free to [open an issue](https://github.com/MathBases/MathBases/labels/database%20addition) with the "Database addition" label instead.  See our [policies](policies) for more information on what kinds of databases are in our scope.
 
+The index can be filtered by kind, how the data was compiled, how it can be accessed, the software it works with, and audience.  Set the `kind`, `compiled_by`, `access`, `software` and `audience` fields described in the template so that your entry shows up under the right filters; the allowed values and their meanings are listed in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml).
+
+Entries can also carry [badges](badges) for good practices the project follows, such as stating a license, offering a bulk download or documenting its schema.  Each badge has a bronze, silver and gold level.  To claim one, add its key to `badges` in the entry at the highest level for which the project meets that criterion and every lower one, with `2` for silver or `3` for gold (`citable`, `citable2`, `citable3`), and say in the pull request where the evidence is.
+
+The keys are listed below; each name links to its criteria.
+
+{% for group in site.data.badges.groups -%}
+{%- assign group_badges = site.data.badges.badges | where: "group", group.key -%}
+* {{ group.label }}: {% for badge in group_badges %}[{{ badge.name }}](badges#{{ badge.key }}) `{{ badge.key }}`{% unless forloop.last %}, {% endunless %}{% endfor %}
+{% endfor %}
+### Licenses
+
+Record the license of the data in the `license` field as its [SPDX identifier](https://spdx.org/licenses/), spelled exactly as in the Identifier column there: `CC-BY-4.0`, not "CC BY 4.0" or a link to the license text.  Identifiers carry the version, and for the GNU licenses an `-only` or `-or-later` suffix.  The identifiers in use so far are listed under `license` in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml); if the one you need is on the SPDX list but missing from that file, add a line for it in the same pull request.  For terms with no SPDX identifier (custom terms, "free for academic use"), set `license: other` and state the terms in `license_note`.  Leave `license` out when the database states no terms.
+
 ## Helping others create databases
 
 If you would like to add to MathBases' [resources](create) for creating new databases, we encourage you to submit an article or add a [template](/a/templates).  You are welcome to use the list of [stubs](stubs) for motivation, or submit something new.  Here is the process for submitting a new article.
@@ -28,6 +42,16 @@ You may have an idea for a database but lack the time or mathematical expertise 
 ## Announcing a conference
 
 If you know of a conference or workshop focused on mathematical databases, please let us know or add it to the list of [conferences](conferences) by making a pull request.
+
+## Validation
+
+Thanks for taking the time to contribute! Once you open a pull request, CI automatically checks every entry in `_databases`: it confirms the file has proper YAML frontmatter, that the required fields (`id`, `location`, `title`, `area`) are present, that `area` only uses values listed in `_data/areas.yml`, that the filter fields, `format`, `verification`, `license` and `related` only use values listed in `_data/facets.yml`, that `badges` only uses badges and levels listed in `_data/badges.yml`, that dates follow ISO 8601 (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), and that every field name appears in the template. Changes to the template's fields are recorded in [CHANGES.md](https://github.com/MathBases/MathBases/blob/main/CHANGES.md). You're welcome to run the same checks locally before opening a PR:
+
+```
+make test
+```
+
+(or `ruby validate.rb` to check only the entries, without the validator's own tests).
 
 ## Joining the community
 

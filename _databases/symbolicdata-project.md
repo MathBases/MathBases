@@ -5,7 +5,8 @@ authors:
 - name: Hans-Gert Gräbe, Albert Heinle and others
 code_location: https://github.com/symbolicdata/
 title: The SymbolicData Project
-license: GNU Public License
+license: other
+license_note: "GNU Public License (version not stated)"
 start_date: 1998
 end_date: 2018
 area:
@@ -14,12 +15,27 @@ area:
 - commutative algebra
 - group theory
 - number theory
+kind: collection
+access:
+- download
+format:
+- XML
+mirrors:
+- "https://github.com/symbolicdata/data"
+date_added: 2023-12-06
+last_checked: 2026-12-16
 tags:
 - abstract polytope
 badges:
+- versioned
+- has_labels
+- downloadable3
+- cas_connection
+- has_license
+- has_code2
+- content_documentation
+- schema2
 - collaborative
-- downloadable
-
 ---
 
 The SymbolicData project ended in 2018, but an archived version is still available.  Its goals were

@@ -1,6 +1,8 @@
 ---
 id: counterexamples-analysis
-location: "ISBN:9780486428758"
+location: https://openlibrary.org/books/OL7639008M
+date_added: 2024-06-25
+last_checked: 2026-12-16
 title: "Counterexamples in Analysis"
 searchable: false
 short_description: "Counterexamples, arranged according to difficulty, mostly related to real variables"
@@ -9,8 +11,15 @@ authors:
   - name: John M. H. Olmsted
 badges:
   - citable
+references:
+  - isbn: 9780486428758
 area:
 - classical analysis and ODEs
+kind: knowledge base
+compiled_by: curated
+audience:
+  - research
+  - education
 ---
 
 These counterexamples, arranged according to difficulty or sophistication, deal mostly with the part of analysis known as "real variables," starting at the level of calculus. The first half of the book concerns functions of a real variable; topics include the real number system, functions and limits, differentiation, Riemann integration, sequences, infinite series, uniform convergence, and sets and measure on the real axis. The second half, encompassing higher dimensions, examines functions of two variables, plane sets, area, metric and topological spaces, and function spaces. This volume contains much that will prove suitable for students who have not yet completed a first course in calculus, and ample material of interest to more advanced students of analysis as well as graduate students.

@@ -8,6 +8,7 @@ databases, one Markdown file per entry, and articles on how to create such datab
 | Task | Read |
 | --- | --- |
 | Add a dataset to the index, or correct an entry | [agents/add-dataset.md](agents/add-dataset.md) |
+| Decide which badges an entry has earned | [agents/badges.md](agents/badges.md) |
 | Help someone create a mathematical dataset | [agents/create.md](agents/create.md) |
 | Query the index from a program | [agents/index-api.md](agents/index-api.md) |
 | Write or revise an article, add an idea or a conference | [contributing.md](contributing.md) |

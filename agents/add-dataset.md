@@ -132,10 +132,10 @@ field: do not infer one from the code's license or from the field's customs.
 
 ### Tags and badges
 
-`tags` are short lowercase keywords. `badges` record properties such as a stated license, bulk
-download or stable labels; their keys and criteria are in `_data/badges.yml` where that file
-defines them, and otherwise the keys in `template.md` apply. Claim a badge only if you can name
-the page on the dataset's site that earns it.
+`tags` are short lowercase keywords. `badges` record good practices such as a stated license, a
+bulk download or stable labels, each at a bronze, silver or gold level. Their keys and criteria
+are in `_data/badges.yml`, and [badges.md](badges.md) says how to assess each one. Claim a badge
+only if you can name the page on the dataset's site that earns it.
 
 ### YAML pitfalls
 

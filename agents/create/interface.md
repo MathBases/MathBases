@@ -196,7 +196,7 @@ Author lists, the preferred citation and acknowledgments are the human's text; d
 
 Article: [best-practices](https://mathbases.org/a/best-practices).
 
-Before the human announces the dataset, go through that article and the badge definitions in
-`_data/badges.yml` of the MathBases repository, and report for each practice: met (with the
+Before the human announces the dataset, go through that article and the badge criteria
+([../badges.md](../badges.md)), and report for each practice: met (with the
 URL that shows it), not met, or not applicable. The badges the dataset earns go into its index
 entry ([../add-dataset.md](../add-dataset.md)), which is the last step of a release.

@@ -6,6 +6,8 @@ authors:
   name: Allison H. Moore
   orcid: "https://orcid.org/0000-0002-3266-9601"
 id: knot-invariants
+redirect_from:
+  - /d/knot_invariants
 location: https://knotinfo.org
 area:
 - geometric topology

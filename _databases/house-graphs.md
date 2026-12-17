@@ -1,5 +1,7 @@
 ---
 id: house-graphs
+redirect_from:
+  - /d/house_graphs
 location: https://houseofgraphs.org/
 authors:
 - name: Gunnar Brinkmann

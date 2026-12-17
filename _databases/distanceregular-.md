@@ -5,6 +5,8 @@ authors:
 - name: Adam Jackson
 - name: Courtney  Weir
 id: distanceregular-
+redirect_from:
+  - /d/distanceregular_
 location: https://www.math.mun.ca/distanceregular/
 date_added: 2023-12-06
 last_checked: 2026-12-18

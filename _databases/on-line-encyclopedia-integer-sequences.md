@@ -1,5 +1,7 @@
 ---
 id: on-line-encyclopedia-integer-sequences
+redirect_from:
+  - /d/on_line_encyclopedia_integer_sequences
 location: https://oeis.org/
 authors:
 - name: The OEIS community

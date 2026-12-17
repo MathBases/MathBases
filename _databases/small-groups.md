@@ -8,6 +8,8 @@ authors:
   homepage: "https://www.math.auckland.ac.nz/~obrien/"
   orcid: "https://orcid.org/0000-0001-9178-9040"
 id: small-groups
+redirect_from:
+  - /d/small_groups
 location: https://gap-packages.github.io/smallgrp/
 title: The Small Groups library
 short_description: "A GAP library of the groups of many small orders up to isomorphism, including every group of order at most 2000 except 1024."

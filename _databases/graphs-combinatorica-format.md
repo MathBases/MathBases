@@ -7,6 +7,8 @@ authors:
   homepage: https://www3.cs.stonybrook.edu/~skiena/
   orcid: "https://orcid.org/0000-0003-0397-7514"
 id: graphs-combinatorica-format
+redirect_from:
+  - /d/graphs_combinatorica_format
 location: https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
 area:
 - combinatorics

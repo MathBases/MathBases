@@ -3,6 +3,8 @@ authors:
 - name: Chris van Tienhoven
   homepage: https://chrisvantienhoven.nl/
 id: quadri-figures
+redirect_from:
+  - /d/quadri_figures
 location: https://www.chrisvantienhoven.nl/epg/n-geometry/quadri-figures/
 num_objects: 300
 date_added: 2023-12-06

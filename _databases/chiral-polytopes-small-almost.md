@@ -9,6 +9,8 @@ authors:
   name: Isabel Hubard
   orcid: "https://orcid.org/0000-0002-0960-3671"
 id: chiral-polytopes-small-almost
+redirect_from:
+  - /d/chiral_polytopes_small_almost
 location: https://leemans.dimitri.web.ulb.be/CHIRAL/index.html
 mirrors:
 - "https://www.math.auckland.ac.nz/~dleemans/CHIRAL/"

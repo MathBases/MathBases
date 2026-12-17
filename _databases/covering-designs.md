@@ -4,6 +4,9 @@ authors:
   name: Dan Gordon
   orcid: "https://orcid.org/0000-0003-4373-3637"
 id: covering-designs
+redirect_from:
+  - /d/la-jolla-covering-repository
+  - /d/la_jolla_covering_repository
 location: https://dmgordon.org/covering-designs/
 mirrors:
 - "https://github.com/dmgordo/LJCR"

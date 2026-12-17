@@ -4,6 +4,8 @@ authors:
 - name: Robert A. Proctor
   homepage: "https://proctor.math.unc.edu/"
 id: chapel-hill-poset-atlas
+redirect_from:
+  - /d/chapel_hill_poset_atlas
 location: http://lists-of-posets.math.unc.edu/
 title: Chapel Hill Poset Atlas
 area:

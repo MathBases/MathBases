@@ -1,6 +1,6 @@
 ---
 # Fill in the content below, move into _databases folder
-id: my-favorite-database # REQUIRED, SAME AS FILE NAME
+id: my-favorite-database # REQUIRED, SAME AS FILE NAME; permanent once merged, see the policies page
 location: "https://my-favorite-database.org" # REQUIRED, a URL (put an ISBN, ISSN, etc. under references)
 title: "My Favorite Dataβase" # REQUIRED, the display name
 ascii_name: "My Favorite Database" # REQUIRED IFF title contains a non-standard character

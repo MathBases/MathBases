@@ -1,5 +1,7 @@
 ---
 id: unipotent-muffin-research-kitchen
+redirect_from:
+  - /d/unipotent_muffin_research_kitchen
 location: https://umrkportal.net/UMRK/UMRK.html
 area:
 - representation theory

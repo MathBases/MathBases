@@ -26,6 +26,7 @@ companion_papers:
 tags:
 - congruence subgroup
 - modular curve
+completeness: "Complete tables of all congruence subgroups of PSL(2,Z) (equivalently, subgroups of SL(2,Z) containing -I) of genus 0 to 24, listed up to conjugacy in PGL(2,Z)."
 badges:
 - has_labels
 - downloadable2

@@ -21,6 +21,7 @@ start_date: 2024
 tags:
   - moduli spaces
   - cohomology
+completeness: "Covers genus 0 n<=22, genus 1 n<=20, genus 2 n<=18, genus 3 n<=11 (unconditional), genus 4 n<=7, genus 5 n<=3 and genus 6 n<=1, each backed by cited theorems; singular cohomology only for genus 2 n<=13, genus 3 n<=11 and genus 4 n<=3."
 badges:
 - versioned
 - downloadable2

@@ -22,6 +22,7 @@ code_location: https://github.com/LMFDB/lmfdb
 date_added: 2023-12-06
 last_checked: 2026-12-16
 contact_email: lmfdb-support@googlegroups.com
+completeness: "Completeness is stated per section; e.g. elliptic curves over Q include all curves of conductor < 500,000, all curves of 7-smooth conductor, and all curves of prime conductor <= 300,000,000. Other sections state their own ranges or none."
 badges:
 - citable
 - has_labels

@@ -14,6 +14,7 @@ tags:
 - polyhedron
 title: Polytopia
 
+completeness: "Currently offers all polyhedra with up to nine vertices for adoption, with counts by vertex number; the stated aim is to model all polyhedra eventually."
 badges:
 - downloadable
 - content_documentation

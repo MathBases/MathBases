@@ -27,6 +27,7 @@ date_added: 2025-05-09
 last_checked: 2026-12-16
 start_date: 2020
 end_date: 2020
+completeness: "All supersingular isogeny graphs for primes from 13 to 29989 (characteristic up to 30,000) and isogeny degrees 2 through 11."
 badges:
 - citable3
 - versioned

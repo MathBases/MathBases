@@ -20,6 +20,7 @@ tags:
   - modular polynomials
   - class invariants
   - elliptic curves
+completeness: "Weber modular polynomials for all 667 primes 5 <= l < 5000; l = 2 and 3 are omitted because they divide the level of f."
 badges:
 - downloadable3
 - content_documentation

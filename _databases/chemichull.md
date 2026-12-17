@@ -28,6 +28,7 @@ area:
 compiled_by: computed
 tags:
   - graph theory
+completeness: "The polytopes give a complete polyhedral description of chemical graphs (connected, maximum degree at most 3) for every order n and size m, as shown in the companion paper; the database itself lists only the instances that have been computed."
 badges:
 - downloadable
 - has_api

@@ -128,7 +128,7 @@ h1, h2 {
   align-self: stretch;
   font-size: 0.8em;
   padding: 1.5em 14px 2em;
-  background: #f8f1e4;
+  background: #F4EFE6;
   border-right: 1px solid #e6dcc9;
 }
 .facet-group { border-top: 1px solid #e6dcc9; padding: 6px 0 8px; }
@@ -389,14 +389,14 @@ h1, h2 {
   position: relative;
   width: 13px;
   height: 15px;
-  background: #e9e3d6;
+  background: #E6DCC9;
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
 /* A second cue besides colour, matching the medal rims: the hexagon fills
    from the bottom as the level rises. */
-.bhex--bronze { background: linear-gradient(to top, #a94d2d 40%, #e9e3d6 40%); }
-.bhex--silver { background: linear-gradient(to top, #8b9eae 70%, #e9e3d6 70%); }
-.bhex--gold { background: #d5a000; }
+.bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #E6DCC9 40%); }
+.bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #E6DCC9 70%); }
+.bhex--gold { background: #E0A53E; }
 
 .bfp {
   padding: 3px;
@@ -412,9 +412,9 @@ td.badge-cell { vertical-align: middle; }
 .bgrid--full { --bmedal: 44px; }
 /* The drawing leaves a margin at each side of its box, so boxes overlap a
    little across and by about a quarter of the hexagon down. */
-.bgrid--full .bgrid-row { gap: calc(var(--bmedal) * -0.08); }
+.bgrid--full .bmedal + .bmedal { margin-left: calc(var(--bmedal) * -0.08); }
 .bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.21); }
-.bmedal { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; }
+.bmedal, .bmedal:hover { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; border-bottom: 0; }
 .bmedal .mb-badge { --badge-size: var(--bmedal); display: block; transition: transform 0.1s; }
 .bmedal--none .mb-badge { opacity: 0.55; }
 .bmedal:hover .mb-badge, .bmedal:focus-visible .mb-badge { transform: scale(1.12); opacity: 1; }
@@ -429,12 +429,12 @@ td.badge-cell { vertical-align: middle; }
   height: var(--badge-size, 32px);
   vertical-align: middle;
   overflow: visible;
-  --badge-ink: #69717F;
+  --badge-ink: #6B6558;
   --badge-surface: #FFFCF7;
   --badge-edge: #0A1045;
   --badge-rim-rest: #FFFCF7;
-  --badge-neutral-surface: #F1F2F4;
-  --badge-neutral-edge: #69717F;
+  --badge-neutral-surface: #F4EFE6;
+  --badge-neutral-edge: #6B6558;
   --badge-earned-display: none;
   --badge-unrecorded-display: inline;
   --badge-bottom-display: none;
@@ -452,13 +452,13 @@ td.badge-cell { vertical-align: middle; }
   --badge-unrecorded-display: none;
   --badge-bottom-display: inline;
 }
-.mb-badge[data-state="bronze"] { --badge-rim: #A94D2D; }
+.mb-badge[data-state="bronze"] { --badge-rim: #A15E33; }
 .mb-badge[data-state="silver"] {
-  --badge-rim: #8B9EAE;
+  --badge-rim: #90A1B1;
   --badge-middle-display: inline;
 }
 .mb-badge[data-state="gold"] {
-  --badge-rim: #D5A000;
+  --badge-rim: #E0A53E;
   --badge-middle-display: inline;
   --badge-top-display: inline;
 }
@@ -496,20 +496,43 @@ td.badge-cell { vertical-align: middle; }
   padding: 0 6px;
   font-size: 0.9em;
   border-radius: 8px;
-  background: #e9e3d6;
+  background: #E6DCC9;
 }
-.bcap-tier--bronze { background: #ecc8ba; }
-.bcap-tier--silver { background: #d9dee3; }
-.bcap-tier--gold { background: #f3dc8a; }
+.bcap-tier--bronze { background: #E8CFC0; }
+.bcap-tier--silver { background: #DCE6EF; }
+.bcap-tier--gold { background: #FBE6C5; }
 .bcap-list { margin: 0; padding-left: 1.2em; }
 .bcap-list li { margin: 0 0 2px 0; }
 
 .ds-badges .bgrid--full { --bmedal: 40px; }
 .ds-badges .bgrid-host { width: 100%; text-align: center; }
-.bgrid-host--legend { max-width: 420px; margin: 0 auto 24px; text-align: center; }
+/* Caption beside the grid. badge-grid.js reserves the height of the tallest
+   caption, so the tables below do not move as the pointer crosses the medals. */
+.bgrid-host--legend {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  margin: 0 0 24px;
+}
+.bgrid-host--legend .bgrid { flex: none; }
+.bgrid-host--legend .bcap {
+  flex: 1 1 0;
+  max-width: 520px;
+  margin-top: 0;
+  padding: 0 0 0 20px;
+  border-top: 0;
+  border-left: 1px solid #e6dcc9;
+  font-size: 0.85rem;
+}
+@media (max-width: 767px) {
+  .bgrid-host--legend { flex-direction: column; align-items: center; gap: 10px; }
+  .bgrid-host--legend .bcap { flex: none; width: 100%; max-width: none; padding: 8px 0 0; border-left: 0; border-top: 1px solid #e6dcc9; }
+}
 .bgrid-host--legend .bgrid--full { --bmedal: 56px; }
 
 .badge-table {
+  display: table;
   width: 100%;
   margin-bottom: 28px;
   border-collapse: collapse;
@@ -522,12 +545,16 @@ td.badge-cell { vertical-align: middle; }
   border-bottom: 1px solid #e6dcc9;
 }
 .badge-table tbody th { font-weight: normal; }
-.badge-table-img { float: left; margin: 0 8px 2px 0; --badge-size: 48px; }
+.badge-table th:first-child { width: 19%; }
+.badge-table th + th { width: 27%; }
+.badge-table td { position: relative; padding-left: 66px; height: 64px; }
+.badge-table-img { position: absolute; left: 10px; top: 8px; --badge-size: 48px; }
 .badge-table-tier { display: none; font-weight: bold; }
 @media (max-width: 767px) {
   .badge-table thead { display: none; }
   .badge-table, .badge-table tbody, .badge-table tr, .badge-table th, .badge-table td { display: block; }
-  .badge-table td { min-height: 64px; }
+  .badge-table th:first-child, .badge-table th + th { width: auto; }
+  .badge-table td { height: auto; min-height: 64px; }
   .badge-table-tier { display: block; }
 }
 .badge-table code { font-size: 0.85em; }
@@ -554,3 +581,58 @@ td.badge-cell { vertical-align: middle; }
   .ds-body { flex-direction: column; }
   .ds-card { flex-basis: auto; order: -1; margin-bottom: 18px; }
 }
+
+/* One page-title style: the theme's titles take the small caps of the plain pages,
+   and plain pages take the theme's gap under the masthead. */
+.page__title { font-variant: small-caps; }
+.layout--plain:not(.index-page) #main > h1:first-child { margin-top: 1rem; }
+
+/* Entry and article pages start at the logo's edge, where the theme reserves
+   an unused sidebar column; prose keeps a readable measure. */
+#main > .page { float: none; width: 100%; padding-right: 0; }
+.layout--article .page__inner-wrap,
+.layout--conference .page__inner-wrap,
+.layout--idea .page__inner-wrap { max-width: 44em; }
+
+/* Index rows: the title leads, the authors recede. */
+.datatable .entry-title { font-weight: 600; font-size: 1.15em; }
+.datatable .entry-meta { margin-top: 3px; font-size: 0.92em; color: #6B6558; }
+.datatable .entry-meta ul.authors-list { display: inline; margin: 0; }
+.datatable .entry-meta ul.authors-list::after { content: "\00b7"; margin: 0 0.4em; }
+.datatable ul.authors-list a, .datatable ul.authors-list a:visited { color: inherit; }
+
+/* Areas are pills in the index as on entry pages. */
+.datatable ul.area-list { display: flex; flex-wrap: wrap; gap: 3px; }
+.datatable ul.area-list li {
+  padding: 0 8px;
+  font-size: 0.9em;
+  color: #0a1045;
+  background: #FBE6C5;
+  border-radius: 10px;
+}
+.facet-chip { border-radius: 10px; }
+
+/* Footer: the tagline and the site-wide links, on every page. */
+.page__footer footer { margin-top: 0; padding: 1.25em 1em; }
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5em 2em;
+  font-size: 0.8em;
+}
+.site-footer__tagline { margin: 0; }
+.site-footer__links { display: flex; flex-wrap: wrap; gap: 0.25em 1.5em; margin: 0; padding: 0; list-style: none; }
+.page__footer .site-footer__links a, .page__footer .site-footer__links a:visited { color: #ffca76; }
+
+/* Index: one text size for the panel, the count line and the table; the
+   count above the table stands in for DataTables' line below it. */
+@media (min-width: 901px) { .facet-panel, .facet-active { font-size: 0.75em; } }
+.facet-layout .dataTables_info { display: none; }
+
+/* Prose on plain pages keeps the same measure as articles. */
+.layout--plain:not(.index-page) #main > :is(p, ul, ol, blockquote) { max-width: 44em; }
+
+/* The card's links are one group, so they sit closer than paragraphs. */
+.ds-card .ds-access-note { margin: 4px 0; }

@@ -22,6 +22,7 @@ searchable: false
 date_added: 2025-06-06
 last_checked: 2026-12-16
 short_description: Best known packings of equal and unequal circles (and a few spheres) in various containers, with coordinates.
+completeness: "Best known (mostly not proven optimal) packings of circles in various containers, e.g. equal circles in a circle for every N up to 2600; proven optima are marked in bold."
 badges:
 - versioned2
 - has_labels

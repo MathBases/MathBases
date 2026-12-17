@@ -11,8 +11,14 @@ To add a new dataset to the index, you just need to create a new file in the [_d
 
 The index can be filtered by kind, how the data was compiled, how it can be accessed, the software it works with, and audience.  Set the `kind`, `compiled_by`, `access`, `software` and `audience` fields described in the template so that your entry shows up under the right filters; the allowed values and their meanings are listed in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml).
 
-Entries can also carry [badges](badges) for good practices the project follows, such as stating a license, offering a bulk download or documenting its schema.  Each badge has a bronze, silver and gold level; list the highest level for which the project meets that criterion and every lower one.
+Entries can also carry [badges](badges) for good practices the project follows, such as stating a license, offering a bulk download or documenting its schema.  Each badge has a bronze, silver and gold level.  To claim one, add its key to `badges` in the entry at the highest level for which the project meets that criterion and every lower one, with `2` for silver or `3` for gold (`citable`, `citable2`, `citable3`), and say in the pull request where the evidence is.
 
+The keys are listed below; each name links to its criteria.
+
+{% for group in site.data.badges.groups -%}
+{%- assign group_badges = site.data.badges.badges | where: "group", group.key -%}
+* {{ group.label }}: {% for badge in group_badges %}[{{ badge.name }}](badges#{{ badge.key }}) `{{ badge.key }}`{% unless forloop.last %}, {% endunless %}{% endfor %}
+{% endfor %}
 ### Licenses
 
 Record the license of the data in the `license` field as its [SPDX identifier](https://spdx.org/licenses/), spelled exactly as in the Identifier column there: `CC-BY-4.0`, not "CC BY 4.0" or a link to the license text.  Identifiers carry the version, and for the GNU licenses an `-only` or `-or-later` suffix.  The identifiers in use so far are listed under `license` in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml); if the one you need is on the SPDX list but missing from that file, add a line for it in the same pull request.  For terms with no SPDX identifier (custom terms, "free for academic use"), set `license: other` and state the terms in `license_note`.  Leave `license` out when the database states no terms.

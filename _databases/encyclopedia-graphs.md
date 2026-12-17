@@ -30,6 +30,7 @@ contact_email: atlas@gregas.eu
 references:
 - issn: "2335-2825"
 
+completeness: "Each collection states its own scope, e.g. cubic symmetric graphs up to 2048 vertices, edge-transitive tetravalent graphs up to 150 vertices (known to be incomplete) and all vertex-transitive graphs up to 31 vertices. The encyclopedia as a whole is not claimed to be complete."
 badges:
 - citable
 - has_labels

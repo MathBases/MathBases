@@ -25,6 +25,7 @@ title: The Knot Atlas
 
 format:
   - RDF
+completeness: "Includes the Rolfsen table of knots up to 10 crossings, the Hoste-Thistlethwaite table of 11-crossing knots, the Thistlethwaite link table and 36 torus knots; the atlas is a work in progress and not claimed to be complete."
 badges:
 - has_labels2
 - downloadable2

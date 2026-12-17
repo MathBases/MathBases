@@ -17,6 +17,7 @@ format:
 - plain text
 short_description: "Data on Latin squares (transversals, MOLS, autotopisms, subsquares), quasigroups, 1-factorisations and related objects."
 
+completeness: "The MOLS catalogues are exhaustive species lists of k-MOLS(n) for 1<k<n<=9, except n=9 with k<=2 (only symmetric maximal pairs given); other datasets (transversals, subsquares, 1-factorisations, etc.) collect examples and are not claimed complete."
 badges:
 - downloadable2
 - content_documentation

@@ -22,6 +22,7 @@ companion_papers:
 tags:
 - abstract polytope
 title: The Atlas of Small Chiral Polytopes
+completeness: "All chiral polytopes whose regular covers have automorphism group of order at most 2000, excluding orders 1024 and 1536 (48 of rank 3, 8 of rank 4)."
 badges:
 - cas_connection
 - content_documentation

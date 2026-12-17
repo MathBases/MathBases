@@ -6,9 +6,13 @@ area:
 - number theory
 - complex variables
 access:
+- download
 - PDF
 format:
+- PARI/GP
 - PDF
+software:
+- PARI/GP
 license: CC-BY-4.0
 num_objects: 1925
 date_added: 2025-05-09
@@ -39,3 +43,5 @@ badges:
 ---
 
 A database of 1925 continued fractions with polynomial coefficients, of which more than 1600 are new, both for interesting constants and for transcendental functions.
+
+The complete database is a PARI/GP file embedded in the TeX source of the paper: download the source from the arXiv page (Other formats) and load the file in GP with `readvec`.

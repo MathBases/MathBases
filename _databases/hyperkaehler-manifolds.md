@@ -19,6 +19,7 @@ authors:
 tags:
   - hyperkaehler varieties
   - k3 surfaces
+completeness: "Collects (some) information on the known deformation types of compact irreducible hyperkaehler varieties: K3, K3^[n] and Kum_n for n = 2 to 10, OG6 and OG10. Not claimed complete; other hyperkaehler varieties are not covered."
 badges:
 - citable3
 - versioned

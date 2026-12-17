@@ -27,6 +27,7 @@ authors:
 tags:
   - number fields
   - root discriminant
+completeness: "Each Galois group table, in degrees up to about 12, is flagged C (proven complete by exhaustive computation), L (likely complete, not proven), <B (proven complete below the bound B) or blank (no information); only the C and <B regions are claimed complete."
 badges:
 - downloadable
 - content_documentation

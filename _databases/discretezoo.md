@@ -24,6 +24,7 @@ related:
 
 format:
   - SQLite
+completeness: "Contains all connected cubic vertex-transitive graphs on at most 1280 vertices, all connected cubic arc-transitive graphs on at most 2048 vertices and all vertex-transitive graphs on at most 31 vertices, as given by the source censuses of Potocnik-Spiga-Verret, Conder and Royle."
 badges:
 - downloadable2
 - cas_connection2

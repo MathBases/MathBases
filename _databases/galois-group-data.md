@@ -21,6 +21,7 @@ authors:
 tags:
   - Galois groups
   - transitive groups
+completeness: "Covers transitive subgroups of S_n for degrees n from 2 to 23; no completeness claim is made."
 badges:
 - has_labels2
 - content_documentation2

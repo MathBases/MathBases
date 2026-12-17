@@ -26,6 +26,7 @@ references:
 tags:
   - abc conjecture
   - distributed computing
+completeness: "All ABC triples with c < 10^18 (14,482,065) are believed complete, the algorithm and argument being in chapter 7 of Palenstijn's PhD thesis; the good triples (quality >= 1.4) are complete up to 20 digits. The 9,345,651 triples with 10^18 <= c < 2^63 and the curated tables beyond these bounds are not claimed complete."
 badges:
 - versioned
 - downloadable3

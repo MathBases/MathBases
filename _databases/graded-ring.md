@@ -23,6 +23,7 @@ tags:
 - graded ring
 title: Graded Ring Database
 
+completeness: "Covers several classifications of graded rings, including Fano 3-folds searchable by codimension, index and basket; the lists for Fano index above 2 are under construction and provisional. Not claimed to be complete."
 badges:
 - citable
 - downloadable

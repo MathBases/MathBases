@@ -25,6 +25,7 @@ tags:
   - partitions
   - class polynomials
   - modular forms
+completeness: "Gives the partition class polynomials H_n(X) for every n from 1 to 750, as defined in Bruinier, Ono and Sutherland (arXiv 1301.5672). Nothing beyond n = 750 is included."
 badges:
 - has_labels2
 - downloadable2

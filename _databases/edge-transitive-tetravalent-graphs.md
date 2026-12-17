@@ -24,6 +24,7 @@ compiled_by: computed
 tags:
 - graph theory
 title: A Census of Edge-Transitive Tetravalent Graphs
+completeness: "Up to 512 vertices the census is complete for dart-transitive and half-arc-transitive tetravalent graphs, inherited from the Potocnik-Spiga-Verret censuses; semisymmetric graphs are not known to be complete and the authors suspect they are not."
 badges:
 - citable
 - versioned2

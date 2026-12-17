@@ -18,6 +18,7 @@ mirrors:
 date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "Exhaustive lists of simple 2-connected plane graphs whose faces all have size k, for k = 3 to 10 and small orders, in planar code."
+completeness: "Lists simple k-angulations for k = 3 and 5 to 10 up to small orders that depend on k (e.g. triangulations up to 17 vertices); only counts are given for the largest orders, and quadrangulations are marked coming soon."
 badges:
 - content_documentation
 - schema

@@ -92,33 +92,81 @@
         grid.addEventListener('focusin', over);
     }
 
+    // Hold the caption at the height of its tallest text at the current width.
+    function reserve(host, caption) {
+        function measure() {
+            var tallest = 0;
+            caption.style.minHeight = '';
+            host.querySelectorAll('.bmedal').forEach(function (medal) {
+                describe(caption, medal);
+                tallest = Math.max(tallest, caption.offsetHeight);
+            });
+            describe(caption, null);
+            caption.style.minHeight = tallest + 'px';
+        }
+        measure();
+        window.addEventListener('resize', measure);
+        if (document.fonts && document.fonts.ready) { document.fonts.ready.then(measure); }
+    }
+
     document.querySelectorAll('.bgrid-host').forEach(function (host) {
         var caption = el('div', 'bcap');
         caption.setAttribute('aria-live', 'polite');
         host.appendChild(caption);
         attachCaption(host.querySelector('.bgrid'), caption);
+        if (host.classList.contains('bgrid-host--legend')) { reserve(host, caption); }
     });
 
-    // Index fingerprints: one shared panel, opened by hover, focus or click.
-    var panel = null, owner = null, hideTimer = null;
+    // Index fingerprints: one shared panel. Hovering previews it; a click or
+    // Enter/Space pins it open, and from the keyboard moves focus into it.
+    var panel = null, owner = null, pinned = false, hideTimer = null;
 
-    function close() {
+    function close(restoreFocus) {
         clearTimeout(hideTimer);
+        var button = owner;
         if (panel) { panel.remove(); panel = null; }
         if (owner) { owner.setAttribute('aria-expanded', 'false'); owner = null; }
+        pinned = false;
+        if (restoreFocus && button) { button.focus({ preventScroll: true }); }
     }
 
-    function open(button) {
+    function medals() {
+        return panel ? Array.prototype.slice.call(panel.querySelectorAll('.bmedal')) : [];
+    }
+
+    // The panel sits at the end of <body>, so Tab past either end of the
+    // medals returns to the fingerprint rather than falling off the page.
+    function onPanelKey(e) {
+        var list = medals(), at = list.indexOf(document.activeElement);
+        if (e.key === 'Tab') {
+            if (at === -1 || (e.shiftKey ? at === 0 : at === list.length - 1)) {
+                e.preventDefault();
+                close(true);
+            }
+            return;
+        }
+        var step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (e.key === 'Home') { at = 0; }
+        else if (e.key === 'End') { at = list.length - 1; }
+        else if (step && at !== -1) { at = (at + step + list.length) % list.length; }
+        else { return; }
+        e.preventDefault();
+        list[at].focus();
+    }
+
+    function open(button, pin) {
         clearTimeout(hideTimer);
-        if (owner === button) { return; }
+        if (owner === button) { pinned = pinned || pin; return; }
         close();
         owner = button;
+        pinned = pin;
         button.setAttribute('aria-expanded', 'true');
         panel = el('div', 'bpanel');
         panel.setAttribute('role', 'dialog');
         panel.setAttribute('aria-label', button.getAttribute('aria-label'));
         var grid = buildGrid(parse(button.dataset.badges));
         var caption = el('div', 'bcap');
+        caption.setAttribute('aria-live', 'polite');
         panel.appendChild(grid);
         panel.appendChild(caption);
         attachCaption(grid, caption);
@@ -135,40 +183,40 @@
 
         panel.addEventListener('mouseenter', function () { clearTimeout(hideTimer); });
         panel.addEventListener('mouseleave', closeSoon);
-        panel.addEventListener('focusout', function (e) {
-            if (!panel.contains(e.relatedTarget) && e.relatedTarget !== owner) { close(); }
-        });
+        panel.addEventListener('keydown', onPanelKey);
     }
 
     // Long enough for the pointer to cross the gap from the fingerprint to the panel.
     function closeSoon() {
         clearTimeout(hideTimer);
+        if (pinned) { return; }
         hideTimer = setTimeout(close, 250);
     }
 
     document.addEventListener('mouseover', function (e) {
         var button = e.target.closest('.bfp');
-        if (button) { open(button); }
+        if (button && !pinned) { open(button, false); }
     });
     document.addEventListener('mouseout', function (e) {
         if (e.target.closest('.bfp')) { closeSoon(); }
     });
     document.addEventListener('click', function (e) {
         var button = e.target.closest('.bfp');
-        if (button) {
-            if (owner === button && e.detail === 0) { close(); } else { open(button); }
-        } else if (panel && !panel.contains(e.target)) {
-            close();
+        if (!button) {
+            if (panel && !panel.contains(e.target)) { close(); }
+            return;
+        }
+        if (owner === button && pinned) { close(); return; }
+        open(button, true);
+        // detail is 0 for a click made with Enter or Space.
+        if (e.detail === 0) {
+            var held = panel.querySelector('.bmedal:not(.bmedal--none)') || panel.querySelector('.bmedal');
+            held.focus({ preventScroll: true });
         }
     });
-    document.addEventListener('focusin', function (e) {
-        var button = e.target.closest('.bfp');
-        if (button) { open(button); }
-    });
-    document.addEventListener('focusout', function (e) {
-        if (e.target.closest('.bfp') && panel && !panel.contains(e.relatedTarget)) { closeSoon(); }
-    });
     document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && owner) { var b = owner; close(); b.focus({ preventScroll: true }); }
+        if (e.key === 'Escape' && owner) {
+            close(panel.contains(document.activeElement) || document.activeElement === owner);
+        }
     });
 })();

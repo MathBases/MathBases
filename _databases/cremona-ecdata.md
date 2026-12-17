@@ -29,6 +29,7 @@ references:
 tags:
   - elliptic curves
   - bsd conjecture
+completeness: "All elliptic curves over Q of conductor up to 500,000, with every curve in each isogeny class. Above conductor 400,000 optimality is not always determined (some cases rest on Stevens' conjecture) and torsion growth is not computed; integral points are only hoped complete."
 badges:
 - citable2
 - versioned2

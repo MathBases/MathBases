@@ -26,6 +26,7 @@ num_objects: 5932
 size: 1121000
 is_compressed: true
 start_date: 1995
+completeness: "All 730 multiply perfect numbers below e^350 were found by exhaustive tree search (Flammenkamp, 2008). Beyond that bound nothing is proven: the site calls it extremely probable that all proper MPNs of abundancy at most 7 are known, marks abundancies 9 to 11 incomplete, and lists the infinitude of perfect numbers as a conjecture."
 badges:
 - versioned
 - has_labels

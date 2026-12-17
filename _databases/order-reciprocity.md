@@ -22,6 +22,7 @@ authors:
 area:
 - number theory
 compiled_by: computed
+completeness: "Each a-b.csv file contains all (a,b)-prime pairs among the primes up to 2*10^8, with 2<=m<=n<=51, computed with the algorithm of Costello and Korpal (2025)."
 badges:
 - citable
 - versioned

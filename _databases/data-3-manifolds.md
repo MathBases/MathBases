@@ -36,6 +36,7 @@ tags:
   - 3-manifolds
   - complexity
   - hyperbolic geometry
+completeness: "Complete list of closed orientable irreducible 3-manifolds of Matveev complexity at most 9, and of orientable hyperbolic 3-manifolds with non-empty compact totally geodesic boundary of complexity 3 or 4; in the latter census duplicates were removed numerically, so its distinctness is experimental."
 badges:
 - downloadable2
 - has_code

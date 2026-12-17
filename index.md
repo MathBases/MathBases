@@ -22,10 +22,9 @@ classes: index-page
     <span id="facet-chips" class="facet-chips"></span>
     <button type="button" id="facet-clear" class="facet-clear" hidden>clear all</button>
 </div>
-<table id="imdb_table" class="display datatable" data-order-columns="[1]">
+<table id="imdb_table" class="display datatable" data-order-columns="[0]">
     <thead>
         <tr>
-            <th data-dt-order="disable">Info</th>
             <th data-hide-column="true">Sort Key</th>
             <th>Name</th>
             <th data-dt-order="disable" data-orderable="false">Badges</th>
@@ -56,19 +55,20 @@ classes: index-page
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
             {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
-                <td class="centered-td"><a href="{{ p.id }}"><i class="fas fa-info-circle"></i></a></td>
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
-                <td>
+                {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}
+                <td data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
                     {%- if p.accessible != null and p.accessible == false -%}
-                    {{ p.title }} (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
+                    <span class="entry-title">{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a href="{{ p.location }}" target="_blank">
+                    <a class="entry-title" href="{{ p.location }}" target="_blank">
                         {{ p.title }}
                         <i class="fas fa-external-link-alt"></i>
                     </a>
                     {%- endif -%}
                     {%- if p.kind and p.kind != "dataset" %} <span class="kind-badge">{{ p.kind }}</span>{% endif -%}
                     {%- if successor %} <span class="kind-badge">superseded</span>{% endif -%}
+                    <div class="entry-meta">
                     {%- if p.authors -%}
                         {%- assign authors = p.authors -%}
                         <ul class="authors-list">
@@ -77,6 +77,8 @@ classes: index-page
                         {%- endfor -%}
                         </ul>
                     {%- endif -%}
+                    <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
+                    </div>
                 </td>
                 <td class="badge-cell" data-search="{{ p.badges | join: ' ' }}">
                     {%- if p.badges.size > 0 -%}
@@ -160,7 +162,7 @@ classes: index-page
 </div>
 
 <script src="/assets/js/index-facets.js"></script>
-{% include badge-defs.html %}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "DataCatalog", "name": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}, "url": {{ site.url | jsonify }}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
 </script>
+{% include badge-defs.html %}

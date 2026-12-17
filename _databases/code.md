@@ -19,6 +19,7 @@ access:
 tags:
 - coding theory
 
+completeness: "Bounds on the minimum distance of linear [n,k,d] codes over GF(q), q = 2,3,4,5,7,8,9, for n up to 256, 243, 256, 130, 100, 130, 130 respectively; entries are best known bounds, not exact values throughout."
 badges:
 - citable
 - has_labels2

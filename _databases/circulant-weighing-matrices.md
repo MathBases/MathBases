@@ -29,6 +29,7 @@ companion_papers:
 tags:
   - weighing matrices
   - combinatorial designs
+completeness: "Collects known existence and nonexistence results for CW(n,k) in Strassler's 1997 range (n <= 200, s <= 10) and beyond, to n < 1000 and k <= 19^2; it summarizes known results, is not claimed to be complete, and some cases (e.g. CW(182,144)) are still open."
 badges:
 - citable3
 - versioned3

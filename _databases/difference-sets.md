@@ -25,6 +25,7 @@ authors:
 tags:
   - difference sets
   - combinatorial designs
+completeness: "Lists every parameter set (v,k,lambda) for abelian groups with v < 100000 passing the counting, Schutzenberger and Bruck-Ryser-Chowla tests, with existence status; known difference sets are included as far as known, except Paley sets for v > 1000."
 badges:
 - citable3
 - versioned3

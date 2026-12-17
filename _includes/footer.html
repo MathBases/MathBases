@@ -1,22 +1,10 @@
-<footer class="site-footer h-card">
-  <data class="u-url" href="{{ "/" | relative_url }}"></data>
-  <div class="wrapper">
-    <div class="footer-col-wrapper">
-      <div class="footer-col">
-      {%- if site.author -%}
-        <ul class="contact-list">
-          {%- if site.author.name -%}
-            <li class="p-name">{{ site.author.name | escape }}</li>
-          {%- endif -%}
-          {%- if site.author.email -%}
-            <li><a class="u-email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
-          {%- endif -%}
-        </ul>
-      {%- endif -%}
-      </div>
-      <div class="footer-col">
-        <p>{{ site.title | escape }} - {{ site.description | escape }}</p>
-      </div>
-    </div>
-  </div>
-</footer>
+<div class="site-footer">
+  <p class="site-footer__tagline">{{ site.title | escape }} &ndash; {{ site.description | escape }}</p>
+  <ul class="site-footer__links">
+    <li><a href="https://code4math.zulipchat.com/#narrow/stream/416464-MathBases">Zulip chat</a></li>
+    <li><a href="mailto:info@mathbases.org">Email</a></li>
+    <li><a href="https://github.com/MathBases/MathBases">GitHub</a></li>
+    <li><a href="{{ '/policies' | relative_url }}">Policies</a></li>
+    <li><a href="{{ '/board' | relative_url }}">Editorial board</a></li>
+  </ul>
+</div>

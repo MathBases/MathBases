@@ -24,6 +24,7 @@ tags:
   - mordell curves
   - integral points
   - elliptic curves
+completeness: "Each file is described as a complete list of integer solutions of Y^2 = X^3 + k for a range of k, covering 0 < |k| <= 10^7 in steps of 10^6 for positive and negative k; the file link labels use strict upper bounds, and no hypotheses or proof reference are stated on the page."
 badges:
 - downloadable
 - content_documentation

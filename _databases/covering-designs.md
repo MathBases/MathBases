@@ -28,7 +28,7 @@ companion_papers:
 tags:
 - covering design
 title: Covering Designs
-
+completeness: "Covers (v,k,t)-coverings with v<=100, k<=25, t<=8, generally omitting coverings with more than 150,000 blocks; entries are good coverings giving upper bounds on C(v,k,t), not claimed optimal or complete."
 badges:
 - citable3
 - versioned2

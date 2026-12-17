@@ -132,6 +132,7 @@ class DatabaseEntryValidator
     check_doi(filename, fm)
     check_msc(filename, fm)
     check_companion_papers(filename, fm)
+    check_reference_arxiv_ids(filename, fm)
     check_related(filename, fm)
     check_id_matches_filename(filename, fm)
 
@@ -385,6 +386,20 @@ class DatabaseEntryValidator
       next if paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE))
 
       @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI"
+    end
+  end
+
+  # An unquoted identifier is read by YAML as a number, which drops zeros: 2011.05000 becomes 2011.05.
+  def check_reference_arxiv_ids(filename, fm)
+    return unless fm['references'].is_a?(Array)
+
+    fm['references'].each do |ref|
+      next unless ref.is_a?(Hash) && ref.key?('arxiv')
+
+      id = ref['arxiv']
+      next if id.is_a?(String) && id.match?(ARXIV_RE)
+
+      @errors << "#{filename}: reference arxiv '#{id}' must be a quoted arXiv identifier"
     end
   end
 

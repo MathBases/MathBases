@@ -1,0 +1,99 @@
+# Reading the MathBases index from a program
+
+For AI agents and scripts. The human-facing index is <https://mathbases.org/>.
+
+The whole index is published as one static JSON file, rebuilt each time the site is deployed.
+There is no query endpoint: fetch the file once and filter it locally. Do not crawl the `/d/`
+pages; they hold the same fields.
+
+| URL | Contents |
+| --- | --- |
+| <https://mathbases.org/api/databases.json> | Every entry of the index |
+| <https://mathbases.org/api/vocabulary.json> | Allowed values of the controlled fields, with descriptions |
+
+The metadata is licensed CC BY-SA 4.0. Each listed dataset has its own license, given in its
+record when known.
+
+## `databases.json`
+
+```json
+{
+  "version": 1,
+  "generated": "2026-12-17",
+  "count": 179,
+  "databases": [ { "id": "dynabase", "...": "..." } ]
+}
+```
+
+Within a `version`, fields may be added but are not renamed or removed.
+
+Each record has every field below. A field that the entry does not set is `null` (scalars) or
+`[]` (lists). **Absent means not recorded, not "no"**: an empty `access` list does not mean the
+data cannot be downloaded, and a `null` license does not mean the data is unlicensed.
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `id` | string | Identifier; the entry's source is `_databases/<id>.md` in the repository |
+| `title` | string | Display name |
+| `page` | string | The entry's page on MathBases, which also has a prose description |
+| `location` | string | URL of the dataset itself |
+| `status` | string | `active`, `static` (no longer updated), `superseded`, or `offline` (`location` no longer works; try `mirrors`) |
+| `mirrors` | list of strings | Other URLs holding the same data; for an offline entry, an archived copy comes first |
+| `short_description` | string | One sentence |
+| `area` | list of strings | Areas of mathematics |
+| `kind` | string | What the resource is: `dataset`, `collection`, `record table`, `knowledge base`, `gallery`, `tool`, `link list` |
+| `audience` | list of strings | `research`, `education`, `recreational` |
+| `compiled_by` | list of strings | `computed`, `curated`, `community` |
+| `access` | list of strings | `search`, `download`, `API`, `PDF` |
+| `software` | list of strings | Systems the data ships with or loads into |
+| `format` | list of strings | File formats offered |
+| `verification` | list of strings | How far the data can be trusted: `proven`, `formally verified`, `certified`, `conditional`, `heuristic`, `unverified` |
+| `license` | string | SPDX identifier, or `other` with the terms in `license_note` |
+| `num_objects` | integer | Number of objects |
+| `completeness` | string | The range covered and whether it is complete, as the dataset claims |
+| `code_location` | string | URL of the code that generated the data |
+| `companion_papers` | list of strings | arXiv identifiers or DOIs (a DOI starts with `10.`) |
+| `references` | list of objects | Each has one key among `url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn`, `other` |
+| `related` | list of objects | `{"id", "relation"}`, read from this entry to the other: `part of`, `superseded by`, `overlaps`, `feeds`, `derived from` |
+| `authors` | list of objects | `name`, and optionally `homepage`, `email`, `orcid` |
+| `tags`, `badges` | list of strings | Keywords; properties such as a bulk download or stable labels |
+| `start_date`, `end_date` | integer | Years |
+| `last_checked` | string | Date (`YYYY-MM-DD`) someone last confirmed the entry against the dataset |
+
+`kind` and `audience` have their defaults filled in, `status` is derived, and `access` includes
+values implied by other fields, so the records match the filters on the index page.
+
+## Examples
+
+Datasets in number theory that can be downloaded, with their licenses:
+
+```bash
+curl -s https://mathbases.org/api/databases.json |
+  jq '.databases[] | select(.kind == "dataset" and (.area | index("number theory")) and (.access | index("download"))) | {id, title, location, license}'
+```
+
+Is a given site already listed? Match on the host, since titles vary:
+
+```bash
+curl -s https://mathbases.org/api/databases.json |
+  jq '.databases[] | select(([.location] + .mirrors) | any(contains("example.org"))) | .id'
+```
+
+Entries usable from GAP whose data is proven or certified:
+
+```bash
+curl -s https://mathbases.org/api/databases.json |
+  jq '.databases[] | select((.software | index("GAP")) and (.verification | any(. == "proven" or . == "certified"))) | .id'
+```
+
+## Using what you find
+
+- The index describes datasets; it does not hold their data. To use a dataset, go to its
+  `location`, and prefer its bulk download or API to scraping its pages. Follow its stated rate
+  limits and identify your client.
+- Check `last_checked` and `status` before relying on a record, and confirm the license at the
+  source before redistributing data.
+- When you rely on a dataset in mathematical work, report its `completeness` and
+  `verification` along with the result, and cite the dataset as it asks (see `companion_papers`
+  and its own citation page).
+- If a record is wrong or out of date, fix it: [add-dataset.md](add-dataset.md), section 7.

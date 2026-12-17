@@ -54,7 +54,7 @@ end
 
 # The index page's filters read data-status and data-access from each row.
 rows = File.read(File.join(site, "index.html"), encoding: "UTF-8")
-           .scan(/<tr data-kind=[^>]*data-access="([^"]*)"[^>]*data-status="([^"]*)"[^>]*>\s*<td[^>]*><a href="[^"]*\/([^"\/]+)"/)
+           .scan(/<tr data-kind=[^>]*data-access="([^"]*)"[^>]*data-status="([^"]*)"[^>]*>.*?class="entry-details" href="(?:[^"]*\/)?([^"\/]+)"/m)
 errors << "index.html has #{rows.size} rows for #{records.size} records" unless rows.size == records.size
 by_id = records.to_h { |r| [r["id"].downcase, r] }
 rows.each do |access, status, slug|

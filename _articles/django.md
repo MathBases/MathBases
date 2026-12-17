@@ -28,7 +28,7 @@ When you add a field or a model, [migrations](https://docs.djangoproject.com/en/
 
 Django officially [supports](https://docs.djangoproject.com/en/stable/ref/databases/) [PostgreSQL](/a/postgres), MariaDB, MySQL, Oracle and [SQLite](/a/sqlite), and the choice is a setting.  Two points matter for mathematical data.
 
- * The [field types](https://docs.djangoproject.com/en/stable/ref/models/fields/) follow the database.  `BigIntegerField` is a 64-bit integer; for anything larger use a `DecimalField` with enough digits, or a text field.  `JSONField` holds nested data.
+ * The [field types](https://docs.djangoproject.com/en/stable/ref/models/fields/) follow the database.  `BigIntegerField` is a 64-bit integer; for anything larger use a text field, or on PostgreSQL a `DecimalField` with `decimal_places=0` and enough digits.  SQLite has no exact decimal type, and [stores](https://docs.djangoproject.com/en/stable/ref/databases/#sqlite-decimal-handling) such a field as a floating point number, which rounds large integers.  `JSONField` holds nested data.
  * If you already have a database, [`inspectdb`](https://docs.djangoproject.com/en/stable/howto/legacy-databases/) will write model classes from its tables, so that Django can be added to an existing project.
 
 # The admin

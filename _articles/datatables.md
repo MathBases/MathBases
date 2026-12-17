@@ -40,7 +40,7 @@ With [server-side processing](https://datatables.net/manual/core/server-side), e
 
 Two matters arise for mathematical tables in particular.
 
-Sorting.  DataTables guesses the type of each column from its contents, and a column of labels such as `11.a1` or of integers typeset in LaTeX will not sort the way a mathematician expects.  The solution is [orthogonal data](https://datatables.net/manual/core/data/orthogonal-data): each cell can carry one value for display and another for sorting, most simply by adding a `data-order` attribute to the `td` element.  Javascript numbers are exact only up to [2<sup>53</sup>−1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MAX_SAFE_INTEGER), so for large integers the sort value should be a string padded with zeros to a fixed length, or a logarithm.  MathBases takes a similar approach, sorting its table on a hidden column that holds a key computed from each title.
+Sorting.  DataTables guesses the type of each column from its contents, and a column of labels such as `11.a1` or of integers typeset in LaTeX will not sort the way a mathematician expects.  The solution is [orthogonal data](https://datatables.net/manual/core/data/orthogonal-data): each cell can carry one value for display and another for sorting, most simply by adding a `data-order` attribute to the `td` element.  Javascript numbers are exact only up to [2<sup>53</sup>−1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MAX_SAFE_INTEGER), so for large integers the sort value should be a string padded with zeros to a fixed length.  DataTables would detect such strings as numbers and convert them, so also set the [type](https://datatables.net/ref/core/option/columns.type) of the column to `string`, with `columnDefs: [{targets: 0, type: 'string'}]` in the options.  A logarithm is a shorter key, but distinct large integers can have the same one, so it needs an exact value to break ties.  MathBases takes a similar approach, sorting its table on a hidden column that holds a key computed from each title.
 
 Typesetting.  DataTables keeps only the rows of the current page in the document.  If your formulas are rendered by KaTeX or MathJax when the page loads, rows that appear later may show raw LaTeX unless you typeset again each time the table is redrawn, which the [`draw`](https://datatables.net/reference/event/draw) event is for.
 
@@ -55,7 +55,7 @@ DataTables itself is free under the [MIT licence](https://datatables.net/license
  * [ColumnControl](https://datatables.net/extensions/columncontrol/) puts a search box or a list of values at the top of each column, and [SearchBuilder](https://datatables.net/extensions/searchbuilder/) lets the reader combine conditions on several columns.
  * [Scroller](https://datatables.net/extensions/scroller/) draws only the visible rows of a long scrolling table.
 
-The extensions marked "Plus" on that list, which include SearchPanes (a set of clickable lists of the values in each column, a form of [faceted search](/a/searching)) and the Editor, require a paid [licence](https://datatables.net/plus/); in December 2026 this was $219 for one developer.
+The extensions marked "Plus" on that list, which include SearchPanes (a set of clickable lists of the values in each column, a form of [faceted search](/a/searching)) and the Editor, require a paid [licence](https://datatables.net/plus/); in December 2026 this was USD 219 for one developer.
 
 # Accessibility
 

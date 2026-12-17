@@ -22,7 +22,7 @@ software:
 - Magma
 format:
 - Magma
-completeness: "Binary self-dual codes are classified for all lengths up to 34, and at lengths 36 to 40 only for listed classes such as minimum weight 8; each length cites its classification paper, e.g. Bilous (2006) for length 34. Other alphabets were not checked."
+completeness: "The downloadable binary self-dual codes are complete for every length up to 36 (519,492 codes at length 36, citing the Harada-Munemasa classification). Length 38 gives only the 2744 codes of minimum weight 8, and length 40 only Type I codes of minimum weight 8 and Type II codes of minimum weight 4 and 8. Other alphabets were not checked."
 badges:
 - downloadable2
 - cas_connection

@@ -510,6 +510,7 @@ td.badge-cell { vertical-align: middle; }
 .bgrid-host--legend .bgrid--full { --bmedal: 56px; }
 
 .badge-table {
+  display: table;
   width: 100%;
   margin-bottom: 28px;
   border-collapse: collapse;
@@ -522,12 +523,16 @@ td.badge-cell { vertical-align: middle; }
   border-bottom: 1px solid #e6dcc9;
 }
 .badge-table tbody th { font-weight: normal; }
-.badge-table-img { float: left; margin: 0 8px 2px 0; --badge-size: 48px; }
+.badge-table th:first-child { width: 19%; }
+.badge-table th + th { width: 27%; }
+.badge-table td { position: relative; padding-left: 66px; height: 64px; }
+.badge-table-img { position: absolute; left: 10px; top: 8px; --badge-size: 48px; }
 .badge-table-tier { display: none; font-weight: bold; }
 @media (max-width: 767px) {
   .badge-table thead { display: none; }
   .badge-table, .badge-table tbody, .badge-table tr, .badge-table th, .badge-table td { display: block; }
-  .badge-table td { min-height: 64px; }
+  .badge-table th:first-child, .badge-table th + th { width: auto; }
+  .badge-table td { height: auto; min-height: 64px; }
   .badge-table-tier { display: block; }
 }
 .badge-table code { font-size: 0.85em; }

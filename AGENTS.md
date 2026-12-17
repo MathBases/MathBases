@@ -36,10 +36,11 @@ databases, one Markdown file per entry, and articles on how to create such datab
 ```bash
 make test     # validator tests, then validate every entry; run before any commit touching _databases or _data
 make build    # build the site into _site/
+make test-api # build, then check /api/v1/ against its schema; run after touching api/ or entry fields
 make serve    # serve at http://127.0.0.1:4000 with rebuild on change
 ```
 
-`make test` needs only Ruby. The other two need the gems (`bundle install`; see `README.md`).
+`make test` needs only Ruby. The others need the gems (`bundle install`; see `README.md`).
 
 ## Rules
 
@@ -47,8 +48,11 @@ make serve    # serve at http://127.0.0.1:4000 with rebuild on change
   fill entry fields from memory.
 - A new controlled value (an area, a license identifier, a format) is added to its file under
   `_data/` in the same change as the entry that needs it. A new *field* also needs
-  `template.md`, `validate.rb` with a test, `api/databases.json`, `agents/index-api.md` and
-  `agents/add-dataset.md` updated together.
+  `template.md`, `validate.rb` with a test, `api/v1/databases.json`, `api/v1/schema.json`,
+  `agents/index-api.md` and `agents/add-dataset.md` updated together.
+- `/api/v1/` is a published contract ([agents/index-api.md](agents/index-api.md#compatibility)):
+  add fields, never remove, rename or retype one. Record any change to it in
+  `api/changelog.md`; `make test-api` checks a build against the schema.
 - The files in `agents/` restate what the human pages say. When you change `contributing.md`,
   `template.md`, `create.md` or an article in a way that alters the advice, update the matching
   guide in the same change.

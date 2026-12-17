@@ -22,7 +22,7 @@ Instructions for AI agents working in this repository are in `AGENTS.md`.
 ### Directories
 
 * `agents`: guides written for AI agents (adding an entry, helping to create a dataset, reading the index), served as raw Markdown, with `llms.txt` in the root pointing to them.
-* `api`: templates for the JSON view of the index at `/api/databases.json`.
+* `api`: templates for the JSON view of the index at `/api/v1/databases.json`.
 * `_data`: YAML files for navigation, areas, index filters (`facets.yml`) and badges.
 * `_databases`: the contents of the MathBases database, one file for each entry.
 * `_includes` and `_layouts`: page templates.

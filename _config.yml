@@ -36,6 +36,7 @@ url: "https://mathbases.org"
 repository: "MathBases/MathBases"
 exclude:
   - "DATA.md"
+  - "COLORS.md"
   - "template.md"
   - "CHANGES.md"
   - "split_data.py"

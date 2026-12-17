@@ -417,3 +417,28 @@ h1, h2 {
   border-radius: 10px;
 }
 .facet-chip { border-radius: 10px; }
+
+/* Footer: the tagline and the site-wide links, on every page. */
+.page__footer footer { margin-top: 0; padding: 1.25em 1em; }
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5em 2em;
+  font-size: 0.8em;
+}
+.site-footer__tagline { margin: 0; }
+.site-footer__links { display: flex; flex-wrap: wrap; gap: 0.25em 1.5em; margin: 0; padding: 0; list-style: none; }
+.page__footer .site-footer__links a, .page__footer .site-footer__links a:visited { color: #ffca76; }
+
+/* Index: one text size for the panel, the count line and the table; the
+   count above the table stands in for DataTables' line below it. */
+@media (min-width: 901px) { .facet-panel, .facet-active { font-size: 0.75em; } }
+.facet-layout .dataTables_info { display: none; }
+
+/* Prose on plain pages keeps the same measure as articles. */
+.layout--plain:not(.index-page) #main > :is(p, ul, ol, blockquote) { max-width: 44em; }
+
+/* The card's links are one group, so they sit closer than paragraphs. */
+.ds-card .ds-access-note { margin: 4px 0; }

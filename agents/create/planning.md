@@ -105,8 +105,10 @@ Article: [licenses](https://mathbases.org/a/licenses). You are not giving legal 
 
 - List every input dataset with its license. A share-alike license on an input constrains the
   license of the result.
-- List the systems the code links against. Code that incorporates GPL source (SageMath, GAP,
-  PARI, Singular) must be GPL-compatible; a separate package needs only a compatible license.
+- List the systems the code builds on. SageMath, GAP, PARI and Singular are under the GPL, so
+  code that incorporates their source must itself be distributed under the GPL; a permissive
+  license on the combined work is not enough. A separately authored package or component that
+  only uses the system needs a GPL-compatible license, and MIT or BSD qualify.
 - Present the usual choices: for data, CC0, CC BY or CC BY-SA (Creative Commons advises against
   its NonCommercial and NoDerivatives variants for scientific data); for code, MIT, BSD or
   Apache (permissive) or GPL (copyleft). Explain attribution stacking when the dataset

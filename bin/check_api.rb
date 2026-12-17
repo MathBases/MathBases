@@ -1,6 +1,7 @@
 #!/usr/bin/env ruby
-# Checks a built site's /api/v1/databases.json against api/v1/schema.json, and
-# that every field is in the schema and in agents/index-api.md.
+# Checks a built site's /api/v1/databases.json against api/v1/schema.json and
+# against the index page's filter values, and that every field is in the schema
+# and in agents/index-api.md.
 #
 #   ruby bin/check_api.rb [site-dir]      # defaults to _site
 
@@ -46,6 +47,22 @@ records = data["databases"] || []
 errors << "count is #{data['count']} but there are #{records.size} records" unless data["count"] == records.size
 ids = records.map { |r| r["id"] }
 errors << "duplicate ids: #{ids.tally.select { |_, n| n > 1 }.keys.join(', ')}" unless ids.uniq.size == ids.size
+
+(records.flat_map { |r| r["related"].map { |x| x["id"] } }.uniq - ids).each do |id|
+  errors << "related id '#{id}' is not the id of a record"
+end
+
+# The index page's filters read data-status and data-access from each row.
+rows = File.read(File.join(site, "index.html"), encoding: "UTF-8")
+           .scan(/<tr data-kind=[^>]*data-access="([^"]*)"[^>]*data-status="([^"]*)"[^>]*>\s*<td[^>]*><a href="[^"]*\/([^"\/]+)"/)
+errors << "index.html has #{rows.size} rows for #{records.size} records" unless rows.size == records.size
+by_id = records.to_h { |r| [r["id"].downcase, r] }
+rows.each do |access, status, slug|
+  r = by_id[slug.downcase] or next errors << "index row '#{slug}' has no record"
+  shown = access.split("|").reject(&:empty?).uniq.sort
+  errors << "#{r['id']}: access #{r['access'].sort} but the index has #{shown}" unless r["access"].sort == shown
+  errors << "#{r['id']}: status #{r['status']} but the index has #{status}" unless r["status"] == status
+end
 
 fields = schema.dig("$defs", "database", "properties").keys
 (records.flat_map(&:keys).uniq - fields).each { |k| errors << "field '#{k}' is emitted but not in api/v1/schema.json" }

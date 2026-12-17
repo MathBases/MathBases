@@ -6,6 +6,7 @@
 
 - [Reading the index from a program](https://mathbases.org/agents/index-api.md): the whole index as one JSON file, with field definitions and examples
 - [Adding a dataset to the index](https://mathbases.org/agents/add-dataset.md): how to write an entry and submit it as a pull request
+- [Evaluating a dataset for badges](https://mathbases.org/agents/badges.md): what earns bronze, silver and gold for each of the 17 badges, and where to look
 - [Helping someone create a mathematical dataset](https://mathbases.org/agents/create.md): what to ask, propose, build and check at each step
   - [Planning](https://mathbases.org/agents/create/planning.md)
   - [Building](https://mathbases.org/agents/create/building.md)

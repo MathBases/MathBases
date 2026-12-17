@@ -12,6 +12,7 @@ software:
 format:
   - PARI/GP
 num_objects: 1153447
+license: GPL-2.0-or-later
 related:
   - id: number-fields-jr
     relation: feeds

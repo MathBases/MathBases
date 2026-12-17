@@ -5,7 +5,8 @@ authors:
 - name: "Jano\u0161 Vidali"
   homepage: https://jaanos.github.io/
 id: discretezoo
-location: https://github.com/discretezoo
+location: https://www.discretezoo.xyz/
+code_location: https://github.com/discretezoo
 last_checked: 2026-12-16
 title: DiscreteZOO
 area:

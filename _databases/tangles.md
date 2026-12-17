@@ -17,7 +17,7 @@ last_checked: 2026-12-16
 searchable: true
 short_description: "Database of algebraic tangles"
 authors:
-  - name: Bartosz A. Gren 
+  - name: Bartosz A. Gren
     email: b.gren@cent.uw.edu.pl
   - name: Joanna I. Sulkowska
     email: j.sulkowska@cent.uw.edu.pl

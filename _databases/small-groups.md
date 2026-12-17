@@ -4,7 +4,7 @@ authors:
 - name: Bettina Eick
 - name: Eamonn O'Brien
 id: small-groups
-location: http://www.icm.tu-bs.de/ag_algebra/software/small/
+location: https://gap-packages.github.io/smallgrp/
 title: The Small Groups library
 area:
 - group theory

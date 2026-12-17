@@ -37,4 +37,4 @@ badges:
 - collaborative
 ---
 
-A database of 1400 continued fractions with polynomial coefficients, of which more than 1000 are new, both for interesting constants and for transcendental functions.
+A database of 1925 continued fractions with polynomial coefficients, of which more than 1600 are new, both for interesting constants and for transcendental functions.

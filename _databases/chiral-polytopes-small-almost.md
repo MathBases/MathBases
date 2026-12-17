@@ -8,6 +8,8 @@ authors:
   name: Isabel Hubard
 id: chiral-polytopes-small-almost
 location: https://leemans.dimitri.web.ulb.be/CHIRAL/index.html
+mirrors:
+- "https://www.math.auckland.ac.nz/~dleemans/CHIRAL/"
 num_objects: 19212
 references:
 - web: https://amc-journal.eu/index.php/amc/article/view/204/192

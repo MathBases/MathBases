@@ -40,7 +40,7 @@ start_date: 1964
 last_checked: 2026-12-16
 ---
 
-The main table in the OEIS is a collection of over 380,000 sequences of integers. The entry for each sequence gives some or all of:
+The main table in the OEIS is a collection of over 400,000 sequences of integers. The entry for each sequence gives some or all of:
 
  * the beginning of the sequence
  * its name or description

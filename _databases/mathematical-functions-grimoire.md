@@ -15,7 +15,7 @@ code_location: https://github.com/fredrik-johansson/fungrim
 end_date: 2022
 last_checked: 2026-12-16
 short_description: An open source library of formulas for mathematical functions
-num_objects: 3669
+num_objects: 3130
 license: MIT
 badges:
 - has_labels

@@ -38,4 +38,17 @@ badges:
 - provenance
 - data_validation
 - collaborative2
+badge_evidence:
+  citable: "Gives a citation with collective authorship and maintainers; no DOI. https://github.com/teorth/erdosproblems/blob/main/CITATIONS.cff"
+  has_labels: "Problems are keyed by their erdosproblems.com number, as the field notes explain. https://github.com/teorth/erdosproblems/blob/main/CONTRIBUTING.md"
+  downloadable: "The complete data/problems.yaml is in the repo, in YAML with a JSON schema and documented fields. https://github.com/teorth/erdosproblems/blob/main/schema/problems.schema.json"
+  fm_connection: "The formalized and formal_status.url fields link problems to Lean statements in formal-conjectures and to Lean proofs. https://github.com/teorth/erdosproblems/blob/main/CONTRIBUTING.md"
+  has_license: "Apache-2.0 repository license permits reuse. https://github.com/teorth/erdosproblems/blob/main/LICENSE"
+  has_code: "Public Apache-2.0 scripts (validate, derive_status, sequence computations) with about 30 test files run by tests.yml. https://github.com/teorth/erdosproblems/tree/main/tests"
+  content_documentation: "Explains the purpose (crowdsourced metadata on the Erdős problems, e.g. OEIS links) and the status categories. https://github.com/teorth/erdosproblems/blob/main/README.md"
+  schema: "A JSON schema is published, fields and permitted values are documented, and validate.yml runs validate.py on PRs. https://github.com/teorth/erdosproblems/blob/main/schema/problems.schema.json"
+  completeness_guarantee: "Scope is the problems on erdosproblems.com; it notes the two may be out of sync. https://github.com/teorth/erdosproblems/blob/main/README.md"
+  provenance: "Data is crowdsourced through PRs, with erdosproblems.com named as the more reliable source. https://github.com/teorth/erdosproblems/blob/main/CONTRIBUTING.md"
+  data_validation: "validate.py checks the YAML on every PR, and statuses are declared unofficial; there are no releases to record results against. https://github.com/teorth/erdosproblems/blob/main/.github/workflows/validate.yml"
+  collaborative: "Detailed contribution route through PRs and issues; no documented review process or individual credit beyond git history. https://github.com/teorth/erdosproblems/blob/main/CONTRIBUTING.md"
 ---

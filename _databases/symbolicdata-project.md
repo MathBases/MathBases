@@ -36,6 +36,16 @@ badges:
 - content_documentation
 - schema2
 - collaborative
+badge_evidence:
+  versioned: "Data repository has tag v3.1. https://github.com/symbolicdata/data/tree/v3.1"
+  has_labels: "Naming rules for record identifiers/URIs are documented. https://github.com/symbolicdata/symbolicdata.github.io/blob/master/Naming.md"
+  downloadable: "Whole data store in git (XML with XSD schemas, RDF turtle), non-proprietary and documented. https://github.com/symbolicdata/data"
+  cas_connection: "sdsage (Sage interface) and SDEval (generates CAS code) documented; depended on the now-offline SPARQL endpoint. https://github.com/symbolicdata/code"
+  has_license: "Copyrights page states GNU GPL terms (addendum discusses CC0); data repo has no LICENSE file. https://github.com/symbolicdata/symbolicdata.github.io/blob/master/Copyrights.md"
+  has_code: "Tools in public repo under GPL-3.0. https://github.com/symbolicdata/code"
+  content_documentation: "Collections (PolynomialSystems, FreeAlgebras, ...) and purpose described on wiki pages. https://symbolicdata.github.io/"
+  schema: "XSD schemas per collection plus ontology pages (*.Ontology.md) describing fields. https://github.com/symbolicdata/data/tree/master/XMLResources"
+  collaborative: "GitHub issues enabled on the repos. https://github.com/symbolicdata/data/issues"
 ---
 
 The SymbolicData project ended in 2018, but an archived version is still available.  Its goals were

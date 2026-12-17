@@ -31,4 +31,14 @@ badges:
 - completeness_guarantee
 - provenance
 - collaborative
+badge_evidence:
+  citable: "Requires citing Connor-Leemans arXiv:1306.4820. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  downloadable: "One PDF per group with its subgroup lattice. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  has_license: "States lattices are free to use and distribute provided the paper is cited. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  has_code: "Magma implementation of the lattice algorithm (algosublat.txt) is linked. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  content_documentation: "Describes scope and families; howto.pdf explains the lattice format. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  schema: "howto.pdf describes how lattices are presented. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  completeness_guarantee: "Scope stated: all almost simple G with S of order < 10^6 in the ATLAS; larger ones non-systematic. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  provenance: "Computed with the linked Magma algorithm. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
+  collaborative: "Author emails given for remarks or suggestions. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
 ---

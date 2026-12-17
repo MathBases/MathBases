@@ -31,6 +31,11 @@ badges:
 - cas_connection
 - content_documentation
 - completeness_guarantee
+badge_evidence:
+  downloadable: "Single archive with generators of every polytope found. https://www.abstract-polytopes.com/sporpolys/sporpolys.tgz"
+  cas_connection: "Documents loading the data into GAP with Read(\"all.gap\"). https://www.abstract-polytopes.com/sporpolys/"
+  content_documentation: "Explains the collection: regular polytopes with the 12 smallest sporadic groups as automorphism group. https://www.abstract-polytopes.com/sporpolys/"
+  completeness_guarantee: "Scope (groups up to the Held group) stated with per-group counts; page does not itself state a completeness claim. https://www.abstract-polytopes.com/sporpolys/"
 ---
 
 Regular polytopes whose automorphism groups are sporadic simple groups, with order up to and including that of the Held group

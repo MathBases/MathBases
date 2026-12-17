@@ -24,6 +24,13 @@ badges:
 - completeness_guarantee2
 - provenance2
 - collaborative
+badge_evidence:
+  versioned: "Index page carries a 'Last change: 08/09/2026' date; sub-tables are undated. https://mars39.lomo.jp/opu/griesmer.htm"
+  content_documentation: "Defines [n,k,d]_q, n_q(k,d) and the Griesmer bound g_q(k,d), and what 'attained' means. https://mars39.lomo.jp/opu/griesmer.htm"
+  schema: "Table columns d, g_q(k,d), n_q(k,d) are identified, and 'a-b' entries mean bounds. http://mars39.lomo.jp/opu/bound5_5.htm"
+  completeness_guarantee: "States which (q,k) are fully determined (e.g. binary k<9, k<=2 all q, k=3 with listed exceptions), with references. https://mars39.lomo.jp/opu/griesmer.htm"
+  provenance: "Table entries carry inline reference links (DOIs, Bayreuth database); the index cites the source per case. http://mars39.lomo.jp/opu/bound5_5.htm"
+  collaborative: "Asks readers to send improved results to the maintainer. https://mars39.lomo.jp/opu/griesmer.htm"
 ---
 
 Let n_q(k,d) be the minimum length for which a linear code of dimension k and minimum Hamming distance d over the field of q elements GF(q) exists.  The Griesmer bound gives a lower bound on n_q(k,d), and this database records known values of n_q(k,d).

@@ -30,7 +30,7 @@ class DatabaseEntryValidator
     license license_note num_objects num_datasets related num_contributors size is_compressed
     generation_time code_location doi version version_date changelog start_date end_date accessible
     mirrors date_added last_checked completeness searchable short_description contact_email authors
-    companion_papers references tags badges
+    companion_papers references tags badges badge_evidence
   ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',
@@ -124,6 +124,7 @@ class DatabaseEntryValidator
     check_removed_fields(filename, fm)
     check_license(filename, fm)
     check_badges(filename, fm)
+    check_badge_evidence(filename, fm)
     check_mirrors(filename, fm)
     check_unknown_fields(filename, fm)
     check_record_dates(filename, fm)
@@ -261,6 +262,29 @@ class DatabaseEntryValidator
         @errors << "#{filename}: invalid badge '#{badge}' (see _data/badges.yml)"
       elsif !seen.add?(key)
         @errors << "#{filename}: badge '#{key}' is listed more than once; keep the highest level"
+      end
+    end
+  end
+
+  BADGE_EVIDENCE_MAX = 255
+
+  def check_badge_evidence(filename, fm)
+    return unless fm.key?('badge_evidence')
+
+    evidence = fm['badge_evidence']
+    unless evidence.is_a?(Hash)
+      @errors << "#{filename}: 'badge_evidence' must map badge keys to text"
+      return
+    end
+
+    held = fm['badges'].is_a?(Array) ? fm['badges'].map { |b| badge_key(b) }.compact : []
+    evidence.each do |key, text|
+      if !held.include?(key)
+        @errors << "#{filename}: badge_evidence for '#{key}', which is not among the entry's badges (use the key without a level)"
+      elsif !text.is_a?(String) || text.strip.empty?
+        @errors << "#{filename}: badge_evidence for '#{key}' must be text"
+      elsif text.length > BADGE_EVIDENCE_MAX
+        @errors << "#{filename}: badge_evidence for '#{key}' is #{text.length} characters; the limit is #{BADGE_EVIDENCE_MAX}"
       end
     end
   end

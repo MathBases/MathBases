@@ -17,6 +17,9 @@ tags:
 badges:
 - content_documentation
 - collaborative
+badge_evidence:
+  content_documentation: "Landing page defines projective two-weight codes and the associated strongly regular graphs, with a reference. http://www.tec.hkr.se/~chen/research/2-weight-codes/index.htm"
+  collaborative: "Invites users to email new constructions to the maintainer. http://www.tec.hkr.se/~chen/research/2-weight-codes/index.htm"
 ---
 
 A linear code is called projective if any two of its coordinates are linearly independent, or in other words, if the minimum distance of its dual code is at least three. A code is called a two-weight code if any the set of weights for nonzero codewords only take on two values.

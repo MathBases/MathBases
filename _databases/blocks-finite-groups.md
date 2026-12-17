@@ -22,6 +22,13 @@ badges:
 - completeness_guarantee
 - provenance2
 - collaborative2
+badge_evidence:
+  versioned: "MediaWiki permanent links identify immutable page revisions (oldid). https://wiki.manchester.ac.uk/blocks/index.php/Main_Page"
+  has_labels: "Labels M(x,y,z) / M(P,z) are explained; they may still change ('exceptional circumstances', provisional for incomplete cases). https://wiki.manchester.ac.uk/blocks/index.php/Labelling_for_Morita_equivalence_classes"
+  content_documentation: "Explains the purpose (Donovan's conjecture, Morita classification) and links a notation and glossary page. https://wiki.manchester.ac.uk/blocks/index.php/Main_Page"
+  completeness_guarantee: "Per defect group it marks whether the classification is complete over O or k; hypotheses are mostly unstated (one 'Uses CFSG' note). https://wiki.manchester.ac.uk/blocks/index.php/Classification_by_p-group"
+  provenance: "Each defect-group row cites the references for its classification. https://wiki.manchester.ac.uk/blocks/index.php/Classification_by_p-group"
+  collaborative: "Explains how to contribute (register via Charles Eaton, then edit); no review process or credit policy. https://wiki.manchester.ac.uk/blocks/index.php/Guide_to_Contributing"
 ---
 
 A resource for progress on Donovan's conjecture and for the classification of Morita equivalence classes of blocks with a given defect group.

@@ -41,6 +41,20 @@ is_compressed: false
 start_date: 2007
 searchable: true
 num_contributors: 117
+badge_evidence:
+  citable: "Recommended citation and BibTeX, plus per-object citation guidance; no DOI. https://www.lmfdb.org/citation"
+  has_labels: "Label conventions documented per section and labels resolve to record URLs; stability/retirement policy not stated. https://www.lmfdb.org/EllipticCurve/Q/Labels"
+  downloadable: "Search downloads (capped), plus a documented read-only PostgreSQL mirror giving all tables in bulk. https://www.lmfdb.org/api/options"
+  has_api: "Documented JSON/YAML API with examples, 100-per-page pagination and ~10000 limit; errors not documented, no versioning. https://www.lmfdb.org/api/"
+  cas_connection: "Record pages give and download Sage, PARI/GP, Magma and Oscar code constructing the objects. https://www.lmfdb.org/EllipticCurve/Q/11/a/2"
+  has_license: "States all data is licensed under CC-BY-SA 4.0. https://www.lmfdb.org/api/options"
+  has_code: "Website code public on GitHub under GPLv2+ with test scaffolding; generation code not documented there. https://github.com/LMFDB/lmfdb"
+  content_documentation: "Knowls define each object and invariant with conventions (labels, models, normalizations) and examples. https://www.lmfdb.org/EllipticCurve/Q/Labels"
+  schema: "API lists each column with its Postgres type and an example value; meanings not given there. https://www.lmfdb.org/api/ec_curvedata/"
+  completeness_guarantee: "Per-section completeness pages state exact regions (e.g. all E/Q of conductor < 500000). https://www.lmfdb.org/EllipticCurve/Q/Completeness"
+  provenance: "Per-section Source and acknowledgment pages. https://www.lmfdb.org/EllipticCurve/Q/Source"
+  data_validation: "Per-section Reliability pages state what is rigorous, what was cross-checked, and precision limits. https://www.lmfdb.org/EllipticCurve/Q/Reliability"
+  collaborative: "Error reports via mailing list/feedback form and a public GitHub issue tracker; invitation to get involved. https://www.lmfdb.org/contact"
 ---
 
 The LMFDB is a database of mathematical objects arising in number theory and arithmetic geometry that illustrates some of the mathematical connections predicted by the Langlands program.  It contains the following sections:

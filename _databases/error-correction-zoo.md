@@ -40,4 +40,14 @@ badges:
 - collaborative3
 format:
   - YAML
+badge_evidence:
+  citable: "BibTeX for 'The Error Correction Zoo' with its editors; the only DOI is the arXiv book's. https://errorcorrectionzoo.org/about"
+  has_labels: "Each code has a code_id equal to its filename (convention in template.yml), resolving to errorcorrectionzoo.org/c/<code_id>. https://github.com/errorcorrectionzoo/eczoo_data/blob/main/template.yml"
+  downloadable: "The full content is structured YAML in a public repo, documented by template.yml and a JSON-Schema. https://github.com/errorcorrectionzoo/eczoo_data"
+  has_license: "CC-BY-SA-4.0, with the license file shipped in the data repository itself. https://github.com/errorcorrectionzoo/eczoo_data/blob/main/LICENSE.txt"
+  has_code: "Site-generation code is public, but the repo has no license. https://github.com/errorcorrectionzoo/eczoo_sitegen"
+  content_documentation: "Each code is defined with cited references, and there is a glossary of concepts. https://errorcorrectionzoo.org/concepts"
+  schema: "JSON-Schema (draft-06) definitions describe the YAML, which the zoo database loads. https://github.com/errorcorrectionzoo/eczoo_sitegen/blob/main/docs/eczoodb.md"
+  provenance: "Each code entry cites its introducing references and keeps a _meta change log of contributors. https://github.com/errorcorrectionzoo/eczoo_data/blob/main/template.yml"
+  collaborative: "Documented PR workflow with preview and maintainer review; contributors are credited in per-entry change logs and on the team page. https://github.com/errorcorrectionzoo/eczoo_data/blob/main/CONTRIBUTING.md"
 ---

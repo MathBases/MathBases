@@ -19,6 +19,11 @@ badges:
 - content_documentation2
 - provenance3
 - collaborative
+badge_evidence:
+  versioned: "Dated update log (2013 to 9 Dec 2026) records added, corrected and moved theories. https://www.forkinganddividing.com/updates"
+  content_documentation: "Each property (stable, NIP, NTP2, NSOPn, ...) is defined on the page, with the implication diagram. https://www.forkinganddividing.com/"
+  provenance: "Each example's placement and each implication carries inline citations into a 112-item reference list. https://www.forkinganddividing.com/references"
+  collaborative: "Invites questions, suggestions and corrections by email. https://www.forkinganddividing.com/"
 ---
 
 Gives a map whose regions correspond to properties of theories (together with the known implications between these properties), with clickable dots giving examples of theories satisfying those properties.

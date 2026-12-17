@@ -24,5 +24,10 @@ badges:
 - schema
 - completeness_guarantee
 - provenance
+badge_evidence:
+  content_documentation: "The archived page defines simple k-angulations and states the purpose. https://web.archive.org/web/20210228073607/http://jooyandeh.com/Combinatorics/Data/K-Angulations.aspx"
+  schema: "The archived page describes the planar-code byte layout, referring to the plantri manual. https://web.archive.org/web/20210228073607/http://jooyandeh.com/Combinatorics/Data/K-Angulations.aspx"
+  completeness_guarantee: "States k=3..10 and small orders, with counts per vertex number and 'Coming soon' gaps. https://web.archive.org/web/20210228073607/http://jooyandeh.com/Combinatorics/Data/K-Angulations.aspx"
+  provenance: "Cites the generation algorithms (Jooyandeh thesis, plantri, Brinkmann-McKay). https://web.archive.org/web/20210228073607/http://jooyandeh.com/Combinatorics/Data/K-Angulations.aspx"
 ---
 

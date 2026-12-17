@@ -26,6 +26,10 @@ badges:
 - downloadable
 - provenance
 - collaborative
+badge_evidence:
+  downloadable: "Each tuple downloadable as tuples/admissible_<k>_<diameter>.txt; no bulk file or documented partition. https://math.mit.edu/~primegaps/"
+  provenance: "Submitter and date given per record; no overall method description. https://math.mit.edu/~primegaps/"
+  collaborative: "Improved tuples can be emailed; web submissions closed. https://math.mit.edu/~primegaps/"
 ---
 
 A database recording, for each k from 2 to 5000, the narrowest known admissible k-tuple, with its diameter, the full tuple (downloadable as a text file), submission date and submitter; entries proven optimal are marked as such. It originated with the 2013 Polymath8 project on bounded gaps between primes, where narrow admissible tuples convert sieve-theoretic results into explicit prime-gap bounds.

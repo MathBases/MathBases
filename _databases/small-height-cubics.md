@@ -33,6 +33,11 @@ badges:
 - content_documentation
 - completeness_guarantee
 - provenance
+badge_evidence:
+  downloadable: "The master files all300AB1.txt.gz (12 MB) and all300AB0.txt.gz contain all listed functions, partitioned into per-category text files as well. https://rlbenedetto.people.amherst.edu/cubicdata/300AB1/all300AB1.txt.gz"
+  content_documentation: "Describes the polynomial families and categories, and refers to the paper for definitions. https://rlbenedetto.people.amherst.edu/cubicdata/"
+  completeness_guarantee: "States the search region (numerators/denominators <300) and the threshold (normalized canonical height <0.03). https://rlbenedetto.people.amherst.edu/cubicdata/"
+  provenance: "Identifies the 2007 REU computation and the accompanying paper. https://rlbenedetto.people.amherst.edu/cubicdata/"
 ---
 
 Computes the set of small height points for several billion cubic polynomials.

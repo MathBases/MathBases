@@ -27,6 +27,14 @@ badges:
 - content_documentation3
 - provenance2
 - collaborative
+badge_evidence:
+  citable: "The recommended citation and BibTeX include editors, URL and release number; there is no DOI. https://dlmf.nist.gov/help/cite"
+  versioned: "Numbered, dated releases (1.0.0 in 2010 to 1.2.8 in 2026-09-15), each with Errata and Other Changes notes; old releases are not retrievable. https://dlmf.nist.gov/errata/"
+  has_labels: "Equation, table and figure numbers (e.g. 5.4.E1) are documented and resolve to permalinks. https://dlmf.nist.gov/help/cite"
+  has_license: "Terms are explicit (NIST-owned; limited copying for research and teaching; no bulk or commercial redistribution), so it is not open. https://dlmf.nist.gov/about/notices"
+  content_documentation: "Each chapter has special-notation and alternative-notation sections, and equations carry notes and cross-references. https://dlmf.nist.gov/5.1"
+  provenance: "Section-level source notes plus A&S references per equation. https://dlmf.nist.gov/5.4"
+  collaborative: "There is a feedback link, and the errata credit people who reported errors. https://dlmf.nist.gov/errata/"
 ---
 
 In 1964 the National Institute of Standards and Technology1 published the Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables, edited by Milton Abramowitz and Irene A. Stegun. That 1046-page tome proved to be an invaluable reference for the many scientists and engineers who use the special functions of applied mathematics in their day-to-day work, so much so that it became the most widely distributed and most highly cited NIST publication in the first 100 years of the institution’s existence.2 The success of the original handbook, widely referred to as “Abramowitz and Stegun” (“A&S”), derived not only from the fact that it provided critically useful scientific data in a highly accessible format, but also because it served to standardize definitions and notations for special functions. The provision of standard reference data of this type is a core function of NIST.

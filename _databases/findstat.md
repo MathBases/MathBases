@@ -25,6 +25,14 @@ badges:
 - content_documentation2
 - provenance2
 - collaborative3
+badge_evidence:
+  citable: "Recommended citation (Rubey, Stump, et al., URL, access date) with BibTeX; no DOI. https://www.findstat.org/Citations"
+  has_labels: "St/Mp identifiers resolve to record URLs (www.findstat.org/St000123), which the citation page recommends for citing individual statistics. https://www.findstat.org/Citations"
+  downloadable: "Each statistic's values download as text or JSON; no bulk download seen. https://www.findstat.org/StatisticsDatabase/St000058"
+  cas_connection: "The SageMath findstat interface returns FindStatStatistic and FindStatMap objects with sage_code() and first_terms(). https://doc.sagemath.org/html/en/reference/databases/sage/databases/findstat.html"
+  has_code: "Each statistic page shows the code that computes its values. https://www.findstat.org/StatisticsDatabase/St000058"
+  content_documentation: "Each statistic has a definition, references and a generating function. https://www.findstat.org/StatisticsDatabase/St000058"
+  provenance: "Each record lists its contributor, creation and update dates, references and the generating code. https://www.findstat.org/StatisticsDatabase/St000058"
 ---
 
 This collaborative project is

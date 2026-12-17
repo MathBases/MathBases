@@ -23,5 +23,11 @@ badges:
 - schema
 - completeness_guarantee
 - provenance2
+badge_evidence:
+  downloadable: "Per-parameter-set files of 0-1 adjacency matrices (some bzip2). https://www.maths.gla.ac.uk/~es/srgraphs.php"
+  content_documentation: "Explains the classification effort and which parameter sets are covered. https://www.maths.gla.ac.uk/~es/srgraphs.php"
+  schema: "Files described as (0,1) adjacency/incidence matrices, one graph per block. https://www.maths.gla.ac.uk/~es/srgraphs.php"
+  completeness_guarantee: "States for several parameter sets whether lists are complete (e.g. 78 (45,12,3,3)) or likely not exhaustive (37,18,8,9). https://www.maths.gla.ac.uk/~es/srgraphs.php"
+  provenance: "Each classified family is tied to the paper/search that produced it ([1]-[5]). https://www.maths.gla.ac.uk/~es/srgraphs.php"
 ---
 

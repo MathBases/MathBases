@@ -24,6 +24,15 @@ badges:
 - provenance2
 - archived
 - collaborative2
+badge_evidence:
+  citable: "BibTeX entry with author, title and URL. https://www.symmetricfunctions.com/about.htm#howToCite"
+  versioned: "Source in git; pages show last-modified dates. No releases. https://github.com/PerAlexandersson/symmetricfunctions.com/commits"
+  downloadable: "Full LaTeX source of all pages in the GitHub repo. https://github.com/PerAlexandersson/symmetricfunctions.com"
+  has_code: "Pandoc/Lua build code public; no license. https://github.com/PerAlexandersson/symmetricfunctions.com"
+  content_documentation: "Definitions with references for each family; preliminaries page fixes notation and conventions. https://www.symmetricfunctions.com/preliminaries.htm"
+  provenance: "Each topic cites its sources from a 1200-entry bibliography. https://www.symmetricfunctions.com/about.htm"
+  archived: "Complete source held on GitHub independently of the web host. https://github.com/PerAlexandersson/symmetricfunctions.com"
+  collaborative: "Contributions via GitHub ('Improve this page' links) or email; contributors credited on About page. https://www.symmetricfunctions.com/about.htm#aboutContributions"
 ---
 
 An overview of symmetric functions and related topics

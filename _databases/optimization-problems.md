@@ -40,6 +40,18 @@ badges:
 - provenance3
 - data_validation2
 - collaborative3
+badge_evidence:
+  citable: "BibTeX entry with maintainers and repo URL; no DOI. https://github.com/teorth/optimizationproblems#how-to-cite-this-repo"
+  versioned: "Git revisions identify states; progress.md records every change to a bound. https://github.com/teorth/optimizationproblems/blob/main/progress.md"
+  has_labels: "C_{Nx} numbering explained; filenames kept stable 'so that external references remain static'; pages resolve at constants/Nx.html. https://github.com/teorth/optimizationproblems/blob/main/CONTRIBUTING.md"
+  downloadable: "Whole dataset is the Markdown in the public repo; Markdown pages are not a documented machine-readable export. https://github.com/teorth/optimizationproblems"
+  has_license: "Apache-2.0 on the repository, permitting reuse and redistribution. https://github.com/teorth/optimizationproblems/blob/main/LICENSE"
+  has_code: "Checking/triage scripts with tests in the public Apache-2.0 repo; data itself is curated, not generated. https://github.com/teorth/optimizationproblems/tree/main/scripts"
+  content_documentation: "Each constant page defines the constant with references. https://teorth.github.io/optimizationproblems/constants/1a.html"
+  completeness_guarantee: "Inclusion criteria documented; no completeness claim. https://github.com/teorth/optimizationproblems/blob/main/CONTRIBUTING.md"
+  provenance: "Every bound row carries a citation; PR history records each change. https://teorth.github.io/optimizationproblems/constants/1a.html"
+  data_validation: "Asterisk policy documents verification status; check_pages.py and tests run daily in GitHub Actions with reports. https://github.com/teorth/optimizationproblems/blob/main/.github/workflows/maintenance.yml"
+  collaborative: "Contribution guide, documented review/merge process, contributors credited per row. https://github.com/teorth/optimizationproblems/blob/main/MAINTENANCE.md"
 ---
 
 This database collects best known upper and lower bounds for optimization constants in mathematics.

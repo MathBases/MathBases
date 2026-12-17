@@ -33,6 +33,11 @@ badges:
 - content_documentation
 - completeness_guarantee2
 - provenance2
+badge_evidence:
+  downloadable: "Per-group GP polynomial files and PDFs; no bulk archive. https://hobbes.la.asu.edu/courses/low-grd/src/2/c2.pols"
+  content_documentation: "Purpose and organization by Galois group explained; GRD itself not defined on the page (defined in the linked paper). https://hobbes.la.asu.edu/lowgrd/"
+  completeness_guarantee: "Each group table is flagged C (proven complete), L (likely), <B (complete below bound B) or blank. https://hobbes.la.asu.edu/lowgrd/"
+  provenance: "Sources given per table (Jones-Roberts paper, Wallington's certified tables, Bosman's SL2(16) field). https://hobbes.la.asu.edu/lowgrd/"
 ---
 
 Tables of number fields with small Galois root discriminant, organized by Galois group, giving defining polynomials and discriminant data. Not all of these fields appear in the LMFDB.

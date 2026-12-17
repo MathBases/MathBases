@@ -30,6 +30,14 @@ badges:
 - completeness_guarantee
 - provenance2
 - collaborative
+badge_evidence:
+  versioned: "Main tables and appendices carry 'as of' dates and dated file names (pmain1126a.txt); numbered update pages list each batch of new factors, which may justify silver. https://homes.cerias.purdue.edu/~ssw/cun/"
+  has_labels: "Numbers are labelled base,exponent,sign (e.g. 2,651+) and factorizations carry sequence numbers, explained in notat.txt; there are no per-record URLs. https://homes.cerias.purdue.edu/~ssw/cun/notat.txt"
+  downloadable: "The complete main tables, appendices and update pages are plain-text files. https://homes.cerias.purdue.edu/~ssw/cun/pmain1126a.txt"
+  content_documentation: "The intro explains the project's purpose and the numbers b^n±1 for the eight bases. https://homes.cerias.purdue.edu/~ssw/cun/intro.txt"
+  completeness_guarantee: "Each main table states its bounds (e.g. 'Factorizations of 2^n-1, n odd, n<1500'), and the 'first five holes' lists show what is unfactored. https://homes.cerias.purdue.edu/~ssw/cun/pmain1126a.txt"
+  provenance: "Each new factor on the numbered pages (since 1981, all archived under oldp/) records its finder and method; pre-1981 factors are only traced to the book. https://homes.cerias.purdue.edu/~ssw/cun/page151.txt"
+  collaborative: "There is a contact email, and who.txt asks factorers to report their reservations and results. https://homes.cerias.purdue.edu/~ssw/cun/who.txt"
 ---
 
 Ongoing project to factor the integers of the form

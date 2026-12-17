@@ -31,6 +31,15 @@ badges:
 - schema
 - completeness_guarantee2
 - provenance2
+badge_evidence:
+  citable: "The linked Hugging Face card gives a BibTeX citation (Kreuzer-Skarke, DOI 10.4310/ATMP.2000.v4.n6.a2); the main site has none. https://huggingface.co/datasets/calabi-yau-data/polytopes-4d"
+  downloadable: "Complete 4d list in 30 gzipped ASCII files by vertex count (plus Parquet), and Hodge, weight-system and fibration files. https://hep.itp.tuwien.ac.at/~kreuzer/CY/CYcy.html"
+  has_license: "4d polytope data is CC BY-SA 4.0 on Hugging Face; no terms stated for the other datasets on the main site. https://huggingface.co/datasets/calabi-yau-data/polytopes-4d"
+  has_code: "PALP is GPL, with a GitLab repo and versioned releases (test suite added in 2.21, details unclear). https://hep.itp.tuwien.ac.at/~kreuzer/CY/CYpalp.html"
+  content_documentation: "Describes each dataset and points to papers and the CS/WS outline. https://hep.itp.tuwien.ac.at/~kreuzer/CY/"
+  schema: "K3-fibration line fields explained and HF card lists Parquet columns; polytope file format is not explained on the site. https://hep.itp.tuwien.ac.at/~kreuzer/CY/CYcy.html"
+  completeness_guarantee: "Claims the complete list of 473,800,776 reflexive 4-polytopes and cites the classification papers. https://hep.itp.tuwien.ac.at/~kreuzer/CY/CYcy.html"
+  provenance: "Each dataset is tied to its paper (hep-th/0002240, math.AG/0001106, hep-th/9610154) and PALP. https://hep.itp.tuwien.ac.at/~kreuzer/CY/CYcy.html"
 ---
 
 Numerical data of Calabi-Yau manifolds of various dimensions (K3 spaces, Calabi-Yau threefolds, higher dimensional CY manifolds)

@@ -44,6 +44,13 @@ badges:
 - schema
 - completeness_guarantee2
 - provenance2
+badge_evidence:
+  downloadable: "Both censuses can be downloaded as files: PostScript tables census1-10.ps, the chain-link fillings in text, and SnapPea .snp files for the boundary census. https://people.dm.unipi.it/petronio/files/3D/c9/c9_census.html"
+  has_code: "The generating program is public as a tar archive (see also progs.html); no license or version control. https://people.dm.unipi.it/petronio/files/3D/c9/list_manifolds.tar"
+  content_documentation: "The table conventions (Seifert notation, fibre parameters, gluing matrices, bricks) are defined, with precise references to the papers. https://people.dm.unipi.it/petronio/files/3D/c9/c9_census.html"
+  schema: "The census pages list the invariants recorded, and a format.html page describes the .snp files. https://people.dm.unipi.it/petronio/files/3D/Geo_Bd/geo_bd_census.html"
+  completeness_guarantee: "States the exact class classified (closed orientable irreducible, complexity <= 9; hyperbolic with geodesic boundary, complexity 3-4) and cites the papers. https://people.dm.unipi.it/petronio/data.html"
+  provenance: "Each census is tied to its own paper and generating program. https://people.dm.unipi.it/petronio/data.html"
 ---
 
 Two downloadable censuses: the Martelli-Petronio classification of closed, orientable, irreducible 3-manifolds of Matveev complexity at most 9, with a description of the geometry of each manifold and the computer program generating the list, and the Frigerio-Martelli-Petronio classification of orientable finite-volume hyperbolic 3-manifolds with non-empty compact totally geodesic boundary triangulated by 3 or 4 but no fewer tetrahedra, given in SnapPea format with geometric invariants.

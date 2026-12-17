@@ -27,5 +27,11 @@ badges:
 - has_code
 - completeness_guarantee2
 - collaborative
+badge_evidence:
+  downloadable: "Every database is offered as tarballs, split into documented level ranges. https://www.i2m.univ-amu.fr/perso/david.kohel/dbs/index.html"
+  cas_connection: "The Echidna Magma package (AttachSpec install steps, Magma V2.19+) includes a User Databases interface documented in DBUser.txt. https://www.i2m.univ-amu.fr/perso/david.kohel/alg/index.html"
+  has_code: "Echidna Magma code is public under GPL as a tarball, not in version control. https://www.i2m.univ-amu.fr/perso/david.kohel/alg/index.html"
+  completeness_guarantee: "States exact coverage, e.g. classical modular polynomials for composite N<=16, prime powers<=49, primes<=113, and flags eta data for primes up to 700 as incomplete. https://www.i2m.univ-amu.fr/perso/david.kohel/dbs/index.html"
+  collaborative: "Bug reports go to a named email address. https://www.i2m.univ-amu.fr/perso/david.kohel/alg/index.html"
 ---
 

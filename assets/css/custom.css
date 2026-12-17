@@ -376,6 +376,7 @@ h1, h2 {
 }
 .ds-badge-list li { margin: 0; }
 .ds-badge-tier { font-size: 0.85em; color: #6b6558; }
+.ds-badge-evidence { display: block; margin: 1px 0 6px; font-size: 0.8em; line-height: 1.35; color: #6b6558; overflow-wrap: anywhere; }
 
 /* Badge grid (_includes/badge-grid.html, assets/js/badge-grid.js). Rows of
    pointy-top hexagons interlock: each row is pulled up by a quarter of the

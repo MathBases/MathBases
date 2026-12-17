@@ -19,6 +19,8 @@ tags:
 
 badges:
 - content_documentation
+badge_evidence:
+  content_documentation: "Archived main page defines Boolean functions and the purpose of the wiki. http://web.archive.org/web/20250616033920/https://booleanzoo.weizmann.ac.il/index.php/Main_Page"
 ---
 
 Repository for examples and counterexamples in Boolean analysis

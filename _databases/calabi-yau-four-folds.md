@@ -50,6 +50,14 @@ badges:
 - schema2
 - completeness_guarantee3
 - provenance2
+badge_evidence:
+  citable: "Asks users to acknowledge the data by citing arXiv:1303.1832 and 1405.2073. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  downloadable: "Complete list (text and Mathematica), Hodge/Chern list and fibration directory are all downloadable zips. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  cas_connection: "Data is offered as Mathematica-format files for direct loading. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  has_code: "C++/Mathematica source archive cicy4folds_src.zip is public; no license or repository. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  content_documentation: "Objects and invariants are defined by precise reference to the two papers. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  completeness_guarantee: "The referenced paper presents an exhaustive, constructive classification, with source code. https://arxiv.org/abs/1303.1832"
+  provenance: "Each download is attributed to the paper and computation that produced it. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
 ---
 
 The basic classification of complete intersection Calabi-Yau four-folds, together with a computation of Euler numbers. Further data includes all Hodge numbers, Chern classes and elliptic fibrations.

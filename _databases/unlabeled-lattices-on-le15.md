@@ -35,6 +35,12 @@ badges:
 - schema2
 - completeness_guarantee
 - provenance
+badge_evidence:
+  downloadable: "Files for 2-14 nodes download as gzipped text (checked); the 15-node file is a SharePoint link that returned 403 to a script. https://profiles.shsu.edu/mem037/Lattices.html"
+  content_documentation: "States the objects (unlabeled lattices up to isomorphism) and gives counts per order. https://profiles.shsu.edu/mem037/Lattices.html"
+  schema: "Line format fully specified: list of cover relations [a,b], nodes 0..n-1, 0 minimal, 1 maximal. https://profiles.shsu.edu/mem037/Lattices.html"
+  completeness_guarantee: "Scope (all lattices on <= 15 nodes up to isomorphism) and counts per order are stated. https://profiles.shsu.edu/mem037/Lattices.html"
+  provenance: "Generated with a Sage implementation of the Heitzig-Reinhold algorithm. https://profiles.shsu.edu/mem037/Lattices.html"
 ---
 
 The unlabeled lattices on 15 or fewer nodes, up to isomorphism, are given in the following files as lists of cover relations. Each line of each file is the list of cover relations for a single lattice, and the cover relation [a,b] means b covers a. These files were generated with a Sage implementation of the algorithm of Heitzig and Reinhold.

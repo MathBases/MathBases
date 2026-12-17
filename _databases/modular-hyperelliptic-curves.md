@@ -22,6 +22,9 @@ completeness: "The genus 2 tables cover new modular hyperelliptic curves at all 
 badges:
 - content_documentation
 - completeness_guarantee
+badge_evidence:
+  content_documentation: "Summary table by genus and Jacobian type, with the two papers cited. https://verso.mat.uam.es/~enrique.gonzalez.jimenez/research/tables/NMHC/NMHC/NMHC.html"
+  completeness_guarantee: "Level bounds (none for genus 2, 3000 / 2000 / 600 otherwise) stated per table. https://verso.mat.uam.es/~enrique.gonzalez.jimenez/research/tables/NMHC/NMHC/NMHC.html"
 ---
 
 Summary of twelve tables of new modular hyperelliptic curves over Q of genus 2 to 6, split by genus and by whether the Jacobian is Q-simple. The genus-2 classification is complete; the higher-genus tables cover levels up to 3000 (Q-simple case) and 2000 (non-simple case). The tables accompany González-Jiménez-González (Math. Comp. 2003) and Baker-González-Jiménez-González-Poonen (Amer. J. Math. 2005).

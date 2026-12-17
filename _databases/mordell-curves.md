@@ -29,6 +29,10 @@ badges:
 - downloadable
 - content_documentation
 - completeness_guarantee
+badge_evidence:
+  downloadable: "Twenty PDF files covering all |k|<=10^7; PDF is barely reusable. https://personal.math.ubc.ca/~bennett/BeGa-data.html"
+  content_documentation: "States the files list integer solutions of Y^2=X^3+k by range of k. https://personal.math.ubc.ca/~bennett/BeGa-data.html"
+  completeness_guarantee: "Each file called a 'complete list' for its range, but endpoints ambiguous (< vs <=) and no hypotheses stated. https://personal.math.ubc.ca/~bennett/BeGa-data.html"
 ---
 
 Complete lists of the integer solutions to the Mordell equation Y^2 = X^3 + k for every nonzero k with |k| <= 10^7 (20 million equations), presented in twenty PDF files split into ranges of one million for positive and for negative k.

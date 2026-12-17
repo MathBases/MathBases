@@ -50,6 +50,21 @@ badges:
 - provenance3
 - data_validation3
 - collaborative3
+badge_evidence:
+  citable: "CITATION.cff gives authors and title; no persistent identifier for the data (only the arXiv paper). https://github.com/teorth/equational_theories/blob/main/CITATION.cff"
+  versioned: "Tagged releases (arxiv_v2, Lean-version tags) and dated data snapshots (2024-10-20, 2024-11-10). https://github.com/teorth/equational_theories/releases"
+  has_labels: "Equations have numeric IDs with the numbering explained and examples (Equation 43 commutative, 4512 associative). https://teorth.github.io/equational_theories/"
+  downloadable: "Full equation list and full_entries.json of all results, in JSON whose format is documented in data/README.md. https://github.com/teorth/equational_theories/blob/main/data/README.md"
+  fm_connection: "Every implication is a Lean theorem on a pinned toolchain; EndToEnd (Certificate, Correct, Verified) checks the whole graph. https://github.com/teorth/equational_theories/tree/main/equational_theories/EndToEnd"
+  has_license: "Apache-2.0 repository license permits reuse and redistribution. https://github.com/teorth/equational_theories/blob/main/LICENSE"
+  has_code: "Public Apache-2.0 repo; the Lean build checks every proof in CI, and data/README documents the extraction commands. https://github.com/teorth/equational_theories"
+  reproducible: "Documents how to regenerate full_entries.json with lake build and extract_implications on a pinned lean-toolchain. https://github.com/teorth/equational_theories/blob/main/data/README.md"
+  content_documentation: "Blueprint and paper define magmas, laws and implications, with conventions, duals and worked examples. https://teorth.github.io/equational_theories/blueprint/"
+  schema: "JSON entry variants are documented, and the data is typed Lean declarations checked by the Lean kernel. https://github.com/teorth/equational_theories/blob/main/data/README.md"
+  completeness_guarantee: "Complete classification of the 4694 laws, proven in Lean, with conjectured results marked separately. https://teorth.github.io/equational_theories/"
+  provenance: "full_entries.json records the source file, line and declaration name of each result. https://github.com/teorth/equational_theories/blob/main/data/README.md"
+  data_validation: "CI builds and lints the Lean proofs, which are independently checkable certificates. https://github.com/teorth/equational_theories/tree/main/.github/workflows"
+  collaborative: "Documented claim/propose/review workflow via issues and PRs; contributors are listed as authors in CITATION.cff. https://github.com/teorth/equational_theories/blob/main/CONTRIBUTING.md"
 ---
 
 This database contains the complete set of implications between the 4694 equational laws for magmas involving at most four operations.  These implications are formally verified in the proof assistant language Lean.

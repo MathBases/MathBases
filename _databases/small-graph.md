@@ -25,6 +25,12 @@ badges:
 - schema
 - completeness_guarantee
 - collaborative
+badge_evidence:
+  downloadable: "The complete database is a single ~23 MB MySQL dump; the format is not documented beyond the SQL itself. https://github.com/jasongrout/graph_database/blob/master/graph-database.sql"
+  content_documentation: "README states it covers all graphs on at most 8 vertices with precomputed properties for filtering. https://github.com/jasongrout/graph_database"
+  schema: "CREATE TABLE statements name and type the columns (graph6 key, degree stats, ...), but the meanings are not documented. https://github.com/jasongrout/graph_database/blob/master/graph-database.sql"
+  completeness_guarantee: "Scope stated: all graphs with <=8 vertices plus unspecified extra graphs. https://github.com/jasongrout/graph_database"
+  collaborative: "GitHub issues are enabled. https://github.com/jasongrout/graph_database/issues"
 ---
 
 Database of all graphs with 8 or fewer vertices, plus some extra graphs.  For each graph, we record a number of pieces of data, so you can filter for all graphs having certain characteristics.

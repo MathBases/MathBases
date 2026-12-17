@@ -20,5 +20,10 @@ badges:
 - schema
 - completeness_guarantee
 - provenance
+badge_evidence:
+  content_documentation: "Parameters v,k,lambda,mu,r,f,s,g defined; families page explains constructions. https://aeb.win.tue.nl/graphs/srg/srgtab.html"
+  schema: "Columns identified; existence symbols and comments are 'undocumented at present'. https://aeb.win.tue.nl/graphs/srg/srgtab.html"
+  completeness_guarantee: "Scope: feasible parameter sets up to 1300 vertices, in ranges. https://aeb.win.tue.nl/graphs/srg/srgtab.html"
+  provenance: "Comments name constructions and enumerations with authors for many rows. https://aeb.win.tue.nl/graphs/srg/srgtab1-50.html"
 ---
 

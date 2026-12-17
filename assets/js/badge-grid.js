@@ -117,6 +117,20 @@
         if (host.classList.contains('bgrid-host--legend')) { reserve(host, caption); }
     });
 
+    // Evidence notes are plain text; make the URLs in them links.
+    document.querySelectorAll('.ds-badge-evidence').forEach(function (note) {
+        var parts = note.textContent.split(/(https?:\/\/[^\s<>"]+[^\s<>".,;:)])/);
+        if (parts.length < 2) { return; }
+        note.textContent = '';
+        parts.forEach(function (part, i) {
+            if (i % 2 === 0) { note.appendChild(document.createTextNode(part)); return; }
+            var a = el('a', null, part);
+            a.href = part;
+            a.rel = 'nofollow noopener';
+            note.appendChild(a);
+        });
+    });
+
     // Index fingerprints: one shared panel. Hovering previews it; a click or
     // Enter/Space pins it open, and from the keyboard moves focus into it.
     var panel = null, owner = null, pinned = false, hideTimer = null;

@@ -24,6 +24,12 @@ badges:
 - completeness_guarantee
 - provenance2
 - collaborative2
+badge_evidence:
+  content_documentation: "Defines E_q(n,d) and explains fixed- versus variable-length codes. https://web.archive.org/web/20250929194817/https://www.cosc.brocku.ca/~houghten/edit.html"
+  schema: "Table axes (n by d) are labelled, and exact values are distinguished from bounds. https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
+  completeness_guarantee: "The n and d ranges are given per alphabet, and entries not known exactly are shown as bounds. https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
+  provenance: "Original source report plus per-value credits for each later change (e.g. E2(9,3)=34, Houghten 2005; von Bromssen 2024). https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
+  collaborative: "Invites improvements by email and credits outside contributors (e.g. P. von Bromssen 2024). https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
 ---
 
 Edit-metric codes are designed to correct not only substitution errors, but also insertion and deletion errors. These are useful in biological applications.  The database gives bounds on the number of optimal edit codes with given length and edit distance.

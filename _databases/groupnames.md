@@ -21,6 +21,13 @@ badges:
 - schema
 - completeness_guarantee2
 - collaborative
+badge_evidence:
+  downloadable: "Each group page offers TeX exports of the subgroup lattice and character table. https://people.maths.bris.ac.uk/~matyd/GroupNames/1/C2.html"
+  cas_connection: "Each group page gives copyable Magma, GAP and Sage code that constructs the group. https://people.maths.bris.ac.uk/~matyd/GroupNames/1/C2.html"
+  content_documentation: "States the purpose and objects; notation is not explained. https://people.maths.bris.ac.uk/~matyd/GroupNames/about.html"
+  schema: "Group pages have labelled sections (properties, series, presentation, character table, representations). https://people.maths.bris.ac.uk/~matyd/GroupNames/1/C2.html"
+  completeness_guarantee: "Claims 'all 16309 finite groups that have order <=500 and not 256 or 384', an exact region with explicit exclusions. https://people.maths.bris.ac.uk/~matyd/GroupNames/about.html"
+  collaborative: "Directs questions and comments to the author and credits people for corrections. https://people.maths.bris.ac.uk/~matyd/GroupNames/about.html"
 ---
 
 Finite groups of order ≤500, group names, extensions, presentations, properties and character tables.

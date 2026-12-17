@@ -36,5 +36,12 @@ badges:
 - content_documentation
 - completeness_guarantee3
 - provenance
+badge_evidence:
+  citable: "Asks users to cite Kaski-Östergård-Pottonen-Kiviluoto catalogue paper (full reference given). http://pottonen.kapsi.fi/sts19/"
+  downloadable: "All 11,084,874,829 STS(19) downloadable in 89 files (~39 GB), plus small STS(v<=15) as ASCII. http://pottonen.kapsi.fi/sts19/"
+  has_code: "Compression/decompression C code public under ISC-style permissive license, but as tarballs, not a VCS repository. http://pottonen.kapsi.fi/sts19/stsc-1.1.tar.gz"
+  content_documentation: "Explains what STS(19) are, the classification and compression, with references. http://pottonen.kapsi.fi/sts19/"
+  completeness_guarantee: "Claims all 11,084,874,829 isomorphism classes of STS(19); classification proof referenced (Math. Comp. 73 (2004)). http://pottonen.kapsi.fi/sts19/"
+  provenance: "Source (Kaski-Östergård classification) and compression method described. http://pottonen.kapsi.fi/sts19/"
 ---
 

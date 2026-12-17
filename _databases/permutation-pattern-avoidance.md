@@ -22,5 +22,11 @@ badges:
 - schema
 - provenance3
 - collaborative2
+badge_evidence:
+  has_labels: "Entries numbered P0001-P0074 and searchable by number; no per-record URLs. https://math.depaul.edu/bridget/patterns.html"
+  content_documentation: "States the aim and pattern conventions (signed, barred). https://math.depaul.edu/bridget/patterns.html"
+  schema: "Records have labelled fields ID, Patterns, Title, References, Enumeration, OEIS, Contributor. https://math.depaul.edu/bridget/cgi-bin/dppa.cgi?choice=4&search="
+  provenance: "Each record lists literature references and dated contributors. https://math.depaul.edu/bridget/cgi-bin/dppa.cgi?choice=4&search="
+  collaborative: "Explains how to email comments, corrections or submissions with format hints; contributors credited per entry. https://math.depaul.edu/bridget/patterns.html"
 ---
 

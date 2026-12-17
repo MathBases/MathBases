@@ -28,5 +28,8 @@ completeness: "Covers the primitive rank-two geometries of the 12 smallest spora
 badges:
 - completeness_guarantee
 - provenance
+badge_evidence:
+  completeness_guarantee: "Archived page states scope: all primitive geometries of rank 2 for the 12 smallest sporadic groups, with counts per group. https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
+  provenance: "States data was produced by the algorithm of 'On primitive geometries of rank two'. https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
 ---
 

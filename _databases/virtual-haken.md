@@ -34,6 +34,13 @@ badges:
 - content_documentation
 - schema
 - provenance2
+badge_evidence:
+  downloadable: "All data and code ship in one archive. https://nmd.web.illinois.edu/virtual_haken/virtual_haken_data.tar.gz"
+  cas_connection: "README describes loading the manifold data in GAP via mfld_base.gap, with a sample session. https://nmd.web.illinois.edu/virtual_haken/README"
+  has_code: "GAP code, C helpers and Python statistics scripts are included; no repository or license. https://nmd.web.illinois.edu/virtual_haken/README"
+  content_documentation: "Describes each data file and its role in the paper. https://nmd.web.illinois.edu/virtual_haken/README"
+  schema: "Components of the data files are identified; the format itself is described in mfld_base.gap, not checked here. https://nmd.web.illinois.edu/virtual_haken/README"
+  provenance: "Each data file's source and the code that produced it are identified. https://nmd.web.illinois.edu/virtual_haken/README"
 ---
 
 Companion page to the Dunfield-Thurston paper 'The Virtual Haken Conjecture: Experiments and Examples', providing a 3 MB archive of GAP code and data: the 10,986 manifolds of the Hodgson-Weeks census, each with a fundamental-group presentation and a homomorphism to a symmetric group whose kernel has positive Betti number, plus data on simple covers for 1,000 of the manifolds, the cusped SnapPea census manifolds, and statistics-generating code.

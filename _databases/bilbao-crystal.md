@@ -19,6 +19,10 @@ badges:
 start_date: 1997
 date_added: 2025-06-06
 last_checked: 2026-12-16
+badge_evidence:
+  citable: "Asks users to cite three named Aroyo et al. articles (with DOIs), plus program-specific papers. https://www.cryst.ehu.eus/wiki/index.php/How_to_cite_the_Bilbao_Crystallographic_Server"
+  content_documentation: "Describes the server's tools and databases and their crystallographic purpose. https://www.cryst.ehu.eus/"
+  collaborative: "Contact address for comments on the home page. https://www.cryst.ehu.eus/"
 ---
 
 Initiated in 1997, at the Materials Laboratory of the University of the Basque Country, Spain, the Bilbao Crystallographic Server has since been offering its crystallographic and solid state programs and utilities, free of charge.

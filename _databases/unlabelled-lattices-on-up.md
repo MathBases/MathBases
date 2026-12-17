@@ -28,5 +28,10 @@ badges:
 - has_license
 - content_documentation
 - schema2
+badge_evidence:
+  citable: "Record gives a citation with creators, year, publisher and repository URL; no DOI for the dataset. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
+  has_license: "CC BY-NC-SA 3.0 AU stated; non-commercial, so not silver. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
+  content_documentation: "Describes the catalogue of isomorphism classes of unlabelled lattices and links the paper. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
+  schema: "File naming and line encoding (levellised representative, upper-triangular covering matrix in column-major order, '1'/'.') are specified. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
 ---
 

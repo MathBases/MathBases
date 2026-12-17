@@ -20,6 +20,11 @@ badges:
 - content_documentation
 - completeness_guarantee
 - collaborative
+badge_evidence:
+  downloadable: "Each polyhedron page offers STL and SCAD 3D files and PDF crafting sheets. https://www.polytopia.eu/en/detailansicht?id=400000"
+  content_documentation: "Glossary defines convex polyhedron and combinatorial type; About page explains the purpose. https://www.polytopia.eu/en/glossar"
+  completeness_guarantee: "States that all polyhedra with up to nine vertices are available for adoption; glossary tabulates counts by vertex number. https://www.polytopia.eu/en/about"
+  collaborative: "Public contact form for questions and feedback. https://www.polytopia.eu/en/kontakt"
 ---
 
 The main goal of the project is to build models of all polyhedra in a collective endeavor.

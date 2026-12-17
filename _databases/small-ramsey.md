@@ -30,6 +30,14 @@ badges:
 - provenance3
 - archived
 - collaborative2
+badge_evidence:
+  citable: "The journal gives a citation with author, revision date and DOI 10.37236/21, plus RIS/BibTeX; the DOI is for the survey article itself. https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS1"
+  versioned: "Revisions are numbered and dated (revision #18, 2026-04-24); the revision table lists only page and reference counts, not changes. https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf/"
+  content_documentation: "The survey explains the scope and purpose; it says it is not a complete source of definitions. https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf/"
+  completeness_guarantee: "States the scope and has an explicit Exclusions section (9.1). https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf/"
+  provenance: "'We give references to all cited bounds and values'; each table entry carries its reference. https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf/"
+  archived: "All revisions are also hosted on the author's RIT site, independently of the journal. https://www.cs.rit.edu/~spr/ElJC/eline.html"
+  collaborative: "The survey invites corrections and additions to the author (email given) for consideration in the next revision, and acknowledges contributors. https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf/"
 ---
 
 This dynamic survey article includes known nontrivial values and bounds for specific graph, hypergraph and multicolor Ramsey numbers.

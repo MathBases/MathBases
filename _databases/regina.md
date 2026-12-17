@@ -44,6 +44,18 @@ badges:
 - provenance2
 - data_validation
 - collaborative
+badge_evidence:
+  citable: "Names the paper to cite for each dataset (e.g. Burton, 'The next 350 million knots', SoCG 2020). https://regina-normal.github.io/data.html"
+  has_labels: "Knot naming scheme c[an][tsh]_k and virtual v6_97 explained. https://regina-normal.github.io/data.html"
+  downloadable: "All knot tables in bzip2 CSV partitions by crossing/class, census .rga files downloadable. https://regina-normal.github.io/data.html"
+  cas_connection: "Data loads as Regina objects; Regina has Python bindings (PyPI, usable from SageMath) and built-in census lookup for knots and manifolds. https://regina-normal.github.io/"
+  has_code: "Regina, used to generate the tables, is GPLv3 on public GitHub. https://github.com/regina-normal/regina"
+  content_documentation: "Each dataset described precisely with equivalence conventions and references to defining papers. https://regina-normal.github.io/data.html"
+  schema: "CSV columns (name, knot_sig, dt_code, dt_name, structure, ...) described with when they are absent. https://regina-normal.github.io/data.html"
+  completeness_guarantee: "Exact regions stated (all prime knots up to 19 crossings; minimal triangulations up to 10/11 tetrahedra), with symmetry conventions. https://regina-normal.github.io/data.html"
+  provenance: "Origin given per file (Burton censuses, Hodgson-Weeks, Christy collection). https://regina-normal.github.io/data.html"
+  data_validation: "States distinctness/hyperbolicity proven by exact computation and documents known caveats (non-hyperbolic cases and Perko pair in Christy's list, duplicate in Green's tables). https://regina-normal.github.io/data.html"
+  collaborative: "Public GitHub issue tracker and developer email links. https://github.com/regina-normal/regina"
 ---
 
 Supporting data for Regina, an open source package for low-dimensional topology.  In particular, it includes

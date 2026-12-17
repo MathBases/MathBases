@@ -22,6 +22,10 @@ badges:
 - content_documentation2
 - schema
 
+badge_evidence:
+  has_labels: "Catalogue numbers Knnn/Knnnn, CLnnn, Qnnn and triad suffixes are explained; no stated stability policy. http://bernard-gibert.fr/ctc.html"
+  content_documentation: "Notations, glossary, classes and bibliography pages define the cubic types (pK, nK, cK, ...) and the triangle-center conventions used. http://bernard-gibert.fr/notations.html"
+  schema: "Record pages consistently give centers on the curve, other points, properties and related papers, but no field documentation. http://bernard-gibert.fr/Exemples/k001.html"
 ---
 
 A triangle cubic is a cubic curve in the plane defined by a reference triangle.  The database lists interesting such cubics, giving

@@ -26,6 +26,8 @@ last_checked: 2026-12-16
 
 badges:
 - has_code
+badge_evidence:
+  has_code: "Application code is public on GitHub; no licence file. https://github.com/graphletes/graphlopedia"
 ---
 
 A searchable encyclopedia web app and database using Django for graphs that appear in mathematical literature.  Uses graph isomorphism testing and image classification to combine user submitted entries with automatically crawled e-print sources, like the ArXiV, into a single, easily searchable location.

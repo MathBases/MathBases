@@ -28,6 +28,12 @@ badges:
 - schema
 - provenance
 - collaborative2
+badge_evidence:
+  downloadable: "Each model has .mar, .mat, .mod files and a .tar.gz; the full database is only available by emailing the maintainers. https://markov-bases.de/show.php?name=5-4m1_bin"
+  content_documentation: "Explains Markov bases in algebraic statistics and the purpose of the collection. https://markov-bases.de/"
+  schema: "Files are in 4ti2 matrix format (documented by reference), .mod gives the ordering; table columns are listed. https://markov-bases.de/"
+  provenance: "All bases computed with 4ti2, normality checked with Normaliz (no versions). https://markov-bases.de/"
+  collaborative: "Invites submissions of computed bases and requests, with contact addresses. https://markov-bases.de/"
 ---
 
 A database of Markov bases — generating sets of the toric ideals associated with statistical models, in the sense of Diaconis and Sturmfels. The bases are computed with the software package 4ti2, and normality of the corresponding semigroups is checked with Normaliz.

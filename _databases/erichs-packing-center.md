@@ -24,6 +24,11 @@ badges:
 - completeness_guarantee
 - provenance3
 - collaborative2
+badge_evidence:
+  content_documentation: "Index explains each packing or covering problem family; notation such as '+' is not defined. https://erich-friedman.github.io/packing/index.html"
+  completeness_guarantee: "Each page gives the range of n, marking proven optima ('Proved by') apart from best-known configurations ('Found by'). https://erich-friedman.github.io/packing/cirincir/"
+  provenance: "Each non-trivial record names its finder and prover with a year. https://erich-friedman.github.io/packing/cirincir/"
+  collaborative: "Submission guidelines say how to send improved packings by email, and contributors are credited by full name; review process undocumented. https://erich-friedman.github.io/packing/submit.html"
 ---
 
 Contains records on

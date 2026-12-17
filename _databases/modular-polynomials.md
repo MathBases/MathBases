@@ -31,6 +31,13 @@ badges:
 - schema2
 - completeness_guarantee
 - provenance2
+badge_evidence:
+  has_labels: "Each polynomial identified by its level N (phi_j_N.txt). https://math.mit.edu/~drew/ClassicalModPolys.html"
+  downloadable: "Every level is a separate file; tarball for N<=300; all levels obtainable. https://math.mit.edu/~drew/ClassicalModPolys.html"
+  content_documentation: "Defines Phi_N as the equation of X_0(N) for j-invariants, with references. https://math.mit.edu/~drew/ClassicalModPolys.html"
+  schema: "Line format '[m,n] coefficient', the m>=n symmetry and omission of zero terms are documented. https://math.mit.edu/~drew/ClassicalModPolys.html"
+  completeness_guarantee: "Scope: all N<=400 and primes N<=1000. https://math.mit.edu/~drew/ClassicalModPolys.html"
+  provenance: "Prime levels via isogeny volcanoes (1001.0402), composite via 1301.5672 Alg. 1.1. https://math.mit.edu/~drew/ClassicalModPolys.html"
 ---
 
 Coefficient files for the classical modular polynomials Phi_N(X,Y), canonical equations for the modular curves X_0(N) that parameterize pairs of elliptic curves related by a cyclic N-isogeny. Polynomials are provided for all levels N <= 400 and all prime levels N <= 1000 (490 in total), computed with the isogeny-volcano and CRT algorithms of the two cited papers. Each file lists the nonzero coefficients of Phi_N, one per line, up to the X-Y symmetry.

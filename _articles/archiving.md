@@ -10,7 +10,7 @@ Datasets do not fit easily into this framework, since they are not published in 
 
 # What to archive
 
-A snapshot of a website does not preserve the full dataset or anything computed on the server, so archive the underlying data and code as well.  Plan to deposit
+A snapshot of a website may not preserve the full dataset or the functionality provided by the server, so archive the underlying data and code as well.  Plan to deposit
 
  * the data itself, in a format that can be read without your software (see [below](#formats));
  * a description of the format: the [schema](/a/schema), and the mathematical conventions needed to interpret it;

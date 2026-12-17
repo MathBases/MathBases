@@ -59,9 +59,9 @@ classes: index-page
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 <td>
                     {%- if p.accessible != null and p.accessible == false -%}
-                    {{ p.title }} (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
+                    <span class="entry-title">{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a href="{{ p.location }}" target="_blank">
+                    <a class="entry-title" href="{{ p.location }}" target="_blank">
                         {{ p.title }}
                         <i class="fas fa-external-link-alt"></i>
                     </a>

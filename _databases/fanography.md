@@ -3,6 +3,8 @@ authors:
 - homepage: https://pbelmans.ncag.info
   name: Pieter Belmans
 id: fanography
+redirect_from:
+  - /dataset/fanography
 location: https://fanography.info/
 title: Fanography
 area:

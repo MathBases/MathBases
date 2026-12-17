@@ -5,6 +5,7 @@ authors:
 id: combinatorial-data-iw
 redirect_from:
   - /d/combinatorial_data_iw
+  - /dataset/combinatorial-data-iw
 location: https://users.monash.edu.au/~iwanless/data/
 date_added: 2023-12-06
 last_checked: 2026-12-16

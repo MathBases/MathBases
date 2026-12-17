@@ -9,6 +9,7 @@ authors:
 id: suitesparse-matrix-collection
 redirect_from:
   - /d/suitesparse_matrix_collection
+  - /dataset/suitesparse-matrix-collection
 location: https://sparse.tamu.edu/
 num_objects: 2904
 area:

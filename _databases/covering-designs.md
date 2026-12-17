@@ -6,6 +6,7 @@ id: covering-designs
 redirect_from:
   - /d/la-jolla-covering-repository
   - /d/la_jolla_covering_repository
+  - /dataset/la-jolla-covering-repository
 location: https://dmgordon.org/covering-designs/
 mirrors:
 - "https://github.com/dmgordo/LJCR"

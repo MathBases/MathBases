@@ -7,6 +7,8 @@ id: qaos-querying-algebraic-objects
 redirect_from:
   - /d/qaos___querying_algebraic
   - /d/qaos_querying_algebraic
+  - /dataset/qaos-querying-algebraic
+  - /dataset/qaos-querying-algebraic-objects
 location: http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
 title: QaoS - Querying Algebraic Objects System
 accessible: false

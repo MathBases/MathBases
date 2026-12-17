@@ -5,6 +5,7 @@ authors:
 id: permutation-pattern-avoidance
 redirect_from:
   - /d/permutation_pattern_avoidance
+  - /dataset/permutation-pattern-avoidance
 location: https://math.depaul.edu/bridget/patterns.html
 num_objects: 74
 area:

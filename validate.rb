@@ -17,7 +17,8 @@ class DatabaseEntryValidator
   REQUIRED_FIELDS = %w[id location title area].freeze
   STRING_FIELDS = %w[id location title].freeze
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
-  REDIRECT_RE = %r{\A/d/([A-Za-z0-9_-]+)\z}
+  # /dataset/ was the entries' address prefix for a day in December 2023.
+  REDIRECT_RE = %r{\A/(d|dataset)/[A-Za-z0-9_-]+\z}
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   AUTHOR_TYPES = %w[person organization].freeze
@@ -48,7 +49,8 @@ class DatabaseEntryValidator
     @badge_keys = Set.new(badges['badges'].map { |b| b['key'] })
     @badge_levels = badges['levels'].size
     @related = {}
-    @former_ids = Hash.new { |h, k| h[k] = [] }
+    @redirects = Hash.new { |h, k| h[k] = [] }
+    @pages = {}
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
@@ -142,6 +144,8 @@ class DatabaseEntryValidator
 
     id = fm['id']
     @ids_to_files[id] << filename if text?(id)
+    @pages[page_path(filename)] = filename
+    @pages["/d/#{id.downcase}"] ||= filename if text?(id)
   end
 
   def check_duplicate_keys(filename, frontmatter_text)
@@ -438,7 +442,7 @@ class DatabaseEntryValidator
       @errors << "#{filename}: redirect_from must be a list of former entry paths such as /d/old-id"
       return
     end
-    paths.each { |p| @former_ids[p[REDIRECT_RE, 1]] << filename }
+    paths.each { |p| @redirects[p] << filename }
   end
 
   def check_id_matches_filename(filename, fm)
@@ -465,14 +469,19 @@ class DatabaseEntryValidator
     end
   end
 
-  # An id that an entry once had stays its own: no other entry may take it.
+  # An address that an entry once had stays its own: no other entry may take it.
   def check_former_ids
-    @former_ids.each do |id, files|
-      if @ids_to_files.key?(id)
-        @errors << "#{files.first}: redirect_from '/d/#{id}' is the id of #{@ids_to_files[id].first}"
-      end
-      @errors << "former id '#{id}' is claimed by #{files.join(', ')}" if files.size > 1
+    @redirects.each do |path, files|
+      owner = @pages[path.downcase]
+      @errors << "#{files.first}: redirect_from '#{path}' is the address of #{owner}" if owner
+      @errors << "redirect_from '#{path}' is claimed by #{files.join(', ')}" if files.size > 1
     end
+  end
+
+  # Jekyll serves an entry at /d/ followed by the slug of its file name, which
+  # differs from the id when that has a trailing hyphen or capitals.
+  def page_path(filename)
+    "/d/#{File.basename(filename, '.md').downcase.gsub(/[^a-z0-9]+/, '-').gsub(/\A-|-\z/, '')}"
   end
 
   def check_related_ids

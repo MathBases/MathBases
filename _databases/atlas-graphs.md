@@ -5,6 +5,7 @@ authors:
 id: atlas-graphs
 redirect_from:
   - /d/atlas_graphs
+  - /dataset/atlas-graphs
 location: https://zbmath.org/?q=an%3A1080.05001
 num_objects: 10000
 references:

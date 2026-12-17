@@ -8,6 +8,8 @@ authors:
 - homepage: https://www.researchgate.net/scientific-contributions/7303453_David_Bremner
   name: David Bremner
 id: matroids
+redirect_from:
+  - /dataset/matroids
 location: https://pypi.org/project/matroid-database/
 companion_papers:
 - "10.1007/s00454-011-9388-y"

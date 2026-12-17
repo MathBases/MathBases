@@ -1,5 +1,7 @@
 ---
 id: lmfdb
+redirect_from:
+  - /dataset/lmfdb
 location: https://www.lmfdb.org/
 authors:
 - name: The LMFDB collaboration

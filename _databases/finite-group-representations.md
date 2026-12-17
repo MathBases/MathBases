@@ -13,6 +13,7 @@ authors:
 id: finite-group-representations
 redirect_from:
   - /d/finite_group_representations
+  - /dataset/finite-group-representations
 location: https://brauer.maths.qmul.ac.uk/Atlas/v3/
 area:
 - group theory

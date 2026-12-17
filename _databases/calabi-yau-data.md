@@ -6,6 +6,7 @@ authors:
 id: calabi-yau-data
 redirect_from:
   - /d/calabi_yau_data
+  - /dataset/calabi-yau-data
 location: https://hep.itp.tuwien.ac.at/~kreuzer/CY/
 date_added: 2023-12-06
 last_checked: 2026-12-16

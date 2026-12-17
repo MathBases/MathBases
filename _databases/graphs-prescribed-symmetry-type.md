@@ -5,6 +5,7 @@ authors:
 id: graphs-prescribed-symmetry-type
 redirect_from:
   - /d/graphs_prescribed_symmetry_type
+  - /dataset/graphs-prescribed-symmetry-type
 location: https://graphsym.net/
 title: Datasets of Highly Symmetric Objects
 short_description: Lists of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures

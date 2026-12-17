@@ -5,6 +5,7 @@ authors:
 id: triangle-centers
 redirect_from:
   - /d/triangle_centers
+  - /dataset/triangle-centers
 location: https://faculty.evansville.edu/ck6/encyclopedia/ETC.html
 num_objects: 73450
 area:

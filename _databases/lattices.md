@@ -5,6 +5,8 @@ authors:
 - homepage: http://www.math.rwth-aachen.de/~Gabriele.Nebe/
   name: Gabriele Nebe
 id: lattices
+redirect_from:
+  - /dataset/lattices
 location: http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/
 num_objects: 160000
 area:

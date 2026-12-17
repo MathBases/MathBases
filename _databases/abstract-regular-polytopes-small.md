@@ -6,6 +6,7 @@ authors:
 id: abstract-regular-polytopes-small
 redirect_from:
   - /d/abstract_regular_polytopes_small
+  - /dataset/abstract-regular-polytopes-small
 location: https://www.math.auckland.ac.nz/~dleemans/polytopes/
 num_objects: 5354
 companion_papers:

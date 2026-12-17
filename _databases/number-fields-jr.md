@@ -7,6 +7,7 @@ authors:
 id: number-fields-jr
 redirect_from:
   - /d/number_fields_jr
+  - /dataset/number-fields-jr
 location: https://hobbes.la.asu.edu/NFDB/
 companion_papers:
 - "1404.0266"

@@ -7,6 +7,7 @@ authors:
 id: knot-invariants
 redirect_from:
   - /d/knot_invariants
+  - /dataset/knot-invariants
 location: https://knotinfo.org
 area:
 - geometric topology

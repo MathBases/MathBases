@@ -7,6 +7,7 @@ authors:
 id: edge-transitive-tetravalent-graphs
 redirect_from:
   - /d/edge_transitive_tetravalent_graphs
+  - /dataset/edge-transitive-tetravalent-graphs
 location: https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html
 num_objects: 7364
 access:

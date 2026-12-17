@@ -7,6 +7,7 @@ authors:
 id: ame-states
 redirect_from:
   - /d/ame_states
+  - /dataset/ame-states
 location: https://huberfe.github.io/ame
 companion_papers:
 - "1708.06298"

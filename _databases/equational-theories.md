@@ -42,6 +42,7 @@ badges:
   - completeness_guarantee3
   - schema3
   - has_code3
+  - fm_connection2
 ---
 
 This database contains the complete set of implications between the 4694 equational laws for magmas involving at most four operations.  These implications are formally verified in the proof assistant language Lean.

@@ -23,8 +23,11 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 contact_email: lmfdb-support@googlegroups.com
 badges:
-- collaborative
+- collaborative2
 - citable
+- has_license2
+- downloadable
+- has_api
 is_compressed: false
 start_date: 2007
 searchable: true

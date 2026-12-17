@@ -17,7 +17,7 @@ start_date: 1998
 date_added: 2023-12-06
 last_checked: 2026-12-16
 badges:
-- collaborative
+- collaborative2
 - has_labels
 
 ---

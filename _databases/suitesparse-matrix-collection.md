@@ -37,7 +37,7 @@ references:
 badges:
 - citable
 - has_labels
-- downloadable
+- downloadable3
 format:
   - Matrix Market
 ---

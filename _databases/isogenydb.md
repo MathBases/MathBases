@@ -28,8 +28,8 @@ last_checked: 2026-12-16
 start_date: 2020
 end_date: 2020
 badges:
-- downloadable
-- citable
+- downloadable3
+- citable3
 ---
 
 This database contains a collection of data on graphs of supersingular elliptic curves. In the future, we expect to add higher-genus analogues of these graphs.

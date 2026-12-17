@@ -14,10 +14,10 @@ area:
 - rings and algebras
 compiled_by: community
 searchable: true
-license: MIT
+license: CC-BY-4.0
 badges:
-- collaborative
-- has_license
+- collaborative3
+- has_license3
 
 ---
 

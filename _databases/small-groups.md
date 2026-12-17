@@ -10,9 +10,11 @@ area:
 - group theory
 compiled_by: computed
 badges:
-- cas_connection
-- has_license
+- cas_connection3
+- has_license3
 - has_labels
+- citable
+- versioned2
 license: Artistic-2.0
 software:
   - GAP

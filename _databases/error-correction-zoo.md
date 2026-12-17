@@ -35,6 +35,7 @@ badges:
   - content_documentation2
   - schema3
   - has_code
+  - has_license2
 format:
   - YAML
 ---

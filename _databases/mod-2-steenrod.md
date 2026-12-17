@@ -14,8 +14,8 @@ license: CC-BY-4.0
 access:
 - download
 badges:
-- citable
-- has_license
+- citable2
+- has_license2
 size: 9535162032
 start_date: 2021
 date_added: 2025-06-06

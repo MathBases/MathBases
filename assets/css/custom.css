@@ -403,7 +403,7 @@ h1, h2 {
 .layout--idea .page__inner-wrap { max-width: 44em; }
 
 /* Index rows: the title leads, the authors recede. */
-.datatable .entry-title { font-weight: 600; }
+.datatable .entry-title { font-weight: 600; font-size: 1.15em; }
 .datatable .entry-meta { margin-top: 3px; font-size: 0.92em; color: #6B6558; }
 .datatable .entry-meta ul.authors-list { display: inline; margin: 0; }
 .datatable .entry-meta ul.authors-list::after { content: "\00b7"; margin: 0 0.4em; }

@@ -1,7 +1,7 @@
 ---
 layout: plain
+classes: index-page
 ---
-<h1 class="smallcaps" id="imdb_title">Index of Mathematical DataBases</h1>
 {%- comment -%} Filter vocabulary for assets/js/index-facets.js, which builds the
     panel, presets and chips below. Without JS they stay hidden and the table
     shows every entry. {%- endcomment -%}
@@ -9,12 +9,14 @@ layout: plain
 {"facets": {{ site.data.facets.facets | jsonify }}, "presets": {{ site.data.facets.presets | jsonify }}, "areas": {{ site.data.areas.areas | jsonify }}}
 </script>
 <div class="facet-layout">
-<aside id="facet-panel" class="facet-panel" aria-label="Filters" hidden></aside>
-<div class="facet-results">
+<h1 class="smallcaps" id="imdb_title">Index of Mathematical DataBases</h1>
 <div id="facet-toolbar" class="facet-toolbar" hidden>
     <button type="button" id="facet-panel-toggle" class="facet-panel-toggle" aria-expanded="false" aria-controls="facet-panel">Filters</button>
     <div id="facet-presets" class="facet-presets" role="group" aria-label="Quick selections"></div>
 </div>
+{%- comment -%} After the toolbar so that Tab goes from the Filters button into
+    the panel; the grid puts it in the left column on wide screens. {%- endcomment -%}
+<aside id="facet-panel" class="facet-panel" aria-label="Filters" hidden></aside>
 <div id="facet-active" class="facet-active" hidden>
     <span id="facet-count" class="facet-count" aria-live="polite"></span>
     <span id="facet-chips" class="facet-chips"></span>
@@ -82,8 +84,18 @@ layout: plain
                     {%- endif -%}
                 </td>
                 <td>
-                    {%- if p.references -%}
+                    {%- if p.references or p.companion_papers -%}
                         <ul class="reference-list">
+                        {%- for c in p.companion_papers -%}
+                            {%- assign head = c | slice: 0, 3 -%}
+                            <li>
+                            {%- if head == "10." -%}
+                                <a href="https://doi.org/{{ c }}" target="_blank">DOI</a>
+                            {%- else -%}
+                                <a href="https://arxiv.org/abs/{{ c }}" target="_blank">arXiv</a>
+                            {%- endif -%}
+                            </li>
+                        {%- endfor -%}
                         {%- for ref_hash in p.references -%}
                             {%- for r in ref_hash -%}
                                 {%- assign ref_type = r[0] -%}
@@ -99,8 +111,15 @@ layout: plain
                                     <a href="https://www.researchgate.net/publication/{{ r[1] }}" target="_blank">RG</a>
                                 {%- when "isbn" -%}
                                     <a href="https://www.google.com/search?tbm=bks&q=isbn:{{ r[1] }}" target="_blank">ISBN</a>
+                                {%- when "issn" -%}
+                                    <a href="https://portal.issn.org/resource/ISSN/{{ r[1] }}" target="_blank">ISSN</a>
                                 {%- else -%}
+                                    {%- assign scheme = r[1] | slice: 0, 4 -%}
+                                    {%- if scheme == "http" -%}
                                     <a href="{{ r[1] }}">{{ r[0] }}</a>
+                                    {%- else -%}
+                                    <span title="{{ r[1] | escape }}">{{ r[0] }}</span>
+                                    {%- endif -%}
                                 {%- endcase -%}
                                 </li>
                             {%- endfor -%}
@@ -135,7 +154,6 @@ layout: plain
         {%- endfor -%}
     </tbody>
 </table>
-</div>
 </div>
 
 <script src="/assets/js/index-facets.js"></script>

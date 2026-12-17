@@ -81,7 +81,7 @@ layout: single
     {%- if ncontrib -%}<dt>Contributors</dt><dd>{% include thousands.html n=ncontrib %}</dd>{%- endif -%}
     {%- if page.license -%}
       <dt>License</dt>
-      <dd>{% if page.license == "other" %}{{ page.license_note }}{% else %}<a href="https://spdx.org/licenses/{{ page.license }}.html">{{ page.license }}</a>{% endif %}</dd>
+      <dd>{% if page.license == "other" %}{{ page.license_note }}{% else %}<a href="https://spdx.org/licenses/{{ page.license }}.html">{{ page.license }}</a>{% if page.license_note %}<br>{{ page.license_note }}{% endif %}{% endif %}</dd>
     {%- endif -%}
     {%- if page.last_checked -%}<dt>Last checked</dt><dd>{{ page.last_checked | date: "%Y-%m-%d" }}</dd>{%- endif -%}
   </dl>

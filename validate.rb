@@ -18,7 +18,7 @@ class DatabaseEntryValidator
   STRING_FIELDS = %w[id location title].freeze
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
   URL_RE = %r{\Ahttps?://\S+\z}
-  ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})\z}
+  ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',

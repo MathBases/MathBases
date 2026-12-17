@@ -8,7 +8,6 @@ id: pi-base
 location: https://topology.pi-base.org
 title: "π-Base"
 ascii_name: "pi-base"
-kind: knowledge base
 access:
   - search
   - download

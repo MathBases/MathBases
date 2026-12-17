@@ -13,7 +13,9 @@ format:
   - PostScript
 software:
   - SnapPy
-verification: proven
+verification:
+  - proven
+  - heuristic
 end_date: 2002
 short_description: Census data from the classification of closed orientable irreducible 3-manifolds of complexity at most 9 and of small hyperbolic 3-manifolds with geodesic boundary.
 authors:
@@ -36,3 +38,5 @@ tags:
 ---
 
 Two downloadable censuses: the Martelli-Petronio classification of closed, orientable, irreducible 3-manifolds of Matveev complexity at most 9, with a description of the geometry of each manifold and the computer program generating the list, and the Frigerio-Martelli-Petronio classification of orientable finite-volume hyperbolic 3-manifolds with non-empty compact totally geodesic boundary triangulated by 3 or 4 but no fewer tetrahedra, given in SnapPea format with geometric invariants.
+
+The closed census is a proved classification. In the geodesic-boundary census the enumeration and the hyperbolicity of each manifold are established, but duplicates were removed by comparing canonical decompositions computed numerically, and the authors describe those results as experimental.

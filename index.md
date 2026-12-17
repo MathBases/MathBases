@@ -108,7 +108,12 @@ classes: index-page
                                 {%- when "issn" -%}
                                     <a href="https://portal.issn.org/resource/ISSN/{{ r[1] }}" target="_blank">ISSN</a>
                                 {%- else -%}
+                                    {%- assign scheme = r[1] | slice: 0, 4 -%}
+                                    {%- if scheme == "http" -%}
                                     <a href="{{ r[1] }}">{{ r[0] }}</a>
+                                    {%- else -%}
+                                    <span title="{{ r[1] | escape }}">{{ r[0] }}</span>
+                                    {%- endif -%}
                                 {%- endcase -%}
                                 </li>
                             {%- endfor -%}

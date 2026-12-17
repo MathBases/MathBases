@@ -15,7 +15,7 @@ format:
 - graph6
 - CSV
 start_date: 2012
-end_date: 2020
+end_date: 2021
 related:
 - id: edge-transitive-tetravalent-graphs
   relation: overlaps

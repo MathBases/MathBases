@@ -3,6 +3,7 @@ id: lmfdb
 location: https://www.lmfdb.org/
 authors:
 - name: The LMFDB collaboration
+  type: organization
   homepage: https://www.lmfdb.org/acknowledgment
 area:
 - number theory

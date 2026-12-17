@@ -3,6 +3,7 @@ id: findstat
 location: https://www.findstat.org/
 authors:
 - name: The FindStat collaboration
+  type: organization
   homepage: https://www.findstat.org/Contributors/
 num_objects: 1997
 area:

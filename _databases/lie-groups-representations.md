@@ -3,6 +3,7 @@ id: lie-groups-representations
 location: https://www.liegroups.org/
 authors:
 - name: The Atlas project collaboration
+  type: organization
   homepage: https://www.liegroups.org/people.html
 area:
 - group theory

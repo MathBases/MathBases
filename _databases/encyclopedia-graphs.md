@@ -3,6 +3,7 @@ id: encyclopedia-graphs
 location: https://atlas.gregas.eu/
 authors:
 - name: Abelium d.o.o., Research & Development
+  type: organization
   homepage: http://www.abelium.eu/
 area:
 - combinatorics

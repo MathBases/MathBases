@@ -3,6 +3,7 @@ id: on-line-encyclopedia-integer-sequences
 location: https://oeis.org/
 authors:
 - name: The OEIS community
+  type: organization
   homepage: https://oeis.org/community.html
 num_objects: 402872
 area:

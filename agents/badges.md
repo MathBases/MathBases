@@ -310,11 +310,12 @@ which part is which.
 
 Users can trace where the data came from.
 
-- **Bronze:** The overall source of the data or the method used to compute it is described.
-- **Silver:** Sources or methods are identified for each table, sub-dataset or batch as
-  applicable.
-- **Gold:** The source or derivation of each record can be recovered, including through
-  authoritative inherited table or batch metadata.
+- **Bronze:** The site describes where the collection as a whole comes from: its sources, or the
+  method used to compute it.
+- **Silver:** Each table, sub-dataset or batch has its own stated source or method.
+- **Gold:** The specific source or computation behind any individual record can be identified,
+  either from the record itself or because its table's stated source applies to every record in
+  it.
 
 For computed data, the method (algorithm, software, who ran it) is the provenance; for curated
 data, it is the literature or contributor each item came from. Open a few records: gold needs

@@ -1,0 +1,9 @@
+---
+layout: null
+---
+{
+"version": 1,
+"areas": {{ site.data.areas.areas | jsonify }},
+"facets": {{ site.data.facets.facets | jsonify }},
+"vocabularies": {{ site.data.facets.vocabularies | jsonify }}
+}

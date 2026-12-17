@@ -82,14 +82,14 @@ table.datatable thead {
   border-bottom: 2px solid #0a1045;
 }
 #main .dataTables_wrapper .dataTables_filter input, #main .dataTables_wrapper .dataTables_length select {
-  border: 1px solid #e2dae7;
+  border: 1px solid #E6DCC9;
   background-color: #FBE6C5;
 }
 h1, h2 {
   color: #0a1045;
 }
 .datatable a, .datatable a:visited, page__content a, page__content a:visited {
-  color: #3743a9;
+  color: #335E86;
 }
 
 /* "Filter by area" control on the index page (issue #86) */
@@ -174,7 +174,7 @@ h1, h2 {
   cursor: pointer;
   background: none;
   border: none;
-  color: #3743a9;
+  color: #335E86;
   text-decoration: underline;
   padding: 0 4px;
 }
@@ -281,9 +281,9 @@ h1, h2 {
 .ds-offline {
   margin: 0 0 4px 0;
   font-weight: 600;
-  color: #a4243b;
+  color: #A15E33;
 }
-.ds-offline .fa-fw { color: #a4243b; }
+.ds-offline .fa-fw { color: #A15E33; }
 
 .ds-facts {
   margin: 12px 0 0 0;
@@ -311,7 +311,7 @@ h1, h2 {
   border-radius: 10px;
   white-space: nowrap;
 }
-.ds-chip--tag { background: #ece6f2; }
+.ds-chip--tag { background: #DCE6EF; }
 
 .ds-badges {
   display: flex;

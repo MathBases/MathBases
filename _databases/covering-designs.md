@@ -3,14 +3,30 @@ authors:
 - homepage: https://www.dmgordon.org/
   name: Dan Gordon
 id: covering-designs
-location: https://www.dmgordon.org/cover/
+location: https://dmgordon.org/covering-designs/
+mirrors:
+- "https://github.com/dmgordo/LJCR"
+doi: 10.5281/zenodo.10779736
+date_added: 2023-12-06
+last_checked: 2026-12-16
 area:
 - combinatorics
 kind: record table
 compiled_by: curated
+access:
+- download
+format:
+- JSON
+software:
+- Python
+license: CC-BY-4.0
+start_date: 1996
+end_date: 2026
+short_description: "Good (v,k,t)-covering designs, giving upper bounds on C(v,k,t) for v <= 100, k <= 25, t <= 8."
+companion_papers:
+- "10.1002/jcd.3180030404"
 tags:
 - covering design
 title: Covering Designs
-
 ---
 

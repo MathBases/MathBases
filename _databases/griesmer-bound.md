@@ -9,9 +9,12 @@ area:
 - combinatorics
 kind: record table
 compiled_by: curated
+format:
+- HTML
 tags:
 - coding theory
-accessible: true
+date_added: 2025-05-09
+last_checked: 2026-12-16
 searchable: false
 ---
 

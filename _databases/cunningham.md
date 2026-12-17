@@ -1,6 +1,8 @@
 ---
 id: cunningham
 location: https://homes.cerias.purdue.edu/~ssw/cun/
+date_added: 2025-06-06
+last_checked: 2026-12-16
 title: The Cunningham Project
 authors:
 - name: Sam Wagstaff
@@ -10,6 +12,10 @@ authors:
 area:
 - number theory
 compiled_by: computed
+access:
+- download
+format:
+- plain text
 tags:
 - integer factorization
 short_description: Factors of $b^n \pm 1$ for $b \le 12$

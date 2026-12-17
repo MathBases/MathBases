@@ -9,6 +9,23 @@ location: https://knotinfo.org
 area:
 - geometric topology
 compiled_by: computed
+access:
+- search
+- download
+software:
+- SageMath
+- Python
+format:
+- CSV
+- plain text
+- images
+- Excel
+related:
+- id: knot-atlas
+  relation: overlaps
+start_date: 2004
+date_added: 2023-12-06
+last_checked: 2026-12-16
 tags:
 - knot invariant
 - knot theory
@@ -16,7 +33,6 @@ title: 'KnotInfo: Table of Knot Invariants'
 searchable: true
 badges:
 - collaborative
-
 ---
 
 Search for knots by specifying various attributes.

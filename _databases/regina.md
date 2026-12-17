@@ -1,6 +1,8 @@
 ---
 id: regina
 location: https://regina-normal.github.io/data.html
+date_added: 2025-06-06
+last_checked: 2026-12-16
 title: Regina - Supporting data
 authors:
 - name: Benjamin Burton
@@ -20,6 +22,15 @@ short_description: Knot, link and 3-manifold data
 num_objects: 352168070
 size: 11600000000
 searchable: false
+access:
+- download
+software:
+- Regina
+format:
+- CSV
+companion_papers:
+- "10.4230/LIPIcs.SoCG.2020.25"
+- "0909.4625"
 ---
 
 Supporting data for Regina, an open source package for low-dimensional topology.  In particular, it includes

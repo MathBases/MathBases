@@ -5,10 +5,20 @@ authors:
 - name: Steven Skiena
   homepage: https://www3.cs.stonybrook.edu/~skiena/
 id: graphs-combinatorica-format
-location: http://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
+location: https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
 area:
 - combinatorics
+kind: collection
 compiled_by: computed
+access:
+- download
+software:
+- Mathematica
+format:
+- Mathematica
+num_datasets: 9
+date_added: 2023-12-06
+last_checked: 2026-12-16
 tags:
 - graph theory
 title: A Database of Graphs in Combinatorica Format

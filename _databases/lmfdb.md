@@ -1,8 +1,9 @@
 ---
 id: lmfdb
-location: http://www.lmfdb.org/
+location: https://www.lmfdb.org/
 authors:
 - name: The LMFDB collaboration
+  type: organization
   homepage: https://www.lmfdb.org/acknowledgment
 area:
 - number theory
@@ -17,6 +18,9 @@ access:
 title: LMFDB, the L-functions and modular forms database
 num_objects: 2904196308
 size: 2068983000000
+code_location: https://github.com/LMFDB/lmfdb
+date_added: 2023-12-06
+last_checked: 2026-12-16
 contact_email: lmfdb-support@googlegroups.com
 badges:
 - collaborative
@@ -25,7 +29,6 @@ is_compressed: false
 start_date: 2007
 searchable: true
 num_contributors: 117
-
 ---
 
 The LMFDB is a database of mathematical objects arising in number theory and arithmetic geometry that illustrates some of the mathematical connections predicted by the Langlands program.  It contains the following sections:

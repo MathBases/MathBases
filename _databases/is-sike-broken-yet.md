@@ -9,6 +9,8 @@ kind: knowledge base
 compiled_by: curated
 short_description: A catalogue of isogeny-based cryptographic schemes and the known attacks against them.
 code_location: https://github.com/issikebrokenyet/issikebrokenyet.github.io
+date_added: 2026-07-15
+last_checked: 2026-12-16
 tags:
   - post-quantum cryptography
   - isogenies

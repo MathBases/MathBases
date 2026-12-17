@@ -16,12 +16,19 @@ area:
 - group theory
 - number theory
 kind: collection
+access:
+- download
+format:
+- XML
+mirrors:
+- "https://github.com/symbolicdata/data"
+date_added: 2023-12-06
+last_checked: 2026-12-16
 tags:
 - abstract polytope
 badges:
 - collaborative
 - downloadable
-
 ---
 
 The SymbolicData project ended in 2018, but an archived version is still available.  Its goals were

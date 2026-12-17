@@ -1,18 +1,30 @@
 ---
 id: numberdb
-location: http://numberdb.org/
+location: https://numberdb.org/
 code_location: https://github.com/numberdb
 title: NumberDB
 area:
 - number theory
 compiled_by: community
+access:
+- search
+- API
+software:
+- Python
+- SageMath
+license: CC-BY-SA-4.0
 tags:
 - inverse symbolic calculator
 authors:
 - name: Benjamin Matschke
   email: benjaminmatschke@googlemail.com
 num_objects: 55055
+date_added: 2025-05-09
+last_checked: 2026-12-16
 searchable: true
+short_description: "A collaborative database of numbers (real, complex, p-adic and polynomials), searchable by their first digits."
+format:
+  - YAML
 ---
 
 NumberDB is a collaborative database of numbers. The underlying idea is that in practise, numbers are determined by their first 10 digits. That makes them searchable. NumberDB attempts to be a tool to identify numbers, and to show known descriptions. Which numbers are stored depends on their simplicity and their relevance.

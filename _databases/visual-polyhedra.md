@@ -10,7 +10,11 @@ compiled_by: curated
 audience:
   - research
   - education
+format:
+  - plain text
 num_objects: 872
+date_added: 2026-07-14
+last_checked: 2026-12-16
 short_description: Interactive 3D models of polyhedra with exact metric data, organized into more than thirty categories.
 authors:
   - name: David I. McCooey

@@ -1,19 +1,27 @@
 ---
 id: packomania
-location: http://www.packomania.com/
+location: https://www.packomania.com/
 authors:
 - name: Eckard Specht
   homepage: http://hydra.nat.uni-magdeburg.de/
 area:
 - metric geometry
 kind: record table
-compiled_by: curated
+compiled_by:
+  - curated
+  - community
 audience:
   - research
   - recreational
+access:
+  - download
+format:
+  - plain text
 title: Packomania
 searchable: false
-short_description: Packing circles in other shapes
+date_added: 2025-06-06
+last_checked: 2026-12-16
+short_description: Best known packings of equal and unequal circles (and a few spheres) in various containers, with coordinates.
 ---
 
 Contains records on best densities for packing circles (and a few spheres) in specified other shapes.

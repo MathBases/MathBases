@@ -1,12 +1,12 @@
 ---
-# Fill in the content below, move into _databases folder
 id: analytic-number-theory-exponent-database
 location: "https://teorth.github.io/expdb/"
 code_location: "https://github.com/teorth/expdb"
 title: "Analytic Number Theory Exponent Database (ANTEDB)"
 license: Apache-2.0
 start_date: 2024
-accessible: true
+date_added: 2025-01-30
+last_checked: 2026-12-16
 short_description: "A living database of the known bounds and relations between exponents of interest in analytic number theory"
 authors:
   - name: Terence Tao
@@ -15,14 +15,20 @@ authors:
     homepage: "https://research.unsw.edu.au/people/professor-timothy-trudgian"
   - name: Andrew Yang
     homepage: "https://www.unsw.edu.au/hdr/andrew-yang"
+companion_papers:
+  - "2501.16779"
 references:
-  - arxiv: 2501.16779
   - blog: https://terrytao.wordpress.com/2025/01/28/new-exponent-pairs-zero-density-estimates-and-zero-additive-energy-estimates-a-systematic-approach/
 area:
   - number theory
 kind: knowledge base
 compiled_by: community
-badges: # OPTIONAL, see _data/badges.yml for a list of valid badges
+access:
+  - download
+  - PDF
+software:
+  - Python
+badges:
   - collaborative
   - has_license
   - downloadable

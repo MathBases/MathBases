@@ -3,18 +3,27 @@ authors:
 - name: Jukka Kohonen
 num_datasets: 6
 id: finite-lattices-modular-semimodular
-location: https://b2share.eudat.eu/records/dbb096da4e364b5e9e37b982431f41de
+location: https://b2share.eudat.eu/records/f2sbs-wjc53
 num_objects: 17194000000
-size: 11400000000
-references:
- - arxiv: 1708.03750
+size: 12300000000
+is_compressed: true
+license: MIT
+access:
+- download
+format:
+- graph6
+verification: proven
+start_date: 2018
+date_added: 2023-12-06
+last_checked: 2026-12-16
+companion_papers:
+- "1708.03750"
 area:
 - combinatorics
 compiled_by: computed
 tags:
 - lattice (order)
 title: Lists of finite lattices (modular, semimodular, graded and geometric)
-
 ---
 
 Listings of finite lattices in four families, stored in xz-compressed digraph6 format:

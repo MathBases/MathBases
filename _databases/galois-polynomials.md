@@ -5,13 +5,22 @@ authors:
 - name: Igor Schein
 id: galois-polynomials
 location: http://pari.math.u-bordeaux.fr/galpol/
+access:
+- download
+software:
+- PARI/GP
+format:
+- PARI/GP
+size: 9600000
+is_compressed: true
+date_added: 2023-12-06
+last_checked: 2026-12-16
 area:
 - group theory
 - number theory
 tags:
 - Galois polynomials
 title: A Database of Galois polynomials
-
 ---
 
 This is a database of polynomials defining Galois extensions of the rationals representing all abstract groups of order up to 143 for both signatures.

@@ -18,10 +18,12 @@ audience:
 num_objects: 18783
 is_compressed: false
 start_date: 2023
-accessible: true
+date_added: 2025-11-12
+last_checked: 2026-12-16
+searchable: true
 completeness: "Contains 18,783 problems from The Educational Times (1848–1915) and their solutions."
 short_description: "A searchable database of 19th–20th century mathematical problems from The Educational Times and Mathematical Questions."
 contact_email: "woollymathematics@gmail.com"
-references:
-  - doi: "10.1007/s00283-025-10467-1"
+companion_papers:
+  - "10.1007/s00283-025-10467-1"
 ---

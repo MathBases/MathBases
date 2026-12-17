@@ -5,7 +5,13 @@ title: Weber modular polynomials
 area:
   - number theory
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
 num_objects: 667
+date_added: 2026-07-14
+last_checked: 2026-12-16
 short_description: "Modular polynomials for Weber's f-function for all primes 5 <= l < 5000."
 authors:
   - name: Andrew V. Sutherland

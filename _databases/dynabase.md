@@ -6,8 +6,17 @@ location: https://dynabase.org
 license: CC-BY-4.0
 code_location: https://github.com/bhutz/DynaBase
 num_objects: 623
-references:
-- arxiv: "2611.26727"
+access:
+- download
+software:
+- SageMath
+format:
+- SageMath
+doi: 10.5281/zenodo.24377331
+date_added: 2026-11-19
+last_checked: 2026-12-16
+companion_papers:
+- "2611.26727"
 tags:
 - arithmetic dynamics
 title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"

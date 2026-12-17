@@ -5,6 +5,11 @@ authors:
 id: quadri-figures
 location: https://www.chrisvantienhoven.nl/epg/n-geometry/quadri-figures/
 num_objects: 300
+date_added: 2023-12-06
+last_checked: 2026-12-16
+related:
+- id: polygon-geometry
+  relation: part of
 area:
 - metric geometry
 compiled_by: curated

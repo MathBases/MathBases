@@ -1,6 +1,9 @@
 ---
 id: ries
 location: https://thomasahle.com/ries/
+code_location: https://github.com/thomasahle/ries
+date_added: 2026-07-15
+last_checked: 2026-12-16
 title: RIES
 area:
   - number theory

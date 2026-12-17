@@ -5,14 +5,24 @@ authors:
 - name: Bernardo Rodrigues
 id: primitive-geometries-rank-2
 location: https://data.adam-journal.eu/apg/
+accessible: false
+mirrors:
+- "https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
+date_added: 2023-12-06
+last_checked: 2026-12-16
 area:
 - metric geometry
 - group theory
 compiled_by: computed
+num_objects: 13444
+software:
+- Magma
+format:
+- Magma
 title: Atlas of primitive geometries of rank 2 for sporadic groups
 short_description: All primitive geometries of rank two obtained from the 12 smallest sporadic simple groups.
 references:
-- doi: 10.14288/1.0044865 
+- doi: 10.14288/1.0044865
 
 ---
 

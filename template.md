@@ -21,7 +21,7 @@ format: # OPTIONAL, file formats the data comes in (plain text, CSV, JSON, graph
   - CSV
 verification: proven # OPTIONAL, how far the data can be trusted: proven, formally verified, certified, conditional, heuristic or unverified (may be a list); see _data/facets.yml
 license: CC-BY-SA-4.0 # ENCOURAGED, the license under which the data may be used, as its SPDX identifier (https://spdx.org/licenses/), not its name or URL; see _data/facets.yml. Omit if you have not looked; use `other` if the terms have no SPDX identifier
-license_note: "Free for academic use" # REQUIRED IFF license is `other`: the terms, in a sentence
+license_note: "Free for academic use" # REQUIRED when license is `other`: the terms, in a sentence. Otherwise OPTIONAL: what the license does not cover
 num_objects: 123456 # OPTIONAL, number of objects in the dataset
 num_datasets: 4 # OPTIONAL, number of collections of different objects; omit if equal to 1
 related: # OPTIONAL, links to other entries; relation is one of part of, superseded by, overlaps, feeds, derived from

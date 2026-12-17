@@ -2,7 +2,8 @@
 id: chemichull
 location: "https://phoeg.umons.ac.be/chemichull/"
 title: "ChemicHull"
-accessible: true
+date_added: 2025-10-23
+last_checked: 2026-12-16
 short_description: "Polyhedral description of chemical graphs of maximum degree 3"
 num_objects: 100
 num_contributors: 6
@@ -19,8 +20,8 @@ authors:
   - name: David Schindl
     email: david.schindl@unifr.ch
     orcid: "https://orcid.org/0000-0002-7009-5530"
-references:
-  - arxiv: 2506.19768
+companion_papers:
+  - "2506.19768"
 area:
   - combinatorics
 compiled_by: computed

@@ -10,6 +10,8 @@ kind: knowledge base
 compiled_by: curated
 title: Map of the Universe
 start_date: 2013
+date_added: 2025-06-06
+last_checked: 2026-12-16
 num_objects: 88
 short_description: Visual categorization of properties that theories can satisfy
 ---

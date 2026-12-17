@@ -3,8 +3,9 @@ id: on-line-encyclopedia-integer-sequences
 location: https://oeis.org/
 authors:
 - name: The OEIS community
+  type: organization
   homepage: https://oeis.org/community.html
-num_objects: 383476
+num_objects: 402872
 area:
 - combinatorics
 - number theory
@@ -15,6 +16,10 @@ compiled_by: community
 access:
   - search
   - download
+  - API
+format:
+  - plain text
+  - JSON
 tags:
 - integer sequences
 title: The On-Line Encyclopedia of Integer Sequences
@@ -22,7 +27,8 @@ badges:
 - collaborative
 license: CC-BY-SA-4.0
 start_date: 1964
-
+date_added: 2023-12-06
+last_checked: 2026-12-16
 ---
 
 The main table in the OEIS is a collection of over 380,000 sequences of integers. The entry for each sequence gives some or all of:

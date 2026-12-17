@@ -3,13 +3,19 @@ authors:
 - name: "Peter Dobcs\xE1nyi"
 num_datasets: 10
 id: design
-location: http://www.maths.qmul.ac.uk/~lsoicher/designtheory.org/database/
+location: https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/database/
+date_added: 2023-12-06
+last_checked: 2026-12-16
 num_objects: 2448
 title: Design Database
 short_description: A collections of (binary, connected) block designs.
 area:
 - combinatorics
 compiled_by: computed
+access:
+- download
+format:
+- XML
 tags:
 - block designs
 

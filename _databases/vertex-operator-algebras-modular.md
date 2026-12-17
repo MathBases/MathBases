@@ -12,7 +12,12 @@ area:
 - category theory
 - linear algebra
 title: The online database of Vertex Operator Algebras and Modular Categories
+compiled_by:
+- curated
+- community
 searchable: false
-
+short_description: "Catalogue of unitary rational vertex operator algebras and modular tensor categories"
+date_added: 2023-12-06
+last_checked: 2026-12-16
 ---
 

@@ -7,15 +7,19 @@ area:
   - combinatorics
 kind: knowledge base
 compiled_by: computed
+format:
+  - JSON
+  - Lean
 license: CC0-1.0
 related:
   - id: erdosproblems
-    relation: part of
+    relation: derived from
 code_location: "https://github.com/neelsomani/gpt-erdos"
 start_date: 2026
-accessible: true
+date_added: 2026-02-02
+last_checked: 2026-12-16
 completeness: >
-  Contains candidate solutions and autoformalizations for Erdős problems produced 
+  Contains candidate solutions and autoformalizations for Erdős problems produced
   via LLM-driven proof search (specifically GPT 5.2 Pro and Deep Research).
   Classifies results into categories such as "New proofs", "Exact literature solutions",
   and "Subtle errors".

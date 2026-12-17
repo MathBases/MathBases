@@ -1,25 +1,37 @@
 ---
-# Fill in the content below, move into _databases folder
-id: equational-theories # REQUIRED, SAME AS FILE NAME
-location: "https://teorth.github.io/equational_theories/" # REQUIRED, can be url, issn, etc
-title: "Equational theories database" # REQUIRED, the display name
+id: equational-theories
+location: "https://teorth.github.io/equational_theories/"
+title: "Equational theories database"
 license: Apache-2.0
-num_objects: 4694 # OPTIONAL, number of objects in the dataset
-code_location: "https://github.com/teorth/equational_theories" # OPTIONAL, location of the code used to generate the data
-start_date: 2024 # OPTIONAL, approximate year when the project started
-accessible: true # OPTIONAL, data can still be accessed at location above
+num_objects: 4694
+code_location: "https://github.com/teorth/equational_theories"
+start_date: 2024
+access:
+  - search
+  - download
+software:
+  - Lean
+format:
+  - Lean
+  - plain text
+  - JSON
+verification: formally verified
+date_added: 2025-01-30
+last_checked: 2026-12-16
 completeness: >
   We completely classify the relations between 4694 equational laws for magmas.
-searchable: true # OPTIONAL, whether there is a search interface available at the location provided above
-short_description: "Implications between all equational laws for magmas involving at most four operations" # OPTIONAL, at most one sentence, delimit with quotation marks
-contact_email: tao@math.ucla.edu # OPTIONAL, contact email for the database
-authors: # OPTIONAL, can omit for large projects (in such case can include a single "author" with a collaboration email/webpage)
+searchable: true
+short_description: "Implications between all equational laws for magmas involving at most four operations"
+contact_email: tao@math.ucla.edu
+authors:
   - name: Terence Tao
     homepage: "https://www.math.ucla.edu/~tao/"
   - name: Pietro Monticone
     homepage: "https://github.com/pitmonticone"
   - name: Shreyas Srinivas
     homepage: "https://github.com/Shreyas4991"
+companion_papers:
+  - "2512.07087"
 area:
   - group theory
 compiled_by: computed
@@ -28,8 +40,8 @@ badges:
   - has_license
   - downloadable
   - completeness_guarantee
-  - schema3 # schema description quality: 3/3
-  - has_code # code that generates the data is available
+  - schema3
+  - has_code
 ---
 
 This database contains the complete set of implications between the 4694 equational laws for magmas involving at most four operations.  These implications are formally verified in the proof assistant language Lean.

@@ -6,9 +6,20 @@ authors:
 - name: Courtney  Weir
 id: distanceregular-
 location: https://www.math.mun.ca/distanceregular/
+date_added: 2023-12-06
+last_checked: 2026-12-16
 area:
 - combinatorics
-compiled_by: computed
+compiled_by: curated
+access:
+- download
+format:
+- plain text
+- CSV
+- GAP
+software:
+- GAP
+start_date: 2017
 tags:
 - graph theory
 title: DistanceRegular.org

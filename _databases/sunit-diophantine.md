@@ -1,7 +1,7 @@
 ---
 id: sunit-diophantine
-location: https://www.math.u-bordeaux.fr/~bmatschke/data/
-code_location: https://github.com/bmatschke/ec-data
+location: https://bmatschke.github.io/solving-classical-diophantine-equations/
+code_location: https://github.com/bmatschke/solving-classical-diophantine-equations
 title: S-unit solutions to Diophantine equations
 searchable: false
 authors:
@@ -12,9 +12,20 @@ authors:
 area:
 - number theory
 compiled_by: computed
-references:
-- arxiv: "1605.06079"
+companion_papers:
+- "1605.06079"
 license: CC-BY-NC-3.0
+access:
+- download
+software:
+- SageMath
+format:
+- plain text
+- SageMath
+mirrors:
+- "https://github.com/bmatschke/solving-classical-diophantine-equations"
+date_added: 2025-05-09
+last_checked: 2026-12-16
 ---
 
  * Elliptic curves with good reduction outside S

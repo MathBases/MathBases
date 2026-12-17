@@ -5,14 +5,22 @@ authors:
 - homepage: http://www.math.colostate.edu/~hulpke/
   name: Alexander Hulpke
 id: polytopes-derived-from-sporadic
-location: http://www.abstract-polytopes.com/sporpolys/
+location: https://www.abstract-polytopes.com/sporpolys/
+date_added: 2023-12-06
+last_checked: 2026-12-16
 num_objects: 6047
-references:
-- doi: 10.11575/cdm.v5i2.61945
+companion_papers:
+- "10.11575/cdm.v5i2.61945"
 area:
 - metric geometry
 - group theory
 compiled_by: computed
+access:
+- download
+software:
+- GAP
+format:
+- GAP
 tags:
 - abstract polytope
 title: Polytopes Derived from Sporadic Simple Groups

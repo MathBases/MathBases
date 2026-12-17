@@ -6,11 +6,23 @@ authors:
   homepage: https://jaanos.github.io/
 id: discretezoo
 location: https://github.com/discretezoo
+date_added: 2023-12-06
+last_checked: 2026-12-16
 title: DiscreteZOO
 area:
 - combinatorics
 kind: collection
+access:
+- download
+software:
+- SageMath
+start_date: 2015
+related:
+- id: combinatorial-catalogues
+  relation: overlaps
 
+format:
+  - SQLite
 ---
 
 A central repository of discrete objects with a website front-end and extensions for software packages like Sage.

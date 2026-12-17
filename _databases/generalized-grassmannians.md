@@ -1,6 +1,6 @@
 ---
 id: generalized-grassmannians
-location: "https://www.grassmannian.info/"
+location: "https://grassmannian.info/"
 title: Periodic table of generalised Grassmannians
 area:
   - algebraic geometry
@@ -8,6 +8,9 @@ area:
 compiled_by: curated
 license: CC-BY-4.0
 code_location: "https://github.com/pbelmans/grassmannian-info"
+doi: 10.5281/zenodo.21296785
+date_added: 2026-07-14
+last_checked: 2026-12-16
 short_description: Interactive periodic table of generalised Grassmannians (rational homogeneous varieties G/P for maximal parabolic P) tabulating their invariants.
 authors:
   - name: Pieter Belmans

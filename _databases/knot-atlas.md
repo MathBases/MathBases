@@ -1,6 +1,6 @@
 ---
 id: knot-atlas
-location: http://katlas.org/wiki/Main_Page
+location: https://katlas.org/wiki/Main_Page
 authors:
 - name: Kim Morrison
   homepage: https://tqft.net/
@@ -9,10 +9,22 @@ authors:
 area:
 - geometric topology
 compiled_by: community
+access:
+- search
+- download
+software:
+- Mathematica
+related:
+- id: knot-invariants
+  relation: overlaps
+date_added: 2023-12-06
+last_checked: 2026-12-16
 tags:
 - knot theory
 title: The Knot Atlas
 
+format:
+  - RDF
 ---
 
 This site aims to be a complete user-editable knot atlas, in the wiki spirit of Wikipedia.

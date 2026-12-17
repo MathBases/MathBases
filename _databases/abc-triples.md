@@ -5,9 +5,18 @@ title: ABC-triples
 area:
   - number theory
 compiled_by: computed
+access:
+  - download
+format:
+  - plain text
 num_objects: 23827716
 start_date: 2007
 end_date: 2019
+accessible: false
+mirrors:
+  - "http://web.archive.org/web/20261006135459/https://pub.math.leidenuniv.nl/~smitbde/abc/"
+date_added: 2026-07-14
+last_checked: 2026-12-16
 short_description: "Complete list of all ABC triples with c < 10^18 from the ABC@home project, plus curated lists of high-quality, high-merit and unbeaten triples."
 authors:
   - name: Bart de Smit

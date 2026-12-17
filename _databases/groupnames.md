@@ -3,10 +3,14 @@ id: groupnames
 authors:
 - name: Tim Dokchitser
   homepage: http://www.maths.bris.ac.uk/~matyd/
-location: https://groupnames.org
+location: https://people.maths.bris.ac.uk/~matyd/GroupNames/
 area:
 - group theory
 compiled_by: computed
+format:
+- HTML
+date_added: 2023-12-06
+last_checked: 2026-12-16
 title: GroupNames
 
 ---

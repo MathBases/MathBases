@@ -1,8 +1,11 @@
 ---
 id: dlmf
 location: https://dlmf.nist.gov/
+date_added: 2025-06-06
+last_checked: 2026-12-16
 authors:
 - name: The DLMF Staff
+  type: organization
   homepage: https://dlmf.nist.gov/about/staff
 area:
 - functional analysis
@@ -14,7 +17,7 @@ kind: knowledge base
 compiled_by: curated
 title: NIST Digital Library of Mathematical Functions
 start_date: 1964
-searchable: false
+searchable: true
 short_description: Special functions from both pure and applied math
 badges:
 - citable

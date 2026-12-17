@@ -6,9 +6,13 @@ area:
   - number theory
 kind: record table
 compiled_by: community
+format:
+  - plain text
 num_objects: 4999
 start_date: 2013
 end_date: 2019
+date_added: 2026-07-14
+last_checked: 2026-12-16
 searchable: true
 short_description: Database of the narrowest known admissible k-tuples for every k from 2 to 5000.
 authors:

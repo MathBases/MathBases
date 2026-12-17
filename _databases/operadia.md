@@ -1,16 +1,15 @@
 ---
 id: operadia
-location: "https://operadia.pythonanywhere.com/"
+location: "https://operadia.pages.math.unistra.fr/"
 title: "Operadia"
 area:
   - algebraic topology
   - combinatorics
-num_objects: 126
-num_datasets: 1
+num_objects: 132
 num_contributors: 3
-code_location: "https://github.com/pbelmans/operadia"
 start_date: 2023
-accessible: true
+date_added: 2025-07-01
+last_checked: 2026-12-16
 searchable: true
 short_description: "A database of operads in sets and vector spaces"
 authors:

@@ -9,6 +9,10 @@ location: https://wiki.manchester.ac.uk/blocks/index.php/Main_Page
 title: Blocks of finite groups
 area:
 - group theory
+kind: knowledge base
+compiled_by: curated
+date_added: 2023-12-06
+last_checked: 2026-12-16
 
 ---
 

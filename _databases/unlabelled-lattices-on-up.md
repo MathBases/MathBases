@@ -9,6 +9,7 @@ authors:
 id: unlabelled-lattices-on-up
 redirect_from:
   - /d/unlabelled_lattices_on_up
+  - /dataset/unlabelled-lattices-on-up
 location: https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332
 date_added: 2023-12-06
 last_checked: 2026-12-18

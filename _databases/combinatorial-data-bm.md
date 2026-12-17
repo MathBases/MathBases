@@ -6,6 +6,7 @@ authors:
 id: combinatorial-data-bm
 redirect_from:
   - /d/combinatorial_data_bm
+  - /dataset/combinatorial-data-bm
 location: https://users.cecs.anu.edu.au/~bdm/data/
 date_added: 2023-12-06
 last_checked: 2026-12-18

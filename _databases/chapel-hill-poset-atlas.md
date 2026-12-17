@@ -6,6 +6,7 @@ authors:
 id: chapel-hill-poset-atlas
 redirect_from:
   - /d/chapel_hill_poset_atlas
+  - /dataset/chapel-hill-poset-atlas
 location: http://lists-of-posets.math.unc.edu/
 title: Chapel Hill Poset Atlas
 area:

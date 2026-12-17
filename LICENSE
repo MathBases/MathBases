@@ -12,7 +12,11 @@ is not covered by this license. It stays under that site's terms; the entry says
 where it comes from.
 
 The license above covers the content: the database entries, articles and other
-text. The code that validates and builds the site (validate.rb,
-validate_test.rb, split_data.py, the Makefile, and everything under bin/,
-_layouts/, _includes/, assets/css/, assets/js/ and .github/workflows/) is
-licensed under the MIT License; see LICENSE-CODE.
+text. The code that validates and builds the site is licensed under the MIT
+License; see LICENSE-CODE. That code is validate.rb, validate_test.rb,
+split_data.py, the Makefile, everything under bin/, _layouts/, _includes/,
+assets/css/, assets/js/ and .github/workflows/, the templates and schema under
+api/, and the Liquid template code in index.md and the other pages.
+
+What the templates produce from the entries, including the index page and the
+JSON files served under /api/, is content and stays under the license above.

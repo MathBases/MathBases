@@ -2,6 +2,7 @@
 id: lie-groups-representations
 redirect_from:
   - /d/lie_groups_representations
+  - /dataset/lie-groups-representations
 location: https://www.liegroups.org/
 authors:
 - name: The Atlas project collaboration

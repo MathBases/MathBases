@@ -1,5 +1,7 @@
 ---
 id: groupnames
+redirect_from:
+  - /dataset/groupnames
 authors:
 - name: Tim Dokchitser
   homepage: http://www.maths.bris.ac.uk/~matyd/

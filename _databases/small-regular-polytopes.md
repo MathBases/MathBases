@@ -5,6 +5,7 @@ authors:
 id: small-regular-polytopes
 redirect_from:
   - /d/small_regular_polytopes
+  - /dataset/small-regular-polytopes
 location: https://www.abstract-polytopes.com/atlas/index.html
 num_objects: 35974
 companion_papers:

@@ -11,6 +11,7 @@ authors:
 id: small-chiral-polytopes
 redirect_from:
   - /d/small_chiral_polytopes
+  - /dataset/small-chiral-polytopes
 location: https://www.abstract-polytopes.com/chiral/
 num_objects: 56
 area:

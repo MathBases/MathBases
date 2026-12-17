@@ -2,6 +2,7 @@
 id: mivia-graphs
 redirect_from:
   - /d/mivia_graphs
+  - /dataset/mivia-graphs
 location: https://mivia.unisa.it/datasets/graph-database/mivia2-graph-database/
 authors:
 - name: The MIVIA group

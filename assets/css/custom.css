@@ -389,3 +389,31 @@ h1, h2 {
   .ds-body { flex-direction: column; }
   .ds-card { flex-basis: auto; order: -1; margin-bottom: 18px; }
 }
+
+/* One page-title style: the theme's titles take the small caps of the plain pages,
+   and plain pages take the theme's gap under the masthead. */
+.page__title { font-variant: small-caps; }
+.layout--plain:not(.index-page) #main > h1:first-child { margin-top: 1em; }
+
+/* Entry and article pages start at the logo's edge, where the theme reserves
+   an unused sidebar column; prose keeps a readable measure. */
+#main > .page { float: none; width: 100%; padding-right: 0; }
+.layout--article .page__inner-wrap,
+.layout--conference .page__inner-wrap,
+.layout--idea .page__inner-wrap { max-width: 44em; }
+
+/* Index rows: the title leads, the authors recede. */
+.datatable .entry-title { font-weight: 600; }
+.datatable ul.authors-list { margin-top: 3px; font-size: 0.92em; color: #6B6558; }
+.datatable ul.authors-list a, .datatable ul.authors-list a:visited { color: inherit; }
+
+/* Areas are pills in the index as on entry pages. */
+.datatable ul.area-list { display: flex; flex-wrap: wrap; gap: 3px; }
+.datatable ul.area-list li {
+  padding: 0 8px;
+  font-size: 0.9em;
+  color: #0a1045;
+  background: #FBE6C5;
+  border-radius: 10px;
+}
+.facet-chip { border-radius: 10px; }

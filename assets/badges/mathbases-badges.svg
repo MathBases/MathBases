@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg">
 <defs>
-<clipPath id="mb-badge-clip" clipPathUnits="userSpaceOnUse"><path d="M16 1.2Q17 1.2 18 1.8L27.6 7.3Q29 8.1 29 9.8V22.2Q29 23.9 27.6 24.7L18 30.2Q16 31.3 14 30.2L4.4 24.7Q3 23.9 3 22.2V9.8Q3 8.1 4.4 7.3L14 1.8Q15 1.2 16 1.2Z"/></clipPath>
+<clipPath id="mb-badge-clip" clipPathUnits="userSpaceOnUse"><path d="M16 .6Q17 .6 18 1.2L28.4 7.1Q29.8 7.9 29.8 9.6V22.4Q29.8 24.1 28.4 24.9L18 30.8Q16 31.9 14 30.8L3.6 24.9Q2.2 24.1 2.2 22.4V9.6Q2.2 7.9 3.6 7.1L14 1.2Q15 .6 16 .6Z"/></clipPath>
 <g id="mb-badge-frame">
   <g style="display:var(--badge-earned-display,none)">
-    <path d="M16 1.2Q17 1.2 18 1.8L27.6 7.3Q29 8.1 29 9.8V22.2Q29 23.9 27.6 24.7L18 30.2Q16 31.3 14 30.2L4.4 24.7Q3 23.9 3 22.2V9.8Q3 8.1 4.4 7.3L14 1.8Q15 1.2 16 1.2Z" fill="var(--badge-rim-rest,#D9DEE3)"/>
+    <path d="M16 .6Q17 .6 18 1.2L28.4 7.1Q29.8 7.9 29.8 9.6V22.4Q29.8 24.1 28.4 24.9L18 30.8Q16 31.9 14 30.8L3.6 24.9Q2.2 24.1 2.2 22.4V9.6Q2.2 7.9 3.6 7.1L14 1.2Q15 .6 16 .6Z" fill="var(--badge-rim-rest,#FFFCF7)"/>
     <g clip-path="url(#mb-badge-clip)" fill="var(--badge-rim,#A94D2D)">
       <path d="M0 22.5H32V32H0Z" style="display:var(--badge-bottom-display,none)"/>
       <path d="M0 9.5H32V22.5H0Z" style="display:var(--badge-middle-display,none)"/>
       <path d="M0 0H32V9.5H0Z" style="display:var(--badge-top-display,none)"/>
     </g>
     <path d="M16 3.8Q16.6 3.8 17.2 4.2L25.8 9.1Q26.6 9.6 26.6 10.5V21.5Q26.6 22.4 25.8 22.9L17.2 27.8Q16 28.5 14.8 27.8L6.2 22.9Q5.4 22.4 5.4 21.5V10.5Q5.4 9.6 6.2 9.1L14.8 4.2Q15.4 3.8 16 3.8Z" fill="var(--badge-surface,#FFFCF7)"/>
-    <path d="M16 1.2Q17 1.2 18 1.8L27.6 7.3Q29 8.1 29 9.8V22.2Q29 23.9 27.6 24.7L18 30.2Q16 31.3 14 30.2L4.4 24.7Q3 23.9 3 22.2V9.8Q3 8.1 4.4 7.3L14 1.8Q15 1.2 16 1.2Z" fill="none" stroke="var(--badge-edge,#0A1045)" stroke-width=".65"/>
+    <path d="M16 .6Q17 .6 18 1.2L28.4 7.1Q29.8 7.9 29.8 9.6V22.4Q29.8 24.1 28.4 24.9L18 30.8Q16 31.9 14 30.8L3.6 24.9Q2.2 24.1 2.2 22.4V9.6Q2.2 7.9 3.6 7.1L14 1.2Q15 .6 16 .6Z" fill="none" stroke="var(--badge-edge,#0A1045)" stroke-width=".65"/>
   </g>
   <g style="display:var(--badge-unrecorded-display,inline)">
-    <path d="M16 1.2Q17 1.2 18 1.8L27.6 7.3Q29 8.1 29 9.8V22.2Q29 23.9 27.6 24.7L18 30.2Q16 31.3 14 30.2L4.4 24.7Q3 23.9 3 22.2V9.8Q3 8.1 4.4 7.3L14 1.8Q15 1.2 16 1.2Z" fill="var(--badge-neutral-surface,#F1F2F4)" stroke="var(--badge-neutral-edge,#69717F)" stroke-width="1.2" stroke-dasharray="2.8 2.1" stroke-linecap="round"/>
+    <path d="M16 .6Q17 .6 18 1.2L28.4 7.1Q29.8 7.9 29.8 9.6V22.4Q29.8 24.1 28.4 24.9L18 30.8Q16 31.9 14 30.8L3.6 24.9Q2.2 24.1 2.2 22.4V9.6Q2.2 7.9 3.6 7.1L14 1.2Q15 .6 16 .6Z" fill="var(--badge-neutral-surface,#F1F2F4)" stroke="var(--badge-neutral-edge,#69717F)" stroke-width="1.2" stroke-dasharray="2.8 2.1" stroke-linecap="round"/>
   </g>
 </g>
 </defs>
@@ -46,8 +46,8 @@
   <g style="display:var(--badge-large-display,none)"><g fill="currentColor"><path d="M10 8h4v6h11v4H14v6h-4Z"/></g></g>
 </g></symbol>
 <symbol id="badge-has_license" viewBox="0 0 32 32"><use href="#mb-badge-frame"/><g style="display:var(--badge-glyph-display,inline);color:var(--badge-ink,#69717F)">
-  <g style="display:var(--badge-small-display,inline)"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 9.5h9l5 5v7.5h-14Z"/></g><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="15.5" cy="16.8" r="2.3"/></g></g>
-  <g style="display:var(--badge-large-display,none)"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 9.5h9l5 5v7.5h-14Z"/></g><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 9.5v5h5"/><circle cx="15.5" cy="16.8" r="2.3"/></g></g>
+  <g style="display:var(--badge-small-display,inline)"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 9.5h9l4 4V20h-13Z"/></g><g fill="currentColor"><path d="m13.7 21.7-.9 4.3 3.2-1.5 3.2 1.5-.9-4.3Z"/><circle cx="16" cy="20" r="3.4"/></g></g>
+  <g style="display:var(--badge-large-display,none)"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 9.5h9l4 4V20h-13Z M18.5 9.5v4h4"/></g><g fill="currentColor"><path d="m13.7 21.7-.9 4.3 3.2-1.5 3.2 1.5-.9-4.3Z"/><circle cx="16" cy="20" r="3.4"/></g></g>
 </g></symbol>
 <symbol id="badge-has_code" viewBox="0 0 32 32"><use href="#mb-badge-frame"/><g style="display:var(--badge-glyph-display,inline);color:var(--badge-ink,#69717F)">
   <g style="display:var(--badge-small-display,inline)"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 10.5-3 5.5 3 5.5m11-11 3 5.5-3 5.5M18 8.5l-4 15"/></g></g>
@@ -66,8 +66,8 @@
   <g style="display:var(--badge-large-display,none)"><g fill="currentColor"><rect x="8.5" y="9" width="6" height="6" rx=".6"/><rect x="17.5" y="9" width="6" height="6" rx=".6"/><rect x="8.5" y="17" width="6" height="6" rx=".6"/><rect x="17.5" y="17" width="6" height="6" rx=".6"/></g></g>
 </g></symbol>
 <symbol id="badge-completeness_guarantee" viewBox="0 0 32 32"><use href="#mb-badge-frame"/><g style="display:var(--badge-glyph-display,inline);color:var(--badge-ink,#69717F)">
-  <g style="display:var(--badge-small-display,inline)"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 9.5H9v13h2M21 9.5h2v13h-2"/></g><g fill="currentColor"><circle cx="13.4" cy="13" r="1.7"/><circle cx="18.6" cy="13" r="1.7"/><circle cx="16" cy="19" r="1.7"/></g></g>
-  <g style="display:var(--badge-large-display,none)"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 9.5H9v13h2M21 9.5h2v13h-2"/></g><g fill="currentColor"><circle cx="13.4" cy="13" r="1.7"/><circle cx="18.6" cy="13" r="1.7"/><circle cx="16" cy="19" r="1.7"/></g></g>
+  <g style="display:var(--badge-small-display,inline)"><g fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 10H8.3v12h2.1M21.6 10h2.1v12h-2.1"/></g><g fill="currentColor"><circle cx="13.3" cy="13.5" r="2.1"/><circle cx="18.7" cy="13.5" r="2.1"/><circle cx="16" cy="19.4" r="2.2"/></g></g>
+  <g style="display:var(--badge-large-display,none)"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 10H8.3v12h2.1M21.6 10h2.1v12h-2.1"/></g><g fill="currentColor"><circle cx="13.3" cy="13.5" r="2.1"/><circle cx="18.7" cy="13.5" r="2.1"/><circle cx="16" cy="19.4" r="2.2"/></g></g>
 </g></symbol>
 <symbol id="badge-provenance" viewBox="0 0 32 32"><use href="#mb-badge-frame"/><g style="display:var(--badge-glyph-display,inline);color:var(--badge-ink,#69717F)">
   <g style="display:var(--badge-small-display,inline)"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 14v3h11v-3M16 17v4"/></g><g fill="currentColor"><rect x="8" y="9" width="5" height="5" rx=".7"/><rect x="19" y="9" width="5" height="5" rx=".7"/><circle cx="16" cy="23.5" r="2.7"/></g></g>

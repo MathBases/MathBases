@@ -77,8 +77,18 @@ classes: index-page
                     {%- endif -%}
                 </td>
                 <td>
-                    {%- if p.references -%}
+                    {%- if p.references or p.companion_papers -%}
                         <ul class="reference-list">
+                        {%- for c in p.companion_papers -%}
+                            {%- assign head = c | slice: 0, 3 -%}
+                            <li>
+                            {%- if head == "10." -%}
+                                <a href="https://doi.org/{{ c }}" target="_blank">DOI</a>
+                            {%- else -%}
+                                <a href="https://arxiv.org/abs/{{ c }}" target="_blank">arXiv</a>
+                            {%- endif -%}
+                            </li>
+                        {%- endfor -%}
                         {%- for ref_hash in p.references -%}
                             {%- for r in ref_hash -%}
                                 {%- assign ref_type = r[0] -%}
@@ -94,6 +104,8 @@ classes: index-page
                                     <a href="https://www.researchgate.net/publication/{{ r[1] }}" target="_blank">RG</a>
                                 {%- when "isbn" -%}
                                     <a href="https://www.google.com/search?tbm=bks&q=isbn:{{ r[1] }}" target="_blank">ISBN</a>
+                                {%- when "issn" -%}
+                                    <a href="https://portal.issn.org/resource/ISSN/{{ r[1] }}" target="_blank">ISSN</a>
                                 {%- else -%}
                                     <a href="{{ r[1] }}">{{ r[0] }}</a>
                                 {%- endcase -%}

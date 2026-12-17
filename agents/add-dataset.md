@@ -31,7 +31,7 @@ grep -il "keyword" _databases/*.md
 gh pr list --repo MathBases/MathBases --state open --search "keyword"
 ```
 
-Without a clone, fetch <https://mathbases.org/api/databases.json> and match on `location` and
+Without a clone, fetch <https://mathbases.org/api/v1/databases.json> and match on `location` and
 `mirrors` (see [index-api.md](index-api.md)). That file reflects the deployed site, so also check
 open pull requests.
 

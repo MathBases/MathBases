@@ -1,0 +1,19 @@
+---
+layout: null
+---
+{
+"documentation": "{{ site.url }}/agents/index-api.md",
+"changelog": "{{ site.url }}/api/changelog.md",
+"current": 1,
+"versions": [
+{
+"version": 1,
+"status": "current",
+"released": "2026-12-17",
+"sunset": null,
+"databases": "{{ site.url }}/api/v1/databases.json",
+"vocabulary": "{{ site.url }}/api/v1/vocabulary.json",
+"schema": "{{ site.url }}/api/v1/schema.json"
+}
+]
+}

@@ -8,8 +8,11 @@ pages; they hold the same fields.
 
 | URL | Contents |
 | --- | --- |
-| <https://mathbases.org/api/databases.json> | Every entry of the index |
-| <https://mathbases.org/api/vocabulary.json> | Allowed values of the controlled fields, with descriptions |
+| <https://mathbases.org/api/v1/databases.json> | Every entry of the index |
+| <https://mathbases.org/api/v1/vocabulary.json> | Allowed values of the controlled fields, with descriptions |
+| <https://mathbases.org/api/v1/schema.json> | JSON Schema (2020-12) for `databases.json` |
+| <https://mathbases.org/api/index.json> | The API versions, their status and any sunset dates |
+| <https://mathbases.org/api/changelog.md> | Changes to the API, including deprecation notices |
 
 The metadata is licensed CC BY-SA 4.0. Each listed dataset has its own license, given in its
 record when known.
@@ -20,12 +23,14 @@ record when known.
 {
   "version": 1,
   "generated": "2026-12-17",
+  "license": "CC-BY-SA-4.0",
+  "deprecation": null,
   "count": 179,
   "databases": [ { "id": "dynabase", "...": "..." } ]
 }
 ```
 
-Within a `version`, fields may be added but are not renamed or removed.
+The envelope also carries the URLs of this guide, the schema, the changelog and the vocabulary.
 
 Each record has every field below. A field that the entry does not set is `null` (scalars) or
 `[]` (lists). **Absent means not recorded, not "no"**: an empty `access` list does not mean the
@@ -49,11 +54,12 @@ data cannot be downloaded, and a `null` license does not mean the data is unlice
 | `format` | list of strings | File formats offered |
 | `verification` | list of strings | How far the data can be trusted: `proven`, `formally verified`, `certified`, `conditional`, `heuristic`, `unverified` |
 | `license` | string | SPDX identifier, or `other` with the terms in `license_note` |
+| `license_note` | string | Terms or qualifications that the identifier does not capture |
 | `num_objects` | integer | Number of objects |
 | `completeness` | string | The range covered and whether it is complete, as the dataset claims |
-| `code_location` | string | URL of the code that generated the data |
+| `code_location` | list of strings | URLs of the code that generated the data |
 | `companion_papers` | list of strings | arXiv identifiers or DOIs (a DOI starts with `10.`) |
-| `references` | list of objects | Each has one key among `url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn`, `other` |
+| `references` | list of objects | Each has one key naming the kind of reference (`url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn`, `other`, ...) with a string value |
 | `related` | list of objects | `{"id", "relation"}`, read from this entry to the other: `part of`, `superseded by`, `overlaps`, `feeds`, `derived from` |
 | `authors` | list of objects | `name`, and optionally `homepage`, `email`, `orcid` |
 | `tags`, `badges` | list of strings | Keywords; properties such as a bulk download or stable labels |
@@ -63,26 +69,73 @@ data cannot be downloaded, and a `null` license does not mean the data is unlice
 `kind` and `audience` have their defaults filled in, `status` is derived, and `access` includes
 values implied by other fields, so the records match the filters on the index page.
 
+## Limits, pagination and errors
+
+- **Pagination**: none. `databases.json` is a single response holding every record (about
+  180 KB, 30 KB compressed); `count` is the number of records.
+- **Authentication and rate limits**: no key, and MathBases sets no rate limit. The files are
+  served by GitHub Pages, which may answer heavy traffic with `429`; wait and retry. One fetch
+  per run is enough: the data changes only when the site is deployed.
+- **Caching**: responses carry `ETag`, `Last-Modified` and `Cache-Control: max-age=600`. Send
+  `If-None-Match` to get `304 Not Modified` when nothing has changed. `generated` is the date of
+  the build.
+- **Cross-origin use**: responses carry `Access-Control-Allow-Origin: *`.
+- **Errors**: these are static files, so the only statuses are `200`, `304`, `404` and the
+  host's `429` or `5xx`. A `404` has an HTML body, not JSON; check the status and content type
+  before parsing. There is no per-entry URL: `/api/v1/databases/<id>.json` is a `404`.
+
+## Compatibility
+
+The version is the `v1` in the path, repeated as `version` in each response.
+
+Within a version, these changes can happen at any deployment without notice:
+
+- records are added, removed or corrected, and an `id` changes when an entry is renamed;
+- a field is added to the records or to the envelope;
+- a value is added to a controlled vocabulary (a new `area`, `kind`, `format`, license
+  identifier or badge), or a new key appears in `references`.
+
+So ignore fields you do not know and do not fail on a vocabulary value you have not seen.
+`schema.json` allows unknown properties for the same reason.
+
+Within a version, these do not happen: a field is removed or renamed, its type or meaning
+changes, a field that is never `null` becomes nullable, a `status` value is added, or a URL in
+the table above moves. Such a change is made only in a new version at a new path (`/api/v2/`).
+
+When a version is to be withdrawn:
+
+1. the notice is added to the [changelog](https://mathbases.org/api/changelog.md), with the
+   date and what replaces each changed field;
+2. <https://mathbases.org/api/index.json> marks the version `deprecated` with its `sunset` date;
+3. every response of that version sets `deprecation` to
+   `{"announced", "sunset", "successor", "note"}` in place of `null`.
+
+A deprecated version keeps being served, with current data, for at least 12 months after the
+notice. To notice in an unattended client, check that `deprecation` is `null`.
+
+Each build of the site is checked against the schema (`ruby bin/check_api.rb` in the
+repository), which also requires every field to be listed in the table above.
+
 ## Examples
 
 Datasets in number theory that can be downloaded, with their licenses:
 
 ```bash
-curl -s https://mathbases.org/api/databases.json |
+curl -s https://mathbases.org/api/v1/databases.json |
   jq '.databases[] | select(.kind == "dataset" and (.area | index("number theory")) and (.access | index("download"))) | {id, title, location, license}'
 ```
 
 Is a given site already listed? Match on the host, since titles vary:
 
 ```bash
-curl -s https://mathbases.org/api/databases.json |
+curl -s https://mathbases.org/api/v1/databases.json |
   jq '.databases[] | select(([.location] + .mirrors) | any(contains("example.org"))) | .id'
 ```
 
 Entries usable from GAP whose data is proven or certified:
 
 ```bash
-curl -s https://mathbases.org/api/databases.json |
+curl -s https://mathbases.org/api/v1/databases.json |
   jq '.databases[] | select((.software | index("GAP")) and (.verification | any(. == "proven" or . == "certified"))) | .id'
 ```
 

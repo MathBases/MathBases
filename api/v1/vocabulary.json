@@ -3,6 +3,8 @@ layout: null
 ---
 {
 "version": 1,
+"documentation": "{{ site.url }}/agents/index-api.md",
+"deprecation": null,
 "areas": {{ site.data.areas.areas | jsonify }},
 "facets": {{ site.data.facets.facets | jsonify }},
 "vocabularies": {{ site.data.facets.vocabularies | jsonify }}

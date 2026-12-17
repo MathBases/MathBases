@@ -8,7 +8,10 @@ layout: null
 "generated": {{ site.time | date: "%Y-%m-%d" | jsonify }},
 "license": "CC-BY-SA-4.0",
 "documentation": "{{ site.url }}/agents/index-api.md",
-"vocabulary": "{{ site.url }}/api/vocabulary.json",
+"schema": "{{ site.url }}/api/v1/schema.json",
+"changelog": "{{ site.url }}/api/changelog.md",
+"deprecation": null,
+"vocabulary": "{{ site.url }}/api/v1/vocabulary.json",
 "count": {{ site.databases | size }},
 "databases": [
 {%- for p in site.databases -%}
@@ -41,9 +44,9 @@ layout: null
 "license_note": {{ p.license_note | jsonify }},
 "num_objects": {{ p.num_objects | jsonify }},
 "completeness": {% if p.completeness %}{{ p.completeness | strip | jsonify }}{% else %}null{% endif %},
-"code_location": {{ p.code_location | jsonify }},
+"code_location": {{ p.code_location | join: "|" | split: "|" | jsonify }},
 "companion_papers": {{ p.companion_papers | default: no_items | jsonify }},
-"references": {{ p.references | default: no_items | jsonify }},
+"references": [{%- for ref in p.references -%}{%- unless forloop.first -%},{%- endunless -%}{ {%- for pair in ref -%}{%- unless forloop.first -%},{%- endunless -%}{{ pair[0] | jsonify }}: {{ pair[1] | append: "" | jsonify }}{%- endfor -%} }{%- endfor -%}],
 "related": {{ p.related | default: no_items | jsonify }},
 "authors": {{ p.authors | default: no_items | jsonify }},
 "tags": {{ p.tags | default: no_items | jsonify }},

@@ -14,8 +14,10 @@
 
 ## Data
 
-- [databases.json](https://mathbases.org/api/databases.json): every entry of the index
-- [vocabulary.json](https://mathbases.org/api/vocabulary.json): allowed values of the controlled fields
+- [databases.json](https://mathbases.org/api/v1/databases.json): every entry of the index
+- [vocabulary.json](https://mathbases.org/api/v1/vocabulary.json): allowed values of the controlled fields
+- [schema.json](https://mathbases.org/api/v1/schema.json): JSON Schema for databases.json
+- [API versions](https://mathbases.org/api/index.json) and [changelog](https://mathbases.org/api/changelog.md)
 
 ## For people
 

@@ -393,7 +393,7 @@ h1, h2 {
 /* One page-title style: the theme's titles take the small caps of the plain pages,
    and plain pages take the theme's gap under the masthead. */
 .page__title { font-variant: small-caps; }
-.layout--plain:not(.index-page) #main > h1:first-child { margin-top: 1em; }
+.layout--plain:not(.index-page) #main > h1:first-child { margin-top: 1rem; }
 
 /* Entry and article pages start at the logo's edge, where the theme reserves
    an unused sidebar column; prose keeps a readable measure. */

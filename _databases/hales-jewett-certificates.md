@@ -73,7 +73,7 @@ The full dataset is organized across four primary MIT-licensed repositories (plu
 Every repository tracks the trust boundary of each result (see [`lean/README.md#scope-boundary`](https://github.com/ysmouhib/hj-vdw-reproducibility/blob/main/lean/README.md#scope-boundary) and [`docs/BLUEPRINT.md`](https://github.com/ysmouhib/hj-vdw-reproducibility/blob/main/docs/BLUEPRINT.md)):
 
 - **Lean 4 kernel (Tier 1, no `sorry` / `native_decide`):** Core combinatorial reductions, algebraic identities, simplex/one-weight/off-diagonal lifts, finite hypergraph Ramsey for `κ_all(3, r) = κ_sym(3, r)`, structural SDP/SOS bridge lemmas, and selected integer recurrences and Fejér bounds. External reductions or numerical certificate checks paired with a Lean lemma are documented separately.
-- **Lean 4 computational checks (Tier 2, `native_decide`):** Large-prime zipper and block evaluations isolated in `AlgebraicCertificates.lean` and cross-checked in Python and C.
+- **Lean 4 computational checks (Tier 2, `native_decide`):** `AlgebraicCertificates.lean` in `hj-vdw-reproducibility` (79 finite zipper and block evaluations cross-checked in Python and C) and the `native_decide` certificate/LRAT-RUP evaluation modules in `VdwCerts` (`vdw-exact-research`, isolated from pure-kernel `Basic.lean` and `UpperBoundsFormal.lean`).
 - **External exact checkers and SAT traces:** Large upper-bound certificates are audited in arbitrary-precision Python `int`/`Fraction` arithmetic; archived UNSAT proofs are replayed by deterministic DRUP/BDRUP checkers; solver-only SAT splits and LRAT campaign ledgers are labelled separately.
 
 ## Access

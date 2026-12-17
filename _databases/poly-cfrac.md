@@ -23,6 +23,19 @@ authors:
 companion_papers:
 - "2409.06086"
 start_date: 2024
+badges:
+- citable
+- versioned2
+- has_labels
+- downloadable3
+- cas_connection
+- has_license2
+- content_documentation3
+- schema2
+- provenance
+- data_validation
+- archived2
+- collaborative
 ---
 
 A database of 1400 continued fractions with polynomial coefficients, of which more than 1000 are new, both for interesting constants and for transcendental functions.

@@ -16,5 +16,11 @@ last_checked: 2026-12-16
 tags:
 - graph theory
 title: Strongly Regular Graphs on at most 64 vertices
+badges:
+- downloadable
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance2
 ---
 

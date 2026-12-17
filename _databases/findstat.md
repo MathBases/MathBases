@@ -17,7 +17,14 @@ title: FindStat (The Combinatorial Statistic Finder)
 contact_email: info@findstat.org
 searchable: true
 badges:
-  - collaborative3
+- citable
+- has_labels2
+- downloadable
+- cas_connection2
+- has_code
+- content_documentation2
+- provenance2
+- collaborative3
 ---
 
 This collaborative project is

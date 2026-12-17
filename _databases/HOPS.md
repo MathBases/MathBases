@@ -13,7 +13,15 @@ authors:
   - name: Václav Blazej
     homepage: "https://vaclavblazej.github.io/"
 badges:
-  - has_code2
+- citable
+- has_labels
+- downloadable
+- has_license2
+- has_code2
+- content_documentation2
+- schema
+- provenance3
+- collaborative2
 area:
 - combinatorics
 kind: knowledge base

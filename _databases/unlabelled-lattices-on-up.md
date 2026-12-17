@@ -23,5 +23,10 @@ tags:
 title: Catalogue of unlabelled lattices on up to 16 elements
 license: CC-BY-NC-SA-3.0
 start_date: 2018
+badges:
+- citable
+- has_license
+- content_documentation
+- schema2
 ---
 

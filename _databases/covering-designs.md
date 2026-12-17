@@ -28,5 +28,18 @@ companion_papers:
 tags:
 - covering design
 title: Covering Designs
+badges:
+- citable3
+- versioned2
+- has_labels
+- downloadable2
+- has_license3
+- has_code
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance3
+- archived3
+- collaborative
 ---
 

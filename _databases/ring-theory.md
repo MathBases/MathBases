@@ -16,8 +16,19 @@ compiled_by: community
 searchable: true
 license: CC-BY-4.0
 badges:
-- collaborative3
+- citable2
+- versioned
+- has_labels
+- downloadable3
+- fm_connection
 - has_license3
+- has_code2
+- content_documentation2
+- schema2
+- provenance3
+- data_validation
+- archived2
+- collaborative3
 
 ---
 

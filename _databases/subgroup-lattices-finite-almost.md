@@ -20,4 +20,14 @@ tags:
 - lattice (order)
 title: An Atlas of Subgroup Lattices of Finite Almost Simple Groups
 date_added: 2023-12-06
+badges:
+- citable
+- downloadable
+- has_license
+- has_code
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance
+- collaborative
 ---

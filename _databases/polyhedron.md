@@ -18,5 +18,11 @@ format:
 access:
 - download
 
+badges:
+- has_labels
+- downloadable3
+- content_documentation
+- schema2
+- completeness_guarantee
 ---
 

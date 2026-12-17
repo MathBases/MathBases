@@ -21,6 +21,15 @@ area:
 compiled_by: computed
 title: Calabi-Yau data
 
+badges:
+- citable
+- downloadable2
+- has_license
+- has_code2
+- content_documentation
+- schema
+- completeness_guarantee2
+- provenance2
 ---
 
 Numerical data of Calabi-Yau manifolds of various dimensions (K3 spaces, Calabi-Yau threefolds, higher dimensional CY manifolds)

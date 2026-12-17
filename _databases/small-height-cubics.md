@@ -27,6 +27,11 @@ compiled_by: computed
 tags:
 - arithmetic dynamics
 - preperiodic points
+badges:
+- downloadable2
+- content_documentation
+- completeness_guarantee
+- provenance
 ---
 
 Computes the set of small height points for several billion cubic polynomials.

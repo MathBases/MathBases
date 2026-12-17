@@ -27,11 +27,14 @@ tags:
 - congruence subgroup
 - modular curve
 badges:
-- has_code
 - has_labels
+- downloadable2
+- cas_connection2
+- has_code
+- content_documentation2
 - schema3
 - completeness_guarantee2
-- downloadable2
+- provenance
 ---
 
 PSL(2,Z) acts on the extended upper half plane H by fractional linear transformations, and the genus of a subgroup U is the genus of the corresponding surface H/U.  The principal congruence subgroup Gamma(N) of level N is the kernel of reduction modulo N, and a congruence subgroup is one containing Gamma(N) for some N.  This database contains all congruence subgroups of genus up to 24.

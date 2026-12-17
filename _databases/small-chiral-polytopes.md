@@ -22,6 +22,11 @@ companion_papers:
 tags:
 - abstract polytope
 title: The Atlas of Small Chiral Polytopes
+badges:
+- cas_connection
+- content_documentation
+- schema
+- completeness_guarantee2
 ---
 
 Chiral polytopes whose regular covers have automorphism groups of order less than 2001, excluding 1024 and 1536

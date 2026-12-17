@@ -18,6 +18,17 @@ last_checked: 2026-12-16
 tags:
 - abstract polytope
 title: An Atlas of Small Regular Polytopes
+badges:
+- citable
+- versioned
+- has_labels
+- cas_connection
+- has_code
+- content_documentation
+- schema
+- completeness_guarantee2
+- provenance
+- collaborative2
 ---
 
 Regular polytopes whose automorphism groups have order at most 2000, excluding 1024 and 1536

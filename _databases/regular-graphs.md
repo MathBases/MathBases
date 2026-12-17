@@ -14,6 +14,14 @@ tags:
 - graph theory
 title: Regular Graphs
 
+badges:
+- citable
+- downloadable
+- has_code
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance2
 ---
 
 Numbers of simple connected k-regular graphs on n vertices and girth at least g with given parameters n,k,g. If a number in the table is a link, then you can get further information about the graphs including adjacency lists or shortcode files.

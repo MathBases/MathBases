@@ -29,6 +29,15 @@ tags:
 - graph theory
 searchable: false
 
+badges:
+- citable
+- downloadable2
+- cas_connection2
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance2
+- data_validation
 ---
 
  * Census of cubic vertex-transitive graphs on up to 1280 vertices

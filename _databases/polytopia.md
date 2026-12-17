@@ -14,6 +14,11 @@ tags:
 - polyhedron
 title: Polytopia
 
+badges:
+- downloadable
+- content_documentation
+- completeness_guarantee
+- collaborative
 ---
 
 The main goal of the project is to build models of all polyhedra in a collective endeavor.

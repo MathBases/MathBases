@@ -24,6 +24,10 @@ tags:
   - mordell curves
   - integral points
   - elliptic curves
+badges:
+- downloadable
+- content_documentation
+- completeness_guarantee
 ---
 
 Complete lists of the integer solutions to the Mordell equation Y^2 = X^3 + k for every nonzero k with |k| <= 10^7 (20 million equations), presented in twenty PDF files split into ranges of one million for positive and for negative k.

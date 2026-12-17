@@ -24,5 +24,16 @@ compiled_by: computed
 tags:
 - graph theory
 title: A Census of Edge-Transitive Tetravalent Graphs
+badges:
+- citable
+- versioned2
+- has_labels2
+- downloadable2
+- cas_connection2
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance2
+- collaborative
 ---
 

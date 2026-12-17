@@ -23,6 +23,11 @@ tags:
 - graph theory
 title: A Database of Graphs in Combinatorica Format
 
+badges:
+- downloadable2
+- content_documentation
+- completeness_guarantee
+- provenance
 ---
 
  * Biparite graphs on up to 10 vertices

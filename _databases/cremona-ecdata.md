@@ -29,6 +29,20 @@ references:
 tags:
   - elliptic curves
   - bsd conjecture
+badges:
+- citable2
+- versioned2
+- has_labels
+- downloadable3
+- has_license2
+- has_code2
+- content_documentation3
+- schema2
+- completeness_guarantee2
+- provenance2
+- data_validation
+- archived2
+- collaborative
 ---
 
 Tables of all 3,064,705 elliptic curves over Q of conductor up to 500,000 (in 2,164,260 isogeny classes), giving for each curve its rank, generators, torsion, Hecke eigenvalues, isogeny matrices, BSD invariants and analytic order of Sha, modular parametrization degrees, integral points, optimality and Manin constants, images of mod-p and 2-adic Galois representations, and torsion growth in number fields. This data has been incorporated into the LMFDB, which provides a more sophisticated web interface for it.

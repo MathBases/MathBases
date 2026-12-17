@@ -14,6 +14,13 @@ compiled_by: curated
 date_added: 2023-12-06
 last_checked: 2026-12-16
 
+badges:
+- versioned
+- has_labels
+- content_documentation
+- completeness_guarantee
+- provenance2
+- collaborative2
 ---
 
 A resource for progress on Donovan's conjecture and for the classification of Morita equivalence classes of blocks with a given defect group.

@@ -20,5 +20,11 @@ start_date: 2000
 date_added: 2023-12-06
 last_checked: 2026-12-16
 
+badges:
+- downloadable2
+- cas_connection2
+- has_code
+- completeness_guarantee2
+- collaborative
 ---
 

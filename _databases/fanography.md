@@ -17,6 +17,18 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 format:
   - YAML
+badges:
+- citable3
+- versioned
+- has_labels2
+- downloadable2
+- has_license3
+- has_code
+- content_documentation2
+- completeness_guarantee
+- provenance
+- archived3
+- collaborative2
 ---
 
 A tool to visually study the geography of Fano 3-folds.

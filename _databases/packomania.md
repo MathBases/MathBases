@@ -22,6 +22,15 @@ searchable: false
 date_added: 2025-06-06
 last_checked: 2026-12-16
 short_description: Best known packings of equal and unequal circles (and a few spheres) in various containers, with coordinates.
+badges:
+- versioned2
+- has_labels
+- downloadable2
+- content_documentation2
+- schema2
+- completeness_guarantee
+- provenance3
+- collaborative2
 ---
 
 Contains records on best densities for packing circles (and a few spheres) in specified other shapes.

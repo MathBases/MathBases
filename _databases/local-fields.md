@@ -29,6 +29,14 @@ companion_papers:
 area:
 - number theory
 compiled_by: computed
+badges:
+- downloadable
+- cas_connection
+- has_code
+- content_documentation2
+- schema2
+- completeness_guarantee2
+- provenance
 ---
 
 An updated version of this database is available within the LMFDB at https://www.lmfdb.org/padicField/

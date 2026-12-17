@@ -17,5 +17,11 @@ format:
 - plain text
 short_description: "Data on Latin squares (transversals, MOLS, autotopisms, subsquares), quasigroups, 1-factorisations and related objects."
 
+badges:
+- downloadable2
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance2
 ---
 

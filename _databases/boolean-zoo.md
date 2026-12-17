@@ -17,6 +17,8 @@ compiled_by: community
 tags:
 - boolean analysis
 
+badges:
+- content_documentation
 ---
 
 Repository for examples and counterexamples in Boolean analysis

@@ -25,6 +25,16 @@ title: The Knot Atlas
 
 format:
   - RDF
+badges:
+- has_labels2
+- downloadable2
+- cas_connection2
+- has_code
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance2
+- collaborative2
 ---
 
 This site aims to be a complete user-editable knot atlas, in the wiki spirit of Wikipedia.

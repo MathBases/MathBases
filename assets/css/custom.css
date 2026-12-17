@@ -335,7 +335,7 @@ h1, h2 {
 /* A second cue besides colour, matching the medal rims: the hexagon fills
    from the bottom as the level rises. */
 .bhex--bronze { background: linear-gradient(to top, #a94d2d 40%, #e9e3d6 40%); }
-.bhex--silver { background: linear-gradient(to top, #7d8994 70%, #e9e3d6 70%); }
+.bhex--silver { background: linear-gradient(to top, #8b9eae 70%, #e9e3d6 70%); }
 .bhex--gold { background: #d5a000; }
 
 .bfp {
@@ -372,7 +372,7 @@ td.badge-cell { vertical-align: middle; }
   --badge-ink: #69717F;
   --badge-surface: #FFFCF7;
   --badge-edge: #0A1045;
-  --badge-rim-rest: #D9DEE3;
+  --badge-rim-rest: #FFFCF7;
   --badge-neutral-surface: #F1F2F4;
   --badge-neutral-edge: #69717F;
   --badge-earned-display: none;
@@ -394,7 +394,7 @@ td.badge-cell { vertical-align: middle; }
 }
 .mb-badge[data-state="bronze"] { --badge-rim: #A94D2D; }
 .mb-badge[data-state="silver"] {
-  --badge-rim: #7D8994;
+  --badge-rim: #8B9EAE;
   --badge-middle-display: inline;
 }
 .mb-badge[data-state="gold"] {

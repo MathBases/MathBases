@@ -20,7 +20,7 @@ completeness: >
   N up to 100, maximal-volume arrangements, and packings, coverings and maximal-volume arrangements with
   icosahedral symmetry up to tens of thousands of points. Also putatively minimal-energy clusters of equal
   nonoverlapping hard spheres in Euclidean 3- and 4-space, minimizing the second moment about the centroid;
-  their centres do not lie on a common sphere. Optimality is not claimed to be proved.
+  their centres are not constrained to lie on a common sphere. Optimality is not claimed to be proved.
 short_description: "Coordinates of putatively optimal coverings, spherical designs, maximal-volume arrangements and icosahedral configurations of points on the sphere, and of minimal-energy hard-sphere clusters in Euclidean space, from N. J. A. Sloane's tables, now maintained by Henry Cohn."
 authors:
   - name: N. J. A. Sloane

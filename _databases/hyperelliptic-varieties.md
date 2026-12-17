@@ -26,7 +26,7 @@ authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
 references:
-  - arxiv: 2211.07998
+  - arxiv: "2211.07998"
 badges:
   - citable
   - downloadable2

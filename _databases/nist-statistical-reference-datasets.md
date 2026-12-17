@@ -23,6 +23,7 @@ short_description: "Datasets with certified results for testing the numerical ac
 contact_email: StRD@nist.gov
 authors:
   - name: NIST Statistical Engineering Division and Mathematical and Computational Sciences Division
+    type: organization
     homepage: "https://www.itl.nist.gov/div898/strd/general/personnel.html"
 references:
   - doi: 10.18434/T43G6C

@@ -19,6 +19,7 @@ contact_email: helpdesk@eudml.org
 short_description: "Search and browse interface over digitised mathematical literature from European digital libraries, by MSC subject and journal, with reference lookup."
 authors:
   - name: EuDML Initiative
+    type: organization
     homepage: "http://initiative.eudml.org/"
 badges:
   - content_documentation

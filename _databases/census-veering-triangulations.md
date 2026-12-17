@@ -52,8 +52,10 @@ badges:
 The census lists all transverse veering (taut ideal) triangulations of 3-manifolds with up to 16 tetrahedra, 87,047
 veering structures in all, generated with Regina. Each is given by its taut isoSig: Regina's isomorphism signature
 followed by a string recording which pair of edges in each tetrahedron has angle pi. Further files list the manifolds
-SnapPy has other names for, triangulations of the same manifold, 609 veering triangulations of knot complements in the
-three-sphere, and the non-geometric triangulations (checked with SnapPy's verify_hyperbolicity).
+SnapPy has other names for, triangulations of the same manifold (grouped by SnapPy's isometry signature without
+verification), 609 veering triangulations of knot complements in the three-sphere, and the triangulations that
+SnapPy's verify_hyperbolicity did not certify as geometric: every triangulation off that list is rigorously
+geometric, and those on it are, in the author's words, almost certainly not geometric.
 
 An extended census file appends to each triangulation its finite-depth foliation data, number of cusps, geometricity,
 symmetry group size, edge-orientability, order of the Euler class, ladders per cusp, counts of toggle and fan

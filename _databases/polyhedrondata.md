@@ -16,6 +16,7 @@ last_checked: 2026-12-17
 short_description: "Curated polyhedron data built into the Wolfram Language: named polyhedra and compounds in classes such as Platonic, Archimedean, Kepler-Poinsot, Johnson and uniform, with coordinates and combinatorial, geometric and graphical properties."
 authors:
   - name: Wolfram Research
+    type: organization
 badges:
   - citable
   - versioned

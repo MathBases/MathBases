@@ -20,7 +20,7 @@ authors:
   - name: Francesca Mazzia
   - name: Cecilia Magherini
 last_checked: 2026-12-17
-short_description: "A standard test set of stiff ODE, DAE and implicit differential equation initial value problems, with reference solutions, Fortran code and solver comparisons."
+short_description: "A standard test set of stiff and non-stiff ODE, DAE and implicit differential equation initial value problems, with reference solutions, Fortran code and solver comparisons."
 badges:
   - citable
   - versioned2

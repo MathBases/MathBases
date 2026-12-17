@@ -27,6 +27,7 @@ short_description: "An open source textbook and reference work on algebraic stac
 contact_email: stacks.project@gmail.com
 authors:
   - name: The Stacks Project Authors
+    type: organization
   - name: Aise Johan de Jong
 badges:
   - citable

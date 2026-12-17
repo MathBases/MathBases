@@ -12,6 +12,7 @@ last_checked: 2026-12-17
 short_description: "A BOINC volunteer computing project run by Rechenkraft.net with number-theory and combinatorics subprojects (ECM factoring, CRUS sieving, perfect cuboids, odd weird numbers, Collatz records, harmonious trees, Golomb rulers), and lists of their results."
 authors:
   - name: Rechenkraft.net
+    type: organization
 badges:
   - content_documentation
   - provenance

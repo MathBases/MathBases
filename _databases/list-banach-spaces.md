@@ -15,6 +15,7 @@ last_checked: 2026-12-17
 short_description: "Wikipedia table of the classical Banach spaces with their duals, reflexivity, weak sequential completeness and norms, plus Banach spaces from other areas of analysis and standard counterexamples."
 authors:
   - name: Wikipedia contributors
+    type: organization
 badges:
   - citable
   - versioned

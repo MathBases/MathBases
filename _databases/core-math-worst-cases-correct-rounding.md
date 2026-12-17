@@ -23,6 +23,7 @@ completeness: >
 short_description: "Files of hardest-to-round arguments for the mathematical functions of the CORE-MATH correctly rounded library, mostly computed with BaCSeL."
 authors:
   - name: CORE-MATH project
+    type: organization
     homepage: "https://core-math.gitlabpages.inria.fr/"
 badges:
   - versioned

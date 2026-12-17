@@ -16,6 +16,7 @@ last_checked: 2026-12-17
 short_description: "Wikipedia list of named probability distributions, grouped by type and support, nearly all linked to their own articles."
 authors:
   - name: Wikipedia contributors
+    type: organization
 badges:
   - citable
   - versioned

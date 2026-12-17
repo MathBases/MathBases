@@ -14,6 +14,7 @@ last_checked: 2026-12-17
 short_description: "The All-Russian mathematical portal of the Steklov Mathematical Institute: Russian mathematical journals with full texts, plus records of people, organisations, conferences, seminars and video presentations."
 authors:
   - name: Steklov Mathematical Institute of RAS
+    type: organization
     homepage: "http://www.mi-ras.ru"
 badges:
   - content_documentation

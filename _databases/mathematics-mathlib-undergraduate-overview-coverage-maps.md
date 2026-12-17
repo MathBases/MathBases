@@ -18,6 +18,7 @@ format:
 license: Apache-2.0
 authors:
   - name: Lean community
+    type: organization
 last_checked: 2026-12-17
 short_description: "Topic-by-topic maps of which undergraduate and broader mathematical notions are formalized in Lean's mathlib, each linked to its declaration."
 badges:

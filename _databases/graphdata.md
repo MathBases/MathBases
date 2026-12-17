@@ -17,6 +17,7 @@ last_checked: 2026-12-17
 short_description: "Curated data on named and small graphs, with a large set of computed properties, built into the Wolfram Language."
 authors:
   - name: Wolfram Research
+    type: organization
 badges:
   - citable
   - has_labels

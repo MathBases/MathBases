@@ -22,6 +22,7 @@ last_checked: 2026-12-17
 short_description: "A collection of machine-learning datasets of numerical simulations of spatiotemporal physical systems (fluids, acoustics, MHD, active matter, astrophysics), about 15 TB in total."
 authors:
   - name: Polymathic AI
+    type: organization
     homepage: "https://polymathic-ai.org/"
 companion_papers:
   - "2412.00568"

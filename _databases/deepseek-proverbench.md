@@ -25,6 +25,7 @@ short_description: "325 problems formalized in Lean 4 (AIME 2024-25 and textbook
 contact_email: service@deepseek.com
 authors:
   - name: DeepSeek-AI
+    type: organization
     homepage: "https://www.deepseek.com/"
 companion_papers:
   - "2504.21801"

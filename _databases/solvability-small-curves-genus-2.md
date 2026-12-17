@@ -26,7 +26,7 @@ authors:
 companion_papers:
   - "math/0604524"
 references:
-  - arxiv: 0906.1934
+  - arxiv: "0906.1934"
 badges:
   - downloadable2
   - content_documentation

@@ -22,6 +22,7 @@ last_checked: 2026-12-17
 short_description: "About 100,000 competition problems with Lean 4 formal statements, many with human-written or model-generated formal proofs"
 authors:
   - name: Project Numina
+    type: organization
 companion_papers:
   - "2504.11354"
 badges:

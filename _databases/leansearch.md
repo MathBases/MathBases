@@ -13,6 +13,7 @@ software:
   - Lean
 authors:
   - name: "AI4M Team, BICMR, Peking University"
+    type: organization
 companion_papers:
   - "2403.13310"
 last_checked: 2026-12-17

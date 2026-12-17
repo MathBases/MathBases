@@ -23,6 +23,7 @@ is_compressed: true
 end_date: 2011
 accessible: false
 mirrors:
+  - "https://www.codetables.de/larsed/vncorbits/"
   - "https://web.archive.org/web/20250426005229/https://www.ii.uib.no/~larsed/vncorbits/"
 last_checked: 2026-12-17
 completeness: >
@@ -55,4 +56,4 @@ site covered pivot orbits, nonquadratic and nonbinary self-dual quantum codes, B
 graphs, half-rate additive codes over GF(4) and entanglement in graph states.
 
 The author left the University of Bergen in 2011, and the address now redirects to the department home
-page; the pages and data files survive in Wayback Machine captures.
+page; the pages and data files survive in a copy at codetables.de and in Wayback Machine captures.

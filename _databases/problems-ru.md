@@ -20,6 +20,7 @@ license: other
 license_note: "Problems and articles may be used freely for personal non-commercial purposes, in lessons and in math circles; reposting requires a link to problems.ru and the problem number. Other uses need permission from MCCME."
 authors:
   - name: "MCCME (Moscow Center for Continuous Mathematical Education)"
+    type: organization
     homepage: "https://mccme.ru/"
 start_date: 2004
 last_checked: 2026-12-17

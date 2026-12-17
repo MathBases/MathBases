@@ -17,7 +17,7 @@ related:
 last_checked: 2026-12-17
 short_description: "A concordance of the OEIS sequences mentioned in Steven Finch's Mathematical Constants, by page and section."
 references:
-  - arxiv: 2001.00578
+  - arxiv: "2001.00578"
   - doi: 10.1017/9781316997741
 badges:
   - has_license2

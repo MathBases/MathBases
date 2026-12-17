@@ -21,6 +21,7 @@ last_checked: 2026-12-17
 short_description: "The solutions to four IMO 2024 problems found by Google DeepMind's AlphaProof (Lean proofs of P1, P2, P6) and AlphaGeometry (P4)."
 authors:
   - name: Google DeepMind
+    type: organization
 badges:
   - downloadable
   - fm_connection

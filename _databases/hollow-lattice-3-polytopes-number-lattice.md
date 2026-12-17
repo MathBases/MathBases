@@ -26,8 +26,8 @@ authors:
 companion_papers:
   - "1607.00798"
 references:
-  - arxiv: 1509.05200
-  - arxiv: 1301.6641
+  - arxiv: "1509.05200"
+  - arxiv: "1301.6641"
 badges:
   - downloadable2
   - has_code

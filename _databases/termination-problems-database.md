@@ -20,6 +20,7 @@ last_checked: 2026-12-17
 short_description: "The collection of termination problems for term rewriting, string rewriting and programs used in the annual Termination Competition."
 authors:
   - name: Termination community
+    type: organization
     homepage: "https://termination-portal.org/"
 badges:
   - versioned

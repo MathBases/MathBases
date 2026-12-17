@@ -21,6 +21,7 @@ short_description: "The French digital library of mathematics: full texts of res
 contact_email: numdam_webmaster@listes.mathdoc.fr
 authors:
   - name: Mathdoc (CNRS, Université Grenoble Alpes)
+    type: organization
     homepage: "http://www.mathdoc.fr"
 badges:
   - has_api

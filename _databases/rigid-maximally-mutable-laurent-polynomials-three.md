@@ -30,7 +30,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-2245-8587"
 references:
   - doi: 10.5281/zenodo.5866330
-  - arxiv: 2202.04184
+  - arxiv: "2202.04184"
 badges:
   - citable2
   - versioned

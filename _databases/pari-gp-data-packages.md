@@ -18,6 +18,7 @@ last_checked: 2026-12-17
 short_description: "Optional data packages for PARI/GP: Cremona's elliptic curve data, the GALPOL database, modular polynomials for SEA point counting, the Bordeaux number field tables, and data for polgalois and nflist."
 authors:
   - name: The PARI Group
+    type: organization
     homepage: "https://pari.math.u-bordeaux.fr/"
 related:
   - id: galois-polynomials

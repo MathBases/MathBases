@@ -25,6 +25,7 @@ short_description: "The set.mm database of completely formal proofs in ZFC set t
 authors:
   - name: Norman Megill
   - name: Metamath contributors
+    type: organization
     homepage: "https://us.metamath.org/"
 badges:
   - has_labels

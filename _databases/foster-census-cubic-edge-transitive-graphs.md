@@ -21,8 +21,8 @@ num_datasets: 2
 mirrors:
   - "https://doi.org/10.5281/zenodo.20609902"
 last_checked: 2026-12-17
-completeness: "All cubic edge-transitive graphs (arc-transitive and semisymmetric) on at most 10000 vertices."
-short_description: "All cubic arc-transitive and semisymmetric graphs on at most 10000 vertices, in sparse6, as Magma packages, and as LCF codes, with tables of invariants."
+completeness: "All connected cubic edge-transitive graphs (arc-transitive and semisymmetric) on at most 10000 vertices."
+short_description: "All connected cubic arc-transitive and semisymmetric graphs on at most 10000 vertices, in sparse6, as Magma packages, and as LCF codes, with tables of invariants."
 authors:
   - name: Marston Conder
     homepage: "https://www.math.auckland.ac.nz/~conder/"
@@ -46,7 +46,7 @@ badges:
   - archived2
 ---
 
-The list of all cubic edge-transitive graphs on at most 10000 vertices: 3815 arc-transitive graphs,
+The list of all connected cubic edge-transitive graphs on at most 10000 vertices: 3815 arc-transitive graphs,
 named CAT(n,i), and 1043 semisymmetric graphs, named CSS(n,i), where n is the order and i an index.
 The census extends Foster's collection, the Conder-Dobcsányi census up to 768 vertices, and the
 census of cubic semisymmetric graphs up to 768 vertices by Conder, Malnič, Marušič and Potočnik.

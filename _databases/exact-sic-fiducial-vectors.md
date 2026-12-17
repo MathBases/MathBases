@@ -25,7 +25,7 @@ short_description: "Exact algebraic fiducial vectors of SIC-POVMs in dimensions 
 companion_papers:
   - "1703.05981"
 references:
-  - arxiv: 1707.02944
+  - arxiv: "1707.02944"
 badges:
   - has_labels
   - downloadable2

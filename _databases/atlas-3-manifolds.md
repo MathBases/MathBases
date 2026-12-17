@@ -15,6 +15,7 @@ completeness: "A complete list of closed orientable prime 3-manifolds up to comp
 short_description: "A searchable list of all closed orientable prime 3-manifolds up to Matveev complexity 12 with their invariants, and the 3-Manifold Recognizer program."
 authors:
   - name: Laboratory of Quantum Topology, Chelyabinsk State University
+    type: organization
 related:
   - id: data-3-manifolds
     relation: overlaps

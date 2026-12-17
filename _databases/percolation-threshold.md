@@ -14,6 +14,7 @@ last_checked: 2026-12-17
 short_description: "Wikipedia article with extensive tables of site and bond percolation thresholds for lattices and continuum models in two, three and higher dimensions, with references for the values."
 authors:
   - name: Wikipedia contributors
+    type: organization
 badges:
   - citable
   - versioned

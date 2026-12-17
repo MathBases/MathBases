@@ -14,9 +14,9 @@ size: 6943744
 start_date: 2018
 last_checked: 2026-12-17
 completeness: >
-  All 205,822 exceptional Dehn fillings on the 1-cusped hyperbolic 3-manifolds that have ideal
+  All 205,822 exceptional Dehn fillings on the orientable 1-cusped hyperbolic 3-manifolds that have ideal
   triangulations with at most 9 ideal tetrahedra.
-short_description: "The complete list of 205,822 exceptional Dehn fillings on 1-cusped hyperbolic 3-manifolds with ideal triangulations of at most 9 tetrahedra, with the code used to generate it."
+short_description: "The complete list of 205,822 exceptional Dehn fillings on orientable 1-cusped hyperbolic 3-manifolds with ideal triangulations of at most 9 tetrahedra, with the code used to generate it."
 authors:
   - name: Nathan Dunfield
 companion_papers:
@@ -33,7 +33,7 @@ badges:
   - archived2
 ---
 
-The complete list of exceptional (non-hyperbolic) Dehn fillings on the 1-cusped hyperbolic
+The complete list of exceptional (non-hyperbolic) Dehn fillings on the orientable 1-cusped hyperbolic
 3-manifolds that have ideal triangulations with at most 9 ideal tetrahedra, 205,822 fillings in all.
 The deposit on Harvard Dataverse (December 2018) is a single tar
 archive of 6.9 MB containing the complete data and the code used to generate it.

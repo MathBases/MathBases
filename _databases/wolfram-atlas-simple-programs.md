@@ -15,6 +15,7 @@ contact_email: atlas@wolfram.com
 short_description: "Per-rule pages for elementary and other one-dimensional cellular automata, simple Turing machines, mobile automata, substitution systems and tag systems, with computed evolutions and properties."
 authors:
   - name: Wolfram Research
+    type: organization
 ---
 
 An atlas of rule spaces of simple programs in the sense of *A New Kind of Science*, organised by system category.

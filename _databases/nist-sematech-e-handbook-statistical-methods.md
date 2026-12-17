@@ -23,6 +23,7 @@ short_description: "NIST's online handbook of statistical methods, with a galler
 contact_email: handbook@nist.gov
 authors:
   - name: NIST Statistical Engineering Division and SEMATECH
+    type: organization
 references:
   - doi: 10.18434/M32189
 badges:

@@ -16,6 +16,7 @@ mirrors:
   - "https://web.archive.org/web/20240301233122/http://lemon.cs.elte.hu/egres/open/List_of_open_problems"
 authors:
   - name: "Egerváry Research Group"
+    type: organization
 last_checked: 2026-12-17
 short_description: "The Egerváry Research Group's wiki of open problems in combinatorial optimization, sorted into categories such as matroids, connectivity, orientations and submodular functions."
 badges:

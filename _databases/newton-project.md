@@ -20,6 +20,7 @@ last_checked: 2026-12-17
 short_description: "An online edition of Isaac Newton's writings, printed or not, including his mathematical papers, notebooks and correspondence, transcribed from the manuscripts."
 authors:
   - name: The Newton Project
+    type: organization
     homepage: "https://www.newtonproject.ox.ac.uk/about-us/staff-and-editorial-board"
 badges:
   - content_documentation

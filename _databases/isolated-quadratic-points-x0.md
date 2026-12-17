@@ -46,8 +46,9 @@ badges:
 
 A list of the isolated quadratic points on the modular curves X0(N), maintained by Filip Najman. A quadratic
 point is a pair of Galois-conjugate points over a quadratic field, that is, an elliptic curve over the field
-with a cyclic subgroup of order N; it is isolated if it lies in no infinite family (it is neither a fibre of a
-degree 2 map to the projective line nor a fibre of a degree 2 map to an elliptic curve of positive rank).
+with a cyclic subgroup of order N; it is isolated if it is neither P^1-parametrized (a fibre of a degree 2 map to the projective line) nor
+AV-parametrized (lying in a translate of a positive-rank abelian subvariety of the Jacobian inside the image
+of the symmetric square).
 The site covers every level from 1 to 400, of which 282 have isolated quadratic points; at the time of
 checking it held 1410 points. Cusps are not listed.
 

@@ -21,6 +21,7 @@ completeness: >
 short_description: "Balanced two-generator presentations of the trivial group posed as Andrews-Curtis and stable Andrews-Curtis trivialization problems for the ACC Challenge, with a solution verifier and Lean definitions."
 authors:
   - name: SAIR Foundation
+    type: organization
     homepage: "https://sair.foundation/"
 references:
   - url: "https://competition.sair.foundation/competitions/acc"

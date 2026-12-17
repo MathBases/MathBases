@@ -18,6 +18,7 @@ last_checked: 2026-12-17
 short_description: "The preserved web site of the Geometry Center (University of Minnesota), with the Topological Zoo, a graphics archive, geometry formulas, software and course materials."
 authors:
   - name: The Geometry Center
+    type: organization
 badges:
   - has_license
   - content_documentation

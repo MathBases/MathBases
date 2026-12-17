@@ -12,6 +12,7 @@ last_checked: 2026-12-17
 short_description: "Volunteer distributed computing project that proved the optimality of the known Golomb rulers with 24 to 28 marks by exhaustive search."
 authors:
   - name: distributed.net
+    type: organization
     homepage: "https://www.distributed.net/"
 related:
   - id: table-golomb-rulers

@@ -15,6 +15,7 @@ license: CC-BY-SA-4.0
 short_description: "The Wikibase knowledge graph of the Mathematical Research Data Initiative, with over seven million items on publications, software, datasets, formulas and models, queryable by SPARQL."
 authors:
   - name: MaRDI (Mathematical Research Data Initiative)
+    type: organization
     homepage: "https://www.mardi4nfdi.de/"
 references:
   - url: "https://query.portal.mardi4nfdi.de"

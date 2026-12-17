@@ -28,7 +28,7 @@ companion_papers:
   - "2007.10184"
   - "2508.08568"
 references:
-  - arxiv: 2106.11010
+  - arxiv: "2106.11010"
   - url: "https://datarepository.wolframcloud.com/resources/6ba31ad7-211d-4cfa-a89a-782c0436c253"
 badges:
   - downloadable

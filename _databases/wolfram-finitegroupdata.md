@@ -15,6 +15,7 @@ last_checked: 2026-12-17
 short_description: "Curated Wolfram Language data on named finite groups and small groups by order, with structural, representation-theoretic, permutation-group and crystallographic properties."
 authors:
   - name: Wolfram Research
+    type: organization
 badges:
   - has_labels
   - cas_connection2

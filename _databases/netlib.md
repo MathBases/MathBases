@@ -15,6 +15,7 @@ last_checked: 2026-12-17
 short_description: "A long-running repository of freely available mathematical software, documents and databases, maintained at the University of Tennessee and Oak Ridge National Laboratory."
 authors:
   - name: The Netlib editors
+    type: organization
     homepage: "https://www.netlib.org/editors.html"
 badges:
   - downloadable

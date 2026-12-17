@@ -15,6 +15,7 @@ code_location: "https://github.com/esa/pagmo"
 start_date: 2005
 authors:
   - name: ESA Advanced Concepts Team
+    type: organization
     homepage: "https://act.esa.int/"
 last_checked: 2026-12-17
 short_description: "Black-box global optimisation problems from spacecraft trajectory design, with the best putative solutions submitted over time."

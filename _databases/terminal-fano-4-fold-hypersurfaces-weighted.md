@@ -32,7 +32,7 @@ references:
   - doi: 10.5281/zenodo.23836799
   - doi: 10.5281/zenodo.23884565
   - doi: 10.5281/zenodo.24723211
-  - arxiv: 2603.15437
+  - arxiv: "2603.15437"
 badges:
   - citable2
   - versioned

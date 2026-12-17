@@ -31,7 +31,7 @@ code_location: "https://github.com/3-manifolds/SnapPy"
 companion_papers:
   - "1207.6711"
 references:
-  - arxiv: 1111.2828
+  - arxiv: "1111.2828"
   - url: "https://snappy.computop.org/ptolemy.html"
 related:
   - id: snappy-census-manifolds

@@ -34,7 +34,7 @@ companion_papers:
   - "2107.10518"
 references:
   - url: "https://mathrepo.mis.mpg.de/LikelihoodDegenerations/index.html"
-  - arxiv: 2011.05000
+  - arxiv: "2011.05000"
 badges:
   - citable2
   - versioned

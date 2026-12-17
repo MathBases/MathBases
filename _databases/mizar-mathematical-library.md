@@ -21,6 +21,7 @@ contact_email: mml@mizar.uwb.edu.pl
 short_description: "The library of Mizar articles, about 1,500 texts of mathematics formalized in the Mizar language and checked by the Mizar verifier against Tarski-Grothendieck set theory."
 authors:
   - name: Association of Mizar Users
+    type: organization
     homepage: "https://mizar.uwb.edu.pl/sum/"
 references:
   - url: "https://mizar.uwb.edu.pl/version/current/html/"

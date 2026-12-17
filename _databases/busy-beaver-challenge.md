@@ -36,6 +36,7 @@ last_checked: 2026-12-17
 short_description: "The collaborative project that determined BB(5) = 47,176,870, with its downloadable database of 88,664,064 initially undecided 5-state Turing machines, deciders and a Coq proof."
 authors:
   - name: bbchallenge collaboration
+    type: organization
     homepage: "https://bbchallenge.org/team"
 badges:
   - has_labels2

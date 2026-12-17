@@ -2,7 +2,7 @@
 authors:
 - name: Reza Jooyandeh
 id: simple-k-angulations
-location: http://www.jooyandeh.com/Combinatorics/Data/K-Angulations.aspx
+location: https://www.jooyandeh.com/combinatorics/graph/data/planar/k-angulation/
 area:
 - combinatorics
 compiled_by: computed

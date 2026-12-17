@@ -1,6 +1,6 @@
 ---
 id: generalized-grassmannians
-location: "https://www.grassmannian.info/"
+location: "https://grassmannian.info/"
 title: Periodic table of generalised Grassmannians
 area:
   - algebraic geometry

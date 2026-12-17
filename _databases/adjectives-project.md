@@ -20,8 +20,8 @@ area:
 - algebraic geometry
 compiled_by: community
 badges:
-  - collaborative
-  - has_code
+  - collaborative2
+  - has_code2
 ---
 
 Examples of schemes and morphisms based on combinations of adjectives

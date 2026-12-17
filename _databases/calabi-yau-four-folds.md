@@ -43,10 +43,10 @@ companion_papers:
   - "1405.2073"
 badges:
   - collaborative
-  - downloadable
+  - downloadable2
   - citable
-  - completeness_guarantee
-  - content_documentation
+  - completeness_guarantee3
+  - content_documentation2
   - schema2
   - has_code
 ---

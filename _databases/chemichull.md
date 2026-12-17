@@ -28,7 +28,7 @@ compiled_by: computed
 tags:
   - graph theory
 badges:
-  - completeness_guarantee
+  - completeness_guarantee2
 ---
 
 The database contains the list of polytopes corresponding to any chemical graph of maximum degree at most 3. The search tool allows to navigate the database with specified number of edges and vertices, and also to find maximizing or minimizing graphs according to a given topological index.

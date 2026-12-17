@@ -196,6 +196,12 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
   end
 
+  def test_author_type
+    ok, out = validate('sample.md' => entry(extra: "authors:\n  - name: The Sample collaboration\n    type: organization\n  - name: A Person\n    type: person"))
+    assert ok, out
+    assert_rejected "author 1 has invalid type 'group'", 'sample.md' => entry(extra: "authors:\n  - name: Sample\n    type: group")
+  end
+
   def test_duplicate_keys
     assert_rejected "duplicate key 'title'", 'sample.md' => entry(extra: 'title: Again')
     assert_rejected "duplicate key 'name'",

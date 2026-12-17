@@ -7,8 +7,9 @@
   {%- assign body = content | strip_html | normalize_whitespace -%}
   {%- assign last = description | slice: -1 -%}
   {%- if description != "" and body != "" %}{% unless ".!?:" contains last %}{% assign description = description | append: "." %}{% endunless %}{% endif -%}
-  {%- assign description = description | append: " " | append: body | strip | truncate: 4000 -%}
+  {%- assign description = description | append: " " | append: body | strip -%}
 {%- endif -%}
+{%- assign description = description | truncate: 4000 -%}
 {%- assign marked_up = true -%}
 {%- if page.kind == "tool" or page.kind == "link list" or description.size < 50 %}{% assign marked_up = false %}{% endif -%}
 {%- if marked_up -%}
@@ -31,7 +32,7 @@
   {%- if page.authors.size > 0 %},
   "creator": [
     {%- for a in page.authors %}
-    {"@type": "Person", "name": {{ a.name | jsonify }}{% if a.homepage %}, "url": {{ a.homepage | jsonify }}{% endif %}{% if a.orcid %}, "identifier": {{ a.orcid | jsonify }}{% endif %}}{% unless forloop.last %},{% endunless %}
+    {"@type": {% if a.type == "organization" %}"Organization"{% else %}"Person"{% endif %}, "name": {{ a.name | jsonify }}{% if a.homepage %}, "url": {{ a.homepage | jsonify }}{% endif %}{% if a.orcid %}, "identifier": {{ a.orcid | jsonify }}{% endif %}}{% unless forloop.last %},{% endunless %}
     {%- endfor %}
   ]{% endif %}
   {%- if page.license and page.license != "other" %},

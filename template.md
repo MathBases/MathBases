@@ -13,7 +13,7 @@ kind: dataset # OPTIONAL, one of dataset, collection, record table, knowledge ba
 compiled_by: computed # ENCOURAGED, computed, curated or community (may be a list); see _data/facets.yml
 audience: # OPTIONAL, any of research, education, recreational (defaults to research)
   - research
-access: # OPTIONAL, any of search, download, API, PDF; search and download are also inferred from `searchable` and the `downloadable` badge
+access: # OPTIONAL, any of search, download, API, PDF; search is also inferred from `searchable`, download from the `downloadable2` and `downloadable3` badges
   - download
 software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, SageMath, ...); see _data/facets.yml
   - GAP
@@ -72,7 +72,7 @@ references: # OPTIONAL, anything else worth citing; include as many as you like
 tags: # OPTIONAL, see _data/tags.yml for a list of valid tags
   - arXiv.NT
   - csv
-badges: # OPTIONAL, good practices the project follows; see _data/badges.yml for the badges and the criterion for each level
+badges: # OPTIONAL, good practices the project follows; see _data/badges.yml for the badges and the criterion for each level, and list only what you have checked
   - citable # no suffix (or 1) is bronze
   - downloadable2 # 2 is silver
   - schema3 # 3 is gold

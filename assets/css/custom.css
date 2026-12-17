@@ -359,22 +359,113 @@ h1, h2 {
   padding-top: 10px;
   border-top: 1px solid #e6dcc9;
 }
-.ds-badge {
-  padding: 2px 8px;
-  font-size: 0.78em;
+.ds-badges-h {
+  width: 100%;
+  margin: 0;
+  font-size: 0.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.ds-badge-list {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9em;
+}
+.ds-badge-list li { margin: 0; }
+.ds-badge-tier { font-size: 0.85em; color: #6b6558; }
+
+/* Badge grid (_includes/badge-grid.html, assets/js/badge-grid.js). Rows of
+   pointy-top hexagons interlock: each row is pulled up by a quarter of the
+   hexagon height, and the short row sits half a slot in from the long ones. */
+.bgrid { display: inline-flex; flex-direction: column; align-items: center; line-height: 0; }
+.bgrid-row { display: flex; }
+
+.bgrid--mini .bgrid-row { gap: 2px; }
+.bgrid--mini .bgrid-row + .bgrid-row { margin-top: -2px; }
+.bhex {
+  position: relative;
+  width: 13px;
+  height: 15px;
+  background: #e9e3d6;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.bhex--bronze { background: #a9643a; }
+.bhex--silver { background: #8f97ad; }
+.bhex--gold { background: #dba91f; }
+/* A second cue besides colour: the hexagon fills in as the level rises. */
+.bhex--bronze::after, .bhex--silver::after {
+  content: "";
+  position: absolute;
+  background: #fffcf7;
+  clip-path: inherit;
+}
+.bhex--bronze::after { inset: 3px; }
+.bhex--silver::after { inset: 5px; }
+
+.bfp {
+  padding: 3px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.bfp:hover, .bfp[aria-expanded="true"] { border-color: #b9b09c; background: #fffcf7; }
+.bfp:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
+td.badge-cell { vertical-align: middle; }
+
+.bgrid--full { --bmedal: 44px; }
+.bgrid--full .bgrid-row { gap: 4px; }
+.bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.2); }
+.bmedal { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; }
+.bmedal img { display: block; width: 100%; height: 100%; margin: 0; }
+.bmedal--none img { filter: grayscale(1); opacity: 0.16; }
+.bmedal:hover img, .bmedal:focus-visible img { transform: scale(1.12); }
+.bmedal--none:hover img, .bmedal--none:focus-visible img { opacity: 0.45; }
+.bmedal:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
+
+.bpanel {
+  position: absolute;
+  z-index: 50;
+  width: 316px;
+  padding: 12px;
   color: #0a1045;
+  background: #fffcf7;
   border: 1px solid #b9b09c;
-  border-left-width: 4px;
-  border-radius: 3px;
-  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(10, 16, 69, 0.18);
+  text-align: center;
 }
-.ds-badge-tier {
-  font-size: 0.85em;
-  color: #6b6558;
+.bcap {
+  min-height: 5.5em;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e6dcc9;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: left;
 }
-.ds-badge--bronze, .badge-tier--bronze { border-left-color: #b0703c; }
-.ds-badge--silver, .badge-tier--silver { border-left-color: #9aa1a9; }
-.ds-badge--gold, .badge-tier--gold { border-left-color: #d4a017; }
+.bcap p { margin: 0 0 4px 0; }
+.bcap-hint { color: #6b6558; }
+.bcap-tier {
+  margin-left: 6px;
+  padding: 0 6px;
+  font-size: 0.9em;
+  border-radius: 8px;
+  background: #e9e3d6;
+}
+.bcap-tier--bronze { background: #e7c9b3; }
+.bcap-tier--silver { background: #d9dce6; }
+.bcap-tier--gold { background: #f1dc9c; }
+.bcap-list { margin: 0; padding-left: 1.2em; }
+.bcap-list li { margin: 0 0 2px 0; }
+
+.ds-badges .bgrid--full { --bmedal: 40px; }
+.ds-badges .bgrid-host { width: 100%; text-align: center; }
+.bgrid-host--legend { max-width: 420px; margin: 0 auto 24px; text-align: center; }
+.bgrid-host--legend .bgrid--full { --bmedal: 56px; }
 
 .badge-table {
   width: 100%;
@@ -388,8 +479,14 @@ h1, h2 {
   text-align: left;
   border-bottom: 1px solid #e6dcc9;
 }
-.badge-table th[class^="badge-tier"], .badge-table td[class^="badge-tier"] {
-  border-left: 4px solid;
+.badge-table tbody th { font-weight: normal; }
+.badge-table-img { float: left; width: 48px; height: 48px; margin: 0 8px 2px 0; }
+.badge-table-tier { display: none; font-weight: bold; }
+@media (max-width: 767px) {
+  .badge-table thead { display: none; }
+  .badge-table, .badge-table tbody, .badge-table tr, .badge-table th, .badge-table td { display: block; }
+  .badge-table td { min-height: 64px; }
+  .badge-table-tier { display: block; }
 }
 .badge-table code { font-size: 0.85em; }
 .badge-table tr:target { background: #f4efe6; }

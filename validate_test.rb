@@ -224,6 +224,7 @@ class DatabaseEntryValidatorTest < Minitest::Test
       assert_includes groups, badge['group'], badge['key']
       refute_match(/\d\z/, badge['key'])
     end
+    assert_equal keys.size, data['grid_rows'].sum
   end
 
   def test_duplicate_keys

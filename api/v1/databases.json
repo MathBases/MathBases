@@ -15,12 +15,7 @@ layout: null
 "count": {{ site.databases | size }},
 "databases": [
 {%- for p in site.databases -%}
-{%- assign successor = p.related | where: "relation", "superseded by" | first -%}
-{%- if p.accessible == false -%}{%- assign status = "offline" -%}
-{%- elsif successor -%}{%- assign status = "superseded" -%}
-{%- elsif p.end_date -%}{%- assign status = "static" -%}
-{%- else -%}{%- assign status = "active" -%}{%- endif -%}
-{%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable" %}|download{% endif %}{%- endcapture -%}
+{%- include entry-derived.html p=p -%}
 {%- assign access = access | split: "|" | uniq | where_exp: "a", "a != ''" -%}
 {%- assign no_items = "" | split: "|" -%}
 {%- unless forloop.first -%},{%- endunless %}
@@ -51,8 +46,8 @@ layout: null
 "authors": {{ p.authors | default: no_items | jsonify }},
 "tags": {{ p.tags | default: no_items | jsonify }},
 "badges": {{ p.badges | default: no_items | jsonify }},
-"start_date": {{ p.start_date | jsonify }},
-"end_date": {{ p.end_date | jsonify }},
+"start_date": {% if p.start_date %}{{ p.start_date | append: "" | jsonify }}{% else %}null{% endif %},
+"end_date": {% if p.end_date %}{{ p.end_date | append: "" | jsonify }}{% else %}null{% endif %},
 "last_checked": {{ p.last_checked | date: "%Y-%m-%d" | jsonify }}
 }
 {%- endfor %}

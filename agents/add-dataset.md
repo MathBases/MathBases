@@ -116,7 +116,7 @@ field: do not infer one from the code's license or from the field's customs.
 | `mirrors` | List of `http(s)` URLs holding the same data. With `accessible: false`, put an archived copy first |
 | `related` | List of `{id, relation}`. `id` must be an existing entry. The relation reads from this entry to the other: "this entry is `part of` lmfdb" |
 | `companion_papers` | List of arXiv identifiers or DOIs, each **quoted** (unquoted, `2611.26727` is read as a number) |
-| `references` | List of single-key mappings: `url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn`, `other` |
+| `references` | List of mappings, one per work, keyed by `url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn` or `other`. One key is usual; add a second when it identifies the same work, such as `paper` (the citation in words) with `doi` |
 | `authors` | List of mappings, each with `name`; optional `homepage`, `email`, `orcid`. Omit for large collaborations |
 | `code_location` | URL of the code that generated the data |
 
@@ -195,7 +195,8 @@ file and get their agreement before you push or open it.
 
 - Fork `MathBases/MathBases` and branch from `main`. Name the branch `add-<id>`.
 - One dataset per pull request, unless several entries are pieces of one project.
-- Commit only `_databases/<id>.md`, plus `_data/facets.yml` if you added a license identifier.
+- Commit only `_databases/<id>.md`, plus `_data/areas.yml` or `_data/facets.yml` if the entry
+  needs a value they lack (an area, license identifier, format or software name).
   `_site/` and `_data/sort_keys.yml` are generated and ignored.
 - Commit message and pull request title: `Add <title>`.
 - Pull request body, a few lines:

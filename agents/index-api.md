@@ -38,7 +38,7 @@ data cannot be downloaded, and a `null` license does not mean the data is unlice
 
 | Field | Type | Meaning |
 | --- | --- | --- |
-| `id` | string | Identifier; the entry's source is `_databases/<id>.md` in the repository |
+| `id` | string | Identifier, matching `^[a-z0-9-]+$`; the value to use in another entry's `related`. The entry's source is `_databases/<id>.md` in the repository |
 | `title` | string | Display name |
 | `page` | string | The entry's page on MathBases, which also has a prose description |
 | `location` | string | URL of the dataset itself |
@@ -59,11 +59,11 @@ data cannot be downloaded, and a `null` license does not mean the data is unlice
 | `completeness` | string | The range covered and whether it is complete, as the dataset claims |
 | `code_location` | list of strings | URLs of the code that generated the data |
 | `companion_papers` | list of strings | arXiv identifiers or DOIs (a DOI starts with `10.`) |
-| `references` | list of objects | Each has one key naming the kind of reference (`url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn`, `other`, ...) with a string value |
+| `references` | list of objects | One object per work. Its keys name ways of identifying that work (`paper` for a citation in words, `doi`, `arxiv`, `mr`, `url`, `isbn`, `issn`, `eprint`, `blog`, `web`, `other`), each with a string value. An object usually has one key and may have several, such as `paper` with `doi`; other keys may appear |
 | `related` | list of objects | `{"id", "relation"}`, read from this entry to the other: `part of`, `superseded by`, `overlaps`, `feeds`, `derived from` |
 | `authors` | list of objects | `name`, and optionally `homepage`, `email`, `orcid` |
 | `tags`, `badges` | list of strings | Keywords; properties such as a bulk download or stable labels |
-| `start_date`, `end_date` | integer | Years |
+| `start_date`, `end_date` | string | When the project started and when it was last updated: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, as precisely as known |
 | `last_checked` | string | Date (`YYYY-MM-DD`) someone last confirmed the entry against the dataset |
 
 `kind` and `audience` have their defaults filled in, `status` is derived, and `access` includes
@@ -114,7 +114,8 @@ A deprecated version keeps being served, with current data, for at least 12 mont
 notice. To notice in an unattended client, check that `deprecation` is `null`.
 
 Each build of the site is checked against the schema (`ruby bin/check_api.rb` in the
-repository), which also requires every field to be listed in the table above.
+repository), which also requires every field to be listed in the table above, every `related` id to be the
+`id` of a record, and `status` and `access` to equal the values in the index page's filters.
 
 ## Examples
 

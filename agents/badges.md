@@ -91,7 +91,7 @@ equivalent file exists; note if that file names a stale version.
 
 ### Versioned (`versioned`)
 
-A result that used the data can say which state of the data it used.
+The history of the data is recorded and preserved.
 
 - **Bronze:** Published releases or snapshots are identified by a version, date or immutable
   revision.

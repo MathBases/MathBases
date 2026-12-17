@@ -18,8 +18,12 @@ Files in the root directory:
 * database entry template: `template.md`, and the history of its fields: `CHANGES.md`,
 * deprecated: `DATA.md` (MathDB data in Markdown) and `split_data.py` (a script converting old data to YAML).
 
+Instructions for AI agents working in this repository are in `AGENTS.md`.
+
 ### Directories
 
+* `agents`: guides written for AI agents (adding an entry, helping to create a dataset, reading the index), served as raw Markdown, with `llms.txt` in the root pointing to them.
+* `api`: templates for the JSON view of the index at `/api/v1/databases.json`.
 * `_data`: YAML files for navigation, areas, index filters (`facets.yml`), badges and tags.
 * `_databases`: the contents of the MathBases database, one file for each entry.
 * `_includes` and `_layouts`: page templates.

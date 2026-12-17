@@ -43,6 +43,10 @@ You may have an idea for a database but lack the time or mathematical expertise 
 
 If you know of a conference or workshop focused on mathematical databases, please let us know or add it to the list of [conferences](conferences) by making a pull request.
 
+## Working with an AI agent
+
+If you are using an AI agent to prepare a contribution, point it at the [guides for agents](/agents/), which cover adding a database to the index and helping to create a new one.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and say in the pull request that an agent drafted it.
+
 ## Validation
 
 Thanks for taking the time to contribute! Once you open a pull request, CI automatically checks every entry in `_databases`: it confirms the file has proper YAML frontmatter, that the required fields (`id`, `location`, `title`, `area`) are present, that `area` only uses values listed in `_data/areas.yml`, that the filter fields, `format`, `verification`, `license` and `related` only use values listed in `_data/facets.yml`, that `badges` only uses badges and levels listed in `_data/badges.yml`, that dates follow ISO 8601 (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), and that every field name appears in the template. Changes to the template's fields are recorded in [CHANGES.md](https://github.com/MathBases/MathBases/blob/main/CHANGES.md). You're welcome to run the same checks locally before opening a PR:

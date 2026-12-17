@@ -22,4 +22,5 @@ The MathBases logo is based on a design by [Amy Feaver](https://www.grace.edu/st
 * <a href="mailto:info@mathbases.org">Email us!</a>
 * <a href="https://github.com/MathBases/MathBases">View on GitHub</a>
 * <a href="policies.html">Policies</a>
+* <a href="/agents/">For AI agents</a>
 * <a href="board.html">Editorial board</a>

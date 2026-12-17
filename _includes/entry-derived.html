@@ -1,0 +1,9 @@
+{%- comment -%} Sets `successor`, `status` and `access` for the entry `include.p`.
+    index.md and api/v1/databases.json both read them, so the index filters and
+    the JSON cannot disagree. {%- endcomment -%}
+{%- assign successor = include.p.related | where: "relation", "superseded by" | first -%}
+{%- if include.p.accessible == false -%}{%- assign status = "offline" -%}
+{%- elsif successor -%}{%- assign status = "superseded" -%}
+{%- elsif include.p.end_date -%}{%- assign status = "static" -%}
+{%- else -%}{%- assign status = "active" -%}{%- endif -%}
+{%- capture access -%}{{ include.p.access | join: "|" }}{% if include.p.searchable %}|search{% endif %}{% if include.p.badges contains "downloadable2" or include.p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}

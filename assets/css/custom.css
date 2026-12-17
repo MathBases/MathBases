@@ -212,7 +212,6 @@ h1, h2 {
   .facet-panel { display: none; margin-bottom: 12px; font-size: 0.9em; }
   .facet-panel.is-open { display: block; }
 }
-}
 
 /* Dataset homepage layout (dataset.html) */
 .ds-lead {

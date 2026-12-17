@@ -64,7 +64,7 @@ companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv 
 references: # OPTIONAL, anything else worth citing; include as many as you like
   - url: "https://other_databaase.com"
   - doi: 10.0000/0000
-  - arxiv: 9999.54321
+  - arxiv: "9999.54321" # quoted, so YAML keeps it as text
   - mr: 123456
   - paper: "Emmy Noether and Leonhard Euler.  The Best Paper.  Annals of Math 1 (1879) no 2. pp 1-16."
   - issn: 12345678

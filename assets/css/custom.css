@@ -414,7 +414,7 @@ td.badge-cell { vertical-align: middle; }
    little across and by about a quarter of the hexagon down. */
 .bgrid--full .bmedal + .bmedal { margin-left: calc(var(--bmedal) * -0.08); }
 .bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.21); }
-.bmedal { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; }
+.bmedal, .bmedal:hover { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; border-bottom: 0; }
 .bmedal .mb-badge { --badge-size: var(--bmedal); display: block; transition: transform 0.1s; }
 .bmedal--none .mb-badge { opacity: 0.55; }
 .bmedal:hover .mb-badge, .bmedal:focus-visible .mb-badge { transform: scale(1.12); opacity: 1; }
@@ -506,7 +506,29 @@ td.badge-cell { vertical-align: middle; }
 
 .ds-badges .bgrid--full { --bmedal: 40px; }
 .ds-badges .bgrid-host { width: 100%; text-align: center; }
-.bgrid-host--legend { max-width: 420px; margin: 0 auto 24px; text-align: center; }
+/* Caption beside the grid. badge-grid.js reserves the height of the tallest
+   caption, so the tables below do not move as the pointer crosses the medals. */
+.bgrid-host--legend {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  margin: 0 0 24px;
+}
+.bgrid-host--legend .bgrid { flex: none; }
+.bgrid-host--legend .bcap {
+  flex: 1 1 0;
+  max-width: 520px;
+  margin-top: 0;
+  padding: 0 0 0 20px;
+  border-top: 0;
+  border-left: 1px solid #e6dcc9;
+  font-size: 0.85rem;
+}
+@media (max-width: 767px) {
+  .bgrid-host--legend { flex-direction: column; align-items: center; gap: 10px; }
+  .bgrid-host--legend .bcap { flex: none; width: 100%; max-width: none; padding: 8px 0 0; border-left: 0; border-top: 1px solid #e6dcc9; }
+}
 .bgrid-host--legend .bgrid--full { --bmedal: 56px; }
 
 .badge-table {

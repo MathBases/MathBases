@@ -92,11 +92,29 @@
         grid.addEventListener('focusin', over);
     }
 
+    // Hold the caption at the height of its tallest text at the current width.
+    function reserve(host, caption) {
+        function measure() {
+            var tallest = 0;
+            caption.style.minHeight = '';
+            host.querySelectorAll('.bmedal').forEach(function (medal) {
+                describe(caption, medal);
+                tallest = Math.max(tallest, caption.offsetHeight);
+            });
+            describe(caption, null);
+            caption.style.minHeight = tallest + 'px';
+        }
+        measure();
+        window.addEventListener('resize', measure);
+        if (document.fonts && document.fonts.ready) { document.fonts.ready.then(measure); }
+    }
+
     document.querySelectorAll('.bgrid-host').forEach(function (host) {
         var caption = el('div', 'bcap');
         caption.setAttribute('aria-live', 'polite');
         host.appendChild(caption);
         attachCaption(host.querySelector('.bgrid'), caption);
+        if (host.classList.contains('bgrid-host--legend')) { reserve(host, caption); }
     });
 
     // Index fingerprints: one shared panel. Hovering previews it; a click or

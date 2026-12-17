@@ -8,8 +8,6 @@ Badges recognize practices that make a database's data easier to find, use and t
 
 A missing badge means the practice has not been assessed, and a level is the highest one checked so far.  Levels are not comparable between badges.
 
-To claim a badge, add its key to `badges` in the [entry](contributing), with `2` for silver or `3` for gold (`citable`, `citable2`, `citable3`), and say in the pull request where the evidence is.
-
 <div class="bgrid-host bgrid-host--legend">{% capture all %}{% for b in site.data.badges.badges %}{{ b.key }}3 {% endfor %}{% endcapture %}{% assign all = all | split: " " %}{% include badge-grid.html badges=all mode="full" master="large" %}</div>
 
 {% for group in site.data.badges.groups %}

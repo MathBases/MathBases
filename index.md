@@ -22,10 +22,9 @@ classes: index-page
     <span id="facet-chips" class="facet-chips"></span>
     <button type="button" id="facet-clear" class="facet-clear" hidden>clear all</button>
 </div>
-<table id="imdb_table" class="display datatable" data-order-columns="[1]">
+<table id="imdb_table" class="display datatable" data-order-columns="[0]">
     <thead>
         <tr>
-            <th data-dt-order="disable">Info</th>
             <th data-hide-column="true">Sort Key</th>
             <th>Name</th>
             <th>References</th>
@@ -55,9 +54,9 @@ classes: index-page
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
             {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable" %}|download{% endif %}{%- endcapture -%}
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
-                <td class="centered-td"><a href="{{ p.id }}"><i class="fas fa-info-circle"></i></a></td>
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
-                <td>
+                {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}
+                <td data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
                     {%- if p.accessible != null and p.accessible == false -%}
                     <span class="entry-title">{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
@@ -68,6 +67,7 @@ classes: index-page
                     {%- endif -%}
                     {%- if p.kind and p.kind != "dataset" %} <span class="kind-badge">{{ p.kind }}</span>{% endif -%}
                     {%- if successor %} <span class="kind-badge">superseded</span>{% endif -%}
+                    <div class="entry-meta">
                     {%- if p.authors -%}
                         {%- assign authors = p.authors -%}
                         <ul class="authors-list">
@@ -76,6 +76,8 @@ classes: index-page
                         {%- endfor -%}
                         </ul>
                     {%- endif -%}
+                    <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
+                    </div>
                 </td>
                 <td>
                     {%- if p.references or p.companion_papers or p.doi -%}

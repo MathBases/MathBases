@@ -35,7 +35,8 @@
     {%- endfor %}
   ]{% endif %}
   {%- if page.license and page.license != "other" %},
-  "license": {{ "https://spdx.org/licenses/" | append: page.license | append: ".html" | jsonify }}{% endif %}
+  {%- assign license_url = "https://spdx.org/licenses/" | append: page.license | append: ".html" %}
+  "license": {% if page.license_note %}{"@type": "CreativeWork", "url": {{ license_url | jsonify }}, "description": {{ page.license_note | jsonify }}}{% else %}{{ license_url | jsonify }}{% endif %}{% endif %}
   {%- if keywords.size > 0 %},
   "keywords": {{ keywords | jsonify }}{% endif %}
   {%- if page.version %},

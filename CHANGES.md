@@ -27,7 +27,6 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 ## 2025-05-09
 
 - `area` became required, with values from `_data/areas.yml`.
-- `authors` items gained `homepage`.
 
 ## 2023-12-07
 

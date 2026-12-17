@@ -17,9 +17,9 @@ format:
 num_objects: 8595
 last_checked: 2026-12-17
 completeness: >
-  All 8595 reflective Lorentzian lattices of rank 3 from Allcock's unabridged
-  table.
-short_description: "Machine-readable plain and GAP versions of Allcock's table of all 8595 rank three reflective Lorentzian lattices."
+  All 8595 reflective Lorentzian lattices of rank 3, up to isometry and
+  scaling, from Allcock's unabridged table.
+short_description: "Machine-readable plain and GAP versions of Allcock's table of all 8595 rank three reflective Lorentzian lattices up to scale."
 authors:
   - name: Mathieu Dutour Sikirić
     homepage: "https://mathieudutsik.github.io/"
@@ -36,6 +36,6 @@ badges:
 The repository holds machine-readable versions of Daniel Allcock's unabridged table of the rank three
 reflective Lorentzian lattices, taken from the TeX source of that table (included as `rk3.tex`, whose
 source is also a Perl script printing the lattices). `RK3_all` has one line for each of the 8595
-lattices, giving a Gram matrix and further integer data; `RK3_explicit` and `RK3_implicit` hold the
+lattices (classified up to isometry and scaling, one unscaled integral representative each), giving a Gram matrix and further integer data; `RK3_explicit` and `RK3_implicit` hold the
 explicit and implicit subsets. Each file also exists as a GAP list (`*_gap`), produced by the included
 Python converter.

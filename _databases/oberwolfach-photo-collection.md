@@ -22,6 +22,7 @@ short_description: "A searchable database of photographs of mathematicians, buil
 contact_email: photos@mfo.de
 authors:
   - name: Mathematisches Forschungsinstitut Oberwolfach
+    type: organization
     homepage: "https://www.mfo.de"
 mirrors:
   - "https://owpdb.mfo.de/"

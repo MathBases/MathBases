@@ -20,12 +20,13 @@ badges:
   - collaborative
 completeness: >
   Writing n = 2^i + d, the table covers d = 0 to 63 (n up to 127 in the exceptional cases listed
-  separately), giving bounds in terms of e where the Euclidean dimension is m = 2^(i+1) + e.
+  separately), giving bounds in terms of e where the Euclidean dimension is m = 2^(i+1) + e; each row is valid for i at
+  least the minimum it lists.
 ---
 
 A plain-text table of the best known results on immersing and embedding the real projective space RP^n
 in Euclidean space. Writing n = 2^i + d and the Euclidean dimension as m = 2^(i+1) + e, each row (d from 0
-to 63) gives the largest e known for a non-immersion, the smallest e for an immersion, and the same pair
+to 63) gives the minimum i for which it holds, the largest e known for a non-immersion, the smallest e for an immersion, and the same pair
 for embeddings, each followed by a code for its source. A few exceptional cases just before a power of
 two are listed separately with the dimensions themselves.
 

@@ -161,7 +161,7 @@ h1, h2 {
   border-width: 0 2px 2px 0;
   transform: rotate(45deg);
 }
-.facet-opt input:focus-visible { outline: 2px solid #3743a9; outline-offset: 2px; }
+.facet-opt input:focus-visible { outline: 2px solid #335E86; outline-offset: 2px; }
 .facet-opt-name { flex: 1 1 auto; }
 .facet-opt-count { color: #777; font-size: 0.9em; font-variant-numeric: tabular-nums; }
 .facet-opt.is-empty .facet-opt-name { color: #999; }

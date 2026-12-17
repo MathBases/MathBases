@@ -186,6 +186,15 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "unknown field 'licence' (see template.md)", 'sample.md' => entry(extra: 'licence: MIT')
   end
 
+  def test_reference_arxiv_ids
+    ok, out = validate('sample.md' => entry(extra: "references:\n  - arxiv: \"2011.05000\"\n  - arxiv: \"math/0309285\"\n  - doi: 10.1000/1"))
+    assert ok, out
+    assert_rejected "reference arxiv '2011.05' must be a quoted arXiv identifier",
+                    'sample.md' => entry(extra: "references:\n  - arxiv: 2011.05000")
+    assert_rejected 'must be a quoted arXiv identifier',
+                    'sample.md' => entry(extra: "references:\n  - arxiv: \"arXiv:2011.05000\"")
+  end
+
   def test_companion_papers
     papers = 'companion_papers: ["2403.16147", "2403.16147v2", "math/0309285", "math/0309285v1", "10.1023/A:1021231927255"]'
     ok, out = validate('sample.md' => entry(extra: papers))

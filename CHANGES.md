@@ -12,6 +12,7 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 - Added `type` to `authors`: `person` (the default) or `organization`.
 - `start_date`, `end_date` and `version_date` must be ISO 8601: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`.
 - Fields not listed in `template.md` are rejected.
+- `arxiv` values under `references` must be quoted arXiv identifiers, as in `companion_papers`.
 - `license` values, and the list in `_data/facets.yml`, must have the form of an SPDX identifier.
 
 ## 2026-12-16

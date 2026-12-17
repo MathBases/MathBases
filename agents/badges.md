@@ -107,7 +107,7 @@ releases can still be downloaded, not only that they are listed.
 
 ### Labels (`has_labels`)
 
-Each object has an identifier that others can quote.
+Each object has an identifier that others can cite.
 
 - **Bronze:** Objects have identifiers within the dataset, and the identifier convention is
   explained.
@@ -130,14 +130,13 @@ The four access badges are independent: a database can have an API without a bul
 
 The data can be taken away rather than only viewed.
 
-- **Bronze:** Some or all of the data can be downloaded in reusable files; a complete-file
-  download satisfies this criterion.
-- **Silver:** All data within the stated scope can be obtained in bulk, including through
-  documented partitions when necessary.
+- **Bronze:** Some or all of the data can be downloaded; a complete-file download satisfies this
+  criterion.
+- **Silver:** All data within the stated scope can be obtained in bulk.
 - **Gold:** The complete export uses a documented, non-proprietary, machine-readable format.
 
 Request at least one file and check that it returns data, not an HTML error or sign-in page.
-HTML tables, PDFs and images are not reusable files. Data available "on request" or behind an
+A page of HTML tables, a PDF or images is viewing, not downloading. Data available "on request" or behind an
 email form earns nothing for the gated part. For silver, the files must cover everything the
 project says it holds; a public repository or database mirror holding all of it counts. For
 gold, the format must be described somewhere (a README, a format file, a schema) and readable
@@ -164,7 +163,7 @@ written statement of what may change.
 
 The data can be used from inside a computer algebra system.
 
-- **Bronze:** There is a documented way to import or retrieve data within a computer algebra
+- **Bronze:** There is a documented way to import or retrieve data within some computer algebra
   system.
 - **Silver:** A documented package or interface provides usable mathematical objects within the
   system.
@@ -232,20 +231,21 @@ says parts will not run does not qualify.
 
 ### Reproducible (`reproducible`)
 
-The data can be regenerated and compared with a published release. Named proprietary
-dependencies are allowed.
+The data can be regenerated and compared with a published release.
 
 - **Bronze:** A complete recipe identifies obtainable inputs, commands, dependencies and their
-  versions for producing the data in the stated scope.
+  versions for producing the data in the stated scope; named proprietary dependencies are
+  allowed.
 - **Silver:** An automated workflow is tied to the assessed release and source revision, with
-  resource estimates and a recorded successful comparison against the published data.
+  resource estimates.
 - **Gold:** A person or team independent of the original generation has regenerated and compared
   the stated data; the report specifies the release, scope, comparison method and result.
 
 Public code alone is `has_code`, not this badge. Bronze needs all four parts of the recipe: a
-command with no stated versions of its dependencies falls short. Silver needs a record that the
-regenerated data was compared with the published data and matched. Gold needs a named
-independent party and a written report. Do not run a long regeneration yourself to settle it;
+command with no stated versions of its dependencies falls short. Silver needs the recipe
+automated (a script, Makefile or CI workflow) for a named release and source revision, with an
+estimate of the time and memory it takes. Gold is where the comparison has actually been done:
+it needs a named independent party and a written report. Do not run a long regeneration yourself to settle it;
 assess what the project documents.
 
 ## Trust
@@ -329,15 +329,16 @@ Users can inspect what was checked about the released records and what remains u
   precision or error information where relevant.
 - **Silver:** Published automated structural and mathematical consistency checks run on each
   assessed release, with their results recorded.
-- **Gold:** Independent recomputation, independently checkable certificates or another
-  documented independent validation supports the stated data and scope.
+- **Gold:** Computation using multiple approaches, checkable certificates or another documented
+  independent validation supports the stated data and scope.
 
 "The data was carefully checked", with no account of what was checked, earns nothing. Bronze
 needs specifics: which quantities were verified and how, what is heuristic or conditional, what
 precision to expect, which errors are known. Silver needs the checks themselves to be public
 and run automatically (for example in continuous integration) with visible results. Gold needs
-validation that does not rely on the original computation, such as a second implementation, a
-certificate per record that a reader can verify, or machine-checked proofs.
+validation that does not rest on a single computation: the data computed by more than one
+approach with the results compared, a certificate per record that a reader can verify, or
+machine-checked proofs.
 
 ## Sustainability
 

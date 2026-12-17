@@ -11,7 +11,7 @@ To add a new dataset to the index, you just need to create a new file in the [_d
 
 The index can be filtered by kind, how the data was compiled, how it can be accessed, the software it works with, and audience.  Set the `kind`, `compiled_by`, `access`, `software` and `audience` fields described in the template so that your entry shows up under the right filters; the allowed values and their meanings are listed in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml).
 
-Entries can also carry [badges](badges) for good practices the project follows, such as stating a license, offering a bulk download or documenting its schema.  Each badge has a bronze, silver and gold level; list the highest level whose criterion the project meets.
+Entries can also carry [badges](badges) for good practices the project follows, such as stating a license, offering a bulk download or documenting its schema.  Each badge has a bronze, silver and gold level; list the highest level for which the project meets that criterion and every lower one.
 
 ## Helping others create databases
 

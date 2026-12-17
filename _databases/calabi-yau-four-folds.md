@@ -41,7 +41,6 @@ companion_papers:
   - "1303.1832"
   - "1405.2073"
 badges:
-  - collaborative
   - downloadable2
   - citable
   - completeness_guarantee3

@@ -43,7 +43,7 @@ facets:
       - name: search
         description: "Has a search interface (also set by `searchable: true`)"
       - name: download
-        description: "Bulk download available (also set by the `downloadable` badge at any level)"
+        description: "Bulk download available (also set by the `downloadable2` and `downloadable3` badges)"
       - name: API
         description: "Programmatic access"
       - name: PDF

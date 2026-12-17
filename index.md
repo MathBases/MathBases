@@ -26,6 +26,7 @@ layout: plain
             <th data-dt-order="disable">Info</th>
             <th data-hide-column="true">Sort Key</th>
             <th>Name</th>
+            <th data-dt-order="disable" data-orderable="false">Badges</th>
             <th>References</th>
             <th>Area</th>
             <th>Tags</th>
@@ -51,7 +52,7 @@ layout: plain
             {%- elsif successor -%}{%- assign status = "superseded" -%}
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
-            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% assign badge_list = p.badges | join: "|" %}{% if badge_list contains "downloadable" %}|download{% endif %}{%- endcapture -%}
+            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
                 <td class="centered-td"><a href="{{ p.id }}"><i class="fas fa-info-circle"></i></a></td>
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
@@ -73,6 +74,11 @@ layout: plain
                         <li>{%- if author.homepage -%}<a href="{{ author.homepage}}">{{author.name}}</a> {%- else -%} {{ author.name }} {%- endif -%}</li>
                         {%- endfor -%}
                         </ul>
+                    {%- endif -%}
+                </td>
+                <td class="badge-cell" data-search="{{ p.badges | join: ' ' }}">
+                    {%- if p.badges.size > 0 -%}
+                    <button type="button" class="bfp" data-badges="{{ p.badges | join: ' ' }}" aria-label="Badges of {{ p.title | escape }}" aria-expanded="false">{% include badge-grid.html badges=p.badges mode="mini" %}</button>
                     {%- endif -%}
                 </td>
                 <td>
@@ -133,3 +139,4 @@ layout: plain
 </div>
 
 <script src="/assets/js/index-facets.js"></script>
+{% include badge-defs.html %}

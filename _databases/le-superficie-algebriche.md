@@ -18,7 +18,6 @@ authors:
     homepage: https://math.commelin.net
 badges:
   - collaborative
-  - downloadable
 area:
 - algebraic geometry
 ---

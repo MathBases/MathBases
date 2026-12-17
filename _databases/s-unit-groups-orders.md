@@ -29,11 +29,9 @@ software:
 format:
 - Magma
 badges:
-  - collaborative
   - downloadable
   - content_documentation
   - schema2
-  - has_code
 ---
 
 Generators and presentations of the unit groups of certain orders in various types of simple rational algebras of small degree.

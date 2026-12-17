@@ -5,6 +5,7 @@ title: Periodic table of generalised Grassmannians
 area:
   - algebraic geometry
   - representation theory
+compiled_by: curated
 license: CC-BY-4.0
 code_location: "https://github.com/pbelmans/grassmannian-info"
 short_description: Interactive periodic table of generalised Grassmannians (rational homogeneous varieties G/P for maximal parabolic P) tabulating their invariants.

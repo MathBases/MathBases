@@ -11,6 +11,8 @@ references:
 title: Table of AME states
 area:
 - mathematical physics
+kind: record table
+compiled_by: curated
 
 ---
 

@@ -14,6 +14,7 @@ area:
 - commutative algebra
 - group theory
 - number theory
+kind: collection
 tags:
 - abstract polytope
 badges:

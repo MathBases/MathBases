@@ -5,6 +5,8 @@ title: manYPoints - Table of Curves with Many Points
 area:
 - number theory
 - algebraic geometry
+kind: record table
+compiled_by: curated
 tags:
 - curve
 - point counting

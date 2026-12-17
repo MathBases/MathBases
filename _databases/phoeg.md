@@ -11,6 +11,8 @@ authors:
   homepage: https://lavendthomas.github.io/
 area:
   - combinatorics
+kind: dataset
+compiled_by: computed
 tags:
 - graph theory
 title: PHOEG Helps to Obtain Extremal Graphs

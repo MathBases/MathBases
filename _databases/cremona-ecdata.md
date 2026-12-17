@@ -4,6 +4,8 @@ location: "https://johncremona.github.io/ecdata/"
 title: Elliptic Curve Data
 area:
   - number theory
+compiled_by: computed
+superseded_by: lmfdb
 license: Artistic License 2.0
 num_objects: 3064705
 code_location: "https://github.com/JohnCremona/eclib"

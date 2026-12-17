@@ -9,6 +9,7 @@ location: https://linkinfo.math.indiana.edu/index.php
 title: 'LinkInfo: Table of Link Invariants'
 area:
 - geometric topology
+compiled_by: computed
 tags:
 - knot invariant
 - knot theory

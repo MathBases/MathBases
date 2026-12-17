@@ -8,6 +8,7 @@ contact_email: bg42@orange.fr
 num_objects: 1090
 area:
 - metric geometry
+compiled_by: curated
 tags:
 - triangle cubic
 - triangle center

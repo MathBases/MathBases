@@ -8,6 +8,7 @@ authors:
     homepage: https://www.cosc.brocku.ca/~houghten/
 area:
   - combinatorics
+compiled_by: computed
 tags:
   - coding theory
 accessible: true

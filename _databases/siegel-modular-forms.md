@@ -5,6 +5,7 @@ title: Siegel Modular Forms of Degree 2 and 3
 area:
   - number theory
   - algebraic geometry
+compiled_by: computed
 start_date: 2017
 short_description: Tables of traces of Hecke operators on spaces of Siegel modular forms of degree 2 (levels 1 and 2) and degree 3 (level 1), obtained from counting curves over finite fields.
 authors:

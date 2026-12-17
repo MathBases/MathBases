@@ -8,6 +8,7 @@ location: http://www.icm.tu-bs.de/ag_algebra/software/small/
 title: The Small Groups library
 area:
 - group theory
+compiled_by: computed
 badges:
 - cas_connection
 - has_license

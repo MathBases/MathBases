@@ -8,6 +8,7 @@ id: distanceregular-
 location: https://www.math.mun.ca/distanceregular/
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - graph theory
 title: DistanceRegular.org

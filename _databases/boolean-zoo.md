@@ -7,6 +7,8 @@ location: https://booleanzoo.weizmann.ac.il/index.php/Main_Page
 title: Boolean Zoo
 area:
 - functional analysis
+kind: knowledge base
+compiled_by: community
 tags:
 - boolean analysis
 

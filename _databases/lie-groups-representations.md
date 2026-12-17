@@ -8,6 +8,7 @@ area:
 - group theory
 - representation theory
 - differential geometry
+compiled_by: computed
 tags:
 - Lie groups
 title: Atlas of Lie Groups and Representations

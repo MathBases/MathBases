@@ -8,6 +8,7 @@ title: Database of Ring Theory
 area:
 - commutative algebra
 - rings and algebras
+compiled_by: community
 searchable: true
 license: MIT
 badges:

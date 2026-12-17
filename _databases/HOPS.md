@@ -15,6 +15,8 @@ badges:
   - has_code
 area:
 - combinatorics
+kind: knowledge base
+compiled_by: curated
 tags:
 - graph theory
 ---

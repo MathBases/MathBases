@@ -11,6 +11,10 @@ area:
 - algebraic geometry
 - group theory
 - general mathematics
+compiled_by: community
+access:
+  - search
+  - download
 tags:
 - integer sequences
 title: The On-Line Encyclopedia of Integer Sequences

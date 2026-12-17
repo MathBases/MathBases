@@ -9,6 +9,7 @@ location: https://github.com/discretezoo
 title: DiscreteZOO
 area:
 - combinatorics
+kind: collection
 
 ---
 

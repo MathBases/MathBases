@@ -4,6 +4,7 @@ location: "https://pub.math.leidenuniv.nl/~smitbde/abc/"
 title: ABC-triples
 area:
   - number theory
+compiled_by: computed
 num_objects: 23827716
 start_date: 2007
 end_date: 2019

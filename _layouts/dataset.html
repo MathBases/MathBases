@@ -21,6 +21,10 @@ layout: single
       <a class="ds-visit" href="{{ page.location }}">Visit database <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
       {%- if page.searchable -%}<p class="ds-access-note"><i class="fas fa-fw fa-magnifying-glass" aria-hidden="true"></i> searchable online</p>{%- endif -%}
     {%- endif -%}
+    {%- if page.superseded_by -%}
+      {%- assign successor = site.databases | where: "slug", page.superseded_by | first -%}
+      <p class="ds-access-note"><i class="fas fa-fw fa-arrow-right" aria-hidden="true"></i> superseded by <a href="/d/{{ page.superseded_by }}">{{ successor.title | default: page.superseded_by }}</a></p>
+    {%- endif -%}
     {%- if page.code_location -%}
       {%- if page.code_location.first -%}
         {%- for c in page.code_location -%}<p class="ds-access-note"><a href="{{ c }}"><i class="fas fa-fw fa-code" aria-hidden="true"></i> source code{% if page.code_location.size > 1 %} ({{ forloop.index }}){% endif %}</a></p>{%- endfor -%}
@@ -34,6 +38,7 @@ layout: single
   </div>
 
   <dl class="ds-facts">
+    {%- if page.kind -%}<dt>Kind</dt><dd>{{ page.kind }}</dd>{%- endif -%}
     {%- if page.area.size > 0 -%}
       <dt>{% if page.area.size == 1 %}Area{% else %}Areas{% endif %}</dt>
       <dd class="ds-chips">{% for a in page.area %}<span class="ds-chip">{{ a }}</span>{% endfor %}</dd>
@@ -42,6 +47,9 @@ layout: single
       <dt>Tags</dt>
       <dd class="ds-chips">{% for t in page.tags %}<span class="ds-chip ds-chip--tag">{{ t }}</span>{% endfor %}</dd>
     {%- endif -%}
+    {%- if page.compiled_by -%}<dt>Compiled by</dt><dd>{{ page.compiled_by | join: ", " }}</dd>{%- endif -%}
+    {%- if page.access -%}<dt>Access</dt><dd>{{ page.access | join: ", " }}</dd>{%- endif -%}
+    {%- if page.audience -%}<dt>Audience</dt><dd>{{ page.audience | join: ", " }}</dd>{%- endif -%}
     {%- if page.num_objects -%}<dt>Objects</dt><dd>{% include thousands.html n=page.num_objects %}</dd>{%- endif -%}
     {%- if page.num_datasets -%}<dt>Sub-datasets</dt><dd>{{ page.num_datasets }}</dd>{%- endif -%}
     {%- if page.size -%}

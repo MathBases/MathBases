@@ -6,6 +6,8 @@ authors:
   homepage: http://www.abelium.eu/
 area:
 - combinatorics
+kind: collection
+compiled_by: curated
 tags:
 - graph theory
 title: Encyclopedia of Graphs

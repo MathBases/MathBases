@@ -7,6 +7,8 @@ location: http://users.monash.edu.au/~iwanless/data/
 title: Combinatorial Data
 area:
 - combinatorics
+kind: collection
+compiled_by: computed
 
 ---
 

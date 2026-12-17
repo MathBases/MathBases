@@ -7,6 +7,7 @@ location: http://faculty.evansville.edu/ck6/encyclopedia/ETC.html
 num_objects: 68441
 area:
 - metric geometry
+compiled_by: curated
 tags:
 - triangle center
 title: Encyclopedia of Triangle Centers

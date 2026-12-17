@@ -6,6 +6,11 @@ authors:
   homepage: https://erich-friedman.github.io/
 area:
 - metric geometry
+kind: record table
+compiled_by: curated
+audience:
+  - research
+  - recreational
 title: Erich's Packing Center
 searchable: false
 short_description: Packing shapes in other shapes and related problems

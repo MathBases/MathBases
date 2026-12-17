@@ -17,6 +17,7 @@ references:
 area:
 - dynamical systems
 - number theory
+compiled_by: computed
 tags:
 - arithmetic dynamics
 - preperiodic points

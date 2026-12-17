@@ -4,6 +4,7 @@ location: "https://www.dmgordon.org/diffset/"
 title: Difference Sets
 area:
   - combinatorics
+compiled_by: curated
 searchable: true
 short_description: Parameter tables and known examples of (v,k,lambda)-difference sets in abelian groups with v < 100,000.
 authors:

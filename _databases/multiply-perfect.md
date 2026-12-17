@@ -8,6 +8,11 @@ authors:
   homepage: http://www.multimagie.com/English/Schroeppel.htm
 area:
   - number theory
+kind: record table
+compiled_by: curated
+audience:
+  - research
+  - recreational
 title: The Multiply Perfect Numbers Page
 searchable: true
 short_description: Records for multiply perfect numbers

@@ -7,6 +7,7 @@ authors:
 num_objects: 1345
 area:
 - combinatorics
+compiled_by: community
 tags:
 - combinatorial statistic
 title: FindStat (The Combinatorial Statistic Finder)

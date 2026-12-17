@@ -9,6 +9,8 @@ authors:
   homepage: https://www.cs.rit.edu/~spr/
 area:
 - combinatorics
+kind: record table
+compiled_by: curated
 tags:
 - Ramsey theory
 ---

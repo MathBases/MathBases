@@ -10,6 +10,7 @@ references:
 - doi: 10.1016/j.jalgebra.2018.10.017
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - lattice (order)
 title: Catalogue of unlabelled lattices on up to 16 elements

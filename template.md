@@ -7,6 +7,12 @@ ascii_name: "My Favorite Database" # REQUIRED IFF title contains a non-standard 
 area: # REQUIRED, see _data/areas.yml for a list of valid areas
   - algebraic geometry
   - number theory
+kind: dataset # OPTIONAL, one of dataset, collection, record table, knowledge base, gallery, tool, link list (defaults to dataset); see _data/facets.yml
+compiled_by: computed # ENCOURAGED, computed, curated or community (may be a list); see _data/facets.yml
+audience: # OPTIONAL, any of research, education, recreational (defaults to research)
+  - research
+access: # OPTIONAL, any of search, download, API, CAS, PDF; search, download and CAS are also inferred from `searchable` and the badges below
+  - download
 license: "CC BY-SA 4.0" # ENCOURAGED, the license under which the data may be used
 num_objects: 123456 # OPTIONAL, number of objects in the dataset
 num_datasets: 4 # OPTIONAL, number of collections of different objects; omit if equal to 1
@@ -18,6 +24,7 @@ generation_time: 99999 # OPTIONAL, the approximate total time spent in generatin
 code_location: "https://github.org/my-favorite-database-code" # OPTIONAL, location of the code used to generate the data
 start_date: 1879 # OPTIONAL, approximate year when the project started
 end_date: 1935 # OPTIONAL, approximate date when the project was last updated (omit if the project seems to be ongoing)
+superseded_by: lmfdb # OPTIONAL, the id of another dataset that now contains this one
 accessible: true # OPTIONAL, data can still be accessed at location above (defaults to true)
 completeness: >
   We include all foo up to order 42

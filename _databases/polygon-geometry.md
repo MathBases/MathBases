@@ -9,6 +9,7 @@ references:
 - isbn: 9789082750027
 area:
 - metric geometry
+compiled_by: curated
 tags:
 - polygon geometry
 title: Encyclopedia of Polygon Geometry

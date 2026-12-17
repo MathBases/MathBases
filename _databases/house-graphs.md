@@ -11,6 +11,7 @@ authors:
 - name: Gauvain Devillez
 area:
 - combinatorics
+compiled_by: community
 tags:
 - graph theory
 title: The House of Graphs

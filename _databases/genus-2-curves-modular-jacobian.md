@@ -5,6 +5,7 @@ title: Genus 2 curves with modular jacobians
 area:
   - number theory
   - algebraic geometry
+compiled_by: computed
 num_objects: 75
 short_description: Table of genus-2 curves over Q whose Jacobians are modular abelian surfaces, with labels and equations.
 authors:

@@ -6,6 +6,8 @@ title: "Game of Sloanes"
 area:
   - algebraic geometry
   - number theory
+kind: record table
+compiled_by: community
 license: "CC BY-SA 4.0"
 num_objects: 369
 start_date: 2019

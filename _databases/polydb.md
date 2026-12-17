@@ -9,6 +9,8 @@ authors:
 area:
 - combinatorics
 - metric geometry
+kind: collection
+compiled_by: computed
 tags:
 - polytopes
 title: polyDB

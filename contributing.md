@@ -9,6 +9,8 @@ We welcome contributions!  When possible, please submit a [pull request](https:/
 
 To add a new dataset to the index, you just need to create a new file in the [_databases folder](https://github.com/MathBases/MathBases/tree/main/_databases) following the [template for additions](https://raw.githubusercontent.com/MathBases/MathBases/main/template.md).  If you don't feel comfortable doing so, feel free to [open an issue](https://github.com/MathBases/MathBases/labels/database%20addition) with the "Database addition" label instead.  See our [policies](policies) for more information on what kinds of databases are in our scope.
 
+The index can be filtered by kind, how the data was compiled, how it can be accessed, and audience.  Set the `kind`, `compiled_by`, `access` and `audience` fields described in the template so that your entry shows up under the right filters; the allowed values and their meanings are listed in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml).
+
 ## Helping others create databases
 
 If you would like to add to MathBases' [resources](create) for creating new databases, we encourage you to submit an article or add a [template](/a/templates).  You are welcome to use the list of [stubs](stubs) for motivation, or submit something new.  Here is the process for submitting a new article.
@@ -31,7 +33,7 @@ If you know of a conference or workshop focused on mathematical databases, pleas
 
 ## Validation
 
-Thanks for taking the time to contribute! Once you open a pull request, CI automatically checks every entry in `_databases`: it confirms the file has proper YAML frontmatter, that the required fields (`id`, `location`, `title`, `area`) are present, and that `area` only uses values listed in `_data/areas.yml`. You're welcome to run the same checks locally before opening a PR:
+Thanks for taking the time to contribute! Once you open a pull request, CI automatically checks every entry in `_databases`: it confirms the file has proper YAML frontmatter, that the required fields (`id`, `location`, `title`, `area`) are present, that `area` only uses values listed in `_data/areas.yml`, and that the filter fields only use values listed in `_data/facets.yml`. You're welcome to run the same checks locally before opening a PR:
 
 ```
 make test

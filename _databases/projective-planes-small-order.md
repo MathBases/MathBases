@@ -4,6 +4,7 @@ location: "https://ericmoorhouse.org/pub/planes/"
 title: Projective Planes of Small Order
 area:
   - combinatorics
+compiled_by: computed
 end_date: 2017
 short_description: Catalogue of all known projective planes of small order, with point-line incidence data and automorphism group generators.
 authors:

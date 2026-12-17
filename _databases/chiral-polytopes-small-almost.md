@@ -15,6 +15,7 @@ area:
 - metric geometry
 - combinatorics
 - group theory
+compiled_by: computed
 tags:
 - abstract polytopes
 title: An Atlas of Chiral Polytopes for Small Almost Simple Groups

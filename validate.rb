@@ -17,9 +17,12 @@ class DatabaseEntryValidator
   REQUIRED_FIELDS = %w[id location title area].freeze
   STRING_FIELDS = %w[id location title].freeze
 
-  def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml')
+  def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml')
     @databases_dir = databases_dir
     @areas = Set.new(YAML.load_file(areas_file)['areas'])
+    @facet_values = YAML.load_file(facets_file)['facets'].select { |f| f['field'] }
+                        .to_h { |f| [f['field'], f['values'].map { |v| v['name'] }] }
+    @superseded_by = {}
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
@@ -35,6 +38,7 @@ class DatabaseEntryValidator
     end
 
     check_duplicate_ids
+    check_superseded_by
     report
   end
 
@@ -86,11 +90,13 @@ class DatabaseEntryValidator
     check_string_fields(filename, fm)
     check_id(filename, fm)
     check_area(filename, fm)
+    check_facets(filename, fm)
     check_authors(filename, fm)
     check_id_matches_filename(filename, fm)
 
     id = fm['id']
     @ids_to_files[id] << filename if text?(id)
+    @superseded_by[filename] = fm['superseded_by'] if fm.key?('superseded_by')
   end
 
   def check_duplicate_keys(filename, frontmatter_text)
@@ -138,6 +144,22 @@ class DatabaseEntryValidator
     end
   end
 
+  def check_facets(filename, fm)
+    @facet_values.each do |field, allowed|
+      next unless fm.key?(field)
+
+      value = fm[field]
+      if field == 'kind' && !value.is_a?(String)
+        @errors << "#{filename}: 'kind' must be a single value"
+        next
+      end
+
+      Array(value).each do |v|
+        @errors << "#{filename}: invalid #{field} '#{v}' (see _data/facets.yml)" unless allowed.include?(v)
+      end
+    end
+  end
+
   def check_authors(filename, fm)
     return unless fm.key?('authors')
 
@@ -167,6 +189,14 @@ class DatabaseEntryValidator
       next unless files.size > 1
 
       @errors << "duplicate id '#{id}' used by #{files.join(', ')}"
+    end
+  end
+
+  def check_superseded_by
+    @superseded_by.each do |filename, id|
+      next if @ids_to_files.key?(id) && !@ids_to_files[id].include?(filename)
+
+      @errors << "#{filename}: superseded_by '#{id}' is not the id of another entry"
     end
   end
 

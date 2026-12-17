@@ -5,6 +5,7 @@ title: Partition class polynomials
 area:
   - number theory
   - combinatorics
+compiled_by: computed
 num_objects: 750
 size: 15451643
 is_compressed: true

@@ -7,6 +7,8 @@ authors:
 title: Griesmer Bound for Linear Codes over Finite Fields
 area:
 - combinatorics
+kind: record table
+compiled_by: curated
 tags:
 - coding theory
 accessible: true

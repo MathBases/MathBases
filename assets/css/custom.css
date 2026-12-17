@@ -79,71 +79,113 @@ h1, h2 {
   color: #3743a9;
 }
 
-/* "Filter by area" control on the index page (issue #86) */
-/* Keep the [hidden] attribute working despite the display rules below
-   (a class's `display` would otherwise override [hidden]'s display:none). */
-.area-filter-control[hidden],
-.area-filter-menu[hidden],
-.area-filter-chips-row[hidden] { display: none; }
+/* Faceted filters on the index page (assets/js/index-facets.js) */
+.facet-panel[hidden], .facet-toolbar[hidden], .facet-active[hidden],
+.facet-more[hidden], .facet-clear[hidden] { display: none; }
 
-/* JS moves the filter control + the DataTables search box into this toolbar,
-   right-aligned on the title line so nothing below shifts down. */
-.index-toolbar {
+.facet-layout {
+  display: grid;
+  grid-template-columns: 215px minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  column-gap: 24px;
+  align-items: start;
+  margin-top: 10px;
+}
+.facet-layout > * { grid-column: 2; }
+.facet-toolbar { grid-row: 1; }
+.facet-active { grid-row: 2; }
+.facet-layout > .dataTables_wrapper, .facet-layout > table { grid-row: 3; }
+/* Without JS the panel stays hidden and the table takes the full width. */
+.facet-layout:has(> .facet-panel[hidden]) > * { grid-column: 1 / -1; }
+/* Other tables tuck their search box up beside the page title. */
+.facet-layout .dataTables_wrapper { margin-top: 0; }
+/* The panel takes a column, so let long tags and areas wrap. */
+.facet-layout ul.area-list, .facet-layout ul.tag-list { white-space: normal; }
+
+.facet-panel { grid-column: 1; grid-row: 1 / -1; font-size: 0.8em; }
+.facet-group { border-top: 1px solid #e6dcc9; padding: 6px 0 8px; }
+.facet-group:first-child { border-top: none; padding-top: 0; }
+.facet-group summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #0a1045;
+  padding: 2px 0 4px;
+}
+.facet-opt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 2px 4px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: normal;
+}
+.facet-opt:hover { background: #FBE6C5; }
+.facet-opt input { margin: 0; flex: none; }
+.facet-opt-name { flex: 1 1 auto; }
+.facet-opt-count { color: #777; font-size: 0.9em; font-variant-numeric: tabular-nums; }
+.facet-opt.is-empty .facet-opt-name { color: #999; }
+.facet-more-toggle, .facet-clear {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #3743a9;
+  text-decoration: underline;
+  padding: 2px 4px;
+}
+
+.facet-toolbar {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-end;
   align-items: center;
   gap: 8px;
+  margin-bottom: 8px;
 }
-.index-toolbar .dataTables_filter { margin: 0; text-align: right; }
-/* Pin both controls to the same height so they line up (the theme's own input
-   height is inconsistent across renders). */
-.index-toolbar .dataTables_filter input { height: 34px; box-sizing: border-box; margin-bottom: 8px; }
-
-.area-filter-control { position: relative; }
-.area-filter-toggle {
+.facet-presets { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; }
+.facet-preset, .facet-panel-toggle {
   font: inherit;
+  font-size: 0.85em;
   cursor: pointer;
-  height: 34px;          /* match the search input */
-  margin: 0 0 8px 0;     /* match the search input's bottom margin */
+  height: 34px;
   padding: 0 12px;
   color: #0a1045;
-  background: #FBE6C5;
+  background: #fffcf7;
   border: 1px solid #0a1045;
   border-radius: 4px;
-  box-sizing: border-box;
   white-space: nowrap;
 }
-.area-filter-toggle.has-selection { background: #ffca76; }
-.area-filter-caret { font-size: 0.8em; }
+.facet-preset:hover { background: #FBE6C5; }
+.facet-preset.is-active { background: #ffca76; }
+.facet-panel-toggle { display: none; background: #FBE6C5; }
+.facet-toolbar .dataTables_filter { float: none; margin: 0; }
+.facet-toolbar .dataTables_filter input { height: 34px; box-sizing: border-box; margin: 0; }
 
-/* Selected areas, on their own row below the toolbar. */
-.area-filter-chips-row {
+.facet-active {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  margin: 0 0 8px 0;
+  margin-bottom: 8px;
+  font-size: 0.8em;
 }
-.area-filter-chips {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.area-filter-chip {
+.facet-count { margin-right: 6px; color: #555; }
+.facet-chips { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.facet-chip {
   font: inherit;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 3px 8px 3px 10px;
+  padding: 2px 6px 2px 10px;
   color: #0a1045;
   background: #ffca76;
   border: 1px solid #0a1045;
   border-radius: 12px;
   line-height: 1.3;
 }
-.area-filter-chip-x {
+.facet-chip-x {
   font-weight: bold;
   width: 16px;
   height: 16px;
@@ -152,73 +194,23 @@ h1, h2 {
   align-items: center;
   justify-content: center;
 }
-.area-filter-chip:hover .area-filter-chip-x {
-  background: #0a1045;
-  color: #ffca76;
-}
-.area-filter-clear {
-  font: inherit;
-  cursor: pointer;
-  background: none;
-  border: none;
-  color: #3743a9;
-  text-decoration: underline;
-  padding: 0 4px;
-}
+.facet-chip:hover .facet-chip-x { background: #0a1045; color: #ffca76; }
 
-/* Right-aligned dropdown (the control sits at the top-right), capped so it
-   never runs off either edge of the viewport. */
-.area-filter-menu {
-  position: absolute;
-  top: 100%;
-  right: 0;
-  margin-top: 4px;
-  z-index: 10;
-  background: #fffcf7;
-  border: 1px solid #0a1045;
-  border-radius: 4px;
-  box-shadow: 0 4px 14px rgba(10, 16, 69, 0.25);
-  padding: 6px;
-  max-height: 340px;
-  overflow-x: hidden;
-  overflow-y: auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1px 8px;
-  width: 660px;
-  max-width: calc(100vw - 24px);
-}
-.area-filter-opt {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0;
-  padding: 4px 8px;
-  border-radius: 3px;
-  cursor: pointer;
+.kind-badge {
+  display: inline-block;
+  padding: 0 7px;
+  font-size: 0.8em;
+  color: #0a1045;
+  background: #DCE6EF;
+  border-radius: 10px;
   white-space: nowrap;
 }
-.area-filter-opt:hover { background: #FBE6C5; }
-.area-filter-opt input { margin: 0; }
-.area-filter-name { flex: 1 1 auto; }
-.area-filter-cnt {
-  color: #777;
-  font-size: 0.85em;
-  font-variant-numeric: tabular-nums;
-}
 
-/* Narrow screens: the title wraps and there's no room to tuck the toolbar up
-   beside it, so let it flow below the title and stack the controls/menu. */
-@media (max-width: 800px) {
-  #imdb_table_wrapper { margin-top: 0; }
-  .index-toolbar { justify-content: flex-start; }
-}
-@media (max-width: 640px) {
-  .area-filter-menu {
-    grid-template-columns: 1fr;
-    left: 0;
-    right: auto;
-  }
+@media (max-width: 900px) {
+  .facet-layout { display: block; }
+  .facet-panel-toggle { display: inline-block; }
+  .facet-panel { display: none; margin-bottom: 12px; font-size: 0.9em; }
+  .facet-panel.is-open { display: block; }
 }
 
 /* Dataset homepage layout (dataset.html) */

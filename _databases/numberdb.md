@@ -5,6 +5,7 @@ code_location: https://github.com/numberdb
 title: NumberDB
 area:
 - number theory
+compiled_by: community
 tags:
 - inverse symbolic calculator
 authors:

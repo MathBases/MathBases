@@ -15,6 +15,7 @@ title: Toric Calabi-Yau Database
 area:
 - algebraic geometry
 - mathematical physics
+compiled_by: computed
 tags:
 - Calabi-Yau
 - manifolds

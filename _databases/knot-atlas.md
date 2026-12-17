@@ -8,6 +8,7 @@ authors:
   homepage: https://www.math.toronto.edu/drorbn/
 area:
 - geometric topology
+compiled_by: community
 tags:
 - knot theory
 title: The Knot Atlas

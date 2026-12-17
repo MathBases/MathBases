@@ -7,6 +7,7 @@ location: http://www.tec.hkr.se/~chen/research/2-weight-codes/index.htm
 title: Two-Weight Codes
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - coding theory
 

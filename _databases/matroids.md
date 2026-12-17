@@ -13,6 +13,7 @@ references:
 - doi: 10.1007/s00454-011-9388-y
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - matroid
 title: Database of Matroids

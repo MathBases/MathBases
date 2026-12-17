@@ -10,6 +10,7 @@ references:
 area:
 - metric geometry
 - group theory
+compiled_by: computed
 tags:
 - abstract polytope
 title: An Atlas of Small Regular Polytopes

@@ -8,6 +8,7 @@ title: Echidna Databases
 short_description: Databases for Elliptic Curves and Higher Dimensional Analogues
 area:
 - number theory
+kind: collection
 
 ---
 

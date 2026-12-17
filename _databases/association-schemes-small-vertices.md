@@ -3,6 +3,8 @@ authors:
 - name: Izumi Miyamoto
 - name: Akihide Hanaki
 id: association-schemes-small-vertices
+redirect_from:
+  - /d/association_schemes_small_vertices
 location: http://math.shinshu-u.ac.jp/~hanaki/as/
 area:
 - combinatorics

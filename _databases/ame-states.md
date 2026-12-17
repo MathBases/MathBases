@@ -5,6 +5,8 @@ authors:
 - homepage: https://www.physik.uni-siegen.de/tqo/members/wyderka/index.xml
   name: Nikolai Wyderka
 id: ame-states
+redirect_from:
+  - /d/ame_states
 location: https://huberfe.github.io/ame
 companion_papers:
 - "1708.06298"

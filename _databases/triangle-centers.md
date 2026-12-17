@@ -3,6 +3,8 @@ authors:
 - homepage: http://faculty.evansville.edu/ck6/
   name: Clark Kimberling
 id: triangle-centers
+redirect_from:
+  - /d/triangle_centers
 location: https://faculty.evansville.edu/ck6/encyclopedia/ETC.html
 num_objects: 73450
 area:

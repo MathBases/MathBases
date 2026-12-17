@@ -2,6 +2,8 @@
 authors:
 - name: Reza Jooyandeh
 id: planar-hypohamiltonian-graphs
+redirect_from:
+  - /d/planar_hypohamiltonian_graphs
 location: https://www.jooyandeh.com/combinatorics/graph/data/planar/hypohamiltonian/
 area:
 - combinatorics

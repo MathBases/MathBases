@@ -3,6 +3,8 @@ authors:
 - homepage: https://sites.google.com/view/bridget-tenner
   name: Bridget Tenner
 id: permutation-pattern-avoidance
+redirect_from:
+  - /d/permutation_pattern_avoidance
 location: https://math.depaul.edu/bridget/patterns.html
 num_objects: 74
 area:

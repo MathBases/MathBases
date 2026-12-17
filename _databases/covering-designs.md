@@ -3,6 +3,9 @@ authors:
 - homepage: https://www.dmgordon.org/
   name: Dan Gordon
 id: covering-designs
+redirect_from:
+  - /d/la-jolla-covering-repository
+  - /d/la_jolla_covering_repository
 location: https://dmgordon.org/covering-designs/
 mirrors:
 - "https://github.com/dmgordo/LJCR"

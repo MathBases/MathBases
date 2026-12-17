@@ -6,6 +6,8 @@ authors:
   name: "Gerald H\xF6hn"
 - name: Hiroshi Yamauchi
 id: vertex-operator-algebras-modular
+redirect_from:
+  - /d/vertex_operator_algebras_modular
 location: https://www.math.ksu.edu/~gerald/voas/
 area:
 - operator algebras

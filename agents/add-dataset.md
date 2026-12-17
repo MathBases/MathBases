@@ -65,7 +65,8 @@ following and note where you found it, since the pull request should say.
 Copy `template.md` to `_databases/<id>.md` and fill it in.
 
 - `<id>` matches `^[a-z0-9-]+$`, is unique among entries, and equals the file name without
-  `.md`. The page will be served at `/d/<id>`.
+  `.md`. The page will be served at `/d/<id>`. The id is permanent once merged, so name it
+  after the dataset rather than its current host or version.
 - Delete the template's first comment line, every trailing `# ...` comment, and every field you
   are not setting. None of the template's placeholder values may survive.
 - Controlled values are case-sensitive and are listed in `_data/areas.yml` (for `area`) and
@@ -218,7 +219,9 @@ This also needs the human's agreement first.
 
 ## 7. Changing an existing entry
 
-- Edit the file in place and keep its `id`; other entries and outside links refer to it.
+- Edit the file in place and keep its `id`, even when the title or location changes: ids are
+  permanent (see [policies](/policies)). When two entries for one dataset are merged, the
+  surviving entry lists the other's address under `redirect_from`, as `/d/<old-id>`.
 - Set `last_checked` to today if you verified the location and the fields, and only then.
 - A dataset that has gone offline stays in the index: set `accessible: false` and list an
   archived copy first under `mirrors`. Look for one at

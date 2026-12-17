@@ -4,6 +4,8 @@ authors:
   name: Dimitri Leemans
 - name: Bernardo Rodrigues
 id: primitive-geometries-rank-2
+redirect_from:
+  - /d/primitive_geometries_rank_2
 location: https://data.adam-journal.eu/apg/
 accessible: false
 mirrors:

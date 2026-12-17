@@ -17,6 +17,7 @@ class DatabaseEntryValidator
   REQUIRED_FIELDS = %w[id location title area].freeze
   STRING_FIELDS = %w[id location title].freeze
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
+  REDIRECT_RE = %r{\A/d/([A-Za-z0-9_-]+)\z}
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   AUTHOR_TYPES = %w[person organization].freeze
@@ -47,6 +48,7 @@ class DatabaseEntryValidator
     @badge_keys = Set.new(badges['badges'].map { |b| b['key'] })
     @badge_levels = badges['levels'].size
     @related = {}
+    @former_ids = Hash.new { |h, k| h[k] = [] }
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
@@ -64,6 +66,7 @@ class DatabaseEntryValidator
     check_license_vocabulary
     check_duplicate_ids
     check_related_ids
+    check_former_ids
     report
   end
 
@@ -134,6 +137,7 @@ class DatabaseEntryValidator
     check_companion_papers(filename, fm)
     check_reference_arxiv_ids(filename, fm)
     check_related(filename, fm)
+    check_redirect_from(filename, fm)
     check_id_matches_filename(filename, fm)
 
     id = fm['id']
@@ -426,6 +430,17 @@ class DatabaseEntryValidator
     end
   end
 
+  def check_redirect_from(filename, fm)
+    return unless fm.key?('redirect_from')
+
+    paths = fm['redirect_from']
+    unless paths.is_a?(Array) && paths.all? { |p| p.is_a?(String) && p.match?(REDIRECT_RE) }
+      @errors << "#{filename}: redirect_from must be a list of former entry paths such as /d/old-id"
+      return
+    end
+    paths.each { |p| @former_ids[p[REDIRECT_RE, 1]] << filename }
+  end
+
   def check_id_matches_filename(filename, fm)
     id = fm['id']
     return unless text?(id)
@@ -447,6 +462,16 @@ class DatabaseEntryValidator
       next unless files.size > 1
 
       @errors << "duplicate id '#{id}' used by #{files.join(', ')}"
+    end
+  end
+
+  # An id that an entry once had stays its own: no other entry may take it.
+  def check_former_ids
+    @former_ids.each do |id, files|
+      if @ids_to_files.key?(id)
+        @errors << "#{files.first}: redirect_from '/d/#{id}' is the id of #{@ids_to_files[id].first}"
+      end
+      @errors << "former id '#{id}' is claimed by #{files.join(', ')}" if files.size > 1
     end
   end
 

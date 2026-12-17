@@ -5,6 +5,8 @@ authors:
 - homepage: https://www.cesaregardito.eu
   name: Cesare G. Ardito
 id: blocks-finite-groups
+redirect_from:
+  - /d/blocks_finite_groups
 location: https://wiki.manchester.ac.uk/blocks/index.php/Main_Page
 title: Blocks of finite groups
 area:

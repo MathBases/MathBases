@@ -4,6 +4,8 @@ authors:
   name: Dimitri Leemans
 - name: Thomas Connor
 id: subgroup-lattices-finite-almost
+redirect_from:
+  - /d/subgroup_lattices_finite_almost
 location: https://leemans.dimitri.web.ulb.be/atlaslat/
 companion_papers:
 - "1306.4820"

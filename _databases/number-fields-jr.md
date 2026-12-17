@@ -5,6 +5,8 @@ authors:
 - name: David P. Roberts
   homepage: https://www.davidproberts.net/
 id: number-fields-jr
+redirect_from:
+  - /d/number_fields_jr
 location: https://hobbes.la.asu.edu/NFDB/
 companion_papers:
 - "1404.0266"

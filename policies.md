@@ -16,6 +16,13 @@ layout: plain
   <li>Related resources are also welcome when they are organized as structured entries: collections of datasets, tables of records, knowledge bases of concepts or results, galleries of examples, and tools.  Each entry is labelled with its kind and intended audience, and the <a href="/">index</a> shows datasets aimed at researchers unless a visitor chooses otherwise.</li>
 </ul>
 
+<h2>Identifiers</h2>
+<ul>
+  <li>Each entry has an <code>id</code>, which is also the name of its file and the end of its address, <code>/d/&lt;id&gt;</code>.  An id is permanent: it is not changed when the dataset's title or location changes, and it is never given to a different dataset.</li>
+  <li>Entries are not deleted.  A dataset that goes offline keeps its entry, as described above.</li>
+  <li>If an id has to change, or two entries for the same dataset are merged, the surviving entry lists each old address under <code>redirect_from</code>, so that old links lead to it.  A retired id stays reserved for that entry.</li>
+</ul>
+
 <h2>Content</h2>
 <ul>
   <li>When possible, metadata should either include all authors, or should point to an external location where all authors are listed.</li>

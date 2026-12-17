@@ -5,6 +5,8 @@ authors:
 - name: Steven Skiena
   homepage: https://www3.cs.stonybrook.edu/~skiena/
 id: graphs-combinatorica-format
+redirect_from:
+  - /d/graphs_combinatorica_format
 location: https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
 area:
 - combinatorics

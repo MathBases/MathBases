@@ -4,6 +4,9 @@ authors:
 - name: Sebastian Pauli
 - name: Robert Fraatz
 id: qaos-querying-algebraic-objects
+redirect_from:
+  - /d/qaos___querying_algebraic
+  - /d/qaos_querying_algebraic
 location: http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
 title: QaoS - Querying Algebraic Objects System
 accessible: false

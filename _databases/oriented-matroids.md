@@ -3,6 +3,8 @@ authors:
 - name: Lukas Finschi
   homepage: https://finschi.com/math/om/
 id: oriented-matroids
+redirect_from:
+  - /d/oriented_matroids
 location: https://finschi.com/math/om/
 area:
 - combinatorics

@@ -4,6 +4,8 @@ authors:
   homepage: https://www.math.u-bordeaux.fr/~ballombe/
 - name: Igor Schein
 id: galois-polynomials
+redirect_from:
+  - /d/galois_polynomials
 location: http://pari.math.u-bordeaux.fr/galpol/
 access:
 - download

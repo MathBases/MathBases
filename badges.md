@@ -18,7 +18,7 @@ A missing badge means the practice has not been assessed, and a level is the hig
 {%- assign group_badges = site.data.badges.badges | where: "group", group.key -%}
 {%- for badge in group_badges %}
 <tr id="{{ badge.key }}">
-<th scope="row"><strong>{{ badge.name }}</strong><br><code>{{ badge.key }}</code><br><span class="badge-desc">{{ badge.description | markdownify | remove: "<p>" | remove: "</p>" }}</span></th>
+<th scope="row"><strong>{{ badge.name }}</strong><br><span class="badge-desc">{{ badge.description | markdownify | remove: "<p>" | remove: "</p>" }}</span></th>
 {%- for criterion in badge.levels %}
 {%- assign tier = site.data.badges.levels[forloop.index0] %}
 <td><span class="badge-table-img">{% include badge-icon.html key=badge.key state=tier master="large" %}</span><span class="badge-table-tier">{{ tier | capitalize }}</span>{{ criterion }}</td>

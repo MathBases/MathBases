@@ -4,7 +4,7 @@
 <g id="mb-badge-frame">
   <g style="display:var(--badge-earned-display,none)">
     <path d="M16 .6Q17 .6 18 1.2L28.4 7.1Q29.8 7.9 29.8 9.6V22.4Q29.8 24.1 28.4 24.9L18 30.8Q16 31.9 14 30.8L3.6 24.9Q2.2 24.1 2.2 22.4V9.6Q2.2 7.9 3.6 7.1L14 1.2Q15 .6 16 .6Z" fill="var(--badge-rim-rest,#FFFCF7)"/>
-    <g clip-path="url(#mb-badge-clip)" fill="var(--badge-rim,#A94D2D)">
+    <g clip-path="url(#mb-badge-clip)" fill="var(--badge-rim,#A15E33)">
       <path d="M0 22.5H32V32H0Z" style="display:var(--badge-bottom-display,none)"/>
       <path d="M0 9.5H32V22.5H0Z" style="display:var(--badge-middle-display,none)"/>
       <path d="M0 0H32V9.5H0Z" style="display:var(--badge-top-display,none)"/>

@@ -394,9 +394,9 @@ h1, h2 {
 }
 /* A second cue besides colour, matching the medal rims: the hexagon fills
    from the bottom as the level rises. */
-.bhex--bronze { background: linear-gradient(to top, #a94d2d 40%, #e9e3d6 40%); }
-.bhex--silver { background: linear-gradient(to top, #8b9eae 70%, #e9e3d6 70%); }
-.bhex--gold { background: #d5a000; }
+.bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #e9e3d6 40%); }
+.bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #e9e3d6 70%); }
+.bhex--gold { background: #E0A53E; }
 
 .bfp {
   padding: 3px;
@@ -452,13 +452,13 @@ td.badge-cell { vertical-align: middle; }
   --badge-unrecorded-display: none;
   --badge-bottom-display: inline;
 }
-.mb-badge[data-state="bronze"] { --badge-rim: #A94D2D; }
+.mb-badge[data-state="bronze"] { --badge-rim: #A15E33; }
 .mb-badge[data-state="silver"] {
-  --badge-rim: #8B9EAE;
+  --badge-rim: #90A1B1;
   --badge-middle-display: inline;
 }
 .mb-badge[data-state="gold"] {
-  --badge-rim: #D5A000;
+  --badge-rim: #E0A53E;
   --badge-middle-display: inline;
   --badge-top-display: inline;
 }
@@ -498,9 +498,9 @@ td.badge-cell { vertical-align: middle; }
   border-radius: 8px;
   background: #e9e3d6;
 }
-.bcap-tier--bronze { background: #ecc8ba; }
-.bcap-tier--silver { background: #d9dee3; }
-.bcap-tier--gold { background: #f3dc8a; }
+.bcap-tier--bronze { background: #E8CFC0; }
+.bcap-tier--silver { background: #DDE3E8; }
+.bcap-tier--gold { background: #F6E1B5; }
 .bcap-list { margin: 0; padding-left: 1.2em; }
 .bcap-list li { margin: 0 0 2px 0; }
 

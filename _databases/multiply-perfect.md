@@ -26,6 +26,7 @@ num_objects: 5932
 size: 1121000
 is_compressed: true
 start_date: 1995
+completeness: "MPNs of abundancy 1 and 3 to 6 are stated complete, abundancy 7 almost surely and 8 probably complete; 9 to 11 are incomplete and abundancy 2 is infinite. All MPNs below e^350 were found by exhaustive tree search (Flammenkamp, 2008)."
 badges:
 - versioned
 - has_labels

@@ -30,6 +30,7 @@ references:
 tags:
   - siegel modular forms
   - hecke eigenvalues
+completeness: "Level 1 degree 2 data covers weights k >= 3 with j + 2k <= 100: traces of T(q) for prime powers q <= 199 and spinor L-factors for p <= 13 when the non-lifted space is 1-dimensional. Some (j,k) have no data, and degree 3 data rests on conjectures of Bergstrom, Faber and van der Geer."
 badges:
 - citable
 - has_labels

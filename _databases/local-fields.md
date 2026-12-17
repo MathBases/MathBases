@@ -29,6 +29,7 @@ companion_papers:
 area:
 - number theory
 compiled_by: computed
+completeness: "Complete tables of degree-n extensions of Q_p for (p,n) with p not dividing n, n = p, or n < 14. Other degrees are outside the tables."
 badges:
 - downloadable
 - cas_connection

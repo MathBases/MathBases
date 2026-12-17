@@ -18,6 +18,7 @@ companion_papers:
 tags:
   - modular curves
   - hyperelliptic curves
+completeness: "The genus 2 tables cover new modular hyperelliptic curves at all levels; the higher-genus tables are limited to levels up to 3000 (Q-simple Jacobian), 2000 (non-simple Jacobian) or 600, following the companion papers (2003, 2005)."
 badges:
 - content_documentation
 - completeness_guarantee

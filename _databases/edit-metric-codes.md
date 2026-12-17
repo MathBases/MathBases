@@ -17,6 +17,7 @@ mirrors:
   - "https://web.archive.org/web/20250929194817/https://www.cosc.brocku.ca/~houghten/edit.html"
 searchable: false
 date_added: 2025-05-09
+completeness: "Tables of E_q(n,d) for fixed-length binary, ternary and quaternary and variable-length binary and ternary codes; the binary table covers n<=12 and d<=12 with a few larger n, and values not known exactly are shown as upper and lower bounds. Not claimed to be complete."
 badges:
 - content_documentation
 - schema

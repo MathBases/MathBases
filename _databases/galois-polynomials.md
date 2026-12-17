@@ -21,6 +21,7 @@ area:
 tags:
 - Galois polynomials
 title: A Database of Galois polynomials
+completeness: "Polynomials defining Galois extensions of Q for all abstract groups of order up to 143, for both signatures, with groups taken from the GAP Small Groups library. No exceptions are listed."
 badges:
 - versioned
 - downloadable2

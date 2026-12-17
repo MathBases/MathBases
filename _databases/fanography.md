@@ -17,6 +17,7 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 format:
   - YAML
+completeness: "Covers the 105 deformation families of smooth Fano 3-folds over C from the classification of Iskovskikh (Picard rank 1) and Mori-Mukai (Picard rank at least 2); the site makes no completeness statement and warns that typos or mistakes may remain."
 badges:
 - citable3
 - versioned

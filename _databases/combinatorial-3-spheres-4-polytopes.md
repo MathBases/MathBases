@@ -29,6 +29,7 @@ tags:
   - polytopes
   - spheres
   - realizability
+completeness: "Classifies all combinatorial 3-spheres and 4-polytopes with up to 9 vertices (316,014 spheres and 274,148 polytopes with 9 vertices), each 9-vertex sphere with a realization or a non-realizability certificate. The inscription and neighborly-polytope lists follow the enumerations of Lutz and of Miyata."
 badges:
 - versioned
 - has_labels

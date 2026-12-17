@@ -23,6 +23,7 @@ tags:
 title: An Atlas of Chiral Polytopes for Small Almost Simple Groups
 
 date_added: 2023-12-06
+completeness: "Contains all chiral polytopes whose automorphism group G is almost simple with S <= G <= Aut(S), where S is a simple group of order less than 1 million in the ATLAS of Finite Groups. Groups outside the ATLAS or with larger socle are not covered."
 badges:
 - downloadable
 - content_documentation

@@ -21,6 +21,7 @@ tags:
   - elliptic curves
   - ranks
   - torsion
+completeness: "For each of the 15 torsion groups possible over Q, gives the best known lower bound for the largest rank of an elliptic curve with that torsion, with the record curves; these are lower bounds, not claimed to be optimal."
 badges:
 - content_documentation
 - completeness_guarantee

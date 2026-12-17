@@ -15,6 +15,7 @@ short_description: 'A comprehensive and searchable database of categories and th
 contact_email: scriptraccoon@gmail.com
 authors:
     - name: Martin Brandenburg
+completeness: "A curated, growing collection of categories, functors and their properties; a Missing data page lists unknown property values, unknown special objects and morphisms, and property combinations without an example. Not claimed to be complete."
 badges:
 - versioned2
 - has_labels

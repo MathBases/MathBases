@@ -30,6 +30,7 @@ references:
 tags:
   - elliptic curves
   - prime conductor
+completeness: "The 310,716 elliptic curves of prime conductor < 10^8 found by a search for curves of prime discriminant in nine families of minimal models; curves with |a6| > 2^31-1 were not included. Not claimed to be complete."
 badges:
 - downloadable3
 - content_documentation2

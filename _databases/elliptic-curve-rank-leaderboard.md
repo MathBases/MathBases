@@ -27,6 +27,7 @@ tags:
   - elliptic curves
   - ranks
   - records
+completeness: "A curve is admitted if it places in the top 10 (top 20 at rank 30 and above) for some metric among curves of rank at least its own, overall, with the same torsion, or in one of its families; curves already admitted are never removed. Not claimed to be complete."
 badges:
 - citable
 - has_labels2

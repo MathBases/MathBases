@@ -14,6 +14,7 @@ start_date: 2001
 date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "Catalogs of isomorphism classes of oriented matroids, point configurations and hyperplane arrangements of small size."
+completeness: "Counts of isomorphism classes of oriented matroids for rank and cardinality up to 10, with data files where available; the counts for rank 4 and 5 with 9 or 10 elements and rank 6 and 7 with 10 elements are unknown. The completeness of the files is not stated."
 badges:
 - content_documentation
 - completeness_guarantee

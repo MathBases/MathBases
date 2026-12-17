@@ -18,6 +18,7 @@ tags:
   - zeta functions
   - special values
   - number fields
+completeness: "Covers the Riemann zeta function (i = 1..100), real subfields of cyclotomic fields of orders 5, 7, 8, 11, 12, 13, real quadratic fields of discriminant 5 to 44, three cyclic cubic fields and four non-Galois cubic fields; not claimed complete, and values can be wrong past the 180-digit working precision."
 badges:
 - content_documentation
 - schema

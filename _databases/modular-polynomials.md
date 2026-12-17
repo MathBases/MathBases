@@ -23,6 +23,7 @@ tags:
   - modular polynomials
   - elliptic curves
   - isogenies
+completeness: "Covers Phi_N for all levels N<=400 and all prime levels N<=1000; no larger composite levels are included."
 badges:
 - has_labels
 - downloadable2

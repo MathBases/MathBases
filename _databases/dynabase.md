@@ -25,6 +25,7 @@ area:
 - dynamical systems
 - number theory
 compiled_by: computed
+completeness: "Each subproblem (by number field, degree and map type) carries a status: proven, conjectural, experimental, uncomputed or open, with citations. Lists are complete only for subproblems marked proven, e.g. postcritically finite polynomials over Q of degree 2 to 4; other lists are not claimed complete."
 badges:
 - citable3
 - versioned

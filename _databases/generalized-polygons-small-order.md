@@ -22,6 +22,7 @@ references:
 tags:
   - generalized polygons
   - finite geometry
+completeness: "Lists known generalised quadrangles with st < 100, hexagons with st < 40 and octagons with st < 20 (s,t > 1). Completeness is known only for GQs with (s,t) = (2,2), (2,4), (3,3), (3,5), (3,9), (4,2), (4,4), (5,3), (9,3)."
 badges:
 - versioned
 - downloadable3

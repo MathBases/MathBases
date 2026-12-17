@@ -26,6 +26,7 @@ mirrors:
 - "https://github.com/bmatschke/solving-classical-diophantine-equations"
 date_added: 2025-05-09
 last_checked: 2026-12-16
+completeness: "Each table states its region, e.g. the Mordell equation y^2 = x^3 + a for |a| <= 10^4 and S the first 300 primes; the EMe results assume that the rank equals the analytic rank, and for the curves of rank 14 to 28 only points in a subgroup of known independent points are listed."
 badges:
 - citable
 - versioned

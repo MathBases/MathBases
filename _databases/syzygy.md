@@ -28,6 +28,7 @@ end_date: 2017
 searchable: false
 date_added: 2025-05-09
 last_checked: 2026-12-16
+completeness: "Betti tables of Veronese embeddings S(2,b;d) of P^2 for 2 <= d <= 8 and 0 <= b < d; each case is marked complete, in progress, or with known errors."
 badges:
 - cas_connection2
 - has_license2

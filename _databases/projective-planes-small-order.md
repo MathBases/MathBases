@@ -22,6 +22,7 @@ references:
 tags:
   - projective planes
   - finite geometry
+completeness: "Lists all known projective planes of order n < 34 and known planes of order 49; the list is known to be complete only for n <= 10, by Lam, Kolesova and Thiel (1988) and Lam, Thiel and Swiercz (1988)."
 badges:
 - has_labels
 - downloadable2

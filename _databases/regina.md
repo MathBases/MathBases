@@ -31,6 +31,7 @@ format:
 companion_papers:
 - "10.4230/LIPIcs.SoCG.2020.25"
 - "0909.4625"
+completeness: "Complete for all prime knots up to 19 crossings, virtual knots up to 6 crossings, minimal triangulations of closed orientable prime manifolds up to 11 tetrahedra, closed non-orientable P2-irreducible up to 11, and cusped hyperbolic up to 9; the closed hyperbolic and knot/link complement censuses are not complete."
 badges:
 - citable
 - has_labels

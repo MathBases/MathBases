@@ -26,6 +26,7 @@ compiled_by: computed
 tags:
 - arithmetic dynamics
 - canonical height
+completeness: "Pairs (c,z) for z^2 - c with -10 < c < -3/4, c of denominator n^2 for 1 < n < 60061, z non-preperiodic of denominator n, with canonical height ratio below about 0.037."
 badges:
 - downloadable2
 - content_documentation2

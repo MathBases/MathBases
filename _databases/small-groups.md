@@ -9,6 +9,7 @@ title: The Small Groups library
 area:
 - group theory
 compiled_by: computed
+completeness: "A complete and irredundant list of groups up to isomorphism for orders up to 2000 except 1024, cubefree orders up to 50,000, orders p^n for n <= 6, p^7 for p = 3, 5, 7, 11, q^n p with q^n dividing 2^8, 3^6, 5^5 or 7^4, squarefree orders, and orders with at most 3 prime factors."
 badges:
 - citable
 - versioned2

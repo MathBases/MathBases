@@ -36,6 +36,7 @@ tags:
   - number fields
   - class groups
   - discriminants
+completeness: "Number fields of degree 2 to 7, one table per signature, with discriminant bounds from |disc| < 2*10^5 (T60) to < 1.5*10^8 (T77), 1,153,447 fields in all; the README does not state a completeness claim."
 badges:
 - versioned2
 - downloadable3

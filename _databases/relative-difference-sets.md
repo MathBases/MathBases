@@ -27,6 +27,7 @@ companion_papers:
 tags:
   - difference sets
   - combinatorial designs
+completeness: "Existence results for cyclic (m,n,k,lambda)-relative difference sets with k <= 256, gathering all results known to the author; not claimed to be complete."
 badges:
 - citable3
 - versioned

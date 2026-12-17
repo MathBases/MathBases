@@ -29,6 +29,7 @@ tags:
   - point sets
   - computational geometry
 date_added: 2026-07-14
+completeness: "All order types of n points in the plane in general position for 3 <= n <= 10, one point set per reflection pair (14,309,547 for n = 10), are given. The 11-point extension (2,334,512,907 order types) is available only on request and result files for n >= 10 are not online."
 badges:
 - has_labels
 - downloadable

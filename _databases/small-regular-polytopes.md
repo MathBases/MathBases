@@ -18,6 +18,7 @@ last_checked: 2026-12-16
 tags:
 - abstract polytope
 title: An Atlas of Small Regular Polytopes
+completeness: "All regular abstract polytopes whose automorphism group has order at most 2000, except orders 1024 and 1536, which are not practical with current theory and computing; based on GAP's enumeration of groups of order up to 2000."
 badges:
 - citable
 - versioned

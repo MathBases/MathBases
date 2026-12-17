@@ -19,6 +19,7 @@ authors:
 tags:
   - whist tournaments
   - combinatorial designs
+completeness: "Data for one Z-cyclic whist tournament on q^2 players for each prime q = 3 mod 4 with 7 < q < 5000; that the construction works for all such q > 7 is not proven."
 badges:
 - downloadable3
 - content_documentation2

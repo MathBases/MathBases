@@ -4,6 +4,8 @@ location: "https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
 title: High rank elliptic curves with prescribed torsion
 area:
   - number theory
+kind: record table
+compiled_by: curated
 short_description: Record tables of elliptic curves over Q of highest known Mordell-Weil rank for each of the 15 possible torsion groups.
 authors:
   - name: Andrej Dujella

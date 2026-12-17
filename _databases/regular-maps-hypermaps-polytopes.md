@@ -8,6 +8,8 @@ title: Lists of regular maps, hypermaps and polytopes, trivalent symmetric graph
   and surface actions
 area:
 - combinatorics
+kind: collection
+compiled_by: computed
 
 ---
 

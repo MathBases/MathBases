@@ -4,6 +4,7 @@ location: "https://www.dmgordon.org/signed-difference-sets/"
 title: Signed Difference Sets
 area:
   - combinatorics
+compiled_by: computed
 license: CC BY 4.0
 short_description: Dataset of signed (v,k,lambda)-difference sets in finite groups, distributed as a Jupyter notebook with accompanying code.
 authors:

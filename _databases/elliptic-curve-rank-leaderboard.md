@@ -4,6 +4,8 @@ location: "https://elliptic-rank.icarm.cloud/"
 title: Elliptic Curve Rank Leaderboard
 area:
   - number theory
+kind: record table
+compiled_by: curated
 num_objects: 245
 code_location: "https://github.com/icarm/elliptic-rank"
 searchable: true

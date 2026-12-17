@@ -6,6 +6,7 @@ title: Isogeny database
 area:
 - number theory
 - algebraic geometry
+compiled_by: computed
 tags:
 - isogeny
 - elliptic curve

@@ -10,6 +10,8 @@ num_contributors: 14
 num_datasets: 17
 area:
 - algebraic geometry
+kind: collection
+compiled_by: computed
 tags:
 - graded ring
 title: Graded Ring Database

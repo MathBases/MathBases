@@ -4,6 +4,7 @@ location: "https://personal.math.ubc.ca/~bennett/BeGa-data.html"
 title: Data for Mordell curves
 area:
   - number theory
+compiled_by: computed
 num_objects: 20000000
 short_description: "Complete lists of integer solutions to the Mordell equations Y^2 = X^3 + k for all nonzero k with |k| <= 10^7."
 authors:

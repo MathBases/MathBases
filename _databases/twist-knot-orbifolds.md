@@ -5,6 +5,7 @@ title: Data and programs on congruence covers of twist-knot orbifolds
 area:
   - geometric topology
   - number theory
+compiled_by: computed
 short_description: Magma code and data on congruence covers of twist-knot orbifolds and on pro-p completions of the closed SnapPea census manifolds.
 authors:
   - name: Frank Calegari

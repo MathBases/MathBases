@@ -4,6 +4,7 @@ location: "https://math.mit.edu/~drew/ClassicalModPolys.html"
 title: Classical modular polynomials
 area:
   - number theory
+compiled_by: computed
 num_objects: 490
 short_description: Classical modular polynomials for the modular curves X_0(N), for all levels N <= 400 and all prime levels N <= 1000.
 authors:

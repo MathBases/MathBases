@@ -4,6 +4,7 @@ location: "https://math.mit.edu/~drew/WeberModPolys.html"
 title: Weber modular polynomials
 area:
   - number theory
+compiled_by: computed
 num_objects: 667
 short_description: "Modular polynomials for Weber's f-function for all primes 5 <= l < 5000."
 authors:

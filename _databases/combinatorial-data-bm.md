@@ -7,6 +7,8 @@ location: http://users.cecs.anu.edu.au/~bdm/data/
 title: Combinatorial Data
 area:
 - combinatorics
+kind: collection
+compiled_by: computed
 
 ---
 

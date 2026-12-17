@@ -10,6 +10,7 @@ references:
  - arxiv: 1708.03750
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - lattice (order)
 title: Lists of finite lattices (modular, semimodular, graded and geometric)

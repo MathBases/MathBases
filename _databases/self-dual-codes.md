@@ -9,6 +9,7 @@ location: https://www.math.is.tohoku.ac.jp/~munemasa/selfdualcodes.htm
 title: Database of self-dual codes
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - coding theory
 start_date: 2007

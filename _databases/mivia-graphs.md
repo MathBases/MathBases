@@ -6,6 +6,7 @@ authors:
   homepage: https://mivia.unisa.it/people/
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - graph theory
 num_objects: 140000

@@ -20,6 +20,8 @@ authors:
     email: marsden@maths.ox.ac.uk
 area:
   - analysis of PDEs
+kind: knowledge base
+compiled_by: community
 badges:
   - collaborative
   - has_license

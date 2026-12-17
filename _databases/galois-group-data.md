@@ -5,6 +5,7 @@ title: Galois Group Data
 area:
   - group theory
   - number theory
+compiled_by: computed
 short_description: Data on the transitive permutation groups that arise as Galois groups of number fields.
 authors:
   - name: John Jones

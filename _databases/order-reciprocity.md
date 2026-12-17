@@ -12,6 +12,7 @@ authors:
   homepage: https://gkorpal.github.io/
 area:
 - number theory
+compiled_by: computed
 badges:
 - has_code
 - downloadable

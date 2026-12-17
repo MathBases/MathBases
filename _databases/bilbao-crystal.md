@@ -5,6 +5,7 @@ title: Bilbao crystallographic server
 area:
 - group theory
 - representation theory
+kind: collection
 authors:
 - name: The Bilbao crystallographic collaboration
   homepage: https://www.cryst.ehu.es/wiki/index.php/About_the_Bilbao_Crystallographic_Server

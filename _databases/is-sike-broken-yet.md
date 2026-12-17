@@ -5,6 +5,8 @@ title: Is SIKE broken yet?
 area:
   - number theory
   - information theory
+kind: knowledge base
+compiled_by: curated
 short_description: A catalogue of isogeny-based cryptographic schemes and the known attacks against them.
 code_location: https://github.com/issikebrokenyet/issikebrokenyet.github.io
 tags:

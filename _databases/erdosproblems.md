@@ -6,6 +6,8 @@ ascii_name: "Erdos Problems database"
 area:
   - combinatorics
   - number theory
+kind: knowledge base
+compiled_by: community
 license: "Apache-2.0"
 num_objects: 992
 is_compressed: false

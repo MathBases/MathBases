@@ -17,6 +17,7 @@ authors:
     homepage: "https://www.davidholmes.nl"
 area:
 - algebraic geometry
+compiled_by: community
 badges:
   - collaborative
   - has_code

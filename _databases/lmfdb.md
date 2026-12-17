@@ -9,6 +9,11 @@ area:
 - algebraic geometry
 - group theory
 - rings and algebras
+kind: collection
+compiled_by: computed
+access:
+  - API
+  - download
 title: LMFDB, the L-functions and modular forms database
 num_objects: 2904196308
 size: 2068983000000

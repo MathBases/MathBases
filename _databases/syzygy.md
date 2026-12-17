@@ -5,6 +5,7 @@ title: Syzygy Data
 area:
 - algebraic geometry
 - linear algebra
+compiled_by: computed
 tags:
 - syzygy
 authors:

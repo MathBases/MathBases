@@ -7,6 +7,7 @@ id: small-graph
 location: https://github.com/jasongrout/graph_database
 area:
 - combinatorics
+compiled_by: computed
 tags:
 - graph theory
 title: Small Graph Database

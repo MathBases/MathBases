@@ -10,6 +10,8 @@ authors:
   homepage: http://www.mathematicians.org.uk/eoh/
 area:
 - metric geometry
+kind: gallery
+compiled_by: curated
 title: Tilings Encyclopedia
 contact_email: tilings@math.uni-bielefeld.de
 num_objects: 241

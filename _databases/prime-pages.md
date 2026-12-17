@@ -7,6 +7,11 @@ authors:
 - name: Chris Caldwell
 area:
 - number theory
+kind: record table
+compiled_by: curated
+audience:
+  - research
+  - recreational
 title: The PrimePages
 searchable: true
 short_description: Records for primes of different types

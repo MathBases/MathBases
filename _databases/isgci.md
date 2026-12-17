@@ -7,6 +7,8 @@ authors:
   homepage: https://www.graphclasses.org/about.html
 area:
 - combinatorics
+kind: knowledge base
+compiled_by: curated
 tags:
 - graph theory
 num_objects: 318772

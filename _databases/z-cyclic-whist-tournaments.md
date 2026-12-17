@@ -4,6 +4,7 @@ location: https://hobbes.la.asu.edu/whist.html
 title: Z-cyclic Whist Tournaments
 area:
   - combinatorics
+compiled_by: computed
 short_description: Data for constructing Z-cyclic whist tournaments for q² players, q a prime congruent to 3 mod 4.
 authors:
   - name: John Jones

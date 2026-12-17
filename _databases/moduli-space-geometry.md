@@ -4,6 +4,8 @@ location: "https://mgnbar.info/"
 title: The geometry of the moduli space of curves
 area:
   - algebraic geometry
+kind: knowledge base
+compiled_by: curated
 code_location: "https://github.com/pbelmans/mgnbar"
 searchable: true
 short_description: Interactive overview of what is known about the geometry of the moduli spaces of stable n-pointed genus-g curves and their interiors.

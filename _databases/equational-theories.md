@@ -22,6 +22,7 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
     homepage: "https://github.com/Shreyas4991"
 area:
   - group theory
+compiled_by: computed
 badges:
   - collaborative
   - has_license

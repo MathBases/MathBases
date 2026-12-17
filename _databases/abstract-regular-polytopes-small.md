@@ -10,6 +10,7 @@ references:
 - doi: 10.1007/s00010-006-2843-9
 area:
 - metric geometry
+compiled_by: computed
 tags:
 - abstract polytopes
 title: An Atlas of Abstract Regular Polytopes for Small Almost Simple Groups

@@ -9,6 +9,8 @@ short_description: Lists of graphs of a prescribed symmetry type and valence, an
 area:
 - combinatorics
 - group theory
+kind: collection
+compiled_by: computed
 tags:
 - graph theory
 searchable: false

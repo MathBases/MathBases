@@ -4,6 +4,7 @@ location: "https://ericmoorhouse.org/pub/genpoly/"
 title: Generalised Polygons of Small Order
 area:
   - combinatorics
+compiled_by: computed
 end_date: 2003
 short_description: Lists of all known generalised quadrangles, hexagons and octagons of small order, with incidence data and automorphism group generators.
 authors:

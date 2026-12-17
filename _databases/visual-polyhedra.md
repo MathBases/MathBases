@@ -5,6 +5,11 @@ title: Visual Polyhedra
 area:
   - metric geometry
   - combinatorics
+kind: gallery
+compiled_by: curated
+audience:
+  - research
+  - education
 num_objects: 872
 short_description: Interactive 3D models of polyhedra with exact metric data, organized into more than thirty categories.
 authors:

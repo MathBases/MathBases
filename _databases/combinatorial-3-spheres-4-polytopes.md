@@ -5,6 +5,7 @@ title: Combinatorial 3-spheres and 4-polytopes with up to 9 vertices
 area:
   - combinatorics
   - metric geometry
+compiled_by: computed
 short_description: Complete classifications of combinatorial 3-spheres and 4-polytopes with up to 9 vertices, with realizations or non-realizability certificates, plus inscriptions and neighborly-polytope realizations.
 authors:
   - name: Moritz Firsching

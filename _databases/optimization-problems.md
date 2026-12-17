@@ -6,6 +6,8 @@ area:
   - numerical analysis
   - combinatorics
   - number theory
+kind: record table
+compiled_by: community
 license: "Apache-2.0"
 code_location: "https://github.com/teorth/optimizationproblems"
 start_date: 2026

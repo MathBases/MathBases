@@ -8,6 +8,7 @@ require_relative 'validate'
 
 class DatabaseEntryValidatorTest < Minitest::Test
   AREAS_FILE = File.join(__dir__, '_data/areas.yml')
+  FACETS_FILE = File.join(__dir__, '_data/facets.yml')
 
   def entry(id: 'sample', location: 'https://example.org', title: 'Sample', extra: '')
     <<~ENTRY
@@ -30,7 +31,7 @@ class DatabaseEntryValidatorTest < Minitest::Test
         File.write(path, content)
       end
       ok = nil
-      out, = capture_io { ok = DatabaseEntryValidator.new(databases_dir: dir, areas_file: AREAS_FILE).run }
+      out, = capture_io { ok = DatabaseEntryValidator.new(databases_dir: dir, areas_file: AREAS_FILE, facets_file: FACETS_FILE).run }
       [ok, out]
     end
   end
@@ -73,6 +74,23 @@ class DatabaseEntryValidatorTest < Minitest::Test
 
   def test_empty_author_name
     assert_rejected 'author 1 must be a mapping', 'sample.md' => entry(extra: "authors:\n  - name:")
+  end
+
+  def test_facet_fields
+    ok, out = validate('sample.md' => entry(extra: "kind: record table\naudience: [research, education]\naccess: CAS"))
+    assert ok, out
+    assert_rejected "invalid kind 'zoo'", 'sample.md' => entry(extra: 'kind: zoo')
+    assert_rejected "'kind' must be a single value", 'sample.md' => entry(extra: 'kind: [dataset, tool]')
+    assert_rejected "invalid audience 'everyone'", 'sample.md' => entry(extra: 'audience: [research, everyone]')
+  end
+
+  def test_superseded_by
+    ok, out = validate('sample.md' => entry(extra: 'superseded_by: other'), 'other.md' => entry(id: 'other'))
+    assert ok, out
+    assert_rejected "superseded_by 'missing' is not the id of another entry",
+                    'sample.md' => entry(extra: 'superseded_by: missing')
+    assert_rejected "superseded_by 'sample' is not the id of another entry",
+                    'sample.md' => entry(extra: 'superseded_by: sample')
   end
 
   def test_duplicate_keys

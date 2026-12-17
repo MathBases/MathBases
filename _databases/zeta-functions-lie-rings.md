@@ -7,6 +7,7 @@ authors:
   email: lukey@lack-of.org.uk
 area:
 - rings and algebras
+compiled_by: computed
 
 ---
 

@@ -4,6 +4,7 @@ location: "https://wstein.org/oisin/index.html"
 title: Elliptic Curves of Prime Conductor
 area:
   - number theory
+compiled_by: computed
 num_objects: 310716
 start_date: 1989
 end_date: 1990

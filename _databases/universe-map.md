@@ -6,6 +6,8 @@ authors:
   homepage: https://math.uic.edu/~gconant/
 area:
 - logic
+kind: knowledge base
+compiled_by: curated
 title: Map of the Universe
 start_date: 2013
 num_objects: 88

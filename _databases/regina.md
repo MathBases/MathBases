@@ -11,6 +11,8 @@ authors:
   homepage: https://ewpettersson.se/
 area:
 - geometric topology
+kind: collection
+compiled_by: computed
 tags:
 - knot theory
 - 3-manifolds

@@ -7,6 +7,8 @@ location: http://fungrim.org/
 title: The Mathematical Functions Grimoire
 area:
 - functional analysis
+kind: knowledge base
+compiled_by: curated
 short_description: An open source library of formulas for mathematical functions
 num_objects: 3669
 license: MIT

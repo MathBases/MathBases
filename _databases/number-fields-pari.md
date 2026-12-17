@@ -4,6 +4,7 @@ location: "https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/"
 title: Bordeaux number field tables (nftables)
 area:
   - number theory
+compiled_by: computed
 num_objects: 1153447
 size: 8392692
 is_compressed: true

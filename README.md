@@ -20,11 +20,11 @@ Files in the root directory:
 
 ### Directories
 
-* `_data`: YAML files for navigation, badges and tags.
+* `_data`: YAML files for navigation, areas, index filters (`facets.yml`), badges and tags.
 * `_databases`: the contents of the MathBases database, one file for each entry.
 * `_includes` and `_layouts`: page templates.
 * `_topics`: short expository articles about data in various areas of mathematics (currently just for algebraic geometry).
-* `assets`: the css overrides, and the logo in `assets/images`. Use `mathbases-logo.svg` (full) or `mathbases-mark.svg` (symbol only) on light backgrounds, and the `-on-navy` versions on navy.
+* `assets`: the css overrides, the index page's filter script, and the logo in `assets/images`. Use `mathbases-logo.svg` (full) or `mathbases-mark.svg` (symbol only) on light backgrounds, and the `-on-navy` versions on navy.
 
 ## Installing
 

@@ -4,6 +4,8 @@ location: "https://www.dmgordon.org/steiner/"
 title: Steiner Systems
 area:
   - combinatorics
+kind: record table
+compiled_by: curated
 short_description: "Tables of known results on Steiner systems: infinite families and the 13 known Steiner 5-designs, with links to explicit systems."
 authors:
   - name: Daniel M. Gordon

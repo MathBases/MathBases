@@ -6,6 +6,7 @@ area:
   - algebraic geometry
   - mathematical physics
   - classical analysis and ODEs
+compiled_by: computed
 searchable: true
 short_description: Searchable database of fourth-order Calabi-Yau differential operators with their invariants, instanton numbers and Yukawa couplings.
 authors:

@@ -3,7 +3,7 @@ id: hops
 location: "https://vaclavblazej.github.io/parameters/"
 title: "Hierarchy of Parameters"
 license: MIT
-code_location: "https://github.com/vaclavblazej/parameters"
+code_location: "https://github.com/vaclavblazej/parameters-code"
 start_date: 2023
 last_checked: 2026-12-16
 searchable: false
@@ -12,7 +12,7 @@ authors:
   - name: Václav Blazej
     homepage: "https://vaclavblazej.github.io/"
 badges:
-  - has_code
+  - has_code2
 area:
 - combinatorics
 kind: knowledge base

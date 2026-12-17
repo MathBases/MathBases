@@ -28,9 +28,9 @@ access:
 software:
   - Python
 badges:
-  - collaborative
-  - has_license
-  - downloadable
+  - collaborative2
+  - has_license2
+  - downloadable2
 ---
 
 An ongoing project to systematically record known theorems for various exponents appearing in analytic number theory, as well as the relationships between them.

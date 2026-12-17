@@ -13,6 +13,7 @@ format:
 num_objects: 750
 size: 15451643
 is_compressed: true
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: The partition class polynomials H_n(X) for 1 <= n <= 750, whose traces encode the partition numbers p(n).
 authors:

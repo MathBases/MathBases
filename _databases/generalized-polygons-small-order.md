@@ -10,6 +10,7 @@ access:
 format:
   - plain text
 end_date: 2003
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Lists of all known generalised quadrangles, hexagons and octagons of small order, with incidence data and automorphism group generators.
 authors:

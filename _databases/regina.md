@@ -1,6 +1,7 @@
 ---
 id: regina
 location: https://regina-normal.github.io/data.html
+date_added: 2025-06-06
 last_checked: 2026-12-16
 title: Regina - Supporting data
 authors:

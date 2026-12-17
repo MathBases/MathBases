@@ -24,6 +24,7 @@ format:
 - SageMath
 mirrors:
 - "https://github.com/bmatschke/solving-classical-diophantine-equations"
+date_added: 2025-05-09
 last_checked: 2026-12-16
 ---
 

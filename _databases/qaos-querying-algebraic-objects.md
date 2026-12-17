@@ -7,6 +7,7 @@ id: qaos-querying-algebraic-objects
 location: http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
 title: QaoS - Querying Algebraic Objects System
 accessible: false
+date_added: 2023-12-07
 last_checked: 2026-12-16
 area:
 - number theory

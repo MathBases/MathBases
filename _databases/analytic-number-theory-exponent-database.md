@@ -5,6 +5,7 @@ code_location: "https://github.com/teorth/expdb"
 title: "Analytic Number Theory Exponent Database (ANTEDB)"
 license: Apache-2.0
 start_date: 2024
+date_added: 2025-01-30
 last_checked: 2026-12-16
 short_description: "A living database of the known bounds and relations between exponents of interest in analytic number theory"
 authors:

@@ -10,6 +10,7 @@ access:
 format:
   - plain text
 num_objects: 490
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Classical modular polynomials for the modular curves X_0(N), for all levels N <= 400 and all prime levels N <= 1000.
 authors:

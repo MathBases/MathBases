@@ -6,6 +6,7 @@ license: CC-BY-4.0
 num_objects: 67
 code_location: "https://github.com/DefElement/DefElement"
 start_date: 2020
+date_added: 2025-01-07
 last_checked: 2026-12-16
 short_description: "An encyclopedia of finite element definitions"
 contact_email: defelement@mscroggs.co.uk

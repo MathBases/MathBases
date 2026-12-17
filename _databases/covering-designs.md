@@ -6,7 +6,8 @@ id: covering-designs
 location: https://dmgordon.org/covering-designs/
 mirrors:
 - "https://github.com/dmgordo/LJCR"
-- "https://doi.org/10.5281/zenodo.10779736"
+doi: 10.5281/zenodo.10779736
+date_added: 2023-12-06
 last_checked: 2026-12-16
 area:
 - combinatorics
@@ -27,6 +28,5 @@ companion_papers:
 tags:
 - covering design
 title: Covering Designs
-
 ---
 

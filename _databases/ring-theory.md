@@ -5,6 +5,7 @@ authors:
 id: ring-theory
 location: https://ringtheory.herokuapp.com/
 code_location: https://github.com/rschwiebert/RingApp
+date_added: 2023-12-06
 last_checked: 2026-12-16
 start_date: 2014
 title: Database of Ring Theory

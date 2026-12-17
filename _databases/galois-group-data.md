@@ -12,6 +12,7 @@ format:
 related:
   - id: lmfdb
     relation: feeds
+date_added: 2026-07-15
 last_checked: 2026-12-16
 short_description: Data on the transitive permutation groups that arise as Galois groups of number fields.
 authors:

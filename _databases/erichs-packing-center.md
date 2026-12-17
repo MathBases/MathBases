@@ -10,6 +10,7 @@ kind: record table
 compiled_by: curated
 format:
   - HTML
+date_added: 2025-06-06
 last_checked: 2026-12-16
 audience:
   - research

@@ -20,6 +20,7 @@ format:
 - Excel
 mirrors:
 - https://linkinfo.sitehost.iu.edu/
+date_added: 2023-12-06
 last_checked: 2026-12-16
 tags:
 - knot invariant

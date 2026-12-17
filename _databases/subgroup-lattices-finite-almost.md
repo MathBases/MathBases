@@ -19,4 +19,5 @@ mirrors:
 tags:
 - lattice (order)
 title: An Atlas of Subgroup Lattices of Finite Almost Simple Groups
+date_added: 2023-12-06
 ---

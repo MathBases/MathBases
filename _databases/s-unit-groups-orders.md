@@ -16,6 +16,7 @@ location: https://www.math.rwth-aachen.de/~Gabriele.Nebe/UnitGroupsOfOrders/
 title: (S-)Unit Groups of Orders
 num_datasets: 8
 code_location: https://www.math.rwth-aachen.de/~Gabriele.Nebe/UnitGroupsOfOrders/
+date_added: 2023-12-06
 last_checked: 2026-12-16
 searchable: false
 short_description: "A database of unit groups"

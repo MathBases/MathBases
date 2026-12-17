@@ -3,6 +3,7 @@ id: combinatorial-3-spheres-4-polytopes
 location: "https://firsching.ch/polys/inscribe/"
 mirrors:
   - "https://github.com/mo271/polytope-data"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 title: Combinatorial 3-spheres and 4-polytopes with up to 9 vertices
 area:

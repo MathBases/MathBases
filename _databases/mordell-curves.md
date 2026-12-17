@@ -11,6 +11,7 @@ format:
   - PDF
 verification: proven
 num_objects: 20000000
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: "Complete lists of integer solutions to the Mordell equations Y^2 = X^3 + k for all nonzero k with |k| <= 10^7."
 authors:

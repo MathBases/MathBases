@@ -5,6 +5,7 @@ authors:
 id: two-weight-codes
 location: http://www.tec.hkr.se/~chen/research/2-weight-codes/index.htm
 accessible: false
+date_added: 2025-05-09
 last_checked: 2026-12-16
 title: Two-Weight Codes
 area:

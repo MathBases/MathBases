@@ -10,6 +10,7 @@ searchable: true
 format:
   - plain text
 end_date: 2020
+date_added: 2026-07-15
 last_checked: 2026-12-16
 short_description: A collection of computed Markov bases of the toric ideals arising in algebraic statistics.
 authors:

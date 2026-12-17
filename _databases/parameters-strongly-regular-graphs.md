@@ -11,6 +11,7 @@ compiled_by: curated
 tags:
 - graph theory
 title: Parameters of Strongly Regular Graphs
+date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "Feasible parameter sets of strongly regular graphs on up to 1300 vertices, with what is known about existence of each."
 ---

@@ -18,6 +18,7 @@ title: LMFDB, the L-functions and modular forms database
 num_objects: 2904196308
 size: 2068983000000
 code_location: https://github.com/LMFDB/lmfdb
+date_added: 2023-12-06
 last_checked: 2026-12-16
 contact_email: lmfdb-support@googlegroups.com
 badges:

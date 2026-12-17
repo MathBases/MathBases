@@ -3,6 +3,8 @@ id: relative-difference-sets
 location: https://doi.org/10.5281/zenodo.14735633
 mirrors:
   - "https://github.com/dmgordo/relative-difference-sets"
+doi: 10.5281/zenodo.14735633
+date_added: 2026-07-15
 last_checked: 2026-12-16
 title: Relative Difference Sets
 area:

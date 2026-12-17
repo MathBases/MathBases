@@ -13,6 +13,7 @@ tags:
 - permutation pattern
 title: Database of Permutation Pattern Avoidance
 searchable: true
+date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "Phenomena characterized by avoiding a finite set of permutation patterns, searchable by pattern or keyword."
 ---

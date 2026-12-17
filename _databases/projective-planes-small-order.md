@@ -1,6 +1,7 @@
 ---
 id: projective-planes-small-order
 location: "https://ericmoorhouse.org/pub/planes/"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 title: Projective Planes of Small Order
 area:

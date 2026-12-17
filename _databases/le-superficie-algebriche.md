@@ -4,6 +4,7 @@ location: "https://superficie.info"
 title: "Le Superficie Algebriche"
 code_location: "https://github.com/superficie/superficie-algebriche"
 start_date: 2014
+date_added: 2024-06-25
 last_checked: 2026-12-16
 completeness: >
   We include all minimal surfaces not of general type. In the case of surfaces of general type, there is a reasonable base collection, but there also still many entries missing.

@@ -4,6 +4,7 @@ authors:
   homepage: https://chrisvantienhoven.nl/
 id: polygon-geometry
 location: https://www.chrisvantienhoven.nl/epg/
+date_added: 2023-12-06
 last_checked: 2026-12-16
 num_objects: 15
 references:

@@ -1,6 +1,7 @@
 ---
 id: data-3-manifolds
 location: "https://people.dm.unipi.it/petronio/data.html"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 title: Computer data on 3-manifolds
 area:

@@ -14,6 +14,7 @@ access:
   - download
 format:
   - plain text
+date_added: 2025-09-07
 last_checked: 2026-12-16
 short_description: "A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible."
 contact_email: asongofvectorsandangles@gmail.com

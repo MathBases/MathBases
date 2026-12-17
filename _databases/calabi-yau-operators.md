@@ -8,6 +8,7 @@ area:
   - classical analysis and ODEs
 compiled_by: computed
 searchable: true
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Searchable database of fourth-order Calabi-Yau differential operators with their invariants, instanton numbers and Yukawa couplings.
 authors:

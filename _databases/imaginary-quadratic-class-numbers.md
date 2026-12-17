@@ -12,6 +12,7 @@ related:
     relation: superseded by
 num_objects: 629
 end_date: 2007
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Lists of all imaginary quadratic fields with class number h for h = 1-7 and every odd h up to 23, compiled from published determinations.
 references:

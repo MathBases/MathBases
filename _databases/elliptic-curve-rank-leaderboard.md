@@ -17,6 +17,7 @@ num_objects: 9058
 related:
   - id: elliptic-curve-rank-records
     relation: overlaps
+date_added: 2026-07-14
 last_checked: 2026-12-16
 code_location: "https://github.com/icarm/elliptic-rank"
 start_date: 2026

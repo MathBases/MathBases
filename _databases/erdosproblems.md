@@ -16,6 +16,7 @@ start_date: 2025
 access:
   - search
   - download
+date_added: 2025-09-01
 last_checked: 2026-12-16
 completeness: "Contains 1221 mathematical problems inspired by Paul Erdős."
 short_description: "A collaborative database of mathematical problems inspired by Paul Erdős."

@@ -3,7 +3,8 @@ id: difference-sets
 location: "https://dmgordon.org/difference-sets/"
 mirrors:
   - "https://github.com/dmgordo/difference-sets"
-  - "https://doi.org/10.5281/zenodo.10775931"
+doi: 10.5281/zenodo.10775931
+date_added: 2026-07-14
 last_checked: 2026-12-16
 title: Difference Sets
 area:
@@ -21,8 +22,6 @@ short_description: Parameter tables and known examples of (v,k,lambda)-differenc
 authors:
   - name: Daniel M. Gordon
     homepage: "https://www.dmgordon.org/"
-references:
-  - doi: 10.5281/zenodo.10775931
 tags:
   - difference sets
   - combinatorial designs

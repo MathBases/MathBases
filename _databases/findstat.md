@@ -8,6 +8,7 @@ num_objects: 1997
 area:
 - combinatorics
 compiled_by: community
+date_added: 2023-12-06
 last_checked: 2026-12-16
 tags:
 - combinatorial statistic

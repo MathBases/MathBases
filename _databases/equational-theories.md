@@ -16,6 +16,7 @@ format:
   - plain text
   - JSON
 verification: formally verified
+date_added: 2025-01-30
 last_checked: 2026-12-16
 completeness: >
   We completely classify the relations between 4694 equational laws for magmas.

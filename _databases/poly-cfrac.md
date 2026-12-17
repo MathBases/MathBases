@@ -11,6 +11,7 @@ format:
 - PDF
 license: CC-BY-4.0
 num_objects: 1925
+date_added: 2025-05-09
 last_checked: 2026-12-16
 short_description: "1925 continued fractions with polynomial coefficients for constants and transcendental functions, given in the paper and its TeX source."
 tags:

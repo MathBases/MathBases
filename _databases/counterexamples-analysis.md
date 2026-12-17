@@ -1,6 +1,7 @@
 ---
 id: counterexamples-analysis
 location: https://openlibrary.org/books/OL7639008M
+date_added: 2024-06-25
 last_checked: 2026-12-16
 title: "Counterexamples in Analysis"
 searchable: false

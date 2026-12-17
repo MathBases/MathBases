@@ -4,6 +4,7 @@ authors:
 num_datasets: 10
 id: design
 location: https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/database/
+date_added: 2023-12-06
 last_checked: 2026-12-16
 num_objects: 2448
 title: Design Database

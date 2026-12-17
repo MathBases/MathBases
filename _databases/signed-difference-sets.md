@@ -14,6 +14,7 @@ format:
 license: CC-BY-4.0
 mirrors:
   - "https://github.com/dmgordo/signed-difference-sets"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Dataset of signed (v,k,lambda)-difference sets in finite groups, distributed as a Jupyter notebook with accompanying code.
 authors:

@@ -12,8 +12,8 @@ software:
 - SageMath
 format:
 - SageMath
-mirrors:
-- "https://doi.org/10.5281/zenodo.24377331"
+doi: 10.5281/zenodo.24377331
+date_added: 2026-11-19
 last_checked: 2026-12-16
 companion_papers:
 - "2611.26727"

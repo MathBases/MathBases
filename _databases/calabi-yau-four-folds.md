@@ -8,6 +8,7 @@ size: 149900000
 is_compressed: true
 code_location: "http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
 start_date: 2013
+date_added: 2023-12-08
 last_checked: 2026-12-16
 completeness: "The complete list of Calabi-Yau four-folds defined as complete intersections in products of projective spaces"
 searchable: false

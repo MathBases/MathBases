@@ -1,6 +1,7 @@
 ---
 id: prime-pages
 location: https://t5k.org/
+date_added: 2025-06-06
 last_checked: 2026-12-16
 code_location: https://github.com/t5kowner/t5k.org
 authors:

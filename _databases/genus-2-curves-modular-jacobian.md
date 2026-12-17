@@ -9,6 +9,7 @@ compiled_by: computed
 format:
   - HTML
 num_objects: 75
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Table of genus-2 curves over Q whose Jacobians are modular abelian surfaces, with labels and equations.
 authors:

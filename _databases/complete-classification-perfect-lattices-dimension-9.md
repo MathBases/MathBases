@@ -50,10 +50,10 @@ dimension 9 by Voronoi's algorithm" (Dutour Sikirić and van Woerden), which use
 laminated lattice Λ9 gives the densest lattice packing in dimension 9.
 
 The 2,237,251,040 perfect forms are split over 64 compressed netCDF files, perfect_0000.nc to
-perfect_0063.nc, of 2.5 GB each (160.3 GB in all). Each record holds a canonicalized perfect form, its
-minimum, a scale, a unique ID and the ID of its parent in the Voronoi graph, the order of its
-automorphism group, its number of neighbours (the exact number of adjacent perfect forms when the
-minimum is at most 58, otherwise the number of orbits under the automorphism group) and an explored
+perfect_0063.nc, of 2.5 GB each (160.3 GB in all). Each record holds a canonicalized perfect form, half its
+number of minimal vectors (minQ), a scale (its first minimum after scaling to an integral matrix), a unique ID and the ID of its parent in the Voronoi graph, the order of its
+automorphism group, its number of neighbours (the exact number of adjacent perfect forms when
+minQ is at most 58, otherwise the number of orbits under the automorphism group) and an explored
 flag.
 
 The files can be read with netCDF tools or with the Python scripts in AccessPerfectDim9Py, which download

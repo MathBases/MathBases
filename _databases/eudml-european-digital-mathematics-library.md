@@ -26,8 +26,8 @@ badges:
 ---
 
 The European Digital Mathematics Library indexes mathematical literature from a network of European institutions.
-Its statistics page reports 271,792 searchable documents from 14 collections, of which 223,723 have indexed full
-text: 265,687 articles from 339 journals, 2,574 contributions to 83 edited books, 3,531 monographs and 747 volumes of
+Its statistics page reports 271,792 searchable documents, of which 223,723 have indexed full
+text; by type there are 265,687 articles from 339 journals, 2,574 contributions to 83 edited books, 3,531 monographs and 747 volumes of
 295 multi-volume works. Publication years range from the sixteenth century to the present, with most documents from
 1951 onwards; English, French, Russian, Czech, German, Italian and Greek are the main languages.
 

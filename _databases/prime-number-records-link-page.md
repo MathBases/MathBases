@@ -14,8 +14,9 @@ short_description: "A page of links to the Prime Pages top-twenty lists and spec
 ---
 
 A single page that directs readers to the sites keeping records for particular kinds of primes,
-rather than keeping its own tables. For each category it links the Prime Pages top-twenty list
-and, where one exists, a specialist project page.
+rather than keeping its own tables. For most categories it links the Prime Pages top-twenty list
+and, where one exists, a specialist project page; Cunningham chains, bi-twins, prime gaps,
+probable primes and x^y + y^x link only to a specialist page.
 
 The categories are primes in general, Mersenne, Proth, generalized Fermat, twin, Cullen and
 Woodall (and generalized versions), Sophie Germain and Cunningham primes, Cunningham chains,

@@ -12,8 +12,9 @@ compiled_by:
 start_date: 2010
 last_checked: 2026-12-17
 completeness: >
-  Only computations made with y-cruncher are listed, and only for the 14 tracked
-  constants; unverified computations are shown but do not count as records.
+  Only computations made with y-cruncher are listed. The record table covers the 14 tracked
+  constants, and a separate list of other large computations covers further constants;
+  unverified computations are shown but do not count as records.
 short_description: "The list of verified record digit computations of pi and 13 other constants made with the y-cruncher program, with dates, record holders, timings and hardware."
 authors:
   - name: Alexander J. Yee

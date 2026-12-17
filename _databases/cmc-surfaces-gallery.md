@@ -20,8 +20,8 @@ badges:
 ---
 
 A gallery of the GeometrieWerkstatt at the University of Tübingen (Differential Geometry group) showing computed
-surfaces. Each page has rendered images and animations of a family of surfaces, a
-short explanation and references, and some pages link Java Web Start demos.
+surfaces. Each page has rendered images of a family of surfaces, a short explanation and references; some pages
+also embed Flash video animations or link Java Web Start demos.
 
 Sections:
 

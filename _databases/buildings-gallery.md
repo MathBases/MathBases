@@ -11,7 +11,7 @@ audience:
   - education
 num_objects: 3
 last_checked: 2026-12-17
-short_description: "Interactive 3D models of three Bruhat-Tits buildings, labelling each chamber by a coset representative of its stabiliser."
+short_description: "Interactive 3D models of two spherical buildings and one affine Bruhat-Tits building, labelling each chamber by a coset representative of its stabiliser."
 authors:
   - name: Bram Bekker
     homepage: "https://github.com/bekkermath"

@@ -19,7 +19,7 @@ related:
     relation: derived from
 start_date: 2022
 last_checked: 2026-12-17
-short_description: "Magma code and precomputed modular curve data that compute the adelic Galois image of any non-CM elliptic curve over Q."
+short_description: "Magma code and precomputed modular curve data that compute the adelic Galois image of a non-CM elliptic curve over Q."
 authors:
   - name: David Zywina
 companion_papers:
@@ -37,7 +37,9 @@ badges:
 Code for "Explicit open images for elliptic curves over Q". The function `FindOpenImage` takes a
 non-CM elliptic curve E over Q and returns its adelic Galois image as an open subgroup of
 GL(2, Zhat), given by its image in GL(2, Z/NZ) at its level N, with its index and its intersection
-with SL(2, Zhat). Magma 2.27 or later is needed to read the data files.
+with SL(2, Zhat). The README says that a result, when returned, is
+correct, and that the function raises an error if the curve gives an unknown exceptional rational
+point on one of certain high-genus modular curves. Magma 2.27 or later is needed to read the data files.
 
 The precomputed data files hold agreeable groups and models of the associated modular curves,
 agreeable closures and Galois images for the 81 exceptional j-invariants, and Frobenius data for

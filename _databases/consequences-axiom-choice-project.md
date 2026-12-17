@@ -29,6 +29,6 @@ Table I restricted to up to 30 chosen forms, a search for models in which given 
 the statement of any form as PDF, a word search over the forms, and a list of changes and additions since
 the book (last updated in 2006), with corrections requested by email.
 
-The host no longer answers. The Wayback Machine has the front page and the change list, but not the
-interactive queries or the TeX tables. The implication matrix and form statements also ship with the
+The host no longer answers. The Wayback Machine has the front page, the change list and the two TeX
+tables (captured in 2012), but not the interactive queries. The implication matrix and form statements also ship with the
 Choiceless Grapher source.

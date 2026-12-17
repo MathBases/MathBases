@@ -20,8 +20,8 @@ badges:
   - content_documentation
 ---
 
-A personal page in Chinese on ramified.github.io listing mathematical resources, with a one-line
-comment on each link. Its section on databases and atlases (数据库, atlas) groups links by
+A personal page in Chinese on ramified.github.io listing mathematical resources, many of the links
+with a brief comment. Its section on databases and atlases (数据库, atlas) groups links by
 area: miscellaneous tools, combinatorics and representation theory, functions, classical algebraic
 geometry and number theory, algebraic topology, and coding and design theory; it is followed by a
 list of wiki-style atlases (knots, manifolds, lattices, Lie groups, blocks of finite groups and

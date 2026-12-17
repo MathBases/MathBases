@@ -25,5 +25,5 @@ exponents, for example `2 7 + 9` for Sq²Sq⁷ + Sq⁹, and output uses the same
 supported.
 
 The calculator was written by Alex Kruckman in Racket and compiled to JavaScript with Whalesong; the
-Racket source is linked from the page. It is hosted on Aaron Mazel-Gee's site. The page also shows how
+Racket source, `adem.rkt`, is served alongside the page. It is hosted on Aaron Mazel-Gee's site. The page also shows how
 to do the same computation, and the mod p analogue, with SageMath's `SteenrodAlgebra`.

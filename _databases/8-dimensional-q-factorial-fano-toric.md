@@ -46,7 +46,8 @@ badges:
 
 Randomly generated 8-dimensional Q-factorial Fano toric varieties of Picard rank 2, split into four
 plain-text files by whether the variety has at worst terminal singularities and by the weight bound
-(7 or 10) used in generation. Each line gives a 2 x 10 weight matrix and a stability condition. The
+(7 or 10) used in generation. Each line gives a 2 x 10 weight matrix; the stability condition is the
+sum of its columns. The
 bound-7 files have 5,000,000 entries each and the bound-10 files 10,000,000 each, about 1.4 GB in
 total.
 

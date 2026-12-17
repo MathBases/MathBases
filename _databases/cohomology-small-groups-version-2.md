@@ -36,8 +36,8 @@ and marked obsolete; since 2008 the current version is Simon King's computations
 version 2 is the last version based on Carlson's test for completion and the last to include information
 on the essential ideal. Version 1 was frozen in June 2001.
 
-Groups are indexed by their number in the Small Groups library. Each group page gives the cohomology ring
-by generators and their degrees and minimal relations, notes whether these form a Gröbner basis, and says
+Groups are indexed by their number in the Small Groups library. Each group page gives basic group data
+and, where a calculation exists, the cohomology ring by generators and their degrees and minimal relations, notes whether these form a Gröbner basis, and says
 whether the calculation is complete. The site lists 292 groups (a sum over the per-order pages): 170
 2-groups up to order 256, 90 3-groups up to order 243, 23 5-groups up to order 625, 8 7-groups up to order
 343, and the group of order 13.

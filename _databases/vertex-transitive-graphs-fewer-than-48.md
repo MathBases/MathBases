@@ -51,5 +51,5 @@ vertex-transitive graphs" (J. Symbolic Comput. 101 (2020)).
 
 The deposit has one tar file per order n, `alltrans<n>.tar`, about 11.4 GB in all. Each unpacks to
 gzipped files `alltrans<n>_k=<d>.gz`, one per valency d, holding one graph per line in graph6 format,
-which SageMath reads directly with `Graph("...")`. No redundancy is removed: every valency from 0 to
-n−1 is stored, so both a graph and its complement, and disconnected graphs, are included.
+which SageMath reads directly with `Graph("...")`. No redundancy is removed: every feasible valency from 0
+to n−1 is stored, so both a graph and its complement, and disconnected graphs, are included.

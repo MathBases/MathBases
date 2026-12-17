@@ -13,7 +13,7 @@ last_checked: 2026-12-17
 completeness: >
   All known prime factors of Fermat numbers F_m. As of December 2025: 375 prime factors known,
   330 Fermat numbers known to be composite; F_0 to F_4 prime, F_5 to F_11 completely factored,
-  F_20 and F_24 composite with no known factor. Search limits on k are tabulated by range of m.
+  F_20 and F_24 composite with no known factor. Search limits on k are tabulated by range of n.
 short_description: "Wilfrid Keller's list of all known prime factors k*2^n+1 of Fermat numbers F_m, with discoverers and dates, and the factoring status of each F_m."
 authors:
   - name: Wilfrid Keller
@@ -35,6 +35,6 @@ the composite Fermat numbers with no known factor (F_20 and F_24), and every kno
 Fermat numbers with its k, n, year and discoverer.
 
 A summary gives 375 known prime factors and 330 Fermat numbers known to be composite (status of December
-2025), a count of factors by n - m, the search limits on k reached for each range of m, the full names of
+2025), a count of factors by n - m, the search limits on k reached for each range of n, the full names of
 the researchers, and references to earlier published states of the list (Robinson 1958, Wrathall 1964,
 Hallyburton and Brillhart 1975, Keller 1983). The page was last modified in November 2026.

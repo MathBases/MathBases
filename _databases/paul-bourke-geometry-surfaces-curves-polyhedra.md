@@ -30,7 +30,7 @@ many years on Paul Bourke's site. It has two parts:
   cylinders and spheres; map projections and transformations; texture tiling; periodic and aperiodic tilings;
   contouring and marching cubes; four-dimensional geometry, with coordinates for 4D polytopes.
 - Pages on individual shapes, roughly 150 of them: parametric and implicit surfaces (tori, Klein bottle,
-  Boy and Steiner surfaces, Barth sextic and decic, Kummer-type and minimal surfaces such as the catenoid,
+  Boy and Steiner surfaces, Barth sextic and decic, and minimal surfaces such as the catenoid,
   helicoid, Enneper, Scherk and Richmond surfaces), spirals and plane curves, and polyhedra (Platonic solids,
   Waterman polyhedra, parallelohedra and a set of polyhedra data files).
 

@@ -18,7 +18,7 @@ size: 12300000000
 is_compressed: true
 start_date: 2025
 mirrors:
-  - "http://atlas.graphsym.net/MinCay/mincay_2_511.tar.gz"
+  - "https://atlas.graphsym.net/MinCay/mincay_2_511.tar.gz"
 last_checked: 2026-12-17
 completeness: >
   All minimal Cayley graphs on 2 to 511 vertices (33645009 graphs). The main record holds every order except 384;

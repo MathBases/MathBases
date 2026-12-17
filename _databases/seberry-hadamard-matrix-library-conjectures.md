@@ -27,7 +27,8 @@ badges:
   - collaborative
 ---
 
-A page of Hadamard matrices, each written out as a +/- or 0/1 array on its own page:
+A page of Hadamard matrices, written out as arrays of 1 and - (or 1 and -1), mostly one per page; the 179 order-36
+matrices from Spence share a single file:
 
 - order 16: Marshall Hall's five inequivalent matrices;
 - order 20: three inequivalent matrices (Paley I and two Tonchev constructions);

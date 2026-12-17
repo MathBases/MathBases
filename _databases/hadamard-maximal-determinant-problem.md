@@ -17,9 +17,10 @@ last_checked: 2026-12-17
 completeness: >
   For order 19 the three Hadamard classes of maximal-determinant matrices are
   stated to be all of them; for order 37 the maximal determinant is proved but
-  only 100 HT-classes of solutions are listed. For orders 26, 27, 29 and 33 the
+  only 100 HT-classes of solutions are listed. For orders 26, 27 and 29 the
   files hold all solutions known to the authors for a known or conjectured
-  optimal Gram matrix.
+  optimal Gram matrix; for order 33 the giant ST-class of Solomon's matrix is
+  given only through a generator, and the files list known classes outside it.
 short_description: "Maximal-determinant {+1,-1} matrices, Gram matrices and candidate lists for orders 19, 26, 27, 29, 33 and 37, and tables of minors of maxdet matrices, accompanying papers of Brent and coauthors."
 authors:
   - name: Richard P. Brent

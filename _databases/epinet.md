@@ -12,7 +12,7 @@ access:
   - download
 searchable: true
 license: CC-BY-NC-ND-4.0
-num_objects: 14646
+num_objects: 14645
 num_datasets: 4
 related:
   - id: reticular-chemistry-structure-resource
@@ -42,7 +42,7 @@ EPINET catalogues crystalline frameworks (3-periodic nets) generated from tiling
 hyperbolic surfaces, using the hyperbolic crystallography of triply periodic minimal surfaces. Version
 3.0 (April 2022) has four searchable catalogues:
 
-- 3D Systre nets (s-nets, named sqcN): 14,646 records, each with topological data (vertices and edges
+- 3D Systre nets (s-nets, named sqcN): 14,645 records, each with topological data (vertices and edges
   per unit, transitivity, coordination sequence, Wells vertex symbol, Systre key), geometric
   embeddings, a downloadable Systre `.cgd` file, and links to RCSR and TopCryst where the net appears
   there.

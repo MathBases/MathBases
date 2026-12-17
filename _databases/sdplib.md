@@ -35,7 +35,8 @@ badges:
 
 SDPLIB 1.2 is a collection of 92 semidefinite programming test problems, all stored in the SDPA
 sparse format, which the library documents. A table gives, for each problem, the number of
-constraints m, the matrix size n and the optimal objective value computed by SDPA and cross-checked
+constraints m, the matrix size n and the optimal objective value computed by CSDP (in quadruple precision for some numerically hard
+problems) and cross-checked
 against results from the problem originators; four problems are primal or dual infeasible.
 
 The problems come from truss topology design, control and system theory, graph equipartition and

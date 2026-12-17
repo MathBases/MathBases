@@ -39,7 +39,8 @@ graph on n vertices with no r-clique and no s-independent set, which proves R(r,
 R(3,s) for s = 12, 13, 15, 17, 18, R(4,s) for s = 13 to 16 and 18 to 21, and R(7,13), R(8,12), R(8,18),
 R(9,11) and R(10,12). The notebook `verify_bounds.ipynb` checks that each matrix proves its bound.
 
-The companion directory `code` holds the AlphaEvolve-generated programs that constructed the graphs; most are
+The companion directory `code` holds the AlphaEvolve-generated programs for nine of the bounds (R(3,13), R(3,18)
+and R(4,s) for s = 13 to 16 and 18 to 20); most are
 randomized and are not guaranteed to reproduce the final graph. The files are part of Google Research's
 repository, added from 2026 onwards with the paper "Reinforced Generation of Combinatorial Structures: Ramsey
 Numbers".

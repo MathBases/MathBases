@@ -37,6 +37,6 @@ as the symmetry group, by a question-driven tree search, by location, or browsed
 thumbnails linking to PDF images.
 
 Supporting documents include a manual, lists of Islamic patterns by area and by date of first use, notes
-on sources, a statistics page and a list of additions for each version. The site was created by Brian
+on sources, a statistics page and lists of additions for recent versions. The site was created by Brian
 Wichmann and is maintained by MIT Libraries with support from the Aga Khan Documentation Center; its
 contents are licensed under CC BY-NC-SA 2.0.

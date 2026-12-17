@@ -56,4 +56,4 @@ and to maximum likelihood degrees in algebraic statistics.
   families of five polytopes (`Fano_3`, `Fano_4a`, `Fano_4b`, `Fano_4c`, `Fano_5a`).
 
 The algorithms are implemented in the Julia package EulerStratifications.jl, and the page shows how to
-reproduce each example of the paper. Code is MIT-licensed; all other content of the page is CC BY 4.0.
+reproduce each example of the paper. The code on the page is MIT-licensed and all its other content CC BY 4.0; the Julia package itself is GPL-3.0.

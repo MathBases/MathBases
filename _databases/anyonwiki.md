@@ -62,4 +62,4 @@ A wiki of data on anyon models, fusion categories and related structures. Its ma
 
 Each fusion ring has its own page, named by a formal name explained on the site. Symbolic solutions are
 available through the Anyonica (Mathematica) and TensorCategories.jl packages. The site announces a move
-to a new domain, anyonwiki.org, which did not resolve when checked.
+to a new domain, anyonwiki.org.

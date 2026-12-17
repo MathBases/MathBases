@@ -25,5 +25,5 @@ bottle and the Möbius strip. Pages combined animations with history and explana
 came with Maple, Mathematica or POV-Ray code. Students and faculty were invited to contribute
 animations.
 
-The site no longer exists: its address now redirects to the Cal State LA home page. The last
+The site no longer exists: its address now redirects to a "404 Not Found" page on the Cal State LA web server. The last
 captures of the site in the Internet Archive date from late 2016.

@@ -46,7 +46,7 @@ properties of Runge-Kutta, linear multistep, two-step Runge-Kutta and general li
 It ships coefficients of named methods. `loadRKM` loads several dozen standard Runge-Kutta methods:
 explicit ones such as RK44, Dormand-Prince, Prince-Dormand 8(7), Fehlberg, Tsitouras, Cash-Karp,
 Bogacki-Shampine and optimal SSP methods; diagonally implicit SDIRK and TR-BDF2 methods; and
-Gauss-Legendre, Lobatto and Radau IIA methods, each with a literature citation. Exactly known
+Gauss-Legendre, Lobatto and Radau IIA methods, most with a literature citation. Exactly known
 coefficients are stored as SymPy numbers. Coefficient files add high-order pairs of Feagin (10(8),
 12(10), 14(12)), Curtis and Hiroshi. Further modules provide low-storage Runge-Kutta methods and
 generators for linear multistep families (Adams-Bashforth, Adams-Moulton, Nyström, Milne-Simpson,

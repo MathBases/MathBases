@@ -33,7 +33,7 @@ companion_papers:
 badges:
   - citable
   - versioned2
-  - has_labels2
+  - has_labels
   - downloadable2
   - cas_connection3
   - has_license3

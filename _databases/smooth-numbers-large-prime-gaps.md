@@ -42,9 +42,9 @@ badges:
 
 The dataset lists the numbers n that are smooth relative to the gap to the preceding prime: with r the largest prime
 below n - 1 and p_a the largest prime-power divisor of n, it contains every n with r + p_a at most n. The description
-gives the range as 25 up to 10^15. Such n are the cases left open by an argument on invariable generation of
+gives the range as 25 up to 10^15, but the files cover 25 to 1.01 x 10^14. Such n are the cases left open by an argument on invariable generation of
 alternating groups by elements of prime and prime-power order (Guralnick, Shareshian and Woodroofe, Math. Comp.).
 
-The data is in 100 gzipped GAP files `out-k.g.gz` (97.7 MB in all), file k covering one interval of length 10^12,
+The data is in 101 gzipped GAP files `out-k.g.gz` for k = 0 to 100 (97.7 MB in all), file k covering one interval of length 10^12,
 with MD5 checksums on the record. It came from a 10-day computation on 15 cores of an Intel Xeon system with the
 authors' code, which is archived separately on Zenodo.

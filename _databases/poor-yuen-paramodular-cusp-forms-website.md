@@ -38,4 +38,5 @@ calculations.
 
 A second section gives some Fourier coefficients of paramodular newforms of weight 2 and levels
 249, 295 and 713, as Mathematica files. The host math.lfc.edu no longer serves the site; the
-Wayback Machine holds the pages and most data files.
+Wayback Machine holds the index pages and the pages and coefficient files of the nonlift levels,
+but not many of the other level pages or the Excel table.

@@ -30,7 +30,7 @@ badges:
 Algorithms for Picard curves (curves y^3 = quartic) and a small database of Picard curves over Q
 with good reduction outside two primes from {2, 3, 5, 7}. The database is a SageMath object file
 (`database/picard_database.sobj`); it is loaded through the `picard_curves` Sage package, which
-installs with `sage -pip`, and `examples_sage/inspect_database.sage` shows how to read it, including
+installs with `sage -pip`, and `database/inspect_database.sage` shows how to read it, including
 conductor information and the flag for special curves. The `paper` directory holds Magma files
 confirming results in the database. The implementation is based on "Conductor and discriminant of
 Picard curves" by Bouw, Koutsianas, Sijsling and Wewers.

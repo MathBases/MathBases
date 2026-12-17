@@ -15,5 +15,5 @@ short_description: "Former Leiden website for finding examples of rings, modules
 
 A website hosted at Leiden University for finding examples of rings, modules, schemes and morphisms
 between them having given properties, with search, advanced search, documentation and a form for
-proposing examples. The domain no longer resolves, and the only archived copy (October 2022) holds the
-front page and scripts, not the examples themselves.
+proposing examples. The domain no longer resolves, and the Wayback Machine captures (December 2021 and
+October 2022) hold only the front page and scripts, not the examples themselves.

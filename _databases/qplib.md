@@ -53,7 +53,7 @@ continuous instances.
 
 Each instance (identified as `QPLIB_NNNN`) has a page giving the files in GAMS (`.gms`), LP,
 AMPL (`.mod`) and the project's own `.qplib` format, the donor, a solution point (GDX and `.sol`)
-with its objective value and infeasibility, and statistics such as problem type, numbers of
+with its objective value and infeasibility where one is known, and statistics such as problem type, numbers of
 variables and constraints by kind, objective and constraint curvature, and eigenvalue counts. The
 documentation page defines every statistic precisely. The whole library is downloadable as one
 zip archive.

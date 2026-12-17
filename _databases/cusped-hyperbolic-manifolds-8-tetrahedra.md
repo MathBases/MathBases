@@ -27,7 +27,7 @@ related:
 badges:
   - downloadable3
   - content_documentation
-  - schema2
+  - schema
   - completeness_guarantee
   - provenance
   - data_validation

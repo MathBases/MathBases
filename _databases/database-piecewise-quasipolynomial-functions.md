@@ -34,6 +34,6 @@ badges:
   - archived2
 ---
 
-Full descriptions of some small multiplicity functions from representation theory that are piecewise quasipolynomial: each is given by a fan subdividing a cone and a quasipolynomial on each maximal cell, and is zero outside the cone. Each function is a JSON file, with SageMath Jupyter notebooks showing how to use the data and a Sage script to import it.
+Full descriptions of some small multiplicity functions from representation theory that are piecewise quasipolynomial: each is given by a fan subdividing a cone and a quasipolynomial on each maximal cell, and is zero outside the cone. Each function is a JSON file, with a SageMath Jupyter notebook showing how to use the data and a Sage script to import it.
 
 Version 0.3.0 (June 2025) has ten JSON files: Kronecker coefficients (3-2-2, 4-2-2 and reduced Kronecker 2-1-1), Littlewood-Richardson coefficients (3-2-2), and plethysm coefficients (s2, s11, s21, s111 and s3 with complete homogeneous functions, and s3 with elementary functions). The description says further families will be added.

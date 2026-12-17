@@ -12,7 +12,7 @@ format:
   - plain text
 num_datasets: 17
 last_checked: 2026-12-17
-short_description: "Files of symmetric 2-(v,k,λ) designs for 17 parameter sets from 7-3-1 to 113-49-21, complete for several of them, as incidence matrices."
+short_description: "Files of symmetric 2-(v,k,λ) designs for 16 parameter sets from 7-3-1 to 113-49-21, complete for several of them, as incidence matrices."
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
@@ -33,7 +33,8 @@ Incidence matrices of symmetric designs with small parameters, one file per para
 
 The page says which lists are complete: all 2-(31,10,3) and 2-(25,9,3) designs and all 2-(23,11,5)
 designs (from the classification of Hadamard matrices of orders 24 and 28); for 2-(27,13,6), of which
-there are 208,310, only those with nontrivial automorphism group are listed. The 61-25-10 and 66-26-10
-files hold the designs with an elementary abelian automorphism group of order 25 found with
-Pavcevic, and the 113-49-21 file a few examples from a family of designs with parameters
-(2q²+2q+1, q², q(q-1)/2).
+there are 208,310, only those with nontrivial automorphism group are listed. The first 61-25-10 file
+and the 66-26-10 file hold the designs with an elementary abelian automorphism group of order 25
+found with Pavcevic (self-dual ones and one of each dual pair); the second 61-25-10 file and the
+113-49-21 file give a few examples from a family of designs with parameters
+(2q²+2q+1, q², q(q-1)/2), for q = 5 and q = 7.

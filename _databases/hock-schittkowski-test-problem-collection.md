@@ -38,4 +38,5 @@ Schittkowski as a 2009 University of Bayreuth report.
 The download `test_probs_src.zip` contains the problems as Fortran subroutines (`PROB.FOR`, with
 gradients where available; the README notes that their correctness is not guaranteed), a test
 frame that runs all problems in a loop, reference results of the SQP code NLPQLP (`TEST.DAT`,
-with the meaning of each column given in the README), and a PDF of the problem documentation.
+with the meaning of each column given in the README), and a 2013 PDF user's guide to the problem
+subroutines.

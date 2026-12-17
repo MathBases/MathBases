@@ -38,7 +38,7 @@ Numerical tables accompanying Prähofer and Spohn, "Exact scaling functions for 
 
 - in double precision (16 digits), for s from -40 to 200 with step 1/16: the Hastings-McLeod solution u(s) of
   Painlevé II with U(s) and u'(s); V(s), v(s) and u(s)^2; the GUE Tracy-Widom distribution F_2; the GOE Tracy-Widom
-  distribution F_1; and the Baik-Rains distribution F_0 (updated 31 July 2014), each with logarithms of the density;
+  distribution F_1; and the Baik-Rains distribution F_0 (updated 31 July 2014; its table stops at s = 103.875), each with logarithms of the density;
 - to about 100 digits: the scaling function g(y) for y = 0, 1/128, ..., 8.84375, and g(y) with its first four
   derivatives for y from -8.625 to 8.625.
 

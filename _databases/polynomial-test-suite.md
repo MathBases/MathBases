@@ -18,7 +18,7 @@ format:
 num_objects: 65
 num_datasets: 3
 last_checked: 2026-12-17
-short_description: "Benchmark collection of univariate and multivariate polynomial systems, including the PoSSo test suite, each with its origin and references, in LaTeX, PostScript and Maple formats."
+short_description: "Benchmark collection of univariate and multivariate polynomial systems, including the PoSSo test suite, most with their origin and references, in LaTeX, PostScript and Maple formats."
 authors:
   - name: Dario Bini
   - name: Bernard Mourrain
@@ -37,7 +37,8 @@ solving polynomial systems, assembled under the European FRISCO project. It has 
   parallel robots and Schubert conditions);
 - further multivariate examples from the PoSSo test suite (32 entries, marked as still needing fixes).
 
-Each entry has a page giving its characteristics, the problem, a solution where known, and references for
-its origin. Entries come with LaTeX, PostScript or DVI descriptions, and many have the equations in Maple
-format. The counts above were
+Univariate entries have a page giving their characteristics, the problem, a solution and references, and
+multivariate entries a page with the system, its characteristics and references; the PoSSo entries give
+the equations only in their LaTeX and PostScript files, some with a note on their origin. Entries come with
+LaTeX, PostScript or DVI descriptions, and many have the equations in Maple format. The counts above were
 read off the index pages.

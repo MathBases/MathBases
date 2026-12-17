@@ -19,8 +19,8 @@ num_datasets: 4
 last_checked: 2026-12-17
 completeness: >
   All cuspidal eigenforms of weight one, new at their level, for levels up to 1500 (one Dirichlet character
-  from each Galois conjugacy class); dimensions of old and new spaces for levels 1 to 1500. Sage files cover
-  levels up to 1000 only.
+  from each Galois conjugacy class); dimensions of old and new spaces for levels 1 to 1500. Sage files of
+  eigenforms cover levels up to 1000 only.
 short_description: "q-expansions of all weight one cuspidal eigenforms of level up to 1500, sorted by level and by projective image, with dimensions and bases of the cusp form spaces, in Magma and Sage formats."
 authors:
   - name: Kevin Buzzard

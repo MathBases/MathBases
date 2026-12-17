@@ -17,7 +17,7 @@ license: other
 license_note: "Each entry is under a BSD-style licence (3-clause text in the archive's LICENSE file) or the GNU LGPL, as marked in its files."
 num_objects: 1065
 num_contributors: 619
-size: 70000000
+size: 106440975
 is_compressed: true
 start_date: 2004
 mirrors:
@@ -50,6 +50,6 @@ theory files, PDF documents and a BibTeX citation; the help page recommends citi
 Title. Archive of Formal Proofs, month year, URL" (ISSN 2150-914x).
 
 Entries are tested and maintained against the current stable Isabelle release; the whole archive for
-that release can be downloaded as one archive of about 70 MB, older releases are on SourceForge, and the
+that release can be downloaded as one archive of about 106 MB, older releases are on SourceForge, and the
 development version is in Mercurial repositories on Heptapod. Submission guidelines forbid `sorry` and
 require each entry to build in the current Isabelle release. The editors are listed on the About page.

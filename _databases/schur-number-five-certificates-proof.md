@@ -28,8 +28,9 @@ badges:
 ---
 
 Companion page to the AAAI 2018 paper "Schur Number Five", which proves that every 5-colouring of
-{1,...,161} contains a monochromatic solution of a + b = c, while {1,...,160} has such colourings; the
-page states there are exactly 2,447,113,088 of them, and that the proof is about 2 petabytes. The page
+{1,...,161} contains a monochromatic solution of a + b = c, while {1,...,160} has 5-colourings with no such solution; the
+page states there are exactly 2,447,113,088 of them, counted up to permutation of the colours, and
+that the proof is about 2 petabytes. The page
 provides:
 
 - the encoder Schur-encode.c and CNF formulas for 160 and 161 with five colours, palindromic and modular

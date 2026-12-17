@@ -37,7 +37,7 @@ graphs attaining them, upper bounds, constructions of large graphs and digraphs,
 (vertex-transitive, Cayley, planar, bipartite and other classes).
 
 Its tables list the Moore graphs, the orders of the largest known graphs for maximum degree up to 16 and
-diameter up to 10 (taken from Francesc Comellas's table, as accessed on 10 March 2013), the largest known
+diameter up to 10 (credited to CombinatoricsWiki, accessed on 10 March 2013), the largest known
 Cayley graphs and bipartite graphs, upper bounds and largest known orders for digraphs, and feasible
 parameters for mixed Moore graphs. The second edition (May 16, 2013) is a 92-page PDF; the first appeared
 in 2005.

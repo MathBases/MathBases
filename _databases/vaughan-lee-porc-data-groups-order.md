@@ -30,5 +30,5 @@ irreducible polynomials and non-PORC examples, together with files `p8expp.tar` 
 The paper on groups of order p^8 and exponent p (2014) proves that for p > 7 their number is
 p^4 + 2p^3 + 20p^2 + 147p + (3p + 29)gcd(p-1, 3) + 5gcd(p-1, 4) + 1246, and says that Magma programs to
 generate the groups are in `p8expp.tar` on this site. The directory now returns 404. The Wayback Machine
-holds the directory listing and the PDF papers, but no copy of `p8expp.tar` or the other data files was
-found.
+holds the directory listing, the PDF papers and the Magma file `orbitsirredpols`, but no copy of
+`p8expp.tar`, `porcprogs`, `grsps` or `pclasstwogroups/` was found.

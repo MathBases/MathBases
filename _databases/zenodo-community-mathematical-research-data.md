@@ -48,5 +48,5 @@ In December 2026 it held 12 records, among them:
 - minimal Cayley graphs on up to 511 vertices (two records);
 - rotary 4-maniplexes with rotation group of order at most 5000;
 - a snapshot of the pi-Base topology database;
-- smooth numbers in large prime gaps, with the code that produced them;
+- smooth numbers in large prime gaps, with a link to the code that produced them;
 - THODS, a semantified version of the OEIS.

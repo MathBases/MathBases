@@ -39,7 +39,8 @@ newspace, trace vectors, Atkin-Lehner signs, Hecke field polynomials, Hecke cutt
 data, CM and inner-twist information, Sato-Tate moments and trace hashes.
 
 - `mfdata_B.m.txt`: Magma data for N*k^2 <= B (B = 100, 500, 1000).
-- `mfdecomp_*`: Galois orbit decompositions for N*k <= 500 and N*k <= 1000, computed by both gp and Magma.
+- `mfdecomp_*`: Galois orbit decompositions for N*k <= 500, computed by both gp and Magma, and for N*k <= 1000,
+  computed by gp.
 - `mfdata_wt1_*` and `wt1.*`: weight one data in ranges of levels.
 - `data/`: dimension splits for weight 1 up to level 1000 and for all N*k <= 1000, and Hecke field
   polynomials for spaces of dimension at most 20.

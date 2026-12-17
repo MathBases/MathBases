@@ -43,4 +43,5 @@ files cover the multi-Regge, multi-particle factorization, self-crossing and nea
 A companion page for "Lifting Heptagon Symbols to Functions" (Dixon and Liu) gives a basis of heptagon
 functions through weight 6, trimmed coproduct tables at weights 7 and 8, the seven-point MHV and NMHV
 amplitudes through four loops, the dihedral action on the functions and their values on the CO surface.
-Both pages link to older results for the four-loop remainder and ratio functions.
+The five-loop page links to older results for the four-loop remainder and ratio functions; the heptagon
+page links to six-point results through seven loops.

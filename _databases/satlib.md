@@ -11,7 +11,7 @@ access:
   - download
 format:
   - plain text
-end_date: 2011
+end_date: 2005
 last_checked: 2026-12-17
 short_description: "Library of SAT benchmark instances in DIMACS CNF format (random 3-SAT, SAT-encoded graph colouring, planning, quasigroup and other problems), with solvers and tools."
 authors:
@@ -47,6 +47,7 @@ archive per test set, each with a description page. The benchmark suite includes
 - the DIMACS benchmark instances and the Beijing competition set, and the SAT-02 and SAT-03 competition
   benchmarks.
 
-The most recent release is version 1.4.4 of 01/05/11. The site was mirrored at TU Darmstadt and UBC
+The most recent release is version 1.4.4 of 11 May 2001 (the site writes dates as yy/mm/dd); the
+main page was last changed in 2005. The site was mirrored at TU Darmstadt and UBC
 under www.satlib.org; that domain and the Darmstadt address no longer serve SATLIB, and the UBC copy is
 the one still online.

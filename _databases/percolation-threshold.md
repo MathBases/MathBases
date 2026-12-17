@@ -23,7 +23,7 @@ badges:
   - collaborative2
 ---
 
-A Wikipedia article whose bulk is tables of best known percolation thresholds, each value with a reference. Tables
+A Wikipedia article whose bulk is tables of best known percolation thresholds, most values with a reference. Tables
 cover, among others:
 
 - two dimensions: Archimedean lattices and their duals, 2-uniform lattices, lattices with extended neighbourhoods,

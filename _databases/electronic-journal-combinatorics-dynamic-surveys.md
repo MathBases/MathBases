@@ -11,7 +11,7 @@ access:
 format:
   - PDF
   - HTML
-start_date: 1998
+start_date: 1994
 last_checked: 2026-12-17
 short_description: "The continuously revised survey articles of the Electronic Journal of Combinatorics, several of which are tables of current records and bounds."
 badges:
@@ -22,7 +22,8 @@ badges:
 
 The Dynamic Surveys section of the Electronic Journal of Combinatorics holds 28 survey articles
 (DS1 to DS28) that the authors revise over time. Each survey has its own page with the date of its
-current revision, a version history, a DOI and a "How to Cite" line; most are PDF files, a few are HTML.
+current revision, a DOI and a "How to Cite" line, and most also link a version history; most are PDF
+files, a few are HTML.
 
 Several of the surveys are in effect record tables, for example Small Ramsey Numbers (DS1), Graph
 Labeling (DS6), Venn Diagrams (DS5), Packing Unit Squares in Squares (DS7), the Dynamic Cage Survey (DS16)

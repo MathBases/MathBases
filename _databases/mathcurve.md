@@ -34,6 +34,6 @@ its equations, properties, history and figures, many of them animated. A bibliog
 recent additions are on the front page.
 
 The site is written in French, with English versions of some pages; pages carry a copyright notice in
-the names of Robert Ferréol and Jacques Mandonnet. Ferréol credits Alain Esculier (POV-Ray figures and animations), Jacques
+the name of Robert Ferréol. Ferréol credits Alain Esculier (POV-Ray figures and animations), Jacques
 Mandonnet (figures and animations), Robert March (illustrations), Pierre Lambert and others, and invites
 readers to tell him when they disagree with a name he has given to an unnamed shape.

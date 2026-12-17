@@ -18,4 +18,4 @@ badges:
   - content_documentation
 ---
 
-The user chooses the dimension of the ambient projective space (1 to 10), the number of equations and their degrees. The page then computes in the browser the table of dimensions h^i(X, O_X(r)) for a range of Serre twists, the Hodge diamond, the polyvector parallelogram and the twisted Hodge diamond of the complete intersection X. The JavaScript source is public on GitHub (repository created in 2014); no licence is stated there.
+The user chooses the dimension of the ambient projective space (1 to 10), the number of equations and their degrees. The page then computes in the browser the table of dimensions h^i(X, O_X(r)) for a range of Serre twists, the Hodge diamond, the polyvector parallelogram and the twisted Hodge diamond of the complete intersection X. The JavaScript source is public on GitHub (repository created in 2014); the twisted Hodge number code is under GPL-3.0, and no licence is stated for the rest.

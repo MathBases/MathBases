@@ -32,6 +32,6 @@ GitHub repository. Data are grouped into folders:
 - `3d_rectangular` (4 listed) and `3d_irregular` (a table of sets from several publications);
 - `misc`: other problems, such as combined vehicle routing and container loading.
 
-Each folder README gives the source publication with DOI and a short description for every dataset, and
-each dataset folder documents its file format. Contributions are made by pull request; the repository is
+Each folder README gives a short description of its datasets, for most of them with the source
+publication and its DOI, and many dataset folders document their file format. Contributions are made by pull request; the repository is
 released under CC0 1.0.

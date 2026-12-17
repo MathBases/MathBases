@@ -34,8 +34,8 @@ badges:
 LODA is an assembly language, a computational model and a tool for mining programs that compute integer
 sequences. The loda-programs repository holds the programs for sequences of the On-Line Encyclopedia of
 Integer Sequences, one `.asm` file per sequence named by its A-number and grouped in directories by
-thousands (`oeis/000/A000045.asm`). Each file starts with comments giving the sequence name, who
-submitted the program and the first terms, followed by the program. Most programs were generated
+thousands (`oeis/000/A000045.asm`). Each file starts with comments giving the sequence name and the
+first terms (in many files also who submitted the program), followed by the program. Most programs were generated
 ("mined") with the loda-cpp and loda-rust miners, many of them through volunteer computing on BOINC,
 and new findings are committed continuously. Programs are checked against the OEIS terms, by default the
 first 1,000 terms and up to 100,000 for sequences listed in `full_check.txt`.

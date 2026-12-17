@@ -18,7 +18,7 @@ format:
   - binary
 verification: formally verified
 num_objects: 88664064
-size: 243000000
+size: 253804251
 is_compressed: true
 code_location: "https://github.com/bbchallenge"
 mirrors:

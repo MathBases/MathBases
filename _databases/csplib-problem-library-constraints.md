@@ -43,8 +43,8 @@ instances towards structured problems. The site reports 98 problems in 17 subjec
 sequences, Golomb rulers, all-interval series, social golfers, nonograms, Costas arrays, timetabling and
 scheduling problems, and others).
 
-Each problem has a page with its specification, data files, known results, references and models in
-various constraint languages, a JSON record and a BibTeX citation naming its proposer. The Essence
-specifications of all problems can be downloaded as one zip file. The site is built from a GitHub
+Each problem has a page with its specification, a JSON record and a BibTeX citation naming its proposer,
+and, where available, data files, known results, references and models in various constraint languages.
+The site is built from a GitHub
 repository, through which updates and corrections are submitted as issues or pull requests. Content is
 under CC BY 4.0.

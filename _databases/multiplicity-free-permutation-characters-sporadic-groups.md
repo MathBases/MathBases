@@ -44,4 +44,4 @@ their automorphism groups, with a list of errata (for M12.2, HS, HS.2 and ON).
 The data file, part of the GAP Character Table Library, defines MULTFREEINFO, which encodes the
 characters, and the function MultFreePermChars, which computes detailed data from it. A second file
 provides GAP 4 versions of the functions MultFreeFromTOM and MultFree printed in the paper. Examples
-of use are given in HTML and DVI.
+of use are given in HTML (the linked DVI version no longer loads).

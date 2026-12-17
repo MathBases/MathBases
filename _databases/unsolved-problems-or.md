@@ -27,6 +27,6 @@ search (including symmetric rendezvous on a line), search for a randomly moving 
 release of stochastic jobs to uniform machines, inserted idle time in stochastic scheduling on parallel machines, Berry's
 conjecture for Bernoulli bandits, and Ruckle's conjecture for accumulation games.
 
-Each problem has a short statement, references, and notes on progress (for example Kamihigashi's counterexamples to
+Each problem has a short statement, and most have references and notes on progress (for example Kamihigashi's counterexamples to
 property B of the bomber problem). The notes were last revised in 2011 with later additions; readers can leave comments
 at the end of the page.

@@ -45,5 +45,5 @@ holds the statistics of the paper, root data and the input of the ballmapper plo
 The README states that data up to 18 crossings (over 50 GB) was computed but is not
 included. The calculations ran for about four months on the Katana cluster at UNSW, mostly
 for the B1 invariant; the JavaScript evaluator for B1 is in the repository. An interactive
-website shows statistics, root plots and ballmapper plots, and the README lists an erratum
-for the paper.
+website shows statistics, root plots and ballmapper plots, and the README has an erratum
+section for the paper (empty so far).

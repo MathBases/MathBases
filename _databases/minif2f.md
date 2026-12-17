@@ -49,4 +49,4 @@ each, formalized in Lean (3), Metamath and Isabelle; 165 problems per split are 
 Each problem has a unique name (for example `imo-1990-p3`, `aime-1983-p2`, `mathd-algebra-125`, following
 conventions explained in the README) and a file per formal system with the statement and optionally
 example proofs; the Lean statements are collected in `valid.lean` and `test.lean`. The repository was
-archived (made read-only) in 2023.
+archived (made read-only) in 2026.

@@ -33,8 +33,8 @@ records the best putative solutions to them. The problems are of two kinds: mult
 (MGA) problems (Cassini 1, GTOC 1) and MGA-1DSM problems with one deep-space manoeuvre per leg
 (TandEM with 50 instances, Messenger reduced and full, Cassini 2, Rosetta, SAGAS).
 
-Each problem page gives the decision variables with their box bounds, the constraints, and the
-solutions submitted, in chronological order, with author, affiliation, date, objective value,
-decision vector and algorithm; some problems are marked as solved. New better solutions can be
+Each problem page gives the decision variables with their box bounds and the constraints, and lists
+the submitted solutions in chronological order with credits, date and objective value, and usually
+the decision vector and the algorithm used; some problems are marked as solved. New better solutions can be
 submitted by e-mail. The objective functions are provided as code in C++ (GTOPtoolbox), MATLAB and
 Python (through PaGMO/PyGMO 1.x), which the page says is no longer maintained.

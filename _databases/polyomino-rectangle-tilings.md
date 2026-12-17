@@ -10,7 +10,7 @@ format:
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20221015174022/https://cflmath.com/Polyomino/"
-end_date: 2007
+end_date: 2019
 last_checked: 2026-12-17
 short_description: "Known prime rectangles tiled by rectifiable polyominoes of sizes 3 to 15, with a bibliography of rectifiable polyominoes and a collection of boxable polycubes."
 authors:
@@ -23,5 +23,6 @@ rectangle, the known prime rectangles, one page per polyomino,
 together with a comprehensive bibliography. A box collection lists boxable polycubes in ASCII form. The page also links Reid's papers on Klarner systems,
 tile homotopy groups, tiling with similar polyominoes and related problems.
 
-The pages were last updated between 2005 and 2007. The domain now redirects to an unrelated
+The main pages carry update dates of 2005 and 2007; the bibliography was last updated in 2015 and the
+box collection is dated June 2019. The domain now redirects to an unrelated
 advertising site; the Internet Archive holds copies of the pages.

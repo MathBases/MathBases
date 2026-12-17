@@ -9,7 +9,7 @@ kind: knowledge base
 compiled_by: community
 format:
   - HTML
-num_objects: 39
+num_objects: 42
 last_checked: 2026-12-17
 short_description: "Wiki companion to the Complexity Zoo listing computational problems with their complexity-class memberships, best algorithms and relations."
 authors:
@@ -19,11 +19,11 @@ badges:
   - collaborative2
 ---
 
-The Complexity Garden is the companion to the Complexity Zoo: a wiki page listing 39 rigorously defined
-computational problems, grouped as graph-theoretic, satisfiability, isomorphism, algebraic, set and
+The Complexity Garden is the companion to the Complexity Zoo: a wiki page listing 42 rigorously defined
+computational problems (its header still says 39), grouped as graph-theoretic, satisfiability, isomorphism, algebraic, set and
 uncategorized problems (for example SAT, Graph Isomorphism, Integer Factorization, Matrix Multiplication,
-Permanent, 3SUM). Each entry gives the problem, its best known algorithms, its memberships in complexity
-classes, and related problems, with references to the Zoo's bibliography.
+Permanent, 3SUM). Entries give the problem and, for most, its best known algorithms and its memberships in
+complexity classes; a few also list related problems. References point to the Zoo's bibliography.
 
 The page is maintained by Hunter Monroe as gardener and explains how to add a new problem in the preferred
 format.

@@ -42,10 +42,10 @@ badges:
 
 Calabi-Yau complete intersections of dimension up to five arising from nef-partitions in fake
 weighted projective spaces, in 14 JSONL files CYCI_d_s.jsonl by dimension d (3 to 5) and codimension
-s, 123 MB in all. Each entry is a triple [Q, mu, md]: the degree matrix Q of the ambient fake weighted
+s, 123 MB in all. Each line is a JSON object with keys Q, mu and md: the degree matrix Q of the ambient fake weighted
 projective space (columns are the classes of its torus-invariant prime divisors), the torsion orders
 mu of its class group in invariant-factor form, and the multidegree md of the relations. Entries for
-threefolds add a fourth component with the Hodge numbers (h11, h21) and the Euler characteristic.
+threefolds add a fourth key, hd, with the Hodge numbers (h11, h21) and the Euler characteristic.
 
 The 5-dimensional hypersurfaces are left out to limit file size, since they are redundant with the
 classification of 6-dimensional reflexive simplices (Zenodo record 17296449). The data were generated

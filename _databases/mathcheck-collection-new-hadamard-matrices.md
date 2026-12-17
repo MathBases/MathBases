@@ -9,7 +9,7 @@ compiled_by: computed
 software:
   - Magma
 accessible: false
-code_location: "https://bitbucket.org/cbright/mathcheck2"
+code_location: "https://github.com/curtisbright/mathcheck2"
 last_checked: 2026-12-17
 short_description: "Hadamard matrices found by the SAT+CAS system MathCheck2 that are pairwise inequivalent and not in Magma's Hadamard matrix database."
 authors:

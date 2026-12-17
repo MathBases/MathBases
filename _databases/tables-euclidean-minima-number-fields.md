@@ -21,8 +21,8 @@ badges:
 Pierre Lezowski's tables, built to study the norm-Euclideanity of number fields. The SQLite database
 behind the page holds 17,560 number fields of degrees 2 to 8, of which 15,675 are
 norm-Euclidean. For each field it records the signature, discriminant, class number, a defining
-polynomial, the Euclidean minimum (exact and approximate), and the critical points where the minimum is
-attained, grouped into orbits under the unit group. A second table holds 840 fields of class number
+polynomial, the Euclidean minimum (exact and approximate), and the number and list of critical points
+where the minimum is attained. A second table holds 840 fields of class number
 greater than one.
 
 The page was a search form over the database by signature, discriminant and class number. When checked

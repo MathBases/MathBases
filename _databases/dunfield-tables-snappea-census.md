@@ -35,10 +35,11 @@ ships with SnapPea, each indexed by census name (m003, m004, ...):
   of 2-generator 1-relator groups and certified by Lackenby's taut ideal triangulations, with additional data
   from Mark Bell's twister; when the first Betti number is one the topological type of the fiber is given.
   Each line gives the manifold, its fibering status, the methods used and the fiber type.
-- Cyclic Dehn surgeries and, more generally, finite surgeries: for each manifold, the list of slopes. These
+- Cyclic Dehn surgeries and, more generally, finite surgeries: one line per manifold with its list of slopes
+  (the cyclic list covers 4587 census manifolds, the finite list only the 1199 m and s manifolds). These
   lists are not known to be complete but are thought to be close to it.
 - A-polynomials of a few census manifolds, computed over the finite field of order 31991 rather than the
   rationals, so the author warns that they may not be quite right.
 
-The fibering table was first published in 2003 and last revised in January 2015; the two fibering methods were
+The fibering table replaces an earlier, incomplete list (corrected in August 2003) and was last revised in January 2015; the two fibering methods were
 run independently and their results compared.

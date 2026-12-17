@@ -28,9 +28,9 @@ badges:
 A collection of nets for building paper models of polyhedra, grouped by type: Platonic solids, Archimedean
 solids, Kepler-Poinsot polyhedra, other uniform polyhedra, compounds, pyramids (concave, truncated, dipyramids),
 prisms and antiprisms (concave and twisted), kaleidocycles and other models. The alphabetical index lists
-347 model pages.
+351 models, which point to 157 model pages.
 
-Each model page gives the numbers of faces, edges and vertices, a short description, and one or more PDF nets
+Most model pages give the numbers of faces, edges and vertices and a short description; every page has one or more PDF nets
 (for example plain, large, or multicoloured versions) to print and assemble. There are indexes by type, by
 name, by picture and by number of faces, an instructions page and video tutorials. The site is available in
 several languages.

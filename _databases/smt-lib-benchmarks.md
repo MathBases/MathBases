@@ -14,7 +14,6 @@ start_date: 2002
 mirrors:
   - "https://doi.org/10.5281/zenodo.24841427"
   - "https://doi.org/10.5281/zenodo.24842359"
-  - "https://www.starexec.org/starexec/secure/explore/spaces.jsp?id=239"
 last_checked: 2026-12-17
 short_description: "The standard library of Satisfiability Modulo Theories benchmarks in the SMT-LIB language, released yearly on Zenodo."
 authors:
@@ -43,7 +42,8 @@ Since 2023 each yearly release is deposited on Zenodo, split into non-incrementa
 (from 2026) non-incremental higher-order benchmarks. Within a release, benchmarks are grouped by
 logic (for example `QF_AUFLIA`, `BV`, `LIA`) into `tar --zstd` archives; the 2026 non-incremental
 record has 96 files. The size given here is the compressed total of the three 2026 records.
-Releases from 2013 to 2023 are on StarExec. The contributor and licence of each benchmark are
+The site points to StarExec for the releases from 2013 to 2023, but on 2026-12-17
+starexec.org did not resolve. The contributor and licence of each benchmark are
 recorded in the metadata fields of the benchmark file.
 
 New benchmarks are submitted through the benchmark-submission repository on GitHub.

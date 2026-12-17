@@ -22,7 +22,7 @@ authors:
   - name: Manjul Bhargava
   - name: Lenhard Ng
 last_checked: 2026-12-17
-completeness: "Problems and solutions for every competition from 1985 to 2026; results summaries for most years."
+completeness: "Problems for every competition from 1985 to 2026, solutions from 1995 on; results summaries for most years."
 short_description: "Unofficial archive of William Lowell Putnam Competition problems, solutions and results from 1985 to the present."
 badges:
   - downloadable
@@ -34,8 +34,9 @@ badges:
 ---
 
 Kiran Kedlaya's unofficial archive for the William Lowell Putnam Mathematical Competition. For
-each year from 1985 to 2026 it gives the problem statements (verbatim from the competition) and
-solutions compiled by Manjul Bhargava, Kiran Kedlaya and Lenhard Ng, each in TeX and PDF. For
+each year from 1985 to 2026 it gives the problem statements (verbatim from the competition), and
+from 1995 on solutions compiled by Manjul Bhargava, Kiran Kedlaya and Lenhard Ng, each in TeX and
+PDF. For
 most years there are also results: transcriptions or scans of the printed results summaries up to
 2016, and from 2017 the MAA's announcement of winners, with HTML score statistics until 2024.
 

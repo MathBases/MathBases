@@ -20,7 +20,7 @@ badges:
 ---
 
 A site on prime-number puzzles, run by Carlos Rivera since 23 May 1998 and updated every Saturday. It is
-organised into numbered puzzles (beyond 1290), problems (about 80) and conjectures (beyond 115), a
+organised into numbered puzzles (beyond 1290), problems (93) and conjectures (beyond 115), a
 collection of twentieth-century puzzles, and pages on contributors. Each puzzle page states the question and
 then collects readers' solutions, computations and record results, credited to their senders.
 

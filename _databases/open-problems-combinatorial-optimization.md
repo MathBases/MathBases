@@ -18,6 +18,6 @@ badges:
   - content_documentation
 ---
 
-A list of open problems compiled by Stephen Hedetniemi (Clemson University) in September 1998 from the Clemson Algorithms Seminar and discrete mathematics conferences. The problems are on eight pages: algorithms and complexity, broadcasting and gossiping, problems on chessboards, coloring and partition, cycles and Hamiltonian cycles, domination, irredundance and independence, general graph theory, and miscellaneous.
+A list of open problems compiled by Stephen Hedetniemi (Clemson University) in September 1998 from the Clemson Algorithms Seminar and discrete mathematics conferences. The preface divides the problems into eight types: algorithms and complexity, broadcasting and gossiping, problems on chessboards, coloring and partition, cycles and Hamiltonian cycles, domination, irredundance and independence, general graph theory, and miscellaneous. The first seven have their own pages; the miscellaneous page no longer loads.
 
 Most problems are stated in the Garey and Johnson format for decision problems; "open" means that the complexity is unknown to the compiler. Originators and dates are given where known, with few literature citations. The site carries a notice that it is preserved for historical reference and no longer maintained.

@@ -60,6 +60,6 @@ each with a page giving the parametrizations and invariants.
 
 Each model has an identifier encoding the number of leaves, cycles and other structure, explained on the
 notation page. Data can be downloaded per model as YAML (LaTeX strings) and as OSCAR `.mrdi` files for
-`SmallPhylogeneticModel` and `SmallGroupBasedModel`, or all at once; the computations are done in OSCAR.
+`SmallPhylogeneticModel` and `SmallGroupBasedModel`; the computations are done in OSCAR.
 The site succeeds the 2007 Small Phylogenetic Trees catalogue. Its repository states that the data are
 released under CC-BY-SA and the website code under MIT.

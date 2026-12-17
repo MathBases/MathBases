@@ -34,7 +34,8 @@ A plain directory of files, described in a README, accompanying Cassels and Flyn
 - `kummer`: defining equation of the Kummer surface, the biquadratic forms and the duplication law.
 - `local`: the formal group, local coordinates and the formal exponential and logarithm up to degree 7.
 - `maple`: Maple programs for the group law on divisors and for checking results of the book.
-- `bruinflynn`, `flynngrattoni` and other folders: files from computations in joint papers on covers of hyperelliptic curves.
+- `bruinflynn`: files from computations in Bruin and Flynn's joint papers on covers of hyperelliptic curves.
+- `flynngrattoni`: a page and PARI/GP code supplementing Flynn and Grattoni's article on descent via isogeny on elliptic curves with large rational torsion.
 - `rank.tables`: ranks of Jacobians whose computations have been published.
 
 The directory also holds lecture material, a list of typos in the book and older files marked as out of date.

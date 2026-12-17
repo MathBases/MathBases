@@ -48,4 +48,5 @@ polygons (SAP), kept in one GitHub repository with a separate branch per lattice
   hexagonal lattices, with exact terms followed by approximate terms, a Maple worksheet for the
   numerical analysis, and the Fortran (including OpenMP) enumeration code for the rhombus case.
 
-Each file is a plain-text list of coefficients by size; the branch READMEs describe the files.
+The data files are plain-text tables of coefficients by size (with extra index columns for the
+end-to-end distributions and the double-layer walks); the branch READMEs describe the files.

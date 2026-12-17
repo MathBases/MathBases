@@ -29,8 +29,8 @@ badges:
 
 A page of triply periodic minimal surfaces computed with the Surface Evolver. Each surface is made by evolving
 its fundamental region, usually a polygon in one of Coxeter's kaleidoscopic cells, and then displaying copies
-under the symmetry group. For each surface the page shows images of the fundamental region and of unit cells,
-describes the symmetry and labyrinth structure, and links the Evolver datafile (`.fe`); surfaces made through
+under the symmetry group. For most surfaces the page shows images of the fundamental region or of unit cells,
+briefly describes the structure or symmetry, and links the Evolver datafile (`.fe`); surfaces made through
 the adjoint construction need an extra command file, and many need a shared file of cube transformations. About
 40 datafiles are linked.
 

@@ -1,7 +1,7 @@
 ---
 id: census-4-manifold-triangulations-up-six
 location: "https://github.com/davelofa/Census6Pentachora"
-title: Census of 4-manifold triangulations with up to six pentachora
+title: Census of closed orientable 4-manifold triangulations with up to six pentachora
 area:
   - geometric topology
 kind: dataset
@@ -15,10 +15,10 @@ format:
   - plain text
 last_checked: 2026-12-17
 completeness: >
-  The Regina census of triangulated 4-manifolds with 2, 4 or 6 pentachora,
+  The Regina census of closed orientable triangulated 4-manifolds with 2, 4 or 6 pentachora,
   sorted into PL-spheres, non-spheres, and a list of complexes the heuristic
   could not classify.
-short_description: "Isomorphism signatures of all triangulated 4-manifolds with up to six pentachora, sorted into PL-spheres, non-spheres and unclassified cases."
+short_description: "Isomorphism signatures of all closed orientable triangulated 4-manifolds with up to six pentachora, sorted into PL-spheres, non-spheres and unclassified cases."
 authors:
   - name: Davide Lofano
 companion_papers:
@@ -35,7 +35,7 @@ badges:
   - collaborative
 ---
 
-The census of all 4-manifold triangulations with up to six 4-simplices (pentachora) was generated with
+The census of all closed orientable 4-manifold triangulations with up to six 4-simplices (pentachora) was generated with
 Regina 6.0.1 (`tricensus -4 -t 6 -f -o -i -s out.sig`). Each triangulation is given by its Regina isomorphism
 signature, in directories for 2, 4 and 6 pentachora and files for PL-spheres, non-spheres and complexes
 that could not be classified.

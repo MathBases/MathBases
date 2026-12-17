@@ -11,7 +11,7 @@ access:
   - download
 format:
   - plain text
-num_objects: 681
+num_objects: 675
 size: 26721
 is_compressed: true
 last_checked: 2026-12-17
@@ -42,7 +42,7 @@ domain of the reflection group (the first being the number of vectors found by V
 the number of cusps. Every such genus has class number one, and a parallel file `Gramn` gives a Gram matrix
 of the lattice, in the same order.
 
-The archive covers n = 3 to 19 and n = 21, 681 genera in all (203 for n = 3, decreasing to a single genus for
+The archive covers n = 3 to 19 and n = 21, 675 genera in all (202 for n = 3, decreasing to a single genus for
 n = 21). The case n = 4 is due to C. Walhorn and n = 5 to I. Turkalj; the lists for n > 5 were compiled by
 R. Scharlau and M. Kirschmer and are complete under the assumption that the determinant has no prime divisor
 above 19, which the authors state they will prove in a forthcoming paper.

@@ -62,7 +62,7 @@ Henry Cohn's index of record tables in discrete geometry, each on its own page:
 - numerical solutions of the spinless modular bootstrap, equivalently the linear programming bound for
   sphere packing.
 
-Every row cites references for its lower and upper bounds, and readers are asked to report
+The record tables cite references for their bounds, and readers are asked to report
 improvements. The sphere packing, kissing number, stealth and harmonic energy tables are archived in
 MIT's DSpace repository, several with explicit coordinates, and the pages ask that the DSpace handle be
 used when citing a table.

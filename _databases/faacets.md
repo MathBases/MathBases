@@ -42,7 +42,7 @@ companion paper. The site no longer resolves; an archived copy from January 2025
 
 The database has three parts, stored as YAML files in the GitHub repository `faacets-data`:
 
-- `canonical`: inequalities in canonical form, numbered from 1 (48 files);
+- `canonical`: inequalities in canonical form (48 files, numbered 0 to 47);
 - `pubs`: inequalities as published in the literature, close to the original notation (64 files);
 - `solved`: some completely solved local polytopes (123 files).
 

@@ -28,8 +28,8 @@ badges:
   - collaborative2
 ---
 
-For each integer from 1 to 9999 there is a page listing its unique properties (statements true of that number
-alone) and its common properties, drawn from a list of 49 named properties such as prime, abundant, Carmichael,
+For each integer from 1 to 9999 there is a page listing its common properties and, where there are any, its
+unique properties (statements true of that number alone), drawn from a list of 49 named properties such as prime, abundant, Carmichael,
 Fibonacci, happy, Smith, untouchable and vampire. Each common property is defined on the property list page,
 with the first ten examples and the number of such integers below 10,000, and each number page shows its
 neighbours in every sequence it belongs to.

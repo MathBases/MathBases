@@ -24,8 +24,9 @@ badges:
 ---
 
 TSPLIB is a library of sample instances for the traveling salesman problem and related problems, collected
-from various sources. Each problem class has its own page with downloadable gzipped instances, a complete
-archive, and a table of optimal solutions or best known values:
+from various sources. Each problem class has its own page with downloadable gzipped instances and a complete
+archive, and every class except the Hamiltonian cycle problems has a table of optimal solutions or best
+known values:
 
 - symmetric TSP (107 instances), with optimal tours for some of them
 - Hamiltonian cycle problem (9 instances)

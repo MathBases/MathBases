@@ -14,7 +14,7 @@ format:
   - GAP
   - plain text
 last_checked: 2026-12-17
-short_description: "Files of irreducible regular matroids, given by representing 0/1 vectors, indexed by two size parameters up to 15."
+short_description: "Files of irreducible regular matroids, given by representing integer vectors, indexed by two size parameters up to 15."
 authors:
   - name: Mathieu Dutour Sikirić
     homepage: "https://mathieudutsik.github.io/"

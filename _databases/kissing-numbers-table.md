@@ -35,5 +35,5 @@ their ratio, and references for both. It was first based on the lower bounds in 
 Lattices and, before that, on Tables I.2(a) and I.2(b) of Conway and Sloane's *Sphere packings, lattices and
 groups*, and it is updated as bounds improve.
 
-The data is archived in DSpace@MIT (handle 1721.1/153312) as a PDF table and a plain-text file of bounds; the
-page asks that citations use that handle.
+The data is archived in DSpace@MIT (handle 1721.1/153312) as a PDF table, a plain-text file of bounds and a
+22.7 MB plain-text file of explicit kissing configurations in dimensions 1 to 24; the page asks that citations use that handle.

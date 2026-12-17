@@ -32,7 +32,7 @@ Results computed with the Orthogonal Array package (OApackage), a C++ library wi
 generating and analysing orthogonal arrays and designs. The orthogonal array pages give, for series OA(N; t;
 s1^a1 ...) of run size N, strength t (2 to 8) and pure or mixed levels, the numbers of non-isomorphic arrays for
 each number of factors, computed by the algorithm of Schoen, Eendebak and Nguyen (J. Combin. Des. 2010); each
-series page also gives the best generalized wordlength pattern and offers the GMA arrays as .oa files. The full
+series page also gives the best generalized wordlength pattern, and most offer the GMA arrays as .oa files. The full
 arrays, several GB for the larger series, are available from the authors on request.
 
 The conference design pages count isomorphism classes of conference designs (2m x k matrices with entries 0 and +-1)

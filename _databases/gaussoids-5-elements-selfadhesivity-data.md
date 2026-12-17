@@ -49,6 +49,6 @@ selfadhesion are candidates for new inference rules for Gaussian conditional ind
 also gives the 1224 selfadhesive structural semigraphoids on 4 elements and a Mathematica notebook for the
 4x4 matrix of Example 1.
 
-All files are archived in the Max Planck Digital Library's Keeper service, compressed with zstd. The page
+All files are archived in the Max Planck Digital Library's Keeper service, the large text files compressed with zstd. The page
 documents the CInet Perl modules (bundled for download) and the solvers they use (CaDiCaL, nbc_minisat_all,
 SoPlex), the commands for each step, and the running time and memory of each computation.

@@ -50,7 +50,7 @@ approximation, and generation" (Phys. Rev. D 109 (2024)). The folder `Data` hold
 - `Partition/`: 6-weight systems grouped by every combination of the properties IP, reflexivity,
   intradivisibility and transversality
 
-Records have the form `[[w_1,...,w_n], sum of weights, [h^{1,1}, h^{1,2}, ..., h^{2,2}, ...], chi]`.
+Records in the 7- and 8-weight files have the form `[[w_1,...,w_n], sum of weights, [h^{1,1}, h^{1,2}, ..., h^{2,2}, ...], chi]`.
 `Definitions.py` and an example notebook compute exact and approximate Hodge numbers and the Euler number
 of any weight system, and check intradivisibility; the other scripts run the statistical analysis,
 neural-network and symbolic regression, and PCA from the paper.

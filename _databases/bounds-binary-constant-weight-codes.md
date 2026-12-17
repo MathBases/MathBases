@@ -34,7 +34,7 @@ badges:
 A(n,d,w) is the maximum number of binary words of length n and weight w at mutual Hamming distance at least d. The page
 gives tables of known lower and upper bounds for d = 4, 6, ..., 18, one table per (d,w), with exact values where they
 are known. Many lower bounds link to a plain-text file listing an explicit code (one codeword per line as a 0/1
-string); about 770 such files are linked from the page.
+or hexadecimal string, or as group generators and orbit representatives); about 770 such files are linked from the page.
 
 Each entry is labelled with its source: the 1990 table of Brouwer, Shearer, Sloane and Smith, Agrell-Vardy-Zeger
 upper bounds, semidefinite programming bounds of Schrijver, Kim-Toan and Polak, tables for 29 to 63 coordinates by

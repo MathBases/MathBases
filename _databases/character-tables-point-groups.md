@@ -19,7 +19,7 @@ last_checked: 2026-12-17
 searchable: true
 completeness: >
   The web pages cover the axial point groups C_n, C_nv, C_nh, D_n, D_nh, D_nd and S_n with
-  principal axis up to 32-fold, and the cubic and icosahedral groups T, T_d, T_h, O, O_h,
+  principal axis up to 128-fold, and the cubic and icosahedral groups T, T_d, T_h, O, O_h,
   I and I_h; the downloadable file contains all character tables up to n = 128.
 short_description: "Character tables of the three-dimensional point groups used in chemistry, with symmetry-adapted functions, product tables and correlation tables computed in the browser."
 authors:
@@ -36,8 +36,9 @@ badges:
 
 The site gives character tables for the discrete three-dimensional point groups used in
 molecular chemistry and spectroscopy: the axial families C_n, C_nv, C_nh, D_n, D_nh, D_nd and
-S_2n, plus the cubic and icosahedral groups. The index page links one page per group, named by
-its Schoenflies symbol, for principal axes up to 32-fold. Following chemical convention,
+S_2n, plus the cubic and icosahedral groups. There is one page per group, named by
+its Schoenflies symbol, for principal axes up to 128-fold; the index page lists those up to
+32-fold and the others are reached through its search field. Following chemical convention,
 complex irreducible representations are combined into real reducible ones.
 
 Each page lists the order, generators, alternative names and properties of the group, the

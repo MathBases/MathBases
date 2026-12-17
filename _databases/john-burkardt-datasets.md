@@ -16,7 +16,7 @@ format:
   - plain text
 num_datasets: 158
 last_checked: 2026-12-17
-short_description: "158 small dataset directories for testing numerical software: quadrature rules, sparse grids, quasi-random sequences, meshes, optimization test problems and assorted data."
+short_description: "An index of 158 small dataset directories for testing numerical software: quadrature rules, sparse grids, quasi-random sequences, meshes, optimization test problems and assorted data."
 authors:
   - name: John Burkardt
 badges:
@@ -24,7 +24,7 @@ badges:
   - content_documentation
 ---
 
-An index of 158 dataset directories assembled by John Burkardt, each with its own page describing the files and their format. Most are small text files intended for testing and teaching numerical software. They include:
+An index of 158 dataset directories assembled by John Burkardt, most with their own page describing the files and their format (12 of the linked pages, including the face-image directories, now return 404). Most are small text files intended for testing and teaching numerical software. They include:
 
 - quadrature rules: 22 directories of one- and multidimensional rules (Gauss-Legendre, Hermite, Laguerre, Jacobi, Gegenbauer, Clenshaw-Curtis, Patterson, rules on triangles, tetrahedra, pyramids and wedges), stored as weight, abscissa and region files;
 - sparse grid rules of many types and sphere rules (Lebedev, designs, maximum-determinant points);

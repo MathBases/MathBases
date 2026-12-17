@@ -19,7 +19,7 @@ authors:
   - name: René F. Swarttouw
 references:
   - paper: "R. Koekoek and R. F. Swarttouw. The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. Report 98-17, Faculty of Technical Mathematics and Informatics, Delft University of Technology, 1998."
-  - arxiv: math/9602214
+  - arxiv: "math/9602214"
   - doi: 10.1007/978-3-642-05014-5
 badges:
   - content_documentation

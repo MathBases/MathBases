@@ -17,12 +17,12 @@ badges:
   - provenance
 ---
 
-yoyo@home wraps existing distributed computing projects for BOINC. Its mathematical subprojects are ECM
-factoring for several factoring projects, sieving for the Conjectures 'R Us Sierpinski/Riesel effort
-(finished), M queens, optimal Golomb rulers of length 28 (via distributed.net), the search for a perfect
+yoyo@home wraps existing distributed computing projects for BOINC. Its current mathematical subprojects are ECM
+factoring for several factoring projects and sieving for the Conjectures 'R Us Sierpinski/Riesel effort;
+finished ones are M queens, optimal Golomb rulers of length 28 (via distributed.net), the search for a perfect
 cuboid and its variants, Collatz path records for starting values up to 10^20, the search for odd weird
 numbers towards 10^28, checking the Graham-Sloane harmonious labelling conjecture for small trees, and
 minimal equal sums of sixth powers (Euler (6,2,5)).
 
 Results pages list the ECM factors found (date, user, project, number, B1 bound, factor and its digits,
-sortable and paged) and the Euler (6,2,5) solutions, and each subproject has a progress page.
+sortable and paged) and the Euler (6,2,5) solutions, and most subprojects have a progress page.

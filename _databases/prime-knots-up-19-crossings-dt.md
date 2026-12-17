@@ -26,13 +26,13 @@ authors:
 badges:
   - downloadable2
   - has_code2
-  - content_documentation2
+  - content_documentation
   - provenance
 ---
 
 A collection of knot data for experiments: tables of DT codes for all prime knots with crossing number at
 most 19 and several knot polynomials. There is one page per invariant (Jones, HOMFLY-PT, Khovanov), each
-explaining the invariant and listing xz-compressed files split by crossing number, alternating (`a`) or
+listing xz-compressed files split by crossing number, alternating (`a`) or
 non-alternating (`n`), and hyperbolic, torus or satellite type (for example `11a_hyp_homfly.tar.xz`); the
 Jones page also offers a single archive of all files. Khovanov files are CSV; files over 30 MB use maximum xz
 compression.

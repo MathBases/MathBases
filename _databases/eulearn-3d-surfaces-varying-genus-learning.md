@@ -12,7 +12,7 @@ format:
   - plain text
   - CSV
 license: MIT
-num_objects: 3301
+num_objects: 3300
 size: 16582269973
 code_location: "https://github.com/appliedgeometry/EuLearn_db"
 start_date: 2025
@@ -44,7 +44,7 @@ recognising topology. Each surface is a tubular neighbourhood, with a sinusoidal
 Lissajous or Fibonacci curve with self-intersections (a singular knot); the number of self-intersections fixes
 the genus. The surfaces are extracted with Marching Cubes from a scalar field on a 101 × 101 × 101 grid.
 
-The data is organised by genus, from 0 to 10, with about 300 surfaces per genus (3,301 in all). Each surface
+The data is organised by genus, from 0 to 10, with 300 surfaces per genus (3,300 in all). Each surface
 comes as four files: the raw Marching Cubes mesh and a Laplacian-smoothed mesh (STL), the scalar field (plain
 text) and the radius profile along the curve (plain text). File names encode the genus, curve type, frequencies,
 phases, radius-variation parameters and voxel resolution, and the dataset card explains the convention. The

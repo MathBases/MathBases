@@ -22,8 +22,6 @@ short_description: "The library of Mizar articles, about 1,500 texts of mathemat
 authors:
   - name: Association of Mizar Users
     homepage: "https://mizar.uwb.edu.pl/sum/"
-mirrors:
-  - "https://mizar.org/"
 references:
   - url: "https://mizar.uwb.edu.pl/version/current/html/"
   - url: "https://mizar.uwb.edu.pl/fm/"

@@ -36,9 +36,9 @@ A list of more than 200 NP optimization problems arranged in the twelve categori
 Johnson (graph theory, network design, sets and partitions, storage and retrieval, sequencing and
 scheduling, mathematical programming, algebra and number theory, games and puzzles, logic, automata and
 language theory, program optimization, miscellaneous). Each entry gives the problem name, instances,
-feasible solutions and measure, then a "good news" part with the best approximation result, a "bad
-news" part with the strongest non-approximability result, comments, and the closest problem in Garey
-and Johnson. Results are cited to a common bibliography.
+feasible solutions and measure, and optionally a "good news" part with the best approximation result, a
+"bad news" part with the strongest non-approximability result, comments, and the closest problem in
+Garey and Johnson. Results are cited to a common bibliography.
 
 The introduction defines NPO, the approximation classes (APX, PTAS, FPTAS and others) and the
 reductions used. The compendium is also part of the book "Complexity and Approximation"; the site states

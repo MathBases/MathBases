@@ -42,5 +42,5 @@ Matthew Sheen.
 
 The gallery moved from suki.ipb.ac.rs/3body to three-body.ipb.ac.rs. On 2026-12-17 the old
 address redirected to Šuvakov's personal home page, where /3body/ was an empty page, and
-three-body.ipb.ac.rs redirected to an unrelated site; archived copies remain on the Wayback
+three-body.ipb.ac.rs returned a server error; archived copies remain on the Wayback
 Machine.

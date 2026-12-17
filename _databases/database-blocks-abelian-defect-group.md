@@ -14,7 +14,7 @@ format:
   - plain text
 num_objects: 1031
 last_checked: 2026-12-17
-short_description: "Hypertext indices to data sheets for 1031 p-blocks with abelian defect group (p = 3, 5, 7, 11, 13), sorted by invariants and linked by Morita equivalences, built to study Broué's conjecture."
+short_description: "Hypertext indices to data sheets for 3-, 5- and 7-blocks with abelian defect group (1031 blocks according to the documentation), sorted by invariants and linked by Morita equivalences, built to study Broué's conjecture."
 authors:
   - name: Mary Schaps
   - name: Ayala Bar-Ilan
@@ -35,7 +35,7 @@ A collection of data sheets for p-blocks with abelian (mainly elementary abelian
 connection with Broué's abelian defect group conjecture. The documentation states that the database contains
 1031 blocks. The main indices are for 3-, 5- and 7-blocks, sorted by the number k(B) of ordinary characters
 and l(B) of simple modules, then by the diagonal of the Cartan matrix and by the reduced degrees of the
-ordinary characters; further indices cover 11- and 13-blocks.
+ordinary characters. The documentation also lists indices of 11- and 13-blocks, but those pages no longer load.
 
 Each data sheet is a short text file giving the group, its order, its number in the GAP 4.2 character table
 library, the prime, block number, defect, k(B), l(B), the automizer, the Cartan diagonal, the reduced

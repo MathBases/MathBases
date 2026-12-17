@@ -29,7 +29,7 @@ authors:
   - name: Markus Kirschmer
     homepage: "https://www.math.uni-bielefeld.de/~mkirschm/"
 badges:
-  - downloadable2
+  - downloadable
   - cas_connection2
   - schema2
   - content_documentation2
@@ -48,7 +48,8 @@ for number fields, elements, diagonal forms and modules:
 - all one-class genera of maximal integral lattices of rank at least 3;
 - all unimodular lattices of rank at least 3 over number fields other than Q with mass at most 1/2.
 
-Each file comes with a `ReadEntry` function or worked Magma examples that produce the lattices as Magma
+The page documents `ReadEntry` functions or worked Magma examples that produce the lattices as Magma
 objects. The ternary lattices of class number one and two are given on the companion page of quaternion
 orders. The link to the list of maximal lattices points to an old RWTH Aachen address that now
-returns 404; the file `maxgen.m` is in the same directory as the others.
+returns 404; the file `maxgen.m` is in the same directory as the others. The file of binary forms
+(`res_orth2Q.m`) returned 404 when checked.

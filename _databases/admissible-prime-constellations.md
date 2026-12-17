@@ -26,7 +26,6 @@ badges:
   - downloadable3
   - content_documentation2
   - completeness_guarantee
-  - data_validation
 ---
 
 A page by Tomás Oliveira e Silva (results dated July 14, 2015) on admissible constellations (0, a_2, ...,

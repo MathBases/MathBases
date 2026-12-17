@@ -37,9 +37,9 @@ badges:
 
 LeanExplore indexes the declarations of a selection of Lean 4 packages (currently Batteries, CSLib, FLT,
 FormalConjectures, Init, Lean, Mathlib, PhysLean and Std) and lets users search them by formal statement
-or informal description. Ranking combines semantic embeddings (of the Lean code, docstrings,
-AI-generated informal translations and declaration names), BM25 lexical scores and a PageRank-style
-importance score.
+or informal description. Ranking fuses BM25 scores on declaration names with semantic search over
+embeddings of AI-generated informal descriptions, boosts declarations that top results depend on, and by
+default reranks the leading candidates with a cross-encoder.
 
 Besides the website, the `lean-explore` Python package gives a remote API client, a command-line
 interface and an MCP server for use with AI assistants; the hosted endpoint is rate-limited to 30

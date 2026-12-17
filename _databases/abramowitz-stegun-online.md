@@ -27,7 +27,6 @@ authors:
 mirrors:
   - "https://numerical.recipes/aands/"
   - "https://iopb.res.in/~somen/abramowitz_and_stegun/"
-  - "https://www.math.hkbu.edu.hk/support/aands"
 related:
   - id: dlmf
     relation: overlaps

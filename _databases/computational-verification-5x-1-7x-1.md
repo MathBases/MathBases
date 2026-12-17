@@ -27,7 +27,6 @@ badges:
   - content_documentation2
   - completeness_guarantee2
   - provenance
-  - data_validation
 ---
 
 Results of Tomás Oliveira e Silva's verification of two generalisations of the 3x+1 conjecture. T_5(x) is

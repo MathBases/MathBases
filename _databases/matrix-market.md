@@ -51,9 +51,9 @@ The site states that it holds 482 individual matrices and 25 matrix generators, 
 Harwell-Boeing Sparse Matrix Collection (Release I), Yousef Saad's SPARSKIT collection and the Nonsymmetric
 Eigenvalue Problem (NEP) collection of Bai, Day, Demmel and Dongarra, plus contributed matrices.
 
-Each matrix and generator has its own page with its properties, structure plots and downloads in the
-Matrix Market exchange format (coordinate and array variants) or Harwell-Boeing format, mostly
-gzip-compressed. Matrices can be browsed by collection, name or generator and searched by properties
+Each matrix has its own page with its properties, structure plots and downloads in the Matrix Market
+exchange format (coordinate and array variants) or Harwell-Boeing format, mostly gzip-compressed; each
+generator has a page describing its properties. Matrices can be browsed by collection, name or generator and searched by properties
 (problem type, field, nonzero structure, symmetry, shape), application area and contributor. I/O routines
 are provided in C, Fortran and MATLAB. The project went online in February 1996 and is marked by NIST as
 in minimal maintenance; the latest news item is from 2006.

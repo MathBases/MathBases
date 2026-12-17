@@ -33,7 +33,7 @@ relations, nonlinearity, and commutative presemifields and semifields, with nota
 
 The tables section lists known APN functions: infinite families of APN power functions and quadratic APN polynomials,
 known instances in dimensions 7 and 8, CCZ-inequivalent representatives of the known families up to dimension 11, Walsh
-spectra and CCZ-invariants of all known APN functions in dimensions 7 and 8, switching classes, and other classifications,
+spectra of all known APN functions in dimension 8, CCZ-invariants of those in dimensions 7 and 8, switching classes, and other classifications,
 plus differential uniformity of power functions up to dimension 13. A Magma code page provides routines (APN test, Walsh
 transform, CCZ-equivalence, Γ- and Δ-rank) and text files producing lists of quadratic APN functions in dimensions 7 and 8.
 Pages also list people, books, papers and conferences in the field.

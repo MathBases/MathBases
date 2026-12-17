@@ -17,7 +17,7 @@ last_checked: 2026-12-17
 completeness: >
   All (0,2)-graphs of valency at most 8: 438 graphs, of which 167 are bipartite (semibiplanes) and the rest are
   nonbipartite, by the classifications in the two companion papers.
-short_description: "All 438 (0,2)-graphs (rectagraphs and semibiplanes) of valency at most 8, with adjacency lists, automorphism group sizes, 2-ranks and spectra."
+short_description: "All 438 (0,2)-graphs of valency at most 8, including the semibiplanes and rectagraphs, with adjacency lists, automorphism group sizes, 2-ranks and spectra."
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"

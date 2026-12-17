@@ -46,8 +46,8 @@ Brauer tables come from the Modular Atlas project. Individual contributions are 
 "InfoText" of each table.
 
 An HTML table of contents lists all table names (about 2,300 in version 1.3.11) by group order,
-with a details page for each table that links to the ATLAS of Group Representations and to the
-database of decomposition matrices. Differences between versions are listed in HTML, PDF and in a
+with a details page for each table that links, where applicable, to the ATLAS of Group
+Representations and to the database of decomposition matrices. Differences between versions are listed in HTML, PDF and in a
 GAP-readable JSON file. The package page also offers a JSON file of known orthogonal discriminants
 of irreducible characters of almost simple groups.
 

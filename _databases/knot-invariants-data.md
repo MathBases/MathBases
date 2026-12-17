@@ -14,7 +14,7 @@ size: 7100000000
 is_compressed: true
 start_date: 2025
 last_checked: 2026-12-17
-short_description: "CSV tables of Alexander, Jones, HOMFLYPT and Theta polynomials, knot Floer homology and Khovanov homology for tabulated knots up to 17 crossings."
+short_description: "CSV tables of Alexander, Jones, HOMFLYPT and Theta polynomials, knot Floer homology and Khovanov homology for tabulated knots up to 17 crossings (HOMFLYPT and Theta up to 15)."
 authors:
   - name: Davide Gurnari
     orcid: "https://orcid.org/0000-0002-3668-8711"

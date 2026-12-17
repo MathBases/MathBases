@@ -31,7 +31,7 @@ badges:
 A link hub maintained by the PIs of the NSF Focused Research Group on Cut-and-Paste Methods in Algebraic
 K-theory. Pages cover category theory and higher categories, spectra, infinite loop spaces, simplicial
 methods, spectral sequences and computations, vector bundles and topological K-theory, algebraic
-K-theory, equivariant stable homotopy theory and chromatic homotopy theory. Each page lists video
-courses, lecture notes, and papers and books, with authors and years.
+K-theory, equivariant stable homotopy theory and chromatic homotopy theory. Each page lists lecture notes
+and papers and books, with authors and years; most pages also list video courses.
 
 Suggestions for additional resources can be sent through a form linked from the front page.

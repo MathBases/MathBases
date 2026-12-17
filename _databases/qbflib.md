@@ -32,10 +32,11 @@ badges:
 
 A collection of instances, solvers and tools for quantified Boolean formula (QBF) satisfiability, meant as a
 uniform test bed for the empirical evaluation of QBF solvers. The problem suite has more than 13,000 instances,
-downloadable as a single archive (about 10 GB compressed) in QDIMACS, QCIR and DQDIMACS formats; the
+downloadable in QDIMACS format as a single archive (about 10 GB compressed); the site also links
+repositories of the instances in QCIR and DQDIMACS formats. The
 QDIMACS 1.1 input and output standard is documented on the site. A browsable version of the older library is
 also kept.
 
 The site lists known QBF solvers and keeps the pages, datasets and raw results of the QBF evaluations
 (QBFEVAL 2004-2022) and links to the QBF Galleries. New instances, solvers and tools can be submitted by email.
-The library is hosted at the University of Sassari.
+The library is maintained by Luca Pulina at the University of Sassari.

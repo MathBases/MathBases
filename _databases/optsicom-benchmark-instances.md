@@ -25,10 +25,11 @@ badges:
 ---
 
 The Optsicom project (University of Valencia and Universidad Rey Juan Carlos, coordinated by
-Rafael Martí and Abraham Duarte) keeps one page per optimization problem. Each page gives the
-problem definition, the state-of-the-art heuristics, the benchmark instance sets used in the
-literature with a description of their origin and size, downloadable zip archives of the
-instances, and spreadsheets of best known values and computational comparisons.
+Rafael Martí and Abraham Duarte) keeps one page per optimization problem. A typical page gives
+the problem definition, the state-of-the-art heuristics, the benchmark instance sets used in the
+literature with a description of their origin and size, downloadable archives of the instances,
+and spreadsheets of best known values and computational comparisons. A few pages have no
+spreadsheet, and the max-min diversity page currently shows only the project overview.
 
 The home page lists 24 problems, among them max-cut, linear ordering (LOLIB), maximum diversity
 (MDPLIB), maximally diverse grouping, max-min diversity, antibandwidth, bandwidth coloring,

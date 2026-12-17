@@ -44,7 +44,7 @@ recommended file, `new-joe-kuo-6.21201`, gives direction numbers obtained with s
 dimension 21201; companion files use criteria D(5) and D(7). These were last updated on 16 September 2010,
 replacing files posted before June 2010 that had undesirable properties.
 
-Five older files from an earlier version of the search (up to dimensions 3900 to 7600) and the set from the
+Four older files from an earlier version of the search (up to dimensions 3900 to 7600) and the set from the
 2003 ACM TOMS paper (up to dimension 1111) are also provided. Each plain-text file has columns d, s, a, m:
 the dimension, the degree of the primitive polynomial, the integer encoding its coefficients, and the list
 of initial direction numbers. A table compares the dimension at which each t-value first occurs for the

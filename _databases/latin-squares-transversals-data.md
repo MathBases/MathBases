@@ -35,7 +35,7 @@ badges:
 
 Data from three papers of Wanless with McKay and McLeod (the number of transversals in a Latin square),
 with Egan (Latin squares with restricted transversals) and with Ghafari (Latin squares whose
-transversals intersect in unusual ways). Files, in Wanless's Latin square text format, give:
+transversals intersect in unusual ways). The files, all but the last two in Wanless's Latin square text format, give:
 
 - Latin squares without transversals of orders 2, 4, 6 and 8, and confirmed bachelor squares of orders
   up to 9;

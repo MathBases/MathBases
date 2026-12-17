@@ -39,4 +39,4 @@ below 10^14, or one of the known even perfect or sociable cycles with smallest m
 The finite components are given as text files with one component per line, and as images for the first and
 third cases. For numbers whose component is potentially infinite, the files record an odd number m and
 indices j, k with s^k(n) = s^j(m), one line `n:k=m:j` each. The file for all even numbers below 10^9 is
-4.5 GB compressed with xz (16 GB uncompressed); the other files are under 1 MB.
+4.5 GB compressed with xz (16 GB uncompressed); the other text files are under 1 MB.

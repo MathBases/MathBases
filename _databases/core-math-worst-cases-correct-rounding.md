@@ -40,6 +40,6 @@ rounding (arguments whose function value lies closest to a rounding boundary) ne
 function, in files named after the function with extension `.wc`. The repository holds 72 such files: 41 for
 binary64, 16 for binary128, 10 for binary80 and 5 for binary32 (bivariate functions such as atan2, hypot and pow).
 
-Each file states in a comment the number of identical bits of its worst cases and whether symmetries were used to
-reduce the number stored. The worst cases are mostly computed with the BaCSeL tool. The files carry the project's MIT
+Most files state in a comment the number of identical bits of their worst cases (eleven, mostly binary128 ones, do
+not), and some say whether symmetries were used to reduce the number stored. The worst cases are mostly computed with the BaCSeL tool. The files carry the project's MIT
 licence header.

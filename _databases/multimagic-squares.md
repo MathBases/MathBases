@@ -30,6 +30,6 @@ and cover the smallest bimagic, trimagic, tetramagic and pentamagic squares, bim
 magic squares of squares, cubes and higher powers, multiplicative and additive-multiplicative squares,
 perfect and multimagic cubes and hypercubes, construction methods and multimagic series.
 
-An "Enigmas" page lists twelve open problems on small magic squares (3x3 to 6x6) with prizes, and an
-"Unsolved problems" page lists further questions. The site has a news list since 2002 and a bibliography;
+An "Enigmas" page lists twelve prize problems on small magic squares and cubes, seven of them still open
+(all on squares from 3x3 to 6x6), and an "Unsolved problems" page lists further questions. The site has a news list since 2002 and a bibliography;
 it was last updated in December 2026.

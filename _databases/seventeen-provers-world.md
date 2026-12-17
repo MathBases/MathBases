@@ -27,7 +27,7 @@ badges:
 A comparison of proof assistants through one theorem: the irrationality of the square root of two,
 formalized in HOL Light, HOL4, ProofPower, Mizar, PVS, Coq, Matita, Otter/Ivy, Isabelle/Isar, Alfa/Agda,
 ACL2, PhoX, IMPS, Metamath, Theorema, Lego, Nuprl, Omega, B method and Minlog. Each formalization is linked
-with the name of its author, and all source files can be downloaded as a single archive.
+with the name of its author, and most of the source files can also be downloaded as a single archive.
 
 The page notes that some of the files might not work with the latest version of the corresponding
 system; it was last modified on 2007-02-27. A book with the same title appeared in

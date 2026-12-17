@@ -16,13 +16,13 @@ software:
 format:
   - plain text
   - SQLite
-num_objects: 32905
+num_objects: 81190
 code_location: "https://github.com/Udopia/gbd"
 searchable: true
 last_checked: 2026-12-17
 short_description: "Queryable database of SAT, MaxSAT and pseudo-Boolean benchmark instances with instance features, families, authors, results and competition tracks, identified by content hashes."
 authors:
-  - name: Markus Iser
+  - name: Ashlin Iser
   - name: Christoph Jabs
 related:
   - id: sat-competitions

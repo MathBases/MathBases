@@ -30,5 +30,5 @@ for instance the single basic order-3 square and examples from the 880 basic ord
 magic-star section is largely the author's own work on orders 5 to 14.
 
 The site began on Geocities in 1998 and moved to this domain in 2009, absorbing the author's earlier
-hypercube and tesseract sites. The domain expired in 2022 and now redirects to a parking page; the
-Internet Archive holds copies of the site up to early 2022.
+hypercube and tesseract sites. Its hosting lapsed in late 2021, the domain expired in 2022 and now
+redirects to a parking page; the Internet Archive holds copies of the site up to October 2021.

@@ -42,5 +42,6 @@ Data pages give, for each Schubert problem, the flag variety, the number of inst
 failures, with a link to the detailed results. The lower-bounds page reported 344,509,000 instances of 756 Schubert
 problems, using about 550 GHz-years.
 
-The site now returns 404. The Wayback Machine holds the project pages and the lower-bounds results table; the per-problem
-data pages and the Secant and Monotone Secant data pages were not found in the archive.
+The site now returns 404. The Wayback Machine holds the project pages, the lower-bounds results table and a 2014
+capture of the Secant results table; the per-problem data pages and the Monotone Secant data pages were not found in
+the archive.

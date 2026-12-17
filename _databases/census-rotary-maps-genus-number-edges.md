@@ -56,7 +56,7 @@ The data comes in three parts:
 - skeletons: spreadsheets describing the underlying graphs of all rotary maps, and of all polyhedral
   rotary maps, with at most 3000 edges, and a Magma package to construct them.
 
-Maps are named RM[m;k] (the k-th map on m edges). Column description pages define each spreadsheet
+In the census by number of edges, fully regular maps are named RM[m;k] and chiral maps CM[m;k] (the k-th map on m edges); in the census by genus, names such as C11.3 give the kind of map, the genus and an index. Column description pages define each spreadsheet
 column (genus, orientability, type {p,q} and Petrie length, solvability of the automorphism group,
 numbers of vertices, edges and faces, multiplicities, invariance under the Wilson operators and more),
 and description pages document the functions of the Magma packages.

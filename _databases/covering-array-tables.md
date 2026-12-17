@@ -17,7 +17,7 @@ related:
 last_checked: 2026-12-17
 completeness: >
   Best known upper bounds on CAN(t,k,v) for strengths t = 2 to 6 and v = 2 to 25 symbols, for every k up to
-  20000 (t = 2) or 10000 (t = 3 to 6). Only explicit constructions are counted; sources are not given.
+  20000 (t = 2) or 10000 (t = 3 to 6). Only explicit constructions are counted; constructions are labelled, but without references.
 short_description: "Charles Colbourn's tables of the best known upper bounds on covering array numbers CAN(t,k,v) for strengths 2 to 6 and up to 25 symbols, with construction labels."
 authors:
   - name: Charles J. Colbourn

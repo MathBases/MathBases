@@ -33,5 +33,5 @@ computations on them. The repository holds five JSON files, two of them bzip2-co
 - `undetermined-interval-exchange-transformation`;
 - `boshernitzan-conjecture`: checks of assertions of the Boshernitzan conjecture for each surface.
 
-Each record carries a timestamp of the run; the timestamps seen range from 2020 to 2022. The repository has no
+Each record in the four result files (not `surface`) carries a timestamp of the run; the timestamps seen range from 2020 to 2022. The repository has no
 README or licence; the meaning of the files is documented only through the flatsurvey code.

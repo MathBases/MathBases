@@ -19,8 +19,8 @@ num_objects: 112
 size: 1574439
 start_date: 2023
 last_checked: 2026-12-17
-completeness: "All simple trivalent (cubic) graphs with 4, 6, 8, 10 and 12 vertices, as taken from the House of Graphs cubic graph lists."
-short_description: "Edge lists of the simple trivalent graphs with up to 12 vertices and the bases of their graph curve matroids, readable in Macaulay2."
+completeness: "All connected simple trivalent (cubic) graphs with 4, 6, 8, 10 and 12 vertices, as taken from the House of Graphs cubic graph lists."
+short_description: "Edge lists of the connected simple trivalent graphs with up to 12 vertices and the bases of their graph curve matroids, readable in Macaulay2."
 authors:
   - name: Alheydis Geiger
   - name: Kevin Kühn
@@ -48,8 +48,8 @@ Auxiliary data for the paper "Graph curve matroids" by Geiger, Kühn and Vlad. A
 defined on the vertex set of a graph and describes hyperplane sections of degenerate canonical curves;
 for 2-connected trivalent graphs it is identically self-dual.
 
-The page gives one file per vertex count (4, 6, 8, 10, 12) with the edge sets of the simple trivalent
-graphs, taken from the House of Graphs, and a matching file with the bases of each graph's graph curve
+The page gives one file per vertex count (4, 6, 8, 10, 12) with the edge sets of the connected simple
+trivalent graphs, taken from the House of Graphs, and a matching file with the bases of each graph's graph curve
 matroid. The i-th entry of a graph file corresponds to the i-th entry of the matroid file. The files
 hold 1, 2, 5, 19 and 85 graphs respectively (112 in all), and are read with Macaulay2's `value get`.
 The Macaulay2 code that computes a graph curve matroid, and code that constructs a single basis

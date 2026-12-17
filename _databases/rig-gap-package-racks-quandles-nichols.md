@@ -35,7 +35,7 @@ badges:
   - has_license2
   - content_documentation
   - completeness_guarantee2
-  - provenance2
+  - provenance
   - collaborative
 ---
 

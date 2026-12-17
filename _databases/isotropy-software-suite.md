@@ -49,4 +49,4 @@ several tables:
   extensions (2011 version), as spreadsheets and data files.
 - ISOSPACEGROUP: interactive display of information about space groups.
 
-Each tool and table has a version history and its own citation instructions.
+Most tools and tables have a version history and their own citation instructions.

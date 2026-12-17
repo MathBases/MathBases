@@ -32,5 +32,5 @@ ABZ09, SWV01 to SWV15 and YN01 to YN04). For each instance the table gives its s
 the lower and upper bounds with a code for the source of each bound, and a link to the solution
 achieving the upper bound, given as the processing order of jobs on each machine.
 
-All solutions of a set can be downloaded as one archive, as can the Demirkol and extra instances (the
-Taillard instances are linked from Taillard's site). New upper bounds can be submitted through the site. The pages were last updated in December 2026.
+The Demirkol and extra instances can be downloaded as archives (the Taillard instances are linked from
+Taillard's site). New upper bounds can be submitted through the site. The pages were last updated in December 2026.

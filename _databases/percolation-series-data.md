@@ -30,4 +30,5 @@ for percolation on the square lattice:
 - perimeter polynomials for site percolation and for bond percolation;
 - high-density size moments (orders 0, 1 and 2) for site percolation and for bond percolation.
 
-The branch README names each file. The files were uploaded in July 2022.
+The branch README describes the files (it lists the order-1 size-moment file twice and does not
+name the order-2 files). The files were uploaded in July 2022.

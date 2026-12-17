@@ -31,8 +31,8 @@ badges:
 ---
 
 A page of generator matrices accompanying five papers by Iliya Bouyukliev (published as Boukliev) and coauthors.
-Each paper has its own plain-text page listing the codes it constructs, each headed by its dimension, length and
-parameters [n,k,d] and followed by the generator matrix: optimal ternary codes of dimension 6, quaternary codes of
+Each paper has its own page listing generator matrices of the codes it constructs (on the first three, each code
+is headed by its dimension, length and parameters [n,k,d]): optimal ternary codes of dimension 6, quaternary codes of
 dimension 5, all optimal codes of dimension 4 over GF(5), codes with a cyclotomic description, and binary codes of
 dimension 8 built from subgroups of the multiplicative group of GF(2^8).
 

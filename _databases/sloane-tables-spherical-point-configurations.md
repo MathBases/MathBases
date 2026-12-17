@@ -53,7 +53,7 @@ value of the configuration and names the coordinate file:
 - N-point spherical t-designs in 3 dimensions for N up to 100, with symmetry group and description
   (`des3-N-t.txt`);
 - maximal-volume arrangements of N points (`maxvol3-N.txt`);
-- minimal-energy clusters of hard spheres in dimensions 3 and 4 (`clust-n-N.txt`);
+- minimal-energy clusters of hard spheres in dimensions 3 and 4 (`clust3-N.txt`, `clust4-N.txt`);
 - packings, coverings and maximal-volume arrangements with icosahedral symmetry, with one point per orbit
   (`ipack3-N.txt`, `icov3-N-i-j.txt`, `imaxvol3-N-i-j.txt`).
 

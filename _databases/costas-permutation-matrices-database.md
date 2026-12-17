@@ -44,7 +44,8 @@ folder holds plain-text files with one array per line, written as a permutation 
 - `costas_NxN.txt`: all Costas arrays of order N, for N up to 20;
 - `orbits_NxN.txt`: the equivalence classes under the dihedral group D4, each given by its
   lexicographically smallest array;
-- `costas_(N-1)xN.txt`: the arrays of order N with the entry 1 removed;
+- `costas_(N-1)xN.txt` (N from 3 to 14): lists that the README describes as similar to the previous
+  ones but without the entry 1;
 - `counts.csv` and `labels.csv`.
 
 The README tabulates the number of arrays for orders 1 to 14 and of D4 classes for orders 1 to 20 (for

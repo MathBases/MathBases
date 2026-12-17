@@ -15,7 +15,7 @@ access:
 format:
   - plain text
   - CSV
-num_objects: 17226
+num_objects: 16752
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153543"
 last_checked: 2026-12-17
@@ -46,7 +46,7 @@ badges:
 
 The table lists the best spherical codes known, configurations of N points on the unit sphere in
 dimension n that maximise the minimal angle between points, for n from 3 to 32 and N up to 1024, with
-a few exceptions in dimensions 52 and 64; it currently has 17,226 entries. Cases known to be optimal are
+a few exceptions in dimensions 52 and 64; it currently has 16,752 entries. Cases known to be optimal are
 marked. For each code the table gives the cosine of the minimal angle as a rigorous upper bound rounded
 up to twelve decimal places, references and notes, and in some cases the minimal polynomial of the
 cosine, in which case a code with this exact angle has been proved to exist.

@@ -33,8 +33,8 @@ badges:
 DAMM documents physical mathematical models (plaster, string, wire and mechanical models,
 including historical series from the Schilling publishing house) held by the Institute of
 Geometry at TU Dresden and, since it was opened to other institutions, by further collections.
-Each model has a page with photographs, a description of the mathematics it shows, dimensions,
-material, manufacturer and catalogue references.
+Each model has a page with photographs and catalogue information; many pages also give a
+description of the mathematics it shows, dimensions, material and manufacturer.
 
 The collections page lists 538 models in 11 collections, among them TU Dresden (209), HU Berlin
 (187), ETH Zürich (57), Deutsches Museum (45), MLU Halle-Wittenberg (12), TU Freiberg (10) and

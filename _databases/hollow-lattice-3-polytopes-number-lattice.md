@@ -44,5 +44,5 @@ maximality for integral lattice-free polyhedra: the case of dimension three".
 
 Each polytope is a matrix whose rows are its vertices in homogeneous coordinates, in the polymake
 standard form; the files are polymake XML data files. The lists hold 3,992 polytopes (none with 4
-lattice points, at most 655 with 13) and 12 maximal ones. A polymake script with the algorithms used is
+lattice points, at most 654, with 13) and 12 maximal ones. A polymake script with the algorithms used is
 also provided.

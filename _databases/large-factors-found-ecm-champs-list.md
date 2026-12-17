@@ -30,7 +30,8 @@ factors p of composites N with max(r, r') >= 2.2, where r is the ratio of decima
 p and r' = ln N / ln p, so as to exclude factors more easily found by other methods. Factors of at
 least 40 digits that were at some time the largest found by ECM ("champions") are kept and marked.
 Each entry gives the factor, the number it divides, the finder and the date. A further table
-summarizes the growth of ECM records over time.
+gives, where known, the two largest prime factors of the group order used to find each factor,
+an estimate of the expected number of curves, and the curve parameter sigma.
 
 Factors were last revised on 17 April 2021. Corrections and updates go to the address given in the
 file.

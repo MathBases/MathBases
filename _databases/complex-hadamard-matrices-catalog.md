@@ -46,5 +46,5 @@ entry of the catalogue and its appendix in one table, filtered by dimension, def
 
 Matrix names on an entry's page link to the Octave/Matlab script that builds the matrix in the
 GitHub repository. The site also has definitions, theory and literature pages, a news log of
-additions, and a recommended BibTeX citation. It moved here from the earlier address
-https://chaos.if.uj.edu.pl/~karol/hadamard.
+additions, and a recommended BibTeX citation. An older version is still served at the earlier
+address https://chaos.if.uj.edu.pl/~karol/hadamard.

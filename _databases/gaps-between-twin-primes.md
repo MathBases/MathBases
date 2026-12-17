@@ -25,7 +25,6 @@ badges:
   - content_documentation2
   - completeness_guarantee2
   - provenance
-  - data_validation
 ---
 
 For consecutive twin prime pairs (p, p+2) and (q, q+2), this page studies the gap g = q - p. Using a

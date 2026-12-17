@@ -11,8 +11,6 @@ access:
   - search
 searchable: true
 start_date: 2008
-mirrors:
-  - "https://web.archive.org/web/20161126133736/http://z4codes.info/"
 last_checked: 2026-12-17
 short_description: "Best known linear codes over Z4 by length and type, searchable by n, k1 and k2."
 authors:

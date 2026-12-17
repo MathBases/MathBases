@@ -14,7 +14,7 @@ size: 583699318
 is_compressed: true
 completeness: "All odd primes p < 2^31 = 2147483648, each with all of its irregular indices."
 last_checked: 2026-12-17
-short_description: "The irregular indices of every odd prime below 2^31, that is, all even k with B_k divisible by p, from Hart, Harvey and Ong's computation."
+short_description: "The irregular indices of every odd prime below 2^31, that is, all even k with 2 <= k <= p-3 for which p divides the numerator of the Bernoulli number B_k, from Hart, Harvey and Ong's computation."
 authors:
   - name: William Hart
   - name: David Harvey
@@ -31,10 +31,11 @@ badges:
   - completeness_guarantee2
 ---
 
-A single bzip2-compressed tar archive (about 584 MB) with a readme and the file indices.txt. That file
-lists every odd prime p < 2^31 on its own line, followed by the irregular indices of p: the even k for
-which the Bernoulli number B_k is divisible by p. Regular primes appear on a line by themselves. The
-readme explains the format with an example and gives an MD5 checksum of the file.
+A single bzip2-compressed tar archive (about 584 MB) with a readme and the file indices.txt. Each line of
+that file gives an odd prime p < 2^31 followed by the irregular indices of p: the even k with 2 <= k <= p-3 for which
+p divides the numerator of the Bernoulli number B_k. From 1009 on, regular primes appear on a line by themselves;
+below 1000 the file lists only the irregular primes. The readme explains the format with an example
+and gives an MD5 checksum of the file.
 
 The data accompany Hart, Harvey and Ong, "Irregular primes to two billion" (Math. Comp. 86 (2017)),
 which also verified the Kummer-Vandiver conjecture for these primes. The archive is linked from

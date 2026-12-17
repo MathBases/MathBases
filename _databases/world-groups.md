@@ -34,8 +34,8 @@ groups, one-relator groups, finitely presented groups, mapping class groups, gro
 problems, complexity, matrix groups, hyperbolic and automatic groups, nilpotent, metabelian and solvable
 groups, and group actions.
 
-Each problem has a label such as (F1), often the name of its proposer, and a background section with
-references. Solved problems are not removed but marked with an asterisk, with a reference to the solution;
+Each problem has a label such as (F1) and often the name of its proposer; many also have a background
+section with references. Solved problems are not removed but marked with an asterisk, with a reference to the solution;
 a problem counts as settled once a solution is accepted by a refereed journal or available as an online
 preprint. Solvers are listed in a "Hall of Fame", and some problems carry prizes. New problems can be
 submitted by email and are selected by an editorial board. The site also lists about 300 personal web pages

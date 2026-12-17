@@ -18,8 +18,6 @@ num_objects: 5560
 num_datasets: 2
 start_date: 2025
 code_location: "https://github.com/Sphere-AI-Lab/FormalMATH-Bench"
-mirrors:
-  - "https://huggingface.co/datasets/SphereLab/FormalMATH-Lite"
 companion_papers:
   - "2505.02735"
 last_checked: 2026-12-17

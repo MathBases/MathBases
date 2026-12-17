@@ -14,8 +14,9 @@ verification: proven
 last_checked: 2026-12-17
 completeness: >
   Exhaustive lists of species representatives of sets of k MOLS of order n for 1 < k < n <= 9, split
-  into maximal and non-maximal sets, except that for n = 9 and k <= 2 only counts are given (and the
-  257012 species of maximal pairs of MOLS of order 9 with non-trivial symmetry). Examples of larger
+  into maximal and non-maximal sets, except that for n = 9 only counts are given for single squares
+  and for maximal pairs (with the 257012 species of maximal pairs of MOLS of order 9 with non-trivial
+  symmetry listed); the 433 species of non-maximal pairs of order 9 are given in full. Examples of larger
   orders are not complete.
 short_description: "Catalogues of species representatives of sets of mutually orthogonal Latin squares of order up to 9, with examples of orders 10 to 23 from papers on MOLS."
 authors:

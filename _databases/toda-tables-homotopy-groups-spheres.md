@@ -8,6 +8,7 @@ kind: record table
 compiled_by: curated
 format:
   - HTML
+accessible: false
 mirrors:
   - "https://web.archive.org/web/20190924040923/http://www.math.nus.edu.sg/~matwujie/homotopy_groups_sphere.html"
 short_description: "A table of the homotopy groups pi_{n+k}(S^n) for k up to 19 and n from 2 to 20, taken from Toda's book."

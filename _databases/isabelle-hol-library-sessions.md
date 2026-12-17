@@ -34,7 +34,7 @@ logic that ship with the current release, Isabelle2026 (October 2026). Sessions 
 HOL-Library, HOL-Algebra, HOL-Analysis, HOL-Complex_Analysis, HOL-Combinatorics, HOL-Computational_Algebra,
 HOL-Cardinals, HOL-Homology, HOL-Hahn_Banach and many collections of examples and decision procedures.
 
-Each session page links its theory dependency graph, a PDF document of the session, and an HTML rendering
-of every theory file. The pages are generated from the release, so the library shown is the one that
+Each session page links its theory dependency graph and an HTML rendering of every theory file; 40 of the
+86 also link a PDF document of the session. The pages are generated from the release, so the library shown is the one that
 builds with that Isabelle version; the whole distribution can be downloaded from the Isabelle home page.
 The Archive of Formal Proofs holds the larger body of contributed Isabelle developments.

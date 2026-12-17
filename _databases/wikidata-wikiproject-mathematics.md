@@ -17,7 +17,7 @@ last_checked: 2026-12-17
 short_description: "The Wikidata project that coordinates mathematical items and properties: theorems, formulas, numbers, mathematicians, knots, groups and their relations, queryable through SPARQL."
 references:
   - url: "https://query.wikidata.org/"
-  - url: "https://www.wikidata.org/wiki/Wikidata:List_of_properties/mathematics"
+  - url: "https://www.wikidata.org/wiki/Template:Mathematics_properties"
 badges:
   - has_labels2
   - downloadable

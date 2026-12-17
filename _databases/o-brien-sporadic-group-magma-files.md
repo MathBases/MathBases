@@ -29,14 +29,17 @@ badges:
 ---
 
 Magma language files for much of the material on sporadic groups in the ATLAS of Finite Group
-Representations. For each sporadic simple group (and the Tits group 2F4(2)') and for some of their
-automorphism groups there are:
+Representations. The sporadic simple groups (and the Tits group 2F4(2)') and their automorphism groups
+are covered by:
 
-- presentations on standard generators, with procedures checking whether given elements are standard
-  generators;
+- procedures checking whether given elements are standard generators, using a presentation on standard
+  generators; for 13 of the 26 sporadic groups (Co1, Co3, Suz, Fi23, Fi24', HN, Th, B, M, O'N,
+  Ly, J4 and Ru) the presentation is marked unknown and the check returns true without testing;
 - black-box procedures to find elements of given order and to locate standard generators;
 - maximal subgroup records storing generators of the maximal subgroups as straight-line programs, a record
-  format for them, and code producing the list of maximal subgroups.
+  format for them, and code producing the list of maximal subgroups. The records for Co1, Fi23, HN, Th and B
+  lack some generators and the one for Fi24' has none; for the automorphism groups the only maximal subgroup
+  listed is the simple group.
 
 A straight-line program interpreter converts ATLAS programs to Magma format, and a "conglomerator" combines
 chosen files. The page notes that the files for automorphism groups have not been checked extensively. The page was last updated in December 2022.

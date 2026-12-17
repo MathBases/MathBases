@@ -13,7 +13,6 @@ software:
   - Lean
 format:
   - Lean
-verification: formally verified
 license: MIT
 num_objects: 173
 num_datasets: 2
@@ -47,5 +46,7 @@ Elements, with formal proofs that follow Euclid's closely, and 125 problems adap
 dataset, with the diagram information that UniGeo's text omits supplied by hand.
 
 The repository also contains the Lean implementation of system E with SMT-backed diagrammatic
-reasoning, the E3 equivalence checker for evaluating autoformalized statements, and the scripts
+reasoning. Diagrammatic steps are discharged by external SMT solvers whose results are admitted through
+an axiom, so the proofs are not checked by the Lean kernel alone; the README notes that this breaks
+soundness. It also contains the E3 equivalence checker for evaluating autoformalized statements, and the scripts
 for the paper's experiments.

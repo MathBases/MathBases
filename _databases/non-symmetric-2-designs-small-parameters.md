@@ -27,8 +27,9 @@ badges:
 ---
 
 One file per parameter set v-k-λ, from 6-3-2 up to 28-7-2 (43 sets, including 7-3-λ for λ up to 13,
-9-3-λ, 16-6-3, 21-7-3, 25-4-1 and 25-5-1), each listing designs as v by b (0,1) incidence matrices with
-the order of the automorphism group; the larger files are compressed with bzip2.
+9-3-λ, 16-6-3, 21-7-3, 25-4-1 and 25-5-1), each listing designs as v by b (0,1) incidence matrices.
+Most files also give automorphism group orders, either per design or as a closing tally of designs by
+group order; the 8-4-9 file is compressed with bzip2.
 
 The page restricts itself to parameters for which the number of designs is known, and because many
 such designs have a trivial automorphism group, it generally includes only those with an automorphism

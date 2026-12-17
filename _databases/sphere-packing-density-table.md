@@ -11,6 +11,7 @@ access:
   - download
 format:
   - PDF
+  - plain text
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153311"
 last_checked: 2026-12-17

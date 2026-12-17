@@ -39,7 +39,7 @@ Vincent Lefèvre's page (in English and French) tests the functions of the stand
 correct rounding in double precision. The main table gives, for exp, log, exp2, log2, exp10, log10, sinh, asinh, cosh,
 acosh, sin, asin, cos, acos, tan, atan and a few further functions, the number of test cases (from 58 to 2813 per function)
 and, for each of many machines, the ratio or number of incorrect roundings in round-to-nearest mode. Each machine has a
-detail page with processor, system, compiler, C library version and test date (from 2003 to 2021). The page notes that most
+detail page with processor, system, compiler, C library version and test date (from 2003 to 2022). The page notes that most
 of the table dates from 2005, with later additions.
 
 The worst cases used for the tests can be downloaded as one compressed file (775 KB, last updated 2020-11-27), together with

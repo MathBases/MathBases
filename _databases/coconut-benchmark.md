@@ -38,7 +38,7 @@ A benchmark of continuous global optimization and constraint satisfaction proble
 - Library 3 (329 problems): constraint satisfaction test problems collected by LIA (EPFL).
 
 Each library has a table giving, for every problem, a number, its name, a classification code, the number of
-variables and constraints, the number of nonlinear variables and constraints, the number of nonzeros, the best known
-objective value and a solution file. Each library can be downloaded as a tar.gz archive in AMPL, GAMS and DAG
+variables and constraints, the number of nonlinear variables and constraints and the number of nonzeros, and, for
+most problems, the best known objective value and a solution file. Each library can be downloaded as a tar.gz archive in AMPL, GAMS and DAG
 format. Some problems with integer constraints were relaxed to continuous problems. A separate page compares global
 solvers on the benchmark.

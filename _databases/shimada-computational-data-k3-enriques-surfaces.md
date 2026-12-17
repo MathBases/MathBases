@@ -25,7 +25,7 @@ related:
     relation: overlaps
   - id: del-pezzo-surfaces-degree-one-zariski
     relation: overlaps
-short_description: "Computational data accompanying about thirty papers by Ichiro Shimada and coauthors on K3 and Enriques surfaces, their automorphism groups and elliptic fibrations, and on lattices, codes and graphs, each with an explanatory PDF."
+short_description: "Computational data accompanying about thirty papers by Ichiro Shimada and coauthors on K3 and Enriques surfaces, their automorphism groups and elliptic fibrations, and on lattices, codes and graphs, most with an explanatory PDF."
 authors:
   - name: Ichiro Shimada
     homepage: "https://home.hiroshima-u.ac.jp/ichiro-shimada/index.html"
@@ -40,8 +40,8 @@ badges:
 
 A page on Ichiro Shimada's homepage collecting the computational data of his papers, several joint with
 Simon Brandhorst, Igor Dolgachev, S. Kondo, T. Katsura, Sławomir Rams, Tetsuji Shioda,
-Davide Cesare Veniani and De Qi Zhang. For each paper it links the paper, a PDF explaining the data, and the
-data files (text, GAP or Maple format; zipped archives up to 582 MB). Several data sets are also deposited
+Davide Cesare Veniani and De Qi Zhang. For each paper it links the paper and the data files, in most cases
+with a separate PDF explaining the data (text, GAP or Maple format; zipped archives up to 582 MB). Several data sets are also deposited
 on Zenodo, as linked from the page.
 
 Algebraic surfaces:

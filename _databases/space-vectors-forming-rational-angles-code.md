@@ -49,6 +49,6 @@ The `Numerical computations/DATA` directory holds the output of a C++ enumeratio
 precision): text files for the one- and two-parameter families, the sporadic genuine tetrahedra,
 and the minimally degenerate sporadic configurations up to denominator 420 (also as rationals).
 `Larger configurations` holds `Maximal_Configurations.txt`, the tables of configurations of more
-than four lines, and Magma saved workspaces. The README maps every notebook and file to the
-section of the paper it supports; computations used SageMath 9.2, Magma 2.25-6 and the QD
+than four lines, and Magma saved workspaces. The README describes the files in each
+directory and maps the code and notebooks to the sections of the paper they support; computations used SageMath 9.2, Magma 2.25-6 and the QD
 library 2.3.22.

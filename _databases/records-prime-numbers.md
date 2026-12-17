@@ -21,6 +21,6 @@ badges:
   - provenance2
 ---
 
-A page of records about prime numbers, each with its discoverer, date and a reference: the largest known prime (the Mersenne prime 2^57885161 - 1, found in January 2013), the largest twin primes, the longest known arithmetic progression of primes (24 terms, 2007), Wieferich and Wilson primes with small data files of special instances and Fermat quotients, the largest computed value of pi(x) (pi(10^21), 2000), Cullen and Woodall primes, Sophie Germain primes, repunit primes, Cunningham chains and first occurrences of large prime gaps.
+A page of records about prime numbers, most with the discoverer and date: the largest known prime (the Mersenne prime 2^57885161 - 1, found in January 2013), the largest twin primes, the longest known arithmetic progression of primes (24 terms, 2007), Wieferich and Wilson primes with small data files of special instances and Fermat quotients, the largest computed value of pi(x) (pi(10^21), 2000), Cullen and Woodall primes, Sophie Germain primes, repunit primes, Cunningham chains and first occurrences of large prime gaps.
 
 Most entries have not been updated since the 2000s and many have since been superseded; the page itself points to Chris Caldwell's Prime Pages, which may be more up to date.

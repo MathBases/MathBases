@@ -34,7 +34,7 @@ Prime Curios! is a collection of curiosities, wonders and trivia related to prim
 the PrimePages. Its goal is a dictionary of individual numbers, mostly primes, with interesting
 properties or forms. In December 2026 the database held 27,433 curios. Curios are indexed by the
 number of digits of the number they concern and can be looked up by entering a number or by
-search; each is credited to its submitter.
+search; most are credited to their submitters.
 
 Readers submit curios through a form (one per day), and the managing editors (G. L. Honaker, Jr.,
 content; Reginald McLean, technical) review and publish them. Chris Caldwell managed the site,

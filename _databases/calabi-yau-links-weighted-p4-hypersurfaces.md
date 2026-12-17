@@ -40,7 +40,7 @@ Data and SageMath code for "Machine learning Sasakian and G2 topology on contact
 - `WP4s.txt`: the 7555 weight systems of weighted P^4 admitting Calabi-Yau threefold hypersurfaces, and
   `WP4_Hodges.txt` with the Hodge numbers (h11, h21) of these Calabi-Yau threefolds;
 - `CYPolynomials.txt`: a Calabi-Yau polynomial with the singularity structure needed for a Calabi-Yau link;
-- `Topological_Data.txt`: for each weight system, the polynomial, the Sasakian Hodge numbers, the
+- `Topological_Data.txt`: for 7553 of the weight systems, the polynomial, the Sasakian Hodge numbers, the
   Crowley-Nordstrom invariant of the natural G2 structure on the link, and the length of the Groebner basis;
 - `GrobnerBasis_Data.zip`: a selection of the Groebner bases.
 

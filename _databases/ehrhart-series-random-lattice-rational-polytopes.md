@@ -59,4 +59,4 @@ and quasi-period. Each record gives the dimension, quasi-period, lattice-normali
 δ-vector, the numbers of lattice points in dilations and their logarithms.
 
 The data is in gzipped text files with a README; each record also includes a Magma script
-and the Jupyter notebooks and Python scripts used for the machine-learning experiments.
+and Jupyter notebooks, and the second also the Python scripts, used for the machine-learning experiments.

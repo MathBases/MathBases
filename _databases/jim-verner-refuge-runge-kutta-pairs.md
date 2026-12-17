@@ -17,7 +17,6 @@ license_note: "The coefficients are copyrighted by the author and may not be pub
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20260519035415/https://www.sfu.ca/~jverner/"
-  - "https://web.archive.org/web/20220120061057/http://people.math.sfu.ca/~jverner/"
 last_checked: 2026-12-17
 short_description: "Coefficients of explicit Runge-Kutta pairs of orders 6(5) to 9(8) with interpolants, derived by Jim Verner, in rational, radical and floating-point form."
 authors:
@@ -37,7 +36,7 @@ Jim Verner's page distributed the coefficients of explicit Runge-Kutta pairs he 
 (2023-2024): even more efficient 7(6), 8(7) and 9(8) pairs, an 8(7) pair with minimal interpolant coefficients, a pair from a
 new nullspace-based (13,7-8) family, and a two-step Runge-Kutta (TSRK6) method with starting methods.
 
-Each method comes as plain-text files: the full pair, the rational (or radical) coefficients only, and the floating-point
+Each Runge-Kutta pair comes as plain-text files: the full pair, the rational (or radical) coefficients only, and the floating-point
 coefficients only, together with a plot of its stability regions. File names carry the date of the version, and the
 page records additions and a July 2024 correction of the 7(6) interpolants.
 

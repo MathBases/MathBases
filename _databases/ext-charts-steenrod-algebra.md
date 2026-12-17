@@ -1,6 +1,6 @@
 ---
 id: ext-charts-steenrod-algebra
-location: "https://www.rrb.wayne.edu/cohom/"
+location: "http://www.rrb.wayne.edu/cohom/"
 title: "Cohomology of modules over the mod 2 Steenrod algebra"
 area:
   - algebraic topology
@@ -13,12 +13,12 @@ format:
   - PostScript
   - images
   - plain text
-code_location: "https://www.rrb.wayne.edu/papers/index.html#code"
+code_location: "http://www.rrb.wayne.edu/papers/index.html#code"
 last_checked: 2026-12-17
 short_description: "Robert Bruner's charts of Ext over the mod 2 Steenrod algebra for the sphere and many finite and stunted projective spectra, computed with his ext programs."
 authors:
   - name: Robert R. Bruner
-    homepage: "https://www.rrb.wayne.edu/"
+    homepage: "http://www.rrb.wayne.edu/"
 badges:
   - downloadable
   - has_code

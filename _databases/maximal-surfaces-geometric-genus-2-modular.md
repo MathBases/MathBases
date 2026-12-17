@@ -52,6 +52,6 @@ machine-readable results (JSON and CSV) and logs:
 - Smaller directories with quaternionic rotation groups, verification scripts and the authors'
   earlier surface calculations
 
-The Cummins-Pauli congruence subgroup tables and LMFDB modular curve records used as input are
-included with download dates and checksums. `VALIDATION.md` records the checks run when the data
+The Cummins-Pauli congruence subgroup tables (with SHA-256 checksums) and the LMFDB modular curve
+records used as input are included, with their download dates. `VALIDATION.md` records the checks run when the data
 was imported on 15 November 2026.

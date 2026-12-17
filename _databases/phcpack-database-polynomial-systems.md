@@ -38,12 +38,12 @@ badges:
 
 The demonstration database of PHCpack: polynomial systems from applications such as kinematics, chemical
 equilibrium, economics, game theory and mechanical design, together with classical test problems (cyclic
-n-roots, Katsura, PoSSo test suite systems). Each system file gives the equations, a title, root counts
-(total degree, multihomogeneous and generalized Bezout numbers, mixed volume), references to the source,
-and the list of approximate solutions computed with PHCpack. A criterion for inclusion is that PHCpack can
+n-roots, Katsura, PoSSo test suite systems). Each system file gives the equations, a title and the list of
+approximate solutions computed with PHCpack; most also give root counts (total degree, multihomogeneous and
+generalized Bezout numbers, mixed volume) and references to the source. A criterion for inclusion is that PHCpack can
 solve the system.
 
 The page links 121 system files in the main tables (the original list and newer test examples), plus
 pages with timing information, characteristic numbers, examples of Newton's method with deflation at
-isolated singular roots (original and deflated systems), and a factorization benchmark. The same files are
-in the `src/Demo` folder of the PHCpack repository.
+isolated singular roots (original and deflated systems), and a factorization benchmark. Most of the main
+system files are also in the `src/Demo` folder of the PHCpack repository.

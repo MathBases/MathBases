@@ -38,13 +38,13 @@ reorganisation it has four sections: 3-periodic nets (embeddings of 3-periodic g
 resource), 2-periodic layers (plane tilings and their graphs), 1-periodic ribbons (cylinder tilings and
 braids) and 0-periodic polyhedra. Each section has a default set and a "weaving" set of interlocked or
 multi-component structures such as knots, polycatenanes and interpenetrating nets. The current data files
-hold 225 polyhedra, 41 ribbons and 248 layers.
+hold 224 polyhedra, 40 ribbons and 247 layers.
 
 Each structure is identified by a three-letter symbol, possibly with an extension (such as `tts` or
 `snc-d`), and has a page with names, keywords, symmetry group, cell parameters, vertex and edge
 coordinates (where possible for an embedding with equal edge lengths and minimum density), and
 topological data such as coordination sequences and vertex symbols. The search pages filter by these
 properties. The complete data are available as text files, and the Systre page offers Systre input
-(`.cgd`) and archive files for all nets, dated June 2019.
+(`.cgd`) and archive files for the RCSR nets as of June 1, 2019.
 
 The site says that much of the data was entered by hand and asks users to report errors.

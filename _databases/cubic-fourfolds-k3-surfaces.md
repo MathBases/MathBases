@@ -12,7 +12,8 @@ code_location: "https://github.com/pbelmans/cubic-4-folds"
 start_date: 2023
 last_checked: 2026-12-17
 completeness: >
-  Every even discriminant d from 8 up to 1000 (100 shown by default); rationality and contained
+  Every discriminant d from 8 up to 1000 with d congruent to 0 or 2 mod 6, the values for which C_d is
+  non-empty (up to 100 shown by default); rationality and contained
   surfaces are recorded only where known from the literature.
 short_description: "For each discriminant d, the conditions on special cubic fourfolds of discriminant d to have an associated (twisted) K3 surface, the K3 degree, number of Fourier-Mukai partners, known rationality and a surface in the generic member."
 authors:
@@ -30,8 +31,8 @@ badges:
   - collaborative
 ---
 
-A table indexed by the discriminant d of the Hassett divisors C_d of special cubic fourfolds. For
-each d it shows whether C_d is non-empty (Hassett), and whether d satisfies Huybrechts' condition for
+A table indexed by the discriminant d of the Hassett divisors C_d of special cubic fourfolds; the rows are the d >= 8 with d congruent to 0 or 2
+mod 6, for which C_d is non-empty (Hassett). For each d it shows whether d satisfies Huybrechts' condition for
 an associated twisted K3 surface, Hassett's condition for an associated K3 surface, Addington's
 condition for F(X) to be birational to Hilb^2 of a K3, and the condition for a rational Lagrangian
 fibration on F(X) (Bottini-Huybrechts). Further columns give the degree of the associated (twisted)

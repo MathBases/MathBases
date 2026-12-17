@@ -35,8 +35,8 @@ modular curves, and each H has a Shimura curve X_H. The Magma intrinsics compute
 the genus and enumerate the subgroups H.
 
 The `data/genera-tables` directory lists the subgroups H for discriminant 6 with polarizations of
-degree 1 and 2 and levels N = 1, 2, 3, 4, 6, giving for each the genus, Fuchsian index, number of
-H, torsion, endomorphism group, norms, splitting, generators and ramification data;
-`GeneraTableToRecords` reads them into Magma records. The repository also has tables of quaternion
+degree 1 and 2 and levels N = 1, 2, 3, 4, 6, in files with a header of named, typed columns
+(label, genus, Fuchsian index, torsion, endomorphism group, norms, splitting, generators,
+ramification data, gonality and others). The repository also has tables of quaternion
 orders, files of Shimura curve models and rational points named for the LMFDB, and code on torsion of
 abelian surfaces with quaternionic multiplication.

@@ -40,9 +40,10 @@ for crystallographic groups up to dimension 6. It can construct any space group 
 built-in table of Q-classes, give a space group a name that determines it up to isomorphism, decide Q-,
 Z- and affine equivalence, and compute integral normalizers. GAP has an interface to CARAT.
 
-The counts obtained with CARAT, as given on its historic homepage (dimensions 1 to 6):
+The counts obtained with CARAT, as given on its historic homepage (dimensions 1 to 6; the dimension-6 Q-, Z- and affine counts are the
+corrected figures, after two Q-classes in the original tables turned out to coincide):
 
-- Q-classes: 2, 10, 32, 227, 955, 7104
-- Z-classes: 2, 13, 73, 710, 6079, 85311
-- affine classes (space groups): 2, 17, 219, 4783, 222,018, 28,927,922
+- Q-classes: 2, 10, 32, 227, 955, 7103
+- Z-classes: 2, 13, 73, 710, 6079, 85308
+- affine classes (space groups): 2, 17, 219, 4783, 222,018, 28,927,915
 - Bieberbach (torsion-free) groups: 1, 2, 10, 74, 1060, 38746

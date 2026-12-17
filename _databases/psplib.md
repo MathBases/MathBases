@@ -39,7 +39,7 @@ PSPLIB provides benchmark instances for project scheduling problems, generated w
 ProGen and described in Kolisch and Sprecher (1996). For the single-mode resource-constrained project
 scheduling problem (RCPSP) there are the sets j30, j60 and j90 of 480 instances and j120 of 600; all j30
 instances are solved to optimality, and 382, 375 and 90 instances of the larger sets. For the multi-mode
-problem (MRCPSP) there are 20 sets (c15, c21, j10 to j30, m1 to m5, n0 to n3, r1 to r5) of 480 to 640
+problem (MRCPSP) there are 20 sets (c15, c21, j10, j12, j14, j16, j18, j20, j30, m1, m2, m4, m5, n0, n1, n3, r1, r3, r4, r5) of 480 to 640
 instances, all fully solved except j30 (552 instances). The instance count is the sum of these sets.
 
 Each set can be downloaded as a TGZ or ZIP archive of instance files, together with files of best known

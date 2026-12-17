@@ -13,8 +13,6 @@ format:
 related:
   - id: thomas-nicely-prime-gap-prime-constellation
     relation: derived from
-mirrors:
-  - "https://primegaps.cloudygo.com/merits.txt"
 start_date: 2020
 last_checked: 2026-12-17
 short_description: "Community-maintained list of the first known occurrence prime gaps, continuing Thomas R. Nicely's list, with discoverer, year, certification and merit."

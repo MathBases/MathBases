@@ -12,7 +12,7 @@ A good name is short, can be pronounced, and returns nothing else when typed int
 
 # Registering a domain
 
-A domain name such as `mathbases.org` is rented, by the year, from a registrar.  The cost is modest, typically on the order of $10 to $20 per year for a `.org` name.  MDN's [What is a domain name?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name) explains how the system works, and ICANN has a [guide for registrants](https://www.icann.org/resources/pages/register-domain-name-2017-06-20-en).  There are many registrars with different selling points; several of the MathBases board members have used Porkbun and Namecheap.
+A domain name such as `mathbases.org` is rented, by the year, from a registrar.  The cost is modest, typically on the order of USD 10–20 per year for a `.org` name.  MDN's [What is a domain name?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name) explains how the system works, and ICANN has a [guide for registrants](https://www.icann.org/resources/pages/register-domain-name-2017-06-20-en).  There are many registrars with different selling points; several of the MathBases board members have used Porkbun and Namecheap.
 
 Two pieces of advice:
 

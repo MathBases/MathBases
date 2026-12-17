@@ -8,7 +8,7 @@ Once you have finished [writing](/a/math-coding) and [testing](/a/math-testing) 
 
 # How much to compute
 
-Computer time is inexpensive compared to your own.  At the end of 2026, the cheapest interruptible capacity on Google Compute Engine [costs](https://cloud.google.com/spot-vms/pricing) roughly $80 to $180 for a year of one virtual CPU, and prices at other providers are comparable.  A thousand CPU-years is the cost of a postdoc, not of a building.  When deciding whether to spend a month optimizing code or simply to run it, estimate both costs.
+Computer time is inexpensive compared to your own.  At the end of 2026, the cheapest interruptible capacity on Google Compute Engine [costs](https://cloud.google.com/spot-vms/pricing) roughly USD 80–180 for a year of one virtual CPU, and prices at other providers are comparable.  A thousand CPU-years is the cost of a postdoc, not of a building.  When deciding whether to spend a month optimizing code or simply to run it, estimate both costs.
 
 Use the timings from your small-scale runs to predict the cost of each candidate range.  The cost typically grows much faster than the number of objects, and there is usually a natural stopping point where the next step would cost ten times as much as everything before it.  Bounds that are easy to state (all conductors up to 500000, all groups of order up to 2000) make the database easier to describe and to use.
 

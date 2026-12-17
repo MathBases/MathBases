@@ -61,6 +61,19 @@ ul.authors-list li:last-child:after {
 .greedy-nav a {
   color: #ffca76;
 }
+.greedy-nav a.site-logo {
+  border-bottom: none;
+}
+/* Once open, the page overlay lightens the masthead, so the close icon stays navy. */
+.greedy-nav__toggle:not(.close) .navicon,
+.greedy-nav__toggle:not(.close) .navicon::before,
+.greedy-nav__toggle:not(.close) .navicon::after {
+  background: #ffca76;
+}
+.greedy-nav .hidden-links a,
+.greedy-nav .hidden-links a:hover {
+  color: #0a1045;
+}
 .initial-content {
   background: #fffcf7;
 }
@@ -69,14 +82,14 @@ table.datatable thead {
   border-bottom: 2px solid #0a1045;
 }
 #main .dataTables_wrapper .dataTables_filter input, #main .dataTables_wrapper .dataTables_length select {
-  border: 1px solid #e2dae7;
+  border: 1px solid #E6DCC9;
   background-color: #FBE6C5;
 }
 h1, h2 {
   color: #0a1045;
 }
 .datatable a, .datatable a:visited, page__content a, page__content a:visited {
-  color: #3743a9;
+  color: #335E86;
 }
 
 /* Faceted filters on the index page (assets/js/index-facets.js) */
@@ -163,14 +176,14 @@ h1, h2 {
 }
 .facet-opt input:focus-visible { outline: 2px solid #335E86; outline-offset: 2px; }
 .facet-opt-name { flex: 1 1 auto; }
-.facet-opt-count { color: #777; font-size: 0.9em; font-variant-numeric: tabular-nums; }
+.facet-opt-count { color: #6B6558; font-size: 0.9em; font-variant-numeric: tabular-nums; }
 .facet-opt.is-empty .facet-opt-name { color: #999; }
 .facet-more-toggle, .facet-clear {
   font: inherit;
   cursor: pointer;
   background: none;
   border: none;
-  color: #3743a9;
+  color: #335E86;
   text-decoration: underline;
   padding: 2px 4px;
 }
@@ -209,7 +222,7 @@ h1, h2 {
   margin-bottom: 8px;
   font-size: 0.8em;
 }
-.facet-count { margin-right: 6px; color: #555; }
+.facet-count { margin-right: 6px; color: #6B6558; }
 .facet-chips { display: inline-flex; flex-wrap: wrap; gap: 6px; }
 .facet-chip {
   font: inherit;
@@ -266,7 +279,7 @@ h1, h2 {
   color: #333;
   margin: 0 0 6px 0;
 }
-.ds-byline { margin: 0 0 18px 0; color: #555; }
+.ds-byline { margin: 0 0 18px 0; color: #6B6558; }
 .ds-orcid { color: #a6ce39; }
 
 /* Reclaim the theme's empty right-sidebar gutter on dataset pages, so the card
@@ -306,9 +319,9 @@ h1, h2 {
 .ds-offline {
   margin: 0 0 4px 0;
   font-weight: 600;
-  color: #a4243b;
+  color: #91362F;
 }
-.ds-offline .fa-fw { color: #a4243b; }
+.ds-offline .fa-fw { color: #91362F; }
 
 .ds-facts {
   margin: 12px 0 0 0;
@@ -320,7 +333,7 @@ h1, h2 {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #8a7f6a;
+  color: #6B6558;
   margin-top: 9px;
 }
 .ds-facts dt:first-child { margin-top: 0; }
@@ -336,7 +349,7 @@ h1, h2 {
   border-radius: 10px;
   white-space: nowrap;
 }
-.ds-chip--tag { background: #ece6f2; }
+.ds-chip--tag { background: #DCE6EF; }
 
 .ds-badges {
   display: flex;

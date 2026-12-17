@@ -27,6 +27,7 @@ plugins:
   - jekyll-last-modified-at
 
 title: MathBases
+logo: /assets/images/mathbases-mark-on-navy.svg
 description: Of, by, and for mathematical databases
 url: "https://mathbases.org"
 # name-with-owner of the production repo. jekyll-github-metadata (loaded by the

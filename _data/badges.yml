@@ -47,7 +47,7 @@ badges:
   - key: has_labels
     name: Labels
     group: find
-    description: "Each object has an identifier that others can quote."
+    description: "Each object has an identifier that others can cite."
     levels:
       - "Objects have identifiers within the dataset, and the identifier convention is explained."
       - "Identifiers are stable, are not reused for different objects, and resolve to record URLs."
@@ -58,8 +58,8 @@ badges:
     group: access
     description: "The data can be taken away rather than only viewed."
     levels:
-      - "Some or all of the data can be downloaded in reusable files; a complete-file download satisfies this criterion."
-      - "All data within the stated scope can be obtained in bulk, including through documented partitions when necessary."
+      - "Some or all of the data can be downloaded; a complete-file download satisfies this criterion."
+      - "All data within the stated scope can be obtained in bulk."
       - "The complete export uses a documented, non-proprietary, machine-readable format."
   - key: has_api
     name: API
@@ -74,7 +74,7 @@ badges:
     group: access
     description: "The data can be used from inside a computer algebra system."
     levels:
-      - "There is a documented way to import or retrieve data within a computer algebra system."
+      - "There is a documented way to import or retrieve data within some computer algebra system."
       - "A documented package or interface provides usable mathematical objects within the system."
       - "Installation is supported, and compatibility is checked for stated versions of the system and the data."
   - key: fm_connection
@@ -105,10 +105,10 @@ badges:
   - key: reproducible
     name: Reproducible
     group: reuse
-    description: "The data can be regenerated and compared with a published release. Named proprietary dependencies are allowed."
+    description: "The data can be regenerated and compared with a published release."
     levels:
-      - "A complete recipe identifies obtainable inputs, commands, dependencies and their versions for producing the data in the stated scope."
-      - "An automated workflow is tied to the assessed release and source revision, with resource estimates and a recorded successful comparison against the published data."
+      - "A complete recipe identifies obtainable inputs, commands, dependencies and their versions for producing the data in the stated scope; named proprietary dependencies are allowed."
+      - "An automated workflow is tied to the assessed release and source revision, with resource estimates."
       - "A person or team independent of the original generation has regenerated and compared the stated data; the report specifies the release, scope, comparison method and result."
 
   - key: content_documentation
@@ -130,7 +130,7 @@ badges:
   - key: completeness_guarantee
     name: Coverage
     group: trust
-    description: "The scope, exclusions and any completeness claim are explicit. Fill in the `completeness` field as well."
+    description: "The scope, exclusions and any completeness claim are explicit."
     levels:
       - "The intended scope, bounds and known exclusions are documented; this level does not assert completeness."
       - "The exact region claimed to be complete is stated, together with hypotheses and exceptions."
@@ -150,7 +150,7 @@ badges:
     levels:
       - "The data checks, their scope and known limitations are documented, including precision or error information where relevant."
       - "Published automated structural and mathematical consistency checks run on each assessed release, with their results recorded."
-      - "Independent recomputation, independently checkable certificates or another documented independent validation supports the stated data and scope."
+      - "Computation using multiple approaches, checkable certificates or another documented independent validation supports the stated data and scope."
 
   - key: archived
     name: Archived

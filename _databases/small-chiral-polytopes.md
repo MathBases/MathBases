@@ -7,6 +7,9 @@ authors:
 - homepage: https://www.matem.unam.mx/fsd/hubard
   name: Isabel Hubard
 id: small-chiral-polytopes
+redirect_from:
+  - /d/small_chiral_polytopes
+  - /dataset/small-chiral-polytopes
 location: https://www.abstract-polytopes.com/chiral/
 num_objects: 56
 area:

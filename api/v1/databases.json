@@ -1,0 +1,55 @@
+---
+layout: null
+---
+{%- comment -%} One record per entry of the index, for programs. Field meanings
+    are in agents/index-api.md; filter values are computed as in index.md. {%- endcomment -%}
+{
+"version": 1,
+"generated": {{ site.time | date: "%Y-%m-%d" | jsonify }},
+"license": "CC-BY-SA-4.0",
+"documentation": "{{ site.url }}/agents/index-api.md",
+"schema": "{{ site.url }}/api/v1/schema.json",
+"changelog": "{{ site.url }}/api/changelog.md",
+"deprecation": null,
+"vocabulary": "{{ site.url }}/api/v1/vocabulary.json",
+"count": {{ site.databases | size }},
+"databases": [
+{%- for p in site.databases -%}
+{%- include entry-derived.html p=p -%}
+{%- assign access = access | split: "|" | uniq | where_exp: "a", "a != ''" -%}
+{%- assign no_items = "" | split: "|" -%}
+{%- unless forloop.first -%},{%- endunless %}
+{
+"id": {{ p.slug | jsonify }},
+"title": {{ p.title | jsonify }},
+"page": {{ p.url | absolute_url | jsonify }},
+"location": {{ p.location | jsonify }},
+"status": {{ status | jsonify }},
+"mirrors": {{ p.mirrors | default: no_items | jsonify }},
+"short_description": {{ p.short_description | jsonify }},
+"area": {{ p.area | default: no_items | jsonify }},
+"kind": {{ p.kind | default: "dataset" | jsonify }},
+"audience": {{ p.audience | default: "research" | join: "|" | split: "|" | jsonify }},
+"compiled_by": {{ p.compiled_by | join: "|" | split: "|" | jsonify }},
+"access": {{ access | jsonify }},
+"software": {{ p.software | join: "|" | split: "|" | jsonify }},
+"format": {{ p.format | join: "|" | split: "|" | jsonify }},
+"verification": {{ p.verification | join: "|" | split: "|" | jsonify }},
+"license": {{ p.license | jsonify }},
+"license_note": {{ p.license_note | jsonify }},
+"num_objects": {{ p.num_objects | jsonify }},
+"completeness": {% if p.completeness %}{{ p.completeness | strip | jsonify }}{% else %}null{% endif %},
+"code_location": {{ p.code_location | join: "|" | split: "|" | jsonify }},
+"companion_papers": {{ p.companion_papers | default: no_items | jsonify }},
+"references": [{%- for ref in p.references -%}{%- unless forloop.first -%},{%- endunless -%}{ {%- for pair in ref -%}{%- unless forloop.first -%},{%- endunless -%}{{ pair[0] | jsonify }}: {{ pair[1] | append: "" | jsonify }}{%- endfor -%} }{%- endfor -%}],
+"related": {{ p.related | default: no_items | jsonify }},
+"authors": {{ p.authors | default: no_items | jsonify }},
+"tags": {{ p.tags | default: no_items | jsonify }},
+"badges": {{ p.badges | default: no_items | jsonify }},
+"start_date": {% if p.start_date %}{{ p.start_date | append: "" | jsonify }}{% else %}null{% endif %},
+"end_date": {% if p.end_date %}{{ p.end_date | append: "" | jsonify }}{% else %}null{% endif %},
+"last_checked": {{ p.last_checked | date: "%Y-%m-%d" | jsonify }}
+}
+{%- endfor %}
+]
+}

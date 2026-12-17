@@ -5,6 +5,7 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-17
 
+- Added `redirect_from`, the entry's former addresses. An `id` is permanent once merged.
 - Added `doi`, the dataset's own DOI. DOIs previously listed under `mirrors` moved here.
 - Added `version`, `version_date` and `changelog` for the database's current release.
 - Added `date_added`, backfilled from the repository history.

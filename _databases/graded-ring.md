@@ -5,6 +5,9 @@ authors:
 - homepage: http://magma.maths.usyd.edu.au/~kasprzyk/
   name: Alexander Kasprzyk
 id: graded-ring
+redirect_from:
+  - /d/graded_ring
+  - /dataset/graded-ring
 location: https://www.grdb.co.uk/
 num_contributors: 14
 num_datasets: 18

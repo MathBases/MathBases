@@ -7,6 +7,9 @@ authors:
 - homepage: https://www.matem.unam.mx/fsd/hubard
   name: Isabel Hubard
 id: chiral-polytopes-small-almost
+redirect_from:
+  - /d/chiral_polytopes_small_almost
+  - /dataset/chiral-polytopes-small-almost
 location: https://leemans.dimitri.web.ulb.be/CHIRAL/index.html
 mirrors:
 - "https://www.math.auckland.ac.nz/~dleemans/CHIRAL/"

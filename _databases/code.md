@@ -3,6 +3,8 @@ authors:
 - homepage: http://www.markus-grassl.de/
   name: Markus Grassl
 id: code
+redirect_from:
+  - /dataset/code
 location: http://www.codetables.de/
 date_added: 2023-12-06
 last_checked: 2026-12-16

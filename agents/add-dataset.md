@@ -1,0 +1,242 @@
+# Adding a dataset to the MathBases index
+
+For AI agents. The human-facing version is <https://mathbases.org/contributing>.
+
+An entry in the index is one Markdown file, `_databases/<id>.md`, in the repository
+<https://github.com/MathBases/MathBases>. It has YAML front matter describing the dataset and
+a short prose body. You add a dataset by opening a pull request that adds that file.
+
+The rule that matters most: **every value you write must come from a source you read during this
+task** (the dataset's site, its repository, a paper, or the person you are working for). Do not
+fill fields from memory. Almost every field is optional, and a missing field is better than a
+wrong one.
+
+## 1. Decide whether to proceed
+
+Check scope against `policies.md`:
+
+- The data must be publicly available.
+- It must be mathematical (rule of thumb: the topic would be `math.*` on arXiv).
+- The core of the index is datasets: tables or enumerations of mathematical objects. Collections
+  of datasets, record tables, knowledge bases, galleries and tools are also accepted when they
+  are organized as structured entries. Expository texts, preprint servers and formal libraries
+  are out of scope.
+
+Check for an existing entry. Titles vary, so search by the host name of the URL as well as by
+words from the title:
+
+```bash
+grep -ril "example.org" _databases/
+grep -il "keyword" _databases/*.md
+gh pr list --repo MathBases/MathBases --state open --search "keyword"
+```
+
+Without a clone, fetch <https://mathbases.org/api/v1/databases.json> and match on `location` and
+`mirrors` (see [index-api.md](index-api.md)). That file reflects the deployed site, so also check
+open pull requests.
+
+If an entry exists, edit it instead (section 7). If the dataset is a piece of something already
+listed, it can still have its own entry with a `related` item of relation `part of`.
+
+Know who you are working for. If the person is an author of the dataset, ask them for what the
+site does not say (license, number of objects, completeness, contact address). If they are a
+third party, use only what is published, and leave out `contact_email` unless the site gives one
+for that purpose.
+
+## 2. Collect the facts
+
+Open the `location` URL and confirm that it loads and holds the data. Then look for each of the
+following and note where you found it, since the pull request should say.
+
+| Field | Where to look |
+| --- | --- |
+| `title`, `authors` | Home page, about page, citation page |
+| `license` | Footer, LICENSE file, terms page, Zenodo record. If none is stated, omit the field |
+| `num_objects`, `completeness` | Statistics or completeness page, the companion paper's abstract |
+| `access`, `format`, `software` | Download and API pages; the file extensions actually offered |
+| `verification` | Reliability page or the paper's account of how the data was checked |
+| `code_location` | A repository linked from the site |
+| `companion_papers`, `references` | "How to cite" page, README |
+| `start_date`, `end_date` | Changelog, release list, copyright line. Omit `end_date` if the project is still updated |
+| `mirrors` | Zenodo or institutional deposits of the same data; a Wayback Machine capture if the site is gone |
+
+## 3. Write the file
+
+Copy `template.md` to `_databases/<id>.md` and fill it in.
+
+- `<id>` matches `^[a-z0-9-]+$`, is unique among entries, and equals the file name without
+  `.md`. The page will be served at `/d/<id>`. The id is permanent once merged, so name it
+  after the dataset rather than its current host or version.
+- Delete the template's first comment line, every trailing `# ...` comment, and every field you
+  are not setting. None of the template's placeholder values may survive.
+- Controlled values are case-sensitive and are listed in `_data/areas.yml` (for `area`) and
+  `_data/facets.yml` (for everything else below). Read those files; do not rely on the lists
+  here staying current.
+
+### Required
+
+| Field | Notes |
+| --- | --- |
+| `id` | As above |
+| `location` | One `http(s)` URL, quoted. An ISBN or DOI of a book goes under `references` |
+| `title` | Display name, quoted |
+| `area` | A list, even for one value, from `_data/areas.yml` |
+
+`ascii_name` is required exactly when `title` contains characters outside ASCII.
+
+### Classification (drives the index filters)
+
+| Field | Shape | Notes |
+| --- | --- | --- |
+| `kind` | single value | Defaults to `dataset`. Choose by what an entry of the resource *is*: an object (`dataset`), a concept or result (`knowledge base`), a record (`record table`), and so on |
+| `compiled_by` | value or list | `computed`, `curated`, `community`. Encouraged |
+| `audience` | list | Defaults to `research` |
+| `access` | list | `search`, `download`, `API`, `PDF`. `search` is also inferred from `searchable: true` |
+| `software` | list | Systems the data ships with or loads into |
+| `format` | list | File formats actually offered |
+| `verification` | value or list | How far the data can be trusted. Set it only if the source says how the data was checked |
+| `num_objects` | integer | Feeds the size filter. A count the source states, not an estimate of yours |
+
+The status filter is computed: `end_date` marks an entry static, a `superseded by` relation
+marks it superseded, and `accessible: false` marks it offline.
+
+### License
+
+`license` is an SPDX identifier from the `license` vocabulary in `_data/facets.yml`. If the
+dataset's license has an SPDX identifier that is not in the list, add it to the list in the same
+pull request. For terms with no SPDX identifier use `license: other` together with
+`license_note`, a sentence stating the terms. A site that states no license gets no `license`
+field: do not infer one from the code's license or from the field's customs.
+
+### Provenance and links
+
+| Field | Notes |
+| --- | --- |
+| `last_checked` | Today's date as `YYYY-MM-DD`, unquoted. Set it: you have just checked the entry |
+| `accessible` | Omit when the site is up. `false` when it is gone |
+| `mirrors` | List of `http(s)` URLs holding the same data. With `accessible: false`, put an archived copy first |
+| `related` | List of `{id, relation}`. `id` must be an existing entry. The relation reads from this entry to the other: "this entry is `part of` lmfdb" |
+| `companion_papers` | List of arXiv identifiers or DOIs, each **quoted** (unquoted, `2611.26727` is read as a number) |
+| `references` | List of mappings, one per work, keyed by `url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn` or `other`. One key is usual; add a second when it identifies the same work, such as `paper` (the citation in words) with `doi` |
+| `authors` | List of mappings, each with `name`; optional `homepage`, `email`, `orcid`. Omit for large collaborations |
+| `code_location` | URL of the code that generated the data |
+
+### Description
+
+- `short_description`: at most one sentence, quoted.
+- `completeness`: what range is covered and whether it is complete in that range, as the source
+  claims it. A reader will use this to decide whether a missing object means the object does not
+  exist, so do not strengthen the source's wording.
+- Body (below the closing `---`): one or two short paragraphs or a list saying what the objects
+  are, what is recorded about them, and how to get at the data. Write it yourself. Do not paste
+  the site's own text, which may be under a license incompatible with MathBases' CC BY-SA.
+
+### Tags and badges
+
+`tags` are short lowercase keywords. `badges` record good practices such as a stated license, a
+bulk download or stable labels, each at a bronze, silver or gold level. Their keys and criteria
+are in `_data/badges.yml`, and [badges.md](badges.md) says how to assess each one. Claim a badge
+only if you can name the page on the dataset's site that earns it.
+
+### YAML pitfalls
+
+- Quote any string containing `: `, `#`, or starting with a digit, `[`, `{`, `*`, `&`, `!`, `@`
+  or `%`.
+- `id`, `location` and `title` must parse as strings; a title such as `1729` or `2026-01-01`
+  needs quotes.
+- A key may appear only once.
+- `area`, `authors`, `companion_papers`, `related` and `mirrors` must be lists.
+
+### A minimal entry
+
+```yaml
+---
+id: example-curves
+location: "https://example.org/curves"
+title: "Example Curves"
+area:
+  - number theory
+compiled_by: computed
+access:
+  - download
+format:
+  - CSV
+license: CC-BY-4.0
+num_objects: 12345
+last_checked: 2026-12-17
+short_description: "Genus 2 curves over the rationals with small discriminant."
+authors:
+  - name: A. N. Author
+companion_papers:
+  - "2401.01234"
+---
+
+All genus 2 curves over Q with absolute discriminant at most 10^6, with their conductors and
+torsion subgroups, as one CSV file.
+```
+
+## 4. Validate
+
+```bash
+make test
+```
+
+This runs the validator's own tests and then `validate.rb` over every entry. It needs only Ruby
+and its standard library. The run must end with `All database entries are valid.` and must print
+no warning that names your file. `ruby validate.rb` alone checks the entries without the tests.
+
+To see the rendered page, run `make serve` (needs the gems; see `README.md`) and open
+`http://127.0.0.1:4000/d/<id>`. Check that the entry appears on the index at `/`, and under the
+filters you expect.
+
+## 5. Open the pull request
+
+A pull request is public and is made from the human's GitHub account. Show them the finished
+file and get their agreement before you push or open it.
+
+- Fork `MathBases/MathBases` and branch from `main`. Name the branch `add-<id>`.
+- One dataset per pull request, unless several entries are pieces of one project.
+- Commit only `_databases/<id>.md`, plus `_data/areas.yml` or `_data/facets.yml` if the entry
+  needs a value they lack (an area, license identifier, format or software name).
+  `_site/` and `_data/sort_keys.yml` are generated and ignored.
+- Commit message and pull request title: `Add <title>`.
+- Pull request body, a few lines:
+  - what the dataset is, with its URL;
+  - where the facts in the entry came from (the pages or papers you read);
+  - the submitter's relationship to the dataset (author, user, none);
+  - that the entry was drafted by an AI agent, and which fields the human confirmed.
+- The `Validate` check must pass. Members of the editorial board review entries; answer their
+  comments by pushing further commits to the same branch.
+
+Contributions are released under CC BY-SA 4.0 (see `LICENSE`). Opening the pull request is the
+submitter's agreement to that.
+
+## 6. If you cannot open a pull request
+
+Open an issue at <https://github.com/MathBases/MathBases/issues> with the label
+`database addition`, and put the complete file contents in the issue body in a fenced block.
+This also needs the human's agreement first.
+
+## 7. Changing an existing entry
+
+- Edit the file in place and keep its `id`, even when the title or location changes: ids are
+  permanent (see [policies](/policies)). When two entries for one dataset are merged, the
+  surviving entry lists the other's address under `redirect_from`, as `/d/<old-id>`.
+- Set `last_checked` to today if you verified the location and the fields, and only then.
+- A dataset that has gone offline stays in the index: set `accessible: false` and list an
+  archived copy first under `mirrors`. Look for one at
+  `https://web.archive.org/web/2026*/<location>` and on Zenodo.
+- A dataset absorbed into another gets a `related` item with relation `superseded by`.
+- Title the pull request by what changed, for example `Update location of <title>`.
+
+## Checklist
+
+- [ ] In scope, public, and not already listed
+- [ ] `location` loads today
+- [ ] File is `_databases/<id>.md` and `id` matches the file name
+- [ ] Every value traces to a source; nothing left from the template
+- [ ] `license` is stated by the source, or absent
+- [ ] `last_checked` is today
+- [ ] Body is written in your own words
+- [ ] `make test` passes with no warning for the file
+- [ ] The human has seen the file and agreed to the pull request

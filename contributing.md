@@ -3,7 +3,7 @@ layout: plain
 ---
 <h1 class="smallcaps">Improving Mathbases</h1>
 
-We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  Any contributions will be released under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file).
+We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  Any contributions will be released under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file), and contributions of code under the [MIT](https://github.com/MathBases/MathBases/blob/main/LICENSE-CODE) license.
 
 ## Adding databases to the index
 
@@ -42,6 +42,10 @@ You may have an idea for a database but lack the time or mathematical expertise 
 ## Announcing a conference
 
 If you know of a conference or workshop focused on mathematical databases, please let us know or add it to the list of [conferences](conferences) by making a pull request.
+
+## Working with an AI agent
+
+If you are using an AI agent to prepare a contribution, point it at the [guides for agents](/agents/), which cover adding a database to the index and helping to create a new one.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and say in the pull request that an agent drafted it.
 
 ## Validation
 

@@ -3,6 +3,9 @@ authors:
 - homepage: https://www.alexandersson.symmetricfunctions.com/
   name: Per Alexandersson
 id: symmetric-functions
+redirect_from:
+  - /d/symmetric_functions
+  - /dataset/symmetric-functions
 location: https://www.symmetricfunctions.com
 title: The symmetric functions catalog
 kind: knowledge base

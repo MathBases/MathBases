@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mathbases.org/api/v1/schema.json",
+  "title": "MathBases index, version 1",
+  "description": "Response of /api/v1/databases.json. Fields may be added within version 1, so unknown properties are allowed everywhere. Field meanings: https://mathbases.org/agents/index-api.md",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "generated": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "license": {
+      "type": "string"
+    },
+    "documentation": {
+      "type": "string"
+    },
+    "schema": {
+      "type": "string"
+    },
+    "changelog": {
+      "type": "string"
+    },
+    "vocabulary": {
+      "type": "string"
+    },
+    "deprecation": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "announced": {
+          "type": "string"
+        },
+        "sunset": {
+          "type": "string"
+        },
+        "successor": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "announced",
+        "sunset"
+      ]
+    },
+    "count": {
+      "type": "integer"
+    },
+    "databases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/database"
+      }
+    }
+  },
+  "required": [
+    "version",
+    "generated",
+    "license",
+    "documentation",
+    "schema",
+    "changelog",
+    "vocabulary",
+    "deprecation",
+    "count",
+    "databases"
+  ],
+  "$defs": {
+    "database": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "page": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "active",
+            "static",
+            "superseded",
+            "offline"
+          ]
+        },
+        "mirrors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "short_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "area": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "kind": {
+          "type": "string"
+        },
+        "audience": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "compiled_by": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "access": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "software": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "format": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verification": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "num_objects": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "completeness": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "code_location": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "companion_papers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "relation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "relation"
+            ]
+          }
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "homepage": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              },
+              "orcid": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "badges": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "start_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "end_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "last_checked": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "page",
+        "location",
+        "status",
+        "mirrors",
+        "short_description",
+        "area",
+        "kind",
+        "audience",
+        "compiled_by",
+        "access",
+        "software",
+        "format",
+        "verification",
+        "license",
+        "license_note",
+        "num_objects",
+        "completeness",
+        "code_location",
+        "companion_papers",
+        "references",
+        "related",
+        "authors",
+        "tags",
+        "badges",
+        "start_date",
+        "end_date",
+        "last_checked"
+      ]
+    }
+  }
+}

@@ -48,12 +48,7 @@ classes: index-page
         {%- for pair in sorted_pairs -%}
             {%- assign idx = pair | split: "@@@" | last | times: 1 -%}
             {%- assign p = site.databases[idx] -%}
-            {%- assign successor = p.related | where: "relation", "superseded by" | first -%}
-            {%- if p.accessible == false -%}{%- assign status = "offline" -%}
-            {%- elsif successor -%}{%- assign status = "superseded" -%}
-            {%- elsif p.end_date -%}{%- assign status = "static" -%}
-            {%- else -%}{%- assign status = "active" -%}{%- endif -%}
-            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
+            {%- include entry-derived.html p=p -%}
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}

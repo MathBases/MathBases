@@ -1,5 +1,7 @@
 ---
 id: graphlopedia
+redirect_from:
+  - /dataset/graphlopedia
 location: http://graphlopedia.org
 title: Graphlopedia
 authors:

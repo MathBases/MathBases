@@ -6,6 +6,9 @@ authors:
 - name: Vishnu Jejjala
 - name: Brent D. Nelson
 id: toric-calabi-yau
+redirect_from:
+  - /d/toric_calabi_yau
+  - /dataset/toric-calabi-yau
 location: https://www.rossealtman.com/toriccy
 companion_papers:
 - "1411.1418"

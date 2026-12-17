@@ -3,6 +3,9 @@ authors:
 - homepage: http://fredrikj.net/
   name: Fredrik Johansson
 id: mathematical-functions-grimoire
+redirect_from:
+  - /d/mathematical_functions_grimoire
+  - /dataset/mathematical-functions-grimoire
 location: https://fungrim.org/
 title: The Mathematical Functions Grimoire
 area:

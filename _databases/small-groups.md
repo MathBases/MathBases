@@ -4,6 +4,9 @@ authors:
 - name: Bettina Eick
 - name: Eamonn O'Brien
 id: small-groups
+redirect_from:
+  - /d/small_groups
+  - /dataset/small-groups
 location: https://gap-packages.github.io/smallgrp/
 title: The Small Groups library
 area:

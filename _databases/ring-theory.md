@@ -3,6 +3,9 @@ authors:
 - homepage: https://www.researchgate.net/profile/Ryan_Schwiebert
   name: Ryan C. Schwiebert
 id: ring-theory
+redirect_from:
+  - /d/ring_theory
+  - /dataset/ring-theory
 location: https://ringtheory.herokuapp.com/
 code_location: https://github.com/rschwiebert/RingApp
 date_added: 2023-12-06

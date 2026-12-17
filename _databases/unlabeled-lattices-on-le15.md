@@ -3,6 +3,9 @@ authors:
 - homepage: https://profiles.shsu.edu/mem037/
   name: Martin Malandro
 id: unlabeled-lattices-on-le15
+redirect_from:
+  - /d/unlabeled_lattices_on_le15
+  - /dataset/unlabeled-lattices-on-le15
 location: https://profiles.shsu.edu/mem037/Lattices.html
 num_objects: 171432956
 size: 22500000000

@@ -46,8 +46,7 @@ Dir.glob(File.join(DB_DIR, '*')).sort.each do |path|
   end
 
   # Key by filename, which is the document's slug in Liquid (`p.slug`) — the
-  # front-matter `id` isn't reachable there (Jekyll's own `id` shadows it), and
-  # can even differ from the filename (e.g. HOPS.md has id: hops).
+  # front-matter `id` isn't reachable there (Jekyll's own `id` shadows it).
   slug = File.basename(path, '.md')
   # Prefer ascii_name (authors set it to transliterate accents for sorting,
   # e.g. "Erdős" -> "Erdos") so accented titles still sort under the right letter.

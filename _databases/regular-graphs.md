@@ -3,6 +3,9 @@ authors:
 - name: Markus Meringer
   homepage: http://www.mathe2.uni-bayreuth.de/markus/markus.html
 id: regular-graphs
+redirect_from:
+  - /d/regular_graphs
+  - /dataset/regular-graphs
 location: http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
 date_added: 2023-12-06
 last_checked: 2026-12-16

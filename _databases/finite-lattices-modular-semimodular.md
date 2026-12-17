@@ -3,6 +3,9 @@ authors:
 - name: Jukka Kohonen
 num_datasets: 6
 id: finite-lattices-modular-semimodular
+redirect_from:
+  - /d/finite_lattices_modular_semimodular
+  - /dataset/finite-lattices-modular-semimodular
 location: https://b2share.eudat.eu/records/f2sbs-wjc53
 num_objects: 17194000000
 size: 12300000000

@@ -17,10 +17,11 @@ mirrors:
 last_checked: 2026-12-17
 completeness: >
   Putatively optimal configurations on the 2-sphere: coverings for N = 4 to 130, spherical t-designs for
-  N up to 100, maximal-volume arrangements, minimal-energy hard-sphere clusters in dimensions 3 and 4,
-  and packings, coverings and maximal-volume arrangements with icosahedral symmetry up to tens of
-  thousands of points. Optimality is not claimed to be proved.
-short_description: "Coordinates of putatively optimal coverings, spherical designs, maximal-volume arrangements, hard-sphere clusters and icosahedral configurations of points on the sphere, from N. J. A. Sloane's tables, now maintained by Henry Cohn."
+  N up to 100, maximal-volume arrangements, and packings, coverings and maximal-volume arrangements with
+  icosahedral symmetry up to tens of thousands of points. Also putatively minimal-energy clusters of equal
+  nonoverlapping hard spheres in Euclidean 3- and 4-space, minimizing the second moment about the centroid;
+  their centres do not lie on a common sphere. Optimality is not claimed to be proved.
+short_description: "Coordinates of putatively optimal coverings, spherical designs, maximal-volume arrangements and icosahedral configurations of points on the sphere, and of minimal-energy hard-sphere clusters in Euclidean space, from N. J. A. Sloane's tables, now maintained by Henry Cohn."
 authors:
   - name: N. J. A. Sloane
   - name: R. H. Hardin
@@ -45,7 +46,7 @@ badges:
   - archived2
 ---
 
-Tables of point configurations on spheres created by N. J. A. Sloane with R. H. Hardin, W. D. Smith and others,
+Tables of point configurations on spheres, and of hard-sphere clusters in Euclidean space, created by N. J. A. Sloane with R. H. Hardin, W. D. Smith and others,
 now maintained by Henry Cohn, who credits later improvements in a reference column. Each table gives the
 value of the configuration and names the coordinate file:
 
@@ -53,7 +54,8 @@ value of the configuration and names the coordinate file:
 - N-point spherical t-designs in 3 dimensions for N up to 100, with symmetry group and description
   (`des3-N-t.txt`);
 - maximal-volume arrangements of N points (`maxvol3-N.txt`);
-- minimal-energy clusters of hard spheres in dimensions 3 and 4 (`clust3-N.txt`, `clust4-N.txt`);
+- clusters of equal nonoverlapping hard spheres in Euclidean 3- and 4-space that minimize the second moment
+  about their centroid (`clust3-N.txt`, `clust4-N.txt`); these are not constrained to a sphere;
 - packings, coverings and maximal-volume arrangements with icosahedral symmetry, with one point per orbit
   (`ipack3-N.txt`, `icov3-N-i-j.txt`, `imaxvol3-N-i-j.txt`).
 

@@ -23,8 +23,8 @@ related:
   - id: discretezoo
     relation: overlaps
 last_checked: 2026-12-17
-completeness: "All cubic vertex-transitive graphs on at most 1280 vertices (census of Potočnik, Spiga and Verret)."
-short_description: "The census of all cubic vertex-transitive graphs on at most 1280 vertices with precomputed graph invariants, as an SQLite database and CSV tables."
+completeness: "All connected cubic vertex-transitive graphs on at most 1280 vertices (census of Potočnik, Spiga and Verret)."
+short_description: "The census of all connected cubic vertex-transitive graphs on at most 1280 vertices with precomputed graph invariants, as an SQLite database and CSV tables."
 authors:
   - name: Jernej Azarija
   - name: Katja Berčič
@@ -56,7 +56,7 @@ badges:
   - archived2
 ---
 
-The census of all cubic vertex-transitive graphs on at most 1280 vertices, compiled by Potočnik, Spiga
+The census of all connected cubic vertex-transitive graphs on at most 1280 vertices, compiled by Potočnik, Spiga
 and Verret (J. Symbolic Comput. 50 (2013)), packaged with a set of graph invariants. Each graph has a
 census identifier CVT[n,i].
 

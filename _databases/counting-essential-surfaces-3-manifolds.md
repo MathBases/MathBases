@@ -19,7 +19,7 @@ last_checked: 2026-12-17
 completeness: >
   The companion paper's sample: the 44,692 orientable one-cusped hyperbolic
   3-manifolds with ideal triangulations of at most 9 tetrahedra and
-  H_1(M; F_2) = 0, and the 14,656 hyperbolic knots in S^3 with at most 15
+  H_2(M; F_2) = 0, and the 14,656 hyperbolic knots in S^3 with at most 15
   crossings whose exteriors have ideal triangulations with at most 17
   tetrahedra (216 in common); 36 computations timed out. The data files list
   all the census manifolds but only the 4,052 knot exteriors found to be
@@ -43,6 +43,6 @@ badges:
   - archived2
 ---
 
-Code and data accompanying the paper of the same name by Dunfield, Garoufalidis and Rubinstein, which shows that the number of closed essential surfaces in a broad class of hyperbolic 3-manifolds, counted by Euler characteristic, has a short generating function. The paper computes for 59,096 manifolds with torus boundary: the 44,692 orientable one-cusped census manifolds with at most 9 ideal tetrahedra and H_1(M; F_2) = 0, and 14,656 hyperbolic knot exteriors with at most 15 crossings. The CSV files list all 44,692 census manifolds, but of the knot exteriors only the 4,052 that are large.
+Code and data accompanying the paper of the same name by Dunfield, Garoufalidis and Rubinstein, which shows that the number of closed essential surfaces in a broad class of hyperbolic 3-manifolds, counted by Euler characteristic, has a short generating function. The paper computes for 59,096 manifolds with torus boundary: the 44,692 orientable one-cusped census manifolds with at most 9 ideal tetrahedra and H_2(M; F_2) = 0, and 14,656 hyperbolic knot exteriors with at most 15 crossings. The CSV files list all 44,692 census manifolds, but of the knot exteriors only the 4,052 that are large.
 
 All code and data are in one 4.9 MB archive (version 2 adds a file missing from version 1). The computation used Regina for normal surfaces and Normaliz for the generating functions, inside SageMath; the paper describes a check in which 6,510 manifolds were each run on five random triangulations and the results compared.

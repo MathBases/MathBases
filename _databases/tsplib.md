@@ -11,7 +11,7 @@ access:
   - download
 format:
   - plain text
-num_objects: 192
+num_objects: 196
 num_datasets: 5
 last_checked: 2026-12-17
 short_description: "Library of benchmark instances for the symmetric and asymmetric traveling salesman, Hamiltonian cycle, sequential ordering and capacitated vehicle routing problems, with optimal or best known solution values."
@@ -28,11 +28,14 @@ from various sources. Each problem class has its own page with downloadable gzip
 archive, and every class except the Hamiltonian cycle problems has a table of optimal solutions or best
 known values:
 
-- symmetric TSP (107 instances), with optimal tours for some of them
+- symmetric TSP (111 instances), with optimal tours for some of them
 - Hamiltonian cycle problem (9 instances)
 - asymmetric TSP (19 instances)
 - sequential ordering problem (41 instances); recent optima and bounds by Gouveia and Ruthmair
 - capacitated vehicle routing problem (16 instances)
+
+The counts are of instance files in the five complete archives, leaving out tour files and the
+`xray.problems` file of drilling problems in the symmetric TSP archive.
 
 All instances except the Hamiltonian cycle ones are defined on a complete graph with integer distances. The
 file format is documented in `tsp95.pdf`, and there is an FAQ. The site states that no further instances

@@ -9,6 +9,7 @@ authors:
 id: regular-maps-hypermaps-polytopes
 redirect_from:
   - /d/regular_maps_hypermaps_polytopes
+  - /dataset/regular-maps-hypermaps-polytopes
 location: https://www.math.auckland.ac.nz/~conder/
 date_added: 2023-12-06
 last_checked: 2026-12-18

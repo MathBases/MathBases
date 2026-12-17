@@ -8,6 +8,7 @@ authors:
 id: pi-base
 redirect_from:
   - /d/pi_base
+  - /dataset/pi-base
 location: https://topology.pi-base.org
 title: "π-Base"
 ascii_name: "pi-base"

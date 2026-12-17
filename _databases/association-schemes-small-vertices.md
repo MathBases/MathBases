@@ -6,6 +6,7 @@ authors:
 id: association-schemes-small-vertices
 redirect_from:
   - /d/association_schemes_small_vertices
+  - /dataset/association-schemes-small-vertices
 location: http://math.shinshu-u.ac.jp/~hanaki/as/
 area:
 - combinatorics

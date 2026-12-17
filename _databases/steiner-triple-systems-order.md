@@ -11,6 +11,7 @@ authors:
 id: steiner-triple-systems-order
 redirect_from:
   - /d/steiner_triple_systems_order
+  - /dataset/steiner-triple-systems-order
 location: http://pottonen.kapsi.fi/sts19/
 num_objects: 11084874829
 size: 39000000000

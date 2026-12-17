@@ -7,6 +7,7 @@ authors:
 id: local-fields
 redirect_from:
   - /d/local_fields
+  - /dataset/local-fields
 location: https://math.la.asu.edu/~jj/localfields/
 title: Database of Local Fields
 searchable: true

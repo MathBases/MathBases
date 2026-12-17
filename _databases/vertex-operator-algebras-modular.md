@@ -11,6 +11,7 @@ authors:
 id: vertex-operator-algebras-modular
 redirect_from:
   - /d/vertex_operator_algebras_modular
+  - /dataset/vertex-operator-algebras-modular
 location: https://www.math.ksu.edu/~gerald/voas/
 area:
 - operator algebras

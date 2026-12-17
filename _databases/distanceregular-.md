@@ -7,6 +7,7 @@ authors:
 id: distanceregular-
 redirect_from:
   - /d/distanceregular_
+  - /dataset/distanceregular
 location: https://www.math.mun.ca/distanceregular/
 date_added: 2023-12-06
 last_checked: 2026-12-18

@@ -109,13 +109,15 @@ class DatabaseEntryValidatorTest < Minitest::Test
   end
 
   def test_redirect_from
-    ok, out = validate('sample.md' => entry(extra: 'redirect_from: [/d/old_sample, /d/older-sample]'))
+    ok, out = validate('sample.md' => entry(extra: 'redirect_from: [/d/old_sample, /dataset/sample]'))
     assert ok, out
     assert_rejected 'redirect_from must be a list of former entry paths',
                     'sample.md' => entry(extra: 'redirect_from: old-sample')
-    assert_rejected "sample.md: redirect_from '/d/other' is the id of other.md",
+    assert_rejected "sample.md: redirect_from '/d/other' is the address of other.md",
                     'sample.md' => entry(extra: 'redirect_from: [/d/other]'), 'other.md' => entry(id: 'other')
-    assert_rejected "former id 'old' is claimed by other.md, sample.md",
+    assert_rejected "sample.md: redirect_from '/d/other' is the address of other-.md",
+                    'sample.md' => entry(extra: 'redirect_from: [/d/other]'), 'other-.md' => entry(id: 'other-')
+    assert_rejected "redirect_from '/d/old' is claimed by other.md, sample.md",
                     'sample.md' => entry(extra: 'redirect_from: [/d/old]'),
                     'other.md' => entry(id: 'other', extra: 'redirect_from: [/d/old]')
   end

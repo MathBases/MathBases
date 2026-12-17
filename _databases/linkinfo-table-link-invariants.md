@@ -8,6 +8,7 @@ authors:
 id: linkinfo-table-link-invariants
 redirect_from:
   - /d/linkinfo_table_link_invariants
+  - /dataset/linkinfo-table-link-invariants
 location: https://knotinfo.org/linkinfo/
 title: 'LinkInfo: Table of Link Invariants'
 area:

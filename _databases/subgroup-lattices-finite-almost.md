@@ -7,6 +7,7 @@ authors:
 id: subgroup-lattices-finite-almost
 redirect_from:
   - /d/subgroup_lattices_finite_almost
+  - /dataset/subgroup-lattices-finite-almost
 location: https://leemans.dimitri.web.ulb.be/atlaslat/
 companion_papers:
   - key: connor2013atlas

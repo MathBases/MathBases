@@ -32,7 +32,7 @@ class DatabaseEntryValidator
     license license_note num_objects num_datasets related num_contributors size is_compressed
     generation_time code_location doi version version_date changelog start_date end_date accessible
     mirrors date_added last_checked completeness searchable short_description contact_email authors
-    companion_papers references tags badges
+    companion_papers references tags badges redirect_from
   ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',

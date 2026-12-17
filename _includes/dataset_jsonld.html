@@ -1,7 +1,17 @@
 {%- comment -%} schema.org Dataset markup, the form dataset search engines harvest.
     Tools and link lists hold no data of their own, so they get none. {%- endcomment -%}
-{%- unless page.kind == "tool" or page.kind == "link list" -%}
-{%- assign description = page.short_description | default: content | strip_html | normalize_whitespace | truncate: 4000 -%}
+{%- assign description = page.short_description | strip_html | normalize_whitespace -%}
+{%- comment -%} Google's Dataset guidelines require 50 to 5000 characters; a shorter
+    summary is extended with the page body, and with neither there is no markup. {%- endcomment -%}
+{%- if description.size < 50 -%}
+  {%- assign body = content | strip_html | normalize_whitespace -%}
+  {%- assign last = description | slice: -1 -%}
+  {%- if description != "" and body != "" %}{% unless ".!?:" contains last %}{% assign description = description | append: "." %}{% endunless %}{% endif -%}
+  {%- assign description = description | append: " " | append: body | strip | truncate: 4000 -%}
+{%- endif -%}
+{%- assign marked_up = true -%}
+{%- if page.kind == "tool" or page.kind == "link list" or description.size < 50 %}{% assign marked_up = false %}{% endif -%}
+{%- if marked_up -%}
 {%- assign keywords = page.area -%}
 {%- if page.tags.size > 0 %}{% assign keywords = keywords | concat: page.tags %}{% endif -%}
 {%- capture start %}{% include isodate.html d=page.start_date %}{% endcapture -%}
@@ -49,4 +59,4 @@
   "includedInDataCatalog": {"@type": "DataCatalog", "name": {{ site.title | jsonify }}, "url": {{ site.url | jsonify }}}
 }
 </script>
-{%- endunless -%}
+{%- endif -%}

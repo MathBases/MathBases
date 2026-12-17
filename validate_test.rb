@@ -156,6 +156,8 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "'end_date' must be an ISO 8601 date", 'sample.md' => entry(extra: 'end_date: circa 1990')
     assert_rejected "'end_date' is before 'start_date'", 'sample.md' => entry(extra: "start_date: 2020\nend_date: 2019-12")
     assert_rejected "'start_date' is in the future", 'sample.md' => entry(extra: 'start_date: 2999')
+    assert_rejected "'start_date' must be an ISO 8601 date", 'sample.md' => entry(extra: "start_date: circa 2020\nend_date: 2021")
+    assert_rejected "'end_date' is in the future", 'sample.md' => entry(extra: "start_date: 2020\nend_date: 2999")
   end
 
   def test_version

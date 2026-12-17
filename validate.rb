@@ -280,8 +280,10 @@ class DatabaseEntryValidator
     period = iso_period(fm[field])
     if period.nil?
       @errors << "#{filename}: '#{field}' must be an ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD"
+      nil
     elsif period.first > Date.today + 1
       @errors << "#{filename}: '#{field}' is in the future"
+      nil
     else
       period
     end

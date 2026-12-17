@@ -9,13 +9,14 @@ classes: index-page
 {"facets": {{ site.data.facets.facets | jsonify }}, "presets": {{ site.data.facets.presets | jsonify }}, "areas": {{ site.data.areas.areas | jsonify }}}
 </script>
 <div class="facet-layout">
-<aside id="facet-panel" class="facet-panel" aria-label="Filters" hidden></aside>
-<div class="facet-results">
 <h1 class="smallcaps" id="imdb_title">Index of Mathematical DataBases</h1>
 <div id="facet-toolbar" class="facet-toolbar" hidden>
     <button type="button" id="facet-panel-toggle" class="facet-panel-toggle" aria-expanded="false" aria-controls="facet-panel">Filters</button>
     <div id="facet-presets" class="facet-presets" role="group" aria-label="Quick selections"></div>
 </div>
+{%- comment -%} After the toolbar so that Tab goes from the Filters button into
+    the panel; the grid puts it in the left column on wide screens. {%- endcomment -%}
+<aside id="facet-panel" class="facet-panel" aria-label="Filters" hidden></aside>
 <div id="facet-active" class="facet-active" hidden>
     <span id="facet-count" class="facet-count" aria-live="polite"></span>
     <span id="facet-chips" class="facet-chips"></span>
@@ -142,7 +143,6 @@ classes: index-page
         {%- endfor -%}
     </tbody>
 </table>
-</div>
 </div>
 
 <script src="/assets/js/index-facets.js"></script>

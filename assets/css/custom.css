@@ -96,16 +96,23 @@ h1, h2 {
     minmax(0, 1fr)
     minmax(1em, calc(50% - 640px + 1em));
 }
-.facet-results { grid-column: 3; padding: 1em 0 2em; }
-/* The table is hidden behind an unbuilt panel's column until JS reveals it. */
-.facet-panel[hidden] + .facet-results { grid-column: 2 / -2; }
+.facet-layout { grid-template-rows: auto auto auto 1fr; align-items: start; }
+.facet-layout > * { grid-column: 3; }
+.facet-layout > #imdb_title { grid-row: 1; margin-top: 20px; }
+.facet-toolbar { grid-row: 2; }
+.facet-active { grid-row: 3; }
+.facet-layout > .dataTables_wrapper, .facet-layout > table { grid-row: 4; margin-bottom: 2em; }
+/* Without JS the panel stays hidden and the table takes the full width. */
+.facet-layout:has(> .facet-panel[hidden]) > * { grid-column: 2 / -2; }
 /* Other tables tuck their search box up beside the page title. */
-.facet-results .dataTables_wrapper { margin-top: 0; }
+.facet-layout .dataTables_wrapper { margin-top: 0; }
 /* The panel takes a column, so let long tags and areas wrap. */
-.facet-results ul.area-list, .facet-results ul.tag-list { white-space: normal; }
+.facet-layout ul.area-list, .facet-layout ul.tag-list { white-space: normal; }
 
 .facet-panel {
   grid-column: 1;
+  grid-row: 1 / -1;
+  align-self: stretch;
   font-size: 0.8em;
   padding: 1.5em 14px 2em;
   background: #f8f1e4;
@@ -239,12 +246,10 @@ h1, h2 {
 }
 
 @media (max-width: 900px) {
-  .facet-layout { grid-template-columns: minmax(0, 1fr); padding: 1em; }
+  .facet-layout { display: block; padding: 0 1em; }
   .facet-panel-toggle { display: inline-block; }
   .facet-panel {
     display: none;
-    grid-column: 1;
-    order: 2;
     margin-bottom: 12px;
     padding: 10px 12px;
     border: 1px solid #e6dcc9;
@@ -252,10 +257,7 @@ h1, h2 {
     font-size: 0.9em;
   }
   .facet-panel.is-open { display: block; }
-  .facet-results, .facet-panel[hidden] + .facet-results { display: contents; }
-  .facet-toolbar { order: 1; }
-  .facet-active { order: 3; }
-  .facet-results .dataTables_wrapper { order: 4; }
+}
 }
 
 /* Dataset homepage layout (dataset.html) */

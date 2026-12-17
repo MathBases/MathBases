@@ -128,7 +128,7 @@ h1, h2 {
   align-self: stretch;
   font-size: 0.8em;
   padding: 1.5em 14px 2em;
-  background: #f8f1e4;
+  background: #F4EFE6;
   border-right: 1px solid #e6dcc9;
 }
 .facet-group { border-top: 1px solid #e6dcc9; padding: 6px 0 8px; }
@@ -389,13 +389,13 @@ h1, h2 {
   position: relative;
   width: 13px;
   height: 15px;
-  background: #e9e3d6;
+  background: #E6DCC9;
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
 /* A second cue besides colour, matching the medal rims: the hexagon fills
    from the bottom as the level rises. */
-.bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #e9e3d6 40%); }
-.bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #e9e3d6 70%); }
+.bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #E6DCC9 40%); }
+.bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #E6DCC9 70%); }
 .bhex--gold { background: #E0A53E; }
 
 .bfp {
@@ -429,12 +429,12 @@ td.badge-cell { vertical-align: middle; }
   height: var(--badge-size, 32px);
   vertical-align: middle;
   overflow: visible;
-  --badge-ink: #69717F;
+  --badge-ink: #6B6558;
   --badge-surface: #FFFCF7;
   --badge-edge: #0A1045;
   --badge-rim-rest: #FFFCF7;
-  --badge-neutral-surface: #F1F2F4;
-  --badge-neutral-edge: #69717F;
+  --badge-neutral-surface: #F4EFE6;
+  --badge-neutral-edge: #6B6558;
   --badge-earned-display: none;
   --badge-unrecorded-display: inline;
   --badge-bottom-display: none;
@@ -496,11 +496,11 @@ td.badge-cell { vertical-align: middle; }
   padding: 0 6px;
   font-size: 0.9em;
   border-radius: 8px;
-  background: #e9e3d6;
+  background: #E6DCC9;
 }
 .bcap-tier--bronze { background: #E8CFC0; }
-.bcap-tier--silver { background: #DDE3E8; }
-.bcap-tier--gold { background: #F6E1B5; }
+.bcap-tier--silver { background: #DCE6EF; }
+.bcap-tier--gold { background: #FBE6C5; }
 .bcap-list { margin: 0; padding-left: 1.2em; }
 .bcap-list li { margin: 0 0 2px 0; }
 

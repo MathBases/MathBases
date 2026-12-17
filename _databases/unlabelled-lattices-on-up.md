@@ -1,8 +1,8 @@
 ---
 authors:
-- homepage: https://researchdata.ands.org.au/dr-volker-gebhardt/1355262
+- orcid: "https://orcid.org/0000-0003-1578-6942"
   name: Volker Gebhardt
-- homepage: https://researchdata.ands.org.au/dr-stephen-tawn/1355266
+- orcid: "https://orcid.org/0000-0001-8334-5642"
   name: Stephen Tawn
 id: unlabelled-lattices-on-up
 location: https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332

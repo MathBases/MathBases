@@ -1,13 +1,13 @@
 ---
 id: edit-metric-codes
-location: https://www.cosc.brocku.ca/~houghten/edit.html
+location: https://www.cosc.brocku.ca/~shoughten/edit.html
 title: Optimal Edit-Metric Codes
 kind: record table
 start_date: 2005
 end_date: 2008
 authors:
   - name: Sheridan Houghten
-    homepage: https://www.cosc.brocku.ca/~houghten/
+    homepage: https://www.cosc.brocku.ca/~shoughten/
 area:
   - combinatorics
 compiled_by: computed

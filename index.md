@@ -133,3 +133,6 @@ layout: plain
 </div>
 
 <script src="/assets/js/index-facets.js"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "DataCatalog", "name": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}, "url": {{ site.url | jsonify }}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
+</script>

@@ -1,0 +1,52 @@
+{%- comment -%} schema.org Dataset markup, the form dataset search engines harvest.
+    Tools and link lists hold no data of their own, so they get none. {%- endcomment -%}
+{%- unless page.kind == "tool" or page.kind == "link list" -%}
+{%- assign description = page.short_description | default: content | strip_html | normalize_whitespace | truncate: 4000 -%}
+{%- assign keywords = page.area -%}
+{%- if page.tags.size > 0 %}{% assign keywords = keywords | concat: page.tags %}{% endif -%}
+{%- capture start %}{% include isodate.html d=page.start_date %}{% endcapture -%}
+{%- capture end %}{% include isodate.html d=page.end_date %}{% endcapture -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": {{ page.url | absolute_url | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "description": {{ description | jsonify }},
+  "url": {{ page.location | jsonify }}
+  {%- if page.doi %},
+  "identifier": {{ "https://doi.org/" | append: page.doi | jsonify }}{% endif %}
+  {%- if page.mirrors.size > 0 %},
+  "sameAs": {{ page.mirrors | jsonify }}{% endif %}
+  {%- if page.authors.size > 0 %},
+  "creator": [
+    {%- for a in page.authors %}
+    {"@type": "Person", "name": {{ a.name | jsonify }}{% if a.homepage %}, "url": {{ a.homepage | jsonify }}{% endif %}{% if a.orcid %}, "identifier": {{ a.orcid | jsonify }}{% endif %}}{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]{% endif %}
+  {%- if page.license and page.license != "other" %},
+  "license": {{ "https://spdx.org/licenses/" | append: page.license | append: ".html" | jsonify }}{% endif %}
+  {%- if keywords.size > 0 %},
+  "keywords": {{ keywords | jsonify }}{% endif %}
+  {%- if page.version %},
+  "version": {{ page.version | jsonify }}{% endif %}
+  {%- if page.start_date %},
+  "dateCreated": "{{ start }}"{% endif %}
+  {%- if page.version_date %},
+  "dateModified": "{% include isodate.html d=page.version_date %}"
+  {%- elsif page.end_date %},
+  "dateModified": "{{ end }}"{% endif %}
+  {%- if page.format.size > 0 %},
+  "encodingFormat": {{ page.format | jsonify }}{% endif %}
+  {%- if page.companion_papers.size > 0 %},
+  "citation": [
+    {%- for c in page.companion_papers -%}
+      {%- assign head = c | slice: 0, 3 -%}
+      {%- if head == "10." %}{% assign link = "https://doi.org/" | append: c %}{% else %}{% assign link = "https://arxiv.org/abs/" | append: c %}{% endif -%}
+      {{ link | jsonify }}{% unless forloop.last %}, {% endunless %}
+    {%- endfor -%}
+  ]{% endif %},
+  "includedInDataCatalog": {"@type": "DataCatalog", "name": {{ site.title | jsonify }}, "url": {{ site.url | jsonify }}}
+}
+</script>
+{%- endunless -%}

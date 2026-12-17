@@ -7,6 +7,8 @@ ascii_name: "My Favorite Database" # REQUIRED IFF title contains a non-standard 
 area: # REQUIRED, see _data/areas.yml for a list of valid areas
   - algebraic geometry
   - number theory
+msc: # OPTIONAL, quoted MSC2020 codes at any depth ("11", "11G", "11G05")
+  - "11G05"
 kind: dataset # OPTIONAL, one of dataset, collection, record table, knowledge base, gallery, tool, link list (defaults to dataset); see _data/facets.yml
 compiled_by: computed # ENCOURAGED, computed, curated or community (may be a list); see _data/facets.yml
 audience: # OPTIONAL, any of research, education, recreational (defaults to research)
@@ -18,7 +20,7 @@ software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, Sag
 format: # OPTIONAL, file formats the data comes in (plain text, CSV, JSON, graph6, ...); see _data/facets.yml
   - CSV
 verification: proven # OPTIONAL, how far the data can be trusted: proven, formally verified, certified, conditional, heuristic or unverified (may be a list); see _data/facets.yml
-license: CC-BY-SA-4.0 # ENCOURAGED, the SPDX identifier of the license under which the data may be used; see _data/facets.yml
+license: CC-BY-SA-4.0 # ENCOURAGED, the license under which the data may be used, as its SPDX identifier (https://spdx.org/licenses/), not its name or URL; see _data/facets.yml. Omit if you have not looked; use `other` if the terms have no SPDX identifier
 license_note: "Free for academic use" # REQUIRED IFF license is `other`: the terms, in a sentence
 num_objects: 123456 # OPTIONAL, number of objects in the dataset
 num_datasets: 4 # OPTIONAL, number of collections of different objects; omit if equal to 1
@@ -30,11 +32,16 @@ size: 87654321 # OPTIONAL, the approximate size in bytes
 is_compressed: true # OPTIONAL, whether the size refers to a compressed file
 generation_time: 99999 # OPTIONAL, the approximate total time spent in generating the data in seconds on one CPU
 code_location: "https://github.org/my-favorite-database-code" # OPTIONAL, location of the code used to generate the data
-start_date: 1879 # OPTIONAL, approximate year when the project started
-end_date: 1935 # OPTIONAL, approximate date when the project was last updated (omit if the project seems to be ongoing)
+doi: 10.5281/zenodo.1234567 # ENCOURAGED when the data has its own DOI (Zenodo, Dryad, ...): the bare DOI, preferably the one that resolves to the latest version
+version: "2.1" # OPTIONAL, the current release of the data as its maintainers label it, quoted
+version_date: 1935-06 # OPTIONAL, when that release came out (YYYY, YYYY-MM or YYYY-MM-DD)
+changelog: "https://my-favorite-database.org/news" # OPTIONAL, URL of the database's own release notes or change history
+start_date: 1879 # OPTIONAL, when the project started, in ISO 8601 as precisely as known: YYYY, YYYY-MM or YYYY-MM-DD
+end_date: 1935 # OPTIONAL, when the project was last updated, same format (omit if the project seems to be ongoing)
 accessible: true # OPTIONAL, data can still be accessed at location above (defaults to true)
 mirrors: # OPTIONAL, other URLs holding the same data; when accessible is false, list an archived copy first
   - "https://web.archive.org/web/2024/https://my-favorite-database.org"
+date_added: 2026-12-16 # ENCOURAGED, the date (YYYY-MM-DD) this entry joined MathBases
 last_checked: 2026-12-16 # ENCOURAGED, the date (YYYY-MM-DD) someone last confirmed the location and the fields here
 completeness: >
   We include all foo up to order 42

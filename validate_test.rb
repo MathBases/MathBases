@@ -115,8 +115,20 @@ class DatabaseEntryValidatorTest < Minitest::Test
   def test_license
     ok, out = validate('sample.md' => entry(extra: "license: other\nlicense_note: free for academic use"))
     assert ok, out
-    assert_rejected "invalid license 'CC BY 4.0'", 'sample.md' => entry(extra: 'license: CC BY 4.0')
+    assert_rejected "invalid license 'CC BY 4.0' (use an SPDX identifier", 'sample.md' => entry(extra: 'license: CC BY 4.0')
+    assert_rejected "license 'Zlib' is not listed in _data/facets.yml", 'sample.md' => entry(extra: 'license: Zlib')
     assert_rejected "license 'other' needs a 'license_note'", 'sample.md' => entry(extra: 'license: other')
+  end
+
+  def test_license_vocabulary_is_spdx
+    Dir.mktmpdir do |dir|
+      facets = File.join(dir, 'facets.yml')
+      File.write(facets, File.read(FACETS_FILE).sub('- name: MIT', '- name: MIT License'))
+      ok = nil
+      out, = capture_io { ok = DatabaseEntryValidator.new(databases_dir: dir, areas_file: AREAS_FILE, facets_file: facets).run }
+      refute ok, out
+      assert_includes out, "_data/facets.yml: license 'MIT License' is not an SPDX identifier"
+    end
   end
 
   def test_mirrors
@@ -125,11 +137,51 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "'mirrors' must be a list of http(s) URLs", 'sample.md' => entry(extra: 'mirrors: example.org')
   end
 
-  def test_last_checked
-    ok, out = validate('sample.md' => entry(extra: 'last_checked: 2026-12-16'))
+  def test_record_dates
+    ok, out = validate('sample.md' => entry(extra: "last_checked: 2026-12-16\ndate_added: 2023-12-07"))
     assert ok, out
     assert_rejected "'last_checked' must be a date", 'sample.md' => entry(extra: 'last_checked: December 2026')
     assert_rejected "'last_checked' is in the future", 'sample.md' => entry(extra: 'last_checked: 2999-01-01')
+    assert_rejected "'date_added' must be a date", 'sample.md' => entry(extra: 'date_added: 2023')
+  end
+
+  def test_project_dates
+    ['start_date: 1879', "start_date: 2019-03\nend_date: 2019-03-15", "start_date: 2020-06-01\nend_date: 2020"].each do |dates|
+      ok, out = validate('sample.md' => entry(extra: dates))
+      assert ok, out
+    end
+    ['Jan 2020', '3/2019', '2019-13', '"2019"', '19'].each do |date|
+      assert_rejected "'start_date' must be an ISO 8601 date", 'sample.md' => entry(extra: "start_date: #{date}")
+    end
+    assert_rejected "'end_date' must be an ISO 8601 date", 'sample.md' => entry(extra: 'end_date: circa 1990')
+    assert_rejected "'end_date' is before 'start_date'", 'sample.md' => entry(extra: "start_date: 2020\nend_date: 2019-12")
+    assert_rejected "'start_date' is in the future", 'sample.md' => entry(extra: 'start_date: 2999')
+  end
+
+  def test_version
+    ok, out = validate('sample.md' => entry(extra: "version: \"1.10\"\nversion_date: 2026-03\nchangelog: https://example.org/CHANGES"))
+    assert ok, out
+    assert_rejected "'version' must be a string", 'sample.md' => entry(extra: 'version: 1.10')
+    assert_rejected "'version_date' must be an ISO 8601 date", 'sample.md' => entry(extra: 'version_date: March 2026')
+    assert_rejected "'changelog' must be an http(s) URL", 'sample.md' => entry(extra: 'changelog: see website')
+  end
+
+  def test_doi
+    ok, out = validate('sample.md' => entry(extra: 'doi: 10.5281/zenodo.1234567'))
+    assert ok, out
+    assert_rejected "'doi' must be a bare DOI", 'sample.md' => entry(extra: 'doi: https://doi.org/10.5281/zenodo.1234567')
+  end
+
+  def test_msc
+    ok, out = validate('sample.md' => entry(extra: 'msc: ["11", "11G", "11Gxx", "11G05", "11-04"]'))
+    assert ok, out
+    assert_rejected "invalid MSC code '11'", 'sample.md' => entry(extra: 'msc: [11]')
+    assert_rejected "invalid MSC code 'number theory'", 'sample.md' => entry(extra: 'msc: [number theory]')
+    assert_rejected "'msc' must be a list", 'sample.md' => entry(extra: 'msc: "11G05"')
+  end
+
+  def test_unknown_field
+    assert_rejected "unknown field 'licence' (see template.md)", 'sample.md' => entry(extra: 'licence: MIT')
   end
 
   def test_companion_papers

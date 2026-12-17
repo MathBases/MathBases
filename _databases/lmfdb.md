@@ -24,7 +24,7 @@ badges:
 is_compressed: false
 start_date: 2007
 searchable: true
-contributors: 117
+num_contributors: 117
 
 ---
 

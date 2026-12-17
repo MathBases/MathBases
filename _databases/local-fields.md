@@ -5,6 +5,8 @@ authors:
 - name: David P. Roberts
   homepage: https://www.davidproberts.net/
 id: local-fields
+redirect_from:
+  - /d/local_fields
 location: https://math.la.asu.edu/~jj/localfields/
 title: Database of Local Fields
 searchable: true

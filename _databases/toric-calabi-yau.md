@@ -12,6 +12,8 @@ authors:
   homepage: "https://cos.northeastern.edu/people/brent-nelson/"
   orcid: "https://orcid.org/0000-0002-5161-3136"
 id: toric-calabi-yau
+redirect_from:
+  - /d/toric_calabi_yau
 location: https://www.rossealtman.com/toriccy
 companion_papers:
   - key: altman2014database

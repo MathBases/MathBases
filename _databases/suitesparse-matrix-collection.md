@@ -10,6 +10,8 @@ authors:
   name: Scott Kolodziej
   orcid: "https://orcid.org/0000-0001-8340-0824"
 id: suitesparse-matrix-collection
+redirect_from:
+  - /d/suitesparse_matrix_collection
 location: https://sparse.tamu.edu/
 num_objects: 2904
 area:

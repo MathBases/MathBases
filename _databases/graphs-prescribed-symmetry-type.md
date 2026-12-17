@@ -4,6 +4,8 @@ authors:
   name: "Primo\u017E Poto\u010Dnik"
   orcid: "https://orcid.org/0000-0001-5028-3545"
 id: graphs-prescribed-symmetry-type
+redirect_from:
+  - /d/graphs_prescribed_symmetry_type
 location: https://graphsym.net/
 title: Datasets of Highly Symmetric Objects
 short_description: Lists of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures

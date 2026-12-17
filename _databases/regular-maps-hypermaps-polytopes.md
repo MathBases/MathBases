@@ -7,6 +7,8 @@ authors:
   name: Marston Conder
   orcid: "https://orcid.org/0000-0002-0256-6978"
 id: regular-maps-hypermaps-polytopes
+redirect_from:
+  - /d/regular_maps_hypermaps_polytopes
 location: https://www.math.auckland.ac.nz/~conder/
 date_added: 2023-12-06
 last_checked: 2026-12-18

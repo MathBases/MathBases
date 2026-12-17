@@ -4,6 +4,8 @@ authors:
   homepage: "https://www.jooyandeh.com/"
   orcid: "https://orcid.org/0009-0002-3183-7703"
 id: planar-hypohamiltonian-graphs
+redirect_from:
+  - /d/planar_hypohamiltonian_graphs
 location: https://www.jooyandeh.com/combinatorics/graph/data/planar/hypohamiltonian/
 area:
 - combinatorics

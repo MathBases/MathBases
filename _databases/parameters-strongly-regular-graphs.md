@@ -6,6 +6,8 @@ authors:
 - homepage: https://aeb.win.tue.nl/
   name: Andries Brouwer
 id: parameters-strongly-regular-graphs
+redirect_from:
+  - /d/parameters_strongly_regular_graphs
 location: https://aeb.win.tue.nl/graphs/srg/srgtab.html
 area:
 - combinatorics

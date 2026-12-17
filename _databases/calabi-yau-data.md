@@ -6,6 +6,8 @@ authors:
   homepage: "https://hep.itp.tuwien.ac.at/~skarke/"
   orcid: "https://orcid.org/0000-0002-5650-2582"
 id: calabi-yau-data
+redirect_from:
+  - /d/calabi_yau_data
 location: https://hep.itp.tuwien.ac.at/~kreuzer/CY/
 date_added: 2023-12-06
 last_checked: 2026-12-18

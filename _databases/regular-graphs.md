@@ -4,6 +4,8 @@ authors:
   homepage: http://www.mathe2.uni-bayreuth.de/markus/markus.html
   orcid: "https://orcid.org/0000-0001-8526-2429"
 id: regular-graphs
+redirect_from:
+  - /d/regular_graphs
 location: http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
 date_added: 2023-12-06
 last_checked: 2026-12-18

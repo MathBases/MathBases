@@ -2,6 +2,7 @@
 id: legendrian-knots
 location: "https://www.math.lsu.edu/~knotatlas/legendrian/"
 title: "Legendrian Knot Atlas"
+date_added: 2024-09-27
 last_checked: 2026-12-16
 searchable: false
 access:

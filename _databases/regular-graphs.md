@@ -4,6 +4,7 @@ authors:
   homepage: http://www.mathe2.uni-bayreuth.de/markus/markus.html
 id: regular-graphs
 location: http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
+date_added: 2023-12-06
 last_checked: 2026-12-16
 start_date: 1997
 area:

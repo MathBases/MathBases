@@ -14,6 +14,8 @@ The MathBases project is part of the [code4math](https://code4math.org) communit
 
 Content on this site is licensed under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license, though individual databases have their own licenses.
 
+The MathBases logo is based on a design by [Amy Feaver](https://www.grace.edu/staff/amy-feaver-ph-d/).
+
 ---
 
 * <a href="https://code4math.zulipchat.com/#narrow/stream/416464-MathBases">Chat with us on Zulip!</a>

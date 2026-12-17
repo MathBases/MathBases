@@ -13,6 +13,7 @@ format:
   - JSON
   - Excel
 license: CC-BY-SA-4.0
+date_added: 2025-04-10
 last_checked: 2026-12-16
 searchable: true
 short_description: "Database of algebraic tangles"

@@ -1,6 +1,7 @@
 ---
 id: siegel-modular-forms
 location: "https://smf.compositio.nl/"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 title: Siegel Modular Forms of Degree 2 and 3
 area:

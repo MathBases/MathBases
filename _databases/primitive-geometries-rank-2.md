@@ -8,6 +8,7 @@ location: https://data.adam-journal.eu/apg/
 accessible: false
 mirrors:
 - "https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
+date_added: 2023-12-06
 last_checked: 2026-12-16
 area:
 - metric geometry

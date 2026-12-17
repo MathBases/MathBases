@@ -9,6 +9,7 @@ compiled_by: curated
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20260614030924/https://www.dmgordon.org/steiner/"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: "Tables of known results on Steiner systems: infinite families and the 13 known Steiner 5-designs, with links to explicit systems."
 authors:

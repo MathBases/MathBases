@@ -9,8 +9,8 @@ area:
 compiled_by: curated
 license: CC-BY-4.0
 code_location: "https://github.com/pbelmans/hyperkaehler-info"
-mirrors:
-  - "https://doi.org/10.5281/zenodo.21296892"
+doi: 10.5281/zenodo.21296892
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: "Collects deformation-invariant data on the known deformation types of compact hyperkähler varieties: K3 surfaces, K3^[n]-type, Kum^n-type, OG6 and OG10."
 authors:

@@ -163,9 +163,10 @@ vocabularies:
     - name: PostScript
     - name: images
     - name: binary
-  # SPDX identifiers (https://spdx.org/licenses/). Add a line here when an
-  # entry needs one that is missing; use `other` plus `license_note` for terms
-  # with no SPDX identifier.
+  # SPDX identifiers, spelled exactly as in the Identifier column of
+  # https://spdx.org/licenses/. Add a line here when an entry needs one that is
+  # missing; use `other` plus `license_note` for terms with no SPDX identifier.
+  # validate.rb checks the spelling's form but not that the identifier exists.
   license:
     - name: CC0-1.0
     - name: CC-BY-2.0

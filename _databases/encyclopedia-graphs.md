@@ -3,6 +3,7 @@ id: encyclopedia-graphs
 location: https://atlas.gregas.eu/
 authors:
 - name: Abelium d.o.o., Research & Development
+  type: organization
   homepage: http://www.abelium.eu/
 area:
 - combinatorics
@@ -19,6 +20,7 @@ end_date: 2021
 related:
 - id: edge-transitive-tetravalent-graphs
   relation: overlaps
+date_added: 2023-12-06
 last_checked: 2026-12-16
 tags:
 - graph theory

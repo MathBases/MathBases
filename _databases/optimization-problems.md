@@ -12,6 +12,7 @@ license: Apache-2.0
 num_objects: 145
 code_location: "https://github.com/teorth/optimizationproblems"
 start_date: 2026
+date_added: 2026-02-02
 last_checked: 2026-12-16
 completeness: >
   A curated collection focused on recording the best known upper and lower bounds 

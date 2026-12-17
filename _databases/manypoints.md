@@ -7,6 +7,7 @@ area:
 - algebraic geometry
 kind: record table
 compiled_by: curated
+date_added: 2025-05-09
 last_checked: 2026-12-16
 tags:
 - curve

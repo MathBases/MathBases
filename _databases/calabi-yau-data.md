@@ -5,6 +5,7 @@ authors:
 - name: Harald Skarke
 id: calabi-yau-data
 location: https://hep.itp.tuwien.ac.at/~kreuzer/CY/
+date_added: 2023-12-06
 last_checked: 2026-12-16
 num_datasets: 6
 num_objects: 470000000

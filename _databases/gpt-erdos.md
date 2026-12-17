@@ -16,6 +16,7 @@ related:
     relation: derived from
 code_location: "https://github.com/neelsomani/gpt-erdos"
 start_date: 2026
+date_added: 2026-02-02
 last_checked: 2026-12-16
 completeness: >
   Contains candidate solutions and autoformalizations for Erdős problems produced

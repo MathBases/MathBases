@@ -19,6 +19,7 @@ tags:
 title: Database of Number Fields
 searchable: true
 accessible: false
+date_added: 2023-12-06
 last_checked: 2026-12-16
 badges:
 - downloadable

@@ -2,6 +2,7 @@
 id: chemichull
 location: "https://phoeg.umons.ac.be/chemichull/"
 title: "ChemicHull"
+date_added: 2025-10-23
 last_checked: 2026-12-16
 short_description: "Polyhedral description of chemical graphs of maximum degree 3"
 num_objects: 100

@@ -25,6 +25,7 @@ code_location: https://github.com/gmou3/matroid-database
 mirrors:
 - https://github.com/gmou3/matroid-database
 - http://web.archive.org/web/20221128054737/https://www-imai.is.s.u-tokyo.ac.jp/~ymatsu/matroid/index.html
+date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "Python package holding the Matsumoto–Moriyama–Imai–Bremner database of small matroids, retrieved from its original Tokyo site."
 tags:

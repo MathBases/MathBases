@@ -7,11 +7,11 @@ search: false
 
 $primary-color: #0a1045;
 $background-color: #fffcf7;
-$link-color: #3743a9;
+$link-color: #335E86;
 $masthead-link-color: #ffca76;
 $masthead-link-color-hover: #ffca76;
 $navicon-link-color-hover: #ffca76;
-$border-color: #e2dae7;
+$border-color: #E6DCC9;
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials

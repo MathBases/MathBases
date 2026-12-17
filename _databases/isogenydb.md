@@ -22,8 +22,8 @@ references:
 - arxiv: "1909.07779"
 - doi: "10.1109/MS.2020.3029994"
 license: ODC-By-1.0
-mirrors:
-- "https://doi.org/10.5281/zenodo.4303870"
+doi: 10.5281/zenodo.4303870
+date_added: 2025-05-09
 last_checked: 2026-12-16
 start_date: 2020
 end_date: 2020

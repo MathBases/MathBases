@@ -8,6 +8,7 @@ area:
 num_objects: 132
 num_contributors: 3
 start_date: 2023
+date_added: 2025-07-01
 last_checked: 2026-12-16
 searchable: true
 short_description: "A database of operads in sets and vector spaces"

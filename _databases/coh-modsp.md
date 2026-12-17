@@ -1,6 +1,7 @@
 ---
 id: coh-modsp
 location: https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves
+date_added: 2026-07-15
 last_checked: 2026-12-16
 title: Cohomology of moduli spaces of curves
 area:

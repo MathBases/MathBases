@@ -23,6 +23,7 @@ badges:
 - archived2
 size: 9535162032
 start_date: 2021
+date_added: 2025-06-06
 last_checked: 2026-12-16
 searchable: false
 short_description: data on the mod 2 Steenrod algebra

@@ -8,6 +8,7 @@ area:
 compiled_by: computed
 access:
   - download
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Magma code and data on congruence covers of twist-knot orbifolds and on pro-p completions of the closed SnapPea census manifolds.
 authors:

@@ -3,12 +3,14 @@ id: arg
 location: https://mivia.unisa.it/datasets/graph-database/arg-database/
 authors:
 - name: The MIVIA group
+  type: organization
   homepage: https://mivia.unisa.it/people/
 area:
 - combinatorics
 compiled_by: computed
 num_objects: 309600
 num_datasets: 2
+date_added: 2023-12-06
 last_checked: 2026-12-16
 tags:
 - graph theory

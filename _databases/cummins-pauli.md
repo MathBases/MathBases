@@ -1,6 +1,7 @@
 ---
 id: cummins-pauli
 location: https://mat112.uncg.edu/tables/congruence/
+date_added: 2025-05-09
 last_checked: 2026-12-16
 title: Congruence Subgroups of PSL(2,Z)
 authors:

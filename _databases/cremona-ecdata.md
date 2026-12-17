@@ -3,6 +3,7 @@ id: cremona-ecdata
 location: "https://johncremona.github.io/ecdata/"
 mirrors:
   - "https://github.com/JohnCremona/ecdata"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 title: Elliptic Curve Data
 area:

@@ -19,7 +19,19 @@ class DatabaseEntryValidator
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
+  AUTHOR_TYPES = %w[person organization].freeze
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
+  # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
+  SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
+  YEAR_MONTH_RE = /\A\d{4}-(0[1-9]|1[0-2])\z/
+  MSC_RE = /\A\d{2}(-\d{2}|[A-Z](\d{2}|xx)?)?\z/
+  KNOWN_FIELDS = %w[
+    id location title ascii_name area msc kind compiled_by audience access software format verification
+    license license_note num_objects num_datasets related num_contributors size is_compressed
+    generation_time code_location doi version version_date changelog start_date end_date accessible
+    mirrors date_added last_checked completeness searchable short_description contact_email authors
+    companion_papers references tags badges
+  ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',
                  badges_file: '_data/badges.yml')
@@ -49,6 +61,7 @@ class DatabaseEntryValidator
       validate_file(f)
     end
 
+    check_license_vocabulary
     check_duplicate_ids
     check_related_ids
     report
@@ -112,7 +125,12 @@ class DatabaseEntryValidator
     check_license(filename, fm)
     check_badges(filename, fm)
     check_mirrors(filename, fm)
-    check_last_checked(filename, fm)
+    check_unknown_fields(filename, fm)
+    check_record_dates(filename, fm)
+    check_project_dates(filename, fm)
+    check_version(filename, fm)
+    check_doi(filename, fm)
+    check_msc(filename, fm)
     check_companion_papers(filename, fm)
     check_related(filename, fm)
     check_id_matches_filename(filename, fm)
@@ -194,6 +212,10 @@ class DatabaseEntryValidator
     authors.each_with_index do |author, i|
       unless author.is_a?(Hash) && text?(author['name'])
         @errors << "#{filename}: author #{i + 1} must be a mapping with a nonempty string 'name'"
+        next
+      end
+      if author.key?('type') && !AUTHOR_TYPES.include?(author['type'])
+        @errors << "#{filename}: author #{i + 1} has invalid type '#{author['type']}' (use #{AUTHOR_TYPES.join(' or ')})"
       end
     end
   end
@@ -210,8 +232,12 @@ class DatabaseEntryValidator
     return unless fm.key?('license')
 
     license = fm['license']
-    unless @licenses.include?(license)
-      @errors << "#{filename}: invalid license '#{license}' (use an SPDX identifier listed in _data/facets.yml)"
+    if !license.is_a?(String) || !license.match?(SPDX_RE)
+      @errors << "#{filename}: invalid license '#{license}' (use an SPDX identifier such as CC-BY-4.0, " \
+                 "from https://spdx.org/licenses/, or `other` with a license_note)"
+    elsif !@licenses.include?(license)
+      @errors << "#{filename}: license '#{license}' is not listed in _data/facets.yml " \
+                 "(if it is on https://spdx.org/licenses/, add it there; otherwise use `other` with a license_note)"
     end
     if license == 'other' && !text?(fm['license_note'])
       @errors << "#{filename}: license 'other' needs a 'license_note' stating the terms"
@@ -257,14 +283,92 @@ class DatabaseEntryValidator
     end
   end
 
-  def check_last_checked(filename, fm)
-    return unless fm.key?('last_checked')
+  def check_unknown_fields(filename, fm)
+    (fm.keys - KNOWN_FIELDS).each do |field|
+      @errors << "#{filename}: unknown field '#{field}' (see template.md)"
+    end
+  end
 
-    date = fm['last_checked']
-    if !date.is_a?(Date)
-      @errors << "#{filename}: 'last_checked' must be a date written YYYY-MM-DD"
-    elsif date > Date.today + 1
-      @errors << "#{filename}: 'last_checked' is in the future"
+  def check_record_dates(filename, fm)
+    %w[date_added last_checked].each do |field|
+      next unless fm.key?(field)
+
+      date = fm[field]
+      if !date.is_a?(Date)
+        @errors << "#{filename}: '#{field}' must be a date written YYYY-MM-DD"
+      elsif date > Date.today + 1
+        @errors << "#{filename}: '#{field}' is in the future"
+      end
+    end
+  end
+
+  # ISO 8601 at year, month or day precision, as [first day, last day] of the
+  # period it names; nil if the value is anything else.
+  def iso_period(value)
+    case value
+    when Date then [value, value]
+    when Integer then [Date.new(value, 1, 1), Date.new(value, 12, 31)] if value.between?(1000, 9999)
+    when YEAR_MONTH_RE
+      year, month = value.split('-').map(&:to_i)
+      [Date.new(year, month, 1), Date.new(year, month, -1)]
+    end
+  end
+
+  def check_iso_date(filename, fm, field)
+    return unless fm.key?(field)
+
+    period = iso_period(fm[field])
+    if period.nil?
+      @errors << "#{filename}: '#{field}' must be an ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD"
+      nil
+    elsif period.first > Date.today + 1
+      @errors << "#{filename}: '#{field}' is in the future"
+      nil
+    else
+      period
+    end
+  end
+
+  def check_project_dates(filename, fm)
+    start_period = check_iso_date(filename, fm, 'start_date')
+    end_period = check_iso_date(filename, fm, 'end_date')
+    return unless start_period && end_period
+
+    @errors << "#{filename}: 'end_date' is before 'start_date'" if end_period.last < start_period.first
+  end
+
+  def check_version(filename, fm)
+    if fm.key?('version') && !text?(fm['version'])
+      @errors << "#{filename}: 'version' must be a string (quote it if it looks like a number or date)"
+    end
+    check_iso_date(filename, fm, 'version_date')
+    if fm.key?('changelog') && !(fm['changelog'].is_a?(String) && fm['changelog'].match?(URL_RE))
+      @errors << "#{filename}: 'changelog' must be an http(s) URL"
+    end
+  end
+
+  def check_doi(filename, fm)
+    return unless fm.key?('doi')
+
+    doi = fm['doi']
+    return if doi.is_a?(String) && doi.match?(DOI_RE)
+
+    @errors << "#{filename}: 'doi' must be a bare DOI such as 10.5281/zenodo.1234567, without https://doi.org/"
+  end
+
+  def check_msc(filename, fm)
+    return unless fm.key?('msc')
+
+    msc = fm['msc']
+    unless msc.is_a?(Array)
+      @errors << "#{filename}: 'msc' must be a list"
+      return
+    end
+
+    msc.each do |code|
+      next if code.is_a?(String) && code.match?(MSC_RE)
+
+      @errors << "#{filename}: invalid MSC code '#{code}' (quote it; use forms like \"11\", \"11G\", \"11G05\" or \"11-04\")"
     end
   end
 
@@ -313,6 +417,14 @@ class DatabaseEntryValidator
 
     expected = "#{id}.md"
     @warnings << "#{filename}: id '#{id}' does not match filename (expected #{expected})" unless File.basename(filename) == expected
+  end
+
+  def check_license_vocabulary
+    (@licenses - ['other']).each do |name|
+      next if name.is_a?(String) && name.match?(SPDX_RE)
+
+      @errors << "_data/facets.yml: license '#{name}' is not an SPDX identifier (see https://spdx.org/licenses/)"
+    end
   end
 
   def check_duplicate_ids

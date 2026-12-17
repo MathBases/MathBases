@@ -14,8 +14,9 @@ format:
   - JSON
 license: CC-BY-4.0
 mirrors:
-  - "https://doi.org/10.5281/zenodo.10775927"
   - "https://github.com/dmgordo/circulant-weighing-matrices"
+doi: 10.5281/zenodo.10775927
+date_added: 2026-07-14
 last_checked: 2026-12-16
 searchable: false
 short_description: "Database of existence and nonexistence results for circulant weighing matrices CW(n,k), extending Strassler's 1997 table."

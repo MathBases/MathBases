@@ -1,9 +1,11 @@
 ---
 id: dlmf
 location: https://dlmf.nist.gov/
+date_added: 2025-06-06
 last_checked: 2026-12-16
 authors:
 - name: The DLMF Staff
+  type: organization
   homepage: https://dlmf.nist.gov/about/staff
 area:
 - functional analysis

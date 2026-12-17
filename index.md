@@ -84,8 +84,11 @@ classes: index-page
                     {%- endif -%}
                 </td>
                 <td>
-                    {%- if p.references or p.companion_papers -%}
+                    {%- if p.references or p.companion_papers or p.doi -%}
                         <ul class="reference-list">
+                        {%- if p.doi -%}
+                            <li><a href="https://doi.org/{{ p.doi }}" target="_blank">DOI</a></li>
+                        {%- endif -%}
                         {%- for c in p.companion_papers -%}
                             {%- assign head = c | slice: 0, 3 -%}
                             <li>
@@ -158,3 +161,6 @@ classes: index-page
 
 <script src="/assets/js/index-facets.js"></script>
 {% include badge-defs.html %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "DataCatalog", "name": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}, "url": {{ site.url | jsonify }}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
+</script>

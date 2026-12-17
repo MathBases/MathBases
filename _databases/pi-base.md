@@ -19,7 +19,8 @@ code_location: "https://github.com/pi-base/web"
 start_date: 2014
 mirrors:
   - "https://github.com/pi-base/data"
-  - "https://doi.org/10.5281/zenodo.15850332"
+doi: 10.5281/zenodo.15850332
+date_added: 2023-12-06
 last_checked: 2026-12-16
 searchable: true
 short_description: A community database of topological counterexamples

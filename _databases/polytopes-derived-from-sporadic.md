@@ -6,6 +6,7 @@ authors:
   name: Alexander Hulpke
 id: polytopes-derived-from-sporadic
 location: https://www.abstract-polytopes.com/sporpolys/
+date_added: 2023-12-06
 last_checked: 2026-12-16
 num_objects: 6047
 companion_papers:

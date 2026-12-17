@@ -7,6 +7,7 @@ area:
   - algebraic geometry
 compiled_by: computed
 num_objects: 44
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Table of new modular non-hyperelliptic genus-3 curves over Q (smooth plane quartics) with defining equations.
 authors:

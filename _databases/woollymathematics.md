@@ -18,6 +18,7 @@ audience:
 num_objects: 18783
 is_compressed: false
 start_date: 2023
+date_added: 2025-11-12
 last_checked: 2026-12-16
 searchable: true
 completeness: "Contains 18,783 problems from The Educational Times (1848–1915) and their solutions."

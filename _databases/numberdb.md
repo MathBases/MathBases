@@ -19,6 +19,7 @@ authors:
 - name: Benjamin Matschke
   email: benjaminmatschke@googlemail.com
 num_objects: 55055
+date_added: 2025-05-09
 last_checked: 2026-12-16
 searchable: true
 short_description: "A collaborative database of numbers (real, complex, p-adic and polynomials), searchable by their first digits."

@@ -11,6 +11,7 @@ software:
   - GAP
 format:
   - GAP
+date_added: 2026-07-14
 last_checked: 2026-12-16
 num_objects: 10986
 short_description: "Data and code accompanying Dunfield-Thurston's experimental verification of the virtual Haken conjecture for the 10,986 closed hyperbolic 3-manifolds of the Hodgson-Weeks census."

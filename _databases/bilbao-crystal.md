@@ -8,6 +8,7 @@ area:
 kind: collection
 authors:
 - name: The Bilbao crystallographic collaboration
+  type: organization
   homepage: https://www.cryst.ehu.es/wiki/index.php/About_the_Bilbao_Crystallographic_Server
 short_description: Applications of group theory to crystallography
 searchable: true
@@ -16,6 +17,7 @@ badges:
 - content_documentation
 - collaborative
 start_date: 1997
+date_added: 2025-06-06
 last_checked: 2026-12-16
 ---
 

@@ -12,8 +12,8 @@ license: CC-BY-4.0
 num_objects: 105
 code_location: https://github.com/pbelmans/fanography
 start_date: 2018
-mirrors:
-- "https://doi.org/10.5281/zenodo.21296718"
+doi: 10.5281/zenodo.21296718
+date_added: 2023-12-06
 last_checked: 2026-12-16
 format:
   - YAML

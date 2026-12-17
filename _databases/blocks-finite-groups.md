@@ -11,6 +11,7 @@ area:
 - group theory
 kind: knowledge base
 compiled_by: curated
+date_added: 2023-12-06
 last_checked: 2026-12-16
 
 badges:

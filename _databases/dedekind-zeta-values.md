@@ -1,6 +1,7 @@
 ---
 id: dedekind-zeta-values
 location: "https://www.math.mcgill.ca/goren/ZetaValues/zeta.html"
+date_added: 2026-07-14
 last_checked: 2026-12-16
 title: Tables of Values of Dedekind Zeta Functions
 area:

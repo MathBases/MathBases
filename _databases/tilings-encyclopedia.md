@@ -16,6 +16,7 @@ title: Tilings Encyclopedia
 contact_email: tilings@math.uni-bielefeld.de
 num_objects: 257
 searchable: true
+date_added: 2025-06-06
 last_checked: 2026-12-16
 short_description: Examples of nonperiodic substitution tilings
 license: CC-BY-NC-SA-2.0

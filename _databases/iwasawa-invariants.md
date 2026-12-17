@@ -7,6 +7,7 @@ area:
 compiled_by: computed
 format:
   - plain text
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Tables of the Iwasawa invariants mu and lambda of elliptic curves of conductor up to 5000 at the primes 2, 3, 5, 7, 11 and 13.
 authors:

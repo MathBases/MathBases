@@ -2,7 +2,7 @@
 authors:
 - name: Reza Jooyandeh
 id: planar-hypohamiltonian-graphs
-location: http://www.jooyandeh.com/Combinatorics/Data/PlanarHypohamiltonian.aspx
+location: https://www.jooyandeh.com/combinatorics/graph/data/planar/hypohamiltonian/
 area:
 - combinatorics
 compiled_by: computed
@@ -16,6 +16,7 @@ title: Planar Hypohamiltonian Graphs
 accessible: false
 mirrors:
 - "http://web.archive.org/web/20210228054937/http://jooyandeh.com/Combinatorics/Data/PlanarHypohamiltonian.aspx"
+date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "A collection of planar hypohamiltonian graphs of orders 40, 42, 43, 48, 57 and 105, in planar code."
 badges:

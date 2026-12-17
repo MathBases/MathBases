@@ -31,6 +31,9 @@ layout: single
       {%- assign other = site.databases | where: "slug", r.id | first -%}
       <p class="ds-access-note"><i class="fas fa-fw fa-arrow-right" aria-hidden="true"></i> {{ r.relation }} <a href="/d/{{ r.id }}">{{ other.title | default: r.id }}</a></p>
     {%- endfor -%}
+    {%- if page.doi -%}
+      <p class="ds-access-note"><a href="https://doi.org/{{ page.doi }}"><i class="fas fa-fw fa-fingerprint" aria-hidden="true"></i> doi:{{ page.doi }}</a></p>
+    {%- endif -%}
     {%- if page.code_location -%}
       {%- if page.code_location.first -%}
         {%- for c in page.code_location -%}<p class="ds-access-note"><a href="{{ c }}"><i class="fas fa-fw fa-code" aria-hidden="true"></i> source code{% if page.code_location.size > 1 %} ({{ forloop.index }}){% endif %}</a></p>{%- endfor -%}
@@ -48,6 +51,10 @@ layout: single
     {%- if page.area.size > 0 -%}
       <dt>{% if page.area.size == 1 %}Area{% else %}Areas{% endif %}</dt>
       <dd class="ds-chips">{% for a in page.area %}<span class="ds-chip">{{ a }}</span>{% endfor %}</dd>
+    {%- endif -%}
+    {%- if page.msc.size > 0 -%}
+      <dt>MSC</dt>
+      <dd class="ds-chips">{% for m in page.msc %}<a class="ds-chip" href="https://zbmath.org/classification/?q=cc%3A{{ m | remove: 'xx' }}">{{ m }}</a>{% endfor %}</dd>
     {%- endif -%}
     {%- if page.tags.size > 0 -%}
       <dt>Tags</dt>
@@ -75,16 +82,21 @@ layout: single
     {%- endif -%}
     {%- if page.start_date or page.end_date -%}
       <dt>Active</dt>
-      <dd>{% if page.start_date %}{{ page.start_date }}{% else %}?{% endif %}{% if page.end_date %}&ndash;{{ page.end_date }}{% elsif page.start_date %}&ndash;present{% endif %}</dd>
+      <dd>{% if page.start_date %}{% include isodate.html d=page.start_date %}{% else %}?{% endif %}{% if page.end_date %}&ndash;{% include isodate.html d=page.end_date %}{% elsif page.start_date %}&ndash;present{% endif %}</dd>
     {%- endif -%}
-    {%- assign ncontrib = page.num_contributors | default: page.contributors -%}
-    {%- if ncontrib -%}<dt>Contributors</dt><dd>{% include thousands.html n=ncontrib %}</dd>{%- endif -%}
+    {%- if page.version or page.version_date or page.changelog -%}
+      <dt>Version</dt>
+      <dd>{{ page.version }}{% if page.version_date %}{% if page.version %} ({% endif %}{% include isodate.html d=page.version_date %}{% if page.version %}){% endif %}{% endif %}{% if page.changelog %} <a href="{{ page.changelog }}">changelog</a>{% endif %}</dd>
+    {%- endif -%}
+    {%- if page.num_contributors -%}<dt>Contributors</dt><dd>{% include thousands.html n=page.num_contributors %}</dd>{%- endif -%}
     {%- if page.license -%}
       <dt>License</dt>
       <dd>{% if page.license == "other" %}{{ page.license_note }}{% else %}<a href="https://spdx.org/licenses/{{ page.license }}.html">{{ page.license }}</a>{% if page.license_note %}<br>{{ page.license_note }}{% endif %}{% endif %}</dd>
     {%- endif -%}
+    {%- if page.date_added -%}<dt>Added</dt><dd>{{ page.date_added | date: "%Y-%m-%d" }}</dd>{%- endif -%}
     {%- if page.last_checked -%}<dt>Last checked</dt><dd>{{ page.last_checked | date: "%Y-%m-%d" }}</dd>{%- endif -%}
   </dl>
+  <p class="ds-access-note"><a href="https://github.com/{{ site.repository }}/commits/main/{{ page.path }}"><i class="fas fa-fw fa-history" aria-hidden="true"></i> history of this entry</a></p>
 
   {%- if page.badges.size > 0 -%}
     <div class="ds-badges">
@@ -172,3 +184,5 @@ layout: single
 </div>{%- comment -%} /.ds-main {%- endcomment -%}
 
 </div>{%- comment -%} /.ds-body {%- endcomment -%}
+
+{% include dataset_jsonld.html %}

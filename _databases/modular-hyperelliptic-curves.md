@@ -6,6 +6,7 @@ area:
   - number theory
   - algebraic geometry
 compiled_by: computed
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: Tables of new modular hyperelliptic curves over Q of genus 2 to 6, organized by genus and by the decomposition of the Jacobian.
 authors:

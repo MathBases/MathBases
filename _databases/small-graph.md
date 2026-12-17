@@ -12,6 +12,7 @@ access:
 - download
 format:
 - SQL
+date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "All graphs on at most 8 vertices, plus some extra graphs, with precomputed properties, as an SQL dump."
 tags:

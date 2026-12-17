@@ -1,6 +1,7 @@
 ---
 id: cunningham
 location: https://homes.cerias.purdue.edu/~ssw/cun/
+date_added: 2025-06-06
 last_checked: 2026-12-16
 title: The Cunningham Project
 authors:

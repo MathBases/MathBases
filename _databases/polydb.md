@@ -5,6 +5,7 @@ authors:
 - name: Andreas Paffenholz
   homepage: https://www.mathematik.tu-darmstadt.de/~paffenholz
 - name: The polymake team
+  type: organization
   homepage: https://polymake.org/doku.php/team
 area:
 - combinatorics
@@ -21,6 +22,7 @@ software:
 - Julia
 num_datasets: 21
 searchable: true
+date_added: 2023-12-06
 last_checked: 2026-12-16
 tags:
 - polytopes

@@ -20,6 +20,7 @@ size: 8392692
 is_compressed: true
 start_date: 1995
 end_date: 2008
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: "The corrected Bordeaux ('megrez') tables of 1.15 million number fields of degrees 2-7, with discriminant, defining polynomial, class number and class group."
 authors:

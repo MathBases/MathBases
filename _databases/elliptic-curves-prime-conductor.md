@@ -16,6 +16,7 @@ end_date: 1990
 related:
   - id: lmfdb
     relation: superseded by
+date_added: 2026-07-14
 last_checked: 2026-12-16
 short_description: The 310,716 elliptic curves of prime conductor less than 10^8 found by Brumer and McGuinness in computations at Fordham University in 1989-90.
 authors:

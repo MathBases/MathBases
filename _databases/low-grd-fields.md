@@ -16,6 +16,7 @@ related:
   - id: number-fields-jr
     relation: superseded by
 end_date: 2015
+date_added: 2026-07-15
 last_checked: 2026-12-16
 short_description: Tables of number fields with small Galois root discriminant, organized by Galois group.
 authors:

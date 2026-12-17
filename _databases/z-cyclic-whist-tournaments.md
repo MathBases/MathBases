@@ -10,6 +10,7 @@ access:
 format:
   - plain text
 end_date: 2006
+date_added: 2026-07-15
 last_checked: 2026-12-16
 short_description: Data for constructing Z-cyclic whist tournaments for q² players, q a prime congruent to 3 mod 4.
 authors:

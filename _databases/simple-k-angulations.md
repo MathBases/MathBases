@@ -2,7 +2,7 @@
 authors:
 - name: Reza Jooyandeh
 id: simple-k-angulations
-location: http://www.jooyandeh.com/Combinatorics/Data/K-Angulations.aspx
+location: https://www.jooyandeh.com/combinatorics/graph/data/planar/k-angulation/
 area:
 - combinatorics
 compiled_by: computed
@@ -15,6 +15,7 @@ title: Simple k-Angulations
 accessible: false
 mirrors:
 - "https://web.archive.org/web/20210228073607/http://jooyandeh.com/Combinatorics/Data/K-Angulations.aspx"
+date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "Exhaustive lists of simple 2-connected plane graphs whose faces all have size k, for k = 3 to 10 and small orders, in planar code."
 badges:

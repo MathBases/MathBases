@@ -22,6 +22,7 @@ access:
 tags:
 - graph theory
 title: PHOEG Helps to Obtain Extremal Graphs
+date_added: 2025-06-06
 last_checked: 2026-12-16
 short_description: A conjecture discovery system for extremal graphs
 companion_papers:

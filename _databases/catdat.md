@@ -8,6 +8,7 @@ compiled_by: community
 license: MIT
 code_location: 'https://github.com/ScriptRaccoon/CatDat'
 start_date: 2025
+date_added: 2026-05-10
 last_checked: 2026-12-16
 searchable: true
 short_description: 'A comprehensive and searchable database of categories and their properties'

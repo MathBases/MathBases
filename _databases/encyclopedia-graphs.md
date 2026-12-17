@@ -11,7 +11,7 @@ compiled_by: curated
 tags:
 - graph theory
 title: Encyclopedia of Graphs
-license: "CC-BY-NC-SA 3.0"
+license: CC-BY-NC-SA-3.0
 contact_email: atlas@gregas.eu
 
 ---

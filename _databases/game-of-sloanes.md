@@ -8,7 +8,7 @@ area:
   - number theory
 kind: record table
 compiled_by: community
-license: "CC BY-SA 4.0"
+license: CC-BY-SA-4.0
 num_objects: 369
 start_date: 2019
 short_description: "A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible."

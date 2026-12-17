@@ -5,8 +5,10 @@ title: Elliptic Curve Data
 area:
   - number theory
 compiled_by: computed
-superseded_by: lmfdb
-license: Artistic License 2.0
+related:
+  - id: lmfdb
+    relation: superseded by
+license: Artistic-2.0
 num_objects: 3064705
 code_location: "https://github.com/JohnCremona/eclib"
 short_description: "Cremona's database of all elliptic curves over Q of conductor up to 500,000, with extensive arithmetic data for each curve."

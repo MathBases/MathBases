@@ -9,7 +9,7 @@ Files in the root directory:
 * page not found file: `404.html`,
 * configuration files: `Gemfile` (Gem dependencies), `Makefile`, `CNAME`, `.gitignore`, `_config.local.yml`, `_config.yml`,
 * content: `board.md`, `create.md`, `index.md`, `info.md`, `policies.md`,
-* database entry template: `template.md`,
+* database entry template: `template.md`, and the history of its fields: `CHANGES.md`,
 * deprecated: `DATA.md` (MathDB data in Markdown) and `split_data.py` (a script converting old data to YAML).
 
 ### Directories

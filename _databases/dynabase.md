@@ -3,7 +3,7 @@ authors:
 - name: "Benjamin Hutz"
 id: dynabase
 location: https://dynabase.org
-license: "CC BY 4.0"
+license: CC-BY-4.0
 code_location: https://github.com/bhutz/DynaBase
 num_objects: 623
 references:

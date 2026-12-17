@@ -2,7 +2,7 @@
 id: hops
 location: "https://vaclavblazej.github.io/parameters/"
 title: "Hierarchy of Parameters"
-license: "MIT"
+license: MIT
 code_location: "https://github.com/vaclavblazej/parameters"
 start_date: 2023
 accessible: true

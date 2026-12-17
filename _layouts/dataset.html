@@ -17,13 +17,22 @@ layout: single
     {%- if page.accessible == false -%}
       <p class="ds-offline"><i class="fas fa-fw fa-circle-xmark" aria-hidden="true"></i> No longer online</p>
       {%- if page.location -%}<p class="ds-access-note">was <a href="{{ page.location }}" rel="nofollow">{{ page.location }}</a></p>{%- endif -%}
+      {%- if page.mirrors.size > 0 -%}<a class="ds-visit" href="{{ page.mirrors.first }}">Visit a copy <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{%- endif -%}
     {%- elsif page.location -%}
       <a class="ds-visit" href="{{ page.location }}">Visit database <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
       {%- if page.searchable -%}<p class="ds-access-note"><i class="fas fa-fw fa-magnifying-glass" aria-hidden="true"></i> searchable online</p>{%- endif -%}
     {%- endif -%}
-    {%- if page.superseded_by -%}
-      {%- assign successor = site.databases | where: "slug", page.superseded_by | first -%}
-      <p class="ds-access-note"><i class="fas fa-fw fa-arrow-right" aria-hidden="true"></i> superseded by <a href="/d/{{ page.superseded_by }}">{{ successor.title | default: page.superseded_by }}</a></p>
+    {%- for m in page.mirrors -%}
+      {%- unless page.accessible == false and forloop.first -%}
+        <p class="ds-access-note"><a href="{{ m }}"><i class="fas fa-fw fa-clone" aria-hidden="true"></i> {% if m contains "web.archive.org" %}archived copy{% else %}mirror{% endif %}</a></p>
+      {%- endunless -%}
+    {%- endfor -%}
+    {%- for r in page.related -%}
+      {%- assign other = site.databases | where: "slug", r.id | first -%}
+      <p class="ds-access-note"><i class="fas fa-fw fa-arrow-right" aria-hidden="true"></i> {{ r.relation }} <a href="/d/{{ r.id }}">{{ other.title | default: r.id }}</a></p>
+    {%- endfor -%}
+    {%- if page.doi -%}
+      <p class="ds-access-note"><a href="https://doi.org/{{ page.doi }}"><i class="fas fa-fw fa-fingerprint" aria-hidden="true"></i> doi:{{ page.doi }}</a></p>
     {%- endif -%}
     {%- if page.code_location -%}
       {%- if page.code_location.first -%}
@@ -43,12 +52,19 @@ layout: single
       <dt>{% if page.area.size == 1 %}Area{% else %}Areas{% endif %}</dt>
       <dd class="ds-chips">{% for a in page.area %}<span class="ds-chip">{{ a }}</span>{% endfor %}</dd>
     {%- endif -%}
+    {%- if page.msc.size > 0 -%}
+      <dt>MSC</dt>
+      <dd class="ds-chips">{% for m in page.msc %}<a class="ds-chip" href="https://zbmath.org/classification/?q=cc%3A{{ m | remove: 'xx' }}">{{ m }}</a>{% endfor %}</dd>
+    {%- endif -%}
     {%- if page.tags.size > 0 -%}
       <dt>Tags</dt>
       <dd class="ds-chips">{% for t in page.tags %}<span class="ds-chip ds-chip--tag">{{ t }}</span>{% endfor %}</dd>
     {%- endif -%}
     {%- if page.compiled_by -%}<dt>Compiled by</dt><dd>{{ page.compiled_by | join: ", " }}</dd>{%- endif -%}
     {%- if page.access -%}<dt>Access</dt><dd>{{ page.access | join: ", " }}</dd>{%- endif -%}
+    {%- if page.software -%}<dt>Software</dt><dd>{{ page.software | join: ", " }}</dd>{%- endif -%}
+    {%- if page.format -%}<dt>Format</dt><dd>{{ page.format | join: ", " }}</dd>{%- endif -%}
+    {%- if page.verification -%}<dt>Verification</dt><dd>{{ page.verification | join: ", " }}</dd>{%- endif -%}
     {%- if page.audience -%}<dt>Audience</dt><dd>{{ page.audience | join: ", " }}</dd>{%- endif -%}
     {%- if page.num_objects -%}<dt>Objects</dt><dd>{% include thousands.html n=page.num_objects %}</dd>{%- endif -%}
     {%- if page.num_datasets -%}<dt>Sub-datasets</dt><dd>{{ page.num_datasets }}</dd>{%- endif -%}
@@ -66,13 +82,21 @@ layout: single
     {%- endif -%}
     {%- if page.start_date or page.end_date -%}
       <dt>Active</dt>
-      <dd>{% if page.start_date %}{{ page.start_date }}{% else %}?{% endif %}{% if page.end_date %}&ndash;{{ page.end_date }}{% elsif page.start_date %}&ndash;present{% endif %}</dd>
+      <dd>{% if page.start_date %}{% include isodate.html d=page.start_date %}{% else %}?{% endif %}{% if page.end_date %}&ndash;{% include isodate.html d=page.end_date %}{% elsif page.start_date %}&ndash;present{% endif %}</dd>
     {%- endif -%}
-    {%- assign ncontrib = page.num_contributors | default: page.contributors -%}
-    {%- if ncontrib -%}<dt>Contributors</dt><dd>{% include thousands.html n=ncontrib %}</dd>{%- endif -%}
-    {%- if page.license -%}<dt>License</dt><dd>{{ page.license }}</dd>{%- endif -%}
-    {%- if page.parent_dataset -%}<dt>Part of</dt><dd><a href="/d/{{ page.parent_dataset }}">{{ page.parent_dataset }}</a></dd>{%- endif -%}
+    {%- if page.version or page.version_date or page.changelog -%}
+      <dt>Version</dt>
+      <dd>{{ page.version }}{% if page.version_date %}{% if page.version %} ({% endif %}{% include isodate.html d=page.version_date %}{% if page.version %}){% endif %}{% endif %}{% if page.changelog %} <a href="{{ page.changelog }}">changelog</a>{% endif %}</dd>
+    {%- endif -%}
+    {%- if page.num_contributors -%}<dt>Contributors</dt><dd>{% include thousands.html n=page.num_contributors %}</dd>{%- endif -%}
+    {%- if page.license -%}
+      <dt>License</dt>
+      <dd>{% if page.license == "other" %}{{ page.license_note }}{% else %}<a href="https://spdx.org/licenses/{{ page.license }}.html">{{ page.license }}</a>{% endif %}</dd>
+    {%- endif -%}
+    {%- if page.date_added -%}<dt>Added</dt><dd>{{ page.date_added | date: "%Y-%m-%d" }}</dd>{%- endif -%}
+    {%- if page.last_checked -%}<dt>Last checked</dt><dd>{{ page.last_checked | date: "%Y-%m-%d" }}</dd>{%- endif -%}
   </dl>
+  <p class="ds-access-note"><a href="https://github.com/{{ site.repository }}/commits/main/{{ page.path }}"><i class="fas fa-fw fa-history" aria-hidden="true"></i> history of this entry</a></p>
 
   {%- if page.badges.size > 0 -%}
     <div class="ds-badges" title="dataset badges">
@@ -99,6 +123,18 @@ layout: single
 {%- if page.completeness -%}<p class="ds-completeness"><strong>Completeness.</strong> {{ page.completeness }}</p>{%- endif -%}
 
 {{ content }}
+
+{%- if page.companion_papers.size > 0 -%}
+  <section class="ds-section">
+    <h2 class="ds-h">Companion papers</h2>
+    <ul class="ds-references">
+      {%- for c in page.companion_papers -%}
+        {%- assign head = c | slice: 0, 3 -%}
+        <li>{% if head == "10." %}<a href="https://doi.org/{{ c }}">doi:{{ c }}</a>{% else %}<a href="https://arxiv.org/abs/{{ c }}">arXiv:{{ c }}</a>{% endif %}</li>
+      {%- endfor -%}
+    </ul>
+  </section>
+{%- endif -%}
 
 {%- if page.references.size > 0 -%}
   <section class="ds-section">
@@ -129,3 +165,5 @@ layout: single
 </div>{%- comment -%} /.ds-main {%- endcomment -%}
 
 </div>{%- comment -%} /.ds-body {%- endcomment -%}
+
+{% include dataset_jsonld.html %}

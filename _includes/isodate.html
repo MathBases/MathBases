@@ -1,0 +1,3 @@
+{%- comment -%} An ISO 8601 date at whatever precision the entry gives: front matter
+    yields an integer for YYYY, a string for YYYY-MM and a date for YYYY-MM-DD. {%- endcomment -%}
+{{- include.d | append: "" | slice: 0, 10 -}}

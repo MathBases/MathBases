@@ -20,7 +20,7 @@ tags:
 title: The On-Line Encyclopedia of Integer Sequences
 badges:
 - collaborative
-license: "CC-BY-SA-4.0"
+license: CC-BY-SA-4.0
 start_date: 1964
 
 ---

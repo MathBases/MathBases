@@ -9,6 +9,8 @@ area:
 - combinatorics
 kind: knowledge base
 compiled_by: curated
+software:
+  - SageMath
 tags:
 - graph theory
 num_objects: 318772

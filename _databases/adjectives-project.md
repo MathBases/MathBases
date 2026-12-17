@@ -2,7 +2,7 @@
 id: adjectives-project
 location: "https://adjectivesproject.org/"
 title: "Adjectives Project"
-license: "MIT"
+license: MIT
 code_location:
   - "https://github.com/jessetvogel/adjectives-project"
   - "https://github.com/jessetvogel/adjectives-project-data"

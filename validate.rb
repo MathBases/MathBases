@@ -16,13 +16,33 @@ class DatabaseEntryValidator
   ID_RE = /\A[a-z0-9-]+\z/
   REQUIRED_FIELDS = %w[id location title area].freeze
   STRING_FIELDS = %w[id location title].freeze
+  REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
+  URL_RE = %r{\Ahttps?://\S+\z}
+  ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
+  AUTHOR_TYPES = %w[person organization].freeze
+  DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
+  # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
+  SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
+  YEAR_MONTH_RE = /\A\d{4}-(0[1-9]|1[0-2])\z/
+  MSC_RE = /\A\d{2}(-\d{2}|[A-Z](\d{2}|xx)?)?\z/
+  KNOWN_FIELDS = %w[
+    id location title ascii_name area msc kind compiled_by audience access software format verification
+    license license_note num_objects num_datasets related num_contributors size is_compressed
+    generation_time code_location doi version version_date changelog start_date end_date accessible
+    mirrors date_added last_checked completeness searchable short_description contact_email authors
+    companion_papers references tags badges
+  ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml')
     @databases_dir = databases_dir
     @areas = Set.new(YAML.load_file(areas_file)['areas'])
-    @facet_values = YAML.load_file(facets_file)['facets'].select { |f| f['field'] }
-                        .to_h { |f| [f['field'], f['values'].map { |v| v['name'] }] }
-    @superseded_by = {}
+    facets = YAML.load_file(facets_file)
+    @facet_values = facets['facets'].select { |f| f['field'] }
+                                    .to_h { |f| [f['field'], f['values'].map { |v| v['name'] }] }
+    %w[verification format].each { |field| @facet_values[field] = vocabulary(facets, field) }
+    @relations = vocabulary(facets, 'relation')
+    @licenses = vocabulary(facets, 'license')
+    @related = {}
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
@@ -37,12 +57,17 @@ class DatabaseEntryValidator
       validate_file(f)
     end
 
+    check_license_vocabulary
     check_duplicate_ids
-    check_superseded_by
+    check_related_ids
     report
   end
 
   private
+
+  def vocabulary(facets, name)
+    facets['vocabularies'][name].map { |v| v['name'] }
+  end
 
   def blank?(value)
     return true if value.nil?
@@ -92,11 +117,21 @@ class DatabaseEntryValidator
     check_area(filename, fm)
     check_facets(filename, fm)
     check_authors(filename, fm)
+    check_removed_fields(filename, fm)
+    check_license(filename, fm)
+    check_mirrors(filename, fm)
+    check_unknown_fields(filename, fm)
+    check_record_dates(filename, fm)
+    check_project_dates(filename, fm)
+    check_version(filename, fm)
+    check_doi(filename, fm)
+    check_msc(filename, fm)
+    check_companion_papers(filename, fm)
+    check_related(filename, fm)
     check_id_matches_filename(filename, fm)
 
     id = fm['id']
     @ids_to_files[id] << filename if text?(id)
-    @superseded_by[filename] = fm['superseded_by'] if fm.key?('superseded_by')
   end
 
   def check_duplicate_keys(filename, frontmatter_text)
@@ -172,7 +207,172 @@ class DatabaseEntryValidator
     authors.each_with_index do |author, i|
       unless author.is_a?(Hash) && text?(author['name'])
         @errors << "#{filename}: author #{i + 1} must be a mapping with a nonempty string 'name'"
+        next
       end
+      if author.key?('type') && !AUTHOR_TYPES.include?(author['type'])
+        @errors << "#{filename}: author #{i + 1} has invalid type '#{author['type']}' (use #{AUTHOR_TYPES.join(' or ')})"
+      end
+    end
+  end
+
+  def check_removed_fields(filename, fm)
+    REMOVED_FIELDS.each do |field, relation|
+      next unless fm.key?(field)
+
+      @errors << "#{filename}: '#{field}' was replaced by a `related` item with relation '#{relation}'"
+    end
+  end
+
+  def check_license(filename, fm)
+    return unless fm.key?('license')
+
+    license = fm['license']
+    if !license.is_a?(String) || !license.match?(SPDX_RE)
+      @errors << "#{filename}: invalid license '#{license}' (use an SPDX identifier such as CC-BY-4.0, " \
+                 "from https://spdx.org/licenses/, or `other` with a license_note)"
+    elsif !@licenses.include?(license)
+      @errors << "#{filename}: license '#{license}' is not listed in _data/facets.yml " \
+                 "(if it is on https://spdx.org/licenses/, add it there; otherwise use `other` with a license_note)"
+    end
+    if license == 'other' && !text?(fm['license_note'])
+      @errors << "#{filename}: license 'other' needs a 'license_note' stating the terms"
+    end
+  end
+
+  def check_mirrors(filename, fm)
+    return unless fm.key?('mirrors')
+
+    mirrors = fm['mirrors']
+    unless mirrors.is_a?(Array) && mirrors.all? { |m| m.is_a?(String) && m.match?(URL_RE) }
+      @errors << "#{filename}: 'mirrors' must be a list of http(s) URLs"
+    end
+  end
+
+  def check_unknown_fields(filename, fm)
+    (fm.keys - KNOWN_FIELDS).each do |field|
+      @errors << "#{filename}: unknown field '#{field}' (see template.md)"
+    end
+  end
+
+  def check_record_dates(filename, fm)
+    %w[date_added last_checked].each do |field|
+      next unless fm.key?(field)
+
+      date = fm[field]
+      if !date.is_a?(Date)
+        @errors << "#{filename}: '#{field}' must be a date written YYYY-MM-DD"
+      elsif date > Date.today + 1
+        @errors << "#{filename}: '#{field}' is in the future"
+      end
+    end
+  end
+
+  # ISO 8601 at year, month or day precision, as [first day, last day] of the
+  # period it names; nil if the value is anything else.
+  def iso_period(value)
+    case value
+    when Date then [value, value]
+    when Integer then [Date.new(value, 1, 1), Date.new(value, 12, 31)] if value.between?(1000, 9999)
+    when YEAR_MONTH_RE
+      year, month = value.split('-').map(&:to_i)
+      [Date.new(year, month, 1), Date.new(year, month, -1)]
+    end
+  end
+
+  def check_iso_date(filename, fm, field)
+    return unless fm.key?(field)
+
+    period = iso_period(fm[field])
+    if period.nil?
+      @errors << "#{filename}: '#{field}' must be an ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD"
+      nil
+    elsif period.first > Date.today + 1
+      @errors << "#{filename}: '#{field}' is in the future"
+      nil
+    else
+      period
+    end
+  end
+
+  def check_project_dates(filename, fm)
+    start_period = check_iso_date(filename, fm, 'start_date')
+    end_period = check_iso_date(filename, fm, 'end_date')
+    return unless start_period && end_period
+
+    @errors << "#{filename}: 'end_date' is before 'start_date'" if end_period.last < start_period.first
+  end
+
+  def check_version(filename, fm)
+    if fm.key?('version') && !text?(fm['version'])
+      @errors << "#{filename}: 'version' must be a string (quote it if it looks like a number or date)"
+    end
+    check_iso_date(filename, fm, 'version_date')
+    if fm.key?('changelog') && !(fm['changelog'].is_a?(String) && fm['changelog'].match?(URL_RE))
+      @errors << "#{filename}: 'changelog' must be an http(s) URL"
+    end
+  end
+
+  def check_doi(filename, fm)
+    return unless fm.key?('doi')
+
+    doi = fm['doi']
+    return if doi.is_a?(String) && doi.match?(DOI_RE)
+
+    @errors << "#{filename}: 'doi' must be a bare DOI such as 10.5281/zenodo.1234567, without https://doi.org/"
+  end
+
+  def check_msc(filename, fm)
+    return unless fm.key?('msc')
+
+    msc = fm['msc']
+    unless msc.is_a?(Array)
+      @errors << "#{filename}: 'msc' must be a list"
+      return
+    end
+
+    msc.each do |code|
+      next if code.is_a?(String) && code.match?(MSC_RE)
+
+      @errors << "#{filename}: invalid MSC code '#{code}' (quote it; use forms like \"11\", \"11G\", \"11G05\" or \"11-04\")"
+    end
+  end
+
+  def check_companion_papers(filename, fm)
+    return unless fm.key?('companion_papers')
+
+    papers = fm['companion_papers']
+    unless papers.is_a?(Array)
+      @errors << "#{filename}: 'companion_papers' must be a list"
+      return
+    end
+
+    papers.each do |paper|
+      next if paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE))
+
+      @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI"
+    end
+  end
+
+  def check_related(filename, fm)
+    return unless fm.key?('related')
+
+    related = fm['related']
+    unless related.is_a?(Array)
+      @errors << "#{filename}: 'related' must be a list"
+      return
+    end
+
+    related.each_with_index do |item, i|
+      unless item.is_a?(Hash) && text?(item['id']) && text?(item['relation'])
+        @errors << "#{filename}: related item #{i + 1} must be a mapping with 'id' and 'relation'"
+        next
+      end
+
+      unless @relations.include?(item['relation'])
+        @errors << "#{filename}: invalid relation '#{item['relation']}' (see _data/facets.yml)"
+      end
+      @errors << "#{filename}: an entry cannot be related to itself" if item['id'] == fm['id']
+      (@related[filename] ||= []) << item['id']
     end
   end
 
@@ -184,6 +384,14 @@ class DatabaseEntryValidator
     @warnings << "#{filename}: id '#{id}' does not match filename (expected #{expected})" unless File.basename(filename) == expected
   end
 
+  def check_license_vocabulary
+    (@licenses - ['other']).each do |name|
+      next if name.is_a?(String) && name.match?(SPDX_RE)
+
+      @errors << "_data/facets.yml: license '#{name}' is not an SPDX identifier (see https://spdx.org/licenses/)"
+    end
+  end
+
   def check_duplicate_ids
     @ids_to_files.each do |id, files|
       next unless files.size > 1
@@ -192,11 +400,13 @@ class DatabaseEntryValidator
     end
   end
 
-  def check_superseded_by
-    @superseded_by.each do |filename, id|
-      next if @ids_to_files.key?(id) && !@ids_to_files[id].include?(filename)
+  def check_related_ids
+    @related.each do |filename, ids|
+      ids.each do |id|
+        next if @ids_to_files.key?(id)
 
-      @errors << "#{filename}: superseded_by '#{id}' is not the id of another entry"
+        @errors << "#{filename}: related id '#{id}' is not the id of another entry"
+      end
     end
   end
 

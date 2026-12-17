@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-<defs><linearGradient id="mb-versioned-bronze-rim" x1="0" y1="0" x2="0.75" y2="1"><stop stop-color="#EBCBB0"/><stop offset="0.5" stop-color="#B77D52"/><stop offset="1" stop-color="#8B5738"/></linearGradient></defs>
-<path d="M64 4 Q70 4 76 8 L106 25 Q116 31 116 42 V84 Q116 95 106 101 L76 118 Q64 125 52 118 L22 101 Q12 95 12 84 V42 Q12 31 22 25 L52 8 Q58 4 64 4 Z" fill="url(#mb-versioned-bronze-rim)" stroke="#0A1045" stroke-width="2.4"/>
-<path d="M64 14 Q68 14 72 16 L102 34 Q106 37 106 43 V83 Q106 89 102 92 L72 110 Q64 115 56 110 L26 92 Q22 89 22 83 V43 Q22 37 26 34 L56 16 Q60 14 64 14 Z" fill="#FFFCF7" stroke="#0A1045" stroke-opacity="0.45" stroke-width="1.4"/>
-<path d="M31 29 55 15q9-5 18 0l24 14" fill="none" stroke="#FFFCF7" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round"/>
-<g transform="translate(31 27) scale(2.75)" fill="none" stroke="#0A1045" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2" width="12" height="15" rx="1.5" fill="#606486"/><rect x="6" y="4.5" width="12" height="15" rx="1.5" fill="#FFFCF7"/><rect x="9.5" y="7" width="12" height="15" rx="1.5" fill="#FFFCF7"/><path d="M13 12h5M13 16h5" stroke="#606486"/></g>
-<rect x="40" y="96" width="48" height="16" rx="8" fill="#0A1045"/>
-<g fill="#FFFCF7"><circle cx="64" cy="104" r="3.4"/></g>
-</svg>

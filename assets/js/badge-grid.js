@@ -7,6 +7,7 @@
     var defsEl = document.getElementById('badge-defs');
     if (!defsEl) { return; }
     var defs = JSON.parse(defsEl.textContent);
+    var SVG_NS = 'http://www.w3.org/2000/svg';
     var byKey = {};
     defs.badges.forEach(function (b) { byKey[b.key] = b; });
 
@@ -39,11 +40,18 @@
                 a.href = '/badges#' + b.key;
                 a.dataset.key = b.key;
                 a.dataset.level = level;
-                var img = el('img');
-                img.src = '/assets/badges/' + b.key + '-' + defs.levels[Math.max(level, 1) - 1] + '.svg';
-                img.width = 128; img.height = 128;
-                img.alt = b.name + ', ' + (level ? defs.levels[level - 1] : 'not recorded');
-                a.appendChild(img);
+                a.setAttribute('aria-label', b.name + ', ' + (level ? defs.levels[level - 1] : 'not recorded'));
+                var svg = document.createElementNS(SVG_NS, 'svg');
+                svg.setAttribute('class', 'mb-badge');
+                svg.dataset.state = level ? defs.levels[level - 1] : 'not-recorded';
+                svg.dataset.master = 'small';
+                svg.setAttribute('viewBox', '0 0 32 32');
+                svg.setAttribute('aria-hidden', 'true');
+                svg.setAttribute('focusable', 'false');
+                var use = document.createElementNS(SVG_NS, 'use');
+                use.setAttribute('href', '/assets/badges/mathbases-badges.svg#badge-' + b.key);
+                svg.appendChild(use);
+                a.appendChild(svg);
                 row.appendChild(a);
             });
             grid.appendChild(row);

@@ -133,12 +133,13 @@ class DatabaseEntryValidatorTest < Minitest::Test
   end
 
   def test_companion_papers
-    papers = 'companion_papers: ["2403.16147", "math/0309285", "10.1023/A:1021231927255"]'
+    papers = 'companion_papers: ["2403.16147", "2403.16147v2", "math/0309285", "math/0309285v1", "10.1023/A:1021231927255"]'
     ok, out = validate('sample.md' => entry(extra: papers))
     assert ok, out
     assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: [2403.16147]')
     assert_rejected 'must be a quoted arXiv identifier or DOI',
                     'sample.md' => entry(extra: 'companion_papers: ["https://arxiv.org/abs/2403.16147"]')
+    assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
   end
 
   def test_duplicate_keys

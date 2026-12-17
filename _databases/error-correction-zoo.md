@@ -29,12 +29,15 @@ tags:
 companion_papers:
   - "2606.11484"
 badges:
-  - collaborative
-  - downloadable
-  - citable
-  - content_documentation
-  - schema2
-  - has_code
+- citable
+- has_labels2
+- downloadable3
+- has_license3
+- has_code
+- content_documentation2
+- schema3
+- provenance2
+- collaborative3
 format:
   - YAML
 ---

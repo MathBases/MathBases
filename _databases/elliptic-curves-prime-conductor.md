@@ -30,6 +30,14 @@ references:
 tags:
   - elliptic curves
   - prime conductor
+completeness: "The 310,716 elliptic curves of prime conductor < 10^8 found by a search for curves of prime discriminant in nine families of minimal models; curves with |a6| > 2^31-1 were not included. Not claimed to be complete."
+badges:
+- downloadable3
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance
+- collaborative
 ---
 
 Static tables of the 310,716 elliptic curves of prime conductor less than 10^8 found during 1989-90 computations at Fordham University, undertaken to explore the rank distribution of elliptic curves. The site provides downloadable curve files plus summaries, notation guides, talk slides, and the TeX/DVI source of the authors' 1990 Bulletin of the AMS paper based on the data.

@@ -26,6 +26,14 @@ compiled_by: computed
 tags:
 - arithmetic dynamics
 - preperiodic points
+completeness: "Lists pairs our search found among parameter triples of height less than log(100): preperiodic points with orbit length 6 to 8, except period 2 length 6, which is omitted, and non-preperiodic points with height ratio below about 0.002. Not claimed to be complete."
+badges:
+- downloadable2
+- content_documentation2
+- schema2
+- completeness_guarantee
+- provenance
+- data_validation
 ---
 
 The database contains pairs (x,f) where f is a quadratic rational function and x is preperiodic point in P^1(Q) under the iteration of f with a forward orbit of length at least 6, or non-preperiodic but of particularly small canonical height with respect to f.

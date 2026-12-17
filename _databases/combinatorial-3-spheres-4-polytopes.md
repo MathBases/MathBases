@@ -29,6 +29,19 @@ tags:
   - polytopes
   - spheres
   - realizability
+completeness: "Classifies all combinatorial 3-spheres and 4-polytopes with up to 9 vertices (316,014 spheres and 274,148 polytopes with 9 vertices), each 9-vertex sphere with a realization or a non-realizability certificate. The inscription and neighborly-polytope lists follow the enumerations of Lutz and of Miyata."
+badges:
+- versioned
+- has_labels
+- downloadable2
+- has_license2
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance2
+- data_validation
+- archived
+- collaborative
 ---
 
 Complete enumerations of the combinatorial 3-spheres (316,014 with 9 vertices) and 4-polytopes (274,148 with 9 vertices), where every 9-vertex sphere comes with either rational polytope coordinates or a non-realizability certificate. The site also provides rational inscriptions in the unit sphere of simplicial 3-spheres with up to 10 vertices, realizations of neighborly polytopes following Miyata's enumeration, and inscriptions of small-valence simplicial 3-spheres.

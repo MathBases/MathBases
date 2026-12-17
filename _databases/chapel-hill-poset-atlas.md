@@ -20,6 +20,18 @@ last_checked: 2026-12-16
 tags:
  - posets
 
+completeness: "Lists all unlabeled, connected and unique-maximal posets, and connected hook length, indecomposable disconnected hook length, connected d-complete and connected jeu de taquin posets, with up to 9 elements; naturally labeled and hook length posets up to 7 elements. Counts per n are given."
+badges:
+- citable
+- versioned
+- has_labels
+- downloadable2
+- cas_connection
+- has_code
+- content_documentation2
+- schema2
+- completeness_guarantee2
+- provenance
 ---
 
 This site contains lists of the following kinds of posets with up to m elements:

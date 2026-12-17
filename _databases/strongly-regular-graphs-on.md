@@ -16,5 +16,12 @@ last_checked: 2026-12-16
 tags:
 - graph theory
 title: Strongly Regular Graphs on at most 64 vertices
+completeness: "Lists strongly regular graphs for a range of parameter sets; some lists are stated complete, e.g. (29,14,6,7), (36,15,6,6), (40,12,2,4), (45,12,3,3) and (64,18,2,6), while the (37,18,8,9) list is very likely not exhaustive and many others have no statement."
+badges:
+- downloadable
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance2
 ---
 

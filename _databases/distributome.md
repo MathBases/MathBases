@@ -24,6 +24,13 @@ tags:
 - probability distributions
 title: Distributome
 
+badges:
+- downloadable2
+- has_code
+- content_documentation2
+- schema
+- provenance2
+- collaborative
 ---
 
 The Probability Distributome Project is an open-source, open content-development project for exploring, discovering, navigating, learning, and computational utilization of diverse probability distributions.

@@ -21,6 +21,15 @@ kind: record table
 compiled_by: curated
 tags:
 - Ramsey theory
+completeness: "To the best of the author's knowledge, includes all known nontrivial values and bounds for specific graph, multicolor and hypergraph Ramsey numbers (revision 18, April 2026). Asymptotics and variants such as anti-Ramsey, bipartite and Gallai-Ramsey numbers are excluded, as listed in Section 9.1."
+badges:
+- citable
+- versioned
+- content_documentation
+- completeness_guarantee
+- provenance3
+- archived
+- collaborative2
 ---
 
 This dynamic survey article includes known nontrivial values and bounds for specific graph, hypergraph and multicolor Ramsey numbers.

@@ -28,6 +28,14 @@ tags:
 searchable: true
 date_added: 2023-12-06
 last_checked: 2026-12-16
+badges:
+- citable
+- has_labels
+- downloadable
+- has_code
+- schema
+- provenance
+- collaborative
 ---
 
 Threefolds Constructed from the Kreuzer-Skarke List

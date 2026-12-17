@@ -18,8 +18,14 @@ authors:
   - name: Johan Commelin
     homepage: https://math.commelin.net
 badges:
-  - collaborative
-  - downloadable
+- citable
+- versioned
+- downloadable
+- has_license2
+- has_code2
+- content_documentation2
+- provenance
+- collaborative2
 area:
 - algebraic geometry
 ---

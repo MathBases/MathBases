@@ -42,13 +42,14 @@ companion_papers:
   - "1303.1832"
   - "1405.2073"
 badges:
-  - collaborative
-  - downloadable
-  - citable
-  - completeness_guarantee
-  - content_documentation
-  - schema2
-  - has_code
+- citable
+- downloadable2
+- cas_connection
+- has_code
+- content_documentation2
+- schema2
+- completeness_guarantee3
+- provenance2
 ---
 
 The basic classification of complete intersection Calabi-Yau four-folds, together with a computation of Euler numbers. Further data includes all Hodge numbers, Chern classes and elliptic fibrations.

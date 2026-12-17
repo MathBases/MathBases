@@ -18,5 +18,13 @@ format:
 - plain text
 verification: proven
 
+completeness: "Lists state exact ranges, e.g. all regular orientable maps of genus 2 to 101 (extended to 301) up to isomorphism and duality, non-orientable ones of genus 2 to 202, cubic symmetric graphs up to 10,000 vertices, and regular polytopes up to 2000 flags; some summary lists give no range."
+badges:
+- has_labels
+- downloadable2
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance
 ---
 

@@ -24,14 +24,25 @@ tags:
 - integer sequences
 title: The On-Line Encyclopedia of Integer Sequences
 badges:
-- collaborative
+- citable
+- versioned
+- has_labels3
+- downloadable3
+- has_api
+- cas_connection2
+- has_license3
+- content_documentation2
+- schema2
+- provenance3
+- archived
+- collaborative3
 license: CC-BY-SA-4.0
 start_date: 1964
 date_added: 2023-12-06
 last_checked: 2026-12-16
 ---
 
-The main table in the OEIS is a collection of over 380,000 sequences of integers. The entry for each sequence gives some or all of:
+The main table in the OEIS is a collection of over 400,000 sequences of integers. The entry for each sequence gives some or all of:
 
  * the beginning of the sequence
  * its name or description

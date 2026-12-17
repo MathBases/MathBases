@@ -17,6 +17,16 @@ audience:
 title: The PrimePages
 searchable: true
 short_description: Records for primes of different types
+completeness: "Aims to keep the 5000 largest known proven primes (currently at least 955,892 digits) plus primes of selected archivable forms meeting their own size thresholds; probable primes are excluded. Not claimed to be complete."
+badges:
+- versioned
+- downloadable2
+- has_code2
+- content_documentation2
+- completeness_guarantee
+- provenance3
+- data_validation2
+- collaborative2
 ---
 
 The central database acts as a “Guinness book” of prime number records.   This list includes the 5000 largest known primes and smaller ones of selected forms updated hourly.  Also includes:

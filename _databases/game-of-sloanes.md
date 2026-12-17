@@ -32,12 +32,19 @@ companion_papers:
 tags:
   - arXiv.MG
   - arXiv.FA
+completeness: "Best submitted packings of n lines in C^d for 2 <= d <= 7 and d+2 <= n <= 49, plus some sporadic cases; entries are marked provably or conjecturally optimal where known, and the table is not claimed to be optimal or complete."
 badges:
-  - collaborative
-  - has_license
-  - downloadable
-  - citable
-  - content_documentation
+- citable
+- has_labels
+- downloadable3
+- has_license2
+- has_code
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance3
+- data_validation
+- collaborative3
 ---
 
 A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible.

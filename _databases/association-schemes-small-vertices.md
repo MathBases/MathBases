@@ -16,5 +16,15 @@ tags:
 title: Classification of association schemes with small vertices
 
 date_added: 2023-12-06
+completeness: "All association schemes (homogeneous coherent configurations) of order up to 34 and of order 38 are classified; orders 35-37, 39 and 40 are not done. Thin schemes (finite groups) are omitted from the data."
+badges:
+- versioned
+- has_labels
+- downloadable2
+- cas_connection2
+- has_code
+- content_documentation
+- completeness_guarantee2
+- provenance2
 ---
 

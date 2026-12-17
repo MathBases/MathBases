@@ -19,5 +19,9 @@ mirrors:
 date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "A collection of planar hypohamiltonian graphs of orders 40, 42, 43, 48, 57 and 105, in planar code."
+badges:
+- content_documentation
+- schema2
+- provenance2
 ---
 

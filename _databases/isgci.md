@@ -19,9 +19,12 @@ searchable: true
 date_added: 2025-05-09
 last_checked: 2026-12-16
 badges:
-- collaborative
 - citable
-- cas_connection
+- downloadable
+- cas_connection2
+- content_documentation2
+- provenance
+- collaborative2
 
 ---
 

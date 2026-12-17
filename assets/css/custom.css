@@ -128,7 +128,7 @@ h1, h2 {
   align-self: stretch;
   font-size: 0.8em;
   padding: 1.5em 14px 2em;
-  background: #f8f1e4;
+  background: #F4EFE6;
   border-right: 1px solid #e6dcc9;
 }
 .facet-group { border-top: 1px solid #e6dcc9; padding: 6px 0 8px; }
@@ -359,14 +359,206 @@ h1, h2 {
   padding-top: 10px;
   border-top: 1px solid #e6dcc9;
 }
-.ds-badge {
-  padding: 2px 8px;
-  font-size: 0.78em;
-  color: #0a1045;
-  border: 1px solid #b9b09c;
-  border-radius: 3px;
-  text-transform: capitalize;
+.ds-badges-h {
+  width: 100%;
+  margin: 0;
+  font-size: 0.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
+.ds-badge-list {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9em;
+}
+.ds-badge-list li { margin: 0; }
+.ds-badge-tier { font-size: 0.85em; color: #6b6558; }
+
+/* Badge grid (_includes/badge-grid.html, assets/js/badge-grid.js). Rows of
+   pointy-top hexagons interlock: each row is pulled up by a quarter of the
+   hexagon height, and the short row sits half a slot in from the long ones. */
+.bgrid { display: inline-flex; flex-direction: column; align-items: center; line-height: 0; }
+.bgrid-row { display: flex; }
+
+.bgrid--mini .bgrid-row { gap: 2px; }
+.bgrid--mini .bgrid-row + .bgrid-row { margin-top: -2px; }
+.bhex {
+  position: relative;
+  width: 13px;
+  height: 15px;
+  background: #E6DCC9;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+/* A second cue besides colour, matching the medal rims: the hexagon fills
+   from the bottom as the level rises. */
+.bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #E6DCC9 40%); }
+.bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #E6DCC9 70%); }
+.bhex--gold { background: #E0A53E; }
+
+.bfp {
+  padding: 3px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.bfp:hover, .bfp[aria-expanded="true"] { border-color: #b9b09c; background: #fffcf7; }
+.bfp:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
+td.badge-cell { vertical-align: middle; }
+
+.bgrid--full { --bmedal: 44px; }
+/* The drawing leaves a margin at each side of its box, so boxes overlap a
+   little across and by about a quarter of the hexagon down. */
+.bgrid--full .bmedal + .bmedal { margin-left: calc(var(--bmedal) * -0.08); }
+.bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.21); }
+.bmedal, .bmedal:hover { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; border-bottom: 0; }
+.bmedal .mb-badge { --badge-size: var(--bmedal); display: block; transition: transform 0.1s; }
+.bmedal--none .mb-badge { opacity: 0.55; }
+.bmedal:hover .mb-badge, .bmedal:focus-visible .mb-badge { transform: scale(1.12); opacity: 1; }
+.bmedal:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
+
+/* Medal drawings (assets/badges/mathbases-badges.svg): state and optical
+   master are set on the outer <svg> and reach the sprite as custom properties. */
+.mb-badge {
+  display: inline-block;
+  flex: none;
+  width: var(--badge-size, 32px);
+  height: var(--badge-size, 32px);
+  vertical-align: middle;
+  overflow: visible;
+  --badge-ink: #6B6558;
+  --badge-surface: #FFFCF7;
+  --badge-edge: #0A1045;
+  --badge-rim-rest: #FFFCF7;
+  --badge-neutral-surface: #F4EFE6;
+  --badge-neutral-edge: #6B6558;
+  --badge-earned-display: none;
+  --badge-unrecorded-display: inline;
+  --badge-bottom-display: none;
+  --badge-middle-display: none;
+  --badge-top-display: none;
+  --badge-small-display: inline;
+  --badge-large-display: none;
+  --badge-glyph-display: inline;
+}
+.mb-badge[data-state="bronze"],
+.mb-badge[data-state="silver"],
+.mb-badge[data-state="gold"] {
+  --badge-ink: #0A1045;
+  --badge-earned-display: inline;
+  --badge-unrecorded-display: none;
+  --badge-bottom-display: inline;
+}
+.mb-badge[data-state="bronze"] { --badge-rim: #A15E33; }
+.mb-badge[data-state="silver"] {
+  --badge-rim: #90A1B1;
+  --badge-middle-display: inline;
+}
+.mb-badge[data-state="gold"] {
+  --badge-rim: #E0A53E;
+  --badge-middle-display: inline;
+  --badge-top-display: inline;
+}
+.mb-badge[data-master="large"] {
+  --badge-small-display: none;
+  --badge-large-display: inline;
+}
+.mb-badge[data-mode="fingerprint"] { --badge-glyph-display: none; }
+
+.bpanel {
+  position: absolute;
+  z-index: 50;
+  width: 316px;
+  padding: 12px;
+  color: #0a1045;
+  background: #fffcf7;
+  border: 1px solid #b9b09c;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(10, 16, 69, 0.18);
+  text-align: center;
+}
+.bcap {
+  min-height: 5.5em;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e6dcc9;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: left;
+}
+.bcap p { margin: 0 0 4px 0; }
+.bcap-hint { color: #6b6558; }
+.bcap-tier {
+  margin-left: 6px;
+  padding: 0 6px;
+  font-size: 0.9em;
+  border-radius: 8px;
+  background: #E6DCC9;
+}
+.bcap-tier--bronze { background: #E8CFC0; }
+.bcap-tier--silver { background: #DCE6EF; }
+.bcap-tier--gold { background: #FBE6C5; }
+.bcap-list { margin: 0; padding-left: 1.2em; }
+.bcap-list li { margin: 0 0 2px 0; }
+
+.ds-badges .bgrid--full { --bmedal: 40px; }
+.ds-badges .bgrid-host { width: 100%; text-align: center; }
+/* Caption beside the grid. badge-grid.js reserves the height of the tallest
+   caption, so the tables below do not move as the pointer crosses the medals. */
+.bgrid-host--legend {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  margin: 0 0 24px;
+}
+.bgrid-host--legend .bgrid { flex: none; }
+.bgrid-host--legend .bcap {
+  flex: 1 1 0;
+  max-width: 520px;
+  margin-top: 0;
+  padding: 0 0 0 20px;
+  border-top: 0;
+  border-left: 1px solid #e6dcc9;
+  font-size: 0.85rem;
+}
+@media (max-width: 767px) {
+  .bgrid-host--legend { flex-direction: column; align-items: center; gap: 10px; }
+  .bgrid-host--legend .bcap { flex: none; width: 100%; max-width: none; padding: 8px 0 0; border-left: 0; border-top: 1px solid #e6dcc9; }
+}
+.bgrid-host--legend .bgrid--full { --bmedal: 56px; }
+
+.badge-table {
+  display: table;
+  width: 100%;
+  margin-bottom: 28px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.badge-table th, .badge-table td {
+  padding: 8px 10px;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 1px solid #e6dcc9;
+}
+.badge-table tbody th { font-weight: normal; }
+.badge-table th:first-child { width: 19%; }
+.badge-table th + th { width: 27%; }
+.badge-table td { position: relative; padding-left: 66px; height: 64px; }
+.badge-table-img { position: absolute; left: 10px; top: 8px; --badge-size: 48px; }
+.badge-table-tier { display: none; font-weight: bold; }
+@media (max-width: 767px) {
+  .badge-table thead { display: none; }
+  .badge-table, .badge-table tbody, .badge-table tr, .badge-table th, .badge-table td { display: block; }
+  .badge-table th:first-child, .badge-table th + th { width: auto; }
+  .badge-table td { height: auto; min-height: 64px; }
+  .badge-table-tier { display: block; }
+}
+.badge-table code { font-size: 0.85em; }
+.badge-table tr:target { background: #f4efe6; }
 
 .ds-completeness {
   padding: 9px 13px;

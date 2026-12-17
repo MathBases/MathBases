@@ -29,6 +29,16 @@ tags:
 - graph theory
 searchable: false
 
+completeness: "Each census states its range: e.g. cubic Cayley graphs up to 5000 vertices and tetravalent arc-transitive graphs up to 640 are complete; the 2-arc-transitive tetravalent census is complete only up to 727 vertices and LAT{3,4} up to 350, and the edge-transitive tetravalent and pentavalent lists are incomplete."
+badges:
+- citable
+- downloadable2
+- cas_connection2
+- content_documentation2
+- schema
+- completeness_guarantee2
+- provenance2
+- data_validation
 ---
 
  * Census of cubic vertex-transitive graphs on up to 1280 vertices

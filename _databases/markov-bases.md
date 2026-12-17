@@ -22,6 +22,12 @@ tags:
   - markov bases
   - toric ideals
   - algebraic statistics
+badges:
+- downloadable
+- content_documentation
+- schema
+- provenance
+- collaborative2
 ---
 
 A database of Markov bases — generating sets of the toric ideals associated with statistical models, in the sense of Diaconis and Sturmfels. The bases are computed with the software package 4ti2, and normality of the corresponding semigroups is checked with Normaliz.

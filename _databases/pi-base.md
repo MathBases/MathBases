@@ -27,6 +27,18 @@ short_description: A community database of topological counterexamples
 area:
 - general topology
 compiled_by: community
+badges:
+- citable2
+- versioned
+- has_labels2
+- downloadable2
+- has_license3
+- has_code2
+- content_documentation2
+- schema
+- provenance3
+- archived2
+- collaborative2
 ---
 
 A community database of topological counterexamples

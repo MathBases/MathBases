@@ -13,6 +13,14 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 title: GroupNames
 
+completeness: "Contains all 16309 finite groups of order at most 500, except orders 256 and 384, which are excluded."
+badges:
+- downloadable
+- cas_connection
+- content_documentation
+- schema
+- completeness_guarantee2
+- collaborative
 ---
 
 Finite groups of order ≤500, group names, extensions, presentations, properties and character tables.

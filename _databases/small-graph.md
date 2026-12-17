@@ -18,6 +18,13 @@ short_description: "All graphs on at most 8 vertices, plus some extra graphs, wi
 tags:
 - graph theory
 title: Small Graph Database
+completeness: "Contains all graphs on at most 8 vertices, plus some unspecified extra graphs."
+badges:
+- downloadable2
+- content_documentation
+- schema
+- completeness_guarantee
+- collaborative
 ---
 
 Database of all graphs with 8 or fewer vertices, plus some extra graphs.  For each graph, we record a number of pieces of data, so you can filter for all graphs having certain characteristics.

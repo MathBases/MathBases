@@ -1,0 +1,34 @@
+{%- comment -%}
+  The badge grid: one fixed slot per badge in _data/badges.yml, so a badge is
+  always in the same place. include.badges is an entry's `badges` list.
+  include.mode is "mini" (coloured hexagons, for the index) or "full" (medals);
+  include.master picks the medal drawing, "small" (default) or "large" for 48px up.
+{%- endcomment -%}
+{%- assign owned = include.badges | join: " " | prepend: " " | append: " " -%}
+{%- assign start = 0 -%}
+<span class="bgrid bgrid--{{ include.mode }}">
+{%- for n in site.data.badges.grid_rows -%}
+<span class="bgrid-row">
+{%- for b in site.data.badges.badges limit: n offset: start -%}
+  {%- assign k0 = b.key | prepend: " " | append: " " -%}
+  {%- assign k1 = b.key | prepend: " " | append: "1 " -%}
+  {%- assign k2 = b.key | prepend: " " | append: "2 " -%}
+  {%- assign k3 = b.key | prepend: " " | append: "3 " -%}
+  {%- assign level = 0 -%}
+  {%- if owned contains k0 or owned contains k1 -%}{%- assign level = 1 -%}{%- endif -%}
+  {%- if owned contains k2 -%}{%- assign level = 2 -%}{%- endif -%}
+  {%- if owned contains k3 -%}{%- assign level = 3 -%}{%- endif -%}
+  {%- assign i = level | minus: 1 -%}
+  {%- assign tier = site.data.badges.levels[i] -%}
+  {%- if include.mode == "mini" -%}
+    <span class="bhex{% if level > 0 %} bhex--{{ tier }}{% endif %}"></span>
+  {%- else -%}
+    {%- if level > 0 -%}{%- assign state = tier -%}{%- assign state_label = tier -%}
+    {%- else -%}{%- assign state = "not-recorded" -%}{%- assign state_label = "not recorded" -%}{%- endif -%}
+    <a class="bmedal{% if level == 0 %} bmedal--none{% endif %}" href="/badges#{{ b.key }}" data-key="{{ b.key }}" data-level="{{ level }}" aria-label="{{ b.name }}, {{ state_label }}">{% include badge-icon.html key=b.key state=state master=include.master %}</a>
+  {%- endif -%}
+{%- endfor -%}
+</span>
+{%- assign start = start | plus: n -%}
+{%- endfor -%}
+</span>

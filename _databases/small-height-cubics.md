@@ -27,6 +27,12 @@ compiled_by: computed
 tags:
 - arithmetic dynamics
 - preperiodic points
+completeness: "Points of normalized canonical height below 0.03 for cubics a z^3 + b z + 1 and a z^3 + b z with numerators and denominators of a and b below 300; the authors say a few such points were almost certainly missed, though likely none of height below 0.001."
+badges:
+- downloadable2
+- content_documentation
+- completeness_guarantee
+- provenance
 ---
 
 Computes the set of small height points for several billion cubic polynomials.

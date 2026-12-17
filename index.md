@@ -27,6 +27,7 @@ classes: index-page
         <tr>
             <th data-hide-column="true">Sort Key</th>
             <th>Name</th>
+            <th data-dt-order="disable" data-orderable="false">Badges</th>
             <th>References</th>
             <th>Area</th>
             <th>Tags</th>
@@ -52,7 +53,7 @@ classes: index-page
             {%- elsif successor -%}{%- assign status = "superseded" -%}
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
-            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable" %}|download{% endif %}{%- endcapture -%}
+            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}
@@ -78,6 +79,11 @@ classes: index-page
                     {%- endif -%}
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
                     </div>
+                </td>
+                <td class="badge-cell" data-search="{{ p.badges | join: ' ' }}">
+                    {%- if p.badges.size > 0 -%}
+                    <button type="button" class="bfp" data-badges="{{ p.badges | join: ' ' }}" aria-label="Badges of {{ p.title | escape }}" aria-expanded="false">{% include badge-grid.html badges=p.badges mode="mini" %}</button>
+                    {%- endif -%}
                 </td>
                 <td>
                     {%- if p.references or p.companion_papers or p.doi -%}
@@ -159,3 +165,4 @@ classes: index-page
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "DataCatalog", "name": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}, "url": {{ site.url | jsonify }}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
 </script>
+{% include badge-defs.html %}

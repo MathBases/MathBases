@@ -18,6 +18,11 @@ companion_papers:
 tags:
   - modular curves
   - plane quartics
+completeness: "New modular non-hyperelliptic genus 3 curves found by searching levels N <= 10000 (case A, Q-simple Jacobian), N <= 4000 (case AE) and N <= 130000 (case EEE); not claimed to be complete."
+badges:
+- has_labels
+- content_documentation
+- completeness_guarantee
 ---
 
 A table of new modular non-hyperelliptic genus-3 curves over Q, i.e. smooth plane quartic models, with labels and defining equations. Entries are organized into three cases by the decomposition of the Jacobian: Q-simple, product of an elliptic curve and a Q-simple abelian surface, and product of three elliptic curves.

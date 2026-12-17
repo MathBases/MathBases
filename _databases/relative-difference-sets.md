@@ -27,6 +27,20 @@ companion_papers:
 tags:
   - difference sets
   - combinatorial designs
+completeness: "Existence results for cyclic (m,n,k,lambda)-relative difference sets with k <= 256, gathering all results known to the author; not claimed to be complete."
+badges:
+- citable3
+- versioned
+- has_labels
+- downloadable2
+- has_license3
+- has_code
+- content_documentation
+- schema2
+- completeness_guarantee
+- provenance3
+- archived2
+- collaborative
 ---
 
 The La Jolla Relative Difference Sets Repository: computational tools and tables for constructing and analysing relative difference sets, archived on Zenodo.

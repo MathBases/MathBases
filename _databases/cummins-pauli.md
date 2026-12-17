@@ -26,12 +26,16 @@ companion_papers:
 tags:
 - congruence subgroup
 - modular curve
+completeness: "Complete tables of all congruence subgroups of PSL(2,Z) (equivalently, subgroups of SL(2,Z) containing -I) of genus 0 to 24, listed up to conjugacy in PGL(2,Z)."
 badges:
-- has_code
 - has_labels
+- downloadable2
+- cas_connection2
+- has_code
+- content_documentation2
 - schema3
-- completeness_guarantee
-- downloadable
+- completeness_guarantee2
+- provenance
 ---
 
 PSL(2,Z) acts on the extended upper half plane H by fractional linear transformations, and the genus of a subgroup U is the genus of the corresponding surface H/U.  The principal congruence subgroup Gamma(N) of level N is the kernel of reduction modulo N, and a congruence subgroup is one containing Gamma(N) for some N.  This database contains all congruence subgroups of genus up to 24.

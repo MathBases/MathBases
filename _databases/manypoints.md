@@ -22,8 +22,12 @@ authors:
 - name: Christophe Ritzenthaler
   homepage: https://ritzenth.pages.math.cnrs.fr/web/
 badges:
-- downloadable
 - citable
+- downloadable2
+- content_documentation
+- schema2
+- provenance
+- collaborative2
 ---
 
 manYPoints aims at providing an open access up-to-date source for information on curves over finite fields with many points.  In particular, it gives bounds on the largest number of points possible for a curve of genus g over a finite field of cardinality q.

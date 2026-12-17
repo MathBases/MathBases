@@ -23,6 +23,13 @@ tags:
 - abstract polytopes
 title: An Atlas of Polytopes for Small Almost Simple Groups
 
+completeness: "Covers the abstract regular polytopes of almost simple groups G with S <= G <= Aut(S), S a simple ATLAS group of order less than 1,000,000; the counts for O'N are shown as unknown ('???') without explanation, and no completeness argument is given."
+badges:
+- has_labels
+- downloadable2
+- cas_connection
+- content_documentation
+- completeness_guarantee
 ---
 
-For each almost simple group G such that S <= G <= Aut(S) and S is a simple group of order less than 900,000 this dataset gives the collection of abstract regular polytopes on which G acts regularly.
+For each almost simple group G such that S <= G <= Aut(S) and S is a simple group of order less than 1,000,000 this dataset gives the collection of abstract regular polytopes on which G acts regularly.

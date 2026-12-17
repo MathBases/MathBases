@@ -23,6 +23,12 @@ tags:
 - graph theory
 title: A Database of Graphs in Combinatorica Format
 
+completeness: "Sets of unlabelled graphs converted from Gordon Royle's files: bipartite graphs up to 10 vertices, trees up to 14, vertex-critical up to 10, edge-critical up to 11, type-2 up to 9, cubic up to 18, snarks up to 26, transitive up to 19, cubic transitive up to 258. Completeness is not stated per family."
+badges:
+- downloadable2
+- content_documentation
+- completeness_guarantee
+- provenance
 ---
 
  * Biparite graphs on up to 10 vertices

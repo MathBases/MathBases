@@ -5,7 +5,7 @@ id: dynabase
 location: https://dynabase.org
 license: CC-BY-4.0
 code_location: https://github.com/bhutz/DynaBase
-num_objects: 623
+num_objects: 680
 access:
 - download
 software:
@@ -25,6 +25,20 @@ area:
 - dynamical systems
 - number theory
 compiled_by: computed
+completeness: "Each subproblem (by number field, degree and map type) carries a status: proven, conjectural, experimental, uncomputed or open, with citations. Lists are complete only for subproblems marked proven, e.g. postcritically finite polynomials over Q of degree 2 to 4; other lists are not claimed complete."
+badges:
+- citable3
+- versioned
+- has_labels
+- downloadable2
+- cas_connection
+- has_license2
+- has_code2
+- content_documentation2
+- completeness_guarantee2
+- provenance3
+- archived2
+- collaborative2
 ---
 
 Dynabase collects maps of the projective line over number fields, including:

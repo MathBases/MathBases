@@ -16,7 +16,14 @@ last_checked: 2026-12-16
 tags:
 - Lie groups
 title: Atlas of Lie Groups and Representations
+completeness: "Unitary duals are computed by the FPP algorithm for real reductive groups; the split E7 computation is finished (237,641 unitary representations), while for split E8 the 3,075,281 representations found are not yet confirmed to be all. Not claimed to be complete beyond this."
 badges:
+- downloadable
+- has_code2
+- content_documentation2
+- completeness_guarantee
+- provenance
+- data_validation
 - collaborative
 ---
 

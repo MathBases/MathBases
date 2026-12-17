@@ -25,4 +25,17 @@ references:
   - url: "https://terrytao.wordpress.com/2025/08/31/a-crowdsourced-project-to-link-up-erdosproblems-com-to-the-oeis/"
 format:
   - YAML
+badges:
+- citable
+- has_labels
+- downloadable3
+- fm_connection
+- has_license2
+- has_code3
+- content_documentation
+- schema3
+- completeness_guarantee
+- provenance
+- data_validation
+- collaborative2
 ---

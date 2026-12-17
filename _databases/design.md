@@ -19,6 +19,12 @@ format:
 tags:
 - block designs
 
+completeness: "The block design files contain all binary connected block designs up to isomorphism with v, b, k >= 2 and v+b <= 16. The other collections in the entry (optimal designs, t-designs, partial linear spaces, etc.) fall outside this statement."
+badges:
+- downloadable3
+- content_documentation2
+- schema2
+- completeness_guarantee2
 ---
 
 * block designs with given (v,b,k)

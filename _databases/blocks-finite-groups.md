@@ -14,6 +14,14 @@ compiled_by: curated
 date_added: 2023-12-06
 last_checked: 2026-12-16
 
+completeness: "Covers defect groups of order up to 64 for p=2, up to 27 for p=3, up to 125 for p=5 and small cyclic groups for p>=7; each defect group is marked complete over O, over k, or not complete, and hypotheses such as CFSG are noted only occasionally. Not claimed to be complete overall."
+badges:
+- versioned
+- has_labels
+- content_documentation
+- completeness_guarantee
+- provenance2
+- collaborative2
 ---
 
 A resource for progress on Donovan's conjecture and for the classification of Morita equivalence classes of blocks with a given defect group.

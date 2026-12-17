@@ -19,6 +19,14 @@ last_checked: 2026-12-16
 tags:
 - lattice (group)
 title: A Catalogue of Lattices
+badges:
+- has_labels
+- downloadable
+- cas_connection
+- content_documentation
+- schema2
+- provenance
+- collaborative
 ---
 
 The project's aim is to give information about all the interesting lattices in "low" dimensions

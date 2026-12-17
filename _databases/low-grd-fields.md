@@ -27,6 +27,12 @@ authors:
 tags:
   - number fields
   - root discriminant
+completeness: "Each Galois group table, in degrees up to about 12, is flagged C (proven complete by exhaustive computation), L (likely complete, not proven), <B (proven complete below the bound B) or blank (no information); only the C and <B regions are claimed complete."
+badges:
+- downloadable
+- content_documentation
+- completeness_guarantee2
+- provenance2
 ---
 
 Tables of number fields with small Galois root discriminant, organized by Galois group, giving defining polynomials and discriminant data. Not all of these fields appear in the LMFDB.

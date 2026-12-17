@@ -19,6 +19,15 @@ access:
 tags:
 - coding theory
 
+completeness: "Bounds on the minimum distance of linear [n,k,d] codes over GF(q), q = 2,3,4,5,7,8,9, for n up to 256, 243, 256, 130, 100, 130, 130 respectively; entries are best known bounds, not exact values throughout."
+badges:
+- citable
+- has_labels2
+- cas_connection
+- content_documentation
+- completeness_guarantee
+- provenance3
+- collaborative2
 ---
 
 Bounds on the parameters of various types of codes: linear block codes, quantum error-correcting codes, entanglement-assisted quantum error-correcting codes.

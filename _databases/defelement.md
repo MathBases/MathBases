@@ -28,10 +28,17 @@ area:
 kind: knowledge base
 compiled_by: community
 badges:
-  - collaborative
-  - has_license
-  - citable
-  - has_code
+- citable3
+- versioned
+- downloadable2
+- has_license2
+- has_code3
+- content_documentation3
+- schema2
+- provenance3
+- data_validation2
+- archived2
+- collaborative2
 ---
 
 This database contains the definition of various finite elements (e.g. Lagrange, Hermite, Taylor-Hood) used for the numerical solution of partial differential equations with the finite element method. Each entry contains various informations: the number of degrees of freedom, reference elements, continuity, De Rham complexes, and more.

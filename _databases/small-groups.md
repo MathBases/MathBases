@@ -4,15 +4,26 @@ authors:
 - name: Bettina Eick
 - name: Eamonn O'Brien
 id: small-groups
-location: http://www.icm.tu-bs.de/ag_algebra/software/small/
+location: https://gap-packages.github.io/smallgrp/
 title: The Small Groups library
 area:
 - group theory
 compiled_by: computed
+completeness: "A complete and irredundant list of groups up to isomorphism for orders up to 2000 except 1024, cubefree orders up to 50,000, orders p^n for n <= 6, p^7 for p = 3, 5, 7, 11, q^n p with q^n dividing 2^8, 3^6, 5^5 or 7^4, squarefree orders, and orders with at most 3 prime factors."
 badges:
-- cas_connection
-- has_license
+- citable
+- versioned2
 - has_labels
+- downloadable2
+- cas_connection3
+- has_license3
+- has_code3
+- content_documentation2
+- completeness_guarantee2
+- provenance2
+- data_validation
+- archived
+- collaborative
 license: Artistic-2.0
 software:
   - GAP

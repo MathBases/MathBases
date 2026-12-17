@@ -29,6 +29,20 @@ companion_papers:
 tags:
   - weighing matrices
   - combinatorial designs
+completeness: "Collects known existence and nonexistence results for CW(n,k) in Strassler's 1997 range (n <= 200, s <= 10) and beyond, to n < 1000 and k <= 19^2; it summarizes known results, is not claimed to be complete, and some cases (e.g. CW(182,144)) are still open."
+badges:
+- citable3
+- versioned3
+- has_labels
+- downloadable2
+- has_license3
+- has_code
+- content_documentation2
+- schema
+- completeness_guarantee
+- provenance3
+- archived3
+- collaborative
 ---
 
 A database of circulant weighing matrices CW(n,k) — n x n matrices with entries in {-1,0,+1} satisfying W W^T = kI whose rows are cyclic shifts of the first row — bringing together all known existence and nonexistence results for the cases in Strassler's 1997 table (n <= 200, s <= 10) and extending it further. Searchable by ranges of n and s and by status (exists / all known / does not exist / open).

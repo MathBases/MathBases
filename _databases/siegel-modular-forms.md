@@ -30,6 +30,14 @@ references:
 tags:
   - siegel modular forms
   - hecke eigenvalues
+completeness: "Level 1 degree 2 data covers weights k >= 3 with j + 2k <= 100: traces of T(q) for prime powers q <= 199 and spinor L-factors for p <= 13 when the non-lifted space is 1-dimensional. Some (j,k) have no data, and degree 3 data rests on conjectures of Bergstrom, Faber and van der Geer."
+badges:
+- citable
+- has_labels
+- downloadable
+- content_documentation2
+- completeness_guarantee
+- provenance2
 ---
 
 Provides traces of Hecke operators on spaces of scalar- and vector-valued Siegel modular forms of degree 2 (levels 1 and 2) and degree 3 (level 1), derived from counts of curves over finite fields and their cohomological interpretation by Bergström, Faber and van der Geer, together with dimension tables, data on forms related to G2, congruences, and Fourier expansions of degree 2 forms of level 1. For degree 2 the traces are unconditional; the degree 3 data rests on conjectures of Bergström-Faber-van der Geer.

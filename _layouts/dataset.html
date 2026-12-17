@@ -99,9 +99,28 @@ layout: single
   <p class="ds-access-note"><a href="https://github.com/{{ site.repository }}/commits/main/{{ page.path }}"><i class="fas fa-fw fa-history" aria-hidden="true"></i> history of this entry</a></p>
 
   {%- if page.badges.size > 0 -%}
-    <div class="ds-badges" title="dataset badges">
-      {%- for badge in page.badges -%}<span class="ds-badge">{{ badge | replace: '_', ' ' }}</span>{%- endfor -%}
+    <div class="ds-badges">
+      <p class="ds-badges-h"><a href="/badges">Badges</a></p>
+      <div class="bgrid-host">{% include badge-grid.html badges=page.badges mode="full" %}</div>
+      <ul class="ds-badge-list">
+      {%- assign owned = page.badges | join: " " | prepend: " " | append: " " -%}
+      {%- for b in site.data.badges.badges -%}
+        {%- assign k0 = b.key | prepend: " " | append: " " -%}
+        {%- assign k1 = b.key | prepend: " " | append: "1 " -%}
+        {%- assign k2 = b.key | prepend: " " | append: "2 " -%}
+        {%- assign k3 = b.key | prepend: " " | append: "3 " -%}
+        {%- assign level = 0 -%}
+        {%- if owned contains k0 or owned contains k1 -%}{%- assign level = 1 -%}{%- endif -%}
+        {%- if owned contains k2 -%}{%- assign level = 2 -%}{%- endif -%}
+        {%- if owned contains k3 -%}{%- assign level = 3 -%}{%- endif -%}
+        {%- if level > 0 -%}
+          {%- assign i = level | minus: 1 -%}
+          <li><a href="/badges#{{ b.key }}">{{ b.name }}</a> <span class="ds-badge-tier ds-badge-tier--{{ site.data.badges.levels[i] }}">{{ site.data.badges.levels[i] }}</span></li>
+        {%- endif -%}
+      {%- endfor -%}
+      </ul>
     </div>
+    {% include badge-defs.html %}
   {%- endif -%}
 </aside>
 

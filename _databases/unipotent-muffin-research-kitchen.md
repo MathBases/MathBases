@@ -16,6 +16,12 @@ authors:
 - name: Birne Binegar
   homepage: https://umrkportal.net/~binegar/
 
+badges:
+- has_labels
+- content_documentation2
+- schema2
+- completeness_guarantee
+- provenance
 ---
 
 A PostgreSQL database consisting of tables with information about simple complex Lie algebras:

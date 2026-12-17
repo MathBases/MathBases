@@ -14,5 +14,11 @@ title: Parameters of Strongly Regular Graphs
 date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: "Feasible parameter sets of strongly regular graphs on up to 1300 vertices, with what is known about existence of each."
+completeness: "Lists parameter sets of strongly regular graphs on up to 1300 vertices, with what is known about existence; not claimed to be complete."
+badges:
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance
 ---
 

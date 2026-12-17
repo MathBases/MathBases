@@ -18,5 +18,12 @@ format:
 access:
 - download
 
+completeness: "142 solids: the regular polyhedra, the Archimedean solids and their duals, all 92 Johnson solids, some prisms and antiprisms, and a few others; not claimed to be complete beyond these classes."
+badges:
+- has_labels
+- downloadable3
+- content_documentation
+- schema2
+- completeness_guarantee
 ---
 

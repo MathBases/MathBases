@@ -25,5 +25,12 @@ tags:
 title: DistanceRegular.org
 short_description: an online repository of distance-regular graphs
 
+badges:
+- downloadable
+- cas_connection
+- content_documentation2
+- schema
+- provenance2
+- collaborative
 ---
 

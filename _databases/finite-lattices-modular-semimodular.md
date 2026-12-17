@@ -24,6 +24,18 @@ compiled_by: computed
 tags:
 - lattice (order)
 title: Lists of finite lattices (modular, semimodular, graded and geometric)
+completeness: "Vertically indecomposable modular lattices up to 30 elements, duals of semimodular ones up to 25, graded ones up to 20 (21 held in a separate repository), and duals of geometric lattices up to 34 elements."
+badges:
+- citable2
+- versioned
+- downloadable3
+- has_license3
+- has_code
+- content_documentation
+- schema
+- completeness_guarantee
+- provenance
+- archived3
 ---
 
 Listings of finite lattices in four families, stored in xz-compressed digraph6 format:

@@ -9,6 +9,7 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 - Added `version`, `version_date` and `changelog` for the database's current release.
 - Added `date_added`, backfilled from the repository history.
 - Added `msc` for MSC2020 codes.
+- Added `type` to `authors`: `person` (the default) or `organization`.
 - `start_date`, `end_date` and `version_date` must be ISO 8601: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`.
 - Fields not listed in `template.md` are rejected.
 - `license` values, and the list in `_data/facets.yml`, must have the form of an SPDX identifier.

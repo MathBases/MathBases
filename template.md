@@ -56,6 +56,8 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
   - name: Leonhard Euler
     email: euler@unibas.ch
   - name: Nameless Undergrad
+  - name: The Favorite Database collaboration
+    type: organization # OPTIONAL, for a collaboration, team or institution; individual people need no type
 companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv identifiers or DOIs
   - "9999.54321"
   - "10.0000/0000"

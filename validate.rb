@@ -19,6 +19,7 @@ class DatabaseEntryValidator
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
+  AUTHOR_TYPES = %w[person organization].freeze
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
   # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
   SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
@@ -206,6 +207,10 @@ class DatabaseEntryValidator
     authors.each_with_index do |author, i|
       unless author.is_a?(Hash) && text?(author['name'])
         @errors << "#{filename}: author #{i + 1} must be a mapping with a nonempty string 'name'"
+        next
+      end
+      if author.key?('type') && !AUTHOR_TYPES.include?(author['type'])
+        @errors << "#{filename}: author #{i + 1} has invalid type '#{author['type']}' (use #{AUTHOR_TYPES.join(' or ')})"
       end
     end
   end

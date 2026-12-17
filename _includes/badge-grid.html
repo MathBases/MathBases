@@ -1,7 +1,8 @@
 {%- comment -%}
   The badge grid: one fixed slot per badge in _data/badges.yml, so a badge is
   always in the same place. include.badges is an entry's `badges` list.
-  include.mode is "mini" (coloured hexagons, for the index) or "full" (medals).
+  include.mode is "mini" (coloured hexagons, for the index) or "full" (medals);
+  include.master picks the medal drawing, "small" (default) or "large" for 48px up.
 {%- endcomment -%}
 {%- assign owned = include.badges | join: " " | prepend: " " | append: " " -%}
 {%- assign start = 0 -%}
@@ -21,10 +22,10 @@
   {%- assign tier = site.data.badges.levels[i] -%}
   {%- if include.mode == "mini" -%}
     <span class="bhex{% if level > 0 %} bhex--{{ tier }}{% endif %}"></span>
-  {%- elsif level > 0 -%}
-    <a class="bmedal" href="/badges#{{ b.key }}" data-key="{{ b.key }}" data-level="{{ level }}"><img src="/assets/badges/{{ b.key }}-{{ tier }}.svg" width="128" height="128" alt="{{ b.name }}, {{ tier }}"></a>
   {%- else -%}
-    <a class="bmedal bmedal--none" href="/badges#{{ b.key }}" data-key="{{ b.key }}" data-level="0"><img src="/assets/badges/{{ b.key }}-bronze.svg" width="128" height="128" alt="{{ b.name }}, not recorded"></a>
+    {%- if level > 0 -%}{%- assign state = tier -%}{%- assign state_label = tier -%}
+    {%- else -%}{%- assign state = "not-recorded" -%}{%- assign state_label = "not recorded" -%}{%- endif -%}
+    <a class="bmedal{% if level == 0 %} bmedal--none{% endif %}" href="/badges#{{ b.key }}" data-key="{{ b.key }}" data-level="{{ level }}" aria-label="{{ b.name }}, {{ state_label }}">{% include badge-icon.html key=b.key state=state master=include.master %}</a>
   {%- endif -%}
 {%- endfor -%}
 </span>

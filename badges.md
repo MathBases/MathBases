@@ -12,7 +12,7 @@ To claim a badge, list its key under `badges` in the entry, followed by `2` for 
 
 On the [index](/) and on each database's page the badges sit in a fixed grid, so the same badge is always in the same place:
 
-<div class="bgrid-host bgrid-host--legend">{% capture all %}{% for b in site.data.badges.badges %}{{ b.key }}3 {% endfor %}{% endcapture %}{% assign all = all | split: " " %}{% include badge-grid.html badges=all mode="full" %}</div>
+<div class="bgrid-host bgrid-host--legend">{% capture all %}{% for b in site.data.badges.badges %}{{ b.key }}3 {% endfor %}{% endcapture %}{% assign all = all | split: " " %}{% include badge-grid.html badges=all mode="full" master="large" %}</div>
 
 {% for group in site.data.badges.groups %}
 <h2 id="{{ group.key }}">{{ group.label }}</h2>
@@ -25,7 +25,7 @@ On the [index](/) and on each database's page the badges sit in a fixed grid, so
 <th scope="row"><strong>{{ badge.name }}</strong><br><code>{{ badge.key }}</code><br><span class="badge-desc">{{ badge.description | markdownify | remove: "<p>" | remove: "</p>" }}</span></th>
 {%- for criterion in badge.levels %}
 {%- assign tier = site.data.badges.levels[forloop.index0] %}
-<td><img class="badge-table-img" src="/assets/badges/{{ badge.key }}-{{ tier }}.svg" width="48" height="48" alt=""><span class="badge-table-tier">{{ tier | capitalize }}</span>{{ criterion }}</td>
+<td><span class="badge-table-img">{% include badge-icon.html key=badge.key state=tier master="large" %}</span><span class="badge-table-tier">{{ tier | capitalize }}</span>{{ criterion }}</td>
 {%- endfor %}
 </tr>
 {%- endfor %}

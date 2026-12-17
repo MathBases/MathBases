@@ -332,18 +332,11 @@ h1, h2 {
   background: #e9e3d6;
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
-.bhex--bronze { background: #a9643a; }
-.bhex--silver { background: #8f97ad; }
-.bhex--gold { background: #dba91f; }
-/* A second cue besides colour: the hexagon fills in as the level rises. */
-.bhex--bronze::after, .bhex--silver::after {
-  content: "";
-  position: absolute;
-  background: #fffcf7;
-  clip-path: inherit;
-}
-.bhex--bronze::after { inset: 3px; }
-.bhex--silver::after { inset: 5px; }
+/* A second cue besides colour, matching the medal rims: the hexagon fills
+   from the bottom as the level rises. */
+.bhex--bronze { background: linear-gradient(to top, #a94d2d 40%, #e9e3d6 40%); }
+.bhex--silver { background: linear-gradient(to top, #7d8994 70%, #e9e3d6 70%); }
+.bhex--gold { background: #d5a000; }
 
 .bfp {
   padding: 3px;
@@ -357,14 +350,63 @@ h1, h2 {
 td.badge-cell { vertical-align: middle; }
 
 .bgrid--full { --bmedal: 44px; }
-.bgrid--full .bgrid-row { gap: 4px; }
-.bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.2); }
+/* The drawing leaves a margin at each side of its box, so boxes overlap a
+   little across and by about a quarter of the hexagon down. */
+.bgrid--full .bgrid-row { gap: calc(var(--bmedal) * -0.08); }
+.bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.21); }
 .bmedal { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; }
-.bmedal img { display: block; width: 100%; height: 100%; margin: 0; }
-.bmedal--none img { filter: grayscale(1); opacity: 0.16; }
-.bmedal:hover img, .bmedal:focus-visible img { transform: scale(1.12); }
-.bmedal--none:hover img, .bmedal--none:focus-visible img { opacity: 0.45; }
+.bmedal .mb-badge { --badge-size: var(--bmedal); display: block; transition: transform 0.1s; }
+.bmedal--none .mb-badge { opacity: 0.55; }
+.bmedal:hover .mb-badge, .bmedal:focus-visible .mb-badge { transform: scale(1.12); opacity: 1; }
 .bmedal:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
+
+/* Medal drawings (assets/badges/mathbases-badges.svg): state and optical
+   master are set on the outer <svg> and reach the sprite as custom properties. */
+.mb-badge {
+  display: inline-block;
+  flex: none;
+  width: var(--badge-size, 32px);
+  height: var(--badge-size, 32px);
+  vertical-align: middle;
+  overflow: visible;
+  --badge-ink: #69717F;
+  --badge-surface: #FFFCF7;
+  --badge-edge: #0A1045;
+  --badge-rim-rest: #D9DEE3;
+  --badge-neutral-surface: #F1F2F4;
+  --badge-neutral-edge: #69717F;
+  --badge-earned-display: none;
+  --badge-unrecorded-display: inline;
+  --badge-bottom-display: none;
+  --badge-middle-display: none;
+  --badge-top-display: none;
+  --badge-small-display: inline;
+  --badge-large-display: none;
+  --badge-glyph-display: inline;
+}
+.mb-badge[data-state="bronze"],
+.mb-badge[data-state="silver"],
+.mb-badge[data-state="gold"] {
+  --badge-ink: #0A1045;
+  --badge-earned-display: inline;
+  --badge-unrecorded-display: none;
+  --badge-bottom-display: inline;
+}
+.mb-badge[data-state="bronze"] { --badge-rim: #A94D2D; }
+.mb-badge[data-state="silver"] {
+  --badge-rim: #7D8994;
+  --badge-middle-display: inline;
+}
+.mb-badge[data-state="gold"] {
+  --badge-rim: #D5A000;
+  --badge-middle-display: inline;
+  --badge-top-display: inline;
+}
+.mb-badge[data-master="large"] {
+  --badge-small-display: none;
+  --badge-large-display: inline;
+}
+.mb-badge[data-mode="fingerprint"] { --badge-glyph-display: none; }
 
 .bpanel {
   position: absolute;
@@ -396,9 +438,9 @@ td.badge-cell { vertical-align: middle; }
   border-radius: 8px;
   background: #e9e3d6;
 }
-.bcap-tier--bronze { background: #e7c9b3; }
-.bcap-tier--silver { background: #d9dce6; }
-.bcap-tier--gold { background: #f1dc9c; }
+.bcap-tier--bronze { background: #ecc8ba; }
+.bcap-tier--silver { background: #d9dee3; }
+.bcap-tier--gold { background: #f3dc8a; }
 .bcap-list { margin: 0; padding-left: 1.2em; }
 .bcap-list li { margin: 0 0 2px 0; }
 
@@ -420,7 +462,7 @@ td.badge-cell { vertical-align: middle; }
   border-bottom: 1px solid #e6dcc9;
 }
 .badge-table tbody th { font-weight: normal; }
-.badge-table-img { float: left; width: 48px; height: 48px; margin: 0 8px 2px 0; }
+.badge-table-img { float: left; margin: 0 8px 2px 0; --badge-size: 48px; }
 .badge-table-tier { display: none; font-weight: bold; }
 @media (max-width: 767px) {
   .badge-table thead { display: none; }

@@ -5,7 +5,7 @@ id: dynabase
 location: https://dynabase.org
 license: CC-BY-4.0
 code_location: https://github.com/bhutz/DynaBase
-num_objects: 623
+num_objects: 680
 access:
 - download
 software:

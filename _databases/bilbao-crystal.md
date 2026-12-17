@@ -1,6 +1,6 @@
 ---
 id: bilbao-crystal
-location: https://www.cryst.ehu.es/
+location: https://www.cryst.ehu.eus/
 title: Bilbao crystallographic server
 area:
 - group theory

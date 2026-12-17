@@ -16,7 +16,7 @@ end_date: 2022
 date_added: 2023-12-06
 last_checked: 2026-12-16
 short_description: An open source library of formulas for mathematical functions
-num_objects: 3669
+num_objects: 3130
 license: MIT
 badges:
 - has_labels

@@ -22,6 +22,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-7009-5530"
 companion_papers:
   - "2506.19768"
+  - "2511.20249"
 area:
   - combinatorics
 compiled_by: computed

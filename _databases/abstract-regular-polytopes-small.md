@@ -31,4 +31,4 @@ badges:
 - completeness_guarantee
 ---
 
-For each almost simple group G such that S <= G <= Aut(S) and S is a simple group of order less than 900,000 this dataset gives the collection of abstract regular polytopes on which G acts regularly.
+For each almost simple group G such that S <= G <= Aut(S) and S is a simple group of order less than 1,000,000 this dataset gives the collection of abstract regular polytopes on which G acts regularly.

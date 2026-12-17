@@ -5,7 +5,7 @@ authors:
 - homepage: http://www.mathematik.uni-kl.de/~malle/en/index.html
   name: Gunter Malle
 id: number-fields-km
-location: http://galoisdb.math.upb.de/
+location: https://galoisdb.math.uni-paderborn.de/
 area:
 - number theory
 - group theory

@@ -412,7 +412,7 @@ td.badge-cell { vertical-align: middle; }
 .bgrid--full { --bmedal: 44px; }
 /* The drawing leaves a margin at each side of its box, so boxes overlap a
    little across and by about a quarter of the hexagon down. */
-.bgrid--full .bgrid-row { gap: calc(var(--bmedal) * -0.08); }
+.bgrid--full .bmedal + .bmedal { margin-left: calc(var(--bmedal) * -0.08); }
 .bgrid--full .bgrid-row + .bgrid-row { margin-top: calc(var(--bmedal) * -0.21); }
 .bmedal { display: block; width: var(--bmedal); height: var(--bmedal); border-radius: 30%; }
 .bmedal .mb-badge { --badge-size: var(--bmedal); display: block; transition: transform 0.1s; }

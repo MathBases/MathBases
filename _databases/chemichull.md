@@ -13,7 +13,7 @@ authors:
     orcid: "https://orcid.org/0009-0008-1122-2510"
   - name: Sébastien Bonte
     orcid: "https://orcid.org/0000-0001-9713-087X"
-  - name: Gauvin Devillez
+  - name: Gauvain Devillez
   - name: Alain Hertz
     homepage: "https://www.gerad.ca/~alainh/"
     email: alain.hertz@gerad.ca

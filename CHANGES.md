@@ -3,6 +3,13 @@
 Changes to the front-matter fields of `_databases` entries (`template.md`,
 `validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
 
+## 2026-12-18
+
+- Fourteen SPDX identifiers added to the `license` vocabulary: CC-BY-ND-4.0, CC-BY-SA-2.0,
+  CC-BY-SA-2.5, CC-BY-NC-SA-2.5, CC-BY-NC-ND-3.0, LGPL-2.1-only, LGPL-2.1-or-later,
+  LGPL-3.0-only, MPL-2.0, GFDL-1.2-or-later, GFDL-1.3-only, GFDL-1.3-or-later, CECILL-B, ISC.
+- `tags` are free-form search keywords not already in the title or areas.
+
 ## 2026-12-17
 
 - Added `doi`, the dataset's own DOI. DOIs previously listed under `mirrors` moved here.

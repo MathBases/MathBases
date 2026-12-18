@@ -69,9 +69,9 @@ references: # OPTIONAL, anything else worth citing; include as many as you like
   - paper: "Emmy Noether and Leonhard Euler.  The Best Paper.  Annals of Math 1 (1879) no 2. pp 1-16."
   - issn: 12345678
   - other: "Satellite imagery stored on Mars." # Please avoid; only use if none of the above are appropriate
-tags: # OPTIONAL, see _data/tags.yml for a list of valid tags
-  - arXiv.NT
-  - csv
+tags: # OPTIONAL, free-form search keywords not already in the title or areas: the objects, invariants and other names a reader might search for
+  - elliptic curves
+  - conductor
 badges: # OPTIONAL, good practices the project follows; see _data/badges.yml for the badges and the criterion for each level, and list only what you have checked
   - citable # no suffix (or 1) is bronze
   - downloadable2 # 2 is silver

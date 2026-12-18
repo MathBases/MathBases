@@ -5,6 +5,9 @@ title: "The Lyapin's notebook: a collection of unsolved problems in Semigroup Th
 area:
   - rings and algebras
   - group theory
+msc:
+  - "20M07"
+  - "20M20"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -12,13 +15,23 @@ access:
 format:
   - PDF
 license: CC-BY-4.0
+version: "1"
+version_date: 2026-04-06
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Collection of unsolved problems in semigroup theory, dedicated to the 110th anniversary of E. S. Lyapin."
 authors:
   - name: S. Bershadsky
   - name: S. Kublanovsky
   - name: G. Mashevitzky
+tags:
+  - "open problems"
+  - "semigroups"
+  - "varieties"
+  - "endomorphisms"
+  - "power semigroups"
+  - "partial groupoids"
+  - "finite semigroups"
 badges:
   - citable
   - versioned

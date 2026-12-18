@@ -5,6 +5,9 @@ title: "Low autocorrelated binary sequences: ground states of the Bernasconi mod
 area:
   - combinatorics
   - information theory
+msc:
+  - "94A55"
+  - "82B20"
 kind: record table
 compiled_by: computed
 access:
@@ -23,6 +26,7 @@ completeness: >
 short_description: "Optimal low autocorrelation binary sequences (ground states of the Bernasconi model) for every length up to 60, from exhaustive branch and bound search."
 authors:
   - name: Stephan Mertens
+    orcid: "https://orcid.org/0000-0001-9620-0995"
   - name: Heiko Bauke
 related:
   - id: labs-archive-best-known-low-autocorrelation
@@ -31,6 +35,11 @@ companion_papers:
   - "cond-mat/9605050"
 references:
   - url: "http://web.archive.org/web/20060619233404/http://www.cecm.sfu.ca:80/~jknauer/labs/records.html"
+tags:
+  - "LABS"
+  - "merit factor"
+  - "aperiodic autocorrelation"
+  - "exhaustive search"
 badges:
   - downloadable2
   - content_documentation

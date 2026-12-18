@@ -4,6 +4,9 @@ location: "https://loogle.lean-lang.org/"
 title: "Loogle"
 area:
   - logic
+msc:
+  - "68V20"
+  - "68V15"
 kind: tool
 compiled_by: computed
 access:
@@ -16,8 +19,14 @@ searchable: true
 authors:
   - name: Joachim Breitner
     homepage: "https://github.com/nomeata"
-last_checked: 2026-12-17
+    orcid: "https://orcid.org/0000-0003-3753-6821"
+last_checked: 2026-12-18
 short_description: "A search engine for Lean and Mathlib declarations by constant, name substring, subexpression pattern or conclusion shape."
+tags:
+  - "Mathlib"
+  - "lemma search"
+  - "formalized mathematics"
+  - "type signature search"
 badges:
   - versioned
   - has_api

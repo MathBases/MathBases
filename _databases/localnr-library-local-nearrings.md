@@ -4,6 +4,8 @@ location: "https://gap-packages.github.io/LocalNR/"
 title: "LocalNR: Package of local nearrings"
 area:
   - rings and algebras
+msc:
+  - "16Y30"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,21 +19,32 @@ related:
   - id: sonata-nearrings-library
     relation: overlaps
 code_location: "https://github.com/gap-packages/LocalNR"
-last_checked: 2026-12-17
+version: "2.1.0"
+version_date: 2026-05-22
+changelog: "https://github.com/gap-packages/LocalNR/releases"
+last_checked: 2026-12-18
 completeness: >
   Complete up to isomorphism for local nearrings of orders 4, 8, 9, 16, 25, 27, 49, 81, 121, 125, 169,
   289, 343, 361 and 1331; for orders 32, 64, 128, 243 and 625 only some classes of nearrings, determined
   by their additive group.
 short_description: "GAP library of local nearrings of small order, indexed by their additive and multiplicative groups"
+contact_email: "raeirina@imath.kiev.ua"
 authors:
   - name: Iryna Raievska
     homepage: "https://www.imath.kiev.ua/~algebra/Raievska_I/"
+    orcid: "https://orcid.org/0000-0002-6764-480X"
   - name: Maryna Raievska
     homepage: "https://www.imath.kiev.ua/~algebra/Raievska_M/"
+    orcid: "https://orcid.org/0000-0002-6135-7818"
   - name: Yaroslav Sysak
     homepage: "https://www.imath.kiev.ua/~algebra/Sysak/"
-references:
-  - doi: "10.12958/adm2427"
+    orcid: "https://orcid.org/0009-0006-4387-1924"
+companion_papers:
+  - "10.12958/adm2427"
+tags:
+  - "near-rings"
+  - "additive group"
+  - "multiplicative group"
 badges:
   - citable
   - versioned

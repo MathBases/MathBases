@@ -4,6 +4,8 @@ location: "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematic
 title: "List of unsolved problems in mathematics (Wikipedia)"
 area:
   - general mathematics
+msc:
+  - "00A27"
 kind: knowledge base
 compiled_by: community
 audience:
@@ -15,8 +17,19 @@ format:
   - HTML
 license: CC-BY-SA-4.0
 start_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Wikipedia's list of notable open problems in mathematics, arranged by area, with a companion list of problems solved since 2020."
+authors:
+  - name: "Wikipedia contributors"
+    type: "organization"
+tags:
+  - "open problems"
+  - "conjectures"
+  - "Millennium Prize Problems"
+  - "Hilbert's problems"
+  - "Landau's problems"
+  - "Smale's problems"
+  - "Kourovka notebook"
 badges:
   - citable
   - versioned

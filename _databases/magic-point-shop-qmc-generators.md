@@ -4,6 +4,10 @@ location: "https://people.cs.kuleuven.be/~dirk.nuyens/qmc-generators/"
 title: "Magic Point Shop: QMC point generators and generating vectors"
 area:
   - numerical analysis
+msc:
+  - "65D30"
+  - "65C05"
+  - "11K38"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,14 +17,27 @@ software:
   - Python
 format:
   - plain text
+license: "none"
 code_location: "https://people.cs.kuleuven.be/~dirk.nuyens/fast-cbc/"
-last_checked: 2026-12-17
+version: "2017-12-14"
+version_date: 2017-12-14
+last_checked: 2026-12-18
 short_description: "Generating vectors and matrices for rank-1 lattice rules and sequences and for (higher-order) digital nets and sequences in base 2, with point generators in MATLAB, C++ and Python."
 authors:
   - name: Dirk Nuyens
     homepage: "https://people.cs.kuleuven.be/~dirk.nuyens/"
+    orcid: "https://orcid.org/0000-0002-4555-2314"
 companion_papers:
   - "1606.06613"
+tags:
+  - "quasi-Monte Carlo"
+  - "lattice rules"
+  - "lattice sequences"
+  - "digital nets"
+  - "higher order nets"
+  - "Sobol sequence"
+  - "Niederreiter-Xing"
+  - "component-by-component"
 badges:
   - citable
   - versioned

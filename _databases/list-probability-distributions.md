@@ -5,6 +5,9 @@ title: "List of probability distributions (Wikipedia)"
 area:
   - probability
   - statistics
+msc:
+  - "60E05"
+  - "62E"
 kind: link list
 compiled_by: community
 audience:
@@ -12,11 +15,19 @@ audience:
 format:
   - HTML
 license: CC-BY-SA-4.0
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Wikipedia list of named probability distributions, grouped by type and support, nearly all linked to their own articles."
 authors:
   - name: Wikipedia contributors
     type: organization
+tags:
+  - "random variables"
+  - "discrete distributions"
+  - "continuous distributions"
+  - "joint distributions"
+  - "multivariate distributions"
+  - "directional distributions"
+  - "support"
 badges:
   - citable
   - versioned

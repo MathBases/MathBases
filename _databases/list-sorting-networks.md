@@ -4,19 +4,33 @@ location: "https://bertdobbelaere.github.io/sorting_networks.html"
 title: "List of sorting networks"
 area:
   - combinatorics
+msc:
+  - "68P10"
+  - "68Q06"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 code_location: "https://github.com/bertdobbelaere/SorterHunter"
+changelog: "https://bertdobbelaere.github.io/sorting_networks.html"
+start_date: 2017-12-27
 mirrors:
   - "https://github.com/bertdobbelaere/bertdobbelaere.github.io"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Best known sorting networks for up to 64 inputs in size (comparators) and depth (layers), with explicit comparator lists, bounds and sources."
+contact_email: "bert.o.dobbelaere@telenet.be"
 authors:
   - name: Bert Dobbelaere
 references:
   - url: "https://bertdobbelaere.github.io/sorting_networks_extended.html"
+tags:
+  - "comparator networks"
+  - "compare-exchange"
+  - "depth"
+  - "layers"
+  - "Batcher odd-even merge"
+  - "lower bounds"
 badges:
   - has_code2
   - content_documentation

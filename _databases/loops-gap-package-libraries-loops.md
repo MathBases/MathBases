@@ -5,6 +5,8 @@ title: "LOOPS: Computing with quasigroups and loops in GAP"
 area:
   - rings and algebras
   - group theory
+msc:
+  - "20N05"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,7 +21,10 @@ related:
   - id: rightquasigroups-libraries-loops-racks-quandles
     relation: overlaps
 code_location: "https://github.com/gap-packages/loops"
-last_checked: 2026-12-17
+version: "3.4.5"
+version_date: 2026-07-29
+changelog: "https://github.com/gap-packages/loops/releases"
+last_checked: 2026-12-18
 completeness: >
   Up to isomorphism: all nonassociative left Bol loops of order less than 17 and of order pq; left Bruck
   loops of order 3, 9, 27, 81; nonassociative Moufang loops of order at most 64 and of order 81 and 243;
@@ -31,8 +36,19 @@ short_description: "GAP package for quasigroups and loops with libraries of smal
 authors:
   - name: Gábor Péter Nagy
     homepage: "http://www.math.u-szeged.hu/~nagyg/"
+    orcid: "https://orcid.org/0000-0002-9558-4197"
   - name: Petr Vojtěchovský
-    homepage: "http://www.math.du.edu/~petr/"
+    homepage: "https://www.cs.du.edu/~petr/"
+    orcid: "https://orcid.org/0000-0003-3085-6611"
+tags:
+  - "Moufang loops"
+  - "Bol loops"
+  - "Bruck loops"
+  - "Steiner loops"
+  - "code loops"
+  - "automorphic loops"
+  - "conjugacy closed loops"
+  - "nilpotent loops"
 badges:
   - citable
   - versioned

@@ -5,6 +5,10 @@ title: "Lists of definite quadratic and hermitian lattices of class number one o
 area:
   - number theory
   - linear algebra
+msc:
+  - "11E41"
+  - "11E12"
+  - "11E39"
 kind: collection
 compiled_by: computed
 access:
@@ -13,11 +17,12 @@ format:
   - Magma
 software:
   - Magma
+license: "none"
 num_datasets: 6
 related:
   - id: definite-quaternion-orders-small-type-number
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Each list is stated to contain all genera of its kind: binary rational forms with class number one or
   two (complete assuming GRH), quadratic lattices of rank 3 to 16 and hermitian lattices of rank 2 to 9
@@ -28,6 +33,18 @@ short_description: "Magma-readable lists of genera of definite quadratic, hermit
 authors:
   - name: Markus Kirschmer
     homepage: "https://www.math.uni-bielefeld.de/~mkirschm/"
+references:
+  - paper: "M. Kirschmer, Definite quadratic and hermitian forms with small class number, Habilitationsschrift, RWTH Aachen University, 2016"
+  - doi: 10.1016/j.jnt.2013.10.007
+tags:
+  - "quadratic forms"
+  - "hermitian forms"
+  - "genera"
+  - "one-class genera"
+  - "unimodular lattices"
+  - "mass"
+  - "number fields"
+  - "quaternionic hermitian lattices"
 badges:
   - downloadable
   - cas_connection2

@@ -4,6 +4,8 @@ location: "https://doi.org/10.7910/DVN/NFJIII"
 title: "Low stick number polygons representing all knot types through 13 crossings"
 area:
   - geometric topology
+msc:
+  - "57K10"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,23 +15,37 @@ format:
   - plain text
 license: CC0-1.0
 size: 142273082
+doi: 10.7910/DVN/NFJIII
+version: "1.0"
+version_date: 2025-08-14
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   One polygonal representative for every knot type through 13 crossings;
   separate tab-separated coordinate files only through 12 crossings.
 short_description: "Polygonal representatives with low stick number for every knot type through 13 crossings, with vertex coordinates and PD codes."
+contact_email: "jhc7447@uga.edu"
 authors:
   - name: Jason Cantarella
     orcid: "https://orcid.org/0000-0002-0613-6131"
+    homepage: "https://jasoncantarella.com/"
   - name: Andrew Rechnitzer
     orcid: "https://orcid.org/0000-0002-4386-3207"
+    homepage: "https://personal.math.ubc.ca/~andrewr/"
   - name: Henrik Schumacher
     orcid: "https://orcid.org/0000-0002-8700-5570"
   - name: Clayton Shonkwiler
     orcid: "https://orcid.org/0000-0002-4811-8409"
+    homepage: "https://shonkwiler.org/"
 companion_papers:
   - "2508.18263"
+tags:
+  - "polygonal knots"
+  - "stick knots"
+  - "PD code"
+  - "Rolfsen table"
+  - "Dowker-Thistlethwaite"
+  - "simulated annealing"
 badges:
   - citable2
   - versioned

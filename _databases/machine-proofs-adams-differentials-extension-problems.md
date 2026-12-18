@@ -4,6 +4,9 @@ location: "https://zenodo.org/records/14875701"
 title: "Machine Proofs for Adams Differentials and Extension Problems among CW Spectra"
 area:
   - algebraic topology
+msc:
+  - "55T15"
+  - "55Q45"
 compiled_by: computed
 access:
   - download
@@ -16,17 +19,27 @@ license: CC-BY-4.0
 size: 202700000
 is_compressed: true
 code_location: "https://github.com/WayneLin92/SSeqCpp"
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.14272279
+version: "v126.3.cw49"
+version_date: 2025-02-15
+last_checked: 2026-12-18
 short_description: "Adams spectral sequence differentials and extensions for 49 CW spectra, with a database of machine proofs and the programs that check and display them, used in the resolution of the last Kervaire invariant problem."
 authors:
   - name: Weinan Lin
     orcid: "https://orcid.org/0000-0002-0398-7643"
+    homepage: "https://waynelin92.github.io/"
   - name: Guozhen Wang
   - name: Zhouli Xu
+    orcid: "https://orcid.org/0000-0001-8546-715X"
 companion_papers:
   - "2412.10879"
 references:
   - url: "https://waynelin92.github.io/ss/kervaire-49.html"
+tags:
+  - "Kervaire invariant"
+  - "stable homotopy groups of spheres"
+  - "Adams spectral sequence"
+  - "framed manifolds"
 badges:
   - citable2
   - versioned2

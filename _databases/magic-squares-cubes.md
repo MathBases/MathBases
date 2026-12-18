@@ -4,6 +4,9 @@ location: "http://www.magic-squares.net/"
 title: "Magic Squares, Magic Cubes and Hypercubes (Harvey Heinz)"
 area:
   - combinatorics
+msc:
+  - "00A08"
+  - "05B15"
 kind: knowledge base
 compiled_by: curated
 audience:

@@ -6,22 +6,41 @@ ascii_name: "Effective computations with Maass forms: data files (Booker-Strombe
 area:
   - number theory
   - spectral theory
+msc:
+  - "11F72"
+  - "11F30"
+  - "11Y35"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 23
 code_location: "https://www2.math.uu.se/~ast10761/emaass/verify.c"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "High-precision Laplace eigenvalues and Fourier coefficients of Maass cusp forms for PSL(2,Z), Gamma_0(5) and Gamma_0(6), and of deformations from Gamma_0(5)."
 authors:
   - name: Andrew Booker
+    homepage: "https://people.maths.bris.ac.uk/~maarb/"
+    orcid: "https://orcid.org/0000-0002-8393-5877"
   - name: Andreas Strömbergsson
+    homepage: "https://www2.math.uu.se/~ast10761/"
+    orcid: "https://orcid.org/0000-0001-6141-4707"
   - name: Akshay Venkatesh
 companion_papers:
   - "10.1155/IMRN/2006/71281"
+references:
+  - doi: 10.1090/s0025-5718-05-01746-1
+tags:
+  - "Laplace eigenvalues"
+  - "Fourier coefficients"
+  - "cusp forms"
+  - "modular group"
+  - "congruence subgroups"
+  - "Hecke multiplicativity"
+  - "Teichmüller space"
 badges:
   - downloadable2
   - has_code

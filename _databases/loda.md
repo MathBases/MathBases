@@ -5,6 +5,8 @@ title: "LODA programs for integer sequences"
 area:
   - combinatorics
   - number theory
+msc:
+  - "11Y55"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,8 +21,13 @@ mirrors:
 related:
   - id: on-line-encyclopedia-integer-sequences
     relation: derived from
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Programs in the LODA assembly language, mostly found by automated mining, that compute integer sequences from the OEIS, one file per A-number."
+tags:
+  - "OEIS"
+  - "A-number"
+  - "assembly language"
+  - "program mining"
 badges:
   - has_labels
   - downloadable2

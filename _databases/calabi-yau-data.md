@@ -33,4 +33,4 @@ badges:
 - provenance2
 ---
 
-Numerical data of Calabi-Yau manifolds of various dimensions (K3 spaces, Calabi-Yau threefolds, higher dimensional CY manifolds)
+Numerical data of Calabi-Yau manifolds of various dimensions (K3 spaces, Calabi-Yau threefolds, higher dimensional CY manifolds). The site also holds the authors' classification scheme for reflexive polyhedra, and data on Landau-Ginzburg models and reflexive Gorenstein cones.

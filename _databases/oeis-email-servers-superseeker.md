@@ -5,14 +5,28 @@ title: "OEIS email servers and Superseeker"
 area:
   - combinatorics
   - number theory
+msc:
+  - "11B83"
+  - "11Y55"
 kind: tool
 compiled_by: computed
+license: "CC-BY-SA-4.0"
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "Two email services of the OEIS: one looks up a sequence of integers or an A-number in the OEIS, and Superseeker also applies many transformations and algorithms to try to explain a sequence."
 related:
   - id: on-line-encyclopedia-integer-sequences
     relation: part of
+code_location: "https://oeis.org/ol_source.txt"
+start_date: 1994
+authors:
+  - name: "N. J. A. Sloane"
+    homepage: "http://neilsloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
+tags:
+  - "integer sequences"
+  - "sequence identification"
+  - "On-Line Encyclopedia of Integer Sequences"
 badges:
   - has_code
 ---

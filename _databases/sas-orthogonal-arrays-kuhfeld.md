@@ -5,6 +5,10 @@ title: "Orthogonal Arrays (SAS technical paper TS-723)"
 area:
   - combinatorics
   - statistics
+msc:
+  - "05B15"
+  - "62K15"
+  - "05B20"
 kind: collection
 compiled_by: curated
 access:
@@ -13,6 +17,7 @@ access:
 format:
   - plain text
   - PDF
+license: "none"
 num_objects: 117000
 version_date: 2019-03-26
 date_added: 2026-12-18
@@ -29,6 +34,11 @@ related:
     relation: overlaps
   - id: library-hadamard-matrices
     relation: overlaps
+tags:
+  - "difference schemes"
+  - "Hadamard matrices"
+  - "design of experiments"
+  - "factorial designs"
 badges:
   - downloadable
   - content_documentation

@@ -5,6 +5,10 @@ title: "Quatroids and rational plane cubics"
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14N10"
+  - "14H50"
+  - "05B35"
 kind: dataset
 compiled_by: computed
 access:
@@ -27,17 +31,20 @@ short_description: "The quatroids on eight points in the plane, which stratify 8
 contact_email: "avi.steiner@gmail.com"
 authors:
   - name: Taylor Brysiewicz
+    orcid: "https://orcid.org/0000-0003-4272-5934"
   - name: Fulvio Gesmundo
+    orcid: "https://orcid.org/0000-0001-6402-021X"
   - name: Avi Steiner
+    orcid: "https://orcid.org/0000-0003-2095-9203"
 companion_papers:
   - "2309.07357"
   - "10.1007/s13366-024-00776-5"
 tags:
-  - "quatroids"
   - "rational cubics"
   - "point configurations"
   - "matroids"
   - "enumerative geometry"
+  - "pencils of cubics"
 badges:
   - downloadable2
   - has_license2

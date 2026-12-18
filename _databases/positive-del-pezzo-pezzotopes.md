@@ -6,6 +6,10 @@ area:
   - algebraic geometry
   - combinatorics
   - mathematical physics
+msc:
+  - "14J81"
+  - "14T10"
+  - "14N10"
 kind: dataset
 compiled_by: computed
 access:
@@ -28,9 +32,12 @@ short_description: "Combinatorial data on the E6 and E7 pezzotopes (rays and con
 contact_email: "geiger@mis.mpg.de"
 authors:
   - name: Nick Early
+    orcid: "https://orcid.org/0000-0003-3793-3392"
   - name: Alheydis Geiger
+    orcid: "https://orcid.org/0009-0001-5843-3453"
   - name: Marta Panizzut
   - name: Bernd Sturmfels
+    homepage: "https://math.berkeley.edu/~bernd/"
   - name: Claudia He Yun
 companion_papers:
   - "2306.13604"
@@ -38,10 +45,12 @@ companion_papers:
 tags:
   - "del Pezzo surfaces"
   - "positive geometry"
-  - "pezzotopes"
   - "tropical geometry"
   - "ML degree"
   - "Weyl groups"
+  - "Yoshida variety"
+  - "scattering amplitudes"
+  - "E6"
 badges:
   - downloadable
   - has_license2

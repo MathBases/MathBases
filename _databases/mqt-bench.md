@@ -5,6 +5,9 @@ title: "MQT Bench"
 area:
   - information theory
   - mathematical physics
+msc:
+  - "81P68"
+  - "68Q12"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,21 +17,40 @@ software:
   - Python
 license: MIT
 code_location: "https://github.com/munich-quantum-toolkit/bench"
+version: "2.4.0"
+version_date: 2026-11-13
+changelog: "https://github.com/munich-quantum-toolkit/bench/releases"
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "Quantum circuit benchmarks for algorithms such as GHZ, QFT, Grover, QAOA and Shor, at four abstraction levels from the algorithm down to circuits mapped onto specific devices."
 authors:
   - name: Nils Quetschlich
+    orcid: "https://orcid.org/0000-0002-4369-5207"
   - name: Lukas Burgholzer
+    homepage: "https://burgholzer.me/"
+    orcid: "https://orcid.org/0000-0003-4699-1316"
   - name: Robert Wille
+    homepage: "https://www.cda.cit.tum.de/team/wille/"
+    orcid: "https://orcid.org/0000-0002-4993-7860"
   - name: Chair for Design Automation, Technical University of Munich
     type: organization
 companion_papers:
   - "10.22331/q-2023-07-20-1062"
+  - "2204.13719"
 references:
   - url: "https://www.cda.cit.tum.de/mqtbench/"
   - url: "https://pennylane.ai/datasets/single-dataset/mqt-bench"
   - url: "https://mqt.readthedocs.io/projects/bench"
+  - arxiv: "2405.17543"
+  - paper: "S. Hofmann, L. Burgholzer, R. Wille. Quantum Benchmark Generation for Software Evaluation, Hardware Design, and AI Training. IEEE QCE 2026."
+tags:
+  - "quantum circuits"
+  - "quantum computing"
+  - "Munich Quantum Toolkit"
+  - "quantum compilation"
+  - "QAOA"
+  - "Grover's algorithm"
+  - "quantum Fourier transform"
 badges:
   - citable
   - versioned

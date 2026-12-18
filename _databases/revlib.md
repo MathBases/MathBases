@@ -5,6 +5,9 @@ title: "RevLib"
 area:
   - information theory
   - combinatorics
+msc:
+  - "94C11"
+  - "81P68"
 kind: dataset
 compiled_by:
   - curated
@@ -13,17 +16,34 @@ access:
   - download
 format:
   - plain text
+license: "none"
+num_objects: 608
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "Benchmark library of reversible Boolean functions with reversible and quantum circuit realizations over the Toffoli, Fredkin, Peres and elementary quantum gate libraries, with their line counts, gate counts and costs."
 authors:
   - name: Robert Wille
+    homepage: "https://www.cda.cit.tum.de/team/wille/"
+    orcid: "https://orcid.org/0000-0002-4993-7860"
   - name: Daniel Große
+    orcid: "https://orcid.org/0000-0002-1490-6175"
   - name: Lisa Teuber
   - name: Gerhard W. Dueck
+    homepage: "https://www.cs.unb.ca/~gdueck/"
+    orcid: "https://orcid.org/0000-0001-5396-4629"
   - name: Rolf Drechsler
-references:
-  - paper: "Robert Wille, Daniel Große, Lisa Teuber, Gerhard W. Dueck, Rolf Drechsler. RevLib: An Online Resource for Reversible Functions and Reversible Circuits. Int'l Symp. on Multi-Valued Logic, 2008, pp. 220-225."
+    orcid: "https://orcid.org/0000-0002-9872-1740"
+companion_papers:
+  - "10.1109/ISMVL.2008.43"
+tags:
+  - "reversible circuits"
+  - "reversible logic"
+  - "Toffoli gates"
+  - "Fredkin gates"
+  - "quantum circuits"
+  - "Boolean functions"
+  - "benchmarks"
+  - "RevKit"
 badges:
   - citable
   - downloadable2

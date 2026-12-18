@@ -4,6 +4,8 @@ location: "https://github.com/sigma-py/quadpy"
 title: "quadpy"
 area:
   - numerical analysis
+msc:
+  - "65D32"
 kind: dataset
 compiled_by: curated
 software:
@@ -13,6 +15,8 @@ license_note: "The package on PyPI is marked proprietary, and full use of it req
 related:
   - id: encyclopaedia-cubature-formulas
     relation: overlaps
+version: "0.17.34"
+version_date: 2026-11-09
 changelog: "https://github.com/sigma-py/quadpy/blob/main/CHANGELOG.md"
 start_date: 2016
 date_added: 2026-12-18
@@ -21,6 +25,7 @@ short_description: "A Python package holding more than 1500 quadrature and cubat
 contact_email: "nico.schloemer@gmail.com"
 authors:
   - name: Nico Schlömer
+    homepage: "https://github.com/nschloe"
 tags:
   - "numerical integration"
   - "quadrature"

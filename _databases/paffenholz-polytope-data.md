@@ -5,6 +5,10 @@ title: "Andreas Paffenholz's polytope data"
 area:
   - combinatorics
   - algebraic geometry
+msc:
+  - "52B20"
+  - "14M25"
+  - "52B05"
 kind: collection
 compiled_by:
   - computed
@@ -15,6 +19,7 @@ software:
   - polymake
 format:
   - plain text
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20221006111550/https://www2.mathematik.tu-darmstadt.de/~paffenholz/data/"
@@ -26,12 +31,25 @@ short_description: "Andreas Paffenholz's pages of polytope collections in polyma
 authors:
   - name: Andreas Paffenholz
     homepage: "https://www.mathematik.tu-darmstadt.de/~paffenholz"
+    orcid: "https://orcid.org/0000-0001-9718-523X"
 related:
   - id: polydb
     relation: feeds
+companion_papers:
+  - "0709.1615"
 references:
   - arxiv: "0704.0049"
   - arxiv: "1405.1687"
+  - arxiv: "0905.2054"
+  - arxiv: "1105.2415"
+tags:
+  - "smooth reflexive polytopes"
+  - "Fano polytopes"
+  - "lattice polytopes"
+  - "Birkhoff polytope"
+  - "permutation polytopes"
+  - "2-simple 2-simplicial polytopes"
+  - "toric varieties"
 badges:
   - downloadable
   - content_documentation

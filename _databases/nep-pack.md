@@ -5,6 +5,9 @@ title: "NEP-PACK: nonlinear eigenvalue problems in Julia"
 area:
   - numerical analysis
   - linear algebra
+msc:
+  - "65H17"
+  - "65F15"
 kind: tool
 compiled_by: curated
 software:
@@ -14,23 +17,25 @@ code_location: "https://github.com/nep-pack/NonlinearEigenproblems.jl"
 related:
   - id: nlevp-collection-nonlinear-eigenvalue-problems
     relation: overlaps
-version: "1.0.1"
-version_date: 2019-12-12
+version: "1.1.1"
+version_date: 2023-06-29
 start_date: 2018
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "Julia package of solvers for nonlinear eigenvalue problems M(λ)v = 0, with a gallery of benchmark problems from delay equations, discretized PDEs and the NLEVP collection."
 authors:
   - name: Elias Jarlebring
-    homepage: "https://www.math.kth.se/~eliasj"
+    homepage: "https://people.kth.se/~eliasj/"
+    orcid: "https://orcid.org/0000-0001-9443-8772"
   - name: Max Bennedich
   - name: Giampaolo Mele
+    orcid: "https://orcid.org/0000-0002-6990-445X"
   - name: Emil Ringh
+    orcid: "https://orcid.org/0000-0001-6279-6145"
   - name: Parikshit Upadhyaya
 companion_papers:
   - "1811.09592"
 tags:
-  - "nonlinear eigenvalue problem"
   - "delay eigenvalue problem"
   - "polynomial eigenvalue problem"
 badges:

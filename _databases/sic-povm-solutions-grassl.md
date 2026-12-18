@@ -6,6 +6,9 @@ area:
   - mathematical physics
   - number theory
   - information theory
+msc:
+  - "81P15"
+  - "11R27"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,6 +17,7 @@ software:
   - Magma
 format:
   - Magma
+license: "none"
 mirrors:
   - "http://s208785153.online.de/SICPOVM/"
 date_added: 2026-12-18
@@ -21,6 +25,8 @@ last_checked: 2026-12-18
 short_description: "Numerical and exact fiducial vectors of SIC-POVMs from the computer studies of Scott and Grassl and the Stark-unit constructions of Appleby, Bengtsson, Grassl, Harrison and McConnell, in dimensions up to 39604."
 authors:
   - name: Markus Grassl
+    homepage: "https://www.markus-grassl.de/"
+    orcid: "https://orcid.org/0000-0002-3720-5195"
 companion_papers:
   - "0910.5784"
   - "1707.02944"
@@ -29,6 +35,12 @@ companion_papers:
 related:
   - id: exact-sic-fiducial-vectors
     relation: overlaps
+contact_email: "Markus.Grassl@ug.edu.pl"
+tags:
+  - "fiducial vectors"
+  - "Stark units"
+  - "symmetric informationally complete"
+  - "Fibonacci-Lucas"
 badges:
   - downloadable
   - cas_connection

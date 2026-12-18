@@ -5,6 +5,10 @@ title: "Sign patterns of principal minors of real symmetric matrices"
 area:
   - combinatorics
   - linear algebra
+msc:
+  - "15A15"
+  - "05B35"
+  - "52B40"
 kind: dataset
 compiled_by: computed
 access:
@@ -27,17 +31,18 @@ short_description: "Canonical representatives, up to the hyperoctahedral group, 
 contact_email: "boege@kth.se"
 authors:
   - name: Tobias Boege
+    homepage: "https://taboege.de/"
+    orcid: "https://orcid.org/0000-0001-7284-1827"
   - name: Jesse Selover
   - name: Maksym Zubkov
 companion_papers:
   - "2407.17826"
   - "10.1016/j.laa.2026.02.029"
 tags:
-  - "principal minors"
-  - "sign patterns"
   - "oriented Lagrangian matroids"
   - "SAT solving"
-  - "symmetric matrices"
+  - "hyperoctahedral group"
+  - "model counting"
 badges:
   - downloadable
   - has_license2

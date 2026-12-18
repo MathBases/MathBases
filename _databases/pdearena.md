@@ -5,6 +5,10 @@ title: "PDEArena"
 area:
   - analysis of PDEs
   - numerical analysis
+msc:
+  - "68T07"
+  - "35Q30"
+  - "35Q61"
 kind: dataset
 compiled_by: computed
 access:
@@ -22,6 +26,8 @@ last_checked: 2026-12-18
 short_description: "Numerically simulated trajectories of the 2D Navier-Stokes, 2D shallow-water and 3D Maxwell equations, released with a framework for training and comparing neural PDE surrogate models."
 authors:
   - name: Jayesh K. Gupta
+    homepage: "https://rejuvyesh.com/"
+    orcid: "https://orcid.org/0000-0002-4742-9942"
   - name: Johannes Brandstetter
 companion_papers:
   - "2209.15616"
@@ -34,6 +40,7 @@ tags:
   - "Navier-Stokes equations"
   - "shallow water equations"
   - "Maxwell's equations"
+  - "neural PDE surrogates"
 badges:
   - citable
   - downloadable2

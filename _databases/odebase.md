@@ -5,6 +5,10 @@ title: "ODEbase"
 area:
   - dynamical systems
   - classical analysis and ODEs
+msc:
+  - "92C42"
+  - "92C45"
+  - "34A34"
 kind: dataset
 compiled_by: curated
 access:
@@ -17,6 +21,7 @@ format:
   - JSON
   - Maple
   - SageMath
+license: "none"
 num_objects: 662
 date_added: 2026-12-18
 last_checked: 2026-12-18
@@ -26,12 +31,25 @@ contact_email: odebase@odebase.org
 authors:
   - name: Christoph Lüders
     homepage: "https://lueders.io"
+    orcid: "https://orcid.org/0000-0002-1458-4663"
   - name: Thomas Sturm
     homepage: "https://science.thomas-sturm.de/"
+    orcid: "https://orcid.org/0000-0002-8088-340X"
   - name: Ovidiu Radulescu
     homepage: "https://qbio.umontpellier.fr/team/ovidiu-radulescu/"
+    orcid: "https://orcid.org/0000-0001-6453-5707"
 companion_papers:
   - "10.1093/bioadv/vbac027"
+  - "2201.08980"
+tags:
+  - "BioModels"
+  - "SBML"
+  - "chemical reaction networks"
+  - "mass-action kinetics"
+  - "stoichiometric matrix"
+  - "deficiency"
+  - "ordinary differential equations"
+  - "symbolic computation"
 badges:
   - citable
   - downloadable

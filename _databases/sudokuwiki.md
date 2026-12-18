@@ -4,10 +4,15 @@ location: "https://www.sudokuwiki.org/"
 title: "SudokuWiki"
 area:
   - combinatorics
+msc:
+  - "00A08"
+  - "05B15"
 kind: knowledge base
 compiled_by: curated
 audience:
   - recreational
+license: "other"
+license_note: "Footer says all text is copyright and for personal use only, and may be reproduced only with the author's permission."
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "Andrew Stuart's catalogue of Sudoku solving strategies, grouped into families with worked examples, together with step-by-step solvers for Sudoku and its variants and collections of test puzzles."
@@ -15,6 +20,14 @@ authors:
   - name: Andrew Stuart
 references:
   - url: "https://www.sudokuwiki.org/Strategy_Families"
+tags:
+  - "solving strategies"
+  - "X-Wing"
+  - "Swordfish"
+  - "killer sudoku"
+  - "Kakuro"
+  - "KenKen"
+  - "logic puzzles"
 badges:
   - content_documentation
 ---

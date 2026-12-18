@@ -4,12 +4,16 @@ location: "https://mathrepo.mis.mpg.de/planeSexticCurves/index.html"
 title: "Plane sextic curves: one equation for each rigid isotopy type"
 area:
   - algebraic geometry
+msc:
+  - "14P25"
+  - "14H50"
 kind: dataset
 compiled_by: computed
 software:
   - Mathematica
 format:
   - Mathematica
+license: "none"
 num_objects: 64
 date_added: 2026-12-18
 last_checked: 2026-12-18
@@ -20,10 +24,15 @@ related:
 short_description: "Explicit polynomials for each of the 64 rigid isotopy types of smooth real plane sextic curves, labelled by topological type and dividing type, with a Mathematica classifier that computes the topological type of a given sextic."
 authors:
   - name: Nidhi Kaihnsa
+    orcid: "https://orcid.org/0000-0001-8542-3229"
   - name: Mario Kummer
+    homepage: "https://tu-dresden.de/mn/math/geometrie/kummer"
+    orcid: "https://orcid.org/0000-0001-6378-4808"
   - name: Daniel Plaumann
+    orcid: "https://orcid.org/0000-0002-3376-6841"
   - name: Mahsa Sayyary Namin
   - name: Bernd Sturmfels
+    homepage: "https://math.berkeley.edu/~bernd/"
 companion_papers:
   - "1703.01660"
   - "10.1080/10586458.2017.1360808"
@@ -31,7 +40,8 @@ tags:
   - "Hilbert's 16th problem"
   - "real algebraic curves"
   - "plane sextics"
-  - "rigid isotopy"
+  - "topological types"
+  - "dividing curves"
 badges:
   - has_code
   - content_documentation2

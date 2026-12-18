@@ -5,6 +5,10 @@ title: "4d-AS-regular: the classification of 4-dimensional quadratic Artin-Schel
 area:
   - rings and algebras
   - algebraic geometry
+msc:
+  - "16S38"
+  - "16S80"
+  - "14A22"
 kind: dataset
 compiled_by:
   - curated
@@ -16,10 +20,14 @@ format:
 license: CC-BY-4.0
 num_objects: 56
 code_location: "https://github.com/pbelmans/4d-as"
+doi: 10.5281/zenodo.21296619
+version: "1.0.0"
+version_date: 2026-07-10
+changelog: "https://github.com/pbelmans/4d-as/releases"
 start_date: 2026
 mirrors:
   - "https://doi.org/10.5281/zenodo.21296619"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   56 known families of four-dimensional quadratic (Koszul) Artin-Schelter regular algebras,
   general in their family, following arXiv:2511.08390; non-quadratic algebras are outside the scope.
@@ -27,8 +35,18 @@ short_description: "Known families of four-dimensional quadratic Artin-Schelter 
 authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
 companion_papers:
   - "2511.08390"
+tags:
+  - "noncommutative algebraic geometry"
+  - "Koszul algebras"
+  - "Sklyanin algebras"
+  - "point schemes"
+  - "line schemes"
+  - "Hochschild cohomology"
+  - "noncommutative projective spaces"
+  - "double Ore extensions"
 badges:
   - citable3
   - versioned

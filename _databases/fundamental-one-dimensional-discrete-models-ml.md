@@ -6,6 +6,8 @@ area:
   - statistics
   - combinatorics
   - algebraic geometry
+msc:
+  - "62R01"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,7 +19,7 @@ format:
 license: MIT
 code_location: "https://github.com/geniegeist/mathrepo-chipsplitting"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Fundamental models in the simplex Delta_n of degree d for small n and d, as files named by (n, d) for
   n <= 8 (only d = 8, 9 for n = 8, and no file for n = 7, d = 8); candidate supports are given for the
@@ -26,12 +28,22 @@ related:
   - id: mathrepo
     relation: part of
 short_description: "All fundamental one-dimensional discrete statistical models with rational maximum likelihood estimator in the simplex for small n and degree, with the candidate supports and the chipsplitting code used to find them."
+contact_email: "oldekop@math.tu-berlin.de"
 authors:
   - name: Carlos Améndola
+    homepage: "https://luke-amendola.appspot.com"
+    orcid: "https://orcid.org/0000-0003-1945-8874"
   - name: Viet Duc Nguyen
   - name: Janike Oldekop
 companion_papers:
   - "2507.18686"
+tags:
+  - "rational MLE"
+  - "maximum likelihood estimator"
+  - "ML degree"
+  - "chipsplitting"
+  - "algebraic statistics"
+  - "discrete statistical models"
 badges:
   - downloadable
   - has_license2

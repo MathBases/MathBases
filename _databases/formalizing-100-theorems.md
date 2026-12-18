@@ -5,6 +5,9 @@ title: "Formalizing 100 Theorems"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "03B35"
 kind: record table
 compiled_by: curated
 audience:
@@ -12,8 +15,9 @@ audience:
   - education
 format:
   - HTML
+license: "none"
 num_objects: 100
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tracks which theorems of a well-known list of 100 have been formalized in which proof assistants, with links to the formal statements."
 authors:
   - name: Freek Wiedijk
@@ -25,6 +29,11 @@ badges:
 completeness: >
   Covers the 100 theorems of the "top 100" list. Only formalizations in systems that have done a
   significant number of the theorems, or a theorem no other system has done, are recorded.
+tags:
+  - "proof assistants"
+  - "formal proofs"
+  - "formalized mathematics"
+  - "interactive theorem proving"
 ---
 
 For each of the 100 theorems on the "top 100 theorems" list, the page lists the proof assistants in

@@ -5,6 +5,9 @@ title: "Data for Finite Groups of Lie Type and Related Algebraic Groups"
 area:
   - group theory
   - representation theory
+msc:
+  - "20C33"
+  - "20G40"
 kind: collection
 compiled_by: computed
 access:
@@ -15,13 +18,27 @@ software:
 format:
   - HTML
   - GAP
+license: "none"
 authors:
   - name: Frank Lübeck
     homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
+    orcid: "https://orcid.org/0009-0001-5424-9237"
 companion_papers:
   - "10.1112/S1461157000000838"
-last_checked: 2026-12-17
+  - "2403.18190"
+last_checked: 2026-12-18
 short_description: "Frank Lübeck's computed data on conjugacy classes, character degrees, weight multiplicities and Green functions of finite groups of Lie type."
+references:
+  - arxiv: "2408.16960"
+tags:
+  - "Chevalley groups"
+  - "exceptional groups"
+  - "conjugacy classes"
+  - "character degrees"
+  - "Green functions"
+  - "weight multiplicities"
+  - "semisimple classes"
+  - "maximal tori"
 badges:
   - downloadable
   - cas_connection

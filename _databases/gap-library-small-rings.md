@@ -4,6 +4,8 @@ location: "https://docs.gap-system.org/doc/ref/chap56.html"
 title: "GAP library of small rings"
 area:
   - rings and algebras
+msc:
+  - "16P10"
 kind: dataset
 access:
   - download
@@ -17,12 +19,20 @@ related:
   - id: sonata-nearrings-library
     relation: derived from
 code_location: "https://github.com/gap-system/gap/blob/master/lib/ringsc.gi"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Rings (not necessarily with identity) of order 1 to 15, up to isomorphism.
 short_description: "Library in the GAP core system of the 125 rings of order up to 15, up to isomorphism"
 authors:
   - name: Alexander Hulpke
+    homepage: "https://www.math.colostate.edu/~hulpke/"
+    orcid: "https://orcid.org/0000-0002-5210-6283"
+tags:
+  - "finite rings"
+  - "SmallRing"
+  - "NumberSmallRings"
+  - "rings of small order"
+  - "nearrings"
 badges:
   - has_labels
   - downloadable

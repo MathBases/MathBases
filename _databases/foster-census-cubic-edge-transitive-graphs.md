@@ -5,6 +5,9 @@ title: "Foster Census: census of cubic edge-transitive graphs"
 area:
   - combinatorics
   - group theory
+msc:
+  - "05C25"
+  - "20B25"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,21 +21,30 @@ software:
 license: CC-BY-4.0
 num_objects: 4858
 num_datasets: 2
+doi: 10.5281/zenodo.20609901
+version: "1.0.0"
+version_date: 2026-06-09
 mirrors:
   - "https://doi.org/10.5281/zenodo.20609902"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All connected cubic edge-transitive graphs (arc-transitive and semisymmetric) on at most 10000 vertices."
 short_description: "All connected cubic arc-transitive and semisymmetric graphs on at most 10000 vertices, in sparse6, as Magma packages, and as LCF codes, with tables of invariants."
 authors:
   - name: Marston Conder
     homepage: "https://www.math.auckland.ac.nz/~conder/"
+    orcid: "https://orcid.org/0000-0002-0256-6978"
   - name: Primož Potočnik
     homepage: "https://users.fmf.uni-lj.si/potocnik/"
+    orcid: "https://orcid.org/0000-0001-5028-3545"
 companion_papers:
   - "2502.02250"
   - "2606.21941"
-references:
-  - doi: "10.1016/j.jalgebra.2025.07.035"
+tags:
+  - "arc-transitive graphs"
+  - "semisymmetric graphs"
+  - "symmetric graphs"
+  - "LCF notation"
+  - "Hamiltonian cycles"
 badges:
   - citable2
   - has_labels

@@ -5,15 +5,31 @@ title: "Gallery of Jacobians"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G20"
+  - "14G50"
+  - "11T71"
 kind: gallery
 compiled_by: computed
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Zeta functions of genus 2 and genus 3 hyperelliptic curves over large prime fields whose Jacobians or trace zero varieties have near-prime order."
+contact_email: "drew@math.mit.edu"
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
+tags:
+  - "zeta functions"
+  - "L-polynomials"
+  - "hyperelliptic curves"
+  - "genus 2"
+  - "genus 3"
+  - "trace zero varieties"
+  - "cryptography"
+  - "near-prime order"
 badges:
   - content_documentation
   - data_validation

@@ -6,17 +6,21 @@ area:
   - statistics
   - combinatorics
   - probability
+msc:
+  - "62B10"
+  - "05B35"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 508817
 start_date: 2022
 mirrors:
   - "https://keeper.mpdl.mpg.de/d/fbfe463162e94a14ac28/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 508,817 gaussoids on a 5-element ground set up to isomorphism, with the subsets that are structural
   semigraphoids (336,838), orientable (175,215), both (175,139), and their selfadhesions, and the 1224
@@ -25,10 +29,19 @@ related:
   - id: mathrepo
     relation: part of
 short_description: "The 508,817 isomorphism classes of gaussoids on 5 elements as binary vectors of length 80, filtered by structural semigraphoid, orientability and selfadhesivity properties, with the Perl and SAT/LP tools that compute them."
+contact_email: "post@taboege.de"
 authors:
   - name: Tobias Boege
+    homepage: "https://taboege.de"
+    orcid: "https://orcid.org/0000-0001-7284-1827"
 companion_papers:
   - "2205.07667"
+tags:
+  - "semigraphoids"
+  - "structural semimatroids"
+  - "orientable gaussoids"
+  - "CI inference rules"
+  - "graphical models"
 badges:
   - downloadable2
   - has_code

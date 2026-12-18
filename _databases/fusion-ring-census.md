@@ -6,6 +6,8 @@ area:
   - quantum algebra
   - rings and algebras
   - combinatorics
+msc:
+  - "18M20"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,7 +21,9 @@ license_note: "The MIT license covers the code only; the notice states that no l
 num_objects: 1434042
 num_datasets: 10
 code_location: "https://github.com/sebastienpalcoux/fusion-ring-census"
-last_checked: 2026-12-17
+version: "0.4.0"
+version_date: 2026-10-26
+last_checked: 2026-12-18
 completeness: >
   All based fusion rings, up to based isomorphism, of rank r with all multiplicities at
   most M, for (r, M) = (3, 1000), (4, 128), (5, 20), (6, 9), (7, 5), (8, 3), (9, 2) and
@@ -29,8 +33,16 @@ short_description: "Enumeration of based fusion rings of ranks 3 to 12 up to ran
 authors:
   - name: Sébastien Palcoux
     orcid: "https://orcid.org/0000-0002-0244-302X"
+    homepage: "https://sebastienpalcoux.github.io/"
 references:
   - url: "https://hexagonmath.org/2610.00300"
+  - arxiv: "2205.15637"
+tags:
+  - "based rings"
+  - "Grothendieck rings"
+  - "tensor categories"
+  - "fusion tensors"
+  - "fusion rules"
 badges:
   - citable
   - versioned

@@ -5,7 +5,11 @@ title: Frontiers of Reality in Schubert Calculus
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14N15"
+  - "14M15"
 compiled_by: computed
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20230726051342/https://www.math.tamu.edu/~secant/"
@@ -14,19 +18,36 @@ last_checked: 2026-12-17
 short_description: "Project site for large computer experiments on the number of real solutions to Schubert problems, with per-problem result tables for the Secant, Monotone Secant and lower-bounds experiments."
 authors:
   - name: Frank Sottile
+    homepage: "https://franksottile.github.io/"
+    orcid: "https://orcid.org/0000-0003-0087-7120"
   - name: Nickolas Hein
+    homepage: "https://www.benedictine.edu/person/hein-nickolas"
   - name: Christopher Hillar
   - name: Luis García-Puente
+    homepage: "https://luisgarciapuente.github.io"
+    orcid: "https://orcid.org/0000-0002-7645-0783"
   - name: Abraham Martín del Campo
+    orcid: "https://orcid.org/0000-0003-0369-0652"
   - name: James Ruffo
   - name: Zach Teitler
+    homepage: "https://zteitler.github.io/"
+    orcid: "https://orcid.org/0000-0003-2579-9173"
   - name: Jacob White
 companion_papers:
   - "1010.0665"
   - "1109.3436"
 references:
-  - paper: "F. Sottile, Frontiers of reality in Schubert calculus, Bull. Amer. Math. Soc. 47 (2010), 31-71."
-  - paper: "C. Hillar, L. García-Puente, A. Martín del Campo, J. Ruffo, Z. Teitler, S. L. Johnson, F. Sottile, Experimentation at the frontiers of reality in Schubert calculus, Contemporary Mathematics, Amer. Math. Soc. (2010), 365-380."
+  - arxiv: "0907.1847"
+  - arxiv: "0906.2497"
+tags:
+  - "real solutions"
+  - "Shapiro conjecture"
+  - "secant conjecture"
+  - "monotone conjecture"
+  - "Galois groups"
+  - "enumerative geometry"
+  - "flag manifolds"
+  - "Grassmannians"
 badges:
   - content_documentation
   - provenance

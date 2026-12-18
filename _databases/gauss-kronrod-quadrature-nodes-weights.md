@@ -4,21 +4,33 @@ location: "https://www.advanpix.com/2011/11/07/gauss-kronrod-quadrature-nodes-we
 title: "Gauss-Kronrod quadrature nodes and weights (Holoborodko)"
 area:
   - numerical analysis
+msc:
+  - "65D32"
+  - "65D30"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_datasets: 6
 start_date: 2011
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The Gauss-Kronrod pairs G7/K15, G10/K21, G15/K31, G20/K41, G25/K51 and G30/K61 on [-1, 1], with values
   stated to be accurate to quadruple precision (34 decimal places).
 short_description: "Tables of Gauss-Kronrod nodes and weights for the pairs G7-K15 to G30-K61, computed in multiprecision arithmetic to 34 decimal places"
 authors:
   - name: Pavel Holoborodko
+    homepage: "https://www.holoborodko.com/pavel/"
 references:
-  - paper: "D. P. Laurie (1997). Calculation of Gauss-Kronrod Quadrature Rules. Mathematics of Computation 66(219), 1133-1145."
+  - doi: 10.1090/S0025-5718-97-00861-2
+tags:
+  - "numerical integration"
+  - "Gauss-Legendre quadrature"
+  - "abscissae"
+  - "Kronrod extension"
+  - "adaptive quadrature"
+  - "multiprecision"
 badges:
   - has_code
   - content_documentation2

@@ -4,6 +4,9 @@ location: "https://github.com/google-deepmind/funsearch"
 title: "FunSearch discovered constructions"
 area:
   - combinatorics
+msc:
+  - "05D05"
+  - "68T20"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,23 +21,40 @@ num_objects: 9
 num_datasets: 4
 size: 20000000
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Programs found by FunSearch and the explicit combinatorial objects they produce: a cap set of size 512 in F_3^8, large admissible sets, independent sets in strong products of cycle graphs and corner-free index sets."
 authors:
   - name: Bernardino Romera-Paredes
+    orcid: "https://orcid.org/0000-0003-3604-3590"
   - name: Mohammadamin Barekatain
+    orcid: "https://orcid.org/0000-0002-8470-8203"
   - name: Alexander Novikov
+    orcid: "https://orcid.org/0000-0001-5493-8799"
   - name: Matej Balog
+    orcid: "https://orcid.org/0000-0002-5552-9855"
   - name: M. Pawan Kumar
   - name: Emilien Dupont
   - name: Francisco J. R. Ruiz
+    homepage: "https://franrruiz.github.io/"
+    orcid: "https://orcid.org/0000-0002-2200-901X"
   - name: Jordan Ellenberg
+    homepage: "https://people.math.wisc.edu/~ellenberg/"
   - name: Pengming Wang
   - name: Omar Fawzi
+    homepage: "https://perso.ens-lyon.fr/omar.fawzi/"
   - name: Pushmeet Kohli
   - name: Alhussein Fawzi
 companion_papers:
   - "10.1038/s41586-023-06924-6"
+tags:
+  - "cap sets"
+  - "admissible sets"
+  - "Shannon capacity"
+  - "corners problem"
+  - "bin packing"
+  - "large language models"
+  - "program search"
+  - "independent sets"
 badges:
   - citable
   - downloadable2

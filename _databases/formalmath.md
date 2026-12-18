@@ -5,6 +5,9 @@ title: "FormalMATH"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "68V15"
 kind: dataset
 compiled_by: curated
 access:
@@ -20,8 +23,14 @@ start_date: 2025
 code_location: "https://github.com/Sphere-AI-Lab/FormalMATH-Bench"
 companion_papers:
   - "2505.02735"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark of 5,560 Lean 4 statements, from high-school olympiad to undergraduate level, produced by an LLM pipeline with automated checks and human review."
+tags:
+  - "automated theorem proving"
+  - "benchmark"
+  - "autoformalization"
+  - "olympiad problems"
+  - "large language models"
 badges:
   - downloadable2
   - fm_connection

@@ -5,6 +5,10 @@ title: "g2c-data: raw genus 2 curve data for the LMFDB"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14H45"
+  - "14Q05"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,15 +22,31 @@ related:
   - id: genus-2-curves-over-q
     relation: overlaps
 start_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Source files for the LMFDB's genus 2 curves over Q of absolute discriminant up to 10^6, with invariants, L-function data and matches to modular forms, plus loading scripts."
 authors:
   - name: Andrew R. Booker
+    homepage: "https://people.maths.bris.ac.uk/~maarb/"
+    orcid: "https://orcid.org/0000-0002-8393-5877"
   - name: Andrew V. Sutherland
+    homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
   - name: Dan Yasaki
+    orcid: "https://orcid.org/0000-0001-8179-8197"
 companion_papers:
   - "1602.03715"
+tags:
+  - "hyperelliptic curves"
+  - "Igusa-Clebsch invariants"
+  - "Sato-Tate groups"
+  - "conductor"
+  - "discriminant"
+  - "L-functions"
+  - "endomorphism rings"
+  - "Hilbert modular forms"
 badges:
   - downloadable2
   - has_license

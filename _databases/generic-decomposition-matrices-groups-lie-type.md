@@ -5,6 +5,9 @@ title: "GenericDecMats: Generic Decomposition Matrices of Groups of Lie Type"
 area:
   - representation theory
   - group theory
+msc:
+  - "20C33"
+  - "20C20"
 kind: dataset
 compiled_by: curated
 access:
@@ -19,14 +22,25 @@ format:
   - PDF
 num_objects: 182
 code_location: "https://github.com/oscar-system/GenericDecMats.jl"
+version: "0.1.4"
+version_date: 2026-09-11
+changelog: "https://github.com/oscar-system/GenericDecMats.jl/releases"
 authors:
   - name: Gunter Malle
+    homepage: "https://agag-malle.math.rptu.de/~malle/en/index.html"
   - name: Thomas Breuer
     homepage: "https://www.math.rwth-aachen.de/~Thomas.Breuer/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Generic decomposition matrices of unipotent blocks of groups of Lie type, provided by Gunter Malle and readable in OSCAR, Chevie.jl and GAP."
 references:
   - arxiv: "2001.06395"
+tags:
+  - "decomposition numbers"
+  - "unipotent blocks"
+  - "Harish-Chandra series"
+  - "Brauer trees"
+  - "modular representations"
+  - "non-defining characteristic"
 badges:
   - versioned
   - downloadable2

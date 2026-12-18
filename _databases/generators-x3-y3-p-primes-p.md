@@ -4,12 +4,17 @@ location: "https://people.math.harvard.edu/~elkies/sel_p.html"
 title: "Rational points on x^3 + y^3 = p for primes p = 9k+4 < 5000 and 9k+7 < 10000 (Elkies)"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "11D25"
+  - "11G15"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_objects: 311
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   One point for each prime p = 4 mod 9 below 5000 and each prime p = 7 mod 9
   below 10000, obtained from Elkies's CM-point construction.
@@ -19,6 +24,15 @@ authors:
     homepage: "https://people.math.harvard.edu/~elkies/"
 references:
   - url: "https://people.math.harvard.edu/~elkies/compnt.html"
+  - doi: 10.1007/BF02395746
+tags:
+  - "sums of two cubes"
+  - "Selmer conjecture"
+  - "Heegner points"
+  - "CM points"
+  - "twisted Fermat cubics"
+  - "Tate-Shafarevich group"
+  - "elliptic curves"
 badges:
   - content_documentation2
   - completeness_guarantee

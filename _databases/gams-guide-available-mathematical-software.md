@@ -5,17 +5,36 @@ title: "GAMS: Guide to Available Mathematical Software"
 area:
   - numerical analysis
   - statistics
+msc:
+  - "65Y15"
+  - "68N99"
 kind: link list
 compiled_by: curated
 access:
   - search
+license: "other"
+license_note: "NIST web content is public information that may be distributed or copied, with credit requested; catalogued third-party software keeps its own terms."
 num_objects: 9000
+related:
+  - id: "netlib"
+    relation: "overlaps"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 contact_email: gams@nist.gov
 short_description: "NIST's cross-index of mathematical and statistical software modules, classified by a tree-structured problem taxonomy."
 companion_papers:
   - "10.1145/6187.6188"
+references:
+  - doi: 10.1080/03610919108812986
+  - doi: 10.1016/0378-4754(94)90062-0
+tags:
+  - "numerical software"
+  - "netlib"
+  - "problem taxonomy"
+  - "software repository"
+  - "subroutine libraries"
+  - "special functions"
+  - "differential equations"
 badges:
   - content_documentation
   - provenance

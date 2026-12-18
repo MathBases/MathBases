@@ -4,6 +4,10 @@ location: "https://sweet.ua.pt/tos/gaps.html"
 title: "Gaps between consecutive primes"
 area:
   - number theory
+msc:
+  - "11N05"
+  - "11A41"
+  - "11Y99"
 kind: record table
 compiled_by: computed
 access:
@@ -12,8 +16,9 @@ software:
   - PARI/GP
 format:
   - plain text
+license: "none"
 num_datasets: 2
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   First occurrences P(g) and counts N(g) of every prime gap g among all primes below 4*10^18; the
   computation is double-checked up to 4*10^17.
@@ -21,11 +26,19 @@ short_description: "First occurrences and counts of each gap between consecutive
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"
+    orcid: "https://orcid.org/0000-0002-8878-3219"
 companion_papers:
   - "10.1090/S0025-5718-2013-02787-1"
 related:
   - id: prime-gap-list-project
     relation: overlaps
+tags:
+  - "prime gaps"
+  - "maximal gaps"
+  - "first occurrences"
+  - "jumping champions"
+  - "Hardy-Littlewood constants"
+  - "Goldbach conjecture"
 badges:
   - downloadable3
   - content_documentation2

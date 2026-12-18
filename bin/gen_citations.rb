@@ -40,8 +40,12 @@ module Citations
   end
 
   def identifiers(fm)
-    if fm['cite'].is_a?(Array)
-      fm['cite'].filter_map { |item| key_for(*item.first) if item.is_a?(Hash) && item.size == 1 }
+    # Text items are printed by _includes/cite.html as written; only doi and arxiv items resolve to BibTeX.
+    cited = Array(fm['cite']).filter_map do |item|
+      key_for(*item.first) if item.is_a?(Hash) && item.size == 1 && %w[doi arxiv].include?(item.keys.first)
+    end
+    if cited.any?
+      cited
     elsif fm['doi'].is_a?(String)
       [key_for('doi', fm['doi'])]
     elsif fm['companion_papers'].is_a?(Array) && fm['companion_papers'].first.is_a?(String)

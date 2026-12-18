@@ -5,8 +5,9 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-18
 
-- Added `cite`, the DOIs and arXiv identifiers the maintainers ask users to cite.
-  BibTeX for it is fetched by `bin/gen_citations.rb` and cached in `_data/bibtex.yml`.
+- Added `cite`, what the maintainers ask users to cite: DOIs and arXiv identifiers, whose
+  BibTeX is fetched by `bin/gen_citations.rb` and cached in `_data/bibtex.yml`, and `text`,
+  the citation the site recommends, with `{year}` and `{accessed}` filled in for the reader.
 - Added `license: none`, for a database that states no terms. A missing `license` now
   means only that nobody has checked. An entry with `none` cannot claim `has_license`.
 

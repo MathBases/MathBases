@@ -20,6 +20,7 @@ class DatabaseEntryValidator
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   AUTHOR_TYPES = %w[person organization].freeze
+  CITE_PLACEHOLDERS = %w[accessed year].freeze
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
   # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
   SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
@@ -406,8 +407,10 @@ class DatabaseEntryValidator
       key, value = item.first if item.is_a?(Hash) && item.size == 1
       next if key == 'doi' && value.is_a?(String) && value.match?(DOI_RE)
       next if key == 'arxiv' && value.is_a?(String) && value.match?(ARXIV_RE)
+      next if key == 'text' && text?(value) && (value.scan(/\{(\w+)\}/).flatten - CITE_PLACEHOLDERS).empty?
 
-      @errors << "#{filename}: cite item #{i + 1} must be a single doi or quoted arxiv identifier"
+      @errors << "#{filename}: cite item #{i + 1} must be a single doi, quoted arxiv identifier, " \
+                 "or text (whose only placeholders are {accessed} and {year})"
     end
   end
 

@@ -214,6 +214,10 @@ class DatabaseEntryValidatorTest < Minitest::Test
   def test_cite
     ok, out = validate('sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n  - arxiv: \"math/0309285\""))
     assert ok, out
+    ok, out = validate('sample.md' => entry(extra: "cite:\n  - text: \"A. Author, Sample, {year}, accessed {accessed}\""))
+    assert ok, out
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - text: \"\"")
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - text: \"Sample, {month}\"")
     assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: 10.5281/zenodo.123')
     assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: []')
     assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - arxiv: 2403.16147")

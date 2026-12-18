@@ -584,6 +584,10 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
   margin: 0; padding: 10px 12px; font-size: 0.7em; line-height: 1.45; overflow-x: auto;
   background: #F4EFE6; border-radius: 4px;
 }
+.ds-cite-entry--text p {
+  margin: 0; padding: 10px 44px 10px 12px; font-size: 0.85em; line-height: 1.5;
+  background: #F4EFE6; border-radius: 4px; overflow-wrap: anywhere;
+}
 .ds-cite-copy {
   position: absolute; top: 6px; right: 6px;
   font-size: 0.8em; padding: 3px 6px; line-height: 1; cursor: pointer;

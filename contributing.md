@@ -21,7 +21,7 @@ The keys are listed below; each name links to its criteria.
 {% endfor %}
 ### Citations
 
-Each entry page has a Cite block with BibTeX.  If the database says how it wants to be cited, list those papers or DOIs under `cite`; otherwise the page cites the entry's `doi`, then its first companion paper, and failing both builds an `@misc` from the entry itself.  The BibTeX comes from doi.org and arXiv: run `make citations` to fetch any that is missing and commit the change to `_data/bibtex.yml`.  If you skip this, the site build fetches it, but it is not kept.
+Each entry page has a Cite block with BibTeX.  If the database says how it wants to be cited, record that under `cite`: the papers or datasets it names as `doi` or `arxiv` items, and its own wording as a `text` item, copied as the site gives it, with `{year}` and `{accessed}` where it asks for the year or date of access.  Without a `doi` or `arxiv` item, the page cites the entry's `doi`, then its first companion paper, and failing both builds an `@misc` from the entry itself.  The BibTeX comes from doi.org and arXiv: run `make citations` to fetch any that is missing and commit the change to `_data/bibtex.yml`.  If you skip this, the site build fetches it, but it is not kept.
 
 ### Licenses
 

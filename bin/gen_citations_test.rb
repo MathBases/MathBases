@@ -23,6 +23,9 @@ class CitationsTest < Minitest::Test
     assert_equal ['arxiv:2403.16147'], Citations.identifiers('companion_papers' => ['2403.16147', '10.3/z'])
     assert_equal ['doi:10.3/z'], Citations.identifiers('companion_papers' => ['10.3/z'])
     assert_empty Citations.identifiers({})
+    assert_equal ['doi:10.2/y'], Citations.identifiers('cite' => [{ 'text' => 'A. Author, Sample' }], 'doi' => '10.2/Y')
+    assert_equal ['arxiv:2403.16147'],
+                 Citations.identifiers('cite' => [{ 'text' => 'Sample' }, { 'arxiv' => '2403.16147' }], 'doi' => '10.2/y')
   end
 
   def test_datacite_key_and_organisation_author

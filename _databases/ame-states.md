@@ -23,4 +23,4 @@ badges:
 - collaborative
 ---
 
-Table on the existence of absolutely maximally entangled states (AME) of n parties with D levels each.
+Table on the existence of absolutely maximally entangled states (AME) of n parties with D levels each. These states are equivalent to pure ((n,1,n/2+1))_D quantum error-correcting codes, and for even n they are also known as perfect tensors or multi-unitary matrices.

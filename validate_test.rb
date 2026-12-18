@@ -120,6 +120,10 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "invalid license 'CC BY 4.0' (use an SPDX identifier", 'sample.md' => entry(extra: 'license: CC BY 4.0')
     assert_rejected "license 'Zlib' is not listed in _data/facets.yml", 'sample.md' => entry(extra: 'license: Zlib')
     assert_rejected "license 'other' needs a 'license_note'", 'sample.md' => entry(extra: 'license: other')
+    ok, out = validate('sample.md' => entry(extra: 'license: none'))
+    assert ok, out
+    assert_rejected "license 'none' contradicts the has_license badge",
+                    'sample.md' => entry(extra: "license: none\nbadges: [has_license]")
   end
 
   def test_license_vocabulary_is_spdx

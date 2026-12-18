@@ -5,6 +5,8 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-18
 
+- Added `license: none`, for a database that states no terms. A missing `license` now
+  means only that nobody has checked. An entry with `none` cannot claim `has_license`.
 - Fourteen SPDX identifiers added to the `license` vocabulary: CC-BY-ND-4.0, CC-BY-SA-2.0,
   CC-BY-SA-2.5, CC-BY-NC-SA-2.5, CC-BY-NC-ND-3.0, LGPL-2.1-only, LGPL-2.1-or-later,
   LGPL-3.0-only, MPL-2.0, GFDL-1.2-or-later, GFDL-1.3-only, GFDL-1.3-or-later, CECILL-B, ISC.

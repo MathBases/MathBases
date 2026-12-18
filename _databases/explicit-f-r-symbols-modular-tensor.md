@@ -5,6 +5,9 @@ title: "Explicit F- and R-symbols for the modular tensor category C(F4,4)"
 area:
   - quantum algebra
   - representation theory
+msc:
+  - "18M20"
+  - "17B37"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,12 +23,22 @@ license: Apache-2.0
 size: 12952904020
 is_compressed: false
 code_location: "https://github.com/kim-em/f4_4"
+doi: 10.5281/zenodo.24269178
 mirrors:
   - "https://doi.org/10.5281/zenodo.24269179"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Exactly verified F-symbols over Q(zeta_13)^+ and R-symbols over Q(zeta_13) of the modular tensor category C(F4,4) in a normal-form gauge."
 authors:
   - name: Kim Morrison
+    homepage: "https://tqft.net"
+    orcid: "https://orcid.org/0000-0003-4918-4552"
+tags:
+  - "F-symbols"
+  - "pentagon equations"
+  - "hexagon equations"
+  - "fusion categories"
+  - "quantum groups"
+  - "S-matrix"
 badges:
   - citable2
   - versioned

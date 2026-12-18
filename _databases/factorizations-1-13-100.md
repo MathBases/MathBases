@@ -4,21 +4,29 @@ location: "https://maths-people.anu.edu.au/~brent/factors.html"
 title: "Factor tables of a^n +- 1 for 13 <= a < 100 (Brent)"
 area:
   - number theory
+msc:
+  - "11Y05"
+  - "11A51"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 end_date: 2013
 related:
   - id: cunningham
     relation: overlaps
-last_checked: 2026-12-17
+version: "Millennium edition"
+version_date: 2000-12-31
+changelog: "https://maths-people.anu.edu.au/~brent/pub/pub134.html"
+last_checked: 2026-12-18
 short_description: "Tables of factors of a^n +- 1 for bases 13 to 99 (perfect powers excluded) with a^n < 10^255, extending the Cunningham tables, with lists of composites, ECM factors, first holes and 385,251 factors for bases up to 10000."
 authors:
   - name: Richard P. Brent
     homepage: "https://maths-people.anu.edu.au/~brent/"
+    orcid: "https://orcid.org/0000-0002-8495-7437"
   - name: Peter L. Montgomery
   - name: Herman te Riele
 companion_papers:
@@ -26,6 +34,13 @@ companion_papers:
 references:
   - paper: "R. P. Brent and H. J. J. te Riele. Factorizations of a^n +- 1, 13 <= a < 100. Report NM-R9212, Centrum voor Wiskunde en Informatica, Amsterdam, 1992 (with updates 1994, 1996)."
   - url: "http://myfactors.mooo.com/"
+tags:
+  - "Cunningham tables"
+  - "integer factorization"
+  - "ECM"
+  - "ECMNET"
+  - "composite numbers"
+  - "first holes"
 badges:
   - versioned
   - downloadable2

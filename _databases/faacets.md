@@ -5,6 +5,9 @@ title: Faacets
 area:
   - mathematical physics
   - combinatorics
+msc:
+  - "81P40"
+  - "81P15"
 kind: dataset
 compiled_by: curated
 access:
@@ -17,15 +20,23 @@ mirrors:
   - "https://web.archive.org/web/20250113072152/https://faacets.com/"
   - "https://github.com/denisrosset/faacets-data"
 code_location: "https://github.com/denisrosset/faacets"
+version: "v0.14"
+version_date: 2014-02-04
+changelog: "https://github.com/denisrosset/faacets-data/tags"
 start_date: 2014
 end_date: 2014
 last_checked: 2026-12-17
 short_description: "A compendium of Bell and Bell-like inequalities from the literature, each related to a canonical reference form."
 authors:
   - name: Jean-Daniel Bancal
+    orcid: "https://orcid.org/0000-0002-9630-0993"
   - name: Denis Rosset
+    orcid: "https://orcid.org/0000-0003-0444-7558"
 companion_papers:
   - "1404.1306"
+tags:
+  - "Bell inequalities"
+  - "non-signaling boxes"
 badges:
   - downloadable2
   - has_license

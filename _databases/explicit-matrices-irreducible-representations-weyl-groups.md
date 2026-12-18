@@ -5,6 +5,9 @@ title: "Hereditary Matrix Models for Weyl Groups"
 area:
   - representation theory
   - group theory
+msc:
+  - "20C40"
+  - "20F55"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,6 +16,7 @@ software:
   - Maple
 format:
   - Maple
+license: "none"
 start_date: 2004
 related:
   - id: stembridge-archive-research-data
@@ -27,6 +31,13 @@ authors:
   - name: John R. Stembridge
 companion_papers:
   - "10.1090/s1088-4165-04-00236-5"
+tags:
+  - "irreducible representations"
+  - "orthogonal representations"
+  - "seminormal form"
+  - "E8"
+  - "Coxeter groups"
+  - "parabolic subgroups"
 badges:
   - downloadable2
   - cas_connection

@@ -6,6 +6,9 @@ area:
   - mathematical physics
   - number theory
   - information theory
+msc:
+  - "81P15"
+  - "11Y16"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,6 +17,7 @@ software:
   - Magma
 format:
   - Magma
+license: "none"
 size: 16700000
 is_compressed: true
 accessible: false
@@ -26,6 +30,14 @@ companion_papers:
   - "1703.05981"
 references:
   - arxiv: "1707.02944"
+tags:
+  - "SIC-POVM"
+  - "symmetric informationally complete measurements"
+  - "equiangular lines"
+  - "Hoggar lines"
+  - "Clifford group"
+  - "Galois orbits"
+  - "number fields"
 badges:
   - has_labels
   - downloadable2

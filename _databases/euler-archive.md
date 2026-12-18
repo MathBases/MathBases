@@ -4,6 +4,8 @@ location: "https://scholarlycommons.pacific.edu/euler/"
 title: "The Euler Archive"
 area:
   - history and overview
+msc:
+  - "01A50"
 kind: collection
 compiled_by: curated
 audience:
@@ -16,17 +18,35 @@ searchable: true
 format:
   - PDF
   - HTML
+license: "none"
 num_objects: 866
 completeness: >
   One record for each of the 866 works in Eneström's index of Euler's works (E1 to E866); most
   records include a scan of the original publication.
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A record for each of Leonhard Euler's 866 works in the Eneström index, with bibliographic data, scans of the original publications and references to translations."
 authors:
   - name: Dominic Klyve
+    homepage: "https://sites.google.com/site/profklyve/"
   - name: Lee Stemkoski
+    homepage: "https://home.adelphi.edu/~stemkoski/"
+    orcid: "https://orcid.org/0000-0002-6886-4708"
   - name: Erik Tou
+    homepage: "https://directory.tacoma.uw.edu/node/969"
+    orcid: "https://orcid.org/0000-0001-6185-3857"
   - name: Chris Goff
+companion_papers:
+  - "10.56031/2693-9908.1010"
+references:
+  - doi: 10.4169/loci003672
+tags:
+  - "Eneström index"
+  - "Opera Omnia"
+  - "correspondence"
+  - "translations"
+  - "Euleriana"
+  - "original sources"
+  - "18th century"
 badges:
   - has_labels2
   - content_documentation

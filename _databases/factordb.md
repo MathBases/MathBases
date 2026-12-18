@@ -4,6 +4,9 @@ location: "https://factordb.com/"
 title: "factordb"
 area:
   - number theory
+msc:
+  - "11Y05"
+  - "11Y11"
 kind: dataset
 compiled_by:
   - community
@@ -14,13 +17,23 @@ access:
   - API
 format:
   - JSON
+license: "none"
 num_objects: 16368298106
 start_date: 2008
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A public database of integer factorizations and primality status, searchable by number or expression, with sequences, lists of composites and probable primes, and a JSON-RPC API."
+contact_email: "mail@factordb.com"
 authors:
   - name: Markus Tervooren
+tags:
+  - "integer factorization"
+  - "prime factors"
+  - "primality"
+  - "probable primes"
+  - "primality certificates"
+  - "aliquot sequences"
+  - "composite numbers"
 badges:
   - has_labels
   - downloadable

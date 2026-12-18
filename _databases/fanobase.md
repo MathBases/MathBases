@@ -4,23 +4,52 @@ location: "https://fanobase.net/"
 title: "Fanobase"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14J35"
 kind: collection
 compiled_by: curated
+license: "none"
+related:
+  - id: "fano-fourfolds-type"
+    relation: "overlaps"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Project to list the deformation families of smooth Fano fourfolds, with a running count of known families and a catalogue of zero loci on type A flag varieties."
+contact_email: "info@fanobase.net"
 authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
   - name: Vladimiro Benedetti
+    orcid: "https://orcid.org/0000-0001-7113-1639"
   - name: Francesco Denisi
+    homepage: "https://sites.google.com/view/franden/home-page"
+    orcid: "https://orcid.org/0000-0002-1128-7890"
   - name: Enrico Fatighenti
+    homepage: "https://sites.google.com/view/enricofatighenti"
+    orcid: "https://orcid.org/0000-0002-4157-5535"
   - name: Javier Fernández Píriz
   - name: Alessandro Frassineti
+    homepage: "https://sites.google.com/view/alessandrofrassineti-math/home-page/"
+    orcid: "https://orcid.org/0009-0005-3716-4708"
   - name: Laurent Manivel
+    homepage: "http://manivel.perso.math.cnrs.fr/"
+    orcid: "https://orcid.org/0000-0001-6235-454X"
   - name: Federico Papa
   - name: Fabio Tanturri
+    homepage: "https://www.tanturri.eu/"
+    orcid: "https://orcid.org/0000-0001-5130-9698"
   - name: Federico Tufo
+    orcid: "https://orcid.org/0009-0003-4738-4013"
+tags:
+  - "Fano fourfolds"
+  - "Fano varieties"
+  - "deformation families"
+  - "Picard rank"
+  - "Fano index"
+  - "zero loci"
+  - "flag varieties"
 badges:
   - content_documentation
 ---

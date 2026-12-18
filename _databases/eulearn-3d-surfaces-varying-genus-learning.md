@@ -5,6 +5,10 @@ title: "EuLearn: a 3D database for learning Euler characteristics"
 area:
   - geometric topology
   - statistics
+msc:
+  - "57K20"
+  - "57K10"
+  - "68T07"
 compiled_by: computed
 access:
   - download
@@ -16,17 +20,30 @@ num_objects: 3300
 size: 16582269973
 code_location: "https://github.com/appliedgeometry/EuLearn_db"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Surfaces of genus 0 to 10, about 300 per genus, generated from Lissajous and Fibonacci singular knots."
 short_description: "About 3,300 embedded surfaces of genus 0 to 10, built as tubular neighbourhoods of self-intersecting parametrised curves, as smoothed and raw STL meshes, scalar fields and radius profiles, for training models to recognise topology."
 authors:
   - name: Eduardo Ivan Velazquez Richards
+    orcid: "https://orcid.org/0009-0007-6675-842X"
   - name: Rodrigo Fritz
+    orcid: "https://orcid.org/0000-0002-8000-4372"
   - name: Victor Mijangos
+    homepage: "https://sites.google.com/site/victormijangoscruz/home"
+    orcid: "https://orcid.org/0000-0002-8950-2634"
   - name: Anayanzi Martínez
+    orcid: "https://orcid.org/0009-0003-7675-9611"
   - name: Pablo Suárez-Serrato
+    orcid: "https://orcid.org/0000-0002-1138-0921"
 companion_papers:
   - "2505.13539"
+tags:
+  - "genus"
+  - "singular knots"
+  - "Lissajous knots"
+  - "machine learning"
+  - "meshes"
+  - "knot theory"
 badges:
   - has_labels
   - downloadable2

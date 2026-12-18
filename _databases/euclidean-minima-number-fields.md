@@ -4,14 +4,19 @@ location: "https://pari.math.u-bordeaux.fr/pub/cerri/"
 title: "Euclidean minima of totally real number fields (Cerri)"
 area:
   - number theory
+msc:
+  - "11Y40"
+  - "11R80"
+  - "13F07"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - PostScript
+license: "none"
 end_date: 2006
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Real quadratic fields Q(sqrt m), m squarefree, 103 <= m <= 400, except 28
   values of m with a large fundamental unit; cubic fields left open by
@@ -20,8 +25,21 @@ completeness: >
   discriminant below 511000; the first 156 sextic and 132 septic fields; and
   the first 18 octic fields in Kluners's tables.
 short_description: "Tables of Euclidean minima and numbers of critical points of totally real number fields of degree 2 to 8, computed by Jean-Paul Cerri (2006)."
+contact_email: "Jean-Paul.CERRI@wanadoo.fr"
 authors:
   - name: Jean-Paul Cerri
+companion_papers:
+  - "10.1090/s0025-5718-07-01932-1"
+references:
+  - doi: 10.1515/crelle.2006.022
+  - arxiv: "1202.6019"
+tags:
+  - "norm-Euclidean"
+  - "inhomogeneous minimum"
+  - "Euclidean algorithm"
+  - "real quadratic fields"
+  - "cubic fields"
+  - "critical points"
 badges:
   - content_documentation2
   - completeness_guarantee

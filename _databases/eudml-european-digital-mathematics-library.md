@@ -12,15 +12,25 @@ access:
 format:
   - HTML
   - PDF
+license: "other"
+license_note: "Information providers retain all rights to their collections, and downloading the whole database or considerable parts of it needs the provider's prior written permission."
 searchable: true
 num_objects: 271792
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 contact_email: helpdesk@eudml.org
 short_description: "Search and browse interface over digitised mathematical literature from European digital libraries, by MSC subject and journal, with reference lookup."
 authors:
   - name: EuDML Initiative
     type: organization
     homepage: "http://initiative.eudml.org/"
+references:
+  - doi: 10.55630/dipp.2016.6.2
+tags:
+  - "open access"
+  - "digitized journals"
+  - "journal articles"
+  - "full text"
+  - "MSC"
 badges:
   - content_documentation
   - collaborative

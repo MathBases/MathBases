@@ -4,6 +4,9 @@ location: "https://www.math.rwth-aachen.de/~Frank.Luebeck/data/MatrixChallenges/
 title: "Examples of Matrix Groups over Finite Fields (matrix group challenges)"
 area:
   - group theory
+msc:
+  - "20H30"
+  - "20-08"
 kind: dataset
 compiled_by: curated
 access:
@@ -14,13 +17,21 @@ format:
   - GAP
   - plain text
   - binary
+license: "none"
 num_objects: 12
 authors:
   - name: Frank Lübeck
     homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
+    orcid: "https://orcid.org/0009-0001-5424-9237"
   - name: Jürgen Müller
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Twelve explicit matrix groups over finite fields, posed as challenges for matrix group recognition."
+contact_email: "Frank.Luebeck@Math.RWTH-Aachen.De"
+tags:
+  - "matrix group recognition"
+  - "composition factors"
+  - "group order"
+  - "MeatAxe"
 badges:
   - downloadable2
   - content_documentation

@@ -4,18 +4,32 @@ location: "https://type-a.fanobase.net/"
 title: "Fano fourfolds of type A"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14J35"
+  - "14M15"
 kind: dataset
 compiled_by: computed
 access:
   - search
+license: "none"
 num_objects: 789
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A beta catalogue of 789 smooth Fano fourfolds presented as zero loci of homogeneous bundles on products of type A partial flag varieties, with Hodge and Chern numbers, Hochschild cohomology, Hilbert series and quantum periods."
 contact_email: info@fanobase.net
 related:
   - id: fanobase
     relation: part of
+tags:
+  - "zero loci"
+  - "Grassmannians"
+  - "flag varieties"
+  - "quantum periods"
+  - "Hodge numbers"
+  - "Hochschild cohomology"
+  - "homogeneous bundles"
+  - "Picard rank"
 badges:
   - has_labels
   - content_documentation2

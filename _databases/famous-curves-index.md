@@ -5,6 +5,10 @@ title: "Famous Curves Index (MacTutor)"
 area:
   - differential geometry
   - history and overview
+msc:
+  - "53A04"
+  - "14H50"
+  - "01A05"
 kind: gallery
 compiled_by: curated
 audience:
@@ -13,14 +17,24 @@ format:
   - HTML
 license: CC-BY-SA-4.0
 num_objects: 63
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "MacTutor's index of 63 classical plane curves, each with its Cartesian, polar or parametric equations, (for most) an interactive plot and notes on its history and properties."
 authors:
   - name: John O'Connor
+    orcid: "https://orcid.org/0009-0000-9335-9458"
   - name: Edmund Robertson
 related:
   - id: mactutor-history-mathematics
     relation: part of
+tags:
+  - "plane curves"
+  - "conics"
+  - "spirals"
+  - "cycloid"
+  - "lemniscate"
+  - "cardioid"
+  - "pedal curves"
+  - "evolutes"
 badges:
   - has_license2
   - content_documentation

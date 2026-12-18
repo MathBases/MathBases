@@ -5,6 +5,10 @@ title: "FAP web: Frequency Assignment Problems"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "90C27"
+  - "90B18"
+  - "05C15"
 kind: record table
 compiled_by: curated
 access:
@@ -12,12 +16,25 @@ access:
 license: other
 license_note: "The COST 259 scenarios may be stored and processed only for developing and evaluating frequency planning methods; no terms are stated for the other sets."
 start_date: 2000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 contact_email: fap@zib.de
 short_description: "Benchmark instances of frequency assignment problems (CALMA, COST 259, Philadelphia) with known lower and upper bounds from the literature."
 authors:
   - name: Andreas Eisenblätter
   - name: Arie Koster
+    homepage: "https://www.math2.rwth-aachen.de/de/mitarbeiter/koster"
+    orcid: "https://orcid.org/0000-0002-8035-7012"
+references:
+  - doi: 10.1007/s10479-007-0178-0
+tags:
+  - "CALMA"
+  - "CELAR"
+  - "COST 259"
+  - "Philadelphia instances"
+  - "RLFAP"
+  - "GSM"
+  - "benchmark instances"
+  - "wireless networks"
 badges:
   - downloadable
   - content_documentation2

@@ -5,6 +5,10 @@ title: "Euler stratifications of hypersurface families"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "32S60"
+  - "14M25"
+  - "14J70"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,7 +24,7 @@ num_objects: 182
 num_datasets: 2
 code_location: "https://github.com/maximilianwiesmann/EulerStratifications.jl"
 start_date: 2024
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The complete Euler stratification of binary octics in C* (182 strata) and of the GKZ families of five
   toric Fano polytopes, as computed in the paper.
@@ -28,11 +32,25 @@ related:
   - id: mathrepo
     relation: part of
 short_description: "Ideals of all strata of the Euler stratification of binary octics, labelled by decorated partitions and loadable into OSCAR, and of the GKZ families of five toric Fano polytopes, with the Julia package that computes them."
+contact_email: "wiesmann@pks.mpg.de"
 authors:
   - name: Simon Telen
+    homepage: "https://simontelen.webnode.page/"
+    orcid: "https://orcid.org/0000-0002-3459-5845"
   - name: Maximilian Wiesmann
+    homepage: "https://maximilianwiesmann.github.io/"
+    orcid: "https://orcid.org/0000-0001-8345-7740"
 companion_papers:
   - "2407.18176"
+tags:
+  - "Euler characteristic"
+  - "binary octics"
+  - "GKZ"
+  - "Euler discriminant"
+  - "maximum likelihood degree"
+  - "master integrals"
+  - "very affine varieties"
+  - "toric Fano varieties"
 badges:
   - has_labels
   - downloadable2

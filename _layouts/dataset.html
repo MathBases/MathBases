@@ -91,7 +91,7 @@ layout: single
     {%- if page.num_contributors -%}<dt>Contributors</dt><dd>{% include thousands.html n=page.num_contributors %}</dd>{%- endif -%}
     {%- if page.license -%}
       <dt>License</dt>
-      <dd>{% if page.license == "other" %}{{ page.license_note }}{% else %}<a href="https://spdx.org/licenses/{{ page.license }}.html">{{ page.license }}</a>{% if page.license_note %}<br>{{ page.license_note }}{% endif %}{% endif %}</dd>
+      <dd>{% if page.license == "other" %}{{ page.license_note }}{% elsif page.license == "none" %}None stated{% if page.license_note %}<br>{{ page.license_note }}{% endif %}{% else %}<a href="https://spdx.org/licenses/{{ page.license }}.html">{{ page.license }}</a>{% if page.license_note %}<br>{{ page.license_note }}{% endif %}{% endif %}</dd>
     {%- endif -%}
     {%- if page.date_added -%}<dt>Added</dt><dd>{{ page.date_added | date: "%Y-%m-%d" }}</dd>{%- endif -%}
     {%- if page.last_checked -%}<dt>Last checked</dt><dd>{{ page.last_checked | date: "%Y-%m-%d" }}</dd>{%- endif -%}

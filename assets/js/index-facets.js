@@ -286,16 +286,19 @@
         if (search) { toolbar.appendChild(search); }
 
         // On this page the masthead's Random button picks among the rows the
-        // filters and search box leave; with none left it goes to /random.
+        // filters and search box leave (with none left it keeps /random). The
+        // pick goes onto the href before any click, so new-tab, middle and
+        // context-menu clicks open it too.
         const randomEl = document.getElementById('random-entry');
         if (randomEl) {
-            randomEl.addEventListener('click', function (e) {
+            const fallback = randomEl.getAttribute('href');
+            const pick = function () {
                 const links = table.rows({ search: 'applied' }).nodes().toArray()
                     .map(tr => tr.querySelector('.entry-details')).filter(Boolean);
-                if (!links.length) { return; }
-                e.preventDefault();
-                window.location.href = links[Math.floor(Math.random() * links.length)].href;
-            });
+                randomEl.href = links.length ? links[Math.floor(Math.random() * links.length)].href : fallback;
+            };
+            randomEl.addEventListener('pointerdown', pick);
+            randomEl.addEventListener('keydown', function (e) { if (e.key === 'Enter') { pick(); } });
         }
 
         table.on('draw', render);

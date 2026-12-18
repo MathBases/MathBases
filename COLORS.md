@@ -27,6 +27,7 @@ The values are set in `assets/css/main.scss` and `assets/css/custom.css`.
 | Strong border | `#B9B09C` | Badge panel border, badge buttons on hover |
 | Border | `#E6DCC9` | Section rules, input borders, empty badge hexagons |
 | Fill | `#F4EFE6` | Quiet panels (completeness note, filter panel), highlighted table rows, face of unrecorded badges |
+| Stripe | `#FAF6EF` | Alternate rows of the index table: fill at half strength over cream |
 
 ### Tints
 

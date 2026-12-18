@@ -56,11 +56,16 @@ classes: index-page
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-badges="{{ p.badges | join: ' ' }}" data-n="{{ p.num_objects }}">
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}
-                <td data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
+                {%- if p.short_description -%}
+                    {%- assign desc = p.short_description -%}
+                {%- else -%}
+                    {%- assign desc = p.content | split: "</p>" | first | strip_html | normalize_whitespace | strip | truncatewords: 35, "…" -%}
+                {%- endif -%}
+                <td class="name-td" data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
                     {%- if p.accessible != null and p.accessible == false -%}
-                    <span class="entry-title">{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
+                    <span class="entry-title"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a class="entry-title" href="{{ p.location }}" target="_blank">
+                    <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
                         <i class="fas fa-external-link-alt"></i>
                     </a>
@@ -92,6 +97,9 @@ classes: index-page
                     ]</span>
                     {%- endif %}
                     </div>
+                    {%- if desc != "" -%}
+                    <span class="desc-text" id="desc-{{ p.slug }}" hidden>{{ desc }}</span>
+                    {%- endif -%}
                 </td>
                 <td class="badge-cell" data-search="{{ p.badges | join: ' ' }}">
                     {%- if p.badges.size > 0 -%}
@@ -117,9 +125,7 @@ classes: index-page
                     {%- endif %}
                 </td>
                 <td>
-                  {%- if p.short_description -%}
-                    {{ p.short_description }}
-                  {%- endif -%}
+                  {{ desc }}
                 </td>
             </tr>
         {%- endfor -%}
@@ -128,6 +134,7 @@ classes: index-page
 </div>
 
 <script src="/assets/js/index-facets.js"></script>
+<script src="/assets/js/index-desc.js"></script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "DataCatalog", "name": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}, "url": {{ site.url | jsonify }}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
 </script>

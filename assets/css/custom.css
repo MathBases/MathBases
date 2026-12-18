@@ -647,3 +647,39 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 
 /* The card's links are one group, so they sit closer than paragraphs. */
 .ds-card .ds-access-note { margin: 4px 0; }
+
+/* DataTables' display style tints stripes, hover and the sorted column with
+   translucent black inset shadows, which turn grey on cream. */
+#imdb_table.display > tbody > tr > * {
+  box-shadow: none;
+}
+#imdb_table.display > tbody > tr.odd > * {
+  box-shadow: inset 0 0 0 9999px #FAF6EF;
+}
+#imdb_table.display > tbody > tr:hover > *,
+#imdb_table.display > tbody > tr.desc-open > * {
+  box-shadow: inset 0 0 0 9999px #F4EFE6;
+}
+#imdb_table.display > tbody > tr.desc-open > * {
+  border-bottom-color: #F4EFE6;
+}
+
+/* Set on <body> by assets/js/index-desc.js; the theme's table is a scroll
+   container and would clip it below the last row. */
+.desc-drawer {
+  position: absolute;
+  z-index: 40;
+  box-sizing: border-box;
+  padding: 2px 10px 9px;
+  background: #F4EFE6;
+  color: #494E52;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  border-bottom: 1px solid #E6DCC9;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 4px 8px rgba(10, 16, 69, 0.12);
+  animation: desc-in 0.15s ease-in;
+}
+@keyframes desc-in {
+  from { opacity: 0; }
+}

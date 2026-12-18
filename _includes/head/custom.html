@@ -33,7 +33,9 @@ katexOpts = {
   ],
   maxExpand: Infinity,
   // A citation's TeX belongs to the reader's document: show and copy it as written.
-  ignoredClasses: ["ds-cite-entry"]};
+  // Index descriptions stay TeX source for aria-describedby; the drawer
+  // renders its own copy (assets/js/index-desc.js).
+  ignoredClasses: ["ds-cite-entry", "desc-text"]};
   document.addEventListener("DOMContentLoaded", function() {
   renderMathInElement(document.body, katexOpts);
 });

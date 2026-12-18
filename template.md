@@ -59,8 +59,13 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
   - name: The Favorite Database collaboration
     type: organization # OPTIONAL, for a collaboration, team or institution; individual people need no type
 companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv identifiers or DOIs
+  # The index labels them alpha-style, e.g. [Ked17]; the build looks up authors and year.
   - "9999.54321"
   - "10.0000/0000"
+cite: # OPTIONAL, what the maintainers ask users to cite: DOIs and quoted arXiv identifiers, for which the entry page shows BibTeX, and the citation the site itself recommends, as text. Without a doi or arxiv item, the BibTeX is for doi, else the first companion paper
+  - text: "E. Noether and L. Euler, My Favorite Database, https://my-favorite-database.org, {year}, accessed {accessed}" # as the site words it; {year} and {accessed} become the reader's year and date
+  - doi: 10.0000/0000
+  - arxiv: "9999.54321"
 references: # OPTIONAL, anything else worth citing; include as many as you like
   - url: "https://other_databaase.com"
   - doi: 10.0000/0000

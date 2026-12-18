@@ -16,6 +16,8 @@ tags:
 title: FindStat (The Combinatorial Statistic Finder)
 contact_email: info@findstat.org
 searchable: true
+cite:
+  - text: "M. Rubey, C. Stump, et al., FindStat - The combinatorial statistics database, http://www.FindStat.org (accessed {accessed})"
 badges:
 - citable
 - has_labels2

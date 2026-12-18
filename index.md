@@ -77,6 +77,7 @@ classes: index-page
                         </ul>
                     {%- endif -%}
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
+                    {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
                     {%- for c in p.companion_papers -%}
                         {%- assign head = c | slice: 0, 3 -%}
                         {%- if head == "10." -%}
@@ -84,8 +85,12 @@ classes: index-page
                         {%- else -%}
                             {%- assign key = "arxiv:" | append: c -%}{%- assign href = "https://arxiv.org/abs/" | append: c -%}{%- assign fallback = "arXiv" -%}
                         {%- endif -%}
-                        {%- assign ref = site.data.ref_labels[key] %} <span class="entry-ref"><a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}</a></span>
-                    {%- endfor %}
+                        {%- assign ref = site.data.ref_labels[key] -%}
+                        {%- unless forloop.first %}, {% endunless -%}
+                        <a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}</a>
+                    {%- endfor -%}
+                    ]</span>
+                    {%- endif %}
                     </div>
                 </td>
                 <td class="badge-cell" data-search="{{ p.badges | join: ' ' }}">

@@ -581,8 +581,7 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 .datatable .entry-meta ul.authors-list { display: inline; margin: 0; }
 .datatable .entry-meta ul.authors-list::after { content: "\00b7"; margin: 0 0.4em; }
 .datatable ul.authors-list a, .datatable ul.authors-list a:visited { color: inherit; }
-.datatable .entry-ref { white-space: nowrap; }
-.datatable .entry-ref::before { content: "\00b7"; margin: 0 0.4em 0 0.15em; color: #6B6558; }
+.datatable .entry-refs::before { content: "\00b7"; margin: 0 0.4em 0 0.15em; color: #6B6558; }
 
 /* Areas are pills in the index as on entry pages. */
 .datatable ul.area-list { display: flex; flex-wrap: wrap; gap: 3px; }

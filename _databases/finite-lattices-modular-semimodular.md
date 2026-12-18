@@ -1,6 +1,7 @@
 ---
 authors:
 - name: Jukka Kohonen
+  orcid: "https://orcid.org/0000-0003-4859-1463"
 num_datasets: 6
 id: finite-lattices-modular-semimodular
 location: https://b2share.eudat.eu/records/f2sbs-wjc53
@@ -15,16 +16,26 @@ format:
 verification: proven
 start_date: 2018
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 companion_papers:
 - "1708.03750"
 area:
 - combinatorics
 compiled_by: computed
-tags:
-- lattice (order)
 title: Lists of finite lattices (modular, semimodular, graded and geometric)
+msc:
+- "06C05"
+- "06C10"
+- "06-11"
+doi: 10.23728/b2share.dbb096da4e364b5e9e37b982431f41de
+version: "v1"
+version_date: 2018-07-14
 completeness: "Vertically indecomposable modular lattices up to 30 elements, duals of semimodular ones up to 25, graded ones up to 20 (21 held in a separate repository), and duals of geometric lattices up to 34 elements."
+contact_email: "jukka.kohonen@iki.fi"
+tags:
+- "posets"
+- "vertically indecomposable"
+- "order theory"
 badges:
 - citable2
 - versioned

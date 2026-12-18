@@ -17,7 +17,7 @@ format:
   - JSON
 verification: formally verified
 date_added: 2025-01-30
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 completeness: >
   We completely classify the relations between 4694 equational laws for magmas.
 searchable: true
@@ -26,15 +26,31 @@ contact_email: tao@math.ucla.edu
 authors:
   - name: Terence Tao
     homepage: "https://www.math.ucla.edu/~tao/"
+    orcid: "https://orcid.org/0000-0002-0140-7641"
   - name: Pietro Monticone
     homepage: "https://github.com/pitmonticone"
+    orcid: "https://orcid.org/0000-0002-2731-9623"
   - name: Shreyas Srinivas
     homepage: "https://github.com/Shreyas4991"
+    orcid: "https://orcid.org/0000-0002-3993-1596"
 companion_papers:
   - "2512.07087"
 area:
   - group theory
+msc:
+  - "08B05"
+  - "20N02"
+  - "68V20"
 compiled_by: computed
+version: "0.2.0"
+version_date: 2025-12-08
+changelog: "https://github.com/teorth/equational_theories/releases"
+tags:
+  - "magmas"
+  - "universal algebra"
+  - "equational laws"
+  - "formalization"
+  - "Equational Theories Project"
 badges:
 - citable
 - versioned

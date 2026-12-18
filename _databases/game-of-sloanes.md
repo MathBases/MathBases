@@ -5,6 +5,10 @@ title: "Game of Sloanes"
 area:
   - algebraic geometry
   - number theory
+msc:
+  - "42C15"
+  - "14M15"
+  - "51F99"
 kind: record table
 compiled_by: community
 license: CC-BY-4.0
@@ -15,7 +19,7 @@ access:
 format:
   - plain text
 date_added: 2025-09-07
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: "A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible."
 contact_email: asongofvectorsandangles@gmail.com
 authors:
@@ -29,10 +33,13 @@ authors:
     homepage: "https://people.math.osu.edu/mixon.23/"
 companion_papers:
   - "1907.07848"
-tags:
-  - arXiv.MG
-  - arXiv.FA
 completeness: "Best submitted packings of n lines in C^d for 2 <= d <= 7 and d+2 <= n <= 49, plus some sporadic cases; entries are marked provably or conjecturally optimal where known, and the table is not claimed to be optimal or complete."
+tags:
+  - "Grassmannian frames"
+  - "line packings"
+  - "coherence"
+  - "equiangular tight frames"
+  - "complex projective space"
 badges:
 - citable
 - has_labels

@@ -1,6 +1,7 @@
 ---
 authors:
 - name: Robert Wilson
+  homepage: "https://webspace.maths.qmul.ac.uk/r.a.wilson/"
 - name: Peter Walsh
 - name: Jonathan Tripp
 - name: Ibrahim Suleiman
@@ -9,6 +10,7 @@ authors:
 - name: Simon Nickerson
 - name: Steve Linton
 - name: John Bray
+  homepage: "https://webspace.maths.qmul.ac.uk/j.n.bray/"
 - name: Rachel Abbott
 id: finite-group-representations
 location: https://brauer.maths.qmul.ac.uk/Atlas/v3/
@@ -28,10 +30,21 @@ format:
 - plain text
 - binary
 date_added: 2023-12-06
-last_checked: 2026-12-16
-tags:
-- group representations
+last_checked: 2026-12-18
 title: ATLAS of Finite Group Representations
+msc:
+- "20C34"
+- "20C33"
+- "20D08"
+license: "none"
+version: "3.004"
+tags:
+- "sporadic groups"
+- "simple groups"
+- "standard generators"
+- "permutation representations"
+- "matrix representations"
+- "maximal subgroups"
 badges:
 - versioned
 - downloadable

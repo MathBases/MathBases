@@ -9,23 +9,32 @@ access:
   - search
   - download
 date_added: 2024-04-21
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 searchable: true
 license: CC-BY-SA-4.0
 short_description: "Repository and taxonomy of schemes to robustly store and process classical or quantum information."
 authors:
   - name: Victor V. Albert
-    homepage: https://scholar.google.com/citations?hl=en&user=hyddAfkAAAAJ
+    homepage: "https://sites.google.com/site/victorvalbert/home"
+    orcid: "https://orcid.org/0000-0002-0335-9508"
   - name: Philippe Faist
-    homepage: https://scholar.google.com/citations?user=rdeNGqMAAAAJ
+    homepage: "https://phfaist.com/"
+    orcid: "https://orcid.org/0000-0003-1696-6400"
 area:
 - combinatorics
+msc:
+  - "94B"
+  - "81P73"
+  - "94-11"
 kind: knowledge base
 compiled_by: community
 tags:
   - coding theory
-  - website
-  - enumeration
+  - "quantum error correction"
+  - "quantum codes"
+  - "stabilizer codes"
+  - "error-correcting codes"
+  - "fault tolerance"
 companion_papers:
   - "2606.11484"
 badges:

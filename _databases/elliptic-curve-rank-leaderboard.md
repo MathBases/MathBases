@@ -4,6 +4,8 @@ location: "https://elliptic-rank.icarm.cloud/"
 title: Elliptic Curve Rank Leaderboard
 area:
   - number theory
+msc:
+  - "11G05"
 kind: record table
 compiled_by: community
 access:
@@ -13,12 +15,13 @@ access:
 format:
   - JSON
 verification: certified
+license: "none"
 num_objects: 9058
 related:
   - id: elliptic-curve-rank-records
     relation: overlaps
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 code_location: "https://github.com/icarm/elliptic-rank"
 start_date: 2026
 searchable: true
@@ -27,7 +30,19 @@ tags:
   - elliptic curves
   - ranks
   - records
+  - "Mordell-Weil rank"
+  - "conductor"
+  - "Faltings height"
+  - "naive height"
+  - "discriminant"
 completeness: "A curve is admitted if it places in the top 10 (top 20 at rank 30 and above) for some metric among curves of rank at least its own, overall, with the same torsion, or in one of its families; curves already admitted are never removed. Not claimed to be complete."
+authors:
+  - name: "Institute for Computer-Aided Reasoning in Mathematics (ICARM)"
+    type: "organization"
+    homepage: "https://icarm.io"
+references:
+  - arxiv: "math/0403374"
+  - url: "https://web.math.pmf.unizg.hr/~duje/tors/rankhist.html"
 badges:
 - citable
 - has_labels2

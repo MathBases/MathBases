@@ -10,12 +10,27 @@ area:
 - combinatorics
 compiled_by: community
 date_added: 2023-12-06
-last_checked: 2026-12-16
-tags:
-- combinatorial statistic
+last_checked: 2026-12-18
 title: FindStat (The Combinatorial Statistic Finder)
+msc:
+- "05-11"
+- "05A"
+license: "CC-BY-SA-4.0"
+start_date: 2011
 contact_email: info@findstat.org
 searchable: true
+companion_papers:
+- "1401.3690"
+references:
+- url: "https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2019/103.pdf"
+tags:
+- "permutations"
+- "Dyck paths"
+- "integer partitions"
+- "combinatorial maps"
+- "bijections"
+- "posets"
+- "Young tableaux"
 badges:
 - citable
 - has_labels2

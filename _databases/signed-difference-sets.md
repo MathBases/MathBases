@@ -50,7 +50,7 @@ badge_evidence:
   has_code: "Processing code (sds_code.py, sds_sage.py) is public on GitHub. https://github.com/dmgordo/signed-difference-sets"
   content_documentation: "Defines signed (v,k,lambda)-difference sets and how they relate to difference sets and circulant weighing matrices. https://dmgordon.org/signed-difference-sets/"
   schema: "Record fields (status, comment, sets as P/N lists) are identified in the notebook. https://github.com/dmgordo/signed-difference-sets/blob/master/signed_difference_sets.ipynb"
-  provenance: "Each record's comment names the construction or search and who did it (e.g. 'Paley; All: Character search, A. J. Johnson'). https://github.com/dmgordo/signed-difference-sets/blob/master/sds.json"
+  provenance: "Records carry construction or search comments (e.g. 'Orbit Exhaust'), sometimes with named attribution ('Paley; All: Character search, A. J. Johnson'). https://github.com/dmgordo/signed-difference-sets/blob/master/sds.json"
   data_validation: "Notebook documents is_sds(), which checks that database entries satisfy D D^(-1) = n + lambda G. https://github.com/dmgordo/signed-difference-sets/blob/master/signed_difference_sets.ipynb"
   archived: "Releases are deposited on Zenodo (v3.0 zip with md5). https://zenodo.org/doi/10.5281/zenodo.7473882"
   collaborative: "README asks that problems be reported by email; GitHub issues are enabled. https://github.com/dmgordo/signed-difference-sets"

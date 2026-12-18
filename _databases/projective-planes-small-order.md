@@ -24,6 +24,7 @@ tags:
   - finite geometry
 completeness: "Lists all known projective planes of order n < 34 and known planes of order 49; the list is known to be complete only for n <= 10, by Lam, Kolesova and Thiel (1988) and Lam, Thiel and Swiercz (1988)."
 badges:
+- has_labels
 - downloadable2
 - content_documentation
 - schema2
@@ -31,6 +32,7 @@ badges:
 - provenance2
 - collaborative2
 badge_evidence:
+  has_labels: "Plane names follow stated conventions per order: Czerwinski-Oakden's a1-a8, b1-b8, s1-s5 plus Hughes h1/h2 for order 25, Dempwolff's I-VII for 27, Royle's names for 16. https://ericmoorhouse.org/pub/planes25/"
   downloadable: "Every plane's incidences and generators as a per-plane plain-text file, format described on the site; no single bulk archive. https://ericmoorhouse.org/pub/planes/"
   content_documentation: "States the purpose (a current list of known projective planes of small order) and points to Dembowski, Hughes-Piper and Beutelspacher for definitions. https://ericmoorhouse.org/pub/planes/"
   schema: "Incidence and generator file formats documented: points and lines numbered 0..N-1 in file order, lines offset by N in the generator permutations. https://ericmoorhouse.org/pub/planes/"

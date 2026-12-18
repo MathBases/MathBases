@@ -31,7 +31,10 @@ katexOpts = {
   {left: "$", right: "$", display: false},
   {left: "\\(", right: "\\)", display: false}
   ],
-  maxExpand: Infinity};
+  maxExpand: Infinity,
+  // Index descriptions stay TeX source for aria-describedby; the drawer
+  // renders its own copy (assets/js/index-desc.js).
+  ignoredClasses: ["desc-text"]};
   document.addEventListener("DOMContentLoaded", function() {
   renderMathInElement(document.body, katexOpts);
 });

@@ -5,18 +5,30 @@ title: "flatsurvey-data"
 area:
   - dynamical systems
   - geometric topology
+msc:
+  - "37E35"
+  - "32G15"
 compiled_by: computed
 access:
   - download
 format:
   - JSON
+license: "none"
 num_datasets: 5
 code_location: "https://github.com/flatsurf/flatsurvey"
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Raw JSON results of automated flatsurvey runs on translation surfaces unfolded from polygons: orbit-closure computations, flow decompositions, undetermined interval exchanges and Boshernitzan-conjecture checks."
 authors:
   - name: Julian Rüth
+tags:
+  - "translation surfaces"
+  - "billiards in polygons"
+  - "orbit closures"
+  - "interval exchange transformations"
+  - "Boshernitzan conjecture"
+  - "flow decomposition"
+  - "GL(2,R) action"
 badges:
   - downloadable
   - has_code

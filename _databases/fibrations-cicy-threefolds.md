@@ -5,6 +5,10 @@ title: "The favorable CICY list and its fibrations"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "14D06"
+  - "14J28"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,24 +17,37 @@ software:
   - Mathematica
 format:
   - Mathematica
+license: "none"
 num_datasets: 2
 size: 15528304
 start_date: 2017
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Favorable descriptions for all 7,890 CICY threefolds except 48, which are given in products of almost del Pezzo surfaces; obvious fibrations for 7,868 configurations, the 22 direct product CICYs being excluded."
 short_description: "Favorable configuration matrices, Hodge data and second Chern classes for the complete intersection Calabi-Yau threefolds, and their obvious genus one and K3 fibrations."
 authors:
   - name: Lara B. Anderson
+    homepage: "https://www1.phys.vt.edu/~lara137/"
+    orcid: "https://orcid.org/0000-0002-9731-2304"
   - name: Xin Gao
+    orcid: "https://orcid.org/0000-0001-9743-7417"
   - name: James Gray
+    orcid: "https://orcid.org/0000-0002-5915-478X"
   - name: Seung-Joo Lee
+    orcid: "https://orcid.org/0000-0002-9485-3121"
 companion_papers:
   - "1708.07907"
-references:
-  - doi: 10.1007/JHEP10(2017)077
 related:
   - id: list-complete-intersection-calabi-yau-three
     relation: derived from
+tags:
+  - "complete intersection Calabi-Yau"
+  - "CICY threefolds"
+  - "elliptic fibrations"
+  - "genus one fibrations"
+  - "K3 fibrations"
+  - "configuration matrices"
+  - "Hodge numbers"
+  - "second Chern class"
 badges:
   - citable
   - downloadable2

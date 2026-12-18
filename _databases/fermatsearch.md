@@ -4,18 +4,29 @@ location: "https://www.fermatsearch.org/"
 title: "FermatSearch"
 area:
   - number theory
+msc:
+  - "11A51"
+  - "11Y05"
 kind: collection
 compiled_by: community
 format:
   - HTML
+license: "none"
 related:
   - id: fermat-factoring-status
     relation: overlaps
 num_objects: 374
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A volunteer project searching for factors of Fermat numbers, with the list of known prime factors, compositeness status, range reservations and work statistics."
+contact_email: "L.Morelli@moreware.org"
 authors:
   - name: Luigi Morelli
+tags:
+  - "Fermat numbers"
+  - "Fermat factors"
+  - "k*2^n+1"
+  - "distributed computing"
+  - "Fermat primes"
 badges:
   - content_documentation
   - provenance2

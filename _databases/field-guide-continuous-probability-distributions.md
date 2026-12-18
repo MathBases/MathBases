@@ -5,6 +5,9 @@ title: "Field Guide to Continuous Probability Distributions"
 area:
   - probability
   - statistics
+msc:
+  - "60E05"
+  - "62E15"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -14,15 +17,28 @@ access:
   - PDF
 format:
   - PDF
+license: "none"
+version: "1.0.4"
+version_date: 2022-02-15
+changelog: "https://threeplusone.com/pubs/FieldGuide.pdf"
 start_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A book-length compendium of simple continuous univariate probability distributions, organised into families of special and limiting cases of a single Grand Unified Distribution."
 authors:
   - name: Gavin E. Crooks
     homepage: "https://threeplusone.com/"
+    orcid: "https://orcid.org/0000-0002-6870-7956"
 references:
   - url: "https://threeplusone.com/fieldguide"
-  - other: "ISBN 978-1-7339381-0-5"
+  - isbn: 978-1-7339381-0-5
+tags:
+  - "Grand Unified Distribution"
+  - "univariate distributions"
+  - "Pearson distributions"
+  - "gamma distribution"
+  - "beta distribution"
+  - "extreme value distributions"
+  - "random variate generation"
 badges:
   - versioned2
   - content_documentation2

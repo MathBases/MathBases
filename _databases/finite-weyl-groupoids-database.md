@@ -6,6 +6,10 @@ area:
   - quantum algebra
   - rings and algebras
   - combinatorics
+msc:
+  - "16T05"
+  - "16T20"
+  - "17B37"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,16 +19,29 @@ software:
 format:
   - GAP
 code_location: "https://github.com/vendramin/roots"
+doi: 10.5281/zenodo.15554003
+version: "1.0.0"
+version_date: 2025-05-30
+changelog: "https://github.com/vendramin/roots/releases"
 mirrors:
   - "https://doi.org/10.5281/zenodo.15554003"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "GAP files with the exceptional braidings of diagonal type of ranks 2 to 8, with scripts computing their root systems and the dimensions and defining relations of the corresponding Nichols algebras."
 authors:
   - name: Iván Angiono
+    homepage: "https://www.famaf.unc.edu.ar/~angiono/"
+    orcid: "https://orcid.org/0000-0001-8767-1648"
   - name: Leandro Vendramin
-    homepage: "https://vendramin.github.io/"
+    homepage: "https://leandrovendramin.org/"
+    orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
   - "2505.24555"
+tags:
+  - "Nichols algebras"
+  - "root systems"
+  - "Lie superalgebras"
+  - "Cartan roots"
+  - "positive characteristic"
 badges:
   - citable2
   - versioned

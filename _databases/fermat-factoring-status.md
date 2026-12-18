@@ -4,12 +4,16 @@ location: "http://www.prothsearch.com/fermat.html"
 title: "Prime factors of Fermat numbers and complete factoring status"
 area:
   - number theory
+msc:
+  - "11A51"
+  - "11Y05"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 num_objects: 375
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All known prime factors of Fermat numbers F_m. As of December 2025: 375 prime factors known,
   330 Fermat numbers known to be composite; F_0 to F_4 prime, F_5 to F_11 completely factored,
@@ -17,11 +21,17 @@ completeness: >
 short_description: "Wilfrid Keller's list of all known prime factors k*2^n+1 of Fermat numbers F_m, with discoverers and dates, and the factoring status of each F_m."
 authors:
   - name: Wilfrid Keller
+    homepage: "http://www.prothsearch.com/WKeller.html"
 related:
   - id: proth-search-page
     relation: part of
 references:
-  - paper: "W. Keller. Factors of Fermat numbers and large primes of the form k*2^n+1. Math. Comp. 41 (1983), 661-673."
+  - doi: 10.1090/S0025-5718-1983-0717710-7
+tags:
+  - "Fermat primes"
+  - "Proth numbers"
+  - "compositeness"
+  - "Fermat factors"
 badges:
   - content_documentation
   - completeness_guarantee2

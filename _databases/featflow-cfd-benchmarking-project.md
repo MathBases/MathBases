@@ -5,6 +5,10 @@ title: "FEATFLOW CFD Benchmarking Project"
 area:
   - numerical analysis
   - analysis of PDEs
+msc:
+  - "76D05"
+  - "76T10"
+  - "74F10"
 kind: collection
 compiled_by:
   - curated
@@ -12,8 +16,21 @@ compiled_by:
 access:
   - download
 verification: heuristic
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Collection of incompressible-flow benchmark configurations from the literature, such as flow around a cylinder, rising bubble, fluid-structure interaction and the MIT benchmark, with reference values"
+companion_papers:
+  - "10.1007/978-3-322-89849-4_39"
+  - "10.1002/fld.1934"
+tags:
+  - "computational fluid dynamics"
+  - "Navier-Stokes equations"
+  - "flow around a cylinder"
+  - "drag and lift coefficients"
+  - "rising bubble"
+  - "fluid-structure interaction"
+  - "incompressible flow"
+  - "DFG benchmark"
 badges:
   - downloadable
   - content_documentation2

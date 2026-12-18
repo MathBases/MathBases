@@ -4,6 +4,9 @@ location: "https://people.maths.bris.ac.uk/~maarb/papers/aliquot/"
 title: "Finite connected components of the aliquot graph"
 area:
   - number theory
+msc:
+  - "11A25"
+  - "11Y16"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,8 +15,9 @@ format:
   - plain text
   - images
 verification: conditional
+license: "none"
 start_date: 2016
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The finite connected components of the aliquot graph containing an even number below 10^9, an even
   amicable pair with smaller member below 10^14, or a known even perfect or sociable cycle with smallest
@@ -22,8 +26,16 @@ short_description: "The finite connected components of the aliquot graph for eve
 authors:
   - name: Andrew R. Booker
     homepage: "http://www.maths.bris.ac.uk/~maarb/"
+    orcid: "https://orcid.org/0000-0002-8393-5877"
 companion_papers:
   - "1610.07471"
+tags:
+  - "aliquot sequences"
+  - "sum of divisors"
+  - "amicable pairs"
+  - "sociable numbers"
+  - "perfect numbers"
+  - "Goldbach conjecture"
 badges:
   - downloadable2
   - content_documentation

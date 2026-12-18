@@ -4,21 +4,37 @@ location: "https://flatknotinfo.mcmaster.ca/"
 title: "FlatKnotInfo: Table of Flat Knot Invariants"
 area:
   - geometric topology
+msc:
+  - "57K12"
+  - "57K10"
 kind: dataset
 compiled_by: computed
 access:
   - search
+license: "none"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Flat knots with 3 to 8 crossings, classified using matchings on Lyndon words.
 short_description: "Searchable table of flat knots up to 8 crossings with diagrammatic, based-matrix, polynomial and concordance invariants."
+contact_email: "chenj293@mcmaster.ca"
 authors:
   - name: Jie Chen
   - name: Lindsay White
   - name: Hans U. Boden
+    homepage: "https://math.mcmaster.ca/~boden/"
+    orcid: "https://orcid.org/0000-0001-5516-8327"
 companion_papers:
   - "2410.00216"
+tags:
+  - "virtual knots"
+  - "Gauss codes"
+  - "based matrices"
+  - "Jones-Krushkal polynomial"
+  - "arrow polynomial"
+  - "u-polynomial"
+  - "concordance"
+  - "almost classical knots"
 badges:
   - citable
   - content_documentation

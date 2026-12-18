@@ -5,6 +5,10 @@ title: "Finite index subgroups of PSL2(Z) up to conjugacy"
 area:
   - group theory
   - number theory
+msc:
+  - "11F06"
+  - "05C85"
+  - "20H05"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,12 +17,17 @@ software:
   - GAP
 format:
   - GAP
+license: "none"
 num_objects: 16382
 num_datasets: 2
 code_location: "https://github.com/vendramin/subgroups"
+doi: 10.5281/zenodo.8113634
+version: "1.0.0"
+version_date: 2023-07-04
+changelog: "https://github.com/vendramin/subgroups/releases"
 mirrors:
   - "https://doi.org/10.5281/zenodo.8113635"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Kulkarni diagrams of all subgroups of index at most 20, up to conjugation in SL2(Z)
   and, separately, in GL2(Z).
@@ -26,10 +35,20 @@ short_description: "GAP database of Kulkarni diagrams of the finite index subgro
 authors:
   - name: Nicolás Mayorga Uruburu
   - name: Ariel Pacetti
+    orcid: "https://orcid.org/0000-0002-4539-1725"
   - name: Leandro Vendramin
-    homepage: "https://vendramin.github.io/"
+    homepage: "https://leandrovendramin.org/"
+    orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
   - "2307.01826"
+tags:
+  - "modular group"
+  - "Kulkarni diagrams"
+  - "passports"
+  - "Farey symbols"
+  - "SL2(Z)"
+  - "GL2(Z)"
+  - "conjugacy classes of subgroups"
 badges:
   - citable2
   - downloadable2

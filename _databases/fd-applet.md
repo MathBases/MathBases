@@ -4,15 +4,33 @@ location: "https://haruhisa-enomoto.github.io/fd-applet/"
 title: "FD Applet"
 area:
   - representation theory
+msc:
+  - "16G10"
+  - "16G20"
+  - "16G70"
 kind: tool
 compiled_by: computed
 license: MIT
 code_location: "https://github.com/haruhisa-enomoto/fd-applet"
+version: "0.4.0"
+version_date: 2023-07-25
+changelog: "https://haruhisa-enomoto.github.io/fd-applet/#changelog"
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An application that computes modules, subcategories and Hasse quivers for a finite-dimensional algebra given by a quiver with relations."
 authors:
   - name: Haruhisa Enomoto
+    homepage: "https://haruhisa-enomoto.github.io/"
+    orcid: "https://orcid.org/0000-0003-0644-7076"
+tags:
+  - "tau-tilting theory"
+  - "Auslander-Reiten quiver"
+  - "support tau-tilting modules"
+  - "torsion classes"
+  - "semibricks"
+  - "ICE-closed subcategories"
+  - "quiver with relations"
+  - "special biserial algebras"
 badges:
   - versioned2
   - has_license2

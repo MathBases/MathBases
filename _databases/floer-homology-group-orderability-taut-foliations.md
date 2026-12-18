@@ -4,6 +4,10 @@ location: "https://doi.org/10.7910/DVN/LCYXPO"
 title: "Floer homology, group orderability, and taut foliations of hyperbolic 3-manifolds (code and data)"
 area:
   - geometric topology
+msc:
+  - "57K31"
+  - "57R30"
+  - "20F60"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,8 +15,11 @@ access:
 license: CC0-1.0
 num_objects: 307301
 size: 212792832
+doi: 10.7910/DVN/LCYXPO
+version: "1.0"
+version_date: 2019-04-09
 start_date: 2019
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   A census of 307,301 hyperbolic rational homology 3-spheres, each a Dehn
   filling of a one-cusped hyperbolic 3-manifold with an ideal triangulation of
@@ -21,8 +28,16 @@ short_description: "Code and data testing the L-space conjecture on 307,301 hype
 authors:
   - name: Nathan Dunfield
     orcid: "https://orcid.org/0000-0002-9152-6598"
+    homepage: "https://nmd.web.illinois.edu/"
 companion_papers:
   - "1904.04628"
+tags:
+  - "L-space conjecture"
+  - "L-spaces"
+  - "left-orderable groups"
+  - "Heegaard Floer homology"
+  - "rational homology spheres"
+  - "Dehn filling"
 badges:
   - citable2
   - versioned

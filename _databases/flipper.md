@@ -4,6 +4,10 @@ location: "https://flipper.readthedocs.io/"
 title: flipper
 area:
   - geometric topology
+msc:
+  - "57K20"
+  - "37E30"
+  - "57K32"
 kind: tool
 compiled_by: computed
 access:
@@ -16,10 +20,23 @@ format:
 license: MIT
 num_datasets: 3
 code_location: "https://github.com/MarkCBell/flipper"
-last_checked: 2026-12-17
+version: "0.15.6"
+version_date: 2025-01-10
+changelog: "https://github.com/MarkCBell/flipper/blob/master/HISTORY.rst"
+last_checked: 2026-12-18
 short_description: "Python program for the action of mapping classes on laminations on punctured surfaces, shipping small censuses of pseudo-Anosov monodromies."
 authors:
   - name: Mark Bell
+    homepage: "https://markcbell.co.uk/"
+tags:
+  - "mapping class groups"
+  - "pseudo-Anosov"
+  - "laminations"
+  - "Nielsen-Thurston classification"
+  - "veering triangulations"
+  - "ideal triangulations"
+  - "dilatation"
+  - "mapping tori"
 badges:
   - citable
   - versioned

@@ -4,20 +4,33 @@ location: "https://mersennus.net/fibonacci/"
 title: "Fibonacci and Lucas factorizations"
 area:
   - number theory
+msc:
+  - "11B39"
+  - "11A51"
+  - "11Y05"
 kind: dataset
 compiled_by: community
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Known factorizations of the Fibonacci numbers F_n and Lucas numbers L_n for
   n < 10,000. Numbers not completely factored are listed in separate "holes"
   files and a list of remaining composites; the first holes are F_1427 and L_1423.
 short_description: "Tables of the known factorizations of Fibonacci and Lucas numbers F_n and L_n for n < 10,000, with lists of unfactored composites and a dated history of new factors."
+contact_email: "marin.mersennus@gmail.com"
 references:
-  - paper: "J. Brillhart, P. L. Montgomery and R. D. Silverman. Tables of Fibonacci and Lucas factorizations. Mathematics of Computation (1988), 251-260."
+  - doi: 10.1090/S0025-5718-1988-0917832-6
+  - doi: 10.1090/S0025-5718-99-00981-3
+tags:
+  - "Fibonacci numbers"
+  - "Lucas numbers"
+  - "Fibonacci primes"
+  - "Lucas primes"
+  - "primitive factors"
 badges:
   - has_labels
   - downloadable3

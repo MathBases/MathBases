@@ -4,22 +4,35 @@ location: "https://github.com/jsliacan/flagmatic"
 title: "Flagmatic"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C65"
+  - "90C22"
 kind: tool
 format:
   - JSON
 software:
   - SageMath
 verification: certified
+license: "BSD-2-Clause"
 code_location: "https://github.com/jsliacan/flagmatic"
 references:
   - url: "https://github.com/emil79/flagmatic"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A SageMath package for flag algebra computations of Turán-type density bounds, with certificates for a number of graph problems and a checker for them."
 authors:
   - name: Emil R. Vaughan
   - name: Jakub Sliačan
 companion_papers:
   - "1706.02612"
+tags:
+  - "flag algebras"
+  - "Turán density"
+  - "extremal graph theory"
+  - "semidefinite programming"
+  - "hypergraphs"
+  - "stability"
+  - "certificates"
 badges:
   - has_code
   - content_documentation

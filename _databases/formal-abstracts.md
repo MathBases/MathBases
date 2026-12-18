@@ -5,6 +5,9 @@ title: "Formal Abstracts"
 area:
   - logic
   - group theory
+msc:
+  - "68V20"
+  - "03B35"
 kind: knowledge base
 compiled_by: curated
 software:
@@ -17,9 +20,19 @@ end_date: 2019
 code_location: "https://github.com/formalabstracts/formalabstracts"
 authors:
   - name: Thomas Hales
-    homepage: "https://sites.google.com/site/thalespitt/"
-last_checked: 2026-12-17
+    homepage: "https://www.mathematics.pitt.edu/people/thomas-hales"
+last_checked: 2026-12-18
 short_description: "Project started by Thomas Hales in 2017 to state the main results of mathematical papers formally in Lean, without proofs; its repository holds early experiments."
+references:
+  - url: "https://jiggerwit.wordpress.com/2018/03/28/formal-abstracts-in-mathematics/"
+  - url: "https://jiggerwit.wordpress.com/2018/04/09/formal-abstracts-a-long-term-vision/"
+tags:
+  - "fabstracts"
+  - "formalization"
+  - "finite simple groups"
+  - "sporadic groups"
+  - "Monster group"
+  - "machine-readable mathematics"
 badges:
   - has_license2
   - content_documentation

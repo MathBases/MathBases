@@ -5,6 +5,9 @@ title: "AtlasRep: a GAP interface to the ATLAS of Group Representations"
 area:
   - group theory
   - representation theory
+msc:
+  - "20D05"
+  - "20C20"
 kind: tool
 compiled_by: computed
 access:
@@ -14,16 +17,29 @@ software:
   - GAP
 format:
   - JSON
+license: "GPL-3.0-or-later"
 version: "2.1.12"
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "GAP package giving access, from inside GAP, to the permutation and matrix representations of almost simple groups and the programs for their maximal subgroups held in the ATLAS of Group Representations."
 authors:
   - name: Thomas Breuer
+    homepage: "https://www.math.rwth-aachen.de/~Thomas.Breuer/"
   - name: Simon Nickerson
 related:
   - id: finite-group-representations
     relation: overlaps
+version_date: 2026-08-19
+changelog: "https://www.math.rwth-aachen.de/~Thomas.Breuer/atlasrep/doc/chap1.html#sect:news"
+start_date: 2001-04-03
+contact_email: "R.A.Wilson@qmul.ac.uk"
+tags:
+  - "almost simple groups"
+  - "maximal subgroups"
+  - "permutation representations"
+  - "matrix representations"
+  - "straight line programs"
+  - "standard generators"
 badges:
   - versioned
   - cas_connection2

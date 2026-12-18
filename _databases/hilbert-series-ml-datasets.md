@@ -5,6 +5,10 @@ title: "HilbertSeriesML: datasets of generated and real Hilbert series"
 area:
   - algebraic geometry
   - commutative algebra
+msc:
+  - "13D40"
+  - "14J45"
+  - "68T07"
 kind: dataset
 compiled_by: computed
 access:
@@ -24,15 +28,30 @@ last_checked: 2026-12-18
 short_description: "Generated Hilbert series of graded rings, as coefficient lists with the embedding weights, dimension and Gorenstein index that produced them, alongside real Hilbert series of Fano 3-folds from the Graded Ring Database, built for machine-learning experiments."
 authors:
   - name: Jiakang Bao
+    orcid: "https://orcid.org/0000-0002-9583-1696"
   - name: Yang-Hui He
+    homepage: "https://lims.ac.uk/yang-hui-he/"
+    orcid: "https://orcid.org/0000-0002-0787-8380"
   - name: Edward Hirst
+    homepage: "https://edhirst.github.io/personal-website/"
+    orcid: "https://orcid.org/0000-0003-1699-4399"
   - name: Johannes Hofscheier
+    homepage: "https://www.johannes-hofscheier.de/"
+    orcid: "https://orcid.org/0000-0001-8642-3984"
   - name: Alexander Kasprzyk
+    homepage: "https://kasprzyk.work/"
+    orcid: "https://orcid.org/0000-0003-2340-5257"
   - name: Suvajit Majumder
+    orcid: "https://orcid.org/0000-0001-9861-2934"
 companion_papers:
   - "2103.13436"
-references:
-  - doi: 10.1016/j.physletb.2022.136966
+tags:
+  - "machine learning"
+  - "graded rings"
+  - "Gorenstein index"
+  - "Fano 3-folds"
+  - "complete intersections"
+  - "GRDB"
 badges:
   - citable
   - downloadable2

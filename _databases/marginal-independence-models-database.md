@@ -6,6 +6,10 @@ area:
   - statistics
   - algebraic geometry
   - combinatorics
+msc:
+  - "62R01"
+  - "13P25"
+  - "14M25"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,6 +19,7 @@ software:
   - Julia
 format:
   - plain text
+license: "none"
 code_location: "https://github.com/taboege/CI-models-from-graphs"
 mirrors:
   - "https://github.com/taboege/CI-models-from-graphs/tree/master/DATA"
@@ -31,18 +36,24 @@ short_description: "For every simplicial complex on up to six vertices, the tori
 contact_email: "tobias.boege@mis.mpg.de"
 authors:
   - name: Tobias Boege
+    homepage: "https://taboege.de/"
+    orcid: "https://orcid.org/0000-0001-7284-1827"
   - name: Sonja Petrović
+    homepage: "http://math.iit.edu/~spetrov1/"
+    orcid: "https://orcid.org/0000-0002-4784-4169"
   - name: Bernd Sturmfels
+    homepage: "https://math.berkeley.edu/~bernd/"
 companion_papers:
   - "2112.10287"
   - "10.1145/3476446.3536193"
 tags:
-  - "marginal independence"
   - "toric ideals"
   - "simplicial complexes"
   - "ML degree"
   - "ED degree"
   - "matroids"
+  - "maximum likelihood degree"
+  - "Euclidean distance degree"
 badges:
   - downloadable2
   - has_code

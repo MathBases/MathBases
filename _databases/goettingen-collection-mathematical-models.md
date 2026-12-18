@@ -7,6 +7,9 @@ area:
   - history and overview
   - algebraic geometry
   - differential geometry
+msc:
+  - "01A55"
+  - "97U60"
 kind: gallery
 compiled_by: curated
 audience:
@@ -14,6 +17,8 @@ audience:
   - research
 access:
   - search
+license: "CC0-1.0"
+license_note: "Object metadata is CC0; images carry per-object terms (public domain, CC BY, CC BY-SA or rights reserved)."
 searchable: true
 mirrors:
   - "https://web.archive.org/web/20260812211043/https://sammlungen.uni-goettingen.de/sammlung/slg_1017/"
@@ -24,8 +29,13 @@ authors:
     type: organization
 contact_email: modellsammlung@uni-goettingen.de
 references:
-  - url: "http://modellsammlung.uni-goettingen.de/"
   - url: "https://web.archive.org/web/20241220135642/http://www.math.uni-goettingen.de/historisches/modelcollection.html"
+  - url: "http://web.archive.org/web/20261017154813/http://modellsammlung.uni-goettingen.de/"
+tags:
+  - "plaster models"
+  - "Modellsammlung"
+  - "calculating machines"
+  - "kinematic models"
 badges:
   - content_documentation
 ---

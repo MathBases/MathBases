@@ -5,6 +5,8 @@ title: "Census of cubic vertex-transitive graphs in graph6"
 area:
   - combinatorics
   - group theory
+msc:
+  - "05C25"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,6 +15,7 @@ format:
   - graph6
 software:
   - SageMath
+license: "none"
 size: 294295479
 start_date: 2020-09
 date_added: 2026-12-18
@@ -22,6 +25,7 @@ short_description: "The Potočnik-Spiga-Verret census of connected cubic vertex-
 authors:
   - name: Krystal Guo
     homepage: "http://krystalguo.com/"
+    orcid: "https://orcid.org/0000-0001-8776-537X"
 companion_papers:
   - "1201.5317"
 related:
@@ -30,8 +34,10 @@ related:
   - id: graphs-prescribed-symmetry-type
     relation: overlaps
 references:
-  - url: "http://staff.matapp.unimib.it/~spiga/census.html"
   - arxiv: "1010.2546"
+  - url: "http://web.archive.org/web/20250714142120/https://staff.matapp.unimib.it/~spiga/census.html"
+tags:
+  - "3-valent graphs"
 badges:
   - downloadable2
   - completeness_guarantee

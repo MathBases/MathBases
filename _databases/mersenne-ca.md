@@ -4,6 +4,9 @@ location: "https://www.mersenne.ca/"
 title: "mersenne.ca"
 area:
   - number theory
+msc:
+  - "11A41"
+  - "11Y05"
 kind: dataset
 compiled_by: community
 access:
@@ -13,6 +16,7 @@ format:
   - SQL
   - plain text
   - JSON
+license: "none"
 searchable: true
 date_added: 2026-12-18
 last_checked: 2026-12-18
@@ -22,9 +26,19 @@ authors:
 related:
   - id: gimps-great-internet-mersenne-prime-search
     relation: derived from
+contact_email: "james@mersenne.ca"
 references:
   - url: "https://www.mersenne.ca/export/"
   - url: "https://rieselprime.de/ziki/James_Heinrich"
+tags:
+  - "GIMPS"
+  - "PrimeNet"
+  - "trial factoring"
+  - "P-1"
+  - "ECM"
+  - "aliquot sequences"
+  - "Fermat factors"
+  - "Lucas-Lehmer"
 badges:
   - downloadable2
   - provenance

@@ -5,6 +5,10 @@ title: "Hilbert functions of chopped ideals: certificates for the Expected Syzyg
 area:
   - algebraic geometry
   - commutative algebra
+msc:
+  - "13D02"
+  - "14N07"
+  - "13C40"
 kind: dataset
 compiled_by: computed
 access:
@@ -31,14 +35,18 @@ short_description: "Macaulay2-checkable certificates, one per case, verifying th
 contact_email: "kayser@mis.mpg.de"
 authors:
   - name: Fulvio Gesmundo
+    homepage: "https://fulges.github.io/"
+    orcid: "https://orcid.org/0000-0001-6402-021X"
   - name: Leonie Kayser
+    homepage: "https://leokayser.github.io/"
+    orcid: "https://orcid.org/0000-0002-4749-4920"
   - name: Simon Telen
+    homepage: "https://simontelen.webnode.page/"
+    orcid: "https://orcid.org/0000-0002-3459-5845"
 companion_papers:
   - "2307.02560"
   - "10.1016/j.jalgebra.2024.11.017"
 tags:
-  - "chopped ideals"
-  - "Hilbert function"
   - "points in projective space"
   - "symmetric tensor decomposition"
 badges:

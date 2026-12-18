@@ -5,21 +5,37 @@ title: "A Compendium of BBP-Type Formulas for Mathematical Constants"
 area:
   - number theory
   - classical analysis and ODEs
+msc:
+  - "11Y60"
 kind: collection
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
 version_date: 2023-04-08
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "David H. Bailey's catalogue of known BBP-type (digit-extraction) series for constants such as π, log 2, π², Catalan's constant and ζ(3), in binary, ternary and other bases, with sources."
 authors:
   - name: David H. Bailey
+    homepage: "https://www.davidhbailey.com/"
+    orcid: "https://orcid.org/0000-0002-7574-8342"
 related:
   - id: inverse-symbolic-calculator
     relation: overlaps
+contact_email: "dhbailey@lbl.gov"
+references:
+  - doi: 10.1090/S0025-5718-97-00856-9
+tags:
+  - "Bailey-Borwein-Plouffe formula"
+  - "digit extraction"
+  - "pi"
+  - "PSLQ"
+  - "integer relation"
+  - "polylogarithmic constants"
+  - "Catalan's constant"
 badges:
   - versioned
   - content_documentation

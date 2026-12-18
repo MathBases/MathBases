@@ -5,6 +5,9 @@ title: "Landau discriminants of Feynman diagrams"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "81Q30"
+  - "81T18"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,6 +17,7 @@ software:
   - Macaulay2
 format:
   - plain text
+license: "none"
 start_date: 2021
 date_added: 2026-12-18
 last_checked: 2026-12-18
@@ -21,14 +25,18 @@ related:
   - id: mathrepo
     relation: part of
 short_description: "Components of the Landau discriminants of Feynman diagrams up to three loops, among them the envelope and double box diagrams, computed numerically with the Julia package Landau.jl."
+contact_email: "Simon.Telen@mis.mpg.de"
 authors:
   - name: Sebastian Mizera
+    homepage: "https://smizera.com/"
+    orcid: "https://orcid.org/0000-0002-8066-5891"
   - name: Simon Telen
+    homepage: "https://simontelen.webnode.page/"
+    orcid: "https://orcid.org/0000-0002-3459-5845"
 companion_papers:
   - "2109.08036"
   - "10.1007/JHEP08(2022)200"
 tags:
-  - "Landau discriminant"
   - "Feynman integrals"
   - "homotopy continuation"
   - "scattering amplitudes"

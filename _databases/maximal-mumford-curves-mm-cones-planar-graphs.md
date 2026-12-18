@@ -5,6 +5,10 @@ title: "MM-cones of planar trivalent graphs of genus at most 7"
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14T10"
+  - "14P10"
+  - "14H15"
 kind: dataset
 compiled_by: computed
 access:
@@ -28,16 +32,21 @@ short_description: "For each planar trivalent 3-connected graph of genus 3 to 7,
 contact_email: "raluca_vlad@brown.edu"
 authors:
   - name: Mario Kummer
+    homepage: "https://tu-dresden.de/mn/math/geometrie/kummer"
+    orcid: "https://orcid.org/0000-0001-6378-4808"
   - name: Bernd Sturmfels
+    homepage: "https://math.berkeley.edu/~bernd/"
   - name: Raluca Vlad
+    homepage: "https://sites.google.com/brown.edu/raluca-vlad"
+    orcid: "https://orcid.org/0009-0009-4410-5385"
 companion_papers:
   - "2404.11838"
 tags:
   - "maximal Mumford curves"
   - "graph curves"
   - "canonical curves"
-  - "trivalent graphs"
   - "real algebraic curves"
+  - "Hilbert scheme"
 badges:
   - downloadable2
   - has_license2

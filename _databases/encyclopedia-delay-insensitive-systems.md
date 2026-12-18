@@ -4,16 +4,33 @@ location: "https://edis.win.tue.nl/edis.html"
 title: "Encyclopedia of Delay-Insensitive Systems (EDIS)"
 area:
   - logic
+msc:
+  - "68Q85"
+  - "94C11"
 kind: knowledge base
 compiled_by: curated
+license: "none"
+version_date: 1998-10-19
+changelog: "https://edis.win.tue.nl/new.html"
 start_date: 1995
 end_date: 1998
 date_added: 2026-12-18
 last_checked: 2026-12-18
 short_description: "A hypertext encyclopedia of delay-insensitive system types, such as joins, merges, arbiters and decision-waits, each with formal specifications, properties, implementations and generalizations."
+contact_email: "Tom.Verhoeff@acm.org"
 authors:
   - name: Tom Verhoeff
-    email: Tom.Verhoeff@acm.org
+    homepage: "https://wstomv.win.tue.nl/"
+    orcid: "https://orcid.org/0000-0002-5114-5985"
+tags:
+  - "DI systems"
+  - "asynchronous circuits"
+  - "arbiters"
+  - "Decision-Wait"
+  - "state graphs"
+  - "DI decompositions"
+  - "XDI model"
+  - "DI Algebra"
 badges:
   - has_labels
   - content_documentation2

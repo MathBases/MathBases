@@ -5,6 +5,9 @@ title: "AC-Solver: Miller-Schupp presentations and Andrews-Curtis trivialization
 area:
   - group theory
   - geometric topology
+msc:
+  - "20F05"
+  - "57M05"
 kind: dataset
 compiled_by: computed
 access:
@@ -25,18 +28,26 @@ completeness: >
 short_description: "About 1,200 balanced presentations of the trivial group from the Miller-Schupp family, with those shown Andrews-Curtis trivial by greedy and breadth-first search and the AC move sequences found, from a reinforcement-learning study of the Andrews-Curtis conjecture."
 authors:
   - name: Ali Shehper
+    orcid: "https://orcid.org/0000-0002-3440-1721"
   - name: Anibal M. Medina-Mardones
+    homepage: "https://www.medina-mardones.com/"
+    orcid: "https://orcid.org/0000-0002-0905-262X"
   - name: Bartłomiej Lewandowski
+    orcid: "https://orcid.org/0009-0006-5388-3961"
   - name: Angus Gruen
+    orcid: "https://orcid.org/0000-0003-0284-009X"
   - name: Piotr Kucharski
+    orcid: "https://orcid.org/0000-0002-9599-5658"
   - name: Sergei Gukov
+    homepage: "https://gukov.caltech.edu/"
+    orcid: "https://orcid.org/0000-0002-9486-1762"
 companion_papers:
   - "2408.15332"
 tags:
   - "balanced presentations"
-  - "Miller-Schupp presentations"
   - "AC moves"
   - "trivial group"
+  - "reinforcement learning"
 badges:
   - citable
   - downloadable2

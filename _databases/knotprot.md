@@ -4,6 +4,9 @@ location: "https://knotprot.cent.uw.edu.pl/"
 title: "KnotProt 2.0"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "92C40"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,12 +15,17 @@ access:
   - API
 format:
   - plain text
+license: "none"
+version: "2.0"
 date_added: 2026-12-18
 last_checked: 2026-12-18
 searchable: true
 short_description: "A database of protein chains from the Protein Data Bank that form knots, slipknots and knotoids, with the knot type of every subchain recorded in a knotting fingerprint."
+contact_email: "jsulkowska@cent.uw.edu.pl"
 authors:
   - name: Joanna I. Sulkowska
+    homepage: "https://jsulkowska.cent.uw.edu.pl/"
+    orcid: "https://orcid.org/0000-0003-2452-0724"
   - name: Interdisciplinary Laboratory of Biological Systems Modelling, University of Warsaw
     type: organization
 companion_papers:
@@ -26,6 +34,15 @@ companion_papers:
 references:
   - doi: 10.1073/pnas.1205918109
   - doi: 10.1093/bioinformatics/bty365
+tags:
+  - "knotted proteins"
+  - "slipknots"
+  - "knotoids"
+  - "Protein Data Bank"
+  - "knotting fingerprint"
+  - "cysteine knots"
+  - "Alexander polynomial"
+  - "entanglement"
 badges:
   - citable
   - downloadable

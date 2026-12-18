@@ -6,6 +6,9 @@ area:
   - geometric topology
   - combinatorics
   - number theory
+msc:
+  - "30F40"
+  - "11B57"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,6 +17,7 @@ software:
   - Mathematica
 format:
   - Mathematica
+license: "none"
 code_location: "https://github.com/aelzenaar/riley/"
 start_date: 2022
 date_added: 2026-12-18
@@ -23,18 +27,23 @@ related:
   - id: mathrepo
     relation: part of
 short_description: "The elliptic Farey polynomials, trace polynomials of Farey words that coordinatise the Riley slice of two-generator Kleinian groups, for all p/q in (0,1] with q at most 10, with Mathematica code and pictures of their zero sets."
+contact_email: "elzenaar@mis.mpg.de"
 authors:
   - name: Alex Elzenaar
+    homepage: "https://aelzenaar.github.io/"
+    orcid: "https://orcid.org/0000-0002-3047-8529"
   - name: Gaven Martin
+    orcid: "https://orcid.org/0000-0002-9395-5855"
   - name: Jeroen Schillewaert
+    orcid: "https://orcid.org/0000-0002-5234-1312"
 companion_papers:
   - "2204.08076"
   - "10.4171/GGD/832"
 tags:
-  - "Farey polynomials"
   - "Kleinian groups"
   - "Riley slice"
   - "trace polynomials"
+  - "Farey words"
 badges:
   - downloadable2
   - has_code

@@ -4,6 +4,10 @@ location: "https://github.com/ashallue/CarmichaelAlgorithms"
 title: "CarmichaelAlgorithms: tabulating Carmichael numbers to 10^24"
 area:
   - number theory
+msc:
+  - "11Y16"
+  - "11Y11"
+  - "11A51"
 kind: tool
 compiled_by: computed
 code_location: "https://github.com/ashallue/CarmichaelAlgorithms"
@@ -14,6 +18,7 @@ short_description: "C++ code by Shallue and Webster that tests whether n is a Ca
 authors:
   - name: Andrew Shallue
   - name: Jonathan Webster
+    orcid: "https://orcid.org/0009-0000-0809-9867"
 companion_papers:
   - "2506.09903"
 references:
@@ -22,6 +27,7 @@ references:
 tags:
   - "A002997"
   - "Korselt's criterion"
+  - "preproducts"
 badges:
   - has_code2
 ---

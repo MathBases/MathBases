@@ -5,6 +5,9 @@ title: "Clusters of points in three-dimensional space with minimal Lennard-Jones
 area:
   - metric geometry
   - mathematical physics
+msc:
+  - "52C17"
+  - "82D80"
 kind: record table
 compiled_by: computed
 access:
@@ -12,18 +15,23 @@ access:
 format:
   - plain text
 verification: heuristic
+license: "none"
 num_objects: 72
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The best arrangements found by Hardin and Sloane of n = 4 to 75 points in 3 dimensions minimising the Lennard-Jones potential, with coordinates."
 authors:
   - name: R. H. Hardin
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
 related:
   - id: cambridge-energy-landscape-database
     relation: superseded by
 references:
   - doi: "10.1007/BF02570704"
+tags:
+  - "global optimization"
+  - "hard spheres"
 badges:
   - downloadable2
   - content_documentation

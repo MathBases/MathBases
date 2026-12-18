@@ -6,6 +6,10 @@ area:
   - number theory
   - algebraic geometry
   - group theory
+msc:
+  - "14J29"
+  - "11F06"
+  - "11F11"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,18 +20,31 @@ format:
   - JSON
   - CSV
   - Magma
+license: "MIT"
 related:
   - id: cummins-pauli
     relation: derived from
   - id: lmfdb
     relation: derived from
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Enumerations of congruence and noncongruence subgroup classes of SL2(Z), their adelic lifts and related checks, accompanying a study of maximal surfaces of geometric genus 2."
 authors:
   - name: Asher Auel
+    homepage: "https://math.dartmouth.edu/~auel/"
+    orcid: "https://orcid.org/0009-0009-0659-3082"
   - name: Adam Logan
+    orcid: "https://orcid.org/0000-0001-6157-3521"
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
+tags:
+  - "congruence subgroups"
+  - "noncongruence subgroups"
+  - "SL2(Z)"
+  - "modular curves"
+  - "K3 surfaces"
+  - "adelic lifts"
 badges:
   - citable
   - downloadable2

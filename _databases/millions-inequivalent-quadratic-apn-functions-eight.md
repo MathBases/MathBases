@@ -5,6 +5,9 @@ title: "Millions of inequivalent quadratic APN functions in eight variables"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94D10"
+  - "94A60"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +17,11 @@ format:
 license: CC-BY-4.0
 num_objects: 3775599
 size: 3400000000
+doi: 10.5281/zenodo.16752427
+version: "v1"
+version_date: 2025-08-07
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   New quadratic APN functions in dimension eight, pairwise EA-inequivalent;
   not a complete classification (the authors estimate about six million
@@ -24,16 +30,27 @@ short_description: "Look-up tables of 3,775,599 new pairwise EA-inequivalent qua
 authors:
   - name: Christof Beierle
     orcid: "https://orcid.org/0000-0002-5558-0722"
+    homepage: "https://informatik.rub.de/symcrypt/personen/beierle/"
   - name: Philippe Langevin
     orcid: "https://orcid.org/0000-0002-3661-048X"
+    homepage: "https://langevin.univ-tln.fr/"
   - name: Gregor Leander
     orcid: "https://orcid.org/0000-0002-2579-8587"
+    homepage: "https://informatik.rub.de/symcrypt/personen/leander/"
   - name: Alexandr Polujan
     orcid: "https://orcid.org/0000-0002-0461-4793"
+    homepage: "https://informatik.rub.de/symcrypt/dr-alexandr-polujan/"
   - name: Shahram Rasoolzadeh
     orcid: "https://orcid.org/0000-0001-6848-2227"
+    homepage: "https://informatik.rub.de/symcrypt/personen/rasoolzadeh/"
 companion_papers:
   - "2508.04644"
+tags:
+  - "almost perfect nonlinear"
+  - "vectorial Boolean functions"
+  - "differential uniformity"
+  - "EA-equivalence"
+  - "look-up tables"
 badges:
   - citable2
   - versioned

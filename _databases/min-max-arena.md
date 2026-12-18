@@ -5,6 +5,9 @@ title: "MinMax Arena"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C15"
+  - "52C10"
 kind: record table
 compiled_by: community
 audience:
@@ -25,7 +28,16 @@ related:
     relation: overlaps
   - id: erichs-packing-center
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+tags:
+  - "packing"
+  - "covering"
+  - "circle packing"
+  - "Heilbronn problem"
+  - "moving sofa"
+  - "sum of radii"
+  - "Riesz energy"
+  - "autocorrelation"
 badges:
   - has_labels
   - downloadable2

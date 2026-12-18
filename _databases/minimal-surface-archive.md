@@ -4,6 +4,8 @@ location: "https://minimal.sitehost.iu.edu/archive/index.html"
 title: "Minimal Surface Archive"
 area:
   - differential geometry
+msc:
+  - "53A10"
 kind: gallery
 compiled_by: curated
 audience:
@@ -15,6 +17,7 @@ format:
   - images
   - Mathematica
 num_objects: 150
+end_date: 2013-09
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20250601193018/https://minimal.sitehost.iu.edu/archive/index.html"
@@ -22,8 +25,17 @@ last_checked: 2026-12-17
 short_description: "About 150 minimal surfaces with descriptions, historical notes and rendered images, many with Mathematica notebooks for generating them."
 authors:
   - name: Matthias Weber
+    homepage: "https://math.indiana.edu/about/faculty/weber-matthias.html"
+    orcid: "https://orcid.org/0000-0003-2691-2203"
 references:
   - url: "https://minimalsurfaces.blog/home/repository/"
+tags:
+  - "triply periodic minimal surfaces"
+  - "Björling surfaces"
+  - "punctured spheres"
+  - "punctured tori"
+  - "non-orientable surfaces"
+  - "harmonic surfaces"
 badges:
   - has_license
   - content_documentation

@@ -5,6 +5,9 @@ title: "Minimal Cayley graphs on 2 to 511 vertices"
 area:
   - combinatorics
   - group theory
+msc:
+  - "05C25"
+  - "05C30"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,7 +22,7 @@ is_compressed: true
 start_date: 2025
 mirrors:
   - "https://atlas.graphsym.net/MinCay/mincay_2_511.tar.gz"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All minimal Cayley graphs on 2 to 511 vertices (33645009 graphs). The main record holds every order except 384;
   the 24327615 graphs of order 384 are in a separate record.
@@ -27,17 +30,26 @@ short_description: "Complete list of minimal Cayley graphs (Cayley graphs whose 
 authors:
   - name: Rhys John Evans
     orcid: "https://orcid.org/0000-0002-2837-582X"
+    homepage: "https://rhysje00.github.io/"
   - name: Kolja Knauer
     orcid: "https://orcid.org/0000-0002-8151-2184"
+    homepage: "https://www.ub.edu/comb/koljaknauer/"
   - name: Primož Potočnik
     orcid: "https://orcid.org/0000-0001-5028-3545"
+    homepage: "https://primoz.potocnik.xyz/"
 references:
-  - doi: "10.5281/zenodo.15721425"
   - url: "https://graphsym.net/"
   - url: "https://houseofgraphs.org/meta-directory/minimal-cayley"
+  - doi: 10.5281/zenodo.15721424
 related:
   - id: house-graphs
     relation: overlaps
+doi: 10.5281/zenodo.15704802
+version: "0.1"
+version_date: 2025-06-30
+tags:
+  - "minimal generating sets"
+  - "vertex-transitive graphs"
 badges:
   - citable2
   - versioned

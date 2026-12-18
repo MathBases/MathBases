@@ -4,25 +4,40 @@ location: "https://miplib.zib.de/"
 title: "MIPLIB 2017 - The Mixed Integer Programming Library"
 area:
   - optimization and control
+msc:
+  - "90C11"
+  - "90C10"
+  - "90C06"
 kind: record table
 compiled_by:
   - curated
   - community
 access:
   - download
+license: "none"
 num_objects: 1065
 size: 3500000000
 is_compressed: true
+changelog: "https://miplib.zib.de/CHANGELOG.html"
+start_date: 2017
 contact_email: miplibsolutions@zib.de
 authors:
   - name: Ambros Gleixner
     homepage: "https://www.zib.de/gleixner"
+    orcid: "https://orcid.org/0000-0003-0391-5903"
   - name: Mark Turner
     homepage: "https://www.zib.de/de/members/turner"
+    orcid: "https://orcid.org/0000-0001-7270-1496"
 companion_papers:
   - "10.1007/s12532-020-00194-3"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The sixth edition of the standard library of mixed integer programming instances, with 1065 instances, a 240-instance benchmark set, and best known solutions updated as records fall."
+tags:
+  - "MIP"
+  - "benchmark"
+  - "test instances"
+  - "open instances"
+  - "linear optimization"
 badges:
   - citable
   - versioned2

@@ -4,6 +4,8 @@ location: "https://home.hiroshima-u.ac.jp/fujimori/min_inR3.html"
 title: "Minimal Surfaces in R^3 (Minimal Surface Gallery)"
 area:
   - differential geometry
+msc:
+  - "53A10"
 kind: gallery
 compiled_by: curated
 audience:
@@ -11,11 +13,23 @@ audience:
   - education
 format:
   - HTML
+license: "none"
 num_objects: 29
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Gallery of 29 classical and recent minimal surfaces in R^3, with Weierstrass data and, for most, an interactive 3D model."
 authors:
   - name: Shoichi Fujimori
+    homepage: "https://home.hiroshima-u.ac.jp/fujimori/"
+    orcid: "https://orcid.org/0000-0003-3477-228X"
+tags:
+  - "Weierstrass representation"
+  - "catenoid"
+  - "helicoid"
+  - "Scherk surface"
+  - "Enneper surface"
+  - "Costa-Hoffman-Meeks surface"
+  - "triply periodic"
+  - "Euclidean space"
 badges:
   - content_documentation2
 ---

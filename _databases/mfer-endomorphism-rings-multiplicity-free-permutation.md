@@ -5,6 +5,9 @@ title: "mfer: Endomorphism Rings of Multiplicity-Free Permutation Modules of the
 area:
   - group theory
   - representation theory
+msc:
+  - "20C34"
+  - "20D08"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,6 +19,7 @@ format:
   - PDF
   - JSON
   - HTML
+license: "none"
 start_date: 2008
 related:
   - id: multiplicity-free-permutation-characters-sporadic-groups
@@ -26,8 +30,18 @@ authors:
   - name: Ines Höhler
   - name: Jürgen Müller
     homepage: "https://www.math.rwth-aachen.de/~Juergen.Mueller/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Character tables of the endomorphism rings of the multiplicity-free permutation modules of the sporadic simple groups and their cyclic and bicyclic extensions."
+companion_papers:
+  - "10.1016/j.jalgebra.2008.01.040"
+references:
+  - doi: 10.1080/00927879608825701
+tags:
+  - "character tables"
+  - "permutation characters"
+  - "collapsed adjacency matrices"
+  - "orbital graphs"
+  - "Monster"
 badges:
   - downloadable
   - cas_connection

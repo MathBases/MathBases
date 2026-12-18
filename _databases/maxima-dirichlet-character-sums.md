@@ -4,17 +4,25 @@ location: "http://jbober.org/data/character_sums/"
 title: "Computations of maxima of character sums"
 area:
   - number theory
+msc:
+  - "11L40"
+  - "11Y35"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
   - images
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Histograms and quantile tables of the normalized maximum M(chi)/sqrt(q) of character sums over all Dirichlet characters modulo primes q from 67 to 1749073."
 authors:
   - name: Jonathan Bober
+    homepage: "http://jbober.org/"
 companion_papers:
   - "1110.0078"
+tags:
+  - "Dirichlet characters"
+  - "quantiles"
 badges:
   - content_documentation
 ---

@@ -5,6 +5,9 @@ title: "Minimal energy arrangements of points on a sphere"
 area:
   - metric geometry
   - mathematical physics
+msc:
+  - "31C20"
+  - "52C17"
 kind: record table
 compiled_by: computed
 access:
@@ -12,20 +15,27 @@ access:
 format:
   - plain text
 verification: heuristic
+license: "none"
 num_objects: 133
 end_date: 1997
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Putatively optimal arrangements of n points on the sphere in 3 dimensions minimising the Coulomb (1/r) energy, for n = 4 to 132 and a few larger n, with coordinates."
 authors:
   - name: R. H. Hardin
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
   - name: W. D. Smith
 related:
   - id: cambridge-energy-landscape-database
     relation: superseded by
 references:
   - paper: "R. H. Hardin, N. J. A. Sloane and W. D. Smith. Spherical Codes. Book in preparation."
+tags:
+  - "Thomson problem"
+  - "Coulomb energy"
+  - "electrons"
+  - "spherical codes"
 badges:
   - downloadable2
   - content_documentation

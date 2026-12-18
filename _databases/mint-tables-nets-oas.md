@@ -6,22 +6,38 @@ area:
   - combinatorics
   - information theory
   - numerical analysis
+msc:
+  - "11K38"
+  - "05B15"
+  - "94B65"
 kind: record table
 compiled_by:
   - curated
   - computed
 access:
   - search
+license: "none"
+start_date: 2004
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Online database of the best known bounds on the parameters of (t, m, s)-nets, (t, s)-sequences, orthogonal arrays, linear codes and ordered orthogonal arrays, with the derivation of each bound."
 contact_email: mint@sbg.ac.at
 authors:
   - name: Rudolf Schürer
   - name: Wolfgang Ch. Schmid
+    homepage: "https://www.plus.ac.at/mathematik/fachbereich/team/schmid-wolfgang/"
 companion_papers:
   - "10.1007/3-540-31186-6_28"
   - "10.1016/j.matcom.2007.09.010"
+tags:
+  - "(t,m,s)-nets"
+  - "(t,s)-sequences"
+  - "digital nets"
+  - "orthogonal arrays"
+  - "ordered orthogonal arrays"
+  - "linear codes"
+  - "quasi-Monte Carlo"
+  - "propagation rules"
 badges:
   - content_documentation2
   - provenance3

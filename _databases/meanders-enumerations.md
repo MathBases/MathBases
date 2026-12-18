@@ -4,18 +4,22 @@ location: "https://github.com/IwanJensen/Meanders"
 title: Meanders enumerations (Jensen)
 area:
   - combinatorics
+msc:
+  - "05A15"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 2
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Exact counts of closed and open plane meanders, one series per file."
 authors:
   - name: Iwan Jensen
+    orcid: "https://orcid.org/0000-0001-6618-8470"
 badges:
   - downloadable2
   - collaborative

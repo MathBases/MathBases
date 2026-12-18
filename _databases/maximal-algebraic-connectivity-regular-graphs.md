@@ -5,6 +5,10 @@ title: "Maximally connected regular graphs of given diameter"
 area:
   - combinatorics
   - spectral theory
+msc:
+  - "05C50"
+  - "05C35"
+  - "05C40"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,19 +16,33 @@ access:
 format:
   - graph6
   - plain text
+license: "none"
 num_objects: 495
 code_location: "https://www.mathstat.dal.ca/~tkolokol/maxgraphs/code/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "d-regular graphs of diameter D that attain the upper bound on algebraic connectivity, in graph6 and edge-list form, with the C search code and the paper."
 authors:
   - name: Geoffrey Exoo
+    homepage: "https://cs.indstate.edu/ge/"
+    orcid: "https://orcid.org/0000-0003-2023-8887"
   - name: Theodore Kolokolnikov
-  - name: Jeanette Janssen
+    homepage: "https://www.mathstat.dal.ca/~tkolokol/"
+  - name: Jeannette Janssen
+    homepage: "https://www.mathstat.dal.ca/~janssen/"
+    orcid: "https://orcid.org/0000-0002-0322-7855"
   - name: Timothy Salamon
 companion_papers:
   - "2307.07308"
 references:
   - doi: 10.1002/jgt.23146
+tags:
+  - "algebraic connectivity"
+  - "spectral gap"
+  - "Laplacian eigenvalues"
+  - "cubic graphs"
+  - "girth"
+  - "Alon-Boppana bound"
+  - "Moore graphs"
 badges:
   - downloadable2
   - has_code

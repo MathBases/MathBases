@@ -4,6 +4,9 @@ location: "https://huggingface.co/datasets/l3lab/miniCTX"
 title: "miniCTX"
 area:
   - logic
+msc:
+  - "68V15"
+  - "68T07"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,15 +18,27 @@ format:
   - Lean
 license: Apache-2.0
 num_datasets: 7
+code_location: "https://github.com/cmu-l3/ntp-toolkit"
 start_date: 2024
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark of theorems from real Lean projects, each given with the file and repository context needed to prove it"
 authors:
   - name: Jiewen Hu
   - name: Thomas Zhu
+    homepage: "https://thomaszhu.cn/"
   - name: Sean Welleck
+    homepage: "https://wellecks.com/"
 companion_papers:
   - "2408.03350"
+references:
+  - url: "https://cmu-l3.github.io/minictx/"
+tags:
+  - "neural theorem proving"
+  - "formal theorem proving"
+  - "benchmark"
+  - "long context"
+  - "Mathlib"
+  - "Prime Number Theorem"
 badges:
   - citable
   - downloadable2

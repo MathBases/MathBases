@@ -5,6 +5,10 @@ title: "Metamath Proof Explorer (set.mm)"
 area:
   - logic
   - general mathematics
+msc:
+  - "03B35"
+  - "68V20"
+  - "03E30"
 kind: collection
 compiled_by: community
 audience:
@@ -20,13 +24,23 @@ license: CC0-1.0
 code_location: "https://github.com/metamath/set.mm"
 mirrors:
   - "https://github.com/metamath/set.mm"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The set.mm database of completely formal proofs in ZFC set theory, from the axioms upward, with a browsable web page for every theorem and proof."
 authors:
   - name: Norman Megill
   - name: Metamath contributors
     type: organization
     homepage: "https://us.metamath.org/"
+references:
+  - isbn: 9780359702237
+  - doi: 10.1305/ndjfl/1040149359
+tags:
+  - "ZFC"
+  - "set theory"
+  - "formal proofs"
+  - "first-order logic"
+  - "Tarski-Grothendieck"
+  - "proof verification"
 badges:
   - has_labels
   - downloadable3

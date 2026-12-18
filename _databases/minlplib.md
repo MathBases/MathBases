@@ -4,6 +4,10 @@ location: "https://www.minlplib.org/"
 title: "MINLPLib"
 area:
   - optimization and control
+msc:
+  - "90C11"
+  - "90C30"
+  - "90C26"
 kind: record table
 compiled_by:
   - curated
@@ -16,10 +20,23 @@ format:
 license: CC-BY-4.0
 num_objects: 1634
 start_date: 2001
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A library of mixed-integer and continuous nonlinear programming instances with best known primal and dual bounds, in GAMS and several other formats."
+contact_email: "svigerske@gams.com"
 authors:
   - name: Stefan Vigerske
+    homepage: "https://www.gams.com/~svigerske/"
+    orcid: "https://orcid.org/0009-0001-2262-0601"
+companion_papers:
+  - "10.1287/ijoc.15.1.114.15159"
+tags:
+  - "MINLP"
+  - "mixed-integer nonlinear programming"
+  - "GLOBALLib"
+  - "GAMS"
+  - "global optimization"
+  - "test instances"
+  - "benchmark"
 badges:
   - versioned
   - downloadable2

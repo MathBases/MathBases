@@ -5,6 +5,10 @@ title: "mdmagma: Magma code and models for modular curves"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14H51"
+  - "11G05"
 kind: tool
 compiled_by: computed
 access:
@@ -14,15 +18,31 @@ software:
 format:
   - Magma
   - plain text
+license: "GPL-3.0-or-later"
+version: "0.2.1"
+version_date: 2025-07-07
+changelog: "https://github.com/nt-lib/mdmagma/releases"
 start_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma package for computing with modular curves, with stored models of X_1(N) and X_1(m,n), used for gonality and torsion of elliptic curves over number fields."
 authors:
   - name: Maarten Derickx
+    homepage: "https://www.maartenderickx.nl/"
+    orcid: "https://orcid.org/0000-0001-7186-2087"
   - name: Andrew V. Sutherland
+    homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1307.5719"
   - "1608.07549"
+tags:
+  - "gonality"
+  - "X_1(N)"
+  - "torsion subgroups"
+  - "elliptic curves"
+  - "elliptic Chabauty"
+  - "Hecke operators"
+  - "plane models"
 badges:
   - downloadable2
   - cas_connection2

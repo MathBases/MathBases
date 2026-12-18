@@ -579,6 +579,17 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 }
 .ds-references { margin: 0 0 0 1.2em; }
 .ds-references li { margin: 4px 0; overflow-wrap: anywhere; }
+.ds-cite-entry { position: relative; margin: 8px 0; }
+.ds-cite-entry pre {
+  margin: 0; padding: 10px 12px; font-size: 0.7em; line-height: 1.45; overflow-x: auto;
+  background: #F4EFE6; border-radius: 4px;
+}
+.ds-cite-copy {
+  position: absolute; top: 6px; right: 6px;
+  font-size: 0.75em; padding: 2px 8px; cursor: pointer;
+  border: 1px solid #ccc; border-radius: 4px; background: #fff;
+}
+.ds-cite-note { font-size: 0.85em; color: #666; margin: 4px 0; }
 
 @media (max-width: 767px) {
   .ds-body { flex-direction: column; }

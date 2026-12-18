@@ -1,0 +1,29 @@
+{%- comment -%} BibTeX built by bin/gen_citations.rb, keyed by the entry's file name. {%- endcomment -%}
+{%- assign cites = site.data.citations[page.slug] -%}
+{%- if cites.size > 0 -%}
+  <section class="ds-section ds-cite">
+    <h2 class="ds-h">Cite</h2>
+    {%- for c in cites -%}
+      <div class="ds-cite-entry">
+        <button type="button" class="ds-cite-copy">Copy</button>
+        <pre><code>{{ c.bibtex | escape }}</code></pre>
+      </div>
+    {%- endfor -%}
+    {%- if cites.first.generated -%}
+      <p class="ds-cite-note">Built from this entry's details, as the database lists no paper or DOI to cite. Add the date you accessed it.</p>
+    {%- endif -%}
+  </section>
+  <script>
+    document.querySelectorAll('.ds-cite-copy').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var pre = b.nextElementSibling;
+        navigator.clipboard.writeText(pre.textContent).then(function () {
+          b.textContent = 'Copied';
+          setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+        }, function () {
+          window.getSelection().selectAllChildren(pre);
+        });
+      });
+    });
+  </script>
+{%- endif -%}

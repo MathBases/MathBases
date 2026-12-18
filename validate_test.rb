@@ -207,6 +207,16 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
   end
 
+  def test_cite
+    ok, out = validate('sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n  - arxiv: \"math/0309285\""))
+    assert ok, out
+    assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: 10.5281/zenodo.123')
+    assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: []')
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - arxiv: 2403.16147")
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - url: \"https://example.org\"")
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n    arxiv: \"2403.16147\"")
+  end
+
   def test_author_type
     ok, out = validate('sample.md' => entry(extra: "authors:\n  - name: The Sample collaboration\n    type: organization\n  - name: A Person\n    type: person"))
     assert ok, out

@@ -61,6 +61,9 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
 companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv identifiers or DOIs
   - "9999.54321"
   - "10.0000/0000"
+cite: # OPTIONAL, what the maintainers ask users to cite, as DOIs or quoted arXiv identifiers; the entry page shows BibTeX for each. Without it, the page cites doi, else the first companion paper
+  - doi: 10.0000/0000
+  - arxiv: "9999.54321"
 references: # OPTIONAL, anything else worth citing; include as many as you like
   - url: "https://other_databaase.com"
   - doi: 10.0000/0000

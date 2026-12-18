@@ -30,7 +30,7 @@ class DatabaseEntryValidator
     license license_note num_objects num_datasets related num_contributors size is_compressed
     generation_time code_location doi version version_date changelog start_date end_date accessible
     mirrors date_added last_checked completeness searchable short_description contact_email authors
-    companion_papers references tags badges
+    companion_papers cite references tags badges
   ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',
@@ -132,6 +132,7 @@ class DatabaseEntryValidator
     check_doi(filename, fm)
     check_msc(filename, fm)
     check_companion_papers(filename, fm)
+    check_cite(filename, fm)
     check_reference_arxiv_ids(filename, fm)
     check_related(filename, fm)
     check_id_matches_filename(filename, fm)
@@ -386,6 +387,24 @@ class DatabaseEntryValidator
       next if paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE))
 
       @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI"
+    end
+  end
+
+  def check_cite(filename, fm)
+    return unless fm.key?('cite')
+
+    items = fm['cite']
+    unless items.is_a?(Array) && !items.empty?
+      @errors << "#{filename}: 'cite' must be a non-empty list"
+      return
+    end
+
+    items.each_with_index do |item, i|
+      key, value = item.first if item.is_a?(Hash) && item.size == 1
+      next if key == 'doi' && value.is_a?(String) && value.match?(DOI_RE)
+      next if key == 'arxiv' && value.is_a?(String) && value.match?(ARXIV_RE)
+
+      @errors << "#{filename}: cite item #{i + 1} must be a single doi or quoted arxiv identifier"
     end
   end
 

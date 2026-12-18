@@ -3,6 +3,11 @@
 Changes to the front-matter fields of `_databases` entries (`template.md`,
 `validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
 
+## 2026-12-18
+
+- Added `cite`, the DOIs and arXiv identifiers the maintainers ask users to cite.
+  BibTeX for it is fetched by `bin/gen_citations.rb` and cached in `_data/bibtex.yml`.
+
 ## 2026-12-17
 
 - Added `doi`, the dataset's own DOI. DOIs previously listed under `mirrors` moved here.

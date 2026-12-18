@@ -4,6 +4,9 @@ location: "https://github.com/AndrewVSutherland/DANGER3"
 title: "DANGER3: Pomerance triples data challenge"
 area:
   - number theory
+msc:
+  - "11Y11"
+  - "11G20"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,7 +16,7 @@ format:
 license: MIT
 num_datasets: 5
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All Pomerance triples (p, A, x0) with p at most 2^12; all distinct prefixes
   (p, A) with p at most 2^16; one triple for each prime 3 < p < 2^24.
@@ -21,6 +24,14 @@ short_description: "Pomerance triples for Montgomery-curve doubling: all triples
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
+references:
+  - doi: 10.1090/S0025-5718-1987-0866117-4
+tags:
+  - "Montgomery curves"
+  - "elliptic curves"
+  - "primality proofs"
+  - "BIRS"
 badges:
   - downloadable2
   - has_license2

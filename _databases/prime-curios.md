@@ -4,6 +4,8 @@ location: "https://t5k.org/curios/"
 title: "Prime Curios!"
 area:
   - number theory
+msc:
+  - "11A41"
 kind: collection
 compiled_by: community
 audience:
@@ -18,12 +20,20 @@ num_objects: 27433
 related:
   - id: prime-pages
     relation: part of
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A collection of curiosities and trivia about individual prime numbers and other numbers, indexed by number and submitted by readers."
 authors:
   - name: G. L. Honaker, Jr.
   - name: Reginald McLean
   - name: Chris Caldwell
+references:
+  - isbn: 9781448651702
+tags:
+  - "prime numbers"
+  - "trivia"
+  - "curiosities"
+  - "PrimePages"
+  - "recreational mathematics"
 badges:
   - has_license
   - content_documentation

@@ -4,14 +4,26 @@ location: "https://www.rieselprime.de/ziki/Main_Page"
 title: "Prime-Wiki"
 area:
   - number theory
+msc:
+  - "11A41"
 kind: knowledge base
 compiled_by: community
+license: "CC-BY-NC-SA-3.0"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20260429234938/https://www.rieselprime.de/ziki/Main_Page"
   - "https://web.archive.org/web/20240618080537/https://www.rieselprime.de/ziki/CRUS"
 last_checked: 2026-12-17
 short_description: "A MediaWiki on primes of special forms, prime-search projects, software and people, including pages on Riesel, Proth and other prime forms and on the Conjectures 'R Us project."
+tags:
+  - "Riesel primes"
+  - "Proth primes"
+  - "Mersenne primes"
+  - "Sierpinski conjecture"
+  - "Riesel conjecture"
+  - "CRUS"
+  - "generalized Fermat primes"
+  - "distributed computing"
 badges:
   - collaborative
 ---

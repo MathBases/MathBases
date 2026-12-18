@@ -4,6 +4,9 @@ location: "http://primerecords.dk/"
 title: "Prime Records"
 area:
   - number theory
+msc:
+  - "11N05"
+  - "11A41"
 kind: record table
 compiled_by: curated
 audience:
@@ -12,12 +15,23 @@ audience:
 format:
   - HTML
   - plain text
+license: "none"
 mirrors:
   - "http://web.archive.org/web/20261117000248/http://primerecords.dk/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Jens Kruse Andersen's tables of the largest and smallest known primes in many patterns, mainly prime constellation records such as primes in arithmetic progression, prime gaps and Cunningham chains."
+contact_email: "jens.k.a@get2net.dk"
 authors:
   - name: Jens Kruse Andersen
+tags:
+  - "prime constellations"
+  - "CPAP"
+  - "primes in arithmetic progression"
+  - "prime gaps"
+  - "Cunningham chains"
+  - "vampire numbers"
+  - "Sylvester's sequence"
+  - "left-truncatable primes"
 badges:
   - content_documentation
   - provenance2

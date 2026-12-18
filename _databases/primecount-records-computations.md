@@ -4,6 +4,9 @@ location: "https://github.com/kimwalisch/primecount/blob/master/doc/Records.md"
 title: "Records set using primecount"
 area:
   - number theory
+msc:
+  - "11N05"
+  - "11Y11"
 kind: record table
 compiled_by: computed
 format:
@@ -12,12 +15,17 @@ license: BSD-2-Clause
 num_objects: 31
 num_datasets: 5
 code_location: "https://github.com/kimwalisch/primecount"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Record values of the prime-counting function and of the nth prime computed with primecount, such as pi(10^29), with dates and the people who computed them."
 authors:
   - name: Kim Walisch
 references:
   - url: "https://www.mersenneforum.org/showthread.php?t=20473"
+tags:
+  - "prime-counting function"
+  - "pi(x)"
+  - "nth prime"
+  - "A006880"
 badges:
   - has_license2
   - has_code2

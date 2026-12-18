@@ -5,6 +5,10 @@ title: "Polynomial test suite"
 area:
   - commutative algebra
   - numerical analysis
+msc:
+  - "65H10"
+  - "65H04"
+  - "13P15"
 kind: collection
 compiled_by: curated
 access:
@@ -15,13 +19,27 @@ format:
   - Maple
   - PostScript
   - HTML
+license: "none"
 num_objects: 65
 num_datasets: 3
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark collection of univariate and multivariate polynomial systems, including the PoSSo test suite, most with their origin and references, in LaTeX, PostScript and Maple formats."
+contact_email: "bini@dm.unipi.it"
 authors:
   - name: Dario Bini
+    homepage: "https://people.dm.unipi.it/bini/"
+    orcid: "https://orcid.org/0000-0002-5885-9411"
   - name: Bernard Mourrain
+    homepage: "https://www-sop.inria.fr/members/Bernard.Mourrain/"
+    orcid: "https://orcid.org/0000-0002-8813-1368"
+tags:
+  - "polynomial systems"
+  - "benchmark"
+  - "PoSSo"
+  - "FRISCO"
+  - "cyclic n-roots"
+  - "Katsura"
+  - "Wilkinson polynomial"
 badges:
   - downloadable
   - content_documentation

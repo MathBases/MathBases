@@ -4,9 +4,13 @@ location: "https://www.cflmath.com/Polyomino/"
 title: "Michael Reid's polyomino page"
 area:
   - combinatorics
+msc:
+  - "05B50"
+  - "52C20"
 kind: record table
 format:
   - HTML
+license: "none"
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20221015174022/https://cflmath.com/Polyomino/"
@@ -15,6 +19,13 @@ last_checked: 2026-12-17
 short_description: "Known prime rectangles tiled by rectifiable polyominoes of sizes 3 to 15, with a bibliography of rectifiable polyominoes and a collection of boxable polycubes."
 authors:
   - name: Michael Reid
+tags:
+  - "rectangle tiling"
+  - "prime rectangles"
+  - "rectifiable polyominoes"
+  - "polycubes"
+  - "boxable polycubes"
+  - "Klarner systems"
 ---
 
 Michael Reid's pages on tiling rectangles and boxes with copies of a single polyomino. The

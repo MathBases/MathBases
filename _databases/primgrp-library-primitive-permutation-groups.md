@@ -4,6 +4,9 @@ location: "https://gap-packages.github.io/primgrp/"
 title: "PrimGrp: GAP Primitive Permutation Groups Library"
 area:
   - group theory
+msc:
+  - "20B15"
+  - "20-08"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,7 +17,10 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/primgrp"
-last_checked: 2026-12-17
+version: "5.0.1"
+version_date: 2026-12-11
+changelog: "https://github.com/gap-packages/primgrp/blob/master/CHANGES.md"
+last_checked: 2026-12-18
 completeness: >
   All primitive permutation groups of degree less than 8192, up to permutation isomorphism (conjugacy in
   the symmetric group).
@@ -22,14 +28,28 @@ short_description: "GAP library of all primitive permutation groups of degree le
 authors:
   - name: Alexander Hulpke
     homepage: "https://www.math.colostate.edu/~hulpke/"
+    orcid: "https://orcid.org/0000-0002-5210-6283"
   - name: Jesse Lansdown
     homepage: "https://www.jesselansdown.com"
+    orcid: "https://orcid.org/0000-0002-8087-1329"
   - name: Colva M. Roney-Dougal
-    homepage: "http://www-groups.mcs.st-and.ac.uk/~colva/"
+    homepage: "https://research-portal.st-andrews.ac.uk/en/persons/09a19590-0a53-409f-89ee-2fda2981955d"
+    orcid: "https://orcid.org/0000-0002-0532-3349"
   - name: Christopher Russell
 companion_papers:
   - "10.1016/j.jalgebra.2005.04.017"
   - "10.1080/00927872.2010.515521"
+  - "10.1017/S0305004100064793"
+  - "10.1016/S0747-7171(03)00031-2"
+  - "10.1112/S146115700000036X"
+references:
+  - url: "http://wrap.warwick.ac.uk/169404/"
+  - doi: 10.5281/zenodo.10411366
+tags:
+  - "O'Nan-Scott type"
+  - "Sims numbers"
+  - "permutation isomorphism"
+  - "socle"
 badges:
   - citable
   - versioned2

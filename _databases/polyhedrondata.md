@@ -4,6 +4,9 @@ location: "https://reference.wolfram.com/language/ref/PolyhedronData.html"
 title: "PolyhedronData (Wolfram Language)"
 area:
   - metric geometry
+msc:
+  - "52B10"
+  - "51M20"
 compiled_by: curated
 access:
   - API
@@ -12,11 +15,20 @@ software:
 format:
   - Mathematica
 start_date: 2007
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Curated polyhedron data built into the Wolfram Language: named polyhedra and compounds in classes such as Platonic, Archimedean, Kepler-Poinsot, Johnson and uniform, with coordinates and combinatorial, geometric and graphical properties."
 authors:
   - name: Wolfram Research
     type: organization
+tags:
+  - "polyhedra"
+  - "Platonic solids"
+  - "Archimedean solids"
+  - "Johnson solids"
+  - "Kepler-Poinsot polyhedra"
+  - "uniform polyhedra"
+  - "polyhedron compounds"
+  - "Dehn invariant"
 badges:
   - citable
   - versioned

@@ -4,13 +4,28 @@ location: "https://irvinemclean.com/maths/pfrecs.htm"
 title: "Prime Number Records"
 area:
   - number theory
+msc:
+  - "11A41"
 kind: link list
 compiled_by: curated
 audience:
   - research
   - recreational
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "A page of links to the Prime Pages top-twenty lists and specialist sites tracking record primes of particular forms."
+authors:
+  - name: "Joe McLean"
+    homepage: "https://irvinemclean.com/"
+tags:
+  - "Mersenne primes"
+  - "Proth primes"
+  - "twin primes"
+  - "Cullen primes"
+  - "Woodall primes"
+  - "generalized Fermat primes"
+  - "Sophie Germain primes"
+  - "prime gaps"
 ---
 
 A single page that directs readers to the sites keeping records for particular kinds of primes,

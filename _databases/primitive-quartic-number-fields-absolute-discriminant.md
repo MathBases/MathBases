@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.7254826"
 title: "Primitive quartic number fields of absolute discriminant at most 10^9"
 area:
   - number theory
+msc:
+  - "11R16"
+  - "11Y40"
+  - "11R29"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,8 +20,9 @@ license: CC-BY-4.0
 num_datasets: 4
 size: 6300000000
 is_compressed: true
+doi: 10.5281/zenodo.7254825
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Primitive quartic number fields with absolute discriminant at most 10^9, split by signature.
 short_description: "Primitive quartic number fields with absolute discriminant at most 10^9, with defining polynomials, discriminants and class groups, computed from Bhargava's parametrization by pairs of ternary quadratic forms."
@@ -25,9 +30,15 @@ authors:
   - name: Anne-Edgar Wilke
     orcid: "https://orcid.org/0000-0001-5469-6216"
 references:
-  - paper: "Karim Belabas. A fast algorithm to compute cubic fields. Math. Comp. 66 (1997), 1213-1237."
-  - paper: "Manjul Bhargava. Higher composition laws III: The parametrization of quartic rings. Ann. of Math. 159 (2004), 1329-1360."
-  - paper: "Gunter Malle. The totally real primitive number fields of discriminant at most 10^9. ANTS VII, LNCS 4076 (2006), 114-123."
+  - doi: 10.1090/S0025-5718-97-00846-6
+  - doi: 10.4007/annals.2004.159.1329
+  - doi: 10.1007/11792086_9
+tags:
+  - "class groups"
+  - "ternary quadratic forms"
+  - "Bhargava parametrization"
+  - "quartic rings"
+  - "totally real fields"
 badges:
   - citable2
   - versioned

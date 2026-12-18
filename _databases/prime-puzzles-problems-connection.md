@@ -4,16 +4,25 @@ location: "https://www.primepuzzles.net/"
 title: "The Prime Puzzles & Problems Connection"
 area:
   - number theory
+msc:
+  - "11A41"
 kind: knowledge base
 compiled_by: community
 audience:
   - research
   - recreational
+license: "none"
 start_date: 1998
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Carlos Rivera's weekly collection of puzzles, problems and conjectures about prime numbers, with solutions and results contributed by readers."
+contact_email: "cbrfgm@gmail.com"
 authors:
   - name: Carlos Rivera
+    homepage: "https://www.primepuzzles.net/personal.htm"
+tags:
+  - "prime numbers"
+  - "recreational mathematics"
+  - "conjectures"
 badges:
   - provenance
   - collaborative2

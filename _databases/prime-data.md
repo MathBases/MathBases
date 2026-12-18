@@ -4,6 +4,9 @@ location: "https://github.com/jasory/prime-data"
 title: "Prime-Data"
 area:
   - number theory
+msc:
+  - "11Y11"
+  - "11A41"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,12 +14,20 @@ access:
 format:
   - plain text
 verification: heuristic
+license: "none"
 num_datasets: 3
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Base-2 strong pseudoprimes just above 2^64, a list of large probable primes for benchmarking, and sets of strong Fermat bases with bounds on the first composite passing them."
 authors:
   - name: J. A. Sory
+references:
+  - arxiv: "1509.00864"
+tags:
+  - "strong pseudoprimes"
+  - "probable primes"
+  - "primality testing"
+  - "Fermat bases"
 badges:
   - citable
   - downloadable2

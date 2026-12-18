@@ -4,6 +4,10 @@ location: "https://knots.dartmouth.edu/"
 title: "Knot Data: DT codes and polynomial invariants of prime knots up to 19 crossings"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K14"
+  - "57K18"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,8 +15,9 @@ access:
 format:
   - plain text
   - CSV
+license: "none"
 code_location: "https://github.com/ryanmaguire/knot_data"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   DT codes of all prime knots with crossing number at most 19, with Jones and HOMFLY-PT polynomials
   through 19 crossings. Khovanov polynomials are listed for hyperbolic knots up to 17 crossings and for
@@ -21,8 +26,19 @@ related:
   - id: regina
     relation: overlaps
 short_description: "Tables of DT codes for all prime knots with at most 19 crossings, with their Jones, HOMFLY-PT and Khovanov polynomials, split by crossing number, alternating or not, and hyperbolic, torus or satellite type."
+contact_email: "ryan.j.maguire.gr@dartmouth.edu"
 authors:
   - name: Ryan Maguire
+    orcid: "https://orcid.org/0009-0008-5111-7870"
+tags:
+  - "Jones polynomial"
+  - "HOMFLY-PT polynomial"
+  - "Khovanov homology"
+  - "Dowker-Thistlethwaite notation"
+  - "crossing number"
+  - "alternating knots"
+  - "hyperbolic knots"
+  - "torus knots"
 badges:
   - downloadable2
   - has_code2

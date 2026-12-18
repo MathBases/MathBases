@@ -4,19 +4,32 @@ location: "https://www.primegrid.com/"
 title: "PrimeGrid"
 area:
   - number theory
+msc:
+  - "11A41"
+  - "11Y11"
 kind: record table
 compiled_by: community
 access:
   - search
+license: "none"
 searchable: true
 start_date: 2005
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "BOINC volunteer computing project searching for large primes of special forms, with a searchable list of the primes and Fermat-number divisors it has found."
 authors:
   - name: Rytis Slatkevičius
 references:
   - url: "https://www.primegrid.com/primes/primes.php"
   - url: "https://www.primegrid.com/pubresults.php"
+tags:
+  - "volunteer computing"
+  - "distributed computing"
+  - "Proth primes"
+  - "generalized Fermat primes"
+  - "Sierpinski problem"
+  - "Riesel problem"
+  - "Cullen primes"
+  - "Fermat divisors"
 badges:
   - content_documentation
   - provenance

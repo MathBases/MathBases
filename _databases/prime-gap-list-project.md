@@ -4,18 +4,34 @@ location: "https://github.com/primegap-list-project/prime-gap-list"
 title: "Prime Gap List project"
 area:
   - number theory
+msc:
+  - "11N05"
+  - "11A41"
 kind: record table
 compiled_by: community
 access:
   - download
 format:
   - SQL
+license: "none"
 related:
   - id: thomas-nicely-prime-gap-prime-constellation
     relation: derived from
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Community-maintained list of the first known occurrence prime gaps, continuing Thomas R. Nicely's list, with discoverer, year, certification and merit."
+authors:
+  - name: "The prime gap list community"
+    type: "organization"
+    homepage: "https://primegap-list-project.github.io/"
+references:
+  - url: "https://primegap-list-project.github.io/"
+tags:
+  - "maximal prime gaps"
+  - "merit"
+  - "first occurrence"
+  - "record gaps"
+  - "Mersenne forum"
 badges:
   - downloadable2
   - has_code

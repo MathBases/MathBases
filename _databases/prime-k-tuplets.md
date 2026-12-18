@@ -4,16 +4,30 @@ location: "https://www.pzktupel.de/ktuplets.php"
 title: "Prime k-tuplets"
 area:
   - number theory
+msc:
+  - "11N05"
+  - "11A41"
 kind: record table
 compiled_by: community
 format:
   - HTML
+license: "none"
 start_date: 1997
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Records for prime k-tuplets: largest known and smallest n-digit k-tuplets, initial members, counts pi_k(x), Hardy-Littlewood constants and Skewes numbers, maintained by Norman Luhn after Tony Forbes."
 authors:
   - name: Norman Luhn
   - name: Tony Forbes
+    orcid: "https://orcid.org/0000-0003-3805-7056"
+tags:
+  - "prime clusters"
+  - "prime constellations"
+  - "twin primes"
+  - "prime quadruplets"
+  - "Hardy-Littlewood constants"
+  - "Skewes numbers"
+  - "CPAP"
+  - "Cunningham chains"
 badges:
   - content_documentation
   - provenance

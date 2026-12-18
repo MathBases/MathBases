@@ -5,6 +5,9 @@ title: "surface_dynamics databases: origamis and cylinder diagrams"
 area:
   - dynamical systems
   - geometric topology
+msc:
+  - "32G15"
+  - "37E35"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,9 +21,12 @@ format:
 license: GPL-2.0-or-later
 num_objects: 4688
 code_location: "https://github.com/flatsurf/surface-dynamics"
+version: "0.7.0"
+version_date: 2025-02-12
+changelog: "https://github.com/flatsurf/surface-dynamics/releases"
 mirrors:
   - "https://doi.org/10.5281/zenodo.13356803"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The origami database holds SL(2,Z)-orbits of reduced origamis (arithmetic
   Teichmueller curves) in components of Abelian strata of genus 2 to 6, each
@@ -30,10 +36,21 @@ completeness: >
 short_description: "Databases shipped with the surface_dynamics SageMath package: arithmetic Teichmueller curves of origamis with their invariants, and cylinder diagrams of Abelian strata."
 authors:
   - name: Vincent Delecroix
+    orcid: "https://orcid.org/0000-0002-9608-782X"
   - name: Julian Rüth
   - name: Frédéric Chapoton
+    orcid: "https://orcid.org/0000-0001-8313-1644"
   - name: Samuel Lelièvre
+    orcid: "https://orcid.org/0000-0002-7275-0965"
   - name: Diana Davis
+    orcid: "https://orcid.org/0000-0001-9480-9510"
+tags:
+  - "square-tiled surfaces"
+  - "Teichmüller curves"
+  - "translation surfaces"
+  - "Abelian differentials"
+  - "strata"
+  - "interval exchange transformations"
 badges:
   - citable2
   - versioned

@@ -5,6 +5,9 @@ title: "Small Steiner 3-designs and Steiner 2-designs (Krčadinac)"
 ascii_name: "Small Steiner 3-designs and Steiner 2-designs (Krcadinac)"
 area:
   - combinatorics
+msc:
+  - "05B05"
+  - "05E18"
 kind: collection
 compiled_by:
   - computed
@@ -17,23 +20,34 @@ format:
   - GAP
 license: CC-BY-4.0
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "The known Steiner systems S(3,k,v) with v <= 50, with the number known for each parameter set (complete classifications only where the table gives an exact count); Steiner 2-designs for a selection of small parameters, explicitly not complete."
 short_description: "Incidence data in GAP DESIGN format for the known Steiner 3-designs S(3,k,v) with v <= 50 and large lists of Steiner 2-designs and unitals for selected small parameters."
 authors:
   - name: Vedran Krčadinac
     homepage: "https://web.math.pmf.unizg.hr/~krcko/"
+    orcid: "https://orcid.org/0000-0001-5199-0911"
   - name: Michael Kiermaier
+    homepage: "http://www.mathe2.uni-bayreuth.de/michaelk/"
+    orcid: "https://orcid.org/0000-0002-5901-4381"
   - name: Alfred Wassermann
+    orcid: "https://orcid.org/0000-0001-5946-668X"
 companion_papers:
   - "2509.23483"
 references:
   - doi: 10.1007/s10623-026-01888-w
-  - doi: 10.5281/zenodo.17153238
   - url: "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
 related:
   - id: steiner-systems-2-4-25
     relation: overlaps
+doi: 10.5281/zenodo.17153237
+version: "v1"
+version_date: 2025-09-18
+tags:
+  - "Steiner systems"
+  - "t-designs"
+  - "unitals"
+  - "automorphism groups"
 badges:
   - citable2
   - downloadable2

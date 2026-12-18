@@ -4,6 +4,9 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS5"
 title: "A Survey of Venn Diagrams"
 area:
   - combinatorics
+msc:
+  - "05C10"
+  - "52C99"
 kind: gallery
 compiled_by: curated
 audience:
@@ -12,21 +15,30 @@ audience:
 format:
   - HTML
   - images
-license: other
+license: "none"
 license_note: "The Venn diagram figures are copyright the authors and may not be used without their written permission."
 start_date: 1997
 mirrors:
   - "https://web.archive.org/web/20120211192029/http://www.combinatorics.org:80/Surveys/ds5/VennEJC.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Illustrated web survey of the combinatorial and geometric properties of Venn diagrams, including enumerations and pictures of symmetric and minimum-vertex diagrams."
 authors:
   - name: Frank Ruskey
+    orcid: "https://orcid.org/0000-0001-5523-7185"
   - name: Mark Weston
 companion_papers:
   - "10.37236/26"
 related:
   - id: electronic-journal-combinatorics-dynamic-surveys
     relation: part of
+version: "3"
+version_date: 2005-06-18
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS5/versions"
+tags:
+  - "symmetric Venn diagrams"
+  - "Euler diagrams"
+  - "Edwards construction"
+  - "dynamic survey"
 badges:
   - citable
   - versioned

@@ -4,6 +4,10 @@ location: "https://www-cs-faculty.stanford.edu/~knuth/sgb.html"
 title: "The Stanford GraphBase"
 area:
   - combinatorics
+msc:
+  - "05C85"
+  - "68R10"
+  - "05-04"
 kind: dataset
 compiled_by: curated
 audience:
@@ -21,13 +25,19 @@ start_date: 1994
 code_location: "https://github.com/ascherer/sgb"
 mirrors:
   - "https://cs.stanford.edu/pub/sgb/sgb.tar.gz"
-references:
-  - paper: "Donald E. Knuth. The Stanford GraphBase: A Platform for Combinatorial Computing. ACM Press / Addison-Wesley, 1994. ISBN 0-201-54275-7."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Knuth's literate programs and standard data sets for generating benchmark graphs and other combinatorial instances, plus sample graphs from TAOCP."
 authors:
   - name: Donald E. Knuth
     homepage: "https://www-cs-faculty.stanford.edu/~knuth/"
+    orcid: "https://orcid.org/0009-0000-8366-9524"
+references:
+  - isbn: 0-201-54275-7
+tags:
+  - "SGB"
+  - "benchmark graphs"
+  - "literate programming"
+  - "five-letter words"
 badges:
   - downloadable2
   - has_license2

@@ -4,6 +4,9 @@ location: "https://kenbrakke.com/evolver/examples/periodic/periodic.html"
 title: "Triply Periodic Minimal Surfaces (Surface Evolver examples)"
 area:
   - differential geometry
+msc:
+  - "53A10"
+  - "49Q05"
 kind: gallery
 compiled_by: curated
 audience:
@@ -14,13 +17,24 @@ access:
 format:
   - plain text
   - images
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Pictures and Surface Evolver datafiles for about 45 triply periodic minimal surfaces of Schwarz, Schoen, Neovius, Fischer-Koch and others, with notes on their symmetries and genus."
 authors:
   - name: Ken Brakke
     homepage: "https://kenbrakke.com/"
+    orcid: "https://orcid.org/0000-0001-6983-4503"
 references:
   - url: "https://ntrs.nasa.gov/citations/19700020472"
+tags:
+  - "gyroid"
+  - "TPMS"
+  - "Schwarz P surface"
+  - "Schwarz D surface"
+  - "Neovius surface"
+  - "I-WP surface"
+  - "soap films"
+  - "Schoen"
 badges:
   - downloadable
   - content_documentation

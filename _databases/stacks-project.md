@@ -5,6 +5,10 @@ title: "The Stacks project"
 area:
   - algebraic geometry
   - commutative algebra
+msc:
+  - "14A20"
+  - "14-00"
+  - "13-00"
 kind: knowledge base
 compiled_by:
   - curated
@@ -22,13 +26,21 @@ start_date: 2008
 mirrors:
   - "https://github.com/stacks/stacks-project"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An open source textbook and reference work on algebraic stacks and the algebraic geometry needed to define them, with permanent tags for its results."
 contact_email: stacks.project@gmail.com
 authors:
   - name: The Stacks Project Authors
     type: organization
   - name: Aise Johan de Jong
+    homepage: "https://www.math.columbia.edu/~dejong/"
+    orcid: "https://orcid.org/0009-0002-1799-2045"
+tags:
+  - "algebraic spaces"
+  - "schemes"
+  - "étale cohomology"
+  - "deformation theory"
+  - "Stacks tags"
 badges:
   - citable
   - has_labels3

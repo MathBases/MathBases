@@ -5,23 +5,34 @@ title: "gq2-data: surjections from presentations of the absolute Galois group of
 area:
   - number theory
   - group theory
+msc:
+  - "11S20"
+  - "20E18"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - JSON
+license: "none"
 num_objects: 5402
 start_date: 2026
 mirrors:
   - "https://roed314.github.io/gq2-data/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "JSON files, one per finite test group, recording the generating quadruples that satisfy candidate presentations of the absolute Galois group of Q_2, used to check them against known counts of 2-adic Galois extensions."
 authors:
   - name: David Roe
+    orcid: "https://orcid.org/0000-0003-3585-7525"
 references:
   - url: "https://roed314.github.io/gq2/verifier/"
   - url: "https://github.com/roed314/padicIGP"
+  - url: "https://roed314.github.io/gq2/"
+tags:
+  - "2-adic fields"
+  - "local fields"
+  - "profinite presentation"
+  - "p-adic fields"
 badges:
   - downloadable2
   - content_documentation

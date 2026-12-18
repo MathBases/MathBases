@@ -4,20 +4,36 @@ location: "http://stoimenov.net/stoimeno/homepage/ptab/"
 title: "Knot data tables (Stoimenow)"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K14"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Alexander Stoimenow's tables of knot invariants and properties for prime knots up to 16 crossings: polynomials, mutants, braid representatives and braid index, genera, fibering, positivity and quasipositivity, amphicheirality and arc index."
 authors:
   - name: Alexander Stoimenow
     homepage: "https://stoimenov.net/stoimeno/homepage/"
+    orcid: "https://orcid.org/0000-0003-3312-2568"
 related:
   - id: knot-invariants
     relation: overlaps
+references:
+  - arxiv: "2407.15859"
+tags:
+  - "braid index"
+  - "arc index"
+  - "quasipositive knots"
+  - "mutants"
+  - "HOMFLY polynomial"
+  - "fibered knots"
+  - "KnotScape"
+  - "amphicheirality"
 badges:
   - citable
   - downloadable

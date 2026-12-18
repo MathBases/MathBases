@@ -5,6 +5,10 @@ title: "Standard curve database"
 area:
   - number theory
   - information theory
+msc:
+  - "94A60"
+  - "14H52"
+  - "11T71"
 kind: dataset
 compiled_by: curated
 access:
@@ -22,7 +26,7 @@ start_date: 2020
 mirrors:
   - "https://github.com/J08nY/std-curves"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Curves from the standards and families listed on the site; the site states that the database is not
   complete and that curves are still being added.
@@ -30,10 +34,20 @@ short_description: "Elliptic curves from cryptographic standards and publication
 authors:
   - name: Jan Jancar
     homepage: "https://neuromancer.sk"
+    orcid: "https://orcid.org/0000-0002-1864-0183"
   - name: Vladimir Sedlacek
+    orcid: "https://orcid.org/0000-0003-2409-661X"
 related:
   - id: safecurves
     relation: overlaps
+tags:
+  - "elliptic curve cryptography"
+  - "ECC"
+  - "NIST curves"
+  - "Brainpool"
+  - "SECG"
+  - "pairing-friendly curves"
+  - "domain parameters"
 badges:
   - has_labels
   - downloadable3

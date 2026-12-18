@@ -5,6 +5,10 @@ title: "Archive of Research Data And Other Useful Stuff (John Stembridge)"
 area:
   - combinatorics
   - representation theory
+msc:
+  - "05E05"
+  - "20F55"
+  - "06A07"
 kind: collection
 compiled_by: computed
 access:
@@ -16,14 +20,25 @@ format:
   - plain text
   - PostScript
   - images
+license: "none"
 mirrors:
   - "https://web.archive.org/web/20260309000419/https://websites.umich.edu/~jrs/archive.html"
 last_checked: 2026-12-17
 short_description: "John Stembridge's data files: all posets on up to 8 vertices, Jack symmetric functions to degree 16, q,t-Kostka polynomials to degree 10, Weyl group matrix models and more"
 authors:
   - name: John R. Stembridge
+    homepage: "https://websites.umich.edu/~jrs/"
 companion_papers:
   - "10.1007/bf01608531"
+  - "10.1090/s1088-4165-04-00236-5"
+tags:
+  - "posets"
+  - "Jack symmetric functions"
+  - "q,t-Kostka polynomials"
+  - "Weyl groups"
+  - "Coxeter planes"
+  - "root systems"
+  - "Kontsevich conjecture"
 badges:
   - downloadable
   - content_documentation

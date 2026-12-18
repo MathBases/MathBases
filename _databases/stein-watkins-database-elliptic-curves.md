@@ -5,6 +5,10 @@ title: "Stein-Watkins database of elliptic curves"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G05"
+  - "11Y99"
+  - "11G40"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,20 +17,30 @@ software:
   - SageMath
 format:
   - plain text
+num_objects: 148303431
 completeness: "136,924,520 curves of conductor up to 10^8 and 11,378,911 curves of prime conductor up to 10^10. Only curves meeting further bounds on the discriminant and coefficients are included, so these ranges are not complete."
 related:
   - id: lmfdb
     relation: part of
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "About 137 million elliptic curves over Q of conductor up to 10^8, plus 11 million of prime conductor up to 10^10, with analytic ranks, special values and modular degrees."
 authors:
   - name: William Stein
+    homepage: "https://wstein.org/"
+    orcid: "https://orcid.org/0000-0002-6544-584X"
   - name: Mark Watkins
 companion_papers:
   - "10.1007/3-540-45455-1_22"
 references:
   - url: "https://wstein.org/papers/stein-watkins/"
   - url: "https://doc.sagemath.org/html/en/reference/databases/sage/databases/stein_watkins.html"
+tags:
+  - "conductor"
+  - "analytic rank"
+  - "modular degree"
+  - "isogeny classes"
+  - "Tate-Shafarevich group"
+  - "torsion subgroup"
 badges:
   - downloadable2
   - cas_connection2

@@ -4,6 +4,9 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS19"
 title: "A Survey of Minimum Saturated Graphs"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C65"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -12,18 +15,30 @@ format:
   - PDF
 license: CC-BY-4.0
 start_date: 2011
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Survey of results and open problems on the minimum number of edges in F-saturated graphs and hypergraphs (saturation numbers) and related notions."
 authors:
   - name: Bryan L. Currie
+    orcid: "https://orcid.org/0009-0003-2449-931X"
   - name: Jill R. Faudree
+    orcid: "https://orcid.org/0000-0002-7403-9456"
   - name: Ralph J. Faudree
   - name: John R. Schmitt
+    orcid: "https://orcid.org/0000-0001-5976-2737"
 companion_papers:
   - "10.37236/41"
 related:
   - id: electronic-journal-combinatorics-dynamic-surveys
     relation: part of
+version: "2"
+version_date: 2021-10-11
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS19/versions"
+tags:
+  - "saturation number"
+  - "F-saturated"
+  - "hypergraphs"
+  - "extremal graph theory"
+  - "dynamic survey"
 badges:
   - citable
   - versioned

@@ -4,11 +4,15 @@ location: "https://www3.cs.stonybrook.edu/~algorith/"
 title: "The Stony Brook Algorithm Repository"
 area:
   - combinatorics
+msc:
+  - "68W01"
+  - "68R05"
 kind: link list
 compiled_by: curated
 audience:
   - research
   - education
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20250527022053/https://www3.cs.stonybrook.edu/~algorith/"
@@ -17,6 +21,16 @@ short_description: "Steven Skiena's catalogue of implementations for about 75 fu
 authors:
   - name: Steven Skiena
     homepage: "https://www3.cs.stonybrook.edu/~skiena/"
+    orcid: "https://orcid.org/0000-0003-0397-7514"
+references:
+  - doi: 10.1007/978-3-030-54256-6
+tags:
+  - "algorithm implementations"
+  - "Algorithm Design Manual"
+  - "graph algorithms"
+  - "computational geometry"
+  - "data structures"
+  - "string algorithms"
 badges:
   - content_documentation
 ---

@@ -4,6 +4,10 @@ location: "https://www.maths.gla.ac.uk/~es/steiner.php"
 title: "Steiner Systems S(2,4,25)"
 area:
   - combinatorics
+msc:
+  - "05B05"
+  - "05B07"
+  - "51E10"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,11 +15,12 @@ access:
 format:
   - plain text
 verification: proven
+license: "none"
 num_objects: 18
 related:
   - id: non-symmetric-2-designs-small-parameters
     relation: part of
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All Steiner systems S(2,4,25) up to isomorphism: exactly 18, of which 16 have a nontrivial
   automorphism group.
@@ -26,7 +31,11 @@ authors:
 companion_papers:
   - "10.1002/(SICI)1520-6610(1996)4:4<295::AID-JCD6>3.0.CO;2-A"
 references:
-  - paper: "E. S. Kramer, S. S. Magliveras and R. Mathon, The Steiner systems S(2,4,25) with nontrivial automorphism group, Discrete Math. 77 (1989) 137-157."
+  - doi: 10.1016/0012-365x(89)90357-9
+tags:
+  - "2-(25,4,1) designs"
+  - "block designs"
+  - "incidence matrices"
 badges:
   - downloadable2
   - content_documentation

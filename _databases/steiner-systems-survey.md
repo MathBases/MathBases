@@ -4,14 +4,18 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS18"
 title: "Steiner Systems S(2,4,v) - A Survey"
 area:
   - combinatorics
+msc:
+  - "05B05"
+  - "05-02"
 kind: knowledge base
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
 start_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Survey of existence, automorphisms, enumeration, colourings, resolvability and related questions for Steiner systems S(2,4,v), with open problems."
 authors:
   - name: Colin Reid
@@ -21,6 +25,10 @@ companion_papers:
 related:
   - id: electronic-journal-combinatorics-dynamic-surveys
     relation: part of
+tags:
+  - "block designs"
+  - "2-(v,4,1) designs"
+  - "dynamic survey"
 badges:
   - citable
   - versioned

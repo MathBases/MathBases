@@ -5,6 +5,10 @@ title: "Tables of Subspace Codes"
 area:
   - information theory
   - combinatorics
+msc:
+  - "94B65"
+  - "94B60"
+  - "05B25"
 kind: record table
 compiled_by:
   - curated
@@ -15,6 +19,8 @@ access:
 format:
   - JSON
   - GAP
+license: "none"
+start_date: 2015
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20251006233527/https://subspacecodes.uni-bayreuth.de/"
@@ -22,11 +28,23 @@ last_checked: 2026-12-17
 short_description: "Tables of lower and upper bounds for the maximum size of constant dimension and mixed dimension subspace codes, with the constructions and constraints behind each bound."
 authors:
   - name: Daniel Heinlein
+    orcid: "https://orcid.org/0000-0002-3429-3572"
   - name: Michael Kiermaier
+    homepage: "http://www.mathe2.uni-bayreuth.de/michaelk/"
+    orcid: "https://orcid.org/0000-0002-5901-4381"
   - name: Sascha Kurz
+    orcid: "https://orcid.org/0000-0003-4597-2041"
   - name: Alfred Wassermann
+    orcid: "https://orcid.org/0000-0001-5946-668X"
 companion_papers:
   - "1601.02864"
+tags:
+  - "constant dimension codes"
+  - "mixed dimension codes"
+  - "network coding"
+  - "subspace distance"
+  - "partial spreads"
+  - "Gaussian binomial coefficients"
 badges:
   - citable
   - content_documentation2

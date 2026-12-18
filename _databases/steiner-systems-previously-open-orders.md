@@ -4,6 +4,8 @@ location: "https://doi.org/10.5281/zenodo.24417861"
 title: "Steiner systems S(2,6,n) and S(2,7,n) for previously open orders"
 area:
   - combinatorics
+msc:
+  - "05B05"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +16,10 @@ verification: certified
 license: CC-BY-4.0
 num_objects: 38
 num_datasets: 2
+doi: 10.5281/zenodo.24417861
+version: "1.0"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   S(2,6,n) for 24 of the 27 previously open orders n ≡ 1, 6 (mod 15)
   (51, 61 and 81 remain open), and S(2,7,n) for 14 of the 17 previously open
@@ -27,6 +31,10 @@ authors:
 references:
   - url: "https://lemmata.iol.berlin/html/2611.00006"
   - doi: 10.5281/zenodo.25128112
+tags:
+  - "block designs"
+  - "2-designs"
+  - "existence spectrum"
 badges:
   - citable2
   - versioned

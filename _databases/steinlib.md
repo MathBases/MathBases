@@ -5,6 +5,10 @@ title: "SteinLib Testdata Library"
 area:
   - optimization and control
   - combinatorics
+msc:
+  - "05C05"
+  - "90C27"
+  - "68R10"
 kind: record table
 compiled_by:
   - curated
@@ -13,19 +17,28 @@ access:
   - download
 format:
   - plain text
+license: "none"
 start_date: 2000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A library of Steiner tree problem instances in graphs and variants, with their origins, optimal or best known values and difficulty status."
 authors:
   - name: Thorsten Koch
+    orcid: "https://orcid.org/0000-0002-1967-0077"
   - name: Alexander Martin
   - name: Daniel Rehfeldt
+    orcid: "https://orcid.org/0000-0002-2877-074X"
   - name: Stefan Voß
-references:
-  - paper: "T. Koch, A. Martin and S. Voß. SteinLib: An Updated Library on Steiner Tree Problems in Graphs. ZIB-Report 00-37, Konrad-Zuse-Zentrum für Informationstechnik Berlin, 2000."
+    orcid: "https://orcid.org/0000-0003-1296-4221"
 related:
   - id: or-library
     relation: overlaps
+companion_papers:
+  - "10.1007/978-1-4613-0255-1_9"
+tags:
+  - "Steiner tree problem"
+  - "test instances"
+  - "STP"
+  - "DIMACS challenge"
 badges:
   - citable
   - downloadable2

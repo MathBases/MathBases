@@ -1,4 +1,4 @@
-serve: sortkeys
+serve: sortkeys reflabels
 	bundle exec jekyll serve --trace $(extra) --config _config.yml,_config.local.yml
 
 bootstrap:
@@ -9,9 +9,13 @@ bootstrap:
 sortkeys:
 	ruby bin/gen_sort_keys.rb
 
+# Fill _data/ref_labels.yml for companion papers not yet in it (needs network).
+reflabels:
+	ruby bin/gen_ref_labels.rb
+
 all: _site
 
-_site: sortkeys
+_site: sortkeys reflabels
 	bundle exec jekyll build --trace $(extra) --config _config.yml,_config.local.yml
 
 build: _site
@@ -26,6 +30,6 @@ test:
 print-%:
 	@echo '$*=$($*)'
 
-.PHONY: all serve bootstrap build clean sortkeys test
+.PHONY: all serve bootstrap build clean sortkeys reflabels test
 
 

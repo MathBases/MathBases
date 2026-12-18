@@ -5,6 +5,10 @@ title: "Calabi-Yau Home Page"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "81T30"
+  - "14J35"
 kind: collection
 compiled_by: computed
 access:
@@ -12,16 +16,28 @@ access:
 format:
   - plain text
   - PostScript
+license: "none"
 mirrors:
   - "http://web.archive.org/web/20241203002640/http://www.th.physik.uni-bonn.de/th/Supplements/cy.html"
 short_description: "Lists of Landau-Ginzburg theories and weighted Calabi-Yau hypersurfaces at c=9, (0,2) models, and Hodge data of Calabi-Yau fourfolds in weighted projective spaces in codimension 1 to 4."
 authors:
   - name: Rolf Schimmrigk
   - name: Sheldon Katz
+    homepage: "https://math.illinois.edu/directory/profile/katzs"
+    orcid: "https://orcid.org/0000-0002-3123-6126"
   - name: Andreas Wisskirchen
 companion_papers:
   - "hep-th/9812195"
   - "hep-th/9609167"
+tags:
+  - "Landau-Ginzburg models"
+  - "Hodge numbers"
+  - "weighted projective spaces"
+  - "CICY"
+  - "K3 fibrations"
+  - "elliptic fibrations"
+  - "Calabi-Yau fourfolds"
+  - "(0,2) models"
 badges:
   - downloadable2
   - content_documentation

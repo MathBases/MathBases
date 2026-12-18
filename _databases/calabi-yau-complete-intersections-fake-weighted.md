@@ -6,6 +6,10 @@ area:
   - algebraic geometry
   - mathematical physics
   - combinatorics
+msc:
+  - "14J32"
+  - "14M25"
+  - "52B20"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +19,11 @@ format:
 license: CC-BY-4.0
 num_datasets: 14
 size: 122900000
+doi: 10.5281/zenodo.18496873
+version: "v1"
+version_date: 2026-02-13
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All Calabi-Yau complete intersections of dimension up to five arising from nef-partitions in
   fake weighted projective spaces, except the 5-dimensional hypersurfaces, which are omitted as
@@ -24,10 +31,16 @@ completeness: >
 short_description: "All Calabi-Yau complete intersections of dimension up to five from nef-partitions in fake weighted projective spaces, as JSONL files by dimension and codimension."
 authors:
   - name: Marco Ghirlanda
+    orcid: "https://orcid.org/0009-0008-6768-735X"
 companion_papers:
   - "2602.13057"
 references:
   - url: "https://zenodo.org/records/17296449"
+tags:
+  - "nef-partitions"
+  - "Hodge numbers"
+  - "Euler characteristic"
+  - "toric varieties"
 badges:
   - citable2
   - versioned

@@ -5,25 +5,40 @@ title: "Biq Mac Library"
 area:
   - optimization and control
   - combinatorics
+msc:
+  - "90C27"
+  - "90C20"
+  - "90C09"
 kind: collection
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 343
 num_datasets: 5
 size: 10092455
 is_compressed: true
 start_date: 2007
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "343 Max-Cut and unconstrained binary quadratic programming instances with 20 to 500 variables, with optimal values or bounds."
+contact_email: "angelika.wiegele@aau.at"
 authors:
   - name: Angelika Wiegele
+    orcid: "https://orcid.org/0000-0003-1670-7951"
 companion_papers:
   - "10.1007/978-3-540-72792-7_23"
 references:
   - url: "https://biqmac.aau.at/biqmaclib.pdf"
+tags:
+  - "Max-Cut"
+  - "quadratic 0-1 programming"
+  - "unconstrained binary quadratic programming"
+  - "Ising spin glasses"
+  - "benchmark instances"
+  - "rudy"
+  - "OR-Library"
 badges:
   - downloadable3
   - content_documentation2

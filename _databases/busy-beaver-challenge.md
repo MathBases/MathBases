@@ -4,6 +4,10 @@ location: "https://bbchallenge.org/"
 title: "Busy Beaver Challenge (bbchallenge)"
 area:
   - logic
+msc:
+  - "03D10"
+  - "68Q04"
+  - "68V20"
 kind: dataset
 compiled_by: community
 audience:
@@ -17,6 +21,8 @@ searchable: true
 format:
   - binary
 verification: formally verified
+license: "CC-BY-4.0"
+license_note: "The seed-database code is Apache-2.0 OR MIT; the Coq proof repository has its own terms."
 num_objects: 88664064
 size: 253804251
 is_compressed: true
@@ -32,12 +38,20 @@ companion_papers:
 references:
   - url: "https://github.com/ccz181078/Coq-BB5"
   - url: "https://wiki.bbchallenge.org/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The collaborative project that determined BB(5) = 47,176,870, with its downloadable database of 88,664,064 initially undecided 5-state Turing machines, deciders and a Coq proof."
 authors:
   - name: bbchallenge collaboration
     type: organization
     homepage: "https://bbchallenge.org/team"
+tags:
+  - "Turing machines"
+  - "halting problem"
+  - "BB(5)"
+  - "BB(6)"
+  - "deciders"
+  - "Radó"
+  - "formal proof"
 badges:
   - has_labels2
   - downloadable3

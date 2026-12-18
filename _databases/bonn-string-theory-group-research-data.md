@@ -5,6 +5,10 @@ title: "Bonn String Theory Group Research Data (Klemm)"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14N35"
+  - "14J32"
+  - "81T30"
 kind: collection
 compiled_by: computed
 access:
@@ -14,11 +18,13 @@ software:
 format:
   - plain text
   - Mathematica
+license: "none"
 mirrors:
   - "http://web.archive.org/web/20261004114805/http://www.th.physik.uni-bonn.de/Groups/Klemm/data.php"
 short_description: "Higher-genus Gopakumar-Vafa invariants and F_g data for the one-parameter hypergeometric Calabi-Yau threefolds, with derived GV/PT/DT/D4-D2-D0 invariants and supplementary data for papers of Albrecht Klemm's group."
 authors:
   - name: Albrecht Klemm
+    orcid: "https://orcid.org/0000-0001-5499-458X"
 companion_papers:
   - "hep-th/0612125"
 references:
@@ -26,6 +32,16 @@ references:
   - arxiv: "2312.12629"
   - arxiv: "2212.08655"
   - arxiv: "2305.19916"
+  - arxiv: "2203.09426"
+tags:
+  - "Calabi-Yau threefolds"
+  - "Gopakumar-Vafa invariants"
+  - "topological string theory"
+  - "Donaldson-Thomas invariants"
+  - "BPS invariants"
+  - "modular forms"
+  - "Feynman integrals"
+  - "hypergeometric"
 badges:
   - downloadable
   - content_documentation

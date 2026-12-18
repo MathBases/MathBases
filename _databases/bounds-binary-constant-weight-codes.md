@@ -5,6 +5,10 @@ title: "Bounds for binary constant weight codes"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B65"
+  - "94B25"
+  - "05B40"
 kind: record table
 compiled_by: curated
 access:
@@ -12,17 +16,26 @@ access:
 format:
   - HTML
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Lower and upper bounds on A(n,d,w) for even minimum distance d = 4 to 18 and certain smallish n and w;
   the main tables follow the 1990 Brouwer-Shearer-Sloane-Smith table for n at most 28, with some longer
   lengths for particular (d,w).
 short_description: "Tables of the best known lower and upper bounds on A(n,d,w), the largest size of a binary code of length n, minimum distance d and constant weight w, with explicit codes for many entries."
+contact_email: "aeb@cwi.nl"
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
-references:
-  - paper: "A. E. Brouwer, J. B. Shearer, N. J. A. Sloane and W. D. Smith. A new table of constant weight codes. IEEE Trans. Inform. Theory 36 (1990) 1334-1380."
+companion_papers:
+  - "10.1109/18.59932"
+tags:
+  - "A(n,d,w)"
+  - "coding theory"
+  - "error-correcting codes"
+  - "Johnson bound"
+  - "packing numbers"
+  - "Hamming distance"
 badges:
   - downloadable
   - content_documentation2

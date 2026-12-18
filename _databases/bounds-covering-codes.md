@@ -5,6 +5,10 @@ title: "Tables for Bounds on Covering Codes"
 area:
   - information theory
   - combinatorics
+msc:
+  - "94B75"
+  - "94B65"
+  - "05B40"
 kind: record table
 compiled_by: curated
 access:
@@ -12,14 +16,23 @@ access:
 format:
   - PDF
   - PostScript
+license: "none"
 end_date: 2011
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20261007140535/https://old.sztaki.hu/~keri/codes/"
+  - "http://web.archive.org/web/20240615214342/http://old.sztaki.hu/~keri/codes/index.htm"
 last_checked: 2026-12-17
 short_description: "Tables of the best known lower and upper bounds on the minimum size of q-ary and mixed covering codes, 2 <= q <= 21."
 authors:
   - name: Gerzson Kéri
+tags:
+  - "covering radius"
+  - "K_q(n,R)"
+  - "football pool problem"
+  - "mixed codes"
+  - "coding theory"
+  - "classification"
 badges:
   - content_documentation
   - provenance2

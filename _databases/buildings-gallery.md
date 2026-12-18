@@ -4,17 +4,30 @@ location: "https://buildings.gallery/"
 title: "The Buildings Gallery"
 area:
   - group theory
+msc:
+  - "20E42"
+  - "51E24"
 kind: gallery
 compiled_by: curated
 audience:
   - research
   - education
+license: "none"
 num_objects: 3
-last_checked: 2026-12-17
+code_location: "https://github.com/bekkermath/BuildingsGallery"
+last_checked: 2026-12-18
 short_description: "Interactive 3D models of two spherical buildings and one affine Bruhat-Tits building, labelling each chamber by a coset representative of its stabiliser."
+contact_email: "bekker.math@gmail.com"
 authors:
   - name: Bram Bekker
-    homepage: "https://github.com/bekkermath"
+    homepage: "https://brambekker.github.io"
+tags:
+  - "Bruhat-Tits building"
+  - "chambers"
+  - "apartments"
+  - "BN-pair"
+  - "2-adic numbers"
+  - "finite fields"
 badges:
   - content_documentation
 ---

@@ -5,11 +5,15 @@ title: "Bounds on mixed binary/ternary codes"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B65"
+  - "94B25"
 kind: record table
 compiled_by: curated
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Lower and upper bounds on N(m,n,d) for minimum distance d = 3 to 10 and m + n at most 14; the rows and columns start
   at m = 0 and n = 0. The page notes that the cases d at most 2 and d at least m+n-1 are easy and settled.
@@ -19,11 +23,22 @@ authors:
     homepage: "https://aeb.win.tue.nl/"
   - name: Harri Hämäläinen
   - name: Patric Östergård
+    homepage: "https://users.aalto.fi/~pat/"
+    orcid: "https://orcid.org/0000-0003-0426-9771"
   - name: Neil Sloane
+    homepage: "https://neilsloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
 companion_papers:
   - "10.1109/18.651001"
 references:
   - arxiv: "1606.06930"
+tags:
+  - "N(m,n,d)"
+  - "football pool problem"
+  - "coding theory"
+  - "error-correcting codes"
+  - "mixed codes"
+  - "Hamming distance"
 badges:
   - content_documentation2
   - completeness_guarantee

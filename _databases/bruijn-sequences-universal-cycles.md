@@ -4,14 +4,31 @@ location: "https://debruijnsequence.org/"
 title: "De Bruijn Sequence and Universal Cycle Constructions"
 area:
   - combinatorics
+msc:
+  - "68R15"
+  - "94A55"
+  - "05A05"
 kind: knowledge base
 compiled_by: curated
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Survey of constructions of de Bruijn sequences and universal cycles, with algorithms, implementations and generators."
+contact_email: "jsawada@uoguelph.ca"
 authors:
   - name: Joe Sawada
+    homepage: "https://www.socs.uoguelph.ca/~sawada/"
 references:
   - url: "http://combos.org"
+  - doi: 10.1137/1024041
+tags:
+  - "feedback shift registers"
+  - "LFSR"
+  - "de Bruijn graph"
+  - "Euler cycles"
+  - "cycle joining"
+  - "successor rules"
+  - "orientable sequences"
+  - "necklaces"
 badges:
   - citable
   - has_code

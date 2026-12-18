@@ -4,6 +4,9 @@ location: "https://aeb.win.tue.nl/graphs/cages/cages.html"
 title: "Cages"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C38"
 kind: dataset
 compiled_by: curated
 access:
@@ -11,8 +14,9 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 num_objects: 47
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Table of the known orders v(k,g) of (k,g)-cages, and 47 cages given as adjacency lists with group orders, distance distributions and spectra."
 authors:
   - name: Andries Brouwer
@@ -22,6 +26,15 @@ related:
     relation: overlaps
 references:
   - doi: 10.1007/978-3-642-74341-2
+tags:
+  - "girth"
+  - "regular graphs"
+  - "cubic graphs"
+  - "Moore bound"
+  - "Petersen graph"
+  - "Heawood graph"
+  - "McGee graph"
+  - "generalized polygons"
 badges:
   - downloadable
   - content_documentation2

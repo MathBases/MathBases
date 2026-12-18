@@ -6,6 +6,10 @@ area:
   - algebraic geometry
   - combinatorics
   - mathematical physics
+msc:
+  - "14J32"
+  - "52B20"
+  - "14J35"
 compiled_by: computed
 access:
   - download
@@ -18,12 +22,14 @@ num_objects: 322383760930
 num_datasets: 2
 size: 5041855053673
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All weight systems (with six weights) whose associated five-dimensional lattice polytope has the IP property: 185,269,499,015 giving reflexive polytopes and 137,114,261,915 giving non-reflexive IP polytopes."
 short_description: "All 322 billion weight systems defining five-dimensional IP lattice polytopes, reflexive ones with the Hodge numbers of the corresponding Calabi-Yau fourfolds, in Parquet."
 authors:
   - name: Friedrich Schöller
   - name: Harald Skarke
+    homepage: "https://hep.itp.tuwien.ac.at/~skarke/"
+    orcid: "https://orcid.org/0000-0002-5650-2582"
 related:
   - id: calabi-yau-data
     relation: part of
@@ -32,6 +38,12 @@ companion_papers:
 references:
   - url: "http://rgc.itp.tuwien.ac.at/fourfolds/"
   - url: "https://huggingface.co/datasets/calabi-yau-data/polytopes-4d"
+tags:
+  - "Calabi-Yau fourfolds"
+  - "reflexive polytopes"
+  - "Hodge numbers"
+  - "toric varieties"
+  - "Kreuzer-Skarke"
 badges:
   - citable
   - downloadable3

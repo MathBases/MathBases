@@ -6,6 +6,10 @@ area:
   - rings and algebras
   - geometric topology
   - combinatorics
+msc:
+  - "57K12"
+  - "20N02"
+  - "20N05"
 kind: collection
 compiled_by: computed
 access:
@@ -15,31 +19,51 @@ software:
 format:
   - plain text
   - GAP
+license: "none"
 authors:
   - name: David Stanovský
     homepage: "https://www2.karlin.mff.cuni.cz/~stanovsk/"
+    orcid: "https://orcid.org/0000-0001-9775-851X"
   - name: Milan Cvrček
   - name: Alexander Hulpke
+    homepage: "https://www.math.colostate.edu/~hulpke/"
+    orcid: "https://orcid.org/0000-0002-5210-6283"
   - name: Petr Vojtěchovský
+    homepage: "https://www.cs.du.edu/~petr/"
+    orcid: "https://orcid.org/0000-0003-3085-6611"
   - name: Přemysl Jedlička
+    orcid: "https://orcid.org/0000-0002-1416-882X"
   - name: Agata Pilitowska
+    orcid: "https://orcid.org/0000-0003-1680-7119"
   - name: Anna Zamojska-Dzienio
   - name: Andrew Fish
+    orcid: "https://orcid.org/0000-0003-3758-0128"
   - name: Alexei Lisitsa
   - name: Diane Donovan
   - name: Terry Griggs
   - name: Thomas McCourt
   - name: Jakub Opršal
+    homepage: "https://jakub-oprsal.info/"
+    orcid: "https://orcid.org/0000-0003-1245-3456"
 companion_papers:
   - "1409.2249"
   - "1409.8396"
   - "1505.06595"
   - "1411.5194"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All connected quandles of order less than 36. The list of small simple quandles is conjectured,
   not proven, to be complete up to size at least 100.
 short_description: "Supplementary data and GAP code for papers on quandles: small simple quandles, all connected quandles of order less than 36, and knot colouring data."
+tags:
+  - "racks"
+  - "connected quandles"
+  - "simple quandles"
+  - "medial quandles"
+  - "knot colouring"
+  - "Mendelsohn triple systems"
+  - "transitive groups"
+  - "displacement group"
 badges:
   - downloadable2
   - has_code

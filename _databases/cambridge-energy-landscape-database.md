@@ -5,6 +5,10 @@ title: "The Cambridge Energy Landscape Database"
 area:
   - mathematical physics
   - metric geometry
+msc:
+  - "90C26"
+  - "31C20"
+  - "82D25"
 kind: record table
 compiled_by: community
 access:
@@ -13,17 +17,37 @@ format:
   - plain text
   - images
 verification: heuristic
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Putative global minima of atomic and molecular clusters for many model potentials, including the Thomson problem on the sphere and on constant mean curvature surfaces and the Riesz problem on the sphere."
 authors:
   - name: David J. Wales
+    homepage: "https://www-wales.ch.cam.ac.uk/"
+    orcid: "https://orcid.org/0000-0002-3555-6645"
   - name: Jonathan P. K. Doye
+    homepage: "https://www.chem.ox.ac.uk/people/jonathan-doye"
+    orcid: "https://orcid.org/0000-0002-2226-9524"
   - name: A. Dullweber
   - name: M. P. Hodges
   - name: F. Y. Naumkin
+    orcid: "https://orcid.org/0000-0001-7356-9618"
   - name: F. Calvo
   - name: J. Hernández-Rojas
+    orcid: "https://orcid.org/0000-0003-0610-660X"
   - name: T. F. Middleton
+companion_papers:
+  - "10.1103/PhysRevB.74.212101"
+  - "10.1103/PhysRevB.79.224115"
+  - "10.1103/PhysRevLett.110.165502"
+tags:
+  - "Cambridge Cluster Database"
+  - "Lennard-Jones clusters"
+  - "Thomson problem"
+  - "Riesz energy"
+  - "global optimization"
+  - "Morse clusters"
+  - "sticky hard spheres"
+  - "potential energy minima"
 badges:
   - citable
   - downloadable

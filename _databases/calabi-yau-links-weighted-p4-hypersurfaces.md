@@ -5,6 +5,10 @@ title: "Calabi-Yau links of weighted P^4 hypersurfaces: Sasakian Hodge numbers a
 area:
   - differential geometry
   - algebraic geometry
+msc:
+  - "14J32"
+  - "53C25"
+  - "58K65"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,17 +17,29 @@ format:
   - plain text
 license: MIT
 code_location: "https://github.com/TomasSilva/MLcCY7"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "For the weighted projective spaces P^4(w) admitting Calabi-Yau threefold hypersurfaces: Calabi-Yau polynomials, Sasakian Hodge numbers and Crowley-Nordstrom invariants of the associated 7-dimensional contact Calabi-Yau links."
 authors:
   - name: Daattavya Aggarwal
+    orcid: "https://orcid.org/0000-0001-9194-8558"
   - name: Yang-Hui He
+    orcid: "https://orcid.org/0000-0002-0787-8380"
   - name: Elli Heyes
+    orcid: "https://orcid.org/0000-0002-7608-3485"
   - name: Edward Hirst
+    orcid: "https://orcid.org/0000-0003-1699-4399"
   - name: Henrique N. Sá Earp
+    orcid: "https://orcid.org/0000-0003-0475-4494"
   - name: Tomás S. R. Silva
+    orcid: "https://orcid.org/0000-0002-5825-9133"
 companion_papers:
   - "2310.03064"
+tags:
+  - "Sasakian manifolds"
+  - "G2-structures"
+  - "machine learning"
+  - "contact manifolds"
+  - "Gröbner bases"
 badges:
   - citable
   - downloadable2

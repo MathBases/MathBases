@@ -4,18 +4,32 @@ location: "https://cs.indstate.edu/ge/CAGES/"
 title: "Cage Candidates (Exoo)"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C38"
 kind: record table
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 7
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Adjacency lists of graphs giving upper bounds on the orders of seven small cages."
 authors:
   - name: Geoffrey Exoo
     homepage: "https://cs.indstate.edu/ge/"
+    orcid: "https://orcid.org/0000-0003-2023-8887"
+companion_papers:
+  - "2611.09000"
+  - "2511.07247"
+tags:
+  - "girth"
+  - "cubic graphs"
+  - "regular graphs"
+  - "n(k,g)"
+  - "trivalent graphs"
 badges:
   - downloadable2
   - provenance

@@ -4,6 +4,10 @@ location: "http://www.bohemianmatrices.com/gallery/"
 title: "Bohemian eigenvalue gallery"
 area:
   - linear algebra
+msc:
+  - "15A18"
+  - "15B52"
+  - "15B36"
 kind: gallery
 compiled_by: computed
 audience:
@@ -14,13 +18,25 @@ format:
 license: CC-BY-NC-SA-4.0
 num_objects: 48
 code_location: "https://github.com/BohemianMatrices/BHIME-Project"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Gallery of density plots of the eigenvalues of families of Bohemian matrices, whose entries come from a small discrete set"
 authors:
   - name: Steven Thornton
-    homepage: "http://steventhornton.ca"
+    homepage: "https://github.com/steventhornton"
   - name: Rob Corless
-    homepage: "http://www.apmaths.uwo.ca/~rcorless/"
+    homepage: "https://rcorless.github.io/"
+    orcid: "https://orcid.org/0000-0003-0515-1572"
+references:
+  - arxiv: "1809.10664"
+tags:
+  - "random matrices"
+  - "integer matrices"
+  - "BHIME"
+  - "eigenfish"
+  - "Littlewood polynomials"
+  - "companion matrices"
+  - "Toeplitz matrices"
+  - "characteristic polynomials"
 badges:
   - has_license
   - has_code2

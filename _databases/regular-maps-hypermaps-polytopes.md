@@ -2,14 +2,19 @@
 authors:
 - homepage: https://www.math.auckland.ac.nz/~conder/
   name: Marston Conder
+  orcid: "https://orcid.org/0000-0002-0256-6978"
 id: regular-maps-hypermaps-polytopes
 location: https://www.math.auckland.ac.nz/~conder/
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 title: Lists of regular maps, hypermaps and polytopes, trivalent symmetric graphs,
   and surface actions
 area:
 - combinatorics
+msc:
+- "05C10"
+- "52B15"
+- "14H37"
 kind: collection
 compiled_by: computed
 access:
@@ -18,7 +23,22 @@ format:
 - plain text
 verification: proven
 
+license: "none"
+start_date: 2006-08
 completeness: "Lists state exact ranges, e.g. all regular orientable maps of genus 2 to 101 (extended to 301) up to isomorphism and duality, non-orientable ones of genus 2 to 202, cubic symmetric graphs up to 10,000 vertices, and regular polytopes up to 2000 flags; some summary lists give no range."
+companion_papers:
+- "10.1016/j.jctb.2008.09.003"
+references:
+- doi: 10.1006/jctb.2000.2008
+tags:
+- "chiral maps"
+- "cubic graphs"
+- "semisymmetric graphs"
+- "chiral polytopes"
+- "Riemann surfaces"
+- "triangle groups"
+- "Fuchsian groups"
+- "symmetric genus"
 badges:
 - has_labels
 - downloadable2

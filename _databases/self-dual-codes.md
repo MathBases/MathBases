@@ -2,19 +2,31 @@
 authors:
 - name: Masaaki Harada
   homepage: https://www.math.is.tohoku.ac.jp/~mharada/harada.html
+  orcid: "https://orcid.org/0000-0002-2748-6456"
 - name: Akihiro Munemasa
   homepage: https://www.math.is.tohoku.ac.jp/~munemasa/index-e.html
+  orcid: "https://orcid.org/0000-0002-2635-0733"
 id: self-dual-codes
 location: https://www.math.is.tohoku.ac.jp/~mharada/selfdualcodes.htm
 date_added: 2025-05-09
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 title: Database of self-dual codes
 area:
 - combinatorics
+msc:
+- "94B05"
+- "11H71"
 compiled_by: computed
 tags:
 - coding theory
-start_date: 2007
+- "binary codes"
+- "ternary codes"
+- "Type II codes"
+- "doubly even codes"
+- "Z4-codes"
+- "Hermitian self-dual codes"
+- "unimodular lattices"
+start_date: 2007-11-15
 searchable: false
 access:
 - download
@@ -22,7 +34,10 @@ software:
 - Magma
 format:
 - Magma
+license: "none"
 completeness: "The downloadable binary self-dual codes are complete for every length up to 36 (519,492 codes at length 36, citing the Harada-Munemasa classification). Length 38 gives only the 2744 codes of minimum weight 8, and length 40 only Type I codes of minimum weight 8 and Type II codes of minimum weight 4 and 8. Other alphabets were not checked."
+companion_papers:
+- "1012.5464"
 badges:
 - downloadable2
 - cas_connection

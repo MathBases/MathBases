@@ -13,11 +13,17 @@ access:
 format:
 - SQL
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: "All graphs on at most 8 vertices, plus some extra graphs, with precomputed properties, as an SQL dump."
 tags:
 - graph theory
+- "degree sequence"
+- "graph invariants"
 title: Small Graph Database
+msc:
+- "05C30"
+- "05C07"
+license: "none"
 completeness: "Contains all graphs on at most 8 vertices, plus some unspecified extra graphs."
 badges:
 - downloadable2

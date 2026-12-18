@@ -6,19 +6,34 @@ area:
   - algebraic geometry
   - mathematical physics
   - classical analysis and ODEs
+msc:
+  - "14J32"
+  - "34M15"
+  - "14J33"
 compiled_by: computed
+license: "none"
+version: "3.0"
 searchable: true
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: Searchable database of fourth-order Calabi-Yau differential operators with their invariants, instanton numbers and Yukawa couplings.
 authors:
   - name: Duco van Straten
     homepage: "https://www.agtz.mathematik.uni-mainz.de/algebraische-geometrie/van-straten/"
   - name: Pavel Metelitsyn
+companion_papers:
+  - "math/0507430"
+references:
+  - arxiv: "1704.00164"
 tags:
-  - calabi-yau
   - mirror symmetry
-  - picard-fuchs
+  - "AESZ"
+  - "instanton numbers"
+  - "Yukawa couplings"
+  - "Picard-Fuchs equations"
+  - "Fuchsian differential equations"
+  - "Gopakumar-Vafa invariants"
+  - "local exponents"
 badges:
 - content_documentation3
 - schema

@@ -67,6 +67,19 @@ class CitationsTest < Minitest::Test
     assert_nil Citations.normalise('<html>not found</html>', 'doi:10.1/x')
   end
 
+  def test_registry_url_keeps_its_ampersand
+    bib = Citations.normalise('@misc{k, title={A &amp; B}, url={https://x.org/?a=1&amp;b=2}}', 'doi:10.1/x')
+    assert_includes bib, 'title = {A \\& B}'
+    assert_includes bib, 'url   = {https://x.org/?a=1&b=2}'
+  end
+
+  def test_misc_escapes_text_but_not_the_url
+    bib = Citations.misc('unlabeled-lattices-on-le15',
+                         'title' => 'Unlabeled lattices on <=15 nodes', 'location' => 'https://example.org/data?a=1&b=2')
+    assert_includes bib, '{{Unlabeled lattices on \\textless{}=15 nodes}}'
+    assert_includes bib, '{\\url{https://example.org/data?a=1&b=2}}'
+  end
+
   def test_misc_from_front_matter
     fm = { 'title' => 'Tables of 50% of things', 'location' => 'https://example.org',
            'authors' => [{ 'name' => 'Emmy Noether' }, { 'name' => 'The X collaboration', 'type' => 'organization' }],

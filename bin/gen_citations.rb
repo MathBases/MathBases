@@ -29,6 +29,8 @@ module Citations
   ROOT = File.expand_path('..', __dir__)
   # Stands in for the access date in a generated @misc; _includes/cite.html fills it in.
   ACCESSED = '@ACCESSED@'
+  # Fields read verbatim by BibTeX styles and the url package: a backslash there would survive into the output.
+  VERBATIM = %w[url doi eprint].freeze
 
   module_function
 
@@ -101,7 +103,6 @@ module Citations
     width = fields.map { |n, _| n.length }.max.to_i
     body = fields.map do |name, value|
       value = fix_authors(value) if name == 'author'
-      value = CGI.unescapeHTML(value).gsub(/(?<!\\)&/, '\\\\&') if value.include?('&')
       "  #{name.ljust(width)} = {#{value.strip.gsub(/\s+/, ' ')}}"
     end
     "@#{type}{#{key},\n#{body.join(",\n")}\n}"
@@ -112,6 +113,12 @@ module Citations
     type, key, fields = parse(bibtex)
     return nil if type.nil? || fields.empty?
 
+    fields = fields.map do |name, value|
+      next [name, value] unless value.include?('&')
+
+      value = CGI.unescapeHTML(value)
+      [name, VERBATIM.include?(name) ? value : value.gsub(/(?<!\\)&/, '\\\\&')]
+    end
     key = id.sub(/\A\w+:/, '').sub(%r{\A10\.\d+/}, '').gsub(/[^\w.-]+/, '_') unless key.match?(/\A[\w:.-]+\z/)
     format(type, key, fields)
   end
@@ -151,7 +158,7 @@ module Citations
   end
 
   def escape(text)
-    text.to_s.gsub(/([&%$#_])/, '\\\\\1')
+    text.to_s.gsub(/([&%$#_])/, '\\\\\1').gsub('<', '\\textless{}').gsub('>', '\\textgreater{}')
   end
 
   def misc(slug, fm)

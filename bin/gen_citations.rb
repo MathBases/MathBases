@@ -116,14 +116,22 @@ module Citations
     format(type, key, fields)
   end
 
+  # DOI suffixes may contain <, >, #, ? and the like (old Wiley SICI DOIs do).
+  def doi_url(doi)
+    URI("https://doi.org/#{doi.gsub(%r{[^A-Za-z0-9\-._~/]}) { |c| c.bytes.map { |b| '%%%02X' % b }.join }}")
+  end
+
   def fetch(id)
     kind, value = id.split(':', 2)
     if kind == 'doi'
-      get(URI("https://doi.org/#{value}"), 'Accept' => 'application/x-bibtex; charset=utf-8')
+      get(doi_url(value), 'Accept' => 'application/x-bibtex; charset=utf-8')
     else
       sleep 3 # arXiv asks automated clients for one request per three seconds
       get(URI("https://arxiv.org/bibtex/#{value}"))
     end
+  rescue StandardError => e
+    warn "gen_citations: #{id}: #{e.message}"
+    nil
   end
 
   def get(uri, headers = {}, redirects = 5)

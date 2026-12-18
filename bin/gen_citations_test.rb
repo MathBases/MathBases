@@ -40,6 +40,29 @@ class CitationsTest < Minitest::Test
     assert bib.end_with?("  pages   = {2811–2830}\n}")
   end
 
+  def with_get(impl)
+    original = Citations.method(:get)
+    Citations.define_singleton_method(:get, &impl)
+    yield
+  ensure
+    Citations.define_singleton_method(:get, original)
+  end
+
+  SICI = '10.1002/(SICI)1521-3951(199911)216:1<135::AID-PSSB135>3.0.CO;2-#'
+
+  def test_doi_with_reserved_characters_is_encoded
+    uri = nil
+    with_get(->(u, *) { uri = u; nil }) { assert_nil Citations.fetch("doi:#{SICI}") }
+    assert_equal 'https://doi.org/10.1002/%28SICI%291521-3951%28199911%29216%3A1%3C135%3A%3AAID-PSSB135%3E3.0.CO%3B2-%23',
+                 uri.to_s
+  end
+
+  def test_fetch_failure_does_not_raise
+    with_get(->(*) { raise URI::InvalidURIError, 'bad' }) do
+      assert_output(nil, /doi:10.1\/x: bad/) { assert_nil Citations.fetch('doi:10.1/x') }
+    end
+  end
+
   def test_rejects_non_bibtex
     assert_nil Citations.normalise('<html>not found</html>', 'doi:10.1/x')
   end

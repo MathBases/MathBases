@@ -639,3 +639,47 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 
 /* The card's links are one group, so they sit closer than paragraphs. */
 .ds-card .ds-access-note { margin: 4px 0; }
+
+/* The description drawer is positioned against the <tr>, so the name cell
+   must stay position: static. */
+#imdb_table tbody tr {
+  position: relative;
+}
+.desc-popup {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  z-index: 10;
+  padding: 2px 10px 9px;
+  background: #F4EFE6;
+  color: #494E52;
+  font-size: 0.95em;
+  line-height: 1.45;
+  border-bottom: 1px solid #E6DCC9;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 4px 8px rgba(10, 16, 69, 0.12);
+  pointer-events: none;
+}
+/* DataTables' display style tints stripes, hover and the sorted column with
+   translucent black inset shadows, which turn grey on cream. */
+#imdb_table.display > tbody > tr > * {
+  box-shadow: none;
+}
+#imdb_table.display > tbody > tr.odd > * {
+  box-shadow: inset 0 0 0 9999px #FAF6EF;
+}
+#imdb_table.display > tbody > tr:hover > * {
+  box-shadow: inset 0 0 0 9999px #F4EFE6;
+}
+#imdb_table tbody tr:has(td.name-td:hover) > td {
+  border-bottom-color: #F4EFE6;
+  transition: border-bottom-color 0s linear 0.6s;
+}
+td.name-td:hover .desc-popup {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.15s ease-in 0.6s, visibility 0s linear 0.6s;
+}

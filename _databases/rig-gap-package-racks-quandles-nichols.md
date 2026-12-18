@@ -6,6 +6,9 @@ area:
   - rings and algebras
   - geometric topology
   - quantum algebra
+msc:
+  - "57K12"
+  - "16T05"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,16 +20,31 @@ format:
 license: GPL-2.0-or-later
 num_objects: 791
 num_datasets: 3
+related:
+  - id: "rightquasigroups-libraries-loops-racks-quandles"
+    relation: "overlaps"
 code_location: "https://github.com/gap-packages/rig"
+version: "1"
+version_date: 2014-05-24
+changelog: "https://github.com/gap-packages/rig/blob/master/CHANGES"
 start_date: 2014
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The complete list of non-isomorphic indecomposable (connected) quandles of order less than 48.
 short_description: "A GAP package for racks, quandles and Nichols algebras whose database contains all indecomposable quandles of order less than 48."
 authors:
   - name: Leandro Vendramin
-    homepage: "http://mate.dm.uba.ar/~lvendram"
+    homepage: "https://leandrovendramin.org/"
+    orcid: "https://orcid.org/0000-0003-0954-7785"
   - name: M. Graña
+tags:
+  - "connected quandles"
+  - "quandle homology"
+  - "knot colorings"
+  - "cocycle invariants"
+  - "virtual knots"
+  - "planar diagrams"
+  - "OEIS A181771"
 badges:
   - citable
   - versioned2

@@ -5,6 +5,9 @@ title: "Growth problems for representations of finite monoids: data"
 area:
   - rings and algebras
   - representation theory
+msc:
+  - "20M30"
+  - "18M05"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,7 +17,7 @@ format:
 license: Unlicense
 num_objects: 27
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All monoids of order 4 up to isomorphism and anti-isomorphism, as given by the GAP package Smallsemi;
   the opposite monoid algebras are not computed separately.
@@ -22,8 +25,17 @@ short_description: "CSV data on the growth of the number of indecomposable summa
 authors:
   - name: David He
   - name: Daniel Tubbenhauer
+    homepage: "https://www.dtubbenhauer.com/"
+    orcid: "https://orcid.org/0000-0001-7265-5047"
 companion_papers:
   - "2502.02849"
+tags:
+  - "tensor powers"
+  - "indecomposable summands"
+  - "projective indecomposable modules"
+  - "semigroups"
+  - "Smallsemi"
+  - "monoid algebras"
 badges:
   - downloadable2
   - has_license2

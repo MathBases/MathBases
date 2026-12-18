@@ -5,6 +5,10 @@ title: "The relative class number one problem for function fields: code and data
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11R58"
+  - "11G20"
+  - "11R29"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,14 +22,23 @@ format:
 license: other
 license_note: "The author consigns all original code and data in the repository to the public domain; files attributed to other sources are excluded."
 start_date: 2021
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Notebooks and data, including candidate Weil polynomials and a table of curves of genus up to 5 over F_2 sorted by zeta function, for the resolution of the relative class number one problem for function fields."
 authors:
   - name: Kiran S. Kedlaya
+    homepage: "https://kskedlaya.org/"
+    orcid: "https://orcid.org/0000-0001-8700-8758"
 companion_papers:
   - "2202.08382"
   - "2206.02084"
   - "2208.11277"
+tags:
+  - "Weil polynomials"
+  - "curves over finite fields"
+  - "zeta functions"
+  - "cyclic covers"
+  - "Brill-Noether strata"
+  - "LMFDB"
 badges:
   - downloadable2
   - has_license2

@@ -4,6 +4,9 @@ location: "https://rocq-prover.org/packages"
 title: "Rocq Packages"
 area:
   - logic
+msc:
+  - "68V20"
+  - "03B35"
 kind: link list
 compiled_by: community
 access:
@@ -14,8 +17,15 @@ software:
   - Rocq
 num_objects: 614
 code_location: "https://github.com/rocq-prover/opam"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Searchable index of the community opam packages for the Rocq (formerly Coq) prover, many of them libraries of formalized mathematics."
+tags:
+  - "Coq"
+  - "opam"
+  - "proof assistant"
+  - "formalized mathematics"
+  - "Mathematical Components"
+  - "interactive theorem proving"
 badges:
   - has_labels
   - downloadable

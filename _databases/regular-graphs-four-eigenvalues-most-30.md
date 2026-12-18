@@ -5,24 +5,36 @@ title: "Regular graphs with four eigenvalues"
 area:
   - combinatorics
   - spectral theory
+msc:
+  - "05C50"
+  - "05E30"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Of the 244 feasible spectra for connected regular graphs with four distinct eigenvalues on at most 30
   vertices, all graphs are classified (or shown not to exist) in 213 cases; in 13 cases some graphs are
   known from an incomplete search, and 18 cases are open. Files list graphs on 18 to 30 vertices.
 short_description: "Connected regular graphs with four distinct eigenvalues on 18 to 30 vertices, from the van Dam-Spence classification of the 244 feasible spectra on at most 30 vertices."
+contact_email: "ted@maths.gla.ac.uk"
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
   - name: Edwin van Dam
+    homepage: "https://sites.google.com/site/edwinrvandam"
+    orcid: "https://orcid.org/0000-0002-4380-3108"
 companion_papers:
   - "10.1016/S0012-365X(98)00085-5"
+tags:
+  - "graph spectrum"
+  - "adjacency matrix"
+  - "integral eigenvalues"
+  - "feasible spectra"
 badges:
   - downloadable2
   - schema

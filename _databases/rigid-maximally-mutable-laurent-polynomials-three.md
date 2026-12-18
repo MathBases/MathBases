@@ -5,6 +5,10 @@ title: "Certain rigid maximally mutable Laurent polynomials in three variables"
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14J45"
+  - "14J33"
+  - "52B20"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +18,11 @@ format:
 license: CC0-1.0
 num_objects: 130
 size: 55218
+doi: 10.5281/zenodo.6636220
+version: "v1"
+version_date: 2022-06-12
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Not exhaustive: 130 examples of rigid MMLPs with three-dimensional canonical
   Fano Newton polytope, chosen to correspond to Q-Fano threefolds of
@@ -24,13 +31,24 @@ short_description: "130 rigid maximally mutable Laurent polynomials in three var
 authors:
   - name: Tom Coates
     orcid: "https://orcid.org/0000-0003-0779-9735"
+    homepage: "https://profiles.imperial.ac.uk/t.coates"
   - name: Alexander Kasprzyk
     orcid: "https://orcid.org/0000-0003-2340-5257"
+    homepage: "https://kasprzyk.work/"
   - name: Giuseppe Pitton
     orcid: "https://orcid.org/0000-0002-2245-8587"
 references:
-  - doi: 10.5281/zenodo.5866330
   - arxiv: "2202.04184"
+  - doi: 10.5281/zenodo.5866329
+  - arxiv: "2107.14253"
+  - arxiv: "0806.2604"
+tags:
+  - "MMLP"
+  - "mirror symmetry"
+  - "canonical Fano polytopes"
+  - "Q-Fano threefolds"
+  - "period sequence"
+  - "Newton polytope"
 badges:
   - citable2
   - versioned

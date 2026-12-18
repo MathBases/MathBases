@@ -5,16 +5,21 @@ title: "Reflective Lorentzian lattices"
 area:
   - number theory
   - metric geometry
+msc:
+  - "11H56"
+  - "20F55"
+  - "11E12"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 675
 size: 26721
 is_compressed: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All genera of strongly squarefree reflective Lorentzian lattices of signature (n,1), n >= 3.
   The lists for n = 4 and n = 5 are complete; for n > 5 they are complete under the assumption that
@@ -27,6 +32,16 @@ authors:
   - name: R. Scharlau
   - name: C. Walhorn
   - name: I. Turkalj
+companion_papers:
+  - "10.17877/DE290R-18103"
+tags:
+  - "Vinberg's algorithm"
+  - "hyperbolic reflection groups"
+  - "Coxeter polytopes"
+  - "genus symbol"
+  - "Gram matrices"
+  - "cusps"
+  - "quadratic forms"
 badges:
   - downloadable2
   - content_documentation

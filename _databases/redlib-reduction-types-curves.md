@@ -5,6 +5,9 @@ title: "redlib: Reduction types of curves in Magma, Python and JavaScript"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G20"
+  - "14H10"
 kind: tool
 compiled_by: computed
 access:
@@ -16,16 +19,28 @@ format:
   - Magma
   - Python
   - plain text
+license: "none"
 code_location: "https://people.maths.bris.ac.uk/~matyd/redlib/redlib.zip"
-last_checked: 2026-12-17
+version: "3.4"
+version_date: 2025
+last_checked: 2026-12-18
 short_description: "Magma, Python and JavaScript libraries for reduction types of curves over discrete valuation rings, with the classification of reduction types in small genus and data files of their shapes."
 authors:
   - name: Tim Dokchitser
     homepage: "https://people.maths.bris.ac.uk/~matyd/"
+    orcid: "https://orcid.org/0000-0001-8902-6458"
 companion_papers:
   - "2512.09082"
   - "1807.00025"
   - "2206.10420"
+tags:
+  - "regular models"
+  - "special fibre"
+  - "Kodaira types"
+  - "Namikawa-Ueno"
+  - "hyperelliptic curves"
+  - "dual graph"
+  - "discrete valuation rings"
 badges:
   - versioned
   - downloadable

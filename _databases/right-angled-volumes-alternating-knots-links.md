@@ -4,18 +4,30 @@ location: "https://www.math.csi.cuny.edu/abhijit/ravdata/index.html"
 title: Right-angled volume of alternating links (data)
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K32"
 compiled_by: computed
 format:
   - HTML
+license: "none"
 completeness: "Knots of the alternating knot census with 8 to 17 crossings, links of the alternating link census with 6 to 14 crossings, and weaving links W(3,n) for n up to 400, W(4,n) up to 200 and W(m,n) for m = 5 to 11 up to 100; alternating knots with at most 7 crossings and links with at most 5 crossings are rational and have right-angled volume zero."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tables of the right-angled volume of every knot in the alternating census up to 17 crossings, every link up to 14 crossings, and of weaving links."
 authors:
   - name: Anurakti Gupta
   - name: Abhijit Champanerkar
+    homepage: "https://www.math.csi.cuny.edu/abhijit/"
 references:
-  - url: "http://dr.iiserpune.ac.in:8080/xmlui/handle/123456789/8862"
   - arxiv: "1910.13131"
+  - url: "https://dr.iiserpune.ac.in/handle/123456789/8862"
+tags:
+  - "hyperbolic volume"
+  - "right-angled polyhedra"
+  - "weaving links"
+  - "circle patterns"
+  - "prismatic 4-circuits"
+  - "knot census"
 badges:
   - content_documentation
   - completeness_guarantee

@@ -4,6 +4,9 @@ location: "https://reservoir.lean-lang.org/"
 title: "Reservoir"
 area:
   - logic
+msc:
+  - "68V20"
+  - "03B35"
 kind: link list
 compiled_by: computed
 access:
@@ -14,6 +17,8 @@ software:
   - Lean
 format:
   - JSON
+license: "other"
+license_note: "The index repository has no licence; the site falls under the Lean FRO Terms of Use, which permit personal, non-commercial use of site content."
 num_objects: 1002
 code_location: "https://github.com/leanprover/reservoir"
 mirrors:
@@ -21,11 +26,19 @@ mirrors:
 completeness: >
   Public, non-fork GitHub repositories with a root lake-manifest.json, a GitHub-recognized
   OSI-approved license and at least 2 stars; the index is updated about daily.
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The package registry for Lean 4, which indexes, builds and tests public Lean packages on GitHub, mathlib and formalization projects among them."
 authors:
   - name: Lean FRO
     homepage: "https://lean-lang.org/fro"
+    type: "organization"
+tags:
+  - "Lake"
+  - "package registry"
+  - "mathlib"
+  - "Lean 4"
+  - "formalization"
+  - "proof assistant"
 badges:
   - versioned
   - downloadable2

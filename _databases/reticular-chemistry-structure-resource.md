@@ -5,6 +5,9 @@ title: "Reticular Chemistry Structure Resource (RCSR)"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C22"
+  - "74E15"
 kind: dataset
 compiled_by: curated
 access:
@@ -13,15 +16,28 @@ access:
 searchable: true
 format:
   - plain text
+license: "none"
 num_datasets: 4
 contact_email: support@rcsr.net
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A searchable database of periodic nets, layers, ribbons and polyhedra, with symbols, symmetry, coordinates and topological data, for the design and analysis of crystal structures."
 authors:
   - name: Michael O'Keeffe
+    homepage: "https://search.asu.edu/profile/87046"
   - name: Olaf Delgado-Friedrichs
+    homepage: "https://physics.anu.edu.au/contact/people/profile.php?ID=641"
+    orcid: "https://orcid.org/0000-0001-8034-5057"
 companion_papers:
   - "10.1021/ar800124u"
+tags:
+  - "periodic nets"
+  - "crystal nets"
+  - "tilings"
+  - "polyhedra"
+  - "coordination sequences"
+  - "vertex symbols"
+  - "polycatenanes"
+  - "sphere packings"
 badges:
   - versioned
   - has_labels2

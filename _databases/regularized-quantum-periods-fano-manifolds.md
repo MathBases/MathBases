@@ -5,6 +5,10 @@ title: "Regularized quantum periods for Fano manifolds (dimensions 1-4)"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J45"
+  - "14N35"
+  - "14J33"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,7 +24,10 @@ start_date: 2021
 related:
   - id: graded-ring
     relation: feeds
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.5708306
+version: "v1.0"
+version_date: 2021-11-17
+last_checked: 2026-12-18
 completeness: >
   Complete in dimensions one, two and three (1, 10 and 105 entries, one per
   deformation class of Fano manifolds); the four-dimensional database holds
@@ -30,14 +37,21 @@ short_description: "Key-value databases of regularized quantum period sequences 
 authors:
   - name: Tom Coates
     orcid: "https://orcid.org/0000-0003-0779-9735"
+    homepage: "https://profiles.imperial.ac.uk/t.coates"
   - name: Alexander Kasprzyk
     orcid: "https://orcid.org/0000-0003-2340-5257"
+    homepage: "https://kasprzyk.work/"
 companion_papers:
   - "2112.00632"
 references:
-  - doi: 10.5281/zenodo.5708188
-  - doi: 10.5281/zenodo.5708232
-  - doi: 10.5281/zenodo.5708272
+  - doi: 10.5281/zenodo.5708187
+  - doi: 10.5281/zenodo.5708231
+  - doi: 10.5281/zenodo.5708271
+tags:
+  - "mirror symmetry"
+  - "period sequence"
+  - "toric complete intersections"
+  - "quiver flag zero loci"
 badges:
   - citable2
   - versioned

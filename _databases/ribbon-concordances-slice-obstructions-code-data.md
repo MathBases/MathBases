@@ -4,6 +4,8 @@ location: "https://doi.org/10.7910/DVN/YBDTBT"
 title: "Ribbon concordances and slice obstructions: code and data"
 area:
   - geometric topology
+msc:
+  - "57K10"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,19 +13,33 @@ access:
 license: CC0-1.0
 size: 1022355830
 is_compressed: true
+doi: 10.7910/DVN/YBDTBT
+version: "1.0"
+version_date: 2025-12-29
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The roughly 352.2 million prime knots in S^3 with at most 19 crossings;
   sliceness is undetermined for about 11,400 knots smoothly and about 1,400
   topologically.
 short_description: "Smooth and topological sliceness status of the 352.2 million prime knots with at most 19 crossings, with ribbon disks, obstruction data and 500,000 pairs of 0-friends."
+contact_email: "nmd@illinois.edu"
 authors:
   - name: Nathan Dunfield
+    homepage: "https://nmd.web.illinois.edu/"
+    orcid: "https://orcid.org/0000-0002-9152-6598"
   - name: Sherry Gong
     orcid: "https://orcid.org/0000-0003-3117-5244"
+    homepage: "https://people.tamu.edu/~sgongli/"
 companion_papers:
   - "2512.21825"
+tags:
+  - "slice knots"
+  - "knot concordance"
+  - "prime knots"
+  - "0-surgery"
+  - "PD codes"
+  - "low-dimensional topology"
 badges:
   - citable2
   - versioned

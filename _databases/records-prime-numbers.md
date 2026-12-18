@@ -4,18 +4,35 @@ location: "https://members.loria.fr/PZimmermann/records/primes.html"
 title: "Records for prime numbers (Zimmermann)"
 area:
   - number theory
+msc:
+  - "11A41"
+  - "11Y11"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 end_date: 2013
 last_checked: 2026-12-17
 short_description: "A single page of prime-number records (largest prime, twin primes, primes in arithmetic progression, Wieferich and Wilson primes, pi(x), Cullen and Woodall, Sophie Germain, repunits, Cunningham chains, prime gaps), last updated around 2013."
 authors:
   - name: Paul Zimmermann
+    homepage: "https://members.loria.fr/PZimmermann/"
+    orcid: "https://orcid.org/0000-0003-0718-4458"
 related:
   - id: some-number-records-ecmnet
     relation: part of
+mirrors:
+  - "http://web.archive.org/web/20261117000250/https://members.loria.fr/PZimmermann/records/primes.html"
+tags:
+  - "Mersenne primes"
+  - "twin primes"
+  - "prime gaps"
+  - "Cunningham chains"
+  - "Wieferich primes"
+  - "Sophie Germain primes"
+  - "repunits"
+  - "Cullen primes"
 badges:
   - content_documentation
   - provenance2

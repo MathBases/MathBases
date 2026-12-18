@@ -5,21 +5,38 @@ title: "Rogers-Ramanujan-Slater Type Identities"
 area:
   - number theory
   - combinatorics
+msc:
+  - "33D15"
+  - "05A19"
+  - "11P81"
 kind: knowledge base
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+version: "Second edition"
+version_date: 2022-12-15
 start_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Dynamic survey giving an expanded, annotated version of Slater's list of Rogers-Ramanujan type q-series identities, with earliest known references"
 authors:
   - name: James Mc Laughlin
+    homepage: "https://www.wcupa.edu/sciences-mathematics/mathematics/jMcLaughlin/"
+    orcid: "https://orcid.org/0000-0002-8446-2821"
   - name: Andrew V. Sills
+    orcid: "https://orcid.org/0000-0002-9823-6446"
   - name: Peter Zimmer
 companion_papers:
   - "10.37236/36"
+tags:
+  - "q-series"
+  - "Slater's list"
+  - "Bailey pairs"
+  - "false theta functions"
+  - "Ramanujan's lost notebook"
+  - "partition identities"
+  - "theta functions"
 badges:
   - citable
   - versioned

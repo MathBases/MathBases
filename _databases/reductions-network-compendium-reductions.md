@@ -5,20 +5,35 @@ title: "reductions.network: A Compendium of Reductions"
 area:
   - logic
   - combinatorics
+msc:
+  - "68Q17"
+  - "68Q15"
 kind: knowledge base
 compiled_by:
   - curated
   - community
 access:
   - search
+license: "none"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Interactive graphs of computational problems and the published reductions between them, for NP, #P, parameterized and approximation complexity."
 authors:
   - name: Christoph Grüne
+    homepage: "https://algo.rwth-aachen.de/team/gruene/index.en.shtml"
+    orcid: "https://orcid.org/0000-0002-7789-8870"
   - name: Femke Pfaue
 companion_papers:
   - "2511.04308"
+tags:
+  - "NP-completeness"
+  - "#P"
+  - "parsimonious reductions"
+  - "parameterized complexity"
+  - "W[1]"
+  - "PCP theorem"
+  - "Unique Games Conjecture"
+  - "inapproximability"
 badges:
   - citable
   - content_documentation

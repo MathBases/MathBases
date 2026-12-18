@@ -5,6 +5,10 @@ title: "On the Rectilinear Crossing Number"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C10"
+  - "05C10"
+  - "05C62"
 kind: record table
 compiled_by:
   - computed
@@ -12,6 +16,7 @@ compiled_by:
 format:
   - plain text
   - binary
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20260904184752/http://www.ist.tugraz.at/staff/aichholzer/research/rp/triangulations/crossing/"
@@ -23,6 +28,17 @@ completeness: >
 short_description: "Lower bounds and best known point sets (upper bounds) for the rectilinear crossing number of K_n for n up to 100, with all minimal drawings for small n."
 authors:
   - name: Oswin Aichholzer
+    homepage: "https://www.tugraz.at/institute/atcs/research/group-aichholzer"
+    orcid: "https://orcid.org/0000-0002-2364-0583"
+references:
+  - arxiv: "1403.1288"
+tags:
+  - "complete graph"
+  - "point sets"
+  - "halving lines"
+  - "k-edges"
+  - "order types"
+  - "crossing constant"
 badges:
   - downloadable
   - content_documentation

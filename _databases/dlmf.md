@@ -28,10 +28,10 @@ badges:
 - provenance2
 - collaborative
 badge_evidence:
-  citable: "The recommended citation and BibTeX include editors, URL and release number; there is no DOI. https://dlmf.nist.gov/help/cite"
-  versioned: "Numbered, dated releases (1.0.0 in 2010 to 1.2.8 in 2026-09-15), each with Errata and Other Changes notes; old releases are not retrievable. https://dlmf.nist.gov/errata/"
+  citable: "The recommended citation and BibTeX include editors, URL and release number. https://dlmf.nist.gov/help/cite"
+  versioned: "Numbered, dated releases (1.0.0 in 2010 to 1.2.8 in 2026-09-15), each with Errata and Other Changes notes. https://dlmf.nist.gov/errata/"
   has_labels: "Equation, table and figure numbers (e.g. 5.4.E1) are documented and resolve to permalinks. https://dlmf.nist.gov/help/cite"
-  has_license: "Terms are explicit (NIST-owned; limited copying for research and teaching; no bulk or commercial redistribution), so it is not open. https://dlmf.nist.gov/about/notices"
+  has_license: "Terms are explicit: NIST-owned; limited copying for research and teaching; no bulk or commercial redistribution. https://dlmf.nist.gov/about/notices"
   content_documentation: "Each chapter has special-notation and alternative-notation sections, and equations carry notes and cross-references. https://dlmf.nist.gov/5.1"
   provenance: "Section-level source notes plus A&S references per equation. https://dlmf.nist.gov/5.4"
   collaborative: "There is a feedback link, and the errata credit people who reported errors. https://dlmf.nist.gov/errata/"

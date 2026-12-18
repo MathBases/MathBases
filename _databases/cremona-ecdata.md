@@ -48,7 +48,7 @@ badge_evidence:
   citable: "A Zenodo concept DOI, with per-release DOIs made via GitHub integration, identifies the data. https://doi.org/10.5281/zenodo.593611"
   versioned: "Dated tags (2015 to 2026-04-22) and release notes describing additions, corrections and relabellings. https://github.com/JohnCremona/ecdata/blob/master/docs/release_notes.md"
   has_labels: "The Cremona label scheme (conductor, class code, curve number) and its 2005 change are explained. https://johncremona.github.io/ecdata/"
-  downloadable: "All tables in plain text, split by conductor range, with a documented field format. https://github.com/JohnCremona/ecdata/blob/master/docs/file-format.txt"
+  downloadable: "All tables as plain-text files split by conductor range, with the field format documented in docs/file-format.txt. https://github.com/JohnCremona/ecdata/blob/master/docs/file-format.txt"
   has_license: "Artistic License 2.0, which permits redistribution. https://github.com/JohnCremona/ecdata/blob/master/LICENSE"
   has_code: "eclib (modular symbols) is in a public GPL GitHub repo; processing scripts are in ecdata/scripts. https://github.com/JohnCremona/eclib"
   content_documentation: "Each table's invariants, conventions (optimal curve, Manin constant, labelling) and sample lines are explained. https://johncremona.github.io/ecdata/"

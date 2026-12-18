@@ -32,12 +32,12 @@ badges:
 - provenance2
 - collaborative
 badge_evidence:
-  downloadable: "The whole database (93 distributions plus relations) is a single XML file; the published XSD does not match it, so not gold. https://distributome.org/V3/data/Distributome.xml"
-  has_code: "Java source (LGPL) survives in the Google Code archive; docs still link the defunct googlecode SVN. https://code.google.com/archive/p/distributome"
+  downloadable: "Whole database (93 distributions and their relations) as one XML file; the published XSD does not match it. https://distributome.org/V3/data/Distributome.xml"
+  has_code: "About page says the complete Distributome project Java source is available under LGPL; it survives in the Google Code archive. https://code.google.com/archive/p/distributome"
   content_documentation: "Each distribution record defines its parameters, support, pdf, cdf, moments and so on, in LaTeX. https://distributome.org/V3/data/Distributome.xml"
   schema: "An XSD names the fields, but it omits elements present in the data (parameter, standard, mgf, repeated names), so the data would not validate. https://www.distributome.org/V3/data/Distributome.xsd"
-  provenance: "Many properties and relations carry <cite> keys into the XML+BibTeX references, though not all records. https://distributome.org/V3/data/Distributome.xml"
-  collaborative: "The About page gives an email contact (as an image) and says the Navigator supports community edits. https://distributome.org/about.html"
+  provenance: "In the XML, 91 of 93 distributions and all 234 relations carry <cite> keys into the bundled references. https://distributome.org/V3/data/Distributome.xml"
+  collaborative: "About page invites comments and inquiries by email and says the Navigator accepts community review and edits. https://distributome.org/about.html"
 ---
 
 The Probability Distributome Project is an open-source, open content-development project for exploring, discovering, navigating, learning, and computational utilization of diverse probability distributions.

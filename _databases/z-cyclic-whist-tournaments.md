@@ -28,10 +28,10 @@ badges:
 - provenance
 badge_evidence:
   downloadable: "The complete data is one plain-text file (7.8 MB) whose format is documented on the page. https://hobbes.la.asu.edu/zcwh.txt"
-  content_documentation: "Explains the objects and the exact construction of the tournament tables from the data, citing Leonard (1996). https://hobbes.la.asu.edu/whist.html"
-  schema: "Each entry [q, g, [[A,B],...]] is specified with the meaning and constraints of every component. https://hobbes.la.asu.edu/whist.html"
-  completeness_guarantee: "Scope is primes q = 3 mod 4 with 7 < q < 5000; notes the method is unproven in general. https://hobbes.la.asu.edu/whist.html"
-  provenance: "Data follows Leonard's method. https://hobbes.la.asu.edu/whist.html"
+  content_documentation: "Page explains Leonard's construction of Z-cyclic whist tournaments on q^2 players and how to build every round from the data, citing Leonard (1996). https://hobbes.la.asu.edu/whist.html"
+  schema: "Each entry [q, g, [[A1,B1],...]] is specified: q a prime 3 mod 4, g of order (q-1)/2 mod q^2, and (q+1)/2 pairs giving the initial tables. https://hobbes.la.asu.edu/whist.html"
+  completeness_guarantee: "Data covers primes q = 3 mod 4 with 7 < q < 5000; the page notes the construction is not proven to work for all such q. https://hobbes.la.asu.edu/whist.html"
+  provenance: "The data comes from computations following Leonard's construction (Utilitas Math. 49, 1996). https://hobbes.la.asu.edu/whist.html"
 ---
 
 Computational data enabling the construction of Z-cyclic whist tournaments for q² players, where q is a prime congruent to 3 modulo 4, following the method of Leonard (1996). The data is provided as a downloadable file.

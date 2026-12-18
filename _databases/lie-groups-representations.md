@@ -26,12 +26,12 @@ badges:
 - data_validation
 - collaborative
 badge_evidence:
-  downloadable: "Tables such as unipotent representations of exceptional groups are offered as text files. https://www.liegroups.org/tables.html"
-  has_code: "atlas software on GitHub (jeffreyadams/atlasofliegroups) under GPL v3; no tests seen. https://www.liegroups.org/software.html"
+  downloadable: "Several tables are offered as plain-text files, e.g. unipotent representations of exceptional groups (G2_c.txt, .at files) and galois.txt. https://www.liegroups.org/tables/unipotentExceptional/G2/"
+  has_code: "atlas software on GitHub (jeffreyadams/atlasofliegroups) under GPL v3. https://www.liegroups.org/software.html"
   content_documentation: "Explanatory pages define the unitary dual, Langlands parameters, c-invariant forms etc. with references. https://www.liegroups.org/unitary-dual.html"
-  completeness_guarantee: "Scope stated (results up to E7, E8 completeness still in progress); unipotent tables claimed complete for G2..E8. https://www.liegroups.org/unitary-dual.html"
+  completeness_guarantee: "Scope stated (results up to E7, E8 in progress); unipotent tables claimed complete for G2 to E8. https://www.liegroups.org/unitary-dual.html"
   provenance: "Tables computed with the atlas software, some from named sources (Stembridge, Barbasch-Ciubotaru). https://www.liegroups.org/tables.html"
-  data_validation: "States E8 unitary set was checked independently and that missing-representation checking is in progress; archived tables flagged out of date. https://www.liegroups.org/unitary-dual.html"
+  data_validation: "States the E8 unitary set was checked independently, that checking for missing representations is in progress, and flags archived tables as out of date. https://www.liegroups.org/unitary-dual.html"
   collaborative: "Feedback form for bug reports and errors; GitHub issues enabled. https://www.liegroups.org/feedback.html"
 ---
 

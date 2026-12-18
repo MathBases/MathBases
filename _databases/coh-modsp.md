@@ -30,8 +30,8 @@ badges:
 - provenance2
 - collaborative
 badge_evidence:
-  versioned: "Distributed as a git repository, so states are identified by commit; no tags or releases. https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves/commits"
-  downloadable: "All data files (eMgn.txt, eMbargn.txt per genus) are in the repository. https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves"
+  versioned: "Distributed as a git repository, so each state of the data is identified by commit. https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves/commits"
+  downloadable: "All data as plain-text files (eMgn.txt, eMbargn.txt per genus) in the public repository. https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves"
   content_documentation: "Defines the Euler characteristics, the Schur indexing, L and S[k] in both ell-adic and Hodge settings. https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves#description-of-data"
   completeness_guarantee: "Exact n-range per genus, with conditional ranges stated (e.g. genus 3 unconditional for n<=11 via cited theorems). https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves#genus-3"
   provenance: "The source theorem or paper and the method (Getzler-Kapranov formula, Faber's Maple implementation) are given per genus file. https://github.com/jonasbergstroem/Cohomology-of-moduli-spaces-of-curves#genus-2"

@@ -40,18 +40,18 @@ badges:
 - archived2
 - collaborative2
 badge_evidence:
-  citable: "The about page says to cite the article plus the data version; CITATION.cff exists, and Zenodo has a concept DOI plus version DOI 10.5281/zenodo.24377332 for 1.0.0. https://dynabase.org/about.html"
-  versioned: "Semantic data versions with a changelog policy; only 1.0.0 is listed even though the site has changed since (see notes). https://dynabase.org/changelog.html"
-  has_labels: "Labels are built from multiplier invariants and declared permanent from 1.0.0 on; I did not confirm the label format or record URLs. https://dynabase.org/about.html"
-  downloadable: "The full release zip is on Zenodo, and each table has a Sage export. https://zenodo.org/records/24377332"
-  cas_connection: "Tables export as Sage files. https://dynabase.org/"
-  has_license: "Data is CC BY 4.0 (LICENSE-DATA) and code is GPL-3.0-or-later. https://dynabase.org/about.html#license"
-  has_code: "GPL-3 GitHub repo containing the computation and site-generation code. https://github.com/bhutz/DynaBase"
-  content_documentation: "A Mathematical Background page explains each problem, the terms and the status ratings. https://dynabase.org/background.html"
-  completeness_guarantee: "Each subproblem has a status (proven, conjectural, experimental, open) with citations; tables are complete where a classification is known. https://dynabase.org/status.html"
-  provenance: "Each map is credited to its source; the data summary lists every source and which maps it contributes. https://dynabase.org/data-summary.html"
-  archived: "Release 1.0.0 is deposited on Zenodo (dataset, CC BY 4.0, md5 checksum). https://zenodo.org/records/24377332"
-  collaborative: "Invites corrections and new examples through a form, asking contact details for follow-up. https://dynabase.org/comments.html"
+  citable: "About page asks to cite the article and data version; CITATION.cff; Zenodo concept DOI and version DOI 10.5281/zenodo.24377332 for 1.0.0. https://dynabase.org/about.html"
+  versioned: "Data versions numbered major.minor.patch, with version 1.0.0 dated 2026-11-19 in the changelog. https://dynabase.org/changelog.html"
+  has_labels: "Each map has a label (dimension.sigma1.sigma2.ordinal) built from its multiplier invariants; labels are declared permanent from 1.0.0. https://dynabase.org/about.html"
+  downloadable: "The full release is a zip deposit on Zenodo, and each table also has a Sage export. https://zenodo.org/records/24377332"
+  cas_connection: "Sage export files document loading with load(), which defines dynabase_systems as DynamicalSystem objects with labels. https://dynabase.org/data/1/2/poly/1/preper.sage"
+  has_license: "Data (tables, Sage exports, images) is CC BY 4.0 per LICENSE-DATA; code is GPL-3.0-or-later. https://dynabase.org/about.html#license"
+  has_code: "GPL-3 GitHub repository containing the computation and site-generation code. https://github.com/bhutz/DynaBase"
+  content_documentation: "The Mathematical Background page explains each problem, the invariants and the status ratings. https://dynabase.org/background.html"
+  completeness_guarantee: "Status page rates each degree/field/problem cell proven, open etc., with the citation establishing each proven classification. https://dynabase.org/status.html"
+  provenance: "Each map lists its sources; the data summary gives every source and the maps it contributes. https://dynabase.org/data-summary.html"
+  archived: "Release 1.0.0 is deposited on Zenodo as a CC BY 4.0 dataset with an md5 checksum. https://zenodo.org/records/24377332"
+  collaborative: "The Comments page invites corrections and new examples through a form. https://dynabase.org/comments.html"
 ---
 
 Dynabase collects maps of the projective line over number fields, including:

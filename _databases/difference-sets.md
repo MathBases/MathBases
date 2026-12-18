@@ -31,7 +31,6 @@ badges:
 - versioned3
 - downloadable2
 - has_license3
-- has_code
 - content_documentation
 - completeness_guarantee2
 - provenance2
@@ -40,14 +39,13 @@ badges:
 badge_evidence:
   citable: "CITATION.cff (type dataset), with each GitHub release deposited on Zenodo under its own DOI (e.g. v1.2 = 10.5281/zenodo.15442142). https://github.com/dmgordo/difference-sets/blob/main/CITATION.cff"
   versioned: "Releases v1.0 to v2.0 have notes describing additions and corrections (e.g. v1.1 Paley status fix), and all remain retrievable as tags and Zenodo versions. https://github.com/dmgordo/difference-sets/releases"
-  downloadable: "The complete database is a single JSON file; its format is not documented beyond the code. https://github.com/dmgordo/difference-sets/blob/main/ds.json"
+  downloadable: "The complete database is a single JSON file in a public GitHub repository; its format is not documented beyond the code. https://github.com/dmgordo/difference-sets/blob/main/ds.json"
   has_license: "CC-BY-4.0, with the LICENSE file shipped in the repo and release zips; the Zenodo record says CC BY 4.0. https://github.com/dmgordo/difference-sets/blob/main/LICENSE"
-  has_code: "Reader and processing code is public; its license is CC-BY rather than an open-source software license, and the generation code is not included. https://github.com/dmgordo/difference-sets/blob/main/ds_code.py"
   content_documentation: "Defines difference sets and the scope of the collection. https://dmgordon.org/difference-sets/"
   completeness_guarantee: "Claims every parameter set with v<100000 that passes the counting, Schutzenberger and BRC tests, and states the exclusion of Paley sets for v>1000. https://dmgordon.org/difference-sets/"
-  provenance: "Each record has a comment naming its construction or nonexistence theorem (e.g. 'Lander, Theorem 4.31'). https://github.com/dmgordo/difference-sets/blob/main/ds.json"
+  provenance: "Records carry a comment naming their construction or nonexistence theorem (e.g. 'Lander, Theorem 4.31'). https://github.com/dmgordo/difference-sets/blob/main/ds.json"
   archived: "Releases are deposited on Zenodo with md5 checksums. https://zenodo.org/records/15442142"
-  collaborative: "The README gives a contact email for problems. https://github.com/dmgordo/difference-sets"
+  collaborative: "The README asks users to report problems with the repository to a contact email. https://github.com/dmgordo/difference-sets"
 ---
 
 A database of possible parameters for (v,k,lambda)-difference sets in abelian groups, listing all parameter sets with v < 100,000 that pass the basic nonexistence tests (counting, Schutzenberger, Bruck-Ryser-Chowla), with status for each (exists / all known / does not exist / open) and known difference sets included. Searchable by ranges of v, k, lambda and n, by group, and by status.

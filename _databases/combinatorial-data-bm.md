@@ -29,12 +29,12 @@ badges:
 - completeness_guarantee2
 - provenance
 badge_evidence:
-  downloadable: "Every collection is downloadable per file, in documented open formats (graph6/sparse6/digraph6 spec; other formats described per page). https://users.cecs.anu.edu.au/~bdm/data/formats.txt"
-  has_license: "CC BY 4.0 for McKay's data files (excluding data compiled by others). https://users.cecs.anu.edu.au/~bdm/data/"
-  has_code: "The simple-graph files can be regenerated with nauty's geng, which is public; this applies to part of the collection only. https://users.cecs.anu.edu.au/~bdm/data/graphs.html"
-  content_documentation: "Pages define the objects and equivalences, e.g. reduced, isotopy and main class for Latin squares, and Hadamard equivalence. https://users.cecs.anu.edu.au/~bdm/data/latin.html"
-  schema: "Formal byte-level specification of graph6/sparse6/digraph6; line formats are described for the other files. https://users.cecs.anu.edu.au/~bdm/data/formats.txt"
-  completeness_guarantee: "Files are labelled 'all'/'connected' with exact counts for each order, e.g. all graphs up to 11 vertices. https://users.cecs.anu.edu.au/~bdm/data/graphs.html"
-  provenance: "Some collections name who computed them (e.g. order-32 Hadamard by Kharaghani and Tayfeh-Rezaie). https://users.cecs.anu.edu.au/~bdm/data/hadamard.html"
+  downloadable: "Every collection downloadable as files in graph6/sparse6/digraph6 or other formats documented per page. https://users.cecs.anu.edu.au/~bdm/data/formats.txt"
+  has_license: "Data page releases McKay's data files (not those compiled by others, nor the html) under CC BY 4.0. https://users.cecs.anu.edu.au/~bdm/data/"
+  has_code: "The graphs page notes the simple-graph files can be regenerated with nauty's public geng generator. https://users.cecs.anu.edu.au/~bdm/data/graphs.html"
+  content_documentation: "Pages define the objects and equivalences, e.g. reduced, isotopy and main classes of Latin squares, and Hadamard equivalence. https://users.cecs.anu.edu.au/~bdm/data/latin.html"
+  schema: "formats.txt gives a byte-level specification of graph6, sparse6 and digraph6; line formats of the other files are described on their pages. https://users.cecs.anu.edu.au/~bdm/data/formats.txt"
+  completeness_guarantee: "Files are labelled all or connected with exact counts per order, e.g. all graphs up to 11 vertices. https://users.cecs.anu.edu.au/~bdm/data/graphs.html"
+  provenance: "Data page credits McKay except where data was compiled by others, who are named, e.g. order-32 Hadamard matrices by Kharaghani and Tayfeh-Rezaie. https://users.cecs.anu.edu.au/~bdm/data/hadamard.html"
 ---
 

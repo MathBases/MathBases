@@ -25,8 +25,8 @@ badges:
 - downloadable
 - cas_connection
 badge_evidence:
-  downloadable: "Older tables (degrees 2-7, ramified at few small primes) remain downloadable in gp/pari and dvi. https://hobbes.la.asu.edu/numberfields-old"
-  cas_connection: "Old tables offered in gp/pari format. https://hobbes.la.asu.edu/numberfields-old"
+  downloadable: "Older tables (degrees 2-7, ramified at few small primes) are downloadable as gp/pari files. https://hobbes.la.asu.edu/numberfields-old"
+  cas_connection: "Each table is offered as a gp/pari file listing the defining polynomials, in the same order as the dvi table, for computing invariants in gp. https://hobbes.la.asu.edu/numberfields-old/formats.html"
 ---
 
 This database is offline indefinitely. It may return in the future, but there is no timeline. Most of its number fields are available within the LMFDB at https://www.lmfdb.org/NumberField/

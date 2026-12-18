@@ -33,11 +33,11 @@ badges:
 - provenance2
 - collaborative
 badge_evidence:
-  downloadable: "Each graph page offers its adjacency matrix as plain text, CSV, GAP and GRAPE files; there is no documented bulk download (only an open directory listing at graphdata/). https://www.math.mun.ca/distanceregular/graphs/goethals.html"
-  cas_connection: "Provides GAP lists and files to be read by the GAP package GRAPE. https://www.math.mun.ca/distanceregular/howto.html"
-  content_documentation: "Background page and standard references (BCN, van Dam-Koolen-Tanaka); each graph page gives its intersection array, spectrum and automorphism group. https://www.math.mun.ca/distanceregular/howto.html"
-  schema: "Each graph page lists its fields (vertices, diameter, intersection array, spectrum, group, distance-transitive, primitive). https://www.math.mun.ca/distanceregular/graphs/goethals.html"
-  provenance: "Graph pages give a construction and references; howto notes that some GAP files come from the DESIGN and FinInG packages. https://www.math.mun.ca/distanceregular/graphs/goethals.html"
-  collaborative: "Bug reports and suggestions go to a named email address. https://www.math.mun.ca/distanceregular/contact.html"
+  downloadable: "Each graph page offers its adjacency matrix as plain text, CSV, GAP and GRAPE files; no bulk download. https://www.math.mun.ca/distanceregular/graphs/goethals.html"
+  cas_connection: "How-to page provides GAP lists and files to be read by the GAP package GRAPE. https://www.math.mun.ca/distanceregular/howto.html"
+  content_documentation: "Background page and standard references (BCN, van Dam-Koolen-Tanaka); graph pages give intersection array, spectrum and automorphism group. https://www.math.mun.ca/distanceregular/howto.html"
+  schema: "Each graph page lists its fields: vertices, diameter, intersection array, spectrum, group, distance-transitivity, primitivity. https://www.math.mun.ca/distanceregular/graphs/goethals.html"
+  provenance: "Graph pages give a construction and references; GAP files from DESIGN and FinInG are credited. https://www.math.mun.ca/distanceregular/graphs/goethals.html"
+  collaborative: "Contact page gives a named address for bug reports and suggestions. https://www.math.mun.ca/distanceregular/contact.html"
 ---
 

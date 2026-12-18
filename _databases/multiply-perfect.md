@@ -39,15 +39,15 @@ badges:
 - data_validation
 - collaborative2
 badge_evidence:
-  versioned: "Data dated 'as of 2022-12-31'; page dated 2026-02-20; mper library version 4.1d. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
+  versioned: "Data dated 'as of 2022-12-31' with mper library version 4.1d. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
   has_labels: "ln(ln(n)) as unique identifier and Schroeppel's rich_id are explained. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
-  downloadable: "Complete mpn.gz in a fully documented plain-text line format. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
-  has_code: "mper-4.1d.tgz C source library downloadable; no license or VCS. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
+  downloadable: "Complete list as mpn.gz, a gzipped plain-text file whose line format is documented on the page. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
+  has_code: "mper-4.1d.tgz C source library is downloadable. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
   content_documentation: "Defines multiply perfect numbers and abundancy. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
-  schema: "Each field of M|ln_ln|rich_id,depth|... defined, required vs optional and empty values stated. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
+  schema: "Each field of M|ln_ln|rich_id,depth|... is defined, with required vs optional fields and empty values stated. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
   completeness_guarantee: "Per-abundancy status (proved, complete, almost surely, ...) and exhaustive bounds (all MPNs below e^350) stated. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
-  provenance: "Each record carries discovery date and discoverer(s). https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
-  data_validation: "Three-step check of claimed MPNs (primality of factors, sigma, novelty) described. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
+  provenance: "Each record carries its discovery date and discoverer(s). https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
+  data_validation: "Three-step check of claimed MPNs (primality of factors, sigma, novelty) is described. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
   collaborative: "Claims by email are verified and appended to mpn_current.txt; discoverers credited per record. https://wwwhomes.uni-bielefeld.de/achim/mpn.html"
 ---
 

@@ -25,9 +25,9 @@ badges:
 - content_documentation
 - collaborative
 badge_evidence:
-  downloadable: "Each model is a linked VRML 2.0 (.wrl) file; no bulk download. http://www.georgehart.com/virtual-polyhedra/vp.html"
-  has_license: "Terms stated: text/images all rights reserved; the VRML files may be reproduced for any noncommercial purpose. http://www.georgehart.com/virtual-polyhedra/copyright.html"
-  content_documentation: "Background pages per family, naming page, glossary explain the polyhedra. http://www.georgehart.com/virtual-polyhedra/vp.html"
-  collaborative: "Asks for corrections and dead links by email. http://www.georgehart.com/virtual-polyhedra/vp.html"
+  downloadable: "Each polyhedron links a VRML 2.0 (.wrl) text file giving its vertices and faces; no bulk download. http://www.georgehart.com/virtual-polyhedra/vp.html"
+  has_license: "Terms stated: text and images all rights reserved; the VRML polyhedron files may be reproduced for any noncommercial purpose. http://www.georgehart.com/virtual-polyhedra/copyright.html"
+  content_documentation: "Background pages per family, a naming page and a glossary explain the polyhedra and the purpose of the collection. http://www.georgehart.com/virtual-polyhedra/vp.html"
+  collaborative: "The home page invites comments, corrections, dead links and suggestions by email. http://www.georgehart.com/virtual-polyhedra/vp.html"
 ---
 

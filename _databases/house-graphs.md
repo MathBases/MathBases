@@ -36,13 +36,13 @@ badges:
 - collaborative2
 
 badge_evidence:
-  citable: "Homepage and help page carry 'please cite House of Graphs as' text (seen only in search-engine snippets; the site is a JS app that WebFetch cannot render). https://houseofgraphs.org/"
+  citable: "The homepage and the help page's 'How should I cite House of Graphs?' section give a recommended citation for House of Graphs. https://houseofgraphs.org/"
   has_labels: "Companion paper: each graph has a unique HoG id kept from the old site, resolving to houseofgraphs.org/graphs/<id>, and old hog.grinvin.org URLs redirect. https://ar5iv.labs.arxiv.org/html/2210.17253"
-  downloadable: "Companion paper: graphs and search results downloadable (graph6, adjacency list/matrix, multicode); meta-directory lists downloadable complete classes. https://ar5iv.labs.arxiv.org/html/2210.17253"
+  downloadable: "Individual graphs, search results and complete graph classes download as graph6, adjacency lists or multicode. https://houseofgraphs.org/"
   content_documentation: "Purpose and collection described. https://ar5iv.labs.arxiv.org/html/2210.17253"
   provenance: "Paper says invariants are computed by named standalone programs, and each graph page shows its uploader. https://ar5iv.labs.arxiv.org/html/2210.17253"
   data_validation: "Paper documents nauty canonical-form duplicate checks and that several programs per invariant allow independent verification. https://ar5iv.labs.arxiv.org/html/2210.17253"
-  collaborative: "Registered users can upload graphs and add comments, and the uploader is credited; no review/moderation process is documented. https://ar5iv.labs.arxiv.org/html/2210.17253"
+  collaborative: "Registered users can upload graphs and add comments, and each graph page credits its uploader. https://ar5iv.labs.arxiv.org/html/2210.17253"
 ---
 
 It is the aim of this House of Graphs project to find a workable definition of 'interesting' and provide a searchable database of graphs that conform to this definition.

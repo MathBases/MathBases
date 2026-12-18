@@ -27,7 +27,7 @@ badges:
 - data_validation
 badge_evidence:
   content_documentation: "Explains which zeta values are tabulated and for which fields. https://www.math.mcgill.ca/goren/ZetaValues/zeta.html"
-  schema: "Table columns are named (k, factor(k), z_L(1-k), denominator); the denominator column header does not match its contents. https://www.math.mcgill.ca/goren/ZetaValues/x%5E2-5.html"
+  schema: "Table columns are named (k, factor(k), z_L(1-k), denominator). https://www.math.mcgill.ca/goren/ZetaValues/x%5E2-5.html"
   completeness_guarantee: "Lists exactly which fields are covered; each table gives its k range (e.g. k=2..36). https://www.math.mcgill.ca/goren/ZetaValues/zeta.html"
   provenance: "Describes the method: PARI 2.0.17, the precision used, and the factorial-scaling trick. https://www.math.mcgill.ca/goren/ZetaValues/zeta.html"
   data_validation: "Documents precision limits, how wrong values show up, and flags a known wrong value (order-11 field, z(-23)). https://www.math.mcgill.ca/goren/ZetaValues/zeta.html"

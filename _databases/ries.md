@@ -28,8 +28,8 @@ badges:
 - content_documentation
 - collaborative
 badge_evidence:
-  has_license: "RIES is stated to be GPL v3 (manual FDL 1.3); this is a software licence for a tool, so silver is not awarded. https://mrob.com/pub/ries/index.html"
-  has_code: "Web interface source is public on GitHub under GPL-3.0; the original RIES C source is also published under GPL v3 at https://mrob.com/pub/ries/index.html. https://github.com/thomasahle/ries"
+  has_license: "RIES is stated to be licensed under GPL v3, with the manual under FDL 1.3. https://mrob.com/pub/ries/index.html"
+  has_code: "The web interface source is public on GitHub under GPL-3.0, and the RIES C source is published under GPL v3 on mrob.com. https://github.com/thomasahle/ries"
   content_documentation: "Main RIES page and manual explain what the inverse equation solver does and why. https://mrob.com/pub/ries/index.html"
   collaborative: "GitHub issue tracker is open for the web interface. https://github.com/thomasahle/ries/issues"
 ---

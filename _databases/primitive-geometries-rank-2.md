@@ -29,7 +29,7 @@ badges:
 - completeness_guarantee
 - provenance
 badge_evidence:
-  completeness_guarantee: "Archived page states scope: all primitive geometries of rank 2 for the 12 smallest sporadic groups, with counts per group. https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
-  provenance: "States data was produced by the algorithm of 'On primitive geometries of rank two'. https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
+  completeness_guarantee: "Archived atlas states its scope: all primitive rank-2 geometries of the 12 smallest sporadic simple groups, with a count per group. https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
+  provenance: "States the geometries were obtained with the algorithm of the paper 'On primitive geometries of rank two'. https://web.archive.org/web/20241116155423/https://data.adam-journal.eu/apg/"
 ---
 

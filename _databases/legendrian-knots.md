@@ -30,10 +30,10 @@ badges:
 - content_documentation
 - provenance
 badge_evidence:
-  downloadable: "Five Excel master files, embedded via OneDrive with a download button. https://www.math.lsu.edu/~knotatlas/legendrian/database.html"
-  has_code: "Programs (e.g. Programs-folder/Grid2Leg2Braid_plat.txt) are posted; no license or repo. https://www.math.lsu.edu/~knotatlas/legendrian/programs-used.html"
-  content_documentation: "tb and r are described briefly (tb = writhe minus right cusps), without conventions or references. https://www.math.lsu.edu/~knotatlas/legendrian/tb-number-description.html"
-  provenance: "Acknowledgments name data sources (Petkova-Schwartz grids, new LCH computations by Christian, Guptill, Rea). https://www.math.lsu.edu/~knotatlas/legendrian/Acknowledgement-citation.html"
+  downloadable: "Five Excel workbooks of knot data, each downloadable via the download button of its embedded OneDrive viewer. https://www.math.lsu.edu/~knotatlas/legendrian/database.html"
+  has_code: "Programs Used page posts the conversion programs used in the computations (grid diagram to plat braid word, grid to XO permutation). https://www.math.lsu.edu/~knotatlas/legendrian/programs-used.html"
+  content_documentation: "The atlas lists Legendrian knots by crossing number and by (tb, r); a description page defines tb as writhe minus the number of right cusps. https://www.math.lsu.edu/~knotatlas/legendrian/tb-number-description.html"
+  provenance: "Acknowledgments name the sources: Sivek's lch.sage, Petkova-Schwartz grids, new LCH computations by Christian, Guptill and Rea. https://www.math.lsu.edu/~knotatlas/legendrian/Acknowledgement-citation.html"
 ---
 
 This database is preliminary work on creating a database of Legendrian knots

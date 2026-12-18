@@ -41,10 +41,10 @@ badges:
 badge_evidence:
   citable: "Home page gives a BibTeX entry with the four authors, title and URL. https://smf.compositio.nl/"
   has_labels: "Spaces are identified by weight (j,k), with the convention Sym^j tensor det^k explained. https://smf.compositio.nl/Level1"
-  downloadable: "Fourier series for each weight can be downloaded in comma-separated format; Hecke trace data is only available as a single file 'by contacting one of the initiators'. https://smf.compositio.nl/Fourier/Level1"
-  content_documentation: "Objects and invariants are defined directly or by reference (Fourier expansion coordinates, S_{j,k}, nonstandard T(q) convention per [3] Sec. 10). https://smf.compositio.nl/Fourier/Level1"
+  downloadable: "Fourier coefficients for each weight as comma-separated files; Hecke trace data only on request. https://smf.compositio.nl/Fourier/Level1"
+  content_documentation: "Objects and invariants are defined directly or by reference (Fourier coordinates, S_{j,k}, T(q) convention per [3] Sec. 10). https://smf.compositio.nl/Fourier/Level1"
   completeness_guarantee: "States the ranges covered (k>=3, j+2k<=100, prime powers q<=199, L-factors for p<=13 when dim=1). https://smf.compositio.nl/Level1"
-  provenance: "Hecke traces from point counts over finite fields (with proofs by Weissauer, Petersen; degree 3 conditional on conjectures in [3]), and Fourier coefficients from covariants ([9]), stated per section. https://smf.compositio.nl/Fourier"
+  provenance: "Hecke traces from point counts over finite fields, Fourier coefficients from covariants ([9]), stated per section. https://smf.compositio.nl/Fourier"
 ---
 
 Provides traces of Hecke operators on spaces of scalar- and vector-valued Siegel modular forms of degree 2 (levels 1 and 2) and degree 3 (level 1), derived from counts of curves over finite fields and their cohomological interpretation by Bergström, Faber and van der Geer, together with dimension tables, data on forms related to G2, congruences, and Fourier expansions of degree 2 forms of level 1. For degree 2 the traces are unconditional; the degree 3 data rests on conjectures of Bergström-Faber-van der Geer.

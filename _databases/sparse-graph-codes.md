@@ -25,11 +25,11 @@ badges:
 - schema2
 - provenance2
 badge_evidence:
-  downloadable: "Per-code alist parity-check matrices and ASCII performance files; some entries lack files. https://www.inference.org.uk/mackay/codes/data.html"
-  has_license: "Terms stated: free use provided authors and archive are acknowledged, no warranty. https://www.inference.org.uk/mackay/codes/data.html"
-  content_documentation: "Explains sparse graph codes, parameters N,M,K,R,t and purpose. https://www.inference.org.uk/mackay/codes/data.html"
-  schema: "alist format given with C struct and writer; key.html defines each column of performance files. https://www.inference.org.uk/mackay/codes/alist.html"
-  provenance: "Each entry lists author and often the generating command with seed; not complete for all entries. https://www.inference.org.uk/mackay/codes/data.html"
+  downloadable: "Parity-check matrices in alist format and ASCII performance files for most listed codes. https://www.inference.org.uk/mackay/codes/data.html"
+  has_license: "The archive page states the terms: free use provided the code authors and the archive are acknowledged, with no liability for inaccuracies. https://www.inference.org.uk/mackay/codes/data.html"
+  content_documentation: "The archive page explains it records sparse graph codes with parity-check matrices, rates, minimum distances and Gaussian-channel performance. https://www.inference.org.uk/mackay/codes/data.html"
+  schema: "The alist page specifies the parity-check matrix format with a C reader and writer; the key file defines each column of the performance files. https://www.inference.org.uk/mackay/codes/alist.html"
+  provenance: "Each code's page names its author and often the generating command and seed. https://www.inference.org.uk/mackay/codes/data.html"
 ---
 
 This is a database of sparse graph codes. Properties recorded include the codes' parity check matrices, their rates and minimum distances, their empirical performance on the binary input Gaussian noise channel, and histograms of decoding times.

@@ -27,8 +27,8 @@ badges:
 - completeness_guarantee
 - provenance3
 badge_evidence:
-  content_documentation: "Defines B(T) as the sup of ranks for each admissible torsion group T; deeper definitions are left to references. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
-  completeness_guarantee: "Scope is the 15 Mazur torsion groups, with entries stated as lower bounds; no completeness claim. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
+  content_documentation: "Defines B(T) as the supremum of ranks for each admissible torsion group T, with references for further definitions. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
+  completeness_guarantee: "Scope is the 15 Mazur torsion groups, with each entry stated as a lower bound. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
   provenance: "Each record is credited to named finders and a year, with a numbered reference list of about 90 sources. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
 ---
 

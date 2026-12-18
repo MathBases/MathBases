@@ -33,16 +33,16 @@ badges:
 - archived2
 - collaborative
 badge_evidence:
-  citable: "About gives BibTeX with concept DOI 10.5281/zenodo.21296892; v1.0.0 has version DOI 10.5281/zenodo.21296893; CITATION.cff in repo. https://hyperkaehler.info/about"
-  versioned: "Archived release v1.0.0 (tag v1.0.0); no release notes. https://zenodo.org/doi/10.5281/zenodo.21296892"
-  downloadable: "Hand-curated data.yml is in the public repo; derived invariants are regenerated at build time and not stored in the repo. https://github.com/pbelmans/hyperkaehler-info"
-  has_license: "CC-BY-4.0 LICENSE in repo and CC BY 4.0 in the Zenodo metadata for the archived release. https://zenodo.org/doi/10.5281/zenodo.21296892"
-  has_code: "Build/derivation scripts public under CC-BY-4.0; the only tests are Playwright rendering checks, not data tests. https://github.com/pbelmans/hyperkaehler-info"
-  content_documentation: "Invariant pages define each invariant with conventions (e.g. BBF form normalised via the Fujiki relation, signature, sign conventions); /explained is thin. https://hyperkaehler.info/bbf"
+  citable: "About gives BibTeX with concept DOI 10.5281/zenodo.21296892; v1.0.0 has version DOI 10.5281/zenodo.21296893; CITATION.cff in the repo. https://hyperkaehler.info/about"
+  versioned: "Archived release v1.0.0 (tag v1.0.0). https://zenodo.org/doi/10.5281/zenodo.21296892"
+  downloadable: "Hand-curated data as data.yml (YAML) in the public repository; derived invariants are generated at build time. https://github.com/pbelmans/hyperkaehler-info"
+  has_license: "CC-BY-4.0 LICENSE in the repo and CC BY 4.0 in the Zenodo metadata of the archived release. https://zenodo.org/doi/10.5281/zenodo.21296892"
+  has_code: "Build and derivation scripts are public in the CC-BY-4.0 GitHub repository. https://github.com/pbelmans/hyperkaehler-info"
+  content_documentation: "Invariant pages define each invariant with conventions (BBF form normalised via the Fujiki relation, signature, sign conventions). https://hyperkaehler.info/bbf"
   schema: "Tables name their fields (lattice, Fujiki constant, discriminant, ...). https://hyperkaehler.info/bbf"
   completeness_guarantee: "Scope is the known deformation types: K3, K3[n], Kum_n, OG6, OG10. https://hyperkaehler.info/"
-  provenance: "Home page cites the foundational papers (Beauville, O'Grady); invariant pages give no per-value sources. https://hyperkaehler.info/"
-  archived: "Repo snapshot including data.yml deposited on Zenodo with a DOI; derived data is not in the archive. https://zenodo.org/doi/10.5281/zenodo.21296892"
+  provenance: "Home page cites the foundational papers (Beauville, O'Grady) for the known deformation types. https://hyperkaehler.info/"
+  archived: "Repository snapshot including the source data file data.yml is deposited on Zenodo with a DOI. https://zenodo.org/doi/10.5281/zenodo.21296892"
   collaborative: "Asks for error reports via GitHub issues or email. https://hyperkaehler.info/about"
 ---
 

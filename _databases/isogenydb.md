@@ -42,18 +42,18 @@ badges:
 - archived3
 - collaborative
 badge_evidence:
-  citable: "About page points to the Zenodo record; version DOI 10.5281/zenodo.4304044 (concept DOI 4303870) with BibTeX export; only one release exists. https://zenodo.org/records/4304044/export/bibtex"
-  versioned: "The deposited release is version 1.0.1; no release notes. https://zenodo.org/records/4304044"
-  has_labels: "Graphs are identified as Gamma_1(l;p) by prime and degree, explained in the glossary; no per-graph record URLs beyond page anchors. https://isogenies.enricflorit.com/glossary.html"
-  downloadable: "Complete zip (296 MB) with JSON metadata, plain-text node lists and scipy .npz adjacency matrices, layout documented in the Zenodo description. https://zenodo.org/records/4304044"
+  citable: "About page points to the Zenodo record; version DOI 10.5281/zenodo.4304044 (concept DOI 4303870) with BibTeX export. https://zenodo.org/records/4304044/export/bibtex"
+  versioned: "The deposited release is version 1.0.1. https://zenodo.org/records/4304044"
+  has_labels: "Graphs are identified as Gamma_1(l;p) by prime and degree, explained in the glossary. https://isogenies.enricflorit.com/glossary.html"
+  downloadable: "Complete Zenodo zip (296 MB) with JSON metadata, plain-text node lists and scipy .npz adjacency matrices; layout documented in the record description. https://zenodo.org/records/4304044"
   has_license: "ODC-By 1.0 stated on About page and carried in the Zenodo record metadata. https://zenodo.org/api/records/4304044"
-  has_code: "Generation code public on GitHub under GPL-3.0; README gives no run commands and there are no tests. https://github.com/gfinol/IsogenyGraph"
-  content_documentation: "Glossary defines supersingular curves, the isogeny graph, spine, diameter, conjugate pairs and eigenvalues; no worked examples. https://isogenies.enricflorit.com/glossary.html"
-  schema: "Zenodo description lists the files per prime and the JSON metadata keys; types and missing values (e.g. NaN eigenvalues) are not documented. https://zenodo.org/records/4304044"
+  has_code: "Generation code public on GitHub under GPL-3.0. https://github.com/gfinol/IsogenyGraph"
+  content_documentation: "Glossary defines supersingular curves, the isogeny graph, spine, diameter, conjugate pairs and eigenvalues. https://isogenies.enricflorit.com/glossary.html"
+  schema: "Zenodo description lists the files per prime and the JSON metadata keys. https://zenodo.org/records/4304044"
   completeness_guarantee: "States all graphs for primes up to 30000 (13..29989) and degrees 2,3,5,7,11. https://isogenies.enricflorit.com/"
   provenance: "Generated with SageMath and Lithops using the linked code. https://isogenies.enricflorit.com/about.html"
-  archived: "The single release is deposited on Zenodo with an md5 checksum. https://zenodo.org/api/records/4304044"
-  collaborative: "Public GitHub issue tracker; About page says contributions are welcome but gives no process. https://github.com/gfinol/IsogenyGraph"
+  archived: "The release is deposited on Zenodo with an md5 checksum. https://zenodo.org/api/records/4304044"
+  collaborative: "Public GitHub issue tracker; About page says contributions are welcome. https://github.com/gfinol/IsogenyGraph"
 ---
 
 This database contains a collection of data on graphs of supersingular elliptic curves. In the future, we expect to add higher-genus analogues of these graphs.

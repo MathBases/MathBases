@@ -30,18 +30,18 @@ authors:
     homepage: "https://www.ocf.berkeley.edu/~neel/"
 badges:
 - downloadable2
-- has_license2
+- has_license
 - has_code2
 - content_documentation
 - provenance
 - collaborative
 badge_evidence:
   downloadable: "All data (unsolved.jsonl, solutions manifest.json, solution files) is in the public repo; the schema is undocumented. https://github.com/neelsomani/gpt-erdos/tree/main/data"
-  has_license: "Project page dedicates the data to the public domain under CC0 1.0. https://www.ocf.berkeley.edu/~neel/erdos.html"
-  has_code: "Scripts in a public GitHub repo under Apache-2.0; no tests. https://github.com/neelsomani/gpt-erdos"
-  content_documentation: "README explains the purpose and the result categories. https://github.com/neelsomani/gpt-erdos"
-  provenance: "README describes the method: problems scraped from erdosproblems/teorth data, GPT 5.2 Pro and Deep Research with an identical prompt, reviewer feedback, Aristotle autoformalization. https://github.com/neelsomani/gpt-erdos"
-  collaborative: "GitHub issues are open as a public reporting channel. https://github.com/neelsomani/gpt-erdos"
+  has_license: "Project page dedicates its content to the public domain under CC0 1.0; the data repository carries an Apache-2.0 LICENSE.txt. https://www.ocf.berkeley.edu/~neel/erdos.html"
+  has_code: "Processing script scripts/export_unsolved.py is in the public GitHub repository under Apache-2.0. https://github.com/neelsomani/gpt-erdos"
+  content_documentation: "README explains the purpose (LLM proof search on Erdős problems) and defines the result categories. https://github.com/neelsomani/gpt-erdos"
+  provenance: "README methodology: problems from teorth/erdosproblems, GPT 5.2 Pro and Deep Research with an identical prompt, reviewer feedback, Aristotle autoformalization. https://github.com/neelsomani/gpt-erdos"
+  collaborative: "The GitHub repository has issues enabled as a public reporting channel. https://github.com/neelsomani/gpt-erdos"
 ---
 
 This database documents candidate solutions for Erdős problems produced via LLM-driven proof search and autoformalization.

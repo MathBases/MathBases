@@ -26,10 +26,10 @@ badges:
 - schema2
 - completeness_guarantee2
 badge_evidence:
-  downloadable: "Every collection is offered as bzip2 XML files per parameter set, in the documented DTRS external representation (v2.0) with a RELAX NG schema. https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/database/v-b-k/"
+  downloadable: "Every collection as bzip2-compressed XML files per parameter set, in the documented DTRS external representation (v2.0) with a RELAX NG schema. https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/database/v-b-k/"
   content_documentation: "The external representation spec defines the combinatorial, group and statistical properties recorded. https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/library/extrep/"
-  schema: "The spec documents fields and semantics, and a RELAX NG schema is published; no statement that the data is validated against it. https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/library/extrep/"
-  completeness_guarantee: "States 'all binary connected block designs (up to isomorphism)' for v,b,k>=2, v+b<=16, and gives counts per file. https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/database/v-b-k/"
+  schema: "The external representation spec documents fields and semantics, and a RELAX NG schema is published. https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/library/extrep/"
+  completeness_guarantee: "States 'all binary connected block designs (up to isomorphism)' for v,b,k>=2, v+b<=16, with counts per file. https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/database/v-b-k/"
 ---
 
 * block designs with given (v,b,k)

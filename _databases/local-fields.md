@@ -39,13 +39,13 @@ badges:
 - completeness_guarantee2
 - provenance
 badge_evidence:
-  downloadable: "gp-readable data files for the wildly ramified composite-degree cases (e.g. p2d8all); no single bulk archive. https://math.la.asu.edu/~jj/localfields/"
+  downloadable: "PARI/GP-readable data files for the wildly ramified composite-degree cases (e.g. p2d8all); no single bulk archive. https://math.la.asu.edu/~jj/localfields/"
   cas_connection: "Data files are gp lists, to be read after loading panayi.gp. https://math.la.asu.edu/~jj/localfields/"
-  has_code: "PARI/GP programs (panayi.gp, localgalois.gp, dynamic.gp) are public; no license. https://hobbes.la.asu.edu/LocalFields/programs/panayi.gp"
+  has_code: "The PARI/GP programs used (panayi.gp, localgalois.gp, dynamic.gp) are public. https://hobbes.la.asu.edu/LocalFields/programs/panayi.gp"
   content_documentation: "Each column (c, e, f, d, root number, G, I, slope content, GMS) is defined, with the companion paper. https://math.la.asu.edu/~jj/localfields/"
   schema: "Each 23-item record is described with its fields and group-type codes. https://hobbes.la.asu.edu/LocalFields/file-src/File-format"
   completeness_guarantee: "Claims complete tables exactly for (p,n) with p not dividing n, n = p, or n < 14. https://math.la.asu.edu/~jj/localfields/"
-  provenance: "Method described (Panayi's algorithm, localgalois.gp, dynamic.gp). https://math.la.asu.edu/~jj/localfields/"
+  provenance: "The method is described (Panayi's algorithm, localgalois.gp, dynamic.gp). https://math.la.asu.edu/~jj/localfields/"
 ---
 
 An updated version of this database is available within the LMFDB at https://www.lmfdb.org/padicField/

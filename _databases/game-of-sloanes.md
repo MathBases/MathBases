@@ -47,8 +47,8 @@ badges:
 - collaborative3
 badge_evidence:
   citable: "README asks users to cite Game of Sloanes, crediting Jasper, King and Mixon, and the JKM19 paper. https://github.com/gnikylime/GameofSloanes"
-  has_labels: "The dxn_init.txt file-naming convention is explained. https://github.com/gnikylime/GameofSloanes"
-  downloadable: "All packings are plain-text files in the repo, in a documented format (2dn reals, real parts then imaginary parts). https://github.com/gnikylime/GameofSloanes"
+  has_labels: "Packings are identified by d and n, and the dxn_init.txt file-naming convention is explained in the README. https://github.com/gnikylime/GameofSloanes"
+  downloadable: "All packings as plain-text files in the public repository, format documented (2dn reals, real parts then imaginary parts). https://github.com/gnikylime/GameofSloanes"
   has_license: "README states CC-BY-4.0. https://github.com/gnikylime/GameofSloanes"
   has_code: "MATLAB and Mathematica tools are public in the repo; there is no license file. https://github.com/gnikylime/GameofSloanes/tree/master/MatlabTools"
   content_documentation: "Defines coherence, Grassmannian frames and each lower bound used (Welch-Rankin, orthoplex, Levenstein, Bukh-Cox). https://github.com/gnikylime/GameofSloanes"

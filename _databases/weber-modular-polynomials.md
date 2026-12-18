@@ -27,7 +27,7 @@ badges:
 - schema2
 - completeness_guarantee2
 badge_evidence:
-  downloadable: "Tarball for l < 1000 plus gzipped files for all 667 primes in a directory listing; documented ASCII format. https://math.mit.edu/~drew/webermodpoly/phi1.tar.gz"
+  downloadable: "Tarball for l < 1000 plus gzipped files for all 667 primes in a directory listing; ASCII format documented. https://math.mit.edu/~drew/WeberModPolys.html"
   content_documentation: "Defines the polynomials relating f(z) and f(z/l) and the relation of f to j. https://math.mit.edu/~drew/WeberModPolys.html"
   schema: "Line format ([i,j] coefficient), omission of zero terms and the X-Y symmetry convention are explained with an example. https://math.mit.edu/~drew/WeberModPolys.html"
   completeness_guarantee: "Claims all primes 5 <= l < 5000, with 2 and 3 excluded and the reason given. https://math.mit.edu/~drew/WeberModPolys.html"

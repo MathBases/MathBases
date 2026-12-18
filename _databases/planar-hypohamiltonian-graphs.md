@@ -24,8 +24,8 @@ badges:
 - schema2
 - provenance2
 badge_evidence:
-  content_documentation: "Archived page defines planar hypohamiltonian graphs and purpose. http://web.archive.org/web/20210228054937/http://jooyandeh.com/Combinatorics/Data/PlanarHypohamiltonian.aspx"
-  schema: "Planar code byte layout explained, with reference to the plantri manual. http://web.archive.org/web/20210228054937/http://jooyandeh.com/Combinatorics/Data/PlanarHypohamiltonian.aspx"
-  provenance: "Source paper given for each order (40/42/43 from [1], 48, 57, 105 from [3]-[5]). http://web.archive.org/web/20210228054937/http://jooyandeh.com/Combinatorics/Data/PlanarHypohamiltonian.aspx"
+  content_documentation: "Defines planar hypohamiltonian graphs and states that the page lists the smallest known ones. https://www.jooyandeh.com/combinatorics/graph/data/planar/hypohamiltonian/"
+  schema: "The planar code byte layout (vertex count, clockwise neighbour lists ending in zero, 1-based numbering) is spelled out, citing the plantri manual. https://www.jooyandeh.com/combinatorics/graph/data/planar/hypohamiltonian/"
+  provenance: "Each order is attributed to its source paper: all graphs on 40, 42 and 43 vertices from [1], those on 48, 57 and 105 from [3]-[5]. https://www.jooyandeh.com/combinatorics/graph/data/planar/hypohamiltonian/"
 ---
 

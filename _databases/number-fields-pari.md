@@ -49,13 +49,13 @@ badges:
 - data_validation
 badge_evidence:
   versioned: "Package dated 2008-09-29; README erratum lists every correction relative to the original megrez tables. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
-  downloadable: "All tables per degree/signature plus full tarball, in documented plain-text GP format. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/"
-  cas_connection: "readvec loads tables in GP; Pol(V)/bnfinit give field objects; PARI >= 2.2.11 required. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
-  has_license: "All PARI packages distributed under GPL v2 or later. https://pari.math.u-bordeaux.fr/packages.html"
-  content_documentation: "Each invariant (disc, polynomial, h, class group in elementary-divisor form) defined. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
-  schema: "4-component record [disc, V, h, cyc], with types, meanings and sort order documented. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
-  completeness_guarantee: "Per-table discriminant bounds and field counts listed; GRH dependence of class groups not stated. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
-  provenance: "Bordeaux group ~1995 tables, repackaged by Belabas 2007. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  downloadable: "All tables per degree and signature plus a full tarball, in documented plain-text GP format. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/"
+  cas_connection: "README: readvec loads the tables in GP, Pol(V)/bnfinit give field objects; PARI >= 2.2.11 required. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  has_license: "All PARI packages are distributed under GPL v2 or later. https://pari.math.u-bordeaux.fr/packages.html"
+  content_documentation: "README defines each invariant: discriminant, polynomial, class number, class group in elementary-divisor form. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  schema: "README documents the 4-component record [disc, V, h, cyc], with types, meanings and sort order. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  completeness_guarantee: "README lists per-table discriminant bounds and field counts. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  provenance: "README: Bordeaux group tables of about 1995, repackaged by Belabas in 2007. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
   data_validation: "Published GP check script recomputes disc/h/cyc via bnfinit (GRH) or bnfcertify; erratum documents fixed errors. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/check"
 ---
 

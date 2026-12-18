@@ -30,7 +30,7 @@ compiled_by: community
 badges:
 - citable2
 - versioned
-- has_labels2
+- has_labels
 - downloadable2
 - has_license3
 - has_code2
@@ -40,17 +40,17 @@ badges:
 - archived2
 - collaborative2
 badge_evidence:
-  citable: "CITATION.cff plus Zenodo DOI for the data; only one release (2025-07-09) has a DOI. https://doi.org/10.5281/zenodo.15850332"
-  versioned: "Tag v0.20250709.1 and git revisions; no release notes. https://github.com/pi-base/data/releases"
-  has_labels: "uids S000001/P000001/T... resolve to topology.pi-base.org record pages. https://github.com/pi-base/data/blob/main/spaces/S000001/README.md"
-  downloadable: "Complete JSON bundle and the full source repo. https://github.com/pi-base/data#readme"
-  has_license: "CC-BY-4.0 in repo LICENSE, CITATION.cff and Zenodo metadata. https://github.com/pi-base/data/blob/main/LICENSE.md"
-  has_code: "Software in public MIT-licensed repo. https://github.com/pi-base/web"
-  content_documentation: "Each property and space defined with a reference. https://github.com/pi-base/data/blob/main/properties/P000001.md"
-  schema: "YAML front-matter fields (uid, name, aliases, refs) identified; no typed schema found. https://github.com/pi-base/data/blob/main/properties/P000001.md"
-  provenance: "Every space, property and theorem carries refs; git history records each change. https://github.com/pi-base/data/blob/main/spaces/S000001/README.md"
-  archived: "Zenodo deposit (with md5) and Software Heritage; only the July 2025 release. https://zenodo.org/doi/10.5281/zenodo.15850332"
-  collaborative: "Issues/Zulip, PRs reviewed by volunteer reviewers with stated review criteria; no explicit contributor-credit mechanism beyond git authorship. https://github.com/pi-base/data/blob/main/CONTRIBUTING.md"
+  citable: "Repository has a CITATION.cff, and the data release has its own Zenodo DOI 10.5281/zenodo.15850332. https://doi.org/10.5281/zenodo.15850332"
+  versioned: "Data releases are tagged (e.g. v0.20250709.1), and every change is an immutable git revision. https://github.com/pi-base/data/releases"
+  has_labels: "Spaces, properties and theorems carry uids (S000001, P000001, T000001) that name their files and record pages. https://github.com/pi-base/data/blob/main/spaces/S000001/README.md"
+  downloadable: "Complete JSON bundle and the full source data repository are downloadable. https://github.com/pi-base/data#readme"
+  has_license: "CC-BY-4.0 is stated in the data repository's LICENSE, in CITATION.cff and in the Zenodo metadata. https://github.com/pi-base/data/blob/main/LICENSE.md"
+  has_code: "The software that checks and deduces traits from the data is in the public MIT-licensed pi-base/web repository. https://github.com/pi-base/web"
+  content_documentation: "Each property and space has its own page defining it, with references to the literature. https://github.com/pi-base/data/blob/main/properties/P000001.md"
+  schema: "Each record's YAML front matter names its fields (uid, name, aliases, refs, and for theorems the hypothesis and conclusion). https://github.com/pi-base/data/blob/main/properties/P000001.md"
+  provenance: "Every space, property, theorem and trait carries its own references, and git history records each change. https://github.com/pi-base/data/blob/main/spaces/S000001/README.md"
+  archived: "The data is deposited on Zenodo with checksums (DOI 10.5281/zenodo.15850332) and preserved in Software Heritage. https://zenodo.org/doi/10.5281/zenodo.15850332"
+  collaborative: "CONTRIBUTING explains contributing by pull request, reviewed by volunteer reviewers against a published checklist; questions go to Zulip or issues. https://github.com/pi-base/data/blob/main/CONTRIBUTING.md"
 ---
 
 A community database of topological counterexamples

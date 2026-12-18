@@ -29,12 +29,12 @@ badges:
 - data_validation
 - collaborative2
 badge_evidence:
-  versioned: "The database states its version (0.5). https://www.math.ksu.edu/~gerald/voas/"
-  downloadable: "Each record is available as a plain-text std file, plus isomorphism lists. https://www.math.ksu.edu/~gerald/voas/voa/babygriess.std"
-  content_documentation: "VOA and MTC glossaries define each field and property (rational, unitary, C2, strength, ...). https://www.math.ksu.edu/~gerald/voas/voa/glossary.txt"
+  versioned: "The database identifies itself as Version 0.5 on its home page. https://www.math.ksu.edu/~gerald/voas/"
+  downloadable: "Each record as a plain-text .std file, plus isomorphism lists. https://www.math.ksu.edu/~gerald/voas/voa/babygriess.std"
+  content_documentation: "VOA and MTC glossaries define each field and property (rational, unitary, C2, strength and others). https://www.math.ksu.edu/~gerald/voas/voa/glossary.txt"
   schema: "The std file format is documented field by field with meanings. https://www.math.ksu.edu/~gerald/voas/voa/glossary.txt"
-  completeness_guarantee: "States that only unitary rational VOAs and MTCs are currently included. https://www.math.ksu.edu/~gerald/voas/status.txt"
-  data_validation: "Correctness note and known-bugs page state limitations (decimal approximations, hand-entered errors, no proof implied). https://www.math.ksu.edu/~gerald/voas/bugs.txt"
-  collaborative: "Submission page explains how to send new entries, extensions or corrections as std files. https://www.math.ksu.edu/~gerald/voas/submission.html"
+  completeness_guarantee: "The status page states that only unitary rational VOAs and MTCs are currently included. https://www.math.ksu.edu/~gerald/voas/status.txt"
+  data_validation: "A correctness note and a known-bugs page state limitations: decimal approximations, hand-entered errors, no proof implied. https://www.math.ksu.edu/~gerald/voas/bugs.txt"
+  collaborative: "The submission page explains how to send new entries, extensions or corrections as std files. https://www.math.ksu.edu/~gerald/voas/submission.html"
 ---
 

@@ -23,10 +23,10 @@ badges:
 - collaborative2
 
 badge_evidence:
-  has_labels: "Centers numbered X(n), split across parts by number; no stated retirement/stability policy. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
-  content_documentation: "Notation and coordinates section fixes trilinear/barycentric conventions and normalization; glossary and 6-9-13 search values let entries be compared. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
-  provenance: "Many centers credit their contributor or source; preamble guide indexes sources. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
-  collaborative: "Submission route via Search_13_6_9 and 'Writer' formatting tool; contributors credited. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
+  has_labels: "Centers are numbered X(n), split across parts by number. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
+  content_documentation: "Notation section fixes trilinear/barycentric conventions and normalization; glossary and 6-9-13 search values allow comparison. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
+  provenance: "Centers credit their contributor or source; the preamble indexes sources. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
+  collaborative: "Submissions go through Search_13_6_9 and the 'Writer' formatting tool; contributors are credited. https://faculty.evansville.edu/ck6/encyclopedia/ETC.html"
 ---
 
 A catalogue of triangle centers, generalizing the centroid, incenter, circumcenter, and orthocenter.

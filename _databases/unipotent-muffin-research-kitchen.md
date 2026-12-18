@@ -24,10 +24,10 @@ badges:
 - provenance
 badge_evidence:
   has_labels: "Help page explains the indexing conventions for orbits, Weyl classes and representations (cw_idx after Stembridge's package). https://umrkportal.net/UMRK/UMRKhelp.html"
-  content_documentation: "Each field has a synopsis defining it, with conventions (Bourbaki ordering) and precise references (Carter, Collingwood-McGovern, Lusztig, ...). https://umrkportal.net/UMRK/UMRKhelp.html"
+  content_documentation: "Each field has a synopsis defining it, with conventions (Bourbaki ordering) and references (Carter, Collingwood-McGovern, Lusztig). https://umrkportal.net/UMRK/UMRKhelp.html"
   schema: "All eight tables list their fields with types, and the help page documents meanings and cross-table relationships. https://umrkportal.net/UMRK/UMRK.html"
   completeness_guarantee: "Scope is stated as simple Lie algebras of rank <= 8 with the types listed. https://umrkportal.net/UMRK/UMRKhelp.html"
-  provenance: "Fields cite the classification sources they follow; how the tables were computed is not described. https://umrkportal.net/UMRK/UMRKhelp.html"
+  provenance: "Fields cite the classification sources they follow (Carter, Collingwood-McGovern, Lusztig). https://umrkportal.net/UMRK/UMRKhelp.html"
 ---
 
 A PostgreSQL database consisting of tables with information about simple complex Lie algebras:

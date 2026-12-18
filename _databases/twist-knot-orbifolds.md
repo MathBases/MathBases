@@ -31,9 +31,9 @@ badges:
 - schema2
 - provenance
 badge_evidence:
-  downloadable: "Both datasets are offered as complete tar archives. https://nmd.web.illinois.edu/twist-congruence/twist_data_final.tar.gz"
-  has_code: "The Magma source used for the computation is public; no repository or license. https://nmd.web.illinois.edu/twist-congruence/twist.magma"
-  content_documentation: "Page states what the data is and points to the paper sections; definitions are in the paper. https://nmd.web.illinois.edu/twist-congruence/index.html"
+  downloadable: "Both datasets are offered as complete tar.gz archives. https://nmd.web.illinois.edu/twist-congruence/index.html"
+  has_code: "The Magma source used for the computation is public. https://nmd.web.illinois.edu/twist-congruence/twist.magma"
+  content_documentation: "Page states what the data is and points to the paper sections defining it. https://nmd.web.illinois.edu/twist-congruence/index.html"
   schema: "The archive README explains the file naming (k,n for T(n,k)) and each line's fields (prime, list of ranks mod 31991, time). https://nmd.web.illinois.edu/twist-congruence/twist_data_final.tar.gz"
   provenance: "Data is the output of the provided Magma code, with details in the companion paper. https://nmd.web.illinois.edu/twist-congruence/index.html"
 ---

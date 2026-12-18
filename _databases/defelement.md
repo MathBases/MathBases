@@ -40,17 +40,17 @@ badges:
 - archived2
 - collaborative2
 badge_evidence:
-  citable: "The citing page gives BibTeX; each GitHub release is deposited on Zenodo with its own DOI (v2026.10 = 10.5281/zenodo.23182675), and the repo has a CITATION.cff. https://defelement.org/citing.html"
-  versioned: "Quarterly tagged releases (v2025.12 to v2026.10); the release notes are one-line boilerplate, so not silver. https://github.com/DefElement/DefElement/releases"
-  downloadable: "The release zip (9.3 MB) contains the full repo, including all element definition files. https://zenodo.org/records/17904468"
-  has_license: "Content is CC BY 4.0 and code is MIT; LICENSE-CC is in the repo. https://defelement.org/citing.html"
-  has_code: "MIT GitHub repo; the README documents build.py, with 9 test modules and a test-and-build CI workflow. https://github.com/DefElement/DefElement"
-  content_documentation: "Element pages define the spaces and DOFs, link to the reference-cell conventions and a Ciarlet-definition explainer, and include worked examples. https://defelement.org/elements/lagrange.html"
+  citable: "Citing page gives BibTeX; each GitHub release is deposited on Zenodo with its own DOI (v2026.10 = 10.5281/zenodo.23182675) and the repo has a CITATION.cff. https://defelement.org/citing.html"
+  versioned: "Quarterly tagged releases from v2025.12 to v2026.10. https://github.com/DefElement/DefElement/releases"
+  downloadable: "Zenodo release zip (9.3 MB) of the full repository, including all element definition files. https://zenodo.org/records/17904468"
+  has_license: "Content is CC BY 4.0 and code MIT; LICENSE-CC is in the repository. https://defelement.org/citing.html"
+  has_code: "MIT GitHub repo; README documents build.py, with 9 test modules and a test-and-build CI workflow. https://github.com/DefElement/DefElement"
+  content_documentation: "Element pages define spaces and DOFs, link reference-cell conventions and a Ciarlet-definition explainer, with worked examples. https://defelement.org/elements/lagrange.html"
   schema: "Each element page links to an explanation of what every field means. https://defelement.org/elements/lagrange.html"
-  provenance: "Each element lists the papers that introduced it, plus dates added and updated; git history gives per-record derivation. https://defelement.org/elements/lagrange.html"
-  data_validation: "An automated verification workflow checks library implementations against Symfem (span, DOFs per entity, continuity) and publishes results with a JSON export. https://defelement.org/verification/"
+  provenance: "Each element lists the papers that introduced it, with dates added and updated; git history gives per-record derivation. https://defelement.org/elements/lagrange.html"
+  data_validation: "Automated verification workflow checks library implementations against Symfem (span, DOFs per entity, continuity) and publishes results with a JSON export. https://defelement.org/verification/"
   archived: "Releases are deposited on Zenodo by an archive workflow. https://zenodo.org/records/17904468"
-  collaborative: "Issues, discussions and PRs are documented, and contributors are credited on contributors.html; only CI checks are described, not a review process. https://defelement.org/contributing.html"
+  collaborative: "Contributing page documents issues, discussions and pull requests; contributors are credited on contributors.html. https://defelement.org/contributing.html"
 ---
 
 This database contains the definition of various finite elements (e.g. Lagrange, Hermite, Taylor-Hood) used for the numerical solution of partial differential equations with the finite element method. Each entry contains various informations: the number of degrees of freedom, reference elements, continuity, De Rham complexes, and more.

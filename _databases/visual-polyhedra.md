@@ -24,12 +24,10 @@ tags:
   - visualization
 badges:
 - downloadable
-- has_license
 - content_documentation
 badge_evidence:
-  downloadable: "Each polyhedron has a plain-text file of exact constants, vertices and faces. https://dmccooey.com/polyhedra/TruncatedIcosahedron.txt"
-  has_license: "Copyright 2015, all rights reserved, is stated explicitly. https://dmccooey.com/polyhedra/index.html"
-  content_documentation: "Explains the collection and its categories. https://dmccooey.com/polyhedra/index.html"
+  downloadable: "Each polyhedron has a plain-text file of exact constants, vertex coordinates and faces. https://dmccooey.com/polyhedra/TruncatedIcosahedron.txt"
+  content_documentation: "Explains the collection and its categories of polyhedra. https://dmccooey.com/polyhedra/index.html"
 ---
 
 Interactive graphical polyhedra organized in over thirty categories, including Platonic, Kepler-Poinsot, Archimedean and Catalan solids, uniform star polyhedra and their duals, prisms and antiprisms, Johnson solids, geodesic polyhedra, toroids, higher-genus polyhedra and self-dual polyhedra. Each polyhedron's page provides a rotatable 3D model together with its vital statistics such as face, edge and vertex data.

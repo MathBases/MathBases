@@ -20,10 +20,10 @@ badges:
 - provenance3
 - collaborative
 badge_evidence:
-  has_labels: "Naming of Lie rings (g6,n, g37B, Q5, LW, ...) is explained with reference to the classifications used. http://www.lack-of.org.uk/zfarchive/"
+  has_labels: "Naming of the Lie rings (g6,n, g37B, Q5, LW, ...) is explained with reference to the classifications used. http://www.lack-of.org.uk/zfarchive/"
   content_documentation: "Each ring is given by a presentation, and the computed invariants (ghost zeta, natural boundary) are defined by precise references. http://www.lack-of.org.uk/zfarchive/"
-  provenance: "Every ideal/subring zeta function in the table cites the reference it comes from. http://www.lack-of.org.uk/zfarchive/"
-  collaborative: "Invites comments and corrections; a dated errata list records fixes. http://www.lack-of.org.uk/zfarchive/"
+  provenance: "Every ideal and subring zeta function in the table cites the reference it comes from. http://www.lack-of.org.uk/zfarchive/"
+  collaborative: "The archive invites comments and corrections, and a dated errata list records fixes. http://www.lack-of.org.uk/zfarchive/"
 ---
 
 Each PDF file contains the local zeta functions, the functional equation they satisfy (if there is one), the abscissa of convergence of the global zeta function and the order of the pole, the ghost zeta function, and the natural boundary if it has one.

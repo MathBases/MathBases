@@ -23,12 +23,12 @@ badges:
 - provenance2
 - collaborative2
 badge_evidence:
-  downloadable: "All content is in schemes.yml, assumptions.yml and attacks.yml in the public repo; the README documents the YAML fields. https://github.com/issikebrokenyet/issikebrokenyet.github.io"
-  has_code: "Site build code (src/, templates/, Makefile) is public; no licence file. https://github.com/issikebrokenyet/issikebrokenyet.github.io"
-  content_documentation: "States its purpose and has scheme, assumption and attack tables with descriptions. https://issikebrokenyet.github.io/"
-  schema: "README lists the YAML fields (name, type, assumptions, references, complexity, quantum, variants) and the variant rules. https://github.com/issikebrokenyet/issikebrokenyet.github.io"
-  provenance: "Every row in the scheme, assumption and attack tables cites papers (ePrint, arXiv, DOI). https://issikebrokenyet.github.io/"
-  collaborative: "README explains contributing by editing the YAML and opening a PR, or opening an issue. https://github.com/issikebrokenyet/issikebrokenyet.github.io"
+  downloadable: "All content in schemes.yml, assumptions.yml and attacks.yml in the public repository; the README documents the YAML fields. https://github.com/issikebrokenyet/issikebrokenyet.github.io"
+  has_code: "Public build script src/build.py resolves each scheme's best attack through the stated reductions and renders the tables (run via the Makefile). https://github.com/issikebrokenyet/issikebrokenyet.github.io"
+  content_documentation: "Site states its purpose (tracking isogeny-based schemes, assumptions and attacks) and describes each entry in its tables. https://issikebrokenyet.github.io/"
+  schema: "README gives the YAML data model: name, type, assumptions, references, comment, variants, with the rules for each field. https://github.com/issikebrokenyet/issikebrokenyet.github.io"
+  provenance: "Every scheme, assumption and attack row cites the papers it comes from (ePrint, arXiv, DOI). https://issikebrokenyet.github.io/"
+  collaborative: "README explains how to add a scheme, assumption or attack by editing the YAML files and opening a pull request, or by opening an issue. https://github.com/issikebrokenyet/issikebrokenyet.github.io"
 ---
 
 Tracks the security status of isogeny-based cryptographic schemes — SIDH, SIKE, CSIDH and others — listing the underlying hardness assumptions and the best known classical and quantum attacks against each.

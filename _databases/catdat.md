@@ -35,8 +35,8 @@ format:
   - SQLite
 badge_evidence:
   versioned: "Tagged releases v1.x with release notes that list database additions and changes. https://github.com/ScriptRaccoon/CatDat/releases"
-  has_labels: "Structures and properties have string IDs (e.g. Set, Set_op) used in record URLs such as /category/Set; no rename policy is documented. https://github.com/ScriptRaccoon/CatDat/blob/main/CONTRIBUTING.md"
-  downloadable: "Full SQLite snapshot download, with the SQL schema in database/schema and a schema diagram. https://catdat.app/download"
+  has_labels: "Structures and properties have human-readable IDs (e.g. Set, Set_op, 'finitely cocomplete') used in data files and record URLs such as /category/Set. https://github.com/ScriptRaccoon/CatDat/blob/main/CONTRIBUTING.md"
+  downloadable: "Full SQLite snapshot of the database on the download page; the SQL schema is in database/schema with a schema diagram. https://catdat.app/download"
   has_license: "MIT license on the repository holding the data YAML files. https://github.com/ScriptRaccoon/CatDat/blob/main/LICENSE"
   has_code: "MIT repo; db:setup/seed/deduce/test entry points are documented; data tests and Playwright tests run in CI. https://github.com/ScriptRaccoon/CatDat/blob/main/DATABASE.md"
   reproducible: "pnpm db:update rebuilds the database from the YAML files, with pinned dependencies (pnpm-lock, node version). https://github.com/ScriptRaccoon/CatDat/blob/main/DATABASE.md"

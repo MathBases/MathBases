@@ -27,10 +27,10 @@ title: A Census of Edge-Transitive Tetravalent Graphs
 completeness: "Up to 512 vertices the census is complete for dart-transitive and half-arc-transitive tetravalent graphs, inherited from the Potocnik-Spiga-Verret censuses; semisymmetric graphs are not known to be complete and the authors suspect they are not."
 badges:
 - citable
-- versioned2
+- versioned
 - has_labels2
 - downloadable2
-- cas_connection2
+- cas_connection
 - content_documentation2
 - schema
 - completeness_guarantee2
@@ -38,14 +38,14 @@ badges:
 - collaborative
 badge_evidence:
   citable: "Asks users to cite the companion paper (arXiv:1608.04158), which names the authors. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
-  versioned: "Editions and dated updates from 2005 to 2016 describe additions and corrections; old editions are not retrievable. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
-  has_labels: "Census tags are fixed, new graphs are appended rather than renumbered, and each graph has its own page; constructions are explained in the Glossary. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
-  downloadable: "The full census is a single Magma file (28 MB), plus C4.xls. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
+  versioned: "The home page identifies the current census as the fourth edition (graphs up to 512 vertices) and dates each update from 2005 to 2016. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  has_labels: "Tags C4[n,i] are committed: new graphs are appended, not renumbered; each tag links to its own page, e.g. N010/N010i002. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  downloadable: "The full census is one Magma-readable text file (28 MB), with a summary spreadsheet C4.xls. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
   cas_connection: "The Magma file's header documents Census[n,i] as a triple of a Magma Graph, its name and its constructions. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
-  content_documentation: "The Glossary defines the families, constructions and invariants. https://jan.ucc.nau.edu/~swilson/C4FullSite/Glossary.html"
-  schema: "The components of each census record are identified in the file header. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
-  completeness_guarantee: "Up to 512 vertices, dart-transitive and half-arc-transitive graphs are stated complete (from the Potocnik-Spiga-Verret censuses); semisymmetric graphs are explicitly not known to be complete. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
-  provenance: "Sources are identified per category, and every construction of each graph is listed. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
-  collaborative: "Gives contact emails for both authors. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  content_documentation: "The Glossary defines the families, constructions and invariants used in the Table. https://jan.ucc.nau.edu/~swilson/C4FullSite/Glossary.html"
+  schema: "The components of each census record (graph, primary name, constructions) are identified in the Magma file header. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
+  completeness_guarantee: "Up to 512 vertices, dart-transitive and half-arc-transitive graphs are complete (from Potocnik-Spiga-Verret); semisymmetric graphs are flagged as not known complete. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  provenance: "Sources are credited per category (PSV censuses, Conder, Orbanič and Potočnik map censuses), and Families lists every construction of each graph. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  collaborative: "The home page invites comments and contributions and gives email links for both authors. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
 ---
 

@@ -31,7 +31,6 @@ badges:
 - citable
 - versioned
 - downloadable2
-- cas_connection
 - has_license
 - has_code
 - content_documentation2
@@ -41,16 +40,15 @@ badges:
 - collaborative
 badge_evidence:
   citable: "Asks users to cite arXiv:1605.06079 (authors and title given). https://bmatschke.github.io/solving-classical-diophantine-equations/"
-  versioned: "Data in git; commits are immutable revisions. No tags or releases. https://github.com/bmatschke/solving-classical-diophantine-equations/commits"
-  downloadable: "All tables in the GitHub repo as .txt and Sage .sobj files. https://github.com/bmatschke/solving-classical-diophantine-equations"
-  cas_connection: "Each dataset has a .sobj Sage object file, loadable in SageMath. https://bmatschke.github.io/solving-classical-diophantine-equations/"
-  has_license: "Data stated to be CC BY-NC 3.0 (non-commercial, so not silver). https://bmatschke.github.io/solving-classical-diophantine-equations/"
-  has_code: "Sage code (s-unit.sage, mordell.sage) public in the repo; no license. https://github.com/bmatschke/solving-classical-diophantine-equations"
-  content_documentation: "Each equation family and its parameters (S, a, D, b...) is defined, with reference to the paper. https://bmatschke.github.io/solving-classical-diophantine-equations/"
-  completeness_guarantee: "Per-table regions (e.g. |a|<=10^4, first n primes) stated, with conditional cases (EMe rank assumption) and partial subgroup results flagged. https://bmatschke.github.io/solving-classical-diophantine-equations/"
-  provenance: "Method from arXiv:1605.06079 (Shimura-Taniyama based algorithms) described. https://bmatschke.github.io/solving-classical-diophantine-equations/"
-  data_validation: "Results compared with Cremona, Gebel-Pethő-Zimmer, de Weger etc.; Mordell-Weil bases checked in Magma and Sage. https://bmatschke.github.io/solving-classical-diophantine-equations/"
-  collaborative: "GitHub issues enabled. https://github.com/bmatschke/solving-classical-diophantine-equations/issues"
+  versioned: "The data files live in a git repository, so each published state is an immutable commit. https://github.com/bmatschke/solving-classical-diophantine-equations/commits"
+  downloadable: "All tables are in the GitHub repo as .txt and Sage .sobj files. https://github.com/bmatschke/solving-classical-diophantine-equations"
+  has_license: "Data page: 'We put all data under a Creative commons 3.0 by-nc license'; the README says Creative Commons BY-NC. https://bmatschke.github.io/solving-classical-diophantine-equations/"
+  has_code: "The Sage code that computed the data (s-unit.sage, mordell.sage) is public in the repository. https://github.com/bmatschke/solving-classical-diophantine-equations"
+  content_documentation: "Each equation family and its parameters (S, a, c4, c6, D, b) is defined on the data page, with section references to the paper. https://bmatschke.github.io/solving-classical-diophantine-equations/"
+  completeness_guarantee: "Each table states its region (e.g. |a|<=10^4, first n primes); EMe results rest on a stated rank assumption and high-rank tables cover a stated subgroup. https://bmatschke.github.io/solving-classical-diophantine-equations/"
+  provenance: "The data was computed with the Shimura-Taniyama based algorithms of arXiv:1605.06079, whose Sage code is in the repository. https://bmatschke.github.io/solving-classical-diophantine-equations/"
+  data_validation: "Page names earlier computations of parts of the data, fixes to the Mordell-Weil bases checked in Magma and Sage, and which tables are conditional. https://bmatschke.github.io/solving-classical-diophantine-equations/"
+  collaborative: "The repository has a public GitHub issue tracker. https://github.com/bmatschke/solving-classical-diophantine-equations/issues"
 ---
 
  * Elliptic curves with good reduction outside S

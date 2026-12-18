@@ -35,11 +35,11 @@ badges:
 - schema
 - provenance2
 badge_evidence:
-  downloadable: "All data and code ship in one archive. https://nmd.web.illinois.edu/virtual_haken/virtual_haken_data.tar.gz"
+  downloadable: "All data (GAP files) and code in a single tar.gz archive. https://nmd.web.illinois.edu/virtual_haken/virtual_haken_data.tar.gz"
   cas_connection: "README describes loading the manifold data in GAP via mfld_base.gap, with a sample session. https://nmd.web.illinois.edu/virtual_haken/README"
-  has_code: "GAP code, C helpers and Python statistics scripts are included; no repository or license. https://nmd.web.illinois.edu/virtual_haken/README"
+  has_code: "GAP code, C helpers and Python statistics scripts are published with the data. https://nmd.web.illinois.edu/virtual_haken/README"
   content_documentation: "Describes each data file and its role in the paper. https://nmd.web.illinois.edu/virtual_haken/README"
-  schema: "Components of the data files are identified; the format itself is described in mfld_base.gap, not checked here. https://nmd.web.illinois.edu/virtual_haken/README"
+  schema: "The components of each data file are identified. https://nmd.web.illinois.edu/virtual_haken/README"
   provenance: "Each data file's source and the code that produced it are identified. https://nmd.web.illinois.edu/virtual_haken/README"
 ---
 

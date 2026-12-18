@@ -44,17 +44,17 @@ badges:
 - archived
 - collaborative
 badge_evidence:
-  citable: "Recommended citation and BibTeX with authors Livingston and Moore and URL; no persistent identifier. https://knotinfo.org/homelinks/cite_info.html"
-  versioned: "The database_knotinfo snapshot is released with date versions (e.g. 2021.9.1); the site itself has no versions. https://github.com/soehms/database_knotinfo"
-  has_labels: "Naming convention explained (Rolfsen names to 10 crossings, DT names for 11+). https://knotinfo.org/descriptions/name.html"
-  downloadable: "Complete single-file database (zipped xlsx), all polynomials, PD codes to 16 crossings, diagrams; complete CSV snapshot via pip database_knotinfo. https://knotinfo.org/homelinks/database_download.php"
+  citable: "Recommended citation and BibTeX with authors Livingston and Moore and the site URL. https://knotinfo.org/homelinks/cite_info.html"
+  versioned: "The database_knotinfo data snapshot is released with date versions (e.g. 2021.9.1). https://github.com/soehms/database_knotinfo"
+  has_labels: "Naming convention explained: Rolfsen names up to 10 crossings, Dowker-Thistlethwaite names for 11 and more. https://knotinfo.org/descriptions/name.html"
+  downloadable: "Complete database as a zipped xlsx file, and as CSV through the pip package database_knotinfo. https://knotinfo.org/homelinks/database_download.php"
   cas_connection: "Sage's KnotInfo enum returns Link/Knot objects; installable via sage -i database_knotinfo. https://doc.sagemath.org/html/en/reference/knots/sage/knots/knotinfo.html"
-  content_documentation: "Every invariant has a description page with definition and references; sign conventions not always stated. https://knotinfo.org/descriptions/signature.html"
-  schema: "Columns are named and described; each invariant has a value column and a reference column. https://knotinfo.org/homelinks/database_download.php"
+  content_documentation: "Every invariant has a description page with its definition and references. https://knotinfo.org/descriptions/signature.html"
+  schema: "Download columns are named and described; each invariant has a value column and a reference column. https://knotinfo.org/homelinks/database_download.php"
   provenance: "Sources named per invariant (Knotscape/SnapPea, HFKcalc, KnotJob, Neumann) and a reference column per invariant in the download. https://knotinfo.org/homelinks/about.html"
-  data_validation: "Documents specific checks (braid indices verified through 12 crossings, Rasmussen sign checks); database_knotinfo warns some columns are unverified. https://knotinfo.org/homelinks/about.html"
-  archived: "A complete CSV snapshot is distributed on PyPI, independent of knotinfo.org. https://github.com/soehms/database_knotinfo"
-  collaborative: "Comments and errors go to the maintainers; no contribution process. https://knotinfo.org/homelinks/about.html"
+  data_validation: "Documents specific checks, such as braid indices verified through 12 crossings and Rasmussen invariant sign checks. https://knotinfo.org/homelinks/about.html"
+  archived: "A complete CSV snapshot is distributed through the database_knotinfo package on PyPI, independent of knotinfo.org. https://github.com/soehms/database_knotinfo"
+  collaborative: "The About page directs comments and error reports to the maintainers. https://knotinfo.org/homelinks/about.html"
 ---
 
 Search for knots by specifying various attributes.

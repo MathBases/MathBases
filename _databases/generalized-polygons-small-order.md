@@ -24,7 +24,6 @@ tags:
   - finite geometry
 completeness: "Lists known generalised quadrangles with st < 100, hexagons with st < 40 and octagons with st < 20 (s,t > 1). Completeness is known only for GQs with (s,t) = (2,2), (2,4), (3,3), (3,5), (3,9), (4,2), (4,4), (5,3), (9,3)."
 badges:
-- versioned
 - downloadable3
 - content_documentation
 - schema2
@@ -32,13 +31,12 @@ badges:
 - provenance
 - collaborative
 badge_evidence:
-  versioned: "Page is dated 'revised August, 2003'. https://ericmoorhouse.org/pub/genpoly/"
   downloadable: "Every listed polygon has plain-text incidence and generator files; both formats are documented on the page. https://ericmoorhouse.org/pub/genpoly/"
-  content_documentation: "Explains the objects and scope and cites standard books for definitions; elementary divisors and orbit-length columns are not explained. https://ericmoorhouse.org/pub/genpoly/"
-  schema: "Incidence and generator file formats are specified: index ranges, ordering of points and lines, and the meaning of each integer. https://ericmoorhouse.org/pub/genpoly/"
-  completeness_guarantee: "States the bounds (st<100, <40, <20; s,t>1), says the lists are of known polygons, and lists exactly which GQ orders are classified. https://ericmoorhouse.org/pub/genpoly/"
-  provenance: "Names each polygon's construction and says automorphism groups were computed with nauty. https://ericmoorhouse.org/pub/genpoly/"
-  collaborative: "Invites readers to email about missing polygons. https://ericmoorhouse.org/pub/genpoly/"
+  content_documentation: "Explains that the site lists known generalised quadrangles, hexagons and octagons of small order and cites standard books for definitions. https://ericmoorhouse.org/pub/genpoly/"
+  schema: "Incidence and generator file formats specified: index ranges, point and line ordering, and how generator permutations index points and lines. https://ericmoorhouse.org/pub/genpoly/"
+  completeness_guarantee: "Lists known GQs with st<100, GHs st<40, GOs st<20 (s,t>1), naming the (s,t) for which the GQ list is known complete. https://ericmoorhouse.org/pub/genpoly/"
+  provenance: "Names each polygon's construction and states that automorphism groups were computed with nauty. https://ericmoorhouse.org/pub/genpoly/"
+  collaborative: "Asks readers to email the maintainer about polygons missing from the lists. https://ericmoorhouse.org/pub/genpoly/"
 ---
 
 A list of known generalised n-gons of small order for n = 4, 6, 8 (s,t > 1): all known generalised quadrangles with st < 100, generalised hexagons with st < 40, and generalised octagons with st < 20, giving for each a text file of point-line incidences and a file of automorphism group generators, plus elementary divisors, automorphism group orders and orbit lengths.

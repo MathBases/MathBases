@@ -42,15 +42,15 @@ badges:
 - provenance
 - collaborative
 badge_evidence:
-  citable: "Gives a recommended reference with six named authors, the URL and ISSN 2335-2825. https://atlas.gregas.eu/about"
-  has_labels: "Explains the Universal Graph Identifier (UGI) and that it leads to the graph's page; no stability or retirement policy seen. https://atlas.gregas.eu/about"
-  downloadable: "Selected graphs export as sparse6 ZIP or a CSV properties table; 'Load all' may allow a full collection export, not confirmed. https://atlas.gregas.eu/collections/1"
-  has_license: "Data and properties are CC BY-NC-SA 3.0, which is explicit but non-commercial. https://atlas.gregas.eu/about"
-  content_documentation: "Each collection describes its graphs and purpose; listed properties are not defined. https://atlas.gregas.eu/collections/1"
+  citable: "About page gives a recommended reference with six named authors, the URL and ISSN 2335-2825. https://atlas.gregas.eu/about"
+  has_labels: "About page explains the Universal Graph Identifier (UGI), a string that uniquely identifies a graph and opens its page. https://atlas.gregas.eu/about"
+  downloadable: "Selected graphs can be exported as a ZIP of sparse6 files or a CSV table of their properties. https://atlas.gregas.eu/collections/1"
+  has_license: "Terms of use: text, graph data and properties are CC BY-NC-SA 3.0. https://atlas.gregas.eu/about"
+  content_documentation: "Each collection describes its graphs and its purpose. https://atlas.gregas.eu/collections/1"
   schema: "The properties per collection (order, girth, diameter, ...) are named. https://atlas.gregas.eu/collections/1"
   completeness_guarantee: "Collections state their scope, e.g. cubic symmetric graphs up to 2048 vertices. https://atlas.gregas.eu/collections"
-  provenance: "Collections such as the Foster census cite their sources; some collections name none. https://atlas.gregas.eu/collections/1"
-  collaborative: "About page invites contributed collections and says what to send; no contact address shown in the fetched text, and comments need sign-in. https://atlas.gregas.eu/about"
+  provenance: "Collections such as the Foster census cite their sources. https://atlas.gregas.eu/collections/1"
+  collaborative: "About page invites new collections, says what data and format to send, and gives a contact address for contributions. https://atlas.gregas.eu/about"
 ---
 
 Encyclopedia of Graphs is an online encyclopedia of graph collections aiming to help researchers find and use data about different families of graphs.

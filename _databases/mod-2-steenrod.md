@@ -33,9 +33,9 @@ companion_papers:
 references:
 - doi: 10.11582/2021.00077
 badge_evidence:
-  citable: "NIRD gives a citation with authors and a dataset DOI, exportable via CrossCite; no separate per-release DOI seen. https://doi.org/10.11582/2021.00077"
-  versioned: "Archive marks 'Version 2' (latest), released 2021-09-24, modified 2025-11-11; version notes only say 'First version'. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"
-  downloadable: "Full ~9.5 GB dataset downloadable in bulk; format documented only in included CohomA2.pdf, which I did not see. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"
+  citable: "The NIRD archive gives a citation with authors and a dataset DOI, exportable via CrossCite. https://doi.org/10.11582/2021.00077"
+  versioned: "The archive record identifies the deposit as Version 2, released 2021-09-24. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"
+  downloadable: "The full ~9.5 GB dataset can be downloaded in bulk from the Sigma2 research data archive. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"
   has_license: "CC-BY-4.0 stated in the archive record and its downloadable JSON metadata. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"
   content_documentation: "Description explains minimal resolution, chain maps, Sq^0; detailed doc is inside the deposit. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"
   completeness_guarantee: "Range 0<=s<=128, 0<=t<=184 stated. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"

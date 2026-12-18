@@ -29,14 +29,14 @@ badges:
 - provenance
 - collaborative2
 badge_evidence:
-  has_labels: "README: an object's id is its kebab-case filename. https://github.com/jessetvogel/adjectives-project-data"
-  downloadable: "All data is YAML in a public repo, with field layout documented in the README. https://github.com/jessetvogel/adjectives-project-data"
-  has_license: "Data repo carries an MIT LICENSE file. https://github.com/jessetvogel/adjectives-project-data"
-  has_code: "Public MIT repo with build/deduce scripts; only a gh-pages workflow, no tests. https://github.com/jessetvogel/adjectives-project"
-  content_documentation: "Purpose explained; adjectives carry definitions but some (e.g. cohen-macaulay) have none. https://github.com/jessetvogel/adjectives-project"
-  schema: "README documents fields for types, adjectives, examples and theorems, with defaults and proposition syntax. https://github.com/jessetvogel/adjectives-project-data"
-  provenance: "Facts are curated, optionally with proofs, plus automatic deduction from theorems. https://github.com/jessetvogel/adjectives-project-data"
-  collaborative: "Contribute page asks for pull requests to the data repo; outside PRs have been merged; no documented review or credit policy. https://adjectivesproject.org/"
+  has_labels: "Each type, adjective, example and theorem has an id given by its kebab-case YAML filename, as the data README explains. https://github.com/jessetvogel/adjectives-project-data"
+  downloadable: "All data as YAML files in a public GitHub repository; the README documents the field layout. https://github.com/jessetvogel/adjectives-project-data"
+  has_license: "The data repository carries an MIT LICENSE file. https://github.com/jessetvogel/adjectives-project-data"
+  has_code: "Build and deduction scripts are public in an MIT-licensed GitHub repository. https://github.com/jessetvogel/adjectives-project"
+  content_documentation: "The site explains the purpose of the collection, and adjectives and types carry definitions. https://github.com/jessetvogel/adjectives-project"
+  schema: "The data README documents the YAML fields for types, adjectives, examples and theorems, with defaults and proposition syntax. https://github.com/jessetvogel/adjectives-project-data"
+  provenance: "Facts are curated, optionally with proofs, and extended by automatic deduction from the recorded theorems. https://github.com/jessetvogel/adjectives-project-data"
+  collaborative: "The Contribute page asks for pull requests to the data repository, and outside pull requests have been merged. https://adjectivesproject.org/"
 ---
 
 Examples of schemes and morphisms based on combinations of adjectives

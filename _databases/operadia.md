@@ -25,8 +25,8 @@ badges:
 - content_documentation2
 - provenance
 badge_evidence:
-  content_documentation: "About page states purpose; Explained page defines each listed property (binary, quadratic, Koszul, Hopf, cyclic, ...). https://operadia.pages.math.unistra.fr/explained"
-  provenance: "States that part of the data comes from Zinbiel's 'Encyclopedia of types of algebras 2010'. https://operadia.pages.math.unistra.fr/about"
+  content_documentation: "About page states the purpose (an encyclopedia of operads and morphisms); the Explained page defines each property: binary, quadratic, Koszul, Hopf, cyclic. https://operadia.pages.math.unistra.fr/explained"
+  provenance: "About page names Zinbiel's 'Encyclopedia of types of algebras 2010' as a source of the data; operad pages list references. https://operadia.pages.math.unistra.fr/about"
 ---
 
 This database contains some of the most studied operads, mostly

@@ -30,7 +30,7 @@ authors:
     homepage: "https://www.ocf.berkeley.edu/~neel/"
 badges:
 - downloadable2
-- has_license
+- has_license2
 - has_code2
 - content_documentation
 - provenance

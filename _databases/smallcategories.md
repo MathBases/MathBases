@@ -28,8 +28,7 @@ badges:
 - has_labels
 - downloadable3
 - has_license2
-- has_code3
-- reproducible
+- has_code2
 - content_documentation2
 - schema2
 - completeness_guarantee2
@@ -43,8 +42,7 @@ badge_evidence:
   has_labels: "Files are named by morphism and object count (cats3-1 has the 7 categories with 3 morphisms, 1 object); the site addresses each as SmallCat(n,k,i). https://github.com/diracdeltafunk/SmallCategories#using"
   downloadable: "Complete database (all cells up to 8 morphisms) as gzipped text files, format documented in the README. https://github.com/diracdeltafunk/SmallCategories/tree/master/database"
   has_license: "The data repository carries the Unlicense, a public-domain dedication. https://github.com/diracdeltafunk/SmallCategories/blob/master/LICENSE"
-  has_code: "Rust generator under the Unlicense; documented entry points (generate-database.sh, smallcats-enumerate) and unit tests for search and propositions. https://github.com/diracdeltafunk/SmallCategories/tree/master/smallcats"
-  reproducible: "README gives the commands, Rust toolchain and Cargo.lock needed to regenerate any cell of the database. https://github.com/diracdeltafunk/SmallCategories#running"
+  has_code: "Rust generator in a public repository under the Unlicense; Cargo.toml declares src/bin/enumerate.rs and components.rs, which the repository lacks. https://github.com/diracdeltafunk/SmallCategories/tree/master/smallcats"
   content_documentation: "Defines categories as multiplication tables with their conventions; each proposition has a name and description in propositions.json. https://smallcats.info/enumeration"
   schema: "README documents the table format, n for undefined composition, sorted one-per-class files and the 18-bit property packing. https://github.com/diracdeltafunk/SmallCategories#using"
   completeness_guarantee: "States the database is complete for categories with at most 8 morphisms, with exact counts per cell. https://github.com/diracdeltafunk/SmallCategories"

@@ -9,18 +9,30 @@ access:
 format:
 - PDF
 date_added: 2025-05-09
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 authors:
 - name: Stanisław Radziszowski
   homepage: https://www.cs.rit.edu/~spr/
+  orcid: "https://orcid.org/0000-0002-1470-5517"
 companion_papers:
 - "10.37236/21"
 area:
 - combinatorics
+msc:
+- "05C55"
+- "05D10"
+- "05C15"
 kind: record table
 compiled_by: curated
+version: "18"
+version_date: 2026-04-24
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf/"
 tags:
 - Ramsey theory
+- "graph Ramsey numbers"
+- "multicolor Ramsey numbers"
+- "hypergraph Ramsey numbers"
+- "extremal graph theory"
 completeness: "To the best of the author's knowledge, includes all known nontrivial values and bounds for specific graph, multicolor and hypergraph Ramsey numbers (revision 18, April 2026). Asymptotics and variants such as anti-Ramsey, bipartite and Gallai-Ramsey numbers are excluded, as listed in Section 9.1."
 badges:
 - citable

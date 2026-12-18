@@ -4,6 +4,10 @@ location: "https://personal.math.ubc.ca/~bennett/BeGa-data.html"
 title: Data for Mordell curves
 area:
   - number theory
+msc:
+  - "11D25"
+  - "11G05"
+  - "11Y50"
 compiled_by: computed
 access:
   - PDF
@@ -12,18 +16,21 @@ format:
 verification: proven
 num_objects: 20000000
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: "Complete lists of integer solutions to the Mordell equations Y^2 = X^3 + k for all nonzero k with |k| <= 10^7."
 authors:
   - name: Michael Bennett
     homepage: "https://personal.math.ubc.ca/~bennett/"
+    orcid: "https://orcid.org/0000-0002-8888-6218"
   - name: Amir Ghadermarzi
 companion_papers:
   - "1311.7077"
 tags:
-  - mordell curves
   - integral points
   - elliptic curves
+  - "Mordell equation"
+  - "integer solutions"
+  - "Thue equations"
 completeness: "Each file is described as a complete list of integer solutions of Y^2 = X^3 + k for a range of k, covering 0 < |k| <= 10^7 in steps of 10^6 for positive and negative k; the file link labels use strict upper bounds, and no hypotheses or proof reference are stated on the page."
 badges:
 - downloadable

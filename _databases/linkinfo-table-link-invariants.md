@@ -27,7 +27,8 @@ tags:
 - knot theory
 searchable: true
 citation:
-  - type: database
+  - key: linkinfo
+    type: database
     authors:
       - family-names: Livingston
         given-names: C.

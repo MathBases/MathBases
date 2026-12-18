@@ -1,6 +1,6 @@
 {%- comment -%}
   One item of page.citation (include.c): a readable reference and its BibTeX.
-  cite.html sets lb, rb, months and used_keys. @YEAR@ and @ACCESSED@ become the reader's year and date.
+  cite.html sets lb, rb and months. @YEAR@ and @ACCESSED@ become the reader's year and date.
 {%- endcomment -%}
 {%- assign c = include.c -%}
 {%- assign online = false -%}
@@ -13,26 +13,20 @@
 
 {%- comment -%}
   Names: BibTeX takes "von Last, Jr, First" for people and a braced name for organisations.
-  With editors and no authors, standard styles sort by `key`, so the first editor goes there too.
 {%- endcomment -%}
 {%- assign people = c.authors | default: c.editors -%}
 {%- assign bib_names = "" -%}
 {%- assign text_names = "" -%}
-{%- assign key = "" -%}
 {%- for n in people -%}
   {%- if n.name -%}
     {%- capture b -%}{{ lb }}{% include cite_tex.html s=n.name %}{{ rb }}{%- endcapture -%}
     {%- assign t = n.name -%}
-    {%- assign k = n.name | slugify: "latin" -%}
-    {%- assign head = k | slice: 0, 4 -%}
-    {%- if head == "the-" -%}{%- assign k = k | remove_first: "the-" -%}{%- endif -%}
   {%- else -%}
     {%- capture raw -%}{% if n['name-particle'] %}{{ n['name-particle'] }} {% endif %}{{ n['family-names'] }}{% if n['name-suffix'] %}, {{ n['name-suffix'] }}{% endif %}{% if n['given-names'] %}, {{ n['given-names'] }}{% endif %}{%- endcapture -%}
     {%- capture b -%}{% include cite_tex.html s=raw %}{%- endcapture -%}
     {%- capture t -%}{% if n['given-names'] %}{{ n['given-names'] }} {% endif %}{% if n['name-particle'] %}{{ n['name-particle'] }} {% endif %}{{ n['family-names'] }}{% if n['name-suffix'] %} {{ n['name-suffix'] }}{% endif %}{%- endcapture -%}
-    {%- assign k = n['family-names'] | slugify: "latin" -%}
   {%- endif -%}
-  {%- if forloop.first -%}{%- assign key = k | remove: "-" -%}{%- assign first_name = b -%}{%- else -%}{%- assign bib_names = bib_names | append: " and " -%}{%- endif -%}
+  {%- unless forloop.first -%}{%- assign bib_names = bib_names | append: " and " -%}{%- endunless -%}
   {%- assign bib_names = bib_names | append: b -%}
   {%- if forloop.first -%}
   {%- elsif forloop.last and c['et-al'] != true -%}{%- assign text_names = text_names | append: " and " -%}
@@ -45,18 +39,6 @@
 {%- endif -%}
 {%- if c.authors == nil -%}{%- assign text_names = text_names | append: " (eds.)" -%}{%- endif -%}
 
-{%- comment -%} Keys are first name plus year, lettered when two on the page coincide. {%- endcomment -%}
-{%- assign year_key = c.year | default: "" -%}
-{%- assign key = key | append: year_key -%}
-{%- assign probe = "," | append: key | append: "," -%}
-{%- if used_keys contains probe -%}
-  {%- for letter in letters -%}
-    {%- assign probe = "," | append: key | append: letter | append: "," -%}
-    {%- unless used_keys contains probe -%}{%- assign key = key | append: letter -%}{%- break -%}{%- endunless -%}
-  {%- endfor -%}
-{%- endif -%}
-{%- assign used_keys = used_keys | append: key | append: "," -%}
-
 {%- case c.type -%}
   {%- when "article" -%}{%- if c.journal -%}{%- assign entry = "article" -%}{%- else -%}{%- assign entry = "misc" -%}{%- endif -%}
   {%- when "book" -%}{%- assign entry = "book" -%}
@@ -65,6 +47,8 @@
   {%- when "thesis" -%}{%- assign entry = "phdthesis" -%}
   {%- else -%}{%- assign entry = "misc" -%}
 {%- endcase -%}
+{%- comment -%} Standard styles print editors only on @book; validate.rb requires those items to have a publisher. {%- endcomment -%}
+{%- if c.authors == nil -%}{%- assign entry = "book" -%}{%- endif -%}
 {%- comment -%} Where BibTeX names the publisher of a report or thesis differently. {%- endcomment -%}
 {%- assign publisher_field = "publisher" -%}
 {%- if entry == "techreport" -%}{%- assign publisher_field = "institution" -%}{%- elsif entry == "phdthesis" -%}{%- assign publisher_field = "school" -%}{%- endif -%}
@@ -75,7 +59,6 @@
   author    = {{ lb }}{{ bib_names }}{{ rb }},
 {%- else %}
   editor    = {{ lb }}{{ bib_names }}{{ rb }},
-  key       = {{ lb }}{{ first_name }}{{ rb }},
 {%- endif %}
   title     = {{ lb }}{{ lb }}{% include cite_tex.html s=c.title %}{{ rb }}{{ rb }},
 {%- if c.journal %}
@@ -118,13 +101,15 @@
 {%- endif -%}
 {%- if c.url %}
   url       = {{ lb }}{{ c.url }}{{ rb }},
+{%- elsif c.arxiv and c.doi == nil -%}{%- comment -%} plainnat ignores eprint, so a preprint keeps its link here. {%- endcomment %}
+  url       = {{ lb }}https://arxiv.org/abs/{{ c.arxiv }}{{ rb }},
 {%- endif -%}
 {%- if note != "" %}
   note      = {{ lb }}{{ note }}{{ rb }},
 {%- endif -%}
 {%- endcapture -%}
 {%- assign fields_size = fields | size | minus: 1 -%}
-{%- capture bibtex -%}@{{ entry }}{{ lb }}{{ key }},{{ fields | slice: 0, fields_size }}
+{%- capture bibtex -%}@{{ entry }}{{ lb }}{{ c.key }},{{ fields | slice: 0, fields_size }}
 {{ rb }}{%- endcapture -%}
 
 {%- comment -%} Readable form: names. title. container. publisher, year. links. {%- endcomment -%}

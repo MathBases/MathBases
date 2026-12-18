@@ -13,7 +13,8 @@ authors:
   - name: Václav Blazej
     homepage: "https://vaclavblazej.github.io/"
 citation:
-  - type: website
+  - key: hops
+    type: website
     authors:
       - family-names: Blažej
         given-names: Václav

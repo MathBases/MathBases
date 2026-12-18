@@ -24,7 +24,8 @@ tags:
 - integer sequences
 title: The On-Line Encyclopedia of Integer Sequences
 citation:
-  - type: database
+  - key: oeis
+    type: database
     authors:
       - name: OEIS Foundation Inc.
     title: "The On-Line Encyclopedia of Integer Sequences"

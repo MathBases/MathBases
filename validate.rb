@@ -22,13 +22,16 @@ class DatabaseEntryValidator
   AUTHOR_TYPES = %w[person organization].freeze
   # `citation` items use CITATION.cff's names, plus arxiv and et-al, which CFF lacks.
   CITATION_TYPES = %w[article book conference-paper data database report software thesis website].freeze
-  CITATION_KEYS = %w[type authors editors et-al title year month journal volume issue start end publisher
+  CITATION_KEYS = %w[key type authors editors et-al title year month journal volume issue start end publisher
                      collection-title isbn issn version doi arxiv url notes].freeze
   CITATION_TEXT_KEYS = %w[title journal publisher collection-title version notes].freeze
   CITATION_PERSON_KEYS = %w[family-names given-names name-particle name-suffix].freeze
   # Types that cite a dated publication rather than a resource consulted online.
   CITATION_DATED_TYPES = %w[article book conference-paper report thesis].freeze
   CITATION_ONLINE_TYPES = %w[data database software website].freeze
+  # BibTeX's @article, @inproceedings, @techreport and @phdthesis need an author; editors alone become @book.
+  CITATION_AUTHORED_TYPES = %w[article conference-paper report thesis].freeze
+  CITATION_KEY_RE = /\A[A-Za-z][A-Za-z0-9:_-]*\z/
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
   # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
   SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
@@ -59,6 +62,7 @@ class DatabaseEntryValidator
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
+    @citation_keys = Hash.new { |h, k| h[k] = [] }
     @files_checked = 0
   end
 
@@ -72,6 +76,7 @@ class DatabaseEntryValidator
 
     check_license_vocabulary
     check_duplicate_ids
+    check_citation_keys
     check_related_ids
     report
   end
@@ -407,7 +412,11 @@ class DatabaseEntryValidator
     if fm.key?('cite')
       @errors << "#{filename}: 'cite' was replaced by 'citation', which spells each reference out field by field (see template.md)"
     end
-    return unless fm.key?('citation')
+    unless fm.key?('citation')
+      # The page's fallback @misc is keyed by its file name.
+      @citation_keys[File.basename(filename, '.md').delete('-')] << [filename, nil]
+      return
+    end
 
     items = fm['citation']
     unless items.is_a?(Array) && !items.empty?
@@ -422,12 +431,31 @@ class DatabaseEntryValidator
         next
       end
       citation_item_errors(item).each { |e| @errors << "#{where} #{e}" }
+      @citation_keys[item['key']] << [filename, citation_work(item)] if item['key'].is_a?(String)
+    end
+  end
+
+  def citation_work(item)
+    return "doi:#{item['doi'].downcase}" if item['doi'].is_a?(String)
+
+    "arxiv:#{item['arxiv']}" if item['arxiv'].is_a?(String)
+  end
+
+  # Readers copy BibTeX from several pages into one file, so a key names one work across MathBases.
+  def check_citation_keys
+    @citation_keys.each do |key, uses|
+      next if uses.size < 2
+      next if uses.map(&:last).uniq.size == 1 && uses.first.last
+
+      @errors << "citation key '#{key}' is used by #{uses.map(&:first).uniq.join(', ')} for different works; " \
+                 'a key must name one work across MathBases'
     end
   end
 
   def citation_item_errors(item)
     errors = (item.keys - CITATION_KEYS).map { |k| "has unknown field '#{k}'" }
     type = item['type']
+    errors << "needs a key, such as aroyo2006bilbao" unless item['key'].is_a?(String) && item['key'].match?(CITATION_KEY_RE)
     errors << "needs a type: #{CITATION_TYPES.join(', ')}" unless CITATION_TYPES.include?(type)
     errors << 'needs a title' unless text?(item['title'])
     unless %w[authors editors].any? { |k| item.key?(k) }
@@ -494,7 +522,14 @@ class DatabaseEntryValidator
     errors = []
     errors << "of type #{type} needs a year" if CITATION_DATED_TYPES.include?(type) && !item.key?('year')
     errors << 'of type article needs a journal, or an arxiv identifier for a preprint' if type == 'article' && !item.key?('journal') && !item.key?('arxiv')
-    errors << 'of type book needs a publisher' if type == 'book' && !item.key?('publisher')
+    errors << "of type #{type} needs authors" if CITATION_AUTHORED_TYPES.include?(type) && !item.key?('authors')
+    if !item.key?('publisher')
+      if %w[book report thesis].include?(type)
+        errors << "of type #{type} needs a publisher#{{ 'report' => ' (the institution)', 'thesis' => ' (the university)' }[type]}"
+      elsif !item.key?('authors') && item.key?('editors')
+        errors << 'with editors and no authors needs a publisher'
+      end
+    end
     errors << 'of type conference-paper needs a collection-title' if type == 'conference-paper' && !item.key?('collection-title')
     errors << "of type #{type} needs a url or doi" if CITATION_ONLINE_TYPES.include?(type) && !item.key?('url') && !item.key?('doi')
     errors

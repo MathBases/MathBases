@@ -17,7 +17,8 @@ tags:
 title: ARG Database
 
 citation:
-  - type: article
+  - key: desanto2003large
+    type: article
     authors:
       - family-names: Santo
         given-names: M.

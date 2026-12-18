@@ -19,7 +19,8 @@ searchable: true
 date_added: 2025-05-09
 last_checked: 2026-12-16
 citation:
-  - type: database
+  - key: isgci
+    type: database
     authors:
       - family-names: Ridder
         given-names: H. N.

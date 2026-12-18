@@ -22,7 +22,8 @@ tags:
 
 completeness: "Lists all unlabeled, connected and unique-maximal posets, and connected hook length, indecomposable disconnected hook length, connected d-complete and connected jeu de taquin posets, with up to 9 elements; naturally labeled and hook length posets up to 7 elements. Counts per n are given."
 citation:
-  - type: database
+  - key: gann2005chapelhill
+    type: database
     authors:
       - family-names: Gann
         given-names: C. A.

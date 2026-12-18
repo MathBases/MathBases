@@ -19,7 +19,8 @@ title: An Encyclopedia of Quadri-Figures
 short_description: "Points, lines, conics, cubics and other objects attached to four points, four lines or a quadrigon, each with a systematic label."
 
 citation:
-  - type: database
+  - key: quadrifigures
+    type: database
     authors:
       - family-names: Tienhoven
         given-names: Chris

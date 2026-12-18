@@ -32,7 +32,8 @@ tags:
 title: 'KnotInfo: Table of Knot Invariants'
 searchable: true
 citation:
-  - type: database
+  - key: knotinfo
+    type: database
     authors:
       - family-names: Livingston
         given-names: C.

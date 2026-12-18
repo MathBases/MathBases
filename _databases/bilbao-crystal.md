@@ -13,7 +13,8 @@ authors:
 short_description: Applications of group theory to crystallography
 searchable: true
 citation:
-  - type: article
+  - key: aroyo2011crystallography
+    type: article
     authors:
       - family-names: Aroyo
         given-names: M. I.
@@ -35,7 +36,8 @@ citation:
     start: 183
     end: 197
     year: 2011
-  - type: article
+  - key: aroyo2006bilbaoI
+    type: article
     authors:
       - family-names: Aroyo
         given-names: Mois Ilia
@@ -62,7 +64,8 @@ citation:
     year: 2006
     month: 1
     doi: 10.1524/zkri.2006.221.1.15
-  - type: article
+  - key: aroyo2006bilbaoII
+    type: article
     authors:
       - family-names: Aroyo
         given-names: Mois I.

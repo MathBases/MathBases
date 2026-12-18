@@ -17,7 +17,8 @@ title: FindStat (The Combinatorial Statistic Finder)
 contact_email: info@findstat.org
 searchable: true
 citation:
-  - type: database
+  - key: findstat
+    type: database
     authors:
       - family-names: Rubey
         given-names: M.

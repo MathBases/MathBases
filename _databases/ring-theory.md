@@ -16,7 +16,8 @@ compiled_by: community
 searchable: true
 license: CC-BY-4.0
 citation:
-  - type: data
+  - key: dartdata
+    type: data
     authors:
       - family-names: Schwiebert
         given-names: Ryan C.

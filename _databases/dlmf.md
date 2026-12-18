@@ -20,7 +20,8 @@ start_date: 1964
 searchable: true
 short_description: Special functions from both pure and applied math
 citation:
-  - type: database
+  - key: dlmf
+    type: database
     editors:
       - family-names: Olver
         given-names: F. W. J.
@@ -43,6 +44,7 @@ citation:
       - family-names: McClain
         given-names: M. A.
     title: "NIST Digital Library of Mathematical Functions"
+    publisher: "National Institute of Standards and Technology"
     version: "1.2.9 of 2026-12-15"
     url: https://dlmf.nist.gov/
 badges:

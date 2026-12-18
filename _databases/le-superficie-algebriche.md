@@ -18,7 +18,8 @@ authors:
   - name: Johan Commelin
     homepage: https://math.commelin.net
 citation:
-  - type: database
+  - key: superficie
+    type: database
     authors:
       - family-names: Belmans
         given-names: Pieter

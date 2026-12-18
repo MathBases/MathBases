@@ -45,7 +45,8 @@ tags:
   - van der Waerden numbers
   - SAT certificates
 citation:
-  - type: software
+  - key: mouhib2026explorer
+    type: software
     authors:
       - family-names: Mouhib
         given-names: Younes
@@ -53,28 +54,32 @@ citation:
     publisher: "Zenodo"
     year: 2026
     doi: 10.5281/zenodo.24861932
-  - type: article
+  - key: mouhib2026upper
+    type: article
     authors:
       - family-names: Mouhib
         given-names: Younes
     title: 'Upper bounds and bracket ceilings for Hales–Jewett numbers: $\mathrm{HJ}(4,2)\le 134$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 48$, and $\mathrm{HJ}(3,r)<r^{2^r}$'
     year: 2026
     arxiv: "2612.00469"
-  - type: article
+  - key: mouhib2026more
+    type: article
     authors:
       - family-names: Mouhib
         given-names: Younes
     title: "More lower bounds for Hales–Jewett and van der Waerden numbers"
     year: 2026
     arxiv: "2611.22205"
-  - type: article
+  - key: mouhib2026oneweight
+    type: article
     authors:
       - family-names: Mouhib
         given-names: Younes
     title: "One-Weight Colorings, the Symmetric Class, and Lower Bounds for Hales–Jewett Numbers"
     year: 2026
     arxiv: "2607.02226"
-  - type: article
+  - key: mouhib2026lower
+    type: article
     authors:
       - family-names: Mouhib
         given-names: Younes

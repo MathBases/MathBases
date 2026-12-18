@@ -21,7 +21,8 @@ last_checked: 2026-12-16
 short_description: Examples of nonperiodic substitution tilings
 license: CC-BY-NC-SA-2.0
 citation:
-  - type: database
+  - key: tilingsencyclopedia
+    type: database
     authors:
       - family-names: Frettlöh
         given-names: D.

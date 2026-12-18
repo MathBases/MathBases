@@ -10,7 +10,8 @@ authors:
   - name: Bernard R. Gelbaum
   - name: John M. H. Olmsted
 citation:
-  - type: book
+  - key: gelbaum2003counterexamples
+    type: book
     authors:
       - family-names: Gelbaum
         given-names: B. R.

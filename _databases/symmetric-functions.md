@@ -16,7 +16,8 @@ area:
 tags:
 - symmetric functions
 citation:
-  - type: database
+  - key: symmetricfunctions
+    type: database
     authors:
       - family-names: Alexandersson
         given-names: Per

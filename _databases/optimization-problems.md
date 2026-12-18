@@ -29,7 +29,8 @@ references:
 format:
   - Markdown
 citation:
-  - type: database
+  - key: optimizationconstants
+    type: database
     authors:
       - family-names: Davis
         given-names: Damek

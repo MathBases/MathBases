@@ -2,8 +2,6 @@
 {%- assign lb = "{" -%}
 {%- assign rb = "}" -%}
 {%- assign months = "jan,feb,mar,apr,may,jun,jul,aug,sep,oct,nov,dec" | split: "," -%}
-{%- assign letters = "b,c,d,e,f,g,h,i,j,k" | split: "," -%}
-{%- assign used_keys = "," -%}
 {%- capture today -%}<span class="ds-cite-date">{{ site.time | date: "%Y-%m-%d" }}</span>{%- endcapture -%}
 {%- capture this_year -%}<span class="ds-cite-year">{{ site.time | date: "%Y" }}</span>{%- endcapture -%}
 {%- capture items -%}

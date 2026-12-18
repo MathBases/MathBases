@@ -18,7 +18,8 @@ title: Encyclopedia of Poly Geometry
 short_description: "A collaborative archive of points, lines, curves and transformations determined by n arbitrary points or lines, together with conics, cubics and curves of higher degree."
 
 citation:
-  - type: database
+  - key: epg
+    type: database
     authors:
       - family-names: Tienhoven
         given-names: Chris

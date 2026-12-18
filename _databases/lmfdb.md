@@ -24,7 +24,8 @@ last_checked: 2026-12-16
 contact_email: lmfdb-support@googlegroups.com
 completeness: "Completeness is stated per section; e.g. elliptic curves over Q include all curves of conductor < 500,000, all curves of 7-smooth conductor, and all curves of prime conductor <= 300,000,000. Other sections state their own ranges or none."
 citation:
-  - type: database
+  - key: lmfdb
+    type: database
     authors:
       - name: The LMFDB Collaboration
     title: "The L-functions and modular forms database"

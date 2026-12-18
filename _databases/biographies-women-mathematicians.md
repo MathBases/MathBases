@@ -4,6 +4,8 @@ location: "https://mathwomen.agnesscott.org/women/women.htm"
 title: "Biographies of Women Mathematicians"
 area:
   - history and overview
+msc:
+  - "01A70"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -13,10 +15,15 @@ access:
   - search
 format:
   - HTML
+license: "none"
 authors:
   - name: Agnes Scott College
-last_checked: 2026-12-17
+    type: "organization"
+last_checked: 2026-12-18
 short_description: "Biographical essays on women mathematicians from antiquity to the present, with alphabetical and chronological indexes and an interactive timeline."
+tags:
+  - "women in mathematics"
+  - "AWM"
 badges:
   - content_documentation
   - provenance

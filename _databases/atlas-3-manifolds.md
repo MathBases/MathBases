@@ -4,9 +4,13 @@ location: "http://www.matlas.math.csu.ru/"
 title: Atlas of 3-Manifolds
 area:
   - geometric topology
+msc:
+  - "57K30"
+  - "57K31"
 compiled_by: computed
 access:
   - search
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20260713212810/http://www.matlas.math.csu.ru/"
@@ -19,6 +23,14 @@ authors:
 related:
   - id: data-3-manifolds
     relation: overlaps
+tags:
+  - "Matveev complexity"
+  - "prime manifolds"
+  - "Heegaard genus"
+  - "Seifert manifolds"
+  - "Stallings manifolds"
+  - "Thurston geometries"
+  - "spines"
 badges:
   - completeness_guarantee
 ---

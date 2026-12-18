@@ -5,21 +5,35 @@ title: "Best Linear Codes (Bayreuth)"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B05"
+  - "94B65"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
+changelog: "http://www.algorithm.uni-bayreuth.de/en/research/Coding_Theory/Linear_Codes_BKW/index.html"
+start_date: 2008-08
 end_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Generator matrices of linear codes with prescribed minimum distance over fields of order 2 to 9, constructed with prescribed automorphism groups, many improving the best known bounds."
 authors:
   - name: Michael Braun
   - name: Axel Kohnert
   - name: Alfred Wassermann
+    homepage: "http://did.mat.uni-bayreuth.de/~alfred/home/index.html"
+    orcid: "https://orcid.org/0000-0001-5946-668X"
   - name: Johannes Zwanzger
 companion_papers:
   - "10.1109/TIT.2005.859291"
   - "10.1109/TIT.2008.920323"
+tags:
+  - "minimum distance"
+  - "optimal codes"
+  - "generator matrices"
+  - "prescribed automorphism groups"
+  - "finite fields"
 badges:
   - provenance
 ---

@@ -6,6 +6,9 @@ area:
   - algebraic geometry
   - number theory
   - complex variables
+msc:
+  - "11G32"
+  - "14H57"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,7 +19,7 @@ format:
   - Magma
 license: MIT
 start_date: 2018
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Passport representatives for all passports of degree at most 11 (up to the S3 action);
   equations for the Belyi maps in 1,024 of the 2,042 passports of degree at most 9, as of the 2018 paper.
@@ -24,13 +27,24 @@ short_description: "Magma database of Belyi maps of small degree, organized by p
 authors:
   - name: Michael Musty
   - name: Sam Schiavone
+    homepage: "https://samschiavone.github.io/"
+    orcid: "https://orcid.org/0000-0003-2307-4291"
   - name: Jeroen Sijsling
+    homepage: "https://jrsijsling.eu/"
+    orcid: "https://orcid.org/0000-0002-0632-9910"
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
   - "1805.07751"
 related:
   - id: lmfdb
     relation: feeds
+tags:
+  - "dessins d'enfants"
+  - "three-point covers"
+  - "branched covers"
+  - "passport"
 badges:
   - downloadable2
   - cas_connection2

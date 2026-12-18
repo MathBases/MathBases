@@ -5,6 +5,9 @@ title: "Shimura Curve Atkin-Lehner Quotients"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G35"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,17 +18,29 @@ format:
   - Magma
 license: MIT
 num_objects: 18379
+version: "v1.2"
+version_date: 2026-06-22
+changelog: "https://github.com/assaferan/ShimuraCurveALQuotients/releases"
 start_date: 2024
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Of the candidate quotients X_0(D,N)/W loaded by GetHyperellipticCandidates, 5846 are determined
   subhyperelliptic, 11706 non-hyperelliptic, and 827 (784 with D > 1) are undetermined.
 short_description: "Magma package and data classifying Atkin-Lehner quotients X_0(D,N)/W of Shimura and modular curves by (sub)hyperellipticity, with the test that settled each case and models of some low-genus quotients."
 authors:
   - name: Eran Assaf
+    homepage: "https://assaferan.github.io/"
+    orcid: "https://orcid.org/0000-0003-3591-6687"
   - name: Sachi Hashimoto
+    homepage: "https://sachihashimoto.github.io/"
+    orcid: "https://orcid.org/0000-0002-8936-5545"
 companion_papers:
   - "2606.25153"
+tags:
+  - "hyperelliptic"
+  - "subhyperelliptic"
+  - "modular curves"
+  - "genus"
 badges:
   - citable
   - versioned

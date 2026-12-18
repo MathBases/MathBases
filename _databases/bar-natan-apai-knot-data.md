@@ -5,6 +5,9 @@ title: "Bar-Natan and van der Veen's APAI knot data (rho_1, Khovanov, HOMFLYPT)"
 area:
   - geometric topology
   - quantum algebra
+msc:
+  - "57K14"
+  - "57K18"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,18 +16,26 @@ software:
   - Mathematica
 format:
   - Mathematica
+license: "other"
+license_note: "Bar-Natan's copyleft notice: material on his pages may be freely reproduced for any purpose without further permission; joint work with others is not covered by the notice."
 size: 54322625
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Knots with 3 to 14 crossings.
 short_description: "Mathematica-readable tables of the perturbed Alexander invariant rho_1, Khovanov homology and HOMFLYPT polynomials of knots with 3 to 14 crossings."
 authors:
   - name: Dror Bar-Natan
     homepage: "https://www.math.toronto.edu/~drorbn/"
+    orcid: "https://orcid.org/0000-0001-9549-9243"
   - name: Roland van der Veen
+    homepage: "http://www.rolandvdv.nl/"
 companion_papers:
   - "2206.12298"
+tags:
+  - "perturbed Alexander invariant"
+  - "Alexander polynomial"
+  - "knot invariants"
 badges:
   - downloadable2
   - has_code

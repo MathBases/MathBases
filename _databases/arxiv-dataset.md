@@ -17,6 +17,12 @@ is_compressed: false
 code_location: "https://github.com/mattbierbaum/arxiv-public-datasets"
 last_checked: 2026-12-17
 short_description: "A weekly updated JSON file with metadata (identifier, authors, title, abstract, categories, versions) for every arXiv article."
+companion_papers:
+  - "1905.00075"
+tags:
+  - "preprints"
+  - "abstracts"
+  - "bibliographic metadata"
 badges:
   - versioned
   - has_labels2

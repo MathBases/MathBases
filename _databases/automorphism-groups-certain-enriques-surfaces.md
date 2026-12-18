@@ -4,6 +4,9 @@ location: "https://doi.org/10.5281/zenodo.4327019"
 title: "Automorphism groups of certain Enriques surfaces: computational data"
 area:
   - algebraic geometry
+msc:
+  - "14J28"
+  - "14J50"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,18 +23,27 @@ is_compressed: true
 start_date: 2020
 mirrors:
   - "https://home.hiroshima-u.ac.jp/ichiro-shimada/ComputationData.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Computational data behind the automorphism groups of (tau, tau-bar)-generic Enriques surfaces, with the full table of their elliptic fibrations."
 authors:
   - name: Ichiro Shimada
     orcid: "https://orcid.org/0000-0002-9781-6342"
+    homepage: "https://home.hiroshima-u.ac.jp/ichiro-shimada/"
   - name: Simon Brandhorst
     orcid: "https://orcid.org/0000-0002-0249-9971"
+    homepage: "https://www.uni-saarland.de/lehrstuhl/brandhorst.html"
 companion_papers:
   - "2012.10622"
 related:
   - id: shimada-computational-data-k3-enriques-surfaces
     relation: part of
+doi: 10.5281/zenodo.4327018
+version: "v1"
+version_date: 2020-12-16
+tags:
+  - "K3 surfaces"
+  - "hyperbolic lattices"
+  - "elliptic fibrations"
 badges:
   - citable2
   - versioned

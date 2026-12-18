@@ -4,6 +4,9 @@ location: "https://bernoulli-euler.dhlab.unibas.ch/"
 title: "BEOL: Bernoulli-Euler OnLine"
 area:
   - history and overview
+msc:
+  - "01A45"
+  - "01A50"
 kind: collection
 compiled_by: curated
 access:
@@ -15,8 +18,9 @@ searchable: true
 start_date: 2016
 mirrors:
   - "https://app.dasch.swiss/project/yTerZGyxjZVqFMNNKXCDPF"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Digital editions of the correspondence and works of the Bernoulli family, Leonhard Euler and other Basel mathematicians, with metadata and text search across linked correspondence networks."
+contact_email: "sepideh.alassi@unibas.ch"
 authors:
   - name: Sepideh Alassi
     orcid: "https://orcid.org/0000-0002-5627-9501"
@@ -25,9 +29,15 @@ authors:
   - name: Lukas Rosenthaler
     orcid: "https://orcid.org/0000-0003-1681-4036"
   - name: Helmut Harbrecht
+    homepage: "https://dmi.unibas.ch/de/personen/helmut-harbrecht/"
+    orcid: "https://orcid.org/0000-0003-0093-5706"
   - name: Martin Mattmüller
 references:
   - url: "https://p3.snf.ch/project-166072"
+tags:
+  - "correspondence"
+  - "letters"
+  - "digital edition"
 badges:
   - has_license
   - content_documentation

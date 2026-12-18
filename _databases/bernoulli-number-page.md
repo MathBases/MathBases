@@ -4,6 +4,8 @@ location: "https://www.bernoulli.org/"
 title: "The Bernoulli Number Page"
 area:
   - number theory
+msc:
+  - "11B68"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -11,16 +13,26 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 start_date: 2002
 contact_email: info@bernoulli.org
 related:
   - id: irregular-primes-two-billion
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Reference site on Bernoulli numbers, Bernoulli polynomials and Euler numbers, with the CalcBn program and tables of factorizations and irregular pairs."
 authors:
   - name: Bernd C. Kellner
     homepage: "http://www.bernoulli.org/~bk/"
+references:
+  - doi: 10.1090/S0025-5718-06-01887-4
+tags:
+  - "Euler numbers"
+  - "Bernoulli polynomials"
+  - "irregular primes"
+  - "irregular pairs"
+  - "von Staudt-Clausen theorem"
+  - "Riemann zeta function"
 badges:
   - downloadable
   - has_code

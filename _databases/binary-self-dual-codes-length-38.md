@@ -5,21 +5,26 @@ title: "Binary self-dual codes of length 38"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 38682183
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All inequivalent binary [38,19] self-dual codes (38,682,183 codes), 2,744 of them with minimum distance 8.
 short_description: "Generator matrices of all 38,682,183 inequivalent binary [38,19] self-dual codes, with automorphism group orders and the numbers of codewords of weights 2, 4, 6 and 8."
 authors:
   - name: Stefka Bouyuklieva
+    orcid: "https://orcid.org/0000-0002-9557-4749"
   - name: Iliya Bouyukliev
     homepage: "https://www.moi.math.bas.bg/~iliya/index.html"
+    orcid: "https://orcid.org/0000-0002-6730-1129"
 related:
   - id: codes-combinatorial-configurations-database
     relation: part of
@@ -27,6 +32,12 @@ related:
     relation: overlaps
 companion_papers:
   - "1106.5930"
+tags:
+  - "automorphism groups"
+  - "weight distribution"
+  - "mass formula"
+  - "generator matrices"
+  - "classification"
 badges:
   - downloadable2
   - content_documentation

@@ -5,6 +5,8 @@ title: "Low-rank Grothendieck rings: fusion and Grothendieck ring atlas"
 area:
   - quantum algebra
   - rings and algebras
+msc:
+  - "18M20"
 kind: knowledge base
 compiled_by: computed
 access:
@@ -16,13 +18,15 @@ format:
   - Python
   - PDF
 verification: unverified
+license: "none"
+num_objects: 1434042
 searchable: true
 start_date: 2026
 code_location: "https://github.com/sebastienpalcoux/grothendieck-ring-classification"
 related:
   - id: fusion-ring-census
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Unrestricted classification of the based rings over C in ranks 2-7 that are Grothendieck rings of fusion
   categories (133 rings). Census records for rank 7 through multiplicity 5, rank 8 through multiplicity 3,
@@ -32,8 +36,15 @@ short_description: "Atlas recording which based fusion rings of low rank are Gro
 authors:
   - name: Sébastien Palcoux
     orcid: "https://orcid.org/0000-0002-0244-302X"
+    homepage: "https://sebastienpalcoux.github.io/"
 references:
   - url: "https://hexagonmath.org/2610.00300"
+tags:
+  - "fusion categories"
+  - "fusion rings"
+  - "based rings"
+  - "categorification"
+  - "Extended Haagerup"
 badges:
   - citable
   - versioned

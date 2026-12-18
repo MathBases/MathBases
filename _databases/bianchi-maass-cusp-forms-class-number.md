@@ -5,6 +5,9 @@ title: "Bianchi-Maass forms for class number one non-Euclidean rings"
 area:
   - number theory
   - spectral theory
+msc:
+  - "11F72"
+  - "11F41"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,13 +20,21 @@ verification: heuristic
 num_objects: 812
 num_datasets: 4
 start_date: 2024
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Probable Laplace eigenvalues and coefficients of Maass cusp forms for the Bianchi groups PSL(2) over the rings of integers of Q(sqrt(-d)), d = 19, 43, 67, 163, with modularity checks, search logs and C++/SageMath code."
 authors:
   - name: Eric Moss
     homepage: "https://www.ericmoss.net"
+    orcid: "https://orcid.org/0000-0001-8173-1187"
 references:
   - other: "Eric Moss, Computing Bianchi-Maass Forms for Class Number 1 Non-Euclidean Rings, PhD thesis, Boston College (2025)."
+tags:
+  - "Laplace eigenvalues"
+  - "cusp forms"
+  - "Hejhal's method"
+  - "Bianchi groups"
+  - "imaginary quadratic fields"
+  - "Bianchi polyhedra"
 badges:
   - downloadable2
   - has_license

@@ -4,6 +4,8 @@ location: "http://www.pdmi.ras.ru/~duzhin/VasBib/"
 title: "Bibliography of Vassiliev Invariants"
 area:
   - geometric topology
+msc:
+  - "57K16"
 kind: link list
 compiled_by: curated
 access:
@@ -12,16 +14,26 @@ format:
   - HTML
   - PDF
   - PostScript
+license: "none"
 num_objects: 645
+changelog: "http://www.pdmi.ras.ru/~duzhin/VasBib/List_Additions.html"
 start_date: 1995
 end_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A bibliography of 645 works on finite type (Vassiliev) invariants of knots and related objects."
 authors:
   - name: Dror Bar-Natan
-    homepage: "http://www.math.toronto.edu/~drorbn/"
+    homepage: "https://www.math.toronto.edu/~drorbn/"
+    orcid: "https://orcid.org/0000-0001-9549-9243"
   - name: Sergei Duzhin
     homepage: "http://www.pdmi.ras.ru/~duzhin/"
+tags:
+  - "finite type invariants"
+  - "chord diagrams"
+  - "weight systems"
+  - "Kontsevich integral"
+  - "Jacobi diagrams"
+  - "knot invariants"
 badges:
   - collaborative
 ---

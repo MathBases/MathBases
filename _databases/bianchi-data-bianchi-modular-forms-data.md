@@ -4,21 +4,33 @@ location: "https://github.com/JohnCremona/bianchi-data"
 title: "bianchi-data: Bianchi modular forms data"
 area:
   - number theory
+msc:
+  - "11F41"
+  - "11F75"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 code_location: "https://github.com/JohnCremona/bianchi-progs"
 related:
   - id: lmfdb
     relation: feeds
 start_date: 2016
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Raw data files for Bianchi modular forms over imaginary quadratic fields: newforms with Hecke eigenvalues, dimension tables and integral homology of SL2 and GL2."
 authors:
   - name: John Cremona
+    homepage: "https://johncremona.github.io/"
+    orcid: "https://orcid.org/0000-0002-7212-0162"
+tags:
+  - "imaginary quadratic fields"
+  - "Hecke eigenvalues"
+  - "newforms"
+  - "integral homology"
+  - "Bianchi groups"
 badges:
   - downloadable2
   - has_code2

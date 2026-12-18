@@ -4,6 +4,8 @@ location: "https://www.cs.rit.edu/~dprl/ARQMath/"
 title: "ARQMath: Answer Retrieval for Questions on Math"
 area:
   - general mathematics
+msc:
+  - "68P20"
 kind: dataset
 compiled_by:
   - curated
@@ -13,21 +15,49 @@ access:
 format:
   - XML
   - HTML
+license: "none"
 start_date: 2020
 code_location: "https://github.com/ARQMath/ARQMathCode"
+version: "V1.3"
+version_date: 2022-03
+changelog: "https://www.cs.rit.edu/~dprl/ARQMath-backup/Collection/Old%20versions/"
 mirrors:
   - "https://www.cs.rit.edu/~dprl/ARQMath-backup/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Test collection for math-aware search built from Math Stack Exchange posts 2010-2018, with formula index files and relevance-judged topics from the CLEF ARQMath labs 2020-2022"
+contact_email: "rxzvcs@rit.edu"
 authors:
   - name: Richard Zanibbi
+    homepage: "https://www.cs.rit.edu/~rlaz/"
+    orcid: "https://orcid.org/0000-0001-5921-9750"
   - name: Behrooz Mansouri
+    homepage: "https://cs.usm.maine.edu/~behrooz.mansouri/"
+    orcid: "https://orcid.org/0000-0002-0400-9761"
   - name: Douglas W. Oard
+    homepage: "https://terpconnect.umd.edu/~oard/"
+    orcid: "https://orcid.org/0000-0002-1696-0407"
   - name: Anurag Agarwal
+    homepage: "https://www.rit.edu/directory/axasma-anurag-agarwal"
+    orcid: "https://orcid.org/0000-0003-3041-0556"
   - name: Vít Novotný
+    orcid: "https://orcid.org/0000-0002-3303-4130"
+companion_papers:
+  - "10.1007/978-3-031-13643-6_20"
+  - "10.1007/978-3-030-85251-1_17"
+  - "10.1007/978-3-030-58219-7_15"
 references:
   - url: "http://ceur-ws.org/Vol-3180/"
   - doi: 10.1007/978-3-030-99739-7_51
+  - url: "http://ceur-ws.org/Vol-2936/"
+  - url: "http://ceur-ws.org/Vol-2696/"
+tags:
+  - "Math Stack Exchange"
+  - "math-aware search"
+  - "formula retrieval"
+  - "information retrieval"
+  - "CLEF"
+  - "test collection"
+  - "relevance judgments"
 badges:
   - citable
   - versioned

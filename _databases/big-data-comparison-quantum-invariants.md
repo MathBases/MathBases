@@ -5,6 +5,9 @@ title: "Big data comparison of quantum invariants: data"
 area:
   - geometric topology
   - quantum algebra
+msc:
+  - "57K16"
+  - "57K18"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,18 +17,29 @@ code_location: "https://github.com/dtubbenhauer/quantumdata"
 related:
   - id: knot-invariants
     relation: derived from
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Knots up to 16 crossings from KnotInfo; data up to 18 crossings was computed but is
   not hosted.
 short_description: "Values of several quantum knot invariants, including the B1 invariant, for all knots up to 16 crossings, with statistics and an interactive visualization."
+contact_email: "dtubbenhauer@gmail.com"
 authors:
   - name: Daniel Tubbenhauer
+    homepage: "https://www.dtubbenhauer.com/"
+    orcid: "https://orcid.org/0000-0001-7265-5047"
   - name: Victor L. Zhang
+    homepage: "https://dustbringer.github.io/"
 companion_papers:
   - "2503.15810"
 references:
   - url: "https://dustbringer.github.io/web--knot-invariant-comparison"
+tags:
+  - "Jones polynomial"
+  - "Khovanov homology"
+  - "Alexander polynomial"
+  - "B1 invariant"
+  - "topological data analysis"
+  - "ball mapper"
 badges:
   - downloadable2
   - has_license2

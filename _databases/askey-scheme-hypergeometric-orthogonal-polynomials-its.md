@@ -4,10 +4,14 @@ location: "https://fa.ewi.tudelft.nl/~koekoek/askey/"
 title: "The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue (online report)"
 area:
   - classical analysis and ODEs
+msc:
+  - "33C45"
+  - "33D45"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
+license: "none"
 end_date: 2001
 accessible: false
 mirrors:
@@ -17,10 +21,18 @@ short_description: "Online version of Delft report 98-17 listing definitions, or
 authors:
   - name: Roelof Koekoek
   - name: René F. Swarttouw
+companion_papers:
+  - "math/9602214"
 references:
   - paper: "R. Koekoek and R. F. Swarttouw. The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. Report 98-17, Faculty of Technical Mathematics and Informatics, Delft University of Technology, 1998."
-  - arxiv: "math/9602214"
   - doi: 10.1007/978-3-642-05014-5
+tags:
+  - "basic hypergeometric"
+  - "Askey-Wilson polynomials"
+  - "Rodrigues formula"
+  - "three-term recurrence"
+  - "generating functions"
+  - "limit relations"
 badges:
   - content_documentation
 ---

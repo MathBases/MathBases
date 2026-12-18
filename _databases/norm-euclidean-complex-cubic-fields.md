@@ -4,6 +4,10 @@ location: "https://github.com/arbooker/complex-cubic"
 title: "Norm-Euclidean complex cubic fields: data and certificates"
 area:
   - number theory
+msc:
+  - "11R16"
+  - "11Y40"
+  - "11A05"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,7 +24,7 @@ related:
   - id: lmfdb
     relation: derived from
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 17,283 complex cubic fields with class number one and absolute
   discriminant below 170,520: 17,225 are proved not norm-Euclidean by
@@ -30,11 +34,19 @@ completeness: >
 short_description: "All complex cubic fields of class number one with |disc| < 170,520, with certificates of non-norm-Euclideanity for 17,225 of them and covering proofs for the other 58."
 authors:
   - name: Gustav Kjærbye Bagger
+    orcid: "https://orcid.org/0009-0003-7688-3516"
   - name: Andrew R. Booker
+    homepage: "https://people.maths.bris.ac.uk/~maarb/"
+    orcid: "https://orcid.org/0000-0002-8393-5877"
   - name: Kevin J. McGown
   - name: Tim Trudgian
 companion_papers:
   - "2610.38073"
+tags:
+  - "class number one"
+  - "number fields"
+  - "Euclidean algorithm"
+  - "Cavallar-Lemmermeyer"
 badges:
   - downloadable3
   - has_license2

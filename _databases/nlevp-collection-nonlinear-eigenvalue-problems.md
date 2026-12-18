@@ -5,6 +5,10 @@ title: "NLEVP: A collection of nonlinear eigenvalue problems"
 area:
   - linear algebra
   - numerical analysis
+msc:
+  - "65H17"
+  - "65F15"
+  - "15A22"
 kind: collection
 compiled_by: curated
 access:
@@ -14,20 +18,36 @@ software:
 license: BSD-2-Clause
 num_objects: 80
 code_location: "https://github.com/ftisseur/nlevp"
-last_checked: 2026-12-17
+version: "4.1"
+version_date: 2020-07-19
+last_checked: 2026-12-18
 short_description: "MATLAB toolbox providing a collection of 80 nonlinear eigenvalue problems, polynomial, rational and general nonlinear, drawn from applications and the literature."
 authors:
   - name: Timo Betcke
+    homepage: "https://www.homepages.ucl.ac.uk/~ucahtbe/"
+    orcid: "https://orcid.org/0000-0002-3323-2110"
   - name: Nicholas J. Higham
+    homepage: "https://nhigham.com/"
+    orcid: "https://orcid.org/0000-0001-5956-4976"
   - name: Volker Mehrmann
+    orcid: "https://orcid.org/0000-0001-5051-2870"
   - name: Gian Maria Negri Porzio
+    orcid: "https://orcid.org/0000-0002-8142-9946"
   - name: Christian Schröder
   - name: Françoise Tisseur
+    homepage: "https://www.maths.manchester.ac.uk/~ftisseur/"
+    orcid: "https://orcid.org/0000-0002-1011-2570"
 companion_papers:
   - "10.1145/2427023.2427024"
 references:
   - url: "http://eprints.maths.manchester.ac.uk/2699/3/nlevp_update.pdf"
   - url: "http://eprints.maths.manchester.ac.uk/2697/3/nlevp_ugVer4.pdf"
+  - url: "https://github.com/ftisseur/nlevp/blob/master/report/nlevp_update41.pdf"
+tags:
+  - "polynomial eigenvalue problem"
+  - "quadratic eigenvalue problem"
+  - "rational eigenvalue problem"
+  - "matrix polynomial"
 badges:
   - citable
   - versioned

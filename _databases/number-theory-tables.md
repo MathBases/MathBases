@@ -4,6 +4,10 @@ location: "http://math.univ-lyon1.fr/~roblot/tables.html"
 title: "Number theory tables (Roblot)"
 area:
   - number theory
+msc:
+  - "11Y40"
+  - "11R37"
+  - "11R42"
 kind: collection
 compiled_by: computed
 access:
@@ -13,8 +17,9 @@ software:
 format:
   - PARI/GP
   - plain text
+license: "none"
 num_datasets: 5
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Hilbert class fields of all non-principal totally real fields of degree 2 with discriminant up to
   30000 (5763 fields), of degree 3 up to 150000 (999 fields) and of degree 4 up to 600000 (543
@@ -26,16 +31,27 @@ short_description: "Tables computed with PARI/GP, mostly via Stark units: Hilber
 authors:
   - name: Xavier-François Roblot
     homepage: "http://math.univ-lyon1.fr/~roblot"
+    orcid: "https://orcid.org/0000-0002-2612-9334"
   - name: Igor Schein
   - name: Christophe Delaunay
     homepage: "http://delaunay.perso.math.cnrs.fr"
+    orcid: "https://orcid.org/0000-0001-8197-2394"
   - name: David Solomon
-references:
-  - paper: "H. Cohen and X.-F. Roblot. Computing the Hilbert class field of real quadratic fields. Math. Comp. (2000)."
-  - paper: "X.-F. Roblot. Stark's conjectures and Hilbert's twelfth problem. Experiment. Math. (2000)."
-  - paper: "A. Jehanne, X.-F. Roblot and J. Sands. Numerical verification of the Stark-Chinburg conjecture for some icosahedral representations. Experiment. Math. (2003)."
-  - paper: "C. Delaunay and X.-F. Roblot. Regulators of rank one quadratic twists. J. Théor. Nombres Bordeaux (2007)."
-  - paper: "X.-F. Roblot and D. Solomon. Testing the congruence conjecture for Rubin-Stark elements. J. Number Theory (2010)."
+companion_papers:
+  - "10.1090/S0025-5718-99-01111-4"
+  - "10.1080/10586458.2000.10504650"
+  - "10.1080/10586458.2003.10504510"
+  - "0707.0772"
+  - "10.1016/j.jnt.2010.02.002"
+tags:
+  - "Stark units"
+  - "Hilbert class fields"
+  - "totally real fields"
+  - "root discriminant"
+  - "Odlyzko bounds"
+  - "dihedral quintic fields"
+  - "quadratic twists"
+  - "Rubin-Stark elements"
 badges:
   - downloadable2
   - cas_connection

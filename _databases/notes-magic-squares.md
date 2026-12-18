@@ -4,16 +4,36 @@ location: "https://www.trump.de/magic-squares/"
 title: "Notes on Magic Squares and Cubes"
 area:
   - combinatorics
+msc:
+  - "05A15"
+  - "00A08"
 kind: record table
 compiled_by: computed
 audience:
   - recreational
   - research
+license: "none"
 start_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Walter Trump's pages on the enumeration of magic squares, cubes and series, with exact counts and statistical estimates by order and type."
+contact_email: "ms@trump.de"
 authors:
   - name: Walter Trump
+    homepage: "https://www.trump.de/"
+companion_papers:
+  - "1807.02983"
+  - "1906.07461"
+references:
+  - url: "https://oeis.org/A006052"
+tags:
+  - "semi-magic squares"
+  - "pandiagonal"
+  - "associative magic squares"
+  - "bimagic"
+  - "trimagic"
+  - "ultramagic"
+  - "magic series"
+  - "perfect magic cubes"
 badges:
   - content_documentation
   - provenance

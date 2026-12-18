@@ -4,12 +4,16 @@ location: "https://people.math.harvard.edu/~elkies/low_height.html"
 title: "Nontorsion points of low height on elliptic curves over Q (Elkies)"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "11G50"
 kind: record table
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_objects: 54
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The 54 pairs (E, P) with canonical height of P below 1/100 known to Elkies,
   found by an exhaustive search over the parameters (A, u); William Stein
@@ -21,6 +25,11 @@ authors:
     homepage: "https://people.math.harvard.edu/~elkies/"
 references:
   - url: "https://people.math.harvard.edu/~elkies/compnt.html"
+tags:
+  - "canonical height"
+  - "Néron-Tate height"
+  - "integral points"
+  - "conductor"
 badges:
   - content_documentation2
   - schema

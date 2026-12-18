@@ -6,6 +6,8 @@ area:
   - number theory
   - numerical analysis
   - classical analysis and ODEs
+msc:
+  - "11Y60"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -13,15 +15,24 @@ audience:
   - education
 format:
   - HTML
-license: other
-license_note: "Copyright 1999-2010 Xavier Gourdon and Pascal Sebah, all rights reserved."
+license: "none"
 start_date: 1999
 end_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Pages on the mathematics, history and computation of classical constants (pi, e, log 2, sqrt 2, Euler's gamma, zeta(3)), with a table of digit-computation records and algorithms."
+contact_email: "xgourdon@yahoo.fr"
 authors:
   - name: Xavier Gourdon
   - name: Pascal Sebah
+tags:
+  - "pi"
+  - "Euler's constant"
+  - "Apéry's constant"
+  - "zeta(3)"
+  - "digit records"
+  - "binary splitting"
+  - "Brun's constant"
+  - "FFT multiplication"
 badges:
   - content_documentation
 ---

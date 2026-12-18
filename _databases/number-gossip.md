@@ -4,6 +4,9 @@ location: "https://numbergossip.com/"
 title: "Number Gossip"
 area:
   - number theory
+msc:
+  - "11B83"
+  - "00A08"
 kind: dataset
 compiled_by: curated
 audience:
@@ -14,13 +17,25 @@ access:
 searchable: true
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Covers the integers from 1 to 9999.
 short_description: "Unique and common properties of each integer from 1 to 9999."
+contact_email: "tanyakh@yahoo.com"
 authors:
   - name: Tanya Khovanova
     homepage: "http://www.tanyakhovanova.com"
+companion_papers:
+  - "0804.2277"
+tags:
+  - "unique properties"
+  - "integer properties"
+  - "number facts"
+  - "Carmichael numbers"
+  - "vampire numbers"
+  - "happy numbers"
+  - "untouchable numbers"
 badges:
   - content_documentation2
   - completeness_guarantee

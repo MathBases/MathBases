@@ -4,14 +4,17 @@ location: "https://www.maths.gla.ac.uk/~es/bibd/nonsymmdes.php"
 title: "Non-symmetric 2-designs (Spence)"
 area:
   - combinatorics
+msc:
+  - "05B05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 43
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Parameter sets for which the number of designs is completely determined. For most files only the
   designs with a nontrivial automorphism group are included; designs with trivial group are omitted.
@@ -19,6 +22,12 @@ short_description: "Files of non-symmetric 2-(v,k,λ) designs for 43 small param
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
+tags:
+  - "BIBD"
+  - "balanced incomplete block designs"
+  - "block designs"
+  - "incidence matrices"
+  - "automorphism group"
 badges:
   - downloadable2
   - schema

@@ -5,6 +5,8 @@ title: "NIST/SEMATECH e-Handbook of Statistical Methods"
 area:
   - statistics
   - probability
+msc:
+  - "62-00"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -17,15 +19,26 @@ access:
 format:
   - HTML
   - plain text
+license: "other"
+license_note: "Work of NIST employees, not subject to copyright in the US (17 U.S.C. 105); NIST grants a worldwide royalty-free right to copy, modify and distribute, with acknowledgement of NIST."
+doi: 10.18434/M32189
+changelog: "https://www.itl.nist.gov/div898/handbook/changes.htm"
 start_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "NIST's online handbook of statistical methods, with a gallery of common distributions, tables of critical values and the data sets of its case studies."
 contact_email: handbook@nist.gov
 authors:
   - name: NIST Statistical Engineering Division and SEMATECH
     type: organization
-references:
-  - doi: 10.18434/M32189
+tags:
+  - "exploratory data analysis"
+  - "experimental design"
+  - "quality control"
+  - "reliability"
+  - "regression"
+  - "analysis of variance"
+  - "time series"
+  - "critical values"
 badges:
   - citable2
   - downloadable

@@ -5,6 +5,9 @@ title: "NIST Statistical Reference Datasets (StRD)"
 area:
   - statistics
   - numerical analysis
+msc:
+  - "62-08"
+  - "62J02"
 kind: dataset
 compiled_by: curated
 access:
@@ -13,9 +16,11 @@ format:
   - plain text
 num_objects: 64
 num_datasets: 5
+doi: 10.18434/T43G6C
+changelog: "https://www.itl.nist.gov/div898/strd/general/updates.html"
 start_date: 1999
 end_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Univariate summary statistics (9 datasets), one-way ANOVA (11), linear
   regression (11), nonlinear regression (27) and Markov chain Monte Carlo (6).
@@ -25,8 +30,15 @@ authors:
   - name: NIST Statistical Engineering Division and Mathematical and Computational Sciences Division
     type: organization
     homepage: "https://www.itl.nist.gov/div898/strd/general/personnel.html"
-references:
-  - doi: 10.18434/T43G6C
+tags:
+  - "certified values"
+  - "linear regression"
+  - "nonlinear regression"
+  - "ANOVA"
+  - "Markov chain Monte Carlo"
+  - "numerical accuracy"
+  - "Longley"
+  - "benchmark"
 badges:
   - downloadable2
   - content_documentation2

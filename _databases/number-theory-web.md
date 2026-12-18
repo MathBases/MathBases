@@ -4,16 +4,25 @@ location: "http://www.numbertheory.org/ntw/"
 title: "Number Theory Web"
 area:
   - number theory
+msc:
+  - "11-00"
 kind: link list
 compiled_by: curated
 audience:
   - research
   - education
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Keith Matthews' directory of online resources for number theorists: tables and calculator sites, software, number theorists' home pages, conferences and other material."
+contact_email: "keithmatt@gmail.com"
 authors:
   - name: Keith Matthews
     homepage: "http://www.numbertheory.org/keith.html"
+    orcid: "https://orcid.org/0000-0002-9564-1702"
+tags:
+  - "number theorists"
+  - "home pages"
+  - "conferences"
 badges:
   - collaborative
 ---

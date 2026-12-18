@@ -5,6 +5,9 @@ title: "Numbers Aplenty"
 area:
   - number theory
   - mathematics education
+msc:
+  - "11B83"
+  - "00A08"
 kind: knowledge base
 compiled_by: computed
 audience:
@@ -12,6 +15,7 @@ audience:
   - recreational
 access:
   - search
+license: "none"
 searchable: true
 start_date: 2013
 accessible: false
@@ -22,6 +26,16 @@ short_description: "Giovanni Resta's site giving the properties of any positive 
 contact_email: info@numbersaplenty.com
 authors:
   - name: Giovanni Resta
+    homepage: "https://www.iit.cnr.it/en/giovanni.resta/"
+    orcid: "https://orcid.org/0000-0003-1315-2700"
+tags:
+  - "integer properties"
+  - "abundant numbers"
+  - "Harshad numbers"
+  - "Smith numbers"
+  - "vampire numbers"
+  - "Kaprekar numbers"
+  - "Carmichael numbers"
 badges:
   - content_documentation
 ---

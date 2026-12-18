@@ -4,11 +4,14 @@ location: "https://aeb.win.tue.nl/drg/nonex_list.html"
 title: "Reasons why certain arrays for distance-regular graphs are not feasible"
 area:
   - combinatorics
+msc:
+  - "05E30"
 kind: record table
 compiled_by: curated
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "List of intersection arrays from the distance-regular graph parameter tables that have been ruled out, each with the reason and a reference."
 authors:
   - name: Andries Brouwer
@@ -17,6 +20,14 @@ authors:
 related:
   - id: parameters-distance-regular-graphs
     relation: part of
+references:
+  - arxiv: "1410.6294"
+tags:
+  - "intersection array"
+  - "nonexistence"
+  - "Krein conditions"
+  - "triple intersection numbers"
+  - "strongly regular graphs"
 badges:
   - content_documentation
   - provenance3

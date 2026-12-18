@@ -5,20 +5,31 @@ title: "Number of cospectral graphs"
 area:
   - combinatorics
   - spectral theory
+msc:
+  - "05C50"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
 verification: proven
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Counts for all simple graphs on at most 12 vertices, with respect to the adjacency matrix only.
 short_description: "Numbers of graphs, distinct characteristic polynomials and graphs with a cospectral mate (adjacency matrix) for all graphs on up to 12 vertices, also split by number of edges."
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
+companion_papers:
+  - "10.37236/258"
 references:
   - doi: 10.1016/S0195-6698(03)00100-8
+tags:
+  - "cospectral mate"
+  - "characteristic polynomial"
+  - "adjacency matrix"
+  - "graph spectra"
+  - "isospectral"
 badges:
   - content_documentation
   - completeness_guarantee

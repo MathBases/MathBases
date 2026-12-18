@@ -4,10 +4,14 @@ location: "https://mathstats.uncg.edu/sites/number-theory/tables/local/counting/
 title: "Number of extensions of local fields"
 area:
   - number theory
+msc:
+  - "11S15"
+  - "11Y40"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20240709174449/https://mathstats.uncg.edu/sites/number-theory/tables/local/counting/"
@@ -23,6 +27,14 @@ companion_papers:
   - "1504.06671"
 references:
   - paper: "B. Sinclair. Algorithms for Enumerating Invariants and Extensions of Local Fields (2015)."
+tags:
+  - "p-adic fields"
+  - "totally ramified"
+  - "Eisenstein polynomials"
+  - "ramification polygon"
+  - "residual polynomials"
+  - "Krasner mass formula"
+  - "discriminant"
 badges:
   - content_documentation2
   - schema

@@ -5,29 +5,46 @@ title: "NodePy: library of Runge-Kutta and multistep methods"
 area:
   - numerical analysis
   - classical analysis and ODEs
+msc:
+  - "65L06"
+  - "65L20"
 kind: tool
 compiled_by: curated
 software:
   - Python
 license: BSD-3-Clause
 code_location: "https://github.com/ketch/nodepy"
-mirrors:
-  - "https://doi.org/10.5281/zenodo.4275157"
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.4275157
+version: "1.2.0"
+version_date: 2026-11-29
+changelog: "https://nodepy.readthedocs.io/en/latest/changes.html"
+last_checked: 2026-12-18
 short_description: "Python package for analysing numerical ODE solvers that ships coefficients of many named Runge-Kutta and multistep methods."
 authors:
   - name: David I. Ketcheson
     orcid: "https://orcid.org/0000-0002-1212-126X"
+    homepage: "https://www.davidketcheson.info/"
   - name: Hendrik Ranocha
     orcid: "https://orcid.org/0000-0002-3456-2277"
+    homepage: "https://ranocha.de"
   - name: Matteo Parsani
     orcid: "https://orcid.org/0000-0001-7300-1280"
+    homepage: "https://cemse.kaust.edu.sa/profiles/matteo-parsani"
   - name: Umair bin Waheed
     orcid: "https://orcid.org/0000-0002-5189-0694"
   - name: Yiannis Hadjimichael
     orcid: "https://orcid.org/0000-0003-3517-8557"
 companion_papers:
   - "10.21105/joss.02515"
+tags:
+  - "Butcher tableau"
+  - "order conditions"
+  - "stability region"
+  - "strong stability preserving"
+  - "Adams-Bashforth"
+  - "BDF"
+  - "ODE solvers"
+  - "time integration"
 badges:
   - citable2
   - versioned

@@ -6,6 +6,9 @@ area:
   - category theory
   - algebraic topology
   - mathematical physics
+msc:
+  - "18-00"
+  - "18N"
 kind: knowledge base
 compiled_by: community
 audience:
@@ -21,11 +24,18 @@ searchable: true
 num_objects: 20822
 start_date: 2008
 code_location: "https://github.com/ncatlab/nlab"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Collaborative wiki on mathematics, physics and philosophy from the point of view of higher category theory and homotopy theory, with over 20,000 pages."
 references:
   - url: "https://nforum.ncatlab.org/"
   - url: "https://ncatlab.org/nlab/show/About"
+tags:
+  - "higher category theory"
+  - "homotopy type theory"
+  - "homotopy theory"
+  - "nPOV"
+  - "n-Category Café"
+  - "wiki"
 badges:
   - versioned
   - has_labels

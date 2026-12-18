@@ -4,22 +4,39 @@ location: "https://github.com/jbalakrishnan/nonabelian_conjecture"
 title: "Data for a non-abelian conjecture of Tate-Shafarevich type for hyperbolic curves"
 area:
   - number theory
+msc:
+  - "14H52"
+  - "11G50"
+  - "14F35"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 start_date: 2018
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "p-adic computations on elliptic curves minus the origin supporting the numerical checks of the Balakrishnan-Dan-Cohen-Kim-Wewers conjecture."
 authors:
   - name: Jennifer Balakrishnan
+    homepage: "https://math.bu.edu/people/jbala/"
+    orcid: "https://orcid.org/0000-0002-1145-8215"
   - name: Ishai Dan-Cohen
+    orcid: "https://orcid.org/0000-0002-3284-9071"
   - name: Minhyong Kim
+    orcid: "https://orcid.org/0000-0003-3637-6387"
   - name: Stefan Wewers
+    orcid: "https://orcid.org/0000-0003-1667-4168"
 companion_papers:
   - "1209.0640"
+tags:
+  - "Selmer schemes"
+  - "Chabauty-Kim"
+  - "integral points"
+  - "elliptic curves"
+  - "p-adic"
+  - "Cremona labels"
 badges:
   - downloadable2
   - collaborative

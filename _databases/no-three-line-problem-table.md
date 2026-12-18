@@ -4,6 +4,8 @@ location: "https://wwwhomes.uni-bielefeld.de/achim/no3in/table.html"
 title: "No-three-in-line problem (Flammenkamp)"
 area:
   - combinatorics
+msc:
+  - "05B30"
 kind: dataset
 compiled_by:
   - computed
@@ -13,14 +15,25 @@ access:
 format:
   - plain text
   - images
+license: "none"
 code_location: "https://wwwhomes.uni-bielefeld.de/achim/no3in/download/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All solutions are counted, by symmetry class, for n up to 20. For larger n up to 80 the table records known
   solutions, and complete counts only for some symmetry classes.
 short_description: "Numbers of solutions of the no-three-in-line problem (2n grid points, no three collinear) on n x n grids, by symmetry class, complete for n up to 20, with known configurations up to n = 80 and search programs."
 authors:
   - name: Achim Flammenkamp
+    homepage: "https://wwwhomes.uni-bielefeld.de/achim/"
+companion_papers:
+  - "10.1016/0097-3165(92)90012-J"
+  - "10.1006/jcta.1997.2829"
+references:
+  - url: "https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html"
+tags:
+  - "Dudeney"
+  - "grid"
+  - "collinear points"
 badges:
   - downloadable
   - has_code

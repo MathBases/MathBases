@@ -66,6 +66,16 @@ class CitationsTest < Minitest::Test
     end
   end
 
+  def test_shared_keys_get_identifier_suffixes
+    cache = { 'doi:10.1524/zkri.2006.221.1.15' => "@article{Aroyo_2006,\n  year = {2006}\n}",
+              'doi:10.1107/s0108767305040286' => "@article{Aroyo_2006,\n  year = {2006}\n}",
+              'arxiv:2403.16147' => "@misc{other,\n  year = {2024}\n}" }
+    keyed = Citations.unique_keys(cache)
+    assert keyed['doi:10.1524/zkri.2006.221.1.15'].start_with?('@article{Aroyo_2006_zkri.2006.221.1.15,')
+    assert keyed['doi:10.1107/s0108767305040286'].start_with?('@article{Aroyo_2006_s0108767305040286,')
+    assert_equal cache['arxiv:2403.16147'], keyed['arxiv:2403.16147']
+  end
+
   def test_rejects_non_bibtex
     assert_nil Citations.normalise('<html>not found</html>', 'doi:10.1/x')
   end

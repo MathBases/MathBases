@@ -4,6 +4,9 @@ location: "https://github.com/ralna/CUTEst"
 title: CUTEst
 area:
   - optimization and control
+msc:
+  - "90-04"
+  - "90C30"
 kind: collection
 compiled_by: curated
 access:
@@ -14,17 +17,34 @@ software:
   - MATLAB
 license: BSD-3-Clause
 num_objects: 1567
-last_checked: 2026-12-17
+version: "v2026.12.1"
+version_date: 2026-12-01
+changelog: "https://github.com/ralna/SIF/releases"
+last_checked: 2026-12-18
 short_description: "The Constrained and Unconstrained Testing Environment for optimization software, with its set of nonlinear optimization test problems in SIF."
 authors:
   - name: Nick Gould
+    orcid: "https://orcid.org/0000-0002-1031-1588"
   - name: Dominique Orban
+    homepage: "https://dpo.github.io"
+    orcid: "https://orcid.org/0000-0002-8017-7687"
   - name: Philippe Toint
+    homepage: "https://perso.unamur.be/~phtoint/"
+    orcid: "https://orcid.org/0000-0002-6166-1860"
 companion_papers:
   - "10.1007/s10589-014-9687-3"
 references:
   - url: "https://github.com/ralna/SIF"
   - url: "https://bitbucket.org/optrove/sif"
+tags:
+  - "test problems"
+  - "benchmark"
+  - "nonlinear programming"
+  - "CUTEr"
+  - "quadratic programming"
+  - "nonlinear least squares"
+  - "bound-constrained"
+  - "Standard Input Format"
 badges:
   - versioned
   - downloadable2

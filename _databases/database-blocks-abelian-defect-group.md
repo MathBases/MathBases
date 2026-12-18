@@ -5,6 +5,9 @@ title: "A Database of blocks with abelian defect group"
 area:
   - representation theory
   - group theory
+msc:
+  - "20C20"
+  - "20C05"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,17 +15,29 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 num_objects: 1031
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Hypertext indices to data sheets for 3-, 5- and 7-blocks with abelian defect group (1031 blocks according to the documentation), sorted by invariants and linked by Morita equivalences, built to study Broué's conjecture."
 authors:
   - name: Mary Schaps
+    homepage: "https://u.math.biu.ac.il/~mschaps/"
+    orcid: "https://orcid.org/0000-0002-9868-6244"
   - name: Ayala Bar-Ilan
   - name: Tzvia Berrebi
   - name: Mikhal Cohen
   - name: Ruthi Leabovich
-references:
-  - paper: "M. Schaps. Explicit tilting complexes. Proceedings of Groups St Andrews 2005."
+companion_papers:
+  - "10.1017/CBO9780511721212.013"
+tags:
+  - "Broué conjecture"
+  - "Morita equivalence"
+  - "tilting complexes"
+  - "Cartan matrix"
+  - "decomposition matrix"
+  - "p-blocks"
+  - "Scopes reduction"
+  - "Brauer characters"
 badges:
   - downloadable
   - content_documentation

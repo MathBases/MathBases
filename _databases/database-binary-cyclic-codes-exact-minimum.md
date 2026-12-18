@@ -5,6 +5,9 @@ title: "Database of binary cyclic codes with exact minimum distances, and 666 im
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B15"
+  - "94B65"
 kind: dataset
 compiled_by: computed
 access:
@@ -21,13 +24,22 @@ license: MIT
 num_objects: 39676
 num_datasets: 2
 size: 28100000
+doi: 10.5281/zenodo.24792741
+version: "v2.102"
+version_date: 2026-12-03
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "39,010 binary cyclic codes of odd length up to 255 with exactly proven minimum distances, and 666 binary linear codes built from them that beat the lower bounds in Grassl's tables."
 authors:
   - name: Scott Duplichan
 companion_papers:
   - "2612.07889"
+tags:
+  - "Construction X"
+  - "Grassl tables"
+  - "codetables.de"
+  - "Brouwer-Zimmermann algorithm"
+  - "code bounds"
 badges:
   - citable2
   - versioned

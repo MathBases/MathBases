@@ -5,6 +5,9 @@ title: "The GAP Character Table Library (CTblLib)"
 area:
   - group theory
   - representation theory
+msc:
+  - "20C15"
+  - "20C20"
 kind: dataset
 compiled_by: curated
 access:
@@ -21,11 +24,24 @@ is_compressed: true
 related:
   - id: modular-atlas-homepage
     relation: overlaps
+version: "1.3.11"
+version_date: 2025-05-25
+changelog: "https://www.math.rwth-aachen.de/~Thomas.Breuer/ctbllib/htm/ctbldiff.htm"
 authors:
   - name: Thomas Breuer
     homepage: "https://www.math.rwth-aachen.de/~Thomas.Breuer/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A GAP package of ordinary and Brauer character tables of finite groups, including those of the ATLAS of Finite Groups and the ATLAS of Brauer Characters."
+contact_email: "sam@math.rwth-aachen.de"
+references:
+  - mr: 827219
+tags:
+  - "Brauer characters"
+  - "ATLAS of Finite Groups"
+  - "decomposition matrices"
+  - "orthogonal discriminants"
+  - "almost simple groups"
+  - "finite groups"
 badges:
   - versioned2
   - has_labels

@@ -6,6 +6,10 @@ area:
   - rings and algebras
   - representation theory
   - geometric topology
+msc:
+  - "20C08"
+  - "20F36"
+  - "57K14"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,7 +23,10 @@ mirrors:
   - "https://github.com/soehms/database_cubic_hecke"
   - "https://pypi.org/project/database-cubic-hecke/"
 code_location: "https://github.com/soehms/database_cubic_hecke"
-last_checked: 2026-12-17
+version: "2022.4.4"
+version_date: 2022-04-04
+changelog: "https://github.com/soehms/database_cubic_hecke/releases"
+last_checked: 2026-12-18
 short_description: "Ivan Marin's bases and representation matrices for the cubic Hecke algebras on up to four strands, with Markov trace coefficients, packaged for SageMath"
 authors:
   - name: Ivan Marin
@@ -28,6 +35,12 @@ companion_papers:
   - "10.1016/j.jpaa.2012.04.013"
 references:
   - url: "http://www.lamfa.u-picardie.fr/marin/representationH4-en.html"
+tags:
+  - "braid groups"
+  - "Markov trace"
+  - "irreducible representations"
+  - "regular representation"
+  - "four strands"
 badges:
   - versioned
   - downloadable2

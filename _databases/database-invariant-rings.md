@@ -5,6 +5,8 @@ title: "A Database of Invariant Rings"
 area:
   - commutative algebra
   - group theory
+msc:
+  - "13A50"
 kind: dataset
 compiled_by: computed
 software:
@@ -21,15 +23,28 @@ completeness: >
 short_description: "Database of 5922 invariant rings of finite groups, almost all in the modular case, with generators, Hilbert series, depth and Cohen-Macaulay and Gorenstein properties, searchable from Magma or Maple."
 authors:
   - name: Gregor Kemper
+    homepage: "https://www.math.cit.tum.de/algebra/kemper/"
+    orcid: "https://orcid.org/0000-0001-7473-4435"
   - name: Elmar Körding
   - name: Gunter Malle
   - name: B. Heinrich Matzat
   - name: Denis Vogel
   - name: Gabor Wiese
+    homepage: "https://math.uni.lu/wiese/"
+    orcid: "https://orcid.org/0000-0001-5106-6737"
 companion_papers:
   - "10.1080/10586458.2001.10504673"
 references:
   - url: "https://www.mathi.uni-heidelberg.de/~vogel/KKMMVW.pdf"
+tags:
+  - "modular invariant theory"
+  - "Hilbert series"
+  - "Cohen-Macaulay"
+  - "Gorenstein"
+  - "primary invariants"
+  - "secondary invariants"
+  - "complex reflection groups"
+  - "finite groups"
 badges:
   - citable
   - content_documentation

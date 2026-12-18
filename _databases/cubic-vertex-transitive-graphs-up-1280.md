@@ -5,6 +5,8 @@ title: "Cubic vertex-transitive graphs on up to 1280 vertices"
 area:
   - combinatorics
   - group theory
+msc:
+  - "05C25"
 kind: dataset
 compiled_by: computed
 access:
@@ -22,27 +24,47 @@ related:
     relation: feeds
   - id: discretezoo
     relation: overlaps
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.6576525
+version: "v1"
+version_date: 2022-05-27
+last_checked: 2026-12-18
 completeness: "All connected cubic vertex-transitive graphs on at most 1280 vertices (census of Potočnik, Spiga and Verret)."
 short_description: "The census of all connected cubic vertex-transitive graphs on at most 1280 vertices with precomputed graph invariants, as an SQLite database and CSV tables."
 authors:
   - name: Jernej Azarija
+    orcid: "https://orcid.org/0000-0001-5928-1095"
   - name: Katja Berčič
     orcid: "https://orcid.org/0000-0002-6678-8975"
+    homepage: "https://katja.not.si/"
   - name: Filip Koprivec
     orcid: "https://orcid.org/0000-0001-9624-9369"
   - name: Tilen Marc
+    orcid: "https://orcid.org/0000-0001-6033-764X"
   - name: Primož Potočnik
+    homepage: "https://primoz.potocnik.xyz/"
+    orcid: "https://orcid.org/0000-0001-5028-3545"
   - name: Peter Rotar
   - name: Pablo Spiga
+    orcid: "https://orcid.org/0000-0002-0157-7405"
   - name: Gabriel Verret
+    homepage: "https://profiles.auckland.ac.nz/g-verret"
+    orcid: "https://orcid.org/0000-0003-1766-4834"
   - name: Janoš Vidali
     orcid: "https://orcid.org/0000-0001-8061-9169"
+    homepage: "https://jaanos.github.io/"
 companion_papers:
   - "1201.5317"
 references:
-  - doi: 10.1016/j.jsc.2012.09.002
   - url: "http://mdh.graphsym.net/collection/CVT"
+tags:
+  - "census"
+  - "Cayley graphs"
+  - "arc-transitive"
+  - "girth"
+  - "vertex stabiliser"
+  - "distance-regular"
+  - "Hamiltonian"
+  - "CVT"
 badges:
   - citable2
   - versioned

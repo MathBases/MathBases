@@ -6,20 +6,43 @@ area:
   - algebraic geometry
   - mathematical physics
   - combinatorics
+msc:
+  - "14J32"
+  - "52B20"
+  - "14M25"
 kind: tool
 compiled_by: computed
 software:
   - Python
+license: "GPL-3.0-or-later"
 code_location: "https://github.com/LiamMcAllisterGroup/cytools"
+version: "v1.4.12"
+version_date: 2026-07-15
+changelog: "https://github.com/LiamMcAllisterGroup/cytools/releases"
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A Python package for analysing and triangulating reflexive polytopes and computing the topological data of Calabi-Yau hypersurfaces in toric varieties, with direct access to the Kreuzer-Skarke list."
+contact_email: "support@cy.tools"
 authors:
   - name: Mehmet Demirtas
+    orcid: "https://orcid.org/0000-0002-0164-1382"
   - name: Andres Rios-Tascon
+    homepage: "https://ariostas.com"
+    orcid: "https://orcid.org/0000-0003-3282-2634"
   - name: Liam McAllister
+    homepage: "https://liammcallistergroup.com/"
+    orcid: "https://orcid.org/0000-0001-5830-5577"
 companion_papers:
   - "2211.03823"
+tags:
+  - "Calabi-Yau"
+  - "Kreuzer-Skarke"
+  - "reflexive polytopes"
+  - "triangulations"
+  - "toric varieties"
+  - "Hodge numbers"
+  - "string landscape"
+  - "F-theory"
 badges:
   - citable
   - versioned

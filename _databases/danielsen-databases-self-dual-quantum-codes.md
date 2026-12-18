@@ -6,6 +6,9 @@ area:
   - combinatorics
   - information theory
   - mathematical physics
+msc:
+  - "94B05"
+  - "81P70"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,6 +20,7 @@ format:
   - Magma
   - plain text
 verification: proven
+license: "none"
 num_objects: 1373462
 size: 15089656
 is_compressed: true
@@ -30,10 +34,23 @@ completeness: >
   A representative of every local-complementation orbit, equivalently every inequivalent self-dual
   additive code over GF(4), for lengths n up to 12, and all extremal Type II codes of length 14.
 short_description: "All self-dual additive codes over GF(4) (zero-dimensional quantum codes) up to length 12, equivalently local-complementation orbits of graphs and LC classes of graph states"
+contact_email: "larsed@gmail.com"
 authors:
   - name: Lars Eirik Danielsen
+    orcid: "https://orcid.org/0000-0002-5141-0531"
 companion_papers:
   - "math/0504522"
+references:
+  - url: "https://www.codetables.de/larsed/mscthesis.pdf"
+tags:
+  - "additive codes"
+  - "GF(4)"
+  - "local complementation"
+  - "graph states"
+  - "stabilizer codes"
+  - "isotropic systems"
+  - "Boolean functions"
+  - "LC orbits"
 badges:
   - downloadable2
   - content_documentation2

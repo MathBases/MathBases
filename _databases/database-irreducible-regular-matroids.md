@@ -4,6 +4,8 @@ location: "https://github.com/MathieuDutSik/GeometryDatabase_RegularMatroids"
 title: Database of irreducible regular matroids
 area:
   - combinatorics
+msc:
+  - "05B35"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,11 +15,15 @@ software:
 format:
   - GAP
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Files of irreducible regular matroids, given by representing integer vectors, indexed by two size parameters up to 15."
 authors:
   - name: Mathieu Dutour Sikirić
     homepage: "https://mathieudutsik.github.io/"
+    orcid: "https://orcid.org/0000-0001-7641-4785"
+tags:
+  - "totally unimodular"
 badges:
   - downloadable
   - collaborative

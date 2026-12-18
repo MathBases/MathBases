@@ -4,13 +4,18 @@ location: "https://cubics.fanography.info/"
 title: "Cubic 4-folds: on the relationship between cubic fourfolds and K3 surfaces"
 area:
   - algebraic geometry
+msc:
+  - "14J35"
+  - "14J28"
+  - "14E08"
 kind: dataset
 compiled_by:
   - computed
   - curated
+license: "none"
 code_location: "https://github.com/pbelmans/cubic-4-folds"
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Every discriminant d from 8 up to 1000 with d congruent to 0 or 2 mod 6, the values for which C_d is
   non-empty (up to 100 shown by default); rationality and contained
@@ -21,8 +26,18 @@ authors:
     homepage: "https://pages.uoregon.edu/adding/"
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
 references:
   - arxiv: "2501.03534"
+tags:
+  - "special cubic fourfolds"
+  - "Hassett divisors"
+  - "discriminant"
+  - "Fourier-Mukai partners"
+  - "Brauer class"
+  - "rationality"
+  - "Fano variety of lines"
+  - "Gushel-Mukai fourfolds"
 badges:
   - has_code
   - content_documentation2

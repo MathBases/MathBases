@@ -6,6 +6,10 @@ area:
   - history and overview
   - algebraic geometry
   - differential geometry
+msc:
+  - "01A55"
+  - "00A66"
+  - "97U60"
 kind: gallery
 compiled_by: curated
 audience:
@@ -24,8 +28,15 @@ start_date: 2012
 authors:
   - name: "Institute of Geometry, TU Dresden"
     type: organization
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An online archive of historical physical mathematical models from TU Dresden and other collections, with photographs and descriptions of each model."
+tags:
+  - "plaster models"
+  - "string models"
+  - "wire models"
+  - "Schilling"
+  - "physical models"
+  - "TU Dresden"
 badges:
   - content_documentation
   - provenance2

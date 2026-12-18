@@ -4,19 +4,23 @@ location: "https://wstein.org/papers/sqrt5/"
 title: "A database of elliptic curves over Q(sqrt(5))"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "11F41"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 3368
 code_location: "https://github.com/williamstein/sqrt5"
 completeness: "Conjecturally all elliptic curves over Q(sqrt(5)) with conductor of norm at most 1831, which goes as far as the first curve of rank 2."
 related:
   - id: lmfdb
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tables of Hilbert modular forms of weight (2,2) over Q(sqrt(5)) and the corresponding elliptic curves, conjecturally all curves with conductor of norm up to 1831."
 authors:
   - name: Jonathan Bober
@@ -27,8 +31,18 @@ authors:
   - name: Ashwath Rabindranath
   - name: Paul Sharaba
   - name: William Stein
+    homepage: "https://wstein.org/"
+    orcid: "https://orcid.org/0000-0002-6544-584X"
 companion_papers:
   - "1202.6612"
+tags:
+  - "Hilbert modular forms"
+  - "conductor"
+  - "Hecke eigenvalues"
+  - "rank"
+  - "real quadratic field"
+  - "isogeny"
+  - "modularity"
 badges:
   - downloadable2
   - has_code

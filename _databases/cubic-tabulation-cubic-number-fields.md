@@ -4,20 +4,31 @@ location: "https://www.math.u-bordeaux.fr/~kbelabas/research/cubic.html"
 title: "CUBIC: tabulation of cubic number fields (Belabas)"
 area:
   - number theory
+msc:
+  - "11R16"
+  - "11Y40"
 kind: tool
 compiled_by: computed
 license: GPL-2.0-or-later
 code_location: "https://www.math.u-bordeaux.fr/~kbelabas/research/software/cubic-1.4.tgz"
+version: "1.4"
+version_date: 2025-04-10
+changelog: "https://www.math.u-bordeaux.fr/~kbelabas/research/cubic.html"
 start_date: 2009
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Karim Belabas's standalone program, built on the PARI library, that counts or lists all cubic number fields with discriminant in a given range."
 authors:
   - name: Karim Belabas
     homepage: "https://www.math.u-bordeaux.fr/~kbelabas/"
+    orcid: "https://orcid.org/0000-0002-8237-7500"
 companion_papers:
   - "10.1090/S0025-5718-97-00846-6"
 references:
-  - paper: "Karim Belabas. On quadratic fields with large 3-rank. Math. Comp. 73 (2004), no. 248, 2061-2074."
+  - doi: 10.1090/S0025-5718-04-01632-1
+tags:
+  - "cubic fields"
+  - "discriminant"
+  - "3-rank"
 badges:
   - versioned
   - has_license2

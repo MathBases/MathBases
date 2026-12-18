@@ -5,6 +5,10 @@ title: "Database of finite L-algebras"
 area:
   - rings and algebras
   - logic
+msc:
+  - "03G25"
+  - "06F15"
+  - "06D35"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,15 +18,25 @@ software:
 format:
   - GAP
 code_location: "https://github.com/vendramin/L"
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.6630228
+version: "v1.0.0"
+version_date: 2022-06-10
+changelog: "https://github.com/vendramin/L/releases"
+last_checked: 2026-12-18
 short_description: "GAP files with the finite L-algebras and finite Hilbert algebras of small size, computed for the paper On the enumeration of finite L-algebras."
 authors:
   - name: Carsten Dietzel
+    orcid: "https://orcid.org/0000-0003-3321-3427"
   - name: Paula Menchón
+    orcid: "https://orcid.org/0000-0002-9395-107X"
   - name: Leandro Vendramin
     homepage: "https://vendramin.github.io/"
+    orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
   - "2206.04955"
+tags:
+  - "Hilbert algebras"
+  - "discrete L-algebras"
 badges:
   - citable2
   - downloadable2

@@ -4,6 +4,9 @@ location: "https://www.cut-the-knot.org/"
 title: "Cut the Knot"
 area:
   - general mathematics
+msc:
+  - "00A08"
+  - "97"
 kind: collection
 compiled_by: curated
 audience:
@@ -11,11 +14,22 @@ audience:
   - recreational
 format:
   - HTML
+license: "none"
 start_date: 1996
-last_checked: 2026-12-17
+end_date: 2018-07-06
+last_checked: 2026-12-18
 short_description: "Alexander Bogomolny's site of thousands of pages, interactive illustrations and puzzles on elementary mathematics."
 authors:
   - name: Alexander Bogomolny
+tags:
+  - "puzzles"
+  - "Pythagorean theorem"
+  - "proofs"
+  - "interactive illustrations"
+  - "geometry"
+  - "probability"
+  - "mathematical games"
+  - "recreational mathematics"
 ---
 
 A large site of expository pages, interactive illustrations and puzzles on arithmetic, algebra,

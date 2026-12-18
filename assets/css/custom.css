@@ -549,6 +549,7 @@ td.badge-cell { vertical-align: middle; }
 .badge-table th + th { width: 27%; }
 .badge-table td { position: relative; padding-left: 66px; height: 64px; }
 .badge-table-img { position: absolute; left: 10px; top: 8px; --badge-size: 48px; }
+a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 .badge-table-img .mb-badge { transition: transform 0.1s; }
 .badge-table-img:hover .mb-badge, .badge-table-img:focus-visible .mb-badge { transform: scale(1.12); }
 .badge-table-tier { display: none; font-weight: bold; }

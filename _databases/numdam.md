@@ -16,13 +16,21 @@ license: other
 license_note: "Metadata under CC0; full texts may be downloaded individually for research, study or teaching, remain under their authors' and journals' copyright, and may not be bulk-downloaded without permission."
 num_objects: 76721
 start_date: 2000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The French digital library of mathematics: full texts of research journals, seminars, proceedings, books and theses, digitised from the first issue onward."
 contact_email: numdam_webmaster@listes.mathdoc.fr
 authors:
   - name: Mathdoc (CNRS, Université Grenoble Alpes)
     type: organization
     homepage: "http://www.mathdoc.fr"
+tags:
+  - "digital library"
+  - "full text"
+  - "journal archive"
+  - "retro-digitization"
+  - "Séminaire Bourbaki"
+  - "theses"
+  - "open access"
 badges:
   - has_api
   - has_license

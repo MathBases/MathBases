@@ -5,13 +5,31 @@ title: "Open Quantum Problems"
 area:
   - mathematical physics
   - information theory
+msc:
+  - "00A27"
+  - "81P45"
+  - "81P40"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
+license: "none"
 num_objects: 49
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A list of open problems in quantum information theory, each with a statement, background and a progress record, plus the problems already solved."
+authors:
+  - name: "IQOQI Vienna"
+    type: "organization"
+    homepage: "http://www.iqoqi-vienna.at"
+tags:
+  - "quantum information"
+  - "entanglement"
+  - "Bell inequalities"
+  - "SIC-POVM"
+  - "Zauner's conjecture"
+  - "mutually unbiased bases"
+  - "PPT-squared conjecture"
+  - "quantum computation"
 badges:
   - content_documentation
   - collaborative2

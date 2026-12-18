@@ -4,6 +4,8 @@ location: "http://graph-archive.org/doku.php"
 title: "GraphArchive (graph-archive.org)"
 area:
   - combinatorics
+msc:
+  - "68R10"
 kind: dataset
 compiled_by: community
 accessible: false
@@ -13,6 +15,11 @@ last_checked: 2026-12-17
 short_description: "Former web system for exchanging and archiving graphs with user-defined metadata, presented at Graph Drawing 2011"
 references:
   - doi: "10.1007/978-3-642-25878-7_42"
+tags:
+  - "graph drawing"
+  - "graph exchange"
+  - "GraphDB"
+  - "graph formats"
 ---
 
 GraphArchive was an exchange and archive system for public and private graphs. Users could create metadata,

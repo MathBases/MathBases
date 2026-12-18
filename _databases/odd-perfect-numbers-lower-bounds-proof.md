@@ -4,21 +4,36 @@ location: "https://www.lirmm.fr/~ochem/opn/"
 title: "Odd perfect numbers: lower bounds and proof trees (Ochem-Rao)"
 area:
   - number theory
+msc:
+  - "11A25"
+  - "11Y70"
+  - "11A51"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 code_location: "https://www.arthy.org/opn/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Proof trees, factor tables and lists of unfactored composites behind the Ochem-Rao lower bounds for odd perfect numbers."
 authors:
   - name: Pascal Ochem
+    homepage: "https://www.lirmm.fr/~ochem/"
+    orcid: "https://orcid.org/0000-0001-5504-4586"
   - name: Michael Rao
+    homepage: "https://perso.ens-lyon.fr/michael.rao/"
 companion_papers:
   - "10.1090/S0025-5718-2012-02563-4"
   - "10.1090/S0025-5718-2013-02776-7"
+tags:
+  - "sum of divisors"
+  - "factorization"
+  - "factor chains"
+  - "roadblocks"
+  - "ECM"
+  - "composites"
 badges:
   - downloadable
   - has_code

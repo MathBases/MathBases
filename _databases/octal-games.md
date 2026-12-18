@@ -4,6 +4,8 @@ location: "https://wwwhomes.uni-bielefeld.de/achim/octal.html"
 title: "Sprague-Grundy Values of Octal Games"
 area:
   - combinatorics
+msc:
+  - "91A46"
 kind: record table
 compiled_by: computed
 audience:
@@ -15,9 +17,10 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 searchable: true
 start_date: 2000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All octal games with at most three octal places after the point (0.xyz and 4.xyz), reduced to
   172 standard forms, plus 0.61111..., Grundy's Game and the games 0.0...07 with the 7 in
@@ -28,8 +31,19 @@ authors:
   - name: Achim Flammenkamp
     homepage: "https://wwwhomes.uni-bielefeld.de/cgi-bin/cgiwrap/achim/index.cgi"
 references:
-  - paper: "Elwyn R. Berlekamp, John H. Conway, Richard K. Guy. Winning Ways for Your Mathematical Plays, Vol. 1, Chap. 4."
-  - paper: "Richard K. Guy and Cedric B. Smith. The G-values of various games. Proc. Cambridge Philos. Soc. 52, pp. 514-526."
+  - doi: 10.1017/s0305004100031509
+  - doi: 10.1201/9780429487330
+  - doi: 10.1007/bf01254294
+  - doi: 10.1017/9781009701839.040
+tags:
+  - "nim-values"
+  - "take-and-break games"
+  - "combinatorial game theory"
+  - "Grundy's game"
+  - "Winning Ways"
+  - "periodicity"
+  - "sparse space"
+  - "impartial games"
 badges:
   - has_labels
   - downloadable

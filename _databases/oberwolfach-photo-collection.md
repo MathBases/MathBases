@@ -4,6 +4,8 @@ location: "https://opc.mfo.de/"
 title: "Oberwolfach Photo Collection"
 area:
   - history and overview
+msc:
+  - "01A70"
 kind: gallery
 compiled_by: curated
 audience:
@@ -16,7 +18,7 @@ format:
 license: other
 license_note: "Images to which the MFO holds copyright may be used at reduced resolution with watermark under CC BY-SA 2.0 Germany; other uses need permission from the MFO."
 num_objects: 26081
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 searchable: true
 short_description: "A searchable database of photographs of mathematicians, built on the collections of Konrad Jacobs and George Bergman and on group photos of Oberwolfach workshops."
 contact_email: photos@mfo.de
@@ -26,6 +28,12 @@ authors:
     homepage: "https://www.mfo.de"
 mirrors:
   - "https://owpdb.mfo.de/"
+tags:
+  - "photographs"
+  - "portraits"
+  - "mathematicians"
+  - "group photos"
+  - "MFO"
 badges:
   - has_license
   - content_documentation

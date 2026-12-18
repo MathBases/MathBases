@@ -4,13 +4,29 @@ location: "https://www.stat.berkeley.edu/~aldous/Research/OP/index.html"
 title: "Open Problems (Aldous)"
 area:
   - probability
+msc:
+  - "00A27"
+  - "60K35"
+  - "60J10"
 kind: knowledge base
 compiled_by: curated
+license: "none"
 start_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "David Aldous's collection of open research problems in probability, ranked on a scale from conceptual to technical, with a list of problems since solved."
 authors:
   - name: David Aldous
+    homepage: "https://www.stat.berkeley.edu/~aldous/"
+    orcid: "https://orcid.org/0000-0001-7793-2357"
+tags:
+  - "mixing times"
+  - "Markov chains"
+  - "random networks"
+  - "percolation"
+  - "coalescing random walk"
+  - "spatial networks"
+  - "random graphs"
+  - "conjectures"
 badges:
   - content_documentation
   - collaborative

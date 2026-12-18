@@ -5,6 +5,9 @@ title: "OpenImage: explicit adelic images for elliptic curves over Q"
 area:
   - number theory
   - group theory
+msc:
+  - "11G05"
+  - "11F80"
 kind: tool
 compiled_by: computed
 access:
@@ -18,12 +21,22 @@ related:
   - id: modular-curves-prime-power-level-infinitely
     relation: derived from
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma code and precomputed modular curve data that compute the adelic Galois image of a non-CM elliptic curve over Q."
 authors:
   - name: David Zywina
+    homepage: "https://davidzywina.github.io/"
+    orcid: "https://orcid.org/0000-0001-9420-1425"
 companion_papers:
   - "2206.14959"
+tags:
+  - "Galois representations"
+  - "Galois image"
+  - "Serre's open image theorem"
+  - "modular curves"
+  - "agreeable groups"
+  - "exceptional j-invariants"
+  - "GL(2)"
 badges:
   - downloadable
   - cas_connection2

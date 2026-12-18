@@ -5,6 +5,9 @@ title: "Optimal One-Error-Correcting Binary Codes and their Extensions"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B25"
+  - "94B05"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,15 +15,17 @@ access:
 format:
   - plain text
 verification: proven
+license: "none"
 num_objects: 461986
 num_datasets: 24
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All optimal binary one-error-correcting codes of lengths 4 to 15, up to equivalence, and their
   extensions (optimal codes with minimum distance 4 of lengths 5 to 16).
 short_description: "Complete classifications of the optimal binary one-error-correcting codes of lengths up to 15, including the 5983 perfect codes of length 15, and their extensions."
 authors:
   - name: Olli Pottonen
+    homepage: "http://pottonen.kapsi.fi/"
 companion_papers:
   - "0806.2513"
   - "1104.4013"
@@ -29,6 +34,13 @@ references:
   - arxiv: "0903.2749"
   - arxiv: "0909.2526"
   - doi: 10.1007/3-540-28991-7
+tags:
+  - "perfect codes"
+  - "Hamming code"
+  - "minimum distance"
+  - "orthogonal arrays"
+  - "code classification"
+  - "equivalence classes"
 badges:
   - downloadable2
   - content_documentation2

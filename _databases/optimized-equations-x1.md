@@ -5,6 +5,10 @@ title: "Optimized equations for X1(m,mn)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G05"
+  - "14G35"
+  - "11G18"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,17 +17,28 @@ software:
   - Magma
 format:
   - Magma
+license: "none"
 num_objects: 65
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Models f(u,v) = 0 of 65 modular curves X1(m,mn) with m from 2 to 10, with the universal elliptic curve and points of orders m and mn, from the work of Derickx and Sutherland on torsion over quintic and sextic fields."
 authors:
   - name: Maarten Derickx
+    homepage: "https://www.maartenderickx.nl/"
+    orcid: "https://orcid.org/0000-0001-7186-2087"
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1608.07549"
-references:
-  - doi: "10.1090/proc/13605"
+tags:
+  - "modular curves"
+  - "elliptic curves"
+  - "torsion subgroups"
+  - "gonality"
+  - "genus"
+  - "cyclotomic fields"
+  - "quintic fields"
+  - "sextic fields"
 badges:
   - citable
   - downloadable2

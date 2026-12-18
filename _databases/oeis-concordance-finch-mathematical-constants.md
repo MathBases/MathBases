@@ -5,6 +5,9 @@ title: "Sequences from Finch's Book Mathematical Constants (OEIS wiki)"
 area:
   - number theory
   - combinatorics
+msc:
+  - "11Y60"
+  - "00A20"
 kind: link list
 compiled_by: community
 format:
@@ -14,11 +17,16 @@ num_objects: 174
 related:
   - id: on-line-encyclopedia-integer-sequences
     relation: part of
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A concordance of the OEIS sequences mentioned in Steven Finch's Mathematical Constants, by page and section."
 references:
   - arxiv: "2001.00578"
   - doi: 10.1017/9781316997741
+  - isbn: 9780521818056
+tags:
+  - "A-numbers"
+  - "integer sequences"
+  - "concordance"
 badges:
   - has_license2
 ---

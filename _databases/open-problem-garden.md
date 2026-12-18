@@ -5,6 +5,9 @@ title: "Open Problem Garden"
 area:
   - combinatorics
   - general mathematics
+msc:
+  - "00A27"
+  - "05C"
 kind: knowledge base
 compiled_by: community
 format:
@@ -14,7 +17,16 @@ last_checked: 2026-12-17
 short_description: "A wiki of unsolved problems in mathematics, strongest in graph theory and algebra, with problem statements, references, comments and importance ratings."
 authors:
   - name: Matt DeVos
+    homepage: "https://www.sfu.ca/~mdevos/"
   - name: Robert Šámal
+    homepage: "https://iuuk.mff.cuni.cz/~samal/"
+    orcid: "https://orcid.org/0000-0002-0172-6511"
+tags:
+  - "conjectures"
+  - "unsolved problems"
+  - "graph theory"
+  - "algebra"
+  - "wiki"
 badges:
   - has_license
   - content_documentation

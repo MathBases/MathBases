@@ -5,15 +5,32 @@ title: "Open Problems in Combinatorial Optimization"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "00A27"
+  - "05C85"
+  - "05C69"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
+license: "other"
+license_note: "The compiler makes the list available to anyone who would like to read or copy it; no formal licence."
 end_date: 1998
 short_description: "Stephen Hedetniemi's 1998 list of open problems on graph algorithms and complexity, broadcasting, chessboards, colorings, cycles and domination, preserved as a historical page."
 authors:
   - name: Stephen Hedetniemi
-last_checked: 2026-12-17
+    homepage: "https://people.computing.clemson.edu/~hedet/"
+    orcid: "https://orcid.org/0009-0008-6702-2796"
+last_checked: 2026-12-18
+tags:
+  - "graph algorithms"
+  - "NP-completeness"
+  - "domination"
+  - "broadcasting"
+  - "gossiping"
+  - "chessboard problems"
+  - "graph coloring"
+  - "Hamiltonian cycles"
 badges:
   - content_documentation
 ---

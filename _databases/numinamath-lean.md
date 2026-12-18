@@ -5,6 +5,9 @@ title: "NuminaMath-LEAN"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "68V15"
 kind: dataset
 compiled_by: curated
 access:
@@ -18,13 +21,22 @@ num_objects: 104155
 size: 78426425
 is_compressed: true
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "About 100,000 competition problems with Lean 4 formal statements, many with human-written or model-generated formal proofs"
 authors:
   - name: Project Numina
     type: organization
 companion_papers:
   - "2504.11354"
+tags:
+  - "autoformalization"
+  - "formal proofs"
+  - "competition problems"
+  - "olympiad"
+  - "IMO"
+  - "USAMO"
+  - "Kimina-Prover"
+  - "mathlib"
 badges:
   - citable
   - downloadable2

@@ -5,15 +5,20 @@ title: "Optimized equations for X1(N)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "14G35"
+  - "14H51"
+  - "11G05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 95
 end_date: 2014
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   One equation for each N from 6 to 100. In each case the map to P^1 given by y matches the
   Derickx-van Hoeij upper bound on the gonality of X1(N), which is known to be tight for N <= 40.
@@ -21,12 +26,24 @@ short_description: "Plane models f(x,y) = 0 of the modular curves X1(N) for 6 <=
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
   - name: Mark van Hoeij
+    homepage: "https://www.math.fsu.edu/~hoeij/"
+    orcid: "https://orcid.org/0000-0003-0789-1523"
 companion_papers:
   - "0811.0296"
 references:
   - arxiv: "1307.5719"
   - url: "https://math.mit.edu/~drew/X1_altcurves.html"
+tags:
+  - "modular curves"
+  - "elliptic curves"
+  - "torsion points"
+  - "gonality"
+  - "plane models"
+  - "Weierstrass form"
+  - "universal elliptic curve"
+  - "prescribed torsion"
 badges:
   - downloadable2
   - content_documentation2

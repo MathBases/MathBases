@@ -5,21 +5,41 @@ title: "OApackage orthogonal arrays and conference designs"
 area:
   - combinatorics
   - statistics
+msc:
+  - "05B15"
+  - "62K15"
+  - "62K05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 software:
   - Python
+license: "none"
 code_location: "https://github.com/eendebakpt/oapackage"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Numbers of non-isomorphic pure- and mixed-level orthogonal arrays for many run sizes and strengths 2 to 8, with GMA arrays, and enumerations of conference designs and D-optimal designs, generated with the Orthogonal Array package."
 authors:
   - name: Pieter Eendebak
+    homepage: "https://www.pietereendebak.nl/"
+    orcid: "https://orcid.org/0000-0001-7018-1124"
   - name: Eric Schoen
+    orcid: "https://orcid.org/0000-0002-4431-6117"
 companion_papers:
   - "10.1002/jcd.20236"
   - "10.1214/18-AOS1723"
+references:
+  - doi: 10.21105/joss.01097
+  - doi: 10.1080/00401706.2016.1142903
+tags:
+  - "design of experiments"
+  - "fractional factorial designs"
+  - "D-optimal designs"
+  - "definitive screening designs"
+  - "conference matrices"
+  - "generalized wordlength pattern"
+  - "GMA"
+  - "isomorphism classes"
 badges:
   - citable
   - downloadable

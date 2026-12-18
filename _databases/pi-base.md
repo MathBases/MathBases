@@ -48,7 +48,7 @@ badge_evidence:
   has_code: "The software that checks and deduces traits from the data is in the public MIT-licensed pi-base/web repository. https://github.com/pi-base/web"
   content_documentation: "Each property and space has its own page defining it, with references to the literature. https://github.com/pi-base/data/blob/main/properties/P000001.md"
   schema: "Each record's YAML front matter names its fields (uid, name, aliases, refs, and for theorems the hypothesis and conclusion). https://github.com/pi-base/data/blob/main/properties/P000001.md"
-  provenance: "Every space, property, theorem and trait carries its own references, and git history records each change. https://github.com/pi-base/data/blob/main/spaces/S000001/README.md"
+  provenance: "Records carry references or proofs, and git history records each change. https://github.com/pi-base/data/blob/main/spaces/S000001/README.md"
   archived: "The data is deposited on Zenodo with checksums (DOI 10.5281/zenodo.15850332) and preserved in Software Heritage. https://zenodo.org/doi/10.5281/zenodo.15850332"
   collaborative: "CONTRIBUTING explains contributing by pull request, reviewed by volunteer reviewers against a published checklist; questions go to Zulip or issues. https://github.com/pi-base/data/blob/main/CONTRIBUTING.md"
 ---

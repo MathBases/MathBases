@@ -35,6 +35,7 @@ badges:
 - has_labels
 - downloadable2
 - has_license3
+- has_code
 - content_documentation2
 - schema
 - completeness_guarantee
@@ -47,6 +48,7 @@ badge_evidence:
   has_labels: "Records are keyed C(v,k,t), as explained in the code comments. https://github.com/dmgordo/LJCR/blob/master/coverings/covering_code.py"
   downloadable: "Complete covers.json (4.2 GB) and summary coverdata.json in a Zenodo deposit. https://zenodo.org/records/10779736"
   has_license: "CC BY 4.0, with a LICENSE file inside the deposit and in its metadata. https://zenodo.org/records/10779736"
+  has_code: "covering_code.py processes the data: get_cover and the table and history functions read records, and is_cover checks a covering. https://github.com/dmgordo/LJCR/blob/main/coverings/covering_code.py"
   content_documentation: "Defines (v,k,t)-covering designs and C(v,k,t), with the founding 1996 paper and its errata. https://dmgordon.org/covering-designs/"
   schema: "Fields size, low_bd and imps (size, method, submitter, timestamp) are identified in the code comments. https://github.com/dmgordo/LJCR/blob/master/coverings/covering_code.py"
   completeness_guarantee: "Scope v<=100, k<=25, t<=8, omitting coverings over 150,000 blocks; entries are best-known coverings. https://dmgordon.org/covering-designs/"

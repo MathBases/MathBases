@@ -34,6 +34,7 @@ badges:
 - has_labels
 - downloadable2
 - has_license3
+- has_code
 - content_documentation
 - schema2
 - completeness_guarantee
@@ -46,6 +47,7 @@ badge_evidence:
   has_labels: "Records keyed RDS(m,n,k,lambda); code comments explain the key. https://github.com/dmgordo/relative-difference-sets/blob/main/rds_code.py"
   downloadable: "Whole dataset in one JSON file in the repository, also deposited as a zip on Zenodo. https://github.com/dmgordo/relative-difference-sets/blob/main/rds.json"
   has_license: "CC-BY-4.0, stated in README, CITATION.cff (shipped with the data) and Zenodo metadata. https://github.com/dmgordo/relative-difference-sets/blob/main/CITATION.cff"
+  has_code: "rds_code.py queries and tabulates the records, and is_rds checks a relative difference set. https://github.com/dmgordo/relative-difference-sets/blob/main/rds_code.py"
   content_documentation: "README states the scope (existence results for cyclic relative difference sets) and points to arXiv:2501.14924 for the mathematics. https://github.com/dmgordo/relative-difference-sets"
   schema: "Code comments document the status values (All/Yes/Open/No) and the comment and sets fields. https://github.com/dmgordo/relative-difference-sets/blob/main/rds_code.py"
   completeness_guarantee: "Scope: cyclic (m,n,k,lambda)-RDS with k<=256, gathering all results known to the author. https://github.com/dmgordo/relative-difference-sets"

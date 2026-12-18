@@ -27,7 +27,7 @@ title: A Census of Edge-Transitive Tetravalent Graphs
 completeness: "Up to 512 vertices the census is complete for dart-transitive and half-arc-transitive tetravalent graphs, inherited from the Potocnik-Spiga-Verret censuses; semisymmetric graphs are not known to be complete and the authors suspect they are not."
 badges:
 - citable
-- versioned
+- versioned2
 - has_labels2
 - downloadable2
 - cas_connection
@@ -38,7 +38,7 @@ badges:
 - collaborative
 badge_evidence:
   citable: "Asks users to cite the companion paper (arXiv:1608.04158), which names the authors. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
-  versioned: "The home page identifies the current census as the fourth edition (graphs up to 512 vertices) and dates each update from 2005 to 2016. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  versioned: "Fourth edition; dated update notes record additions and corrections (a representation change and BC-graph fix in 2008, 512 vertices in 2014, BGCG constructions in 2016). https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
   has_labels: "Tags C4[n,i] are committed: new graphs are appended, not renumbered; each tag links to its own page, e.g. N010/N010i002. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
   downloadable: "The full census is one Magma-readable text file (28 MB), with a summary spreadsheet C4.xls. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
   cas_connection: "The Magma file's header documents Census[n,i] as a triple of a Magma Graph, its name and its constructions. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"

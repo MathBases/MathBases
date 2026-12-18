@@ -52,7 +52,7 @@ badge_evidence:
   schema: "YAML table format documented, values as text, '?' uncertainty convention, unknown entry fields preserved, likely misspellings of known keys rejected. https://numberdb.org/help"
   provenance: "Table format records sources (CITE references) for each table, and uploads record provenance headers. https://numberdb.org/help"
   data_validation: "Per-table rigour labels (proven, assumed-bound, heuristic, measured) with notes; verify() and /api/table/<tid>/audit checks. https://numberdb.org/help"
-  collaborative: "New tables and newcomers' edits are reviewed by a board before publishing; every edit is attributed in table history; list of contributors. https://numberdb.org/help"
+  collaborative: "New tables require board review before publication; newcomers' edits require review; every edit is attributed in table history and contributors are listed. https://numberdb.org/help"
 ---
 
 NumberDB is a collaborative database of numbers. The underlying idea is that in practise, numbers are determined by their first 10 digits. That makes them searchable. NumberDB attempts to be a tool to identify numbers, and to show known descriptions. Which numbers are stored depends on their simplicity and their relevance.

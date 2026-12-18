@@ -1,7 +1,7 @@
 ---
 # Fill in the content below, move into _databases folder
 id: my-favorite-database # REQUIRED, SAME AS FILE NAME
-location: "https://my-favorite-database.org" # REQUIRED, a URL (put an ISBN, ISSN, etc. under references)
+location: "https://my-favorite-database.org" # REQUIRED, a URL; for a book without a site of its own, "ISBN:" and the number, as in "ISBN:9780198557876"
 title: "My Favorite Dataβase" # REQUIRED, the display name
 ascii_name: "My Favorite Database" # REQUIRED IFF title contains a non-standard character
 area: # REQUIRED, see _data/areas.yml for a list of valid areas

@@ -5,6 +5,8 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-18
 
+- `location` may be `ISBN:` and the number, for a book without a site of its own. The index and
+  the entry page link it to the book's record in WorldCat.
 - Added `cite`, what the maintainers ask users to cite: DOIs and arXiv identifiers, whose
   BibTeX is fetched by `bin/gen_citations.rb` and cached in `_data/bibtex.yml`, and `text`,
   the citation the site recommends, with `{year}` and `{accessed}` filled in for the reader.

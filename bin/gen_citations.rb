@@ -195,10 +195,15 @@ module Citations
     fields = []
     fields << ['author', authors.join(' and ')] unless authors.empty?
     fields << ['title', "{#{escape(fm['title'])}}"]
-    fields << ['howpublished', "\\url{#{fm['location']}}"] if fm['location']
+    isbn = fm['location'].to_s[/\AISBN:(.+)\z/, 1]
+    if isbn
+      fields << ['isbn', isbn]
+    elsif fm['location']
+      fields << ['howpublished', "\\url{#{fm['location']}}"]
+    end
     fields << ['version', escape(fm['version'])] if fm['version']
     fields << ['year', year] if year.match?(/\A\d{4}\z/)
-    fields << ['note', "Accessed #{ACCESSED}"]
+    fields << ['note', "Accessed #{ACCESSED}"] unless isbn
     format('misc', slug.gsub(/[^\w.-]+/, '_'), fields)
   end
 

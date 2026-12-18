@@ -18,6 +18,7 @@ class DatabaseEntryValidator
   STRING_FIELDS = %w[id location title].freeze
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
   URL_RE = %r{\Ahttps?://\S+\z}
+  ISBN_LOCATION_RE = /\AISBN:(\d{9}[\dX]|\d{13})\z/
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   AUTHOR_TYPES = %w[person organization].freeze
   CITE_PLACEHOLDERS = %w[accessed year].freeze
@@ -129,6 +130,7 @@ class DatabaseEntryValidator
     check_removed_fields(filename, fm)
     check_license(filename, fm)
     check_badges(filename, fm)
+    check_location(filename, fm)
     check_mirrors(filename, fm)
     check_unknown_fields(filename, fm)
     check_record_dates(filename, fm)
@@ -355,6 +357,24 @@ class DatabaseEntryValidator
     if fm.key?('changelog') && !(fm['changelog'].is_a?(String) && fm['changelog'].match?(URL_RE))
       @errors << "#{filename}: 'changelog' must be an http(s) URL"
     end
+  end
+
+  # A book without a site of its own has its ISBN as location; the site links it to a library catalogue.
+  def check_location(filename, fm)
+    location = fm['location']
+    return unless location.is_a?(String) && location.match?(/\Aisbn/i)
+
+    isbn = location[ISBN_LOCATION_RE, 1]
+    return if isbn && isbn_checksum?(isbn)
+
+    @errors << "#{filename}: 'location' '#{location}' must be `ISBN:` and a valid ISBN-10 or ISBN-13, " \
+               'without hyphens or spaces, as in ISBN:9780198557876'
+  end
+
+  def isbn_checksum?(isbn)
+    digits = isbn.chars.map { |c| c == 'X' ? 10 : c.to_i }
+    weights = digits.size == 10 ? 10.downto(1).to_a : Array.new(13) { |i| i.even? ? 1 : 3 }
+    (digits.zip(weights).sum { |d, w| d * w } % (digits.size == 10 ? 11 : 10)).zero?
   end
 
   def check_doi(filename, fm)

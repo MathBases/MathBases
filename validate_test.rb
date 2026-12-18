@@ -174,6 +174,19 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "'changelog' must be an http(s) URL", 'sample.md' => entry(extra: 'changelog: see website')
   end
 
+  def test_isbn_location
+    ok, out = validate('sample.md' => entry(location: '"ISBN:9780198557876"'))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(location: '"ISBN:0198526504"'))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(location: '"ISBN:080442957X"'))
+    assert ok, out
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"ISBN:9780198557877"')
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"ISBN:978-0-19-855787-6"')
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"isbn:9780198557876"')
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"ISBN 9780198557876"')
+  end
+
   def test_doi
     ok, out = validate('sample.md' => entry(extra: 'doi: 10.5281/zenodo.1234567'))
     assert ok, out

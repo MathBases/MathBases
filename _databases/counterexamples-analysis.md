@@ -1,6 +1,6 @@
 ---
 id: counterexamples-analysis
-location: https://openlibrary.org/books/OL7639008M
+location: "ISBN:9780486428758"
 date_added: 2024-06-25
 last_checked: 2026-12-16
 title: "Counterexamples in Analysis"
@@ -13,8 +13,6 @@ cite:
   - text: "B. R. Gelbaum and J. M. H. Olmsted, Counterexamples in Analysis, Dover Publications, 2003, ISBN 978-0-486-42875-8"
 badges:
   - citable
-references:
-  - isbn: 9780486428758
 area:
 - classical analysis and ODEs
 kind: knowledge base

@@ -112,6 +112,13 @@ class CitationsTest < Minitest::Test
     assert_includes bib, '{\\url{https://example.org/data?a=1&b=2}}'
   end
 
+  def test_misc_cites_a_book_by_its_isbn
+    bib = Citations.misc('fullerenes', 'title' => 'An atlas of fullerenes', 'location' => 'ISBN:9780198557876')
+    assert_includes bib, '{9780198557876}'
+    refute_includes bib, 'howpublished'
+    refute_includes bib, 'Accessed'
+  end
+
   def test_misc_from_front_matter
     fm = { 'title' => 'Tables of 50% of things', 'location' => 'https://example.org',
            'authors' => [{ 'name' => 'Emmy Noether' }, { 'name' => 'The X collaboration', 'type' => 'organization' }],

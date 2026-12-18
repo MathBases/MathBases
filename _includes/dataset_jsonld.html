@@ -17,6 +17,7 @@
 {%- if page.tags.size > 0 %}{% assign keywords = keywords | concat: page.tags %}{% endif -%}
 {%- capture start %}{% include isodate.html d=page.start_date %}{% endcapture -%}
 {%- capture end %}{% include isodate.html d=page.end_date %}{% endcapture -%}
+{%- include location-url.html location=page.location -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,7 +25,7 @@
   "@id": {{ page.url | absolute_url | jsonify }},
   "name": {{ page.title | jsonify }},
   "description": {{ description | jsonify }},
-  "url": {{ page.location | jsonify }}
+  "url": {{ location_url | jsonify }}
   {%- if page.doi %},
   "identifier": {{ "https://doi.org/" | append: page.doi | jsonify }}{% endif %}
   {%- if page.mirrors.size > 0 %},

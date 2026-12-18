@@ -16,6 +16,8 @@ tags:
 - polygon geometry
 title: Encyclopedia of Poly Geometry
 
+cite:
+  - text: "Encyclopedia of Poly Geometry, Geometric Explorations in Mathematics, by Chris van Tienhoven. Available at: www.chrisvantienhoven.nl."
 badges:
 - citable
 - has_labels

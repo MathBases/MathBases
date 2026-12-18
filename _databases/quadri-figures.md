@@ -17,6 +17,8 @@ tags:
 - quadri-figure
 title: An Encyclopedia of Quadri-Figures
 
+cite:
+  - text: "Encyclopedia of Quadri-Figures, Geometric Explorations in Mathematics, by Chris van Tienhoven. Available at: www.chrisvantienhoven.nl."
 badges:
 - citable
 - has_labels

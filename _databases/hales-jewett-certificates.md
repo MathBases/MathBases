@@ -44,6 +44,12 @@ tags:
   - Hales-Jewett numbers
   - van der Waerden numbers
   - SAT certificates
+cite:
+  - doi: "10.5281/zenodo.24861932"
+  - arxiv: "2612.00469"
+  - arxiv: "2611.22205"
+  - arxiv: "2607.02226"
+  - arxiv: "2606.22155"
 badges:
   - has_license
   - downloadable

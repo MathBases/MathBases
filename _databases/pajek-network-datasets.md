@@ -4,12 +4,16 @@ location: "http://vlado.fmf.uni-lj.si/pub/networks/data/"
 title: "Pajek datasets"
 area:
   - combinatorics
+msc:
+  - "05C82"
+  - "91D30"
 kind: collection
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license_note: "Applies unless a data set's own source states other terms."
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20240928120234/http://vlado.fmf.uni-lj.si/pub/networks/data/"
@@ -17,7 +21,17 @@ last_checked: 2026-12-17
 short_description: "A collection of real-world networks (social, citation, collaboration, biological, dictionary, genealogy and others) in the format of the Pajek network analysis program."
 authors:
   - name: Vladimir Batagelj
+    orcid: "https://orcid.org/0000-0002-0240-9446"
   - name: Andrej Mrvar
+    homepage: "http://mrvar.fdv.uni-lj.si/"
+    orcid: "https://orcid.org/0000-0001-8557-4692"
+tags:
+  - "social networks"
+  - "network analysis"
+  - "citation networks"
+  - "collaboration networks"
+  - "two-mode networks"
+  - "Erdős collaboration graph"
 badges:
   - citable
   - downloadable

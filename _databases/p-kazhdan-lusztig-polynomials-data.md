@@ -5,6 +5,9 @@ title: "Torsion proliferation: data on p-canonical and Kazhdan-Lusztig bases"
 area:
   - representation theory
   - combinatorics
+msc:
+  - "20C08"
+  - "20F55"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,16 +19,26 @@ format:
 license: Unlicense
 num_datasets: 23
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   p = 2 for types A7, B2-B6, C2-C6, D4-D6, E6, F4 and G2; p = 3 for types B6, C6, D6, E6, F4 and G2.
   In type C6 at p = 2, 37 elements are marked as unchanged although they change.
 short_description: "Statistics comparing p-canonical and Kazhdan-Lusztig basis elements in finite Coxeter types for p = 2 and 3."
+contact_email: "dtubbenhauer@gmail.com"
 authors:
   - name: Joseph Baine
+    orcid: "https://orcid.org/0009-0002-1473-1165"
   - name: Daniel Tubbenhauer
+    homepage: "https://www.dtubbenhauer.com/"
+    orcid: "https://orcid.org/0000-0001-7265-5047"
 companion_papers:
   - "2609.31781"
+tags:
+  - "Kazhdan-Lusztig polynomials"
+  - "p-Kazhdan-Lusztig polynomials"
+  - "Coxeter groups"
+  - "parity sheaves"
+  - "Schubert varieties"
 badges:
   - downloadable2
   - has_license2

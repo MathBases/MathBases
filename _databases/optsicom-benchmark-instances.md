@@ -5,6 +5,9 @@ title: "Optsicom benchmark instances"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "90C27"
+  - "90C59"
 kind: collection
 compiled_by: curated
 access:
@@ -12,12 +15,27 @@ access:
 format:
   - plain text
   - Excel
+license: "none"
 num_datasets: 24
 authors:
   - name: Rafael Martí
+    homepage: "https://www.uv.es/rmarti/"
+    orcid: "https://orcid.org/0000-0001-7265-823X"
   - name: Abraham Duarte
-last_checked: 2026-12-17
+    homepage: "https://grafo.etsii.urjc.es/en/author/abraham-duarte/"
+    orcid: "https://orcid.org/0000-0002-4532-3124"
+last_checked: 2026-12-18
 short_description: "Benchmark instance libraries and best known values for about two dozen hard combinatorial optimization problems, collected by the Optsicom project."
+contact_email: "rafael.marti@uv.es"
+tags:
+  - "MaxCut"
+  - "linear ordering"
+  - "LOLIB"
+  - "maximum diversity"
+  - "metaheuristics"
+  - "best known values"
+  - "cutwidth"
+  - "antibandwidth"
 badges:
   - downloadable
   - content_documentation

@@ -6,6 +6,10 @@ area:
   - optimization and control
   - analysis of PDEs
   - numerical analysis
+msc:
+  - "49J20"
+  - "49M41"
+  - "35Q93"
 kind: collection
 compiled_by: curated
 access:
@@ -13,22 +17,34 @@ access:
   - download
 software:
   - MATLAB
+license: "none"
 num_objects: 27
 start_date: 2012
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 searchable: true
 short_description: "A reference collection of prototypical PDE-constrained optimal control problems, each with a full description, classification and bibliography, most with MATLAB function files."
 contact_email: editors@optpde.net
 authors:
   - name: Roland Herzog
     homepage: "https://scoop.iwr.uni-heidelberg.de/team/rherzog/"
+    orcid: "https://orcid.org/0000-0003-2164-6575"
   - name: Arnd Rösch
     homepage: "https://www.uni-due.de/mathematik/agroesch/roesch.shtml"
+    orcid: "https://orcid.org/0009-0001-2163-7153"
   - name: Stefan Ulbrich
+    homepage: "https://www.mathematik.tu-darmstadt.de/optimierung/arbeitsgruppe_optimierung/personen_1/personendetails/stefan_ulbrich.de.jsp"
+    orcid: "https://orcid.org/0000-0003-4036-2607"
   - name: Winnifried Wollner
     homepage: "https://www.math.uni-hamburg.de/home/wollner"
+    orcid: "https://orcid.org/0000-0002-6571-8043"
 companion_papers:
   - "10.1007/978-3-319-05083-6_34"
+tags:
+  - "optimal control"
+  - "test problems"
+  - "benchmark"
+  - "state constraints"
+  - "control constraints"
 badges:
   - citable
   - downloadable

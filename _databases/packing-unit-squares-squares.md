@@ -5,6 +5,9 @@ title: "Packing Unit Squares in Squares: A Survey and New Results"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C15"
+  - "05B40"
 kind: record table
 compiled_by: curated
 audience:
@@ -12,11 +15,13 @@ audience:
   - recreational
 format:
   - HTML
+license: "none"
 start_date: 1998
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Best known upper and lower bounds, with pictures of the best known packings, for the side s(n) of the smallest square containing n unit squares, n up to 100."
 authors:
   - name: Erich Friedman
+    homepage: "https://erich-friedman.github.io/"
 companion_papers:
   - "10.37236/28"
 related:
@@ -24,9 +29,16 @@ related:
     relation: part of
   - id: erichs-packing-center
     relation: overlaps
+version: "5"
+version_date: 2009-08-14
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS7/versions"
 completeness: >
   Best known upper bounds on s(n) for every n up to 100 and best known non-trivial lower bounds for n up
   to 85; the survey proves s(n) for square n and for n = 2, 3, 5, 7, 8, 14, 15, 24 and 35.
+tags:
+  - "square packing"
+  - "best known packings"
+  - "dynamic survey"
 badges:
   - citable
   - versioned

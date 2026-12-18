@@ -6,6 +6,10 @@ area:
   - group theory
   - representation theory
   - number theory
+msc:
+  - "20C15"
+  - "20C20"
+  - "11E12"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,17 +24,25 @@ size: 952644
 is_compressed: false
 code_location: "https://github.com/oscar-system/Oscar.jl/tree/master/experimental/OrthogonalDiscriminants"
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Orthogonal discriminants of the even-degree orthogonal irreducible characters of simple groups in the ATLAS and of their automorphic extensions, in characteristic 0 and positive characteristic."
 authors:
   - name: Gabriele Nebe
     homepage: "https://www.math.rwth-aachen.de/~Gabriele.Nebe"
+    orcid: "https://orcid.org/0000-0002-5297-5542"
   - name: Richard Parker
   - name: Thomas Breuer
     homepage: "https://www.math.rwth-aachen.de/~Thomas.Breuer/"
+companion_papers:
+  - "10.1007/978-3-031-62127-7_10"
 references:
   - arxiv: "2205.15907"
   - url: "https://github.com/ThomasBreuer/OrthogonalDiscriminants.jl"
+tags:
+  - "orthogonal representations"
+  - "ATLAS of Finite Groups"
+  - "character tables"
+  - "sporadic groups"
 badges:
   - versioned
   - has_labels

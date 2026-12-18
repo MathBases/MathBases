@@ -4,6 +4,9 @@ location: "https://neilsloane.com/grass/index.html"
 title: "Packings in Grassmannian spaces"
 area:
   - metric geometry
+msc:
+  - "52C17"
+  - "14M15"
 kind: record table
 compiled_by: computed
 access:
@@ -11,16 +14,24 @@ access:
 format:
   - plain text
 verification: heuristic
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Best packings known to the authors of N n-dimensional subspaces of real m-space for m from 3 to 16, with a table of minimal distances and coordinate files."
 authors:
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
   - name: J. H. Conway
   - name: R. H. Hardin
 companion_papers:
   - "math/0208004"
   - "math/0208002"
+  - "math/0208003"
+tags:
+  - "principal angles"
+  - "line packing"
+  - "subspace packing"
+  - "chordal distance"
 badges:
   - downloadable
   - content_documentation2

@@ -4,24 +4,37 @@ location: "https://aeb.win.tue.nl/drg/drgtables.html"
 title: "Parameters of distance-regular graphs (BCN tables)"
 area:
   - combinatorics
+msc:
+  - "05E30"
+  - "05C50"
 kind: record table
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
+num_objects: 1519
 num_datasets: 22
-last_checked: 2026-12-17
+related:
+  - id: "non-feasible-intersection-arrays-distance-regular"
+    relation: "overlaps"
+last_checked: 2026-12-18
 completeness: >
   Feasible intersection arrays of distance-regular graphs on at most 4096 vertices, as in the tables of Brouwer, Cohen
   and Neumaier with additions and corrections; extended files cover diameter 4 or 5 up to 16384 vertices and diameter at
   least 6 up to 65536 vertices.
 short_description: "Machine-readable lists of feasible intersection arrays of distance-regular graphs on at most 4096 vertices, by diameter and type, updating the tables of Brouwer, Cohen and Neumaier."
+contact_email: "aeb@cwi.nl"
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 references:
   - doi: 10.1007/978-3-642-74341-2
+tags:
+  - "intersection arrays"
+  - "feasible parameters"
+  - "antipodal covers"
 badges:
   - downloadable2
   - content_documentation

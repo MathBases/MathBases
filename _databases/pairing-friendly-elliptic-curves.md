@@ -4,13 +4,18 @@ location: "https://math.mit.edu/~drew/MNTCurves.html"
 title: "Pairing-friendly elliptic curves of prime order (Sutherland)"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "14G50"
+  - "11G15"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   The embedding degree 6 page gives a sample of 72 CM discriminants up to about 10^14 (out of
   nearly 500 with |D| < 10^12). The embedding degree 10 page states that its table is complete for
@@ -19,10 +24,21 @@ short_description: "Ordinary elliptic curves of prime order over prime fields wi
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 references:
   - arxiv: "0903.2785"
   - url: "https://math.mit.edu/~drew/FreemanCurves.html"
   - url: "https://math.mit.edu/~drew/EdwardsE6.html"
+  - doi: 10.1007/978-3-540-79456-1_6
+  - doi: 10.1007/11792086_32
+  - doi: 10.1007/s00145-009-9048-z
+tags:
+  - "embedding degree"
+  - "MNT curves"
+  - "cryptography"
+  - "complex multiplication"
+  - "CM discriminant"
+  - "Hilbert class polynomial"
 badges:
   - downloadable
   - content_documentation2

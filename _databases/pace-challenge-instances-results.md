@@ -5,18 +5,43 @@ title: "PACE Challenge: past challenges, instances and results"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "68Q27"
+  - "05C85"
+  - "68W40"
 kind: collection
 compiled_by: community
 access:
   - download
 start_date: 2016
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The yearly Parameterized Algorithms and Computational Experiments challenge, with problem descriptions, public benchmark instances, solver results and official reports for each year since 2016."
+authors:
+  - name: "PACE Steering Committee"
+    type: "organization"
+    homepage: "https://pacechallenge.org/about/"
+companion_papers:
+  - "10.4230/LIPIcs.IPEC.2016.30"
+  - "10.4230/LIPIcs.IPEC.2017.30"
+  - "10.4230/LIPIcs.IPEC.2018.26"
+  - "10.4230/LIPIcs.IPEC.2019.25"
+  - "10.4230/LIPIcs.IPEC.2020.37"
+  - "10.4230/LIPIcs.IPEC.2021.26"
+  - "10.4230/LIPIcs.IPEC.2022.26"
+  - "10.4230/LIPIcs.IPEC.2023.35"
+  - "10.4230/LIPIcs.IPEC.2024.26"
+  - "10.4230/LIPIcs.IPEC.2025.32"
 references:
   - url: "https://github.com/PACE-challenge"
-  - doi: 10.4230/LIPIcs.IPEC.2016.30
-  - doi: 10.4230/LIPIcs.IPEC.2024.26
-  - doi: 10.4230/LIPIcs.IPEC.2025.32
+tags:
+  - "parameterized algorithms"
+  - "treewidth"
+  - "treedepth"
+  - "vertex cover"
+  - "feedback vertex set"
+  - "dominating set"
+  - "twin-width"
+  - "Steiner tree"
 badges:
   - downloadable
   - content_documentation

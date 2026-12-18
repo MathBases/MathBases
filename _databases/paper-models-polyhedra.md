@@ -4,6 +4,10 @@ location: "https://www.polyhedra.net/"
 title: "Paper Models of Polyhedra"
 area:
   - metric geometry
+msc:
+  - "52B10"
+  - "51M20"
+  - "00A08"
 kind: gallery
 compiled_by: curated
 audience:
@@ -16,9 +20,18 @@ format:
   - images
 license: other
 license_note: "The site states that the PDFs and images can be freely used, modified and redistributed."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Printable nets for paper models of a few hundred polyhedra, from the Platonic and Archimedean solids to compounds, pyramids, prisms and kaleidocycles."
 contact_email: info@polyhedra.net
+tags:
+  - "nets"
+  - "templates"
+  - "Platonic solids"
+  - "Archimedean solids"
+  - "Kepler-Poinsot polyhedra"
+  - "uniform polyhedra"
+  - "kaleidocycles"
+  - "stellations"
 badges:
   - has_license2
   - content_documentation

@@ -5,6 +5,9 @@ title: PDEBench
 area:
   - analysis of PDEs
   - numerical analysis
+msc:
+  - "68T07"
+  - "35Q68"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +18,11 @@ verification: heuristic
 license: CC-BY-4.0
 size: 3902903970421
 code_location: "https://github.com/pdebench/PDEBench"
+doi: 10.18419/darus-2986
+version: "8.0"
+version_date: 2024-02-13
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark datasets of numerically simulated solutions of time-dependent PDEs for scientific machine learning."
 authors:
   - name: Makoto Takamoto
@@ -27,14 +33,26 @@ authors:
     orcid: "https://orcid.org/0000-0001-8070-2384"
   - name: Dan MacKinlay
     orcid: "https://orcid.org/0000-0001-6077-2684"
+    homepage: "https://danmackinlay.name/"
   - name: Francesco Alesiani
     orcid: "https://orcid.org/0000-0003-4413-7247"
   - name: Dirk Pflüger
     orcid: "https://orcid.org/0000-0002-4360-0212"
+    homepage: "https://www.ipvs.uni-stuttgart.de/institute/team/Pflueger-00001/"
   - name: Mathias Niepert
     orcid: "https://orcid.org/0000-0002-8401-3751"
+    homepage: "https://www.ipvs.uni-stuttgart.de/institute/team/Niepert/"
 companion_papers:
   - "2210.07182"
+tags:
+  - "scientific machine learning"
+  - "physics-informed machine learning"
+  - "benchmark"
+  - "Navier-Stokes equations"
+  - "Burgers' equation"
+  - "Darcy flow"
+  - "shallow water equations"
+  - "diffusion-reaction"
 badges:
   - citable2
   - versioned

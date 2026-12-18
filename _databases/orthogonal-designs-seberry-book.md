@@ -4,6 +4,9 @@ location: "https://github.com/pjritee/OD_Designs"
 title: "OD_Designs: previously unknown orthogonal designs from Seberry's book"
 area:
   - combinatorics
+msc:
+  - "05B20"
+  - "15B34"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,15 +14,18 @@ access:
 format:
   - JSON
 verification: certified
+license: "none"
 num_objects: 10
 code_location: "https://github.com/pjritee/OD_Designs"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "JSON files of ten orthogonal designs of orders 24 and 32 whose existence was listed as unknown in the appendices of Seberry's book on orthogonal designs."
 authors:
   - name: Peter Robinson
 references:
-  - paper: "Jennifer Seberry. Orthogonal Designs: Hadamard Matrices, Quadratic Forms and Algebras."
+  - doi: 10.1007/978-3-319-59032-5
+tags:
+  - "Hadamard matrices"
 badges:
   - has_labels
   - downloadable3

@@ -5,12 +5,16 @@ title: "Table of orthogonal arrays of strength 2 with up to 100 runs"
 area:
   - combinatorics
   - statistics
+msc:
+  - "05B15"
+  - "62K15"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 num_objects: 684
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Intended to contain the parameters of all orthogonal arrays of strength 2
   with at most 100 runs known to the maintainer, up to deleting factors or
@@ -19,11 +23,17 @@ short_description: "Parameters (runs and factor levels) of the 684 listed orthog
 authors:
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
 related:
   - id: library-orthogonal-arrays
     relation: overlaps
+contact_email: "njasloane@gmail.com"
 references:
-  - paper: "A. S. Hedayat, N. J. A. Sloane and John Stufken. Orthogonal Arrays: Theory and Applications (1999)."
+  - doi: 10.1007/978-1-4612-1478-6
+tags:
+  - "mixed orthogonal arrays"
+  - "fractional factorial designs"
+  - "design of experiments"
 badges:
   - content_documentation2
   - completeness_guarantee

@@ -5,6 +5,10 @@ title: "Paley graph data: clique and chromatic numbers (Exoo)"
 area:
   - combinatorics
   - number theory
+msc:
+  - "05C69"
+  - "05C15"
+  - "05C55"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,8 +16,9 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 num_datasets: 4
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Clique numbers of the Paley graphs of all primes p ≡ 1 (mod 4) from 5 to
   16741; chromatic numbers for all primes p ≡ 1 (mod 4) up to 317 and for 797.
@@ -21,8 +26,13 @@ short_description: "Clique numbers of prime Paley graphs, chromatic numbers and 
 authors:
   - name: Geoffrey Exoo
     homepage: "https://cs.indstate.edu/ge/"
+    orcid: "https://orcid.org/0000-0003-2023-8887"
 references:
   - url: "https://web.archive.org/web/20171024013948/http://www.research.ibm.com/people/s/shearer/indpal.html"
+tags:
+  - "Ramsey numbers"
+  - "Mathon doubling"
+  - "colorings"
 badges:
   - downloadable
   - content_documentation

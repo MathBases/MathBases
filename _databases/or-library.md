@@ -5,6 +5,9 @@ title: "OR-Library"
 area:
   - optimization and control
   - combinatorics
+msc:
+  - "90C27"
+  - "90B"
 kind: collection
 compiled_by: curated
 access:
@@ -13,16 +16,26 @@ format:
   - plain text
 license: MIT
 start_date: 1990
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A collection of test data sets for a wide range of operations research problems, from bin packing and scheduling to Steiner trees and vehicle routing."
 authors:
   - name: J. E. Beasley
     homepage: "http://people.brunel.ac.uk/~mastjjb/jeb/jeb.html"
+    orcid: "https://orcid.org/0000-0002-4758-9970"
 companion_papers:
   - "10.1057/jors.1990.166"
 related:
   - id: steinlib
     relation: overlaps
+tags:
+  - "operations research"
+  - "test problems"
+  - "bin packing"
+  - "vehicle routing"
+  - "set covering"
+  - "knapsack"
+  - "scheduling"
+  - "Steiner tree"
 badges:
   - downloadable2
   - has_license2

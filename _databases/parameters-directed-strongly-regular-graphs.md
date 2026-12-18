@@ -4,6 +4,9 @@ location: "https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html"
 title: "Parameters of directed strongly regular graphs"
 area:
   - combinatorics
+msc:
+  - "05C20"
+  - "05E30"
 kind: record table
 compiled_by: curated
 software:
@@ -11,7 +14,8 @@ software:
 format:
   - HTML
   - GAP
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Parameter sets (v, k, t, lambda, mu) of directed strongly regular graphs
   with v up to 110 that satisfy the stated feasibility conditions (Duval's
@@ -21,6 +25,14 @@ short_description: "Tables of feasible parameter sets of directed strongly regul
 authors:
   - name: Sylvia A. Hobart
   - name: Andries E. Brouwer
+    homepage: "https://aeb.win.tue.nl/"
+references:
+  - doi: 10.1016/0097-3165(88)90043-x
+tags:
+  - "DSRG"
+  - "feasible parameters"
+  - "Cayley graphs"
+  - "tournaments"
 badges:
   - content_documentation2
   - completeness_guarantee

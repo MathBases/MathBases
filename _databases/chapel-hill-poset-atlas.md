@@ -21,6 +21,8 @@ tags:
  - posets
 
 completeness: "Lists all unlabeled, connected and unique-maximal posets, and connected hook length, indecomposable disconnected hook length, connected d-complete and connected jeu de taquin posets, with up to 9 elements; naturally labeled and hook length posets up to 7 elements. Counts per n are given."
+cite:
+  - text: "C.A. Gann and R.A. Proctor, Chapel Hill Poset Atlas, published electronically at http://lists-of-posets.math.unc.edu, v 1.0, July 2005."
 badges:
 - citable
 - versioned

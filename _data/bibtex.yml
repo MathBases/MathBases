@@ -300,6 +300,46 @@ arxiv:2606.11484: |-
     primaryclass  = {quant-ph},
     url           = {https://arxiv.org/abs/2606.11484}
   }
+arxiv:2606.22155: |-
+  @misc{mouhib2026lowerboundshalesjewettnumbers,
+    title         = {Lower Bounds for the Hales-Jewett Numbers via Symmetric and One-Weight Colorings},
+    author        = {Younes Mouhib},
+    year          = {2026},
+    eprint        = {2606.22155},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/2606.22155}
+  }
+arxiv:2607.02226: |-
+  @misc{mouhib2026oneweightcoloringssymmetricclass,
+    title         = {One-Weight Colorings, the Symmetric Class, and Lower Bounds for Hales--Jewett Numbers},
+    author        = {Younes Mouhib},
+    year          = {2026},
+    eprint        = {2607.02226},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/2607.02226}
+  }
+arxiv:2611.22205: |-
+  @misc{mouhib2026lowerboundshalesjewettvan,
+    title         = {More lower bounds for Hales--Jewett and van der Waerden numbers},
+    author        = {Younes Mouhib},
+    year          = {2026},
+    eprint        = {2611.22205},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/2611.22205}
+  }
+arxiv:2612.00469: |-
+  @misc{mouhib2026upperboundsbracketceilings,
+    title         = {Upper bounds and bracket ceilings for Hales-Jewett numbers: $\mathrm{HJ}(4,2)\le 134$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 48$, and $\mathrm{HJ}(3,r)<r^{2^r}$},
+    author        = {Younes Mouhib},
+    year          = {2026},
+    eprint        = {2612.00469},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/2612.00469}
+  }
 arxiv:hep-th/0002240: |-
   @misc{kreuzer2000completeclassificationreflexivepolyhedra,
     title         = {Complete classification of reflexive polyhedra in four dimensions},
@@ -352,6 +392,21 @@ arxiv:math/0508271: |-
     primaryclass  = {math.GT},
     doi           = {https://doi.org/10.2140/gt.2006.10.295},
     url           = {https://arxiv.org/abs/math/0508271}
+  }
+doi:10.1002/(sici)1097-0118(199902)30:2<137::aid-jgt7>3.0.co;2-g: |-
+  @article{Meringer_1999,
+    title     = {Fast generation of regular graphs and construction of cages},
+    volume    = {30},
+    issn      = {1097-0118},
+    url       = {http://dx.doi.org/10.1002/(sici)1097-0118(199902)30:2<137::aid-jgt7>3.0.co;2-g},
+    doi       = {10.1002/(sici)1097-0118(199902)30:2<137::aid-jgt7>3.0.co;2-g},
+    number    = {2},
+    journal   = {Journal of Graph Theory},
+    publisher = {Wiley},
+    author    = {Meringer, Markus},
+    year      = {1999},
+    month     = {Feb},
+    pages     = {137–146}
   }
 doi:10.1007/3-540-45455-1_15: |-
   @inbook{Gonz_lez_Jim_nez_2002,
@@ -495,6 +550,21 @@ doi:10.1016/j.jsc.2005.09.003: |-
     month     = {Jan},
     pages     = {80–97}
   }
+doi:10.1016/s0167-8655(02)00253-2: |-
+  @article{De_Santo_2003,
+    title     = {A large database of graphs and its use for benchmarking graph isomorphism algorithms},
+    volume    = {24},
+    issn      = {0167-8655},
+    url       = {http://dx.doi.org/10.1016/s0167-8655(02)00253-2},
+    doi       = {10.1016/s0167-8655(02)00253-2},
+    number    = {8},
+    journal   = {Pattern Recognition Letters},
+    publisher = {Elsevier BV},
+    author    = {De Santo, M. and Foggia, P. and Sansone, C. and Vento, M.},
+    year      = {2003},
+    month     = {May},
+    pages     = {1067–1079}
+  }
 doi:10.1023/a:1021231927255: |-
   @article{Aichholzer_2002,
     title     = {Enumerating Order Types for Small Point Sets with Applications},
@@ -553,6 +623,21 @@ doi:10.1090/s0273-0979-1990-15937-3: |-
     author    = {Brumer, Armand and McGuinness, Oisín},
     year      = {1990},
     pages     = {375–382}
+  }
+doi:10.1107/s0108767305040286: |-
+  @article{Aroyo_2006,
+    title     = {Bilbao Crystallographic Server. II. Representations of crystallographic point groups and space groups},
+    volume    = {62},
+    issn      = {0108-7673},
+    url       = {http://dx.doi.org/10.1107/s0108767305040286},
+    doi       = {10.1107/s0108767305040286},
+    number    = {2},
+    journal   = {Acta Crystallographica Section A Foundations of Crystallography},
+    publisher = {International Union of Crystallography (IUCr)},
+    author    = {Aroyo, Mois I. and Kirov, Asen and Capillas, Cesar and Perez-Mato, J. M. and Wondratschek, Hans},
+    year      = {2006},
+    month     = {Mar},
+    pages     = {115–128}
   }
 doi:10.1109/tpami.2017.2696940: |-
   @article{Carletti_2018,
@@ -625,6 +710,21 @@ doi:10.11575/cdm.v5i2.61945: |-
     author    = {Hartley, Michael Ian and Hulpke, Alexander},
     year      = {2010},
     month     = {Sept}
+  }
+doi:10.1524/zkri.2006.221.1.15: |-
+  @article{Aroyo_2006,
+    title     = {Bilbao Crystallographic Server: I. Databases and crystallographic computing programs},
+    volume    = {221},
+    issn      = {2194-4946},
+    url       = {http://dx.doi.org/10.1524/zkri.2006.221.1.15},
+    doi       = {10.1524/zkri.2006.221.1.15},
+    number    = {1},
+    journal   = {Zeitschrift für Kristallographie - Crystalline Materials},
+    publisher = {Walter de Gruyter GmbH},
+    author    = {Aroyo, Mois Ilia and Perez-Mato, Juan Manuel and Capillas, Cesar and Kroumova, Eli and Ivantchev, Svetoslav and Madariaga, Gotzon and Kirov, Asen and Wondratschek, Hans},
+    year      = {2006},
+    month     = {Jan},
+    pages     = {15–27}
   }
 doi:10.26493/1855-3974.204.f8b: |-
   @article{Hartley_2012,
@@ -775,6 +875,17 @@ doi:10.5281/zenodo.24377331: |-
     year      = {2026},
     copyright = {Creative Commons Attribution 4.0 International}
   }
+doi:10.5281/zenodo.24861932: |-
+  @misc{zenodo.24861932,
+    doi       = {10.5281/ZENODO.24861932},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.24861932},
+    author    = {Mouhib, Younes},
+    keywords  = {Hales-Jewett theorem, Ramsey theory, van der Waerden numbers, interactive mathematics, Lean 4, combinatorial lines},
+    title     = {The Hales-Jewett Explorer: Interactive Polymath-Style Studio \& Certification Platform (v2.18.0)},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {MIT License}
+  }
 doi:10.5281/zenodo.4303870: |-
   @misc{zenodo.4303870,
     doi       = {10.5281/ZENODO.4303870},
@@ -796,4 +907,14 @@ doi:10.5281/zenodo.7473882: |-
     publisher = {Zenodo},
     year      = {2026},
     copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.7745128: |-
+  @misc{zenodo.7745128,
+    doi       = {10.5281/ZENODO.7745128},
+    url       = {https://zenodo.org/record/7745128},
+    author    = {{Rschwiebert}},
+    title     = {rschwiebert/dart\_data: Release of version 23.03},
+    publisher = {Zenodo},
+    year      = {2023},
+    copyright = {Open Access}
   }

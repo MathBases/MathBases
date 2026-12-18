@@ -12,6 +12,8 @@ short_description: "Hierarchy of invariants in graph theory focused on parameter
 authors:
   - name: Václav Blazej
     homepage: "https://vaclavblazej.github.io/"
+cite:
+  - text: "Václav Blažej and contributors, Hierarchy of Parameters (HOPS), https://vaclavblazej.github.io/parameters/"
 badges:
 - citable
 - has_labels

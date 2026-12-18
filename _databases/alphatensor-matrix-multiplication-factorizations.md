@@ -5,6 +5,9 @@ title: "AlphaTensor matrix multiplication factorizations"
 area:
   - linear algebra
   - combinatorics
+msc:
+  - "65F99"
+  - "65Y20"
 kind: record table
 compiled_by: computed
 access:
@@ -17,27 +20,40 @@ license: CC-BY-4.0
 num_datasets: 3
 code_location: "https://github.com/google-deepmind/alphatensor"
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Low-rank factorizations of matrix multiplication tensors found by AlphaTensor, in standard and mod-2 arithmetic, and 14,236 nonequivalent factorizations for multiplying 4x4 matrices."
 authors:
   - name: Alhussein Fawzi
+    orcid: "https://orcid.org/0000-0001-7341-1917"
   - name: Matej Balog
   - name: Aja Huang
   - name: Thomas Hubert
   - name: Bernardino Romera-Paredes
   - name: Mohammadamin Barekatain
+    orcid: "https://orcid.org/0000-0002-8470-8203"
   - name: Alexander Novikov
   - name: Francisco J. R. Ruiz
+    homepage: "https://franrruiz.github.io/"
   - name: Julian Schrittwieser
+    homepage: "https://www.julian.ac/"
   - name: Grzegorz Swirszcz
   - name: David Silver
+    homepage: "https://www.davidsilver.uk/"
+    orcid: "https://orcid.org/0000-0002-5197-2892"
   - name: Demis Hassabis
+    orcid: "https://orcid.org/0000-0003-2812-9917"
   - name: Pushmeet Kohli
+    orcid: "https://orcid.org/0000-0002-7466-7997"
 related:
   - id: catalogue-fast-matrix-multiplication-algorithms
     relation: overlaps
 companion_papers:
   - "10.1038/s41586-022-05172-4"
+tags:
+  - "tensor decomposition"
+  - "Strassen algorithm"
+  - "fast matrix multiplication"
+  - "tensor rank"
 badges:
   - citable
   - downloadable2

@@ -6,13 +6,26 @@ area:
   - geometric topology
   - algebraic topology
   - history and overview
+msc:
+  - "57R67"
+  - "57R65"
 kind: link list
 compiled_by: curated
+license: "none"
 end_date: 2018
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Andrew Ranicki's preserved home page, with collections of links and scanned source material on surgery theory, knot theory, exotic spheres, the Hauptvermutung, homology manifolds and related topics."
 authors:
   - name: Andrew Ranicki
+tags:
+  - "surgery theory"
+  - "exotic spheres"
+  - "Hauptvermutung"
+  - "homology manifolds"
+  - "Maslov index"
+  - "signature"
+  - "knot theory"
+  - "Jordan curve theorem"
 ---
 
 The home page of Andrew Ranicki (University of Edinburgh), kept online after his death in February 2018. Besides his

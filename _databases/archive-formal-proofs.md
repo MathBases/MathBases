@@ -5,6 +5,10 @@ title: "Archive of Formal Proofs"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "03B35"
+  - "68V15"
 kind: collection
 compiled_by: community
 access:
@@ -15,7 +19,7 @@ software:
 verification: formally verified
 license: other
 license_note: "Each entry is under a BSD-style licence (3-clause text in the archive's LICENSE file) or the GNU LGPL, as marked in its files."
-num_objects: 1065
+num_objects: 1066
 num_contributors: 619
 size: 106440975
 is_compressed: true
@@ -24,10 +28,15 @@ mirrors:
   - "https://foss.heptapod.net/isa-afp"
   - "https://sourceforge.net/projects/afp/files/"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A refereed, journal-style collection of proof libraries and developments mechanically checked in Isabelle."
 references:
   - issn: 2150914X
+tags:
+  - "interactive theorem proving"
+  - "formalization"
+  - "higher-order logic"
+  - "proof libraries"
 badges:
   - citable
   - versioned

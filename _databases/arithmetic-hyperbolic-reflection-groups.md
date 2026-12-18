@@ -6,16 +6,29 @@ area:
   - group theory
   - number theory
   - metric geometry
+msc:
+  - "20F55"
+  - "22E40"
+  - "11E12"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
+license: "none"
 start_date: 2016
 short_description: "A survey page collecting existence, finiteness and classification results for arithmetic hyperbolic reflection groups and reflective hyperbolic lattices, by ground field and dimension, with open problems."
 authors:
   - name: Nikolay Bogachev
     homepage: "https://nvbogachev.netlify.app/"
-last_checked: 2026-12-17
+    orcid: "https://orcid.org/0000-0002-9289-5192"
+last_checked: 2026-12-18
+tags:
+  - "reflective lattices"
+  - "hyperbolic lattices"
+  - "Coxeter polytopes"
+  - "Vinberg algorithm"
+  - "quadratic forms"
+  - "Lobachevsky space"
 badges:
   - content_documentation2
   - provenance2

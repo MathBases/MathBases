@@ -4,6 +4,9 @@ location: "http://www.aliquot.de/aliquote.htm"
 title: "Aliquot sequences (Wolfgang Creyaufmueller)"
 area:
   - number theory
+msc:
+  - "11Y55"
+  - "11A25"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,11 +14,24 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 completeness: "Every aliquot sequence starting in [1, 10^6] was computed until it ended or reached at least 80 digits (finished March 2003). Later terminations are included in the statistics, and some sequences have been extended further by others."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Status of all aliquot sequences with starting values up to 10^6, with downloadable databases of their 9-, 30-, 60- and 80-digit terms, open-end sequence counts and records."
+contact_email: "Wolfgang.Creyaufmueller@t-online.de"
 authors:
   - name: Wolfgang Creyaufmueller
+references:
+  - isbn: 3980103226
+tags:
+  - "prime families"
+  - "Primzahlfamilien"
+  - "Lehmer five"
+  - "open-end sequences"
+  - "Catalan-Dickson conjecture"
+  - "sum of divisors"
+  - "sociable numbers"
+  - "276"
 badges:
   - downloadable2
   - content_documentation2

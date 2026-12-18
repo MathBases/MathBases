@@ -4,12 +4,16 @@ location: "https://www.alpertron.com.ar/QUAD.HTM"
 title: "Alpertron quadratic two-variable Diophantine equation solver"
 area:
   - number theory
+msc:
+  - "11D09"
+  - "11Y50"
 kind: tool
 compiled_by: computed
+license: "GPL-3.0-or-later"
 code_location: "https://github.com/alpertron/calculators"
 mirrors:
   - "http://web.archive.org/web/20261212060620/http://www.alpertron.com.ar/QUAD.HTM"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Web calculator that finds all integer solutions of ax^2+bxy+cy^2+dx+ey+f=0 and can show the steps."
 authors:
   - name: Dario Alpern

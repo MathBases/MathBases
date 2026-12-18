@@ -6,26 +6,42 @@ area:
   - mathematical physics
   - quantum algebra
   - representation theory
+msc:
+  - "18M20"
+  - "81T45"
 kind: dataset
 compiled_by: computed
 access:
   - search
   - download
+license: "none"
 searchable: true
 num_objects: 175985
 num_datasets: 2
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "169,011 modular data of ranks 1 to 42 and 6,974 supermodular data of ranks 2 to 26; the site estimates that it contains over 80% of modular data below rank 43."
 short_description: "Searchable database of modular and supermodular data of 2+1-dimensional topological field theories, with invariants, known realizations, possible condensations and some full F- and R-symbols."
 authors:
   - name: Jonah Berean-Dutcher
+    orcid: "https://orcid.org/0009-0003-0351-8358"
   - name: Clay Cordova
+    orcid: "https://orcid.org/0000-0002-0579-3295"
   - name: Julio Parra-Martinez
+    orcid: "https://orcid.org/0000-0003-0178-1569"
   - name: Richard Tuddenham
 companion_papers:
   - "2610.25439"
   - "2611.24752"
+tags:
+  - "modular tensor categories"
+  - "modular data"
+  - "supermodular data"
+  - "F-symbols"
+  - "R-symbols"
+  - "condensation"
+  - "Chern-Simons"
+  - "Witt equivalence"
 badges:
   - citable
   - downloadable2

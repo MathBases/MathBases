@@ -4,16 +4,30 @@ location: "https://members.loria.fr/PZimmermann/records/aliquot.html"
 title: "Aliquot sequences (Zimmermann)"
 area:
   - number theory
+msc:
+  - "11Y55"
+  - "11A25"
 kind: link list
 compiled_by: curated
+license: "none"
 end_date: 2017
 last_checked: 2026-12-17
 short_description: "Status of Paul Zimmermann's extensions of the Lehmer five and four other open aliquot sequences, with a checking program and links to other aliquot-sequence sites."
 authors:
   - name: Paul Zimmermann
+    homepage: "https://members.loria.fr/PZimmermann/"
+    orcid: "https://orcid.org/0000-0003-0718-4458"
 related:
   - id: some-number-records-ecmnet
     relation: part of
+  - id: "factordb"
+    relation: "feeds"
+tags:
+  - "Lehmer five"
+  - "sum of divisors"
+  - "Catalan conjecture"
+  - "sociable numbers"
+  - "276"
 badges:
   - has_code
   - content_documentation

@@ -4,6 +4,9 @@ location: "https://sech.me/ap/"
 title: "Amicable numbers list"
 area:
   - number theory
+msc:
+  - "11A25"
+  - "11Y55"
 kind: dataset
 compiled_by:
   - computed
@@ -13,12 +16,13 @@ audience:
   - recreational
 access:
   - download
+license: "none"
 num_objects: 1255458602
 size: 30803445760
 is_compressed: true
 code_location: "https://github.com/SChernykh/Amicable"
 start_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The index page states that the list contains all amicable pairs with smaller member below 10^20, plus
   all other known pairs. A news item of April 2026 reports that the exhaustive search up to 10^21 is
@@ -29,6 +33,12 @@ authors:
 related:
   - id: known-amicable-pairs-aliquot-cycles
     relation: overlaps
+tags:
+  - "amicable pairs"
+  - "Gaussian integers"
+  - "sum of divisors"
+  - "aliquot cycles"
+  - "BOINC"
 badges:
   - downloadable2
   - has_code

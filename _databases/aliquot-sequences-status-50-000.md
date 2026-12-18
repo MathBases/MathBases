@@ -4,19 +4,36 @@ location: "https://www.math.ru.nl/~bosma/research/nuth/ali.html"
 title: "Aliquot sequences status to 50,000 (Wieb Bosma)"
 area:
   - number theory
+msc:
+  - "11Y55"
+  - "11A25"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_objects: 451
+related:
+  - id: "aliquot-sequences"
+    relation: "overlaps"
 end_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Every aliquot sequence with starting value up to 50000 was followed until it terminated, entered a
   cycle, or reached at least 80 digits; the tables list those not (yet) known to terminate.
 short_description: "Tables of the aliquot sequences with starting values up to 50,000 that are not known to terminate, with the index and size reached."
 authors:
   - name: Wieb Bosma
+    homepage: "https://www.math.ru.nl/~bosma/"
+    orcid: "https://orcid.org/0009-0004-4663-1315"
+references:
+  - arxiv: "1604.03004"
+tags:
+  - "sum of divisors"
+  - "Catalan-Dickson conjecture"
+  - "sociable numbers"
+  - "amicable numbers"
+  - "Lehmer five"
 badges:
   - content_documentation
   - completeness_guarantee

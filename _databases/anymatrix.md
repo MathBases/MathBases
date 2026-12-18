@@ -5,6 +5,10 @@ title: "Anymatrix: An extensible MATLAB matrix collection"
 area:
   - linear algebra
   - numerical analysis
+msc:
+  - "65F"
+  - "65-04"
+  - "15-04"
 kind: collection
 compiled_by: curated
 access:
@@ -14,16 +18,28 @@ software:
 license: BSD-2-Clause
 num_datasets: 7
 code_location: "https://github.com/north-numerical-computing/anymatrix"
+version: "v1.4"
+version_date: 2023-04-26
+changelog: "https://github.com/north-numerical-computing/anymatrix/releases"
 start_date: 2021
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "MATLAB toolbox providing an extensible collection of test matrices organized in groups, searchable by matrix properties."
 authors:
   - name: Nicholas J. Higham
+    homepage: "https://nhigham.com/"
+    orcid: "https://orcid.org/0000-0001-5956-4976"
   - name: Mantas Mikaitis
+    homepage: "https://mmikaitis.github.io/"
+    orcid: "https://orcid.org/0000-0001-8706-1436"
 companion_papers:
   - "10.1007/s11075-021-01226-2"
 references:
   - url: "http://eprints.maths.manchester.ac.uk/2834/"
+tags:
+  - "test matrices"
+  - "Hadamard matrices"
+  - "matrix properties"
+  - "regularization"
 badges:
   - citable
   - versioned2

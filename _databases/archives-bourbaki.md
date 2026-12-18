@@ -4,6 +4,8 @@ location: "https://archives-bourbaki.ahp-numerique.fr/"
 title: "Archives Bourbaki"
 area:
   - history and overview
+msc:
+  - "01A60"
 kind: collection
 compiled_by: curated
 access:
@@ -15,6 +17,13 @@ searchable: true
 start_date: 2001
 last_checked: 2026-12-17
 short_description: "Digitised working documents of the Bourbaki group from 1934 to 1973: drafts (rédactions), the internal newsletter La Tribu, and congress reports."
+authors:
+  - name: "Archives Henri-Poincaré (AHP-PReST)"
+    type: "organization"
+tags:
+  - "La Tribu"
+  - "Éléments de mathématique"
+  - "rédactions"
 badges:
   - has_license2
   - content_documentation

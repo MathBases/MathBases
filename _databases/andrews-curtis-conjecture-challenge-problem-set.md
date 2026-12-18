@@ -5,6 +5,8 @@ title: "The Andrews-Curtis Conjecture (ACC) Challenge problem set"
 area:
   - group theory
   - geometric topology
+msc:
+  - "20F05"
 kind: dataset
 compiled_by: curated
 access:
@@ -14,7 +16,7 @@ format:
 license: Apache-2.0
 num_objects: 10115
 code_location: "https://github.com/SAIRcompetition/Andrews-Curtis"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   10,115 scored balanced presentations on two generators, each posed as an AC and as a
   stable AC problem, plus 424 unscored training presentations with known solutions.
@@ -25,6 +27,11 @@ authors:
     homepage: "https://sair.foundation/"
 references:
   - url: "https://competition.sair.foundation/competitions/acc"
+tags:
+  - "balanced presentations"
+  - "Miller-Schupp presentations"
+  - "AC moves"
+  - "trivial group"
 badges:
   - has_labels
   - downloadable3

@@ -4,6 +4,9 @@ location: "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/imo-2
 title: "Google DeepMind IMO 2024 solutions (AlphaProof and AlphaGeometry)"
 area:
   - logic
+msc:
+  - "68V20"
+  - "68V15"
 kind: collection
 compiled_by: computed
 access:
@@ -14,14 +17,22 @@ format:
   - Lean
   - HTML
 verification: formally verified
+license: "none"
 num_objects: 4
 references:
   - url: "https://dpmd.ai/imo-silver"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The solutions to four IMO 2024 problems found by Google DeepMind's AlphaProof (Lean proofs of P1, P2, P6) and AlphaGeometry (P4)."
 authors:
   - name: Google DeepMind
     type: organization
+companion_papers:
+  - "10.1038/s41586-025-09833-y"
+  - "2502.03544"
+tags:
+  - "International Mathematical Olympiad"
+  - "formal proofs"
+  - "olympiad problems"
 badges:
   - downloadable
   - fm_connection

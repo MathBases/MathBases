@@ -4,6 +4,9 @@ location: "https://github.com/google-research/google-research/tree/master/ramsey
 title: "AlphaEvolve Ramsey graph lower-bound constructions"
 area:
   - combinatorics
+msc:
+  - "05C55"
+  - "05D10"
 kind: record table
 compiled_by: computed
 access:
@@ -17,14 +20,19 @@ license: Apache-2.0
 num_objects: 18
 code_location: "https://github.com/google-research/google-research/tree/master/ramsey_number_bounds/code"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Adjacency matrices of 18 graphs that certify lower bounds on classical Ramsey numbers R(r,s), found with AlphaEvolve, with a notebook that checks them."
 authors:
   - name: Ansh Nagda
+    homepage: "https://anshnagda.github.io/"
   - name: Prabhakar Raghavan
+    homepage: "https://research.google/people/prabhakar-raghavan/"
   - name: Abhradeep Thakurta
+    homepage: "https://athakurta.squarespace.com/"
 companion_papers:
   - "2603.09172"
+tags:
+  - "LLM"
 badges:
   - downloadable2
   - has_license2

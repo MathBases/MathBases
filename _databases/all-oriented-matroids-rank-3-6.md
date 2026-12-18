@@ -4,23 +4,29 @@ location: "https://github.com/nevenapalic/MacPhersonian"
 title: "Oriented matroid Grassmannians or MacPhersonians: all oriented matroids of rank 3 on 6 and 7 elements"
 area:
   - combinatorics
+msc:
+  - "52C40"
+  - "05B35"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 2
 code_location: "https://github.com/nevenapalic/MacPhersonian"
 start_date: 2018
 related:
   - id: oriented-matroids
     relation: derived from
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Stated to list all oriented matroids of rank 3 on 6 and on 7 elements."
 short_description: "Lists of all oriented matroids of rank 3 on 6 and on 7 elements, sorted by number of bases, with C code that generates all oriented matroids of a given rank and size."
 authors:
   - name: Nevena Palić
+companion_papers:
+  - "10.17169/refubium-841"
 badges:
   - downloadable2
   - has_code

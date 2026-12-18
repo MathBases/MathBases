@@ -4,6 +4,9 @@ location: "https://github.com/google-deepmind/alphageometry"
 title: "AlphaGeometry benchmarks (IMO-AG-30 and JGEX-AG-231)"
 area:
   - metric geometry
+msc:
+  - "51M04"
+  - "68V15"
 kind: dataset
 compiled_by: curated
 access:
@@ -19,14 +22,25 @@ code_location: "https://github.com/google-deepmind/alphageometry"
 start_date: 2023
 authors:
   - name: Trieu Trinh
+    homepage: "https://thtrieu.github.io/"
+    orcid: "https://orcid.org/0000-0003-3597-6073"
   - name: Yuhuai Wu
+    homepage: "https://yuhuaiwu.github.io/"
   - name: Quoc Le
   - name: He He
+    homepage: "https://hhexiy.github.io/"
   - name: Thang Luong
 companion_papers:
   - "10.1038/s41586-023-06747-5"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Olympiad geometry problems in AlphaGeometry's construction language: 30 IMO problems (IMO-AG-30) and 231 JGEX problems (JGEX-AG-231)."
+references:
+  - arxiv: "2502.03544"
+tags:
+  - "olympiad geometry"
+  - "International Mathematical Olympiad"
+  - "theorem proving"
+  - "DDAR"
 badges:
   - citable
   - downloadable2

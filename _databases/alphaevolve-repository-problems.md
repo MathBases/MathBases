@@ -17,20 +17,37 @@ format:
   - HTML
   - JSON
   - Python
+license: "CC-BY-4.0"
+license_note: "The code (notebooks' programs and verifiers) is under Apache-2.0."
 num_objects: 67
 code_location: "https://github.com/google-deepmind/alphaevolve_repository_of_problems"
 mirrors:
   - "https://google-deepmind.github.io/alphaevolve_repository_of_problems/"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Problem pages and Colab notebooks for the 67 problems in analysis, combinatorics, geometry and number theory attacked with AlphaEvolve, with the evolved programs, verification code and a status table against the literature."
 authors:
   - name: Bogdan Georgiev
   - name: Javier Gómez-Serrano
+    homepage: "https://sites.brown.edu/jgs"
   - name: Terence Tao
+    homepage: "https://www.math.ucla.edu/~tao/"
+    orcid: "https://orcid.org/0000-0002-0140-7641"
   - name: Adam Zsolt Wagner
+    orcid: "https://orcid.org/0000-0002-6423-3730"
 companion_papers:
   - "2511.02864"
+references:
+  - arxiv: "2506.13131"
+tags:
+  - "Kakeya"
+  - "kissing numbers"
+  - "sphere packing"
+  - "Sidon sets"
+  - "Heilbronn problem"
+  - "moving sofa problem"
+  - "circle packing"
+  - "autocorrelation inequalities"
 badges:
   - citable
   - has_license

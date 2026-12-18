@@ -11,6 +11,7 @@ location: https://www.math.is.tohoku.ac.jp/~mharada/selfdualcodes.htm
 date_added: 2025-05-09
 last_checked: 2026-12-18
 title: Database of self-dual codes
+short_description: "Self-dual codes over GF(2), GF(3), GF(4), GF(5), GF(7) and the integers mod 4, 6, 8, 9 and 10, including every binary self-dual code of length up to 36."
 area:
 - combinatorics
 msc:

@@ -13,6 +13,8 @@ authors:
   - name: Václav Blazej
     homepage: "https://vaclavblazej.github.io/"
     orcid: "https://orcid.org/0000-0001-9165-6280"
+cite:
+  - text: "Václav Blažej and contributors, Hierarchy of Parameters (HOPS), https://vaclavblazej.github.io/parameters/"
 badges:
 - citable
 - has_labels

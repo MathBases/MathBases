@@ -32,6 +32,8 @@ tags:
 - "monoid"
 - "groupoid"
 - "preorder"
+cite:
+  - text: "Ben Spitz, SmallCategories, https://github.com/diracdeltafunk/SmallCategories"
 badges:
 - citable
 - versioned

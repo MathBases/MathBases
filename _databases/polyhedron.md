@@ -13,6 +13,7 @@ title: Polyhedron Database
 msc:
 - "52B10"
 - "51M20"
+short_description: "Numerical data for 142 polyhedra: the regular and Archimedean solids and their duals, prisms and antiprisms, and all 92 Johnson solids."
 num_objects: 142
 format:
 - plain text

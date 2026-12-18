@@ -35,6 +35,8 @@ tags:
 - "self-similar"
 - "cut and project"
 - "quasicrystal"
+cite:
+  - text: "D. Frettlöh, F. Gähler, E. Harriss: Tilings encyclopedia, https://tilings.math.uni-bielefeld.de/"
 badges:
 - citable
 - downloadable

@@ -32,6 +32,8 @@ tags:
 - "commutative rings"
 - "modules"
 - "ring properties"
+cite:
+  - doi: "10.5281/zenodo.7745128"
 badges:
 - citable2
 - versioned

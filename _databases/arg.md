@@ -28,6 +28,8 @@ companion_papers:
 - "10.1016/S0167-8655(02)00253-2"
 references:
 - paper: "P. Foggia, C. Sansone, M. Vento, A database of graphs for isomorphism and sub-graph isomorphism benchmarking, Proc. 3rd IAPR TC-15 Workshop on Graph-based Representations (2001), 176-187"
+cite:
+  - doi: "10.1016/S0167-8655(02)00253-2"
 badges:
 - citable
 - downloadable2

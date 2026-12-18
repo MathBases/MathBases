@@ -34,7 +34,7 @@ msc:
 - "05E30"
 license: "none"
 changelog: "https://www.math.mun.ca/distanceregular/updates.html"
-short_description: an online repository of distance-regular graphs
+short_description: "An online repository of distance-regular graphs, browsable by family, number of vertices, valency and diameter, with downloads in several formats."
 
 contact_email: "robert.bailey@mun.ca"
 badges:

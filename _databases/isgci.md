@@ -30,6 +30,8 @@ start_date: 1999
 searchable: true
 date_added: 2025-05-09
 last_checked: 2026-12-18
+cite:
+  - text: "H.N. de Ridder et al., Information System on Graph Classes and their Inclusions (ISGCI), https://www.graphclasses.org"
 badges:
 - citable
 - downloadable

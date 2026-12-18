@@ -31,6 +31,8 @@ tags:
 - "bijections"
 - "posets"
 - "Young tableaux"
+cite:
+  - text: "M. Rubey, C. Stump, et al., FindStat - The combinatorial statistics database, http://www.FindStat.org (accessed {accessed})"
 badges:
 - citable
 - has_labels2

@@ -27,6 +27,7 @@ title: Catalogue of unlabelled lattices on up to 16 elements
 msc:
 - "06B05"
 - "05A15"
+short_description: "One representative of every isomorphism class of lattices on up to 16 elements, as plain text files with one lattice per line."
 license: CC-BY-NC-SA-3.0
 start_date: 2018
 companion_papers:

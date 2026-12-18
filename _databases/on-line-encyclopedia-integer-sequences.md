@@ -25,6 +25,8 @@ msc:
 - "11B83"
 - "11Y55"
 - "05-11"
+cite:
+  - text: "OEIS Foundation Inc. ({year}), The On-Line Encyclopedia of Integer Sequences, Published electronically at https://oeis.org"
 badges:
 - citable
 - versioned

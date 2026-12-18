@@ -42,6 +42,8 @@ tags:
 - "Hilbert series"
 - "weighted projective space"
 - "quantum periods"
+cite:
+  - text: "G. Brown and A. Kasprzyk, The Graded Ring Database, https://www.grdb.co.uk"
 badges:
 - citable
 - downloadable
@@ -54,3 +56,5 @@ badges:
 ---
 
 A database of graded rings in algebraic geometry, including classifications of toric varieties, polarised K3 surfaces, and Fano 3-folds and 4-folds.
+
+The papers to cite depend on the collection used: each collection's search page lists them, and the site asks that the database itself be referenced as well.

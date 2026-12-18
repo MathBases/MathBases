@@ -24,6 +24,7 @@ msc:
 license: "other"
 license_note: "Free to use and distribute the lattices, provided Connor and Leemans, 'An atlas of subgroup lattices of finite almost simple groups' (arXiv:1306.4820) is cited."
 num_objects: 123
+short_description: "Subgroup lattices, given as PDF tables, of the almost simple groups whose simple socle is in the ATLAS of Finite Groups and has order under one million."
 date_added: 2023-12-06
 last_checked: 2026-12-18
 completeness: "Contains the subgroup lattices of all almost simple groups G with S <= G <= Aut(S), where S is a simple group of order less than 1 million in the ATLAS of Finite Groups. Some larger groups are included, but not systematically."

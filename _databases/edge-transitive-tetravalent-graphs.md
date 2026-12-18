@@ -38,6 +38,7 @@ license: "none"
 version: "4"
 version_date: 2016-08-16
 changelog: "https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+short_description: "All known edge-transitive graphs of valence 4 on up to 512 vertices, with their parameters, known constructions and relations to the other graphs in the census."
 completeness: "Up to 512 vertices the census is complete for dart-transitive and half-arc-transitive tetravalent graphs, inherited from the Potocnik-Spiga-Verret censuses; semisymmetric graphs are not known to be complete and the authors suspect they are not."
 badges:
 - citable

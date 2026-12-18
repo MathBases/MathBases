@@ -43,6 +43,8 @@ msc:
 - "57K18"
 license: "MIT"
 searchable: true
+cite:
+  - text: "C. Livingston and A. H. Moore, KnotInfo: Table of Knot Invariants, knotinfo.org, {accessed}"
 badges:
 - citable
 - versioned

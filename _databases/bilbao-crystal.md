@@ -17,6 +17,10 @@ authors:
   homepage: https://www.cryst.ehu.es/wiki/index.php/About_the_Bilbao_Crystallographic_Server
 short_description: Applications of group theory to crystallography
 searchable: true
+cite:
+  - text: "M. I. Aroyo, J. M. Perez-Mato, D. Orobengoa, E. Tasci, G. de la Flor and A. Kirov, Crystallography online: Bilbao Crystallographic Server, Bulg. Chem. Commun. 43(2), 183-197 (2011)"
+  - doi: "10.1524/zkri.2006.221.1.15"
+  - doi: "10.1107/S0108767305040286"
 badges:
 - citable
 - content_documentation

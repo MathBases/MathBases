@@ -76,6 +76,16 @@ class CitationsTest < Minitest::Test
     assert_equal cache['arxiv:2403.16147'], keyed['arxiv:2403.16147']
   end
 
+  def test_underscores_escaped_outside_math_and_verbatim_fields
+    raw = '@misc{k, title={rschwiebert/dart_data and $\\mathrm{HJ}_{\\mathrm{sym}}(4,2)$}, ' \
+          'url={https://github.com/a_b}, note={already \\_ escaped}}'
+    bib = Citations.normalise(raw, 'doi:10.1/x')
+    assert_includes bib, 'title = {rschwiebert/dart\\_data and $\\mathrm{HJ}_{\\mathrm{sym}}(4,2)$}'
+    assert_includes bib, 'url   = {https://github.com/a_b}'
+    assert_includes bib, 'note  = {already \\_ escaped}'
+    assert_equal bib, Citations.normalise(bib, 'doi:10.1/x')
+  end
+
   def test_rejects_non_bibtex
     assert_nil Citations.normalise('<html>not found</html>', 'doi:10.1/x')
   end

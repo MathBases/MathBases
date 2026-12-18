@@ -112,16 +112,19 @@ module Citations
     "@#{type}{#{key},\n#{body.join(",\n")}\n}"
   end
 
+  # Registries write & and _ bare (Zenodo: `dart_data`), which stop LaTeX outside math mode.
+  def tex_text(value)
+    value.gsub(/((?<!\\)\$.*?(?<!\\)\$)|(?<!\\)([&_])/) { Regexp.last_match(1) || "\\#{Regexp.last_match(2)}" }
+  end
+
   # Registry keys are sometimes URLs (DataCite); use the identifier instead.
   def normalise(bibtex, id)
     type, key, fields = parse(bibtex)
     return nil if type.nil? || fields.empty?
 
     fields = fields.map do |name, value|
-      next [name, value] unless value.include?('&')
-
-      value = CGI.unescapeHTML(value)
-      [name, VERBATIM.include?(name) ? value : value.gsub(/(?<!\\)&/, '\\\\&')]
+      value = CGI.unescapeHTML(value) if value.include?('&')
+      [name, VERBATIM.include?(name) ? value : tex_text(value)]
     end
     key = id.sub(/\A\w+:/, '').sub(%r{\A10\.\d+/}, '').gsub(/[^\w.-]+/, '_') unless key.match?(/\A[\w:.-]+\z/)
     format(type, key, fields)
@@ -210,7 +213,9 @@ module Citations
   def run(argv)
     cache_file = File.join(ROOT, '_data', 'bibtex.yml')
     out_file = File.join(ROOT, '_data', 'citations.yml')
-    cache = File.exist?(cache_file) ? (YAML.load_file(cache_file) || {}) : {}
+    stored = File.exist?(cache_file) ? (YAML.load_file(cache_file) || {}) : {}
+    # normalise is idempotent, so rerunning it carries formatting fixes into records fetched earlier.
+    cache = stored.to_h { |id, bib| [id, normalise(bib, id) || bib] }
     offline = argv.include?('--offline')
     refresh = argv.include?('--refresh')
 
@@ -234,8 +239,9 @@ module Citations
           warn "gen_citations: no BibTeX for #{id}"
         end
       end
-      File.write(cache_file, cache.slice(*wanted).sort.to_h.to_yaml) unless todo.empty?
     end
+    kept = cache.slice(*wanted).sort.to_h
+    File.write(cache_file, kept.to_yaml) unless kept == stored.sort.to_h
 
     keyed = unique_keys(cache)
     citations = entries.to_h do |slug, fm|

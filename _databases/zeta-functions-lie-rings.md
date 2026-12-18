@@ -7,13 +7,31 @@ authors:
   email: lukey@lack-of.org.uk
 area:
 - rings and algebras
+msc:
+- "11M41"
+- "20E07"
+- "17B30"
 compiled_by: computed
 access:
 - PDF
 format:
 - PDF
+license: "none"
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
+contact_email: "lukey@lack-of.org.uk"
+references:
+- doi: 10.1007/978-3-540-74776-5
+- paper: "Luke Woodward. Zeta functions of groups: computer calculations and functional equations. DPhil thesis, University of Oxford, 2005."
+tags:
+- "subgroup growth"
+- "nilpotent groups"
+- "nilpotent Lie algebras"
+- "functional equation"
+- "natural boundary"
+- "ghost zeta function"
+- "Heisenberg"
+- "crystallographic groups"
 badges:
 - has_labels
 - content_documentation2

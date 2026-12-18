@@ -4,6 +4,9 @@ location: "https://nmd.web.illinois.edu/virtual_haken/index.html"
 title: Data and programs on the Virtual Haken Conjecture
 area:
   - geometric topology
+msc:
+  - "57M10"
+  - "57K32"
 compiled_by: computed
 access:
   - download
@@ -11,22 +14,27 @@ software:
   - GAP
 format:
   - GAP
+license: "none"
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 num_objects: 10986
 short_description: "Data and code accompanying Dunfield-Thurston's experimental verification of the virtual Haken conjecture for the 10,986 closed hyperbolic 3-manifolds of the Hodgson-Weeks census."
 authors:
   - name: Nathan Dunfield
     homepage: "https://nmd.web.illinois.edu/"
+    orcid: "https://orcid.org/0000-0002-9152-6598"
   - name: Bill Thurston
 companion_papers:
   - "math/0209214"
-references:
-  - paper: "N. M. Dunfield and W. P. Thurston, The virtual Haken conjecture: experiments and examples, Geometry & Topology 7 (2003), 399-441"
 tags:
   - 3-manifolds
   - covers
-  - virtual haken
+  - "Hodgson-Weeks census"
+  - "hyperbolic 3-manifolds"
+  - "Betti number"
+  - "fundamental group"
+  - "SnapPea census"
+  - "finite covers"
 badges:
 - downloadable2
 - cas_connection

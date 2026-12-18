@@ -40,8 +40,6 @@ related:
   - id: mathcheck-data
     relation: part of
 doi: 10.5281/zenodo.1246337
-version: "2"
-version_date: 2018-11-20
 tags:
   - "Golay sequences"
   - "SAT solver"

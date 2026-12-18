@@ -4,6 +4,9 @@ location: "https://users.wfu.edu/rouseja/451/"
 title: "The 451-Theorem: scripts and data"
 area:
   - number theory
+msc:
+  - "11E20"
+  - "11E25"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,14 +17,24 @@ software:
 format:
   - Magma
   - plain text
+license: "none"
 code_location: "https://users.wfu.edu/rouseja/451/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma scripts, lattice lists and log files for the proof that a positive-definite integral quadratic form represents all odd positive integers if it represents those up to 451."
 authors:
   - name: Jeremy Rouse
     homepage: "http://users.wfu.edu/rouseja/"
+    orcid: "https://orcid.org/0009-0001-0452-7411"
 companion_papers:
   - "1111.0979"
+tags:
+  - "quadratic forms"
+  - "ternary quadratic forms"
+  - "quaternary quadratic forms"
+  - "escalators"
+  - "regular ternary forms"
+  - "odd universal"
+  - "Kaplansky ternaries"
 badges:
   - downloadable2
   - has_code

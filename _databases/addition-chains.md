@@ -5,17 +5,35 @@ title: "Addition Chains"
 area:
   - combinatorics
   - number theory
+msc:
+  - "11Y16"
+  - "11Y55"
+  - "11B75"
 kind: record table
 compiled_by: computed
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Neill Clift's pages on optimal addition chains: tables of c(r) and d(r), counts of optimal chains, Scholz-Brauer cases, conjectures and a bibliography."
 authors:
   - name: Neill Clift
+    orcid: "https://orcid.org/0000-0003-3709-7574"
 related:
   - id: shortest-addition-chains
     relation: overlaps
+contact_email: "neillclift@live.com"
+companion_papers:
+  - "10.1007/s00607-010-0118-8"
 references:
   - doi: 10.1016/j.disc.2020.112200
+tags:
+  - "Scholz-Brauer conjecture"
+  - "star chains"
+  - "Lucas chains"
+  - "addition-subtraction chains"
+  - "exponentiation"
+  - "Knuth-Stolarsky conjecture"
+  - "vector chains"
+  - "Hansen numbers"
 badges:
   - content_documentation2
   - provenance

@@ -4,6 +4,8 @@ location: "http://aimpl.org/"
 title: "AIM Problem Lists (AimPL)"
 area:
   - general mathematics
+msc:
+  - "00A27"
 kind: knowledge base
 compiled_by:
   - curated
@@ -13,14 +15,20 @@ access:
 format:
   - HTML
   - PDF
-last_checked: 2026-12-17
+license: "CC-BY-SA-3.0"
+last_checked: 2026-12-18
 short_description: "Lists of open research problems arising from American Institute of Mathematics workshops, edited online under an editorial board."
 contact_email: problemlists@aimath.org
 authors:
   - name: David W. Farmer
   - name: Jason Davies
+    homepage: "https://www.jasondavies.com/"
 references:
   - url: "https://aimath.org/problemlists/"
+tags:
+  - "open problems"
+  - "unsolved problems"
+  - "American Institute of Mathematics"
 badges:
   - versioned
   - has_license2

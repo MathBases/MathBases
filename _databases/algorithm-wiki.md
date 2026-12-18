@@ -6,20 +6,39 @@ area:
   - combinatorics
   - numerical analysis
   - optimization and control
+msc:
+  - "68W40"
+  - "68Q25"
 kind: knowledge base
 compiled_by: curated
 access:
   - search
   - download
+license: "none"
 num_objects: 1918
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 searchable: true
 short_description: "Catalogue of computational problems and published algorithms for them, with year, time and space complexity and references."
 authors:
   - name: Jayson Lynch
     homepage: "https://futuretech.mit.edu/team/jayson-lynch"
+    orcid: "https://orcid.org/0000-0003-0801-1671"
   - name: Neil Thompson
     homepage: "https://futuretech.mit.edu/team/neil-thompson"
+    orcid: "https://orcid.org/0000-0001-9888-573X"
+companion_papers:
+  - "10.1109/JPROC.2021.3107219"
+references:
+  - doi: 10.1002/gsj.1393
+tags:
+  - "time complexity"
+  - "space complexity"
+  - "algorithm families"
+  - "sorting"
+  - "matrix multiplication"
+  - "minimum spanning tree"
+  - "lower bounds"
+  - "reductions"
 badges:
   - downloadable2
   - content_documentation

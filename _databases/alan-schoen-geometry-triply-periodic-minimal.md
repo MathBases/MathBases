@@ -4,6 +4,8 @@ location: "https://schoengeometry.com/e-tpms.html"
 title: "Alan Schoen geometry: Triply-periodic minimal surfaces (TPMS)"
 area:
   - differential geometry
+msc:
+  - "53A10"
 kind: gallery
 compiled_by: curated
 audience:
@@ -13,10 +15,24 @@ format:
   - HTML
   - images
   - PDF
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Alan Schoen's illustrated account of triply-periodic minimal surfaces, centred on the gyroid, with images, stereo views, models, scanned documents and literature links."
 authors:
   - name: Alan H. Schoen
+    homepage: "https://schoengeometry.com/"
+references:
+  - url: "https://ntrs.nasa.gov/citations/19700020472"
+  - doi: 10.1098/rsfs.2012.0023
+tags:
+  - "gyroid"
+  - "Schwarz surfaces"
+  - "skeletal graphs"
+  - "labyrinths"
+  - "I-WP"
+  - "F-RD"
+  - "Neovius surface"
+  - "saddle polyhedra"
 badges:
   - content_documentation
 ---

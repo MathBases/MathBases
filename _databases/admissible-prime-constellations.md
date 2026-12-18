@@ -4,14 +4,18 @@ location: "https://sweet.ua.pt/tos/apc.html"
 title: "Admissible prime constellations"
 area:
   - number theory
+msc:
+  - "11N05"
+  - "11N35"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 999
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Exact minimum lengths l(k) for k up to 300; for 300 < k <= 1000 the table gives estimates from the formula
   k(1 + log k).
@@ -19,9 +23,19 @@ short_description: "The minimum length l(k) of an admissible prime constellation
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"
+    orcid: "https://orcid.org/0000-0002-8878-3219"
 related:
   - id: narrow-admissible-tuples
     relation: overlaps
+contact_email: "tos@ua.pt"
+references:
+  - doi: 10.1090/S0002-9904-1974-13434-8
+tags:
+  - "prime k-tuple conjecture"
+  - "Hardy-Littlewood conjecture"
+  - "admissible k-tuples"
+  - "prime k-tuplets"
+  - "A020497"
 badges:
   - downloadable3
   - content_documentation2

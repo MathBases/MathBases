@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.10046893"
 title: "A dataset of 8-dimensional Q-factorial Fano toric varieties of Picard rank 2"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14M25"
+  - "68T07"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,8 +20,9 @@ license: CC0-1.0
 num_objects: 30000000
 num_datasets: 4
 size: 1414000000
+doi: 10.5281/zenodo.10046892
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Randomly generated, not exhaustive: 5,000,000 terminal and 5,000,000 non-terminal varieties with
   weights bounded by 7, and 10,000,000 of each with weights bounded by 10. Each file is de-duplicated,
@@ -26,12 +31,20 @@ short_description: "Thirty million randomly generated 8-dimensional Q-factorial 
 authors:
   - name: Tom Coates
     orcid: "https://orcid.org/0000-0003-0779-9735"
+    homepage: "https://www.imperial.ac.uk/people/t.coates"
   - name: Alexander Kasprzyk
     orcid: "https://orcid.org/0000-0003-2340-5257"
+    homepage: "https://kasprzyk.work"
   - name: Sara Veneziale
     orcid: "https://orcid.org/0000-0003-2851-3820"
+    homepage: "https://sites.google.com/view/saraveneziale/home"
 companion_papers:
   - "2310.20458"
+tags:
+  - "terminal singularities"
+  - "weight matrix"
+  - "machine learning"
+  - "neural network"
 badges:
   - citable2
   - versioned

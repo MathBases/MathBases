@@ -6,6 +6,10 @@ area:
   - combinatorics
   - representation theory
   - algebraic geometry
+msc:
+  - "05-11"
+  - "05E10"
+  - "68T07"
 kind: collection
 compiled_by: computed
 access:
@@ -18,25 +22,40 @@ num_datasets: 9
 code_location: "https://github.com/pnnl/ML4AlgComb"
 mirrors:
   - "https://huggingface.co/ACDRepo"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Nine machine-learning datasets from algebraic combinatorics, on open problems and on classical results, with train/test splits and background for each."
 contact_email: acbenchdataset@gmail.com
 authors:
   - name: Herman Chau
     homepage: "https://sites.math.washington.edu/~hchau/"
+    orcid: "https://orcid.org/0009-0008-0668-9490"
   - name: Helen Jenne
     homepage: "https://hjenne.github.io"
+    orcid: "https://orcid.org/0000-0002-0568-1533"
   - name: Henry Kvinge
     homepage: "https://hkvinge.github.io"
+    orcid: "https://orcid.org/0000-0003-4108-1364"
   - name: Davis Brown
     homepage: "https://davisrbrown.com"
+    orcid: "https://orcid.org/0000-0002-9166-1503"
   - name: Sara Billey
     homepage: "https://sites.math.washington.edu/~billey/"
+    orcid: "https://orcid.org/0000-0002-1917-4954"
   - name: Jackson Warley
   - name: Jesse He
     homepage: "https://he-jesse.github.io"
+    orcid: "https://orcid.org/0009-0005-2622-6512"
 companion_papers:
   - "2503.06366"
+tags:
+  - "machine learning"
+  - "Kazhdan-Lusztig polynomials"
+  - "Schubert polynomials"
+  - "Robinson-Schensted-Knuth"
+  - "cluster algebras"
+  - "quiver mutation"
+  - "symmetric group characters"
+  - "benchmark"
 badges:
   - versioned
   - downloadable2

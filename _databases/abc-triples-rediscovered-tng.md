@@ -4,6 +4,8 @@ location: "https://zenodo.org/records/18641940"
 title: "abc triples rediscovered at TNG"
 area:
   - number theory
+msc:
+  - "11D75"
 kind: dataset
 compiled_by:
   - computed
@@ -18,16 +20,23 @@ num_objects: 681380
 size: 19700000
 is_compressed: true
 start_date: 2021
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The 681,380 abc triples, with their qualities, found by volunteers' browsers in the abc project of TNG Technology Consulting and Matt Parker."
 authors:
   - name: TNG Technology Consulting GmbH
     homepage: "https://www.tngtech.com/en/abc-project/"
+    type: "organization"
 related:
   - id: abc-triples
     relation: overlaps
+doi: 10.5281/zenodo.18641939
 references:
   - url: "https://www.tngtech.com/en/abc-project/"
+tags:
+  - "abc conjecture"
+  - "quality"
+  - "radical"
+  - "volunteer computing"
 badges:
   - citable2
   - versioned

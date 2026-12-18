@@ -4,15 +4,29 @@ location: "https://spectralsequences.github.io/sseq/"
 title: "Adams spectral sequence calculator"
 area:
   - algebraic topology
+msc:
+  - "55T15"
+  - "55S10"
 kind: tool
 compiled_by: computed
 code_location: "https://github.com/SpectralSequences/sseq"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Web interface that computes Ext over the Steenrod algebra for a chosen or uploaded module and displays the Adams spectral sequence, with interactive entry and propagation of differentials."
 authors:
   - name: Hood Chatham
   - name: Dexter Chua
+    homepage: "https://dec41.user.srcf.net/"
   - name: Joey Beauvais-Feisthauer
+    orcid: "https://orcid.org/0000-0002-2727-1279"
+tags:
+  - "Steenrod algebra"
+  - "Ext"
+  - "E2 page"
+  - "differentials"
+  - "Leibniz rule"
+  - "Steenrod modules"
+  - "tmf"
+  - "ko"
 badges:
   - has_code2
   - collaborative

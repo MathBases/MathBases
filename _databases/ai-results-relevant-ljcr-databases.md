@@ -4,15 +4,29 @@ location: "https://dmgordon.org/AI_Results/"
 title: "AI Results relevant to LJCR databases"
 area:
   - combinatorics
+msc:
+  - "05B10"
+  - "05B20"
+  - "05B40"
 kind: link list
 compiled_by: curated
+license: "none"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Dated list of recent, largely AI-assisted results on difference sets, circulant weighing matrices, covering designs and signed difference sets."
+contact_email: "dmgordo@gmail.com"
 authors:
   - name: Daniel M. Gordon
     homepage: "https://dmgordon.org/"
     orcid: "https://orcid.org/0000-0003-4373-3637"
+tags:
+  - "La Jolla Covering Repository"
+  - "difference sets"
+  - "signed difference sets"
+  - "circulant weighing matrices"
+  - "covering designs"
+  - "multiplier conjecture"
+  - "artificial intelligence"
 badges:
   - provenance
   - collaborative2

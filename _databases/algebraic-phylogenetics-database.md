@@ -6,6 +6,10 @@ area:
   - statistics
   - commutative algebra
   - algebraic geometry
+msc:
+  - "62R01"
+  - "92D15"
+  - "14Q30"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,26 +19,41 @@ software:
   - Julia
 format:
   - YAML
+license: "MIT"
 num_objects: 24
 code_location: "https://github.com/chgoergen/smalltreeswebsite"
+version: "0.3"
+version_date: 2026-04-30
+changelog: "https://github.com/chgoergen/smalltreeswebsite/releases"
 mirrors:
   - "https://github.com/chgoergen/smalltreeswebsite"
   - "https://gitlab.mis.mpg.de/goergen/smalltreeswebsite"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Phylogenetic trees and networks with three to five leaves under the Cavender-Farris-Neyman, Jukes-Cantor, Kimura 2-parameter and Kimura 3-parameter models (version 0.3); some invariants are not yet computed for the larger cases."
 short_description: "Algebraic invariants of phylogenetic models on small trees and networks, with data loadable into OSCAR."
 contact_email: maintainers@algebraicphylogenetics.org
 authors:
   - name: Marina Garrote-López
     homepage: "https://sites.google.com/view/marinagarrotelopez"
+    orcid: "https://orcid.org/0000-0002-0673-9450"
   - name: Christiane Görgen
     homepage: "https://sites.google.com/view/goergen"
+    orcid: "https://orcid.org/0000-0002-6476-956X"
 companion_papers:
   - "2501.10823"
 references:
   - url: "https://www.coloradocollege.edu/aapps/ldg/small-trees/small-trees_0.html"
   - doi: "10.1007/978-3-031-64529-7_25"
   - arxiv: "2601.15807"
+tags:
+  - "phylogenetic trees"
+  - "phylogenetic networks"
+  - "phylogenetic invariants"
+  - "Jukes-Cantor"
+  - "ML degree"
+  - "ED degree"
+  - "group-based models"
+  - "Kimura models"
 badges:
   - citable
   - versioned

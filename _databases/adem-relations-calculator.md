@@ -4,16 +4,25 @@ location: "https://etale.site/adem/"
 title: "Adem relations calculator"
 area:
   - algebraic topology
+msc:
+  - "55S10"
 kind: tool
 audience:
   - research
   - education
+license: "none"
 code_location: "https://etale.site/adem/adem.rkt"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A browser calculator that uses the Adem relations to write elements of the mod 2 Steenrod algebra in the Serre-Cartan (admissible) basis."
+contact_email: "akruckman@wesleyan.edu"
 authors:
   - name: Alex Kruckman
     homepage: "https://akruckman.faculty.wesleyan.edu/"
+tags:
+  - "Steenrod algebra"
+  - "Steenrod squares"
+  - "Serre-Cartan basis"
+  - "admissible monomials"
 badges:
   - has_code
   - content_documentation

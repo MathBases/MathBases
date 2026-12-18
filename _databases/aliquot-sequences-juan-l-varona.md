@@ -4,25 +4,43 @@ location: "https://juanlvarona.github.io/web/aliquot.html"
 title: "Aliquot sequences (Juan L. Varona)"
 area:
   - number theory
+msc:
+  - "11A25"
+  - "11Y55"
 kind: record table
 compiled_by: computed
 format:
   - HTML
   - plain text
+license: "none"
 num_objects: 81
 related:
   - id: aliquot-sequences-christophe-clavier
     relation: overlaps
 end_date: 2004
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Lists the 81 main aliquot sequences starting below 10000 whose end was unknown as of the last
   update (September 16, 2004), each pursued to at least 100 digits; sequences merging with a
   listed one are represented by the smallest starting value.
 short_description: "Status in 2004 of the 81 main aliquot sequences starting below 10000 whose fate was unknown, with record terminating sequences and the terms where they pass 80, 90 and 100 digits."
+contact_email: "jvarona@unirioja.es"
 authors:
   - name: Juan L. Varona
+    homepage: "https://juanlvarona.github.io/web/"
+    orcid: "https://orcid.org/0000-0002-2023-9946"
   - name: Manuel Benito
+references:
+  - doi: 10.1090/s0025-5718-99-00991-6
+  - doi: 10.1080/10586458.2002.10504686
+tags:
+  - "sum of divisors"
+  - "Catalan-Dickson conjecture"
+  - "Guy-Selfridge conjecture"
+  - "Lehmer five"
+  - "Godwin fourteen"
+  - "sociable numbers"
+  - "amicable pairs"
 badges:
   - downloadable
   - has_code

@@ -4,6 +4,9 @@ location: "http://christophe.clavier.free.fr/Aliquot/site/Aliquot.html"
 title: "Aliquot sequences with leading term below 10,000"
 area:
   - number theory
+msc:
+  - "11A25"
+  - "11Y55"
 kind: record table
 compiled_by: curated
 access:
@@ -11,10 +14,11 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 num_objects: 74
 start_date: 2003
 end_date: 2017
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The 74 open-ended aliquot sequences with leading term from 1464 to 9852; the seven sequences 276, 552, 564, 660,
   966, 1074 and 1134 are left to Paul Zimmermann's page.
@@ -26,6 +30,12 @@ related:
     relation: overlaps
   - id: aliquot-sequences-juan-l-varona
     relation: derived from
+contact_email: "christophe.clavier@free.fr"
+tags:
+  - "sum of divisors"
+  - "Catalan-Dickson conjecture"
+  - "open-end sequences"
+  - "integer factorization"
 badges:
   - downloadable
   - completeness_guarantee

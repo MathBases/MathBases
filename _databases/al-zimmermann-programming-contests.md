@@ -5,6 +5,9 @@ title: "Al Zimmermann's Programming Contests"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "90C27"
+  - "00A08"
 kind: record table
 compiled_by: community
 audience:
@@ -12,13 +15,22 @@ audience:
   - research
 format:
   - HTML
+license: "none"
 num_datasets: 24
 references:
   - url: "http://recmath.com/contest/archives.php"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An archive of optimization contests on combinatorial and number-theoretic problems, with final standings and the best solutions received for each problem."
 authors:
   - name: Al Zimmermann
+tags:
+  - "AZsPCs"
+  - "heuristics"
+  - "magic hexagons"
+  - "graceful graphs"
+  - "topswops"
+  - "Delacorte numbers"
+  - "point packing"
 badges:
   - content_documentation
   - provenance

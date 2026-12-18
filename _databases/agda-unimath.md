@@ -5,6 +5,9 @@ title: "The agda-unimath library"
 area:
   - logic
   - category theory
+msc:
+  - "03B38"
+  - "68V20"
 kind: collection
 compiled_by: community
 audience:
@@ -19,19 +22,31 @@ format:
 verification: formally verified
 license: MIT
 code_location: "https://github.com/UniMath/agda-unimath"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A community library of univalent mathematics formalized in Agda, published as thousands of browsable literate pages."
 authors:
   - name: Egbert Rijke
     homepage: "https://egbertrijke.github.io"
+    orcid: "https://orcid.org/0000-0002-5272-6175"
   - name: Fredrik Bakke
     homepage: "https://fredrik-bakke.github.io"
+    orcid: "https://orcid.org/0000-0002-0774-6783"
   - name: Elif Uskuplu
     homepage: "https://elifuskuplu.github.io"
+    orcid: "https://orcid.org/0000-0003-3836-7193"
   - name: Elisabeth Stenholm
     homepage: "https://elisabeth.stenholm.one"
+    orcid: "https://orcid.org/0009-0001-5852-9594"
   - name: Jonathan Prieto-Cubides
     homepage: "https://jonaprieto.github.io"
+    orcid: "https://orcid.org/0000-0002-8449-3812"
+tags:
+  - "homotopy type theory"
+  - "HoTT"
+  - "univalent foundations"
+  - "formalization"
+  - "proof assistant"
+  - "synthetic homotopy theory"
 badges:
   - citable
   - has_labels

@@ -5,6 +5,10 @@ title: "Abramowitz and Stegun: Handbook of Mathematical Functions (online copy)"
 area:
   - classical analysis and ODEs
   - numerical analysis
+msc:
+  - "33-00"
+  - "65A05"
+  - "00A22"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -19,7 +23,7 @@ format:
   - HTML
 license: other
 license_note: "The host states that the Handbook, a work commissioned by the US government, is to the best of his knowledge not under copyright, and reserves no rights on the web page."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A scanned electronic copy of the tenth printing of the Handbook of Mathematical Functions, including its numerical tables, with page and subject indexes and a PDF."
 authors:
   - name: Milton Abramowitz
@@ -30,6 +34,18 @@ mirrors:
 related:
   - id: dlmf
     relation: overlaps
+version: "1.03"
+version_date: 2010-09-07
+changelog: "https://personal.math.ubc.ca/~cbm/aands/"
+tags:
+  - "special functions"
+  - "Bessel functions"
+  - "gamma function"
+  - "hypergeometric functions"
+  - "orthogonal polynomials"
+  - "elliptic integrals"
+  - "Mathieu functions"
+  - "Applied Mathematics Series 55"
 badges:
   - versioned2
   - has_license

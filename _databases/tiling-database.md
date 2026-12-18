@@ -4,6 +4,9 @@ location: "https://tilingsearch.mit.edu/"
 title: "A Tiling Database"
 area:
   - metric geometry
+msc:
+  - "52C20"
+  - "01A30"
 kind: gallery
 compiled_by: curated
 audience:
@@ -16,12 +19,22 @@ format:
   - images
 license: CC-BY-NC-SA-2.0
 num_objects: 2940
+version: "54"
+changelog: "https://tilingsearch.mit.edu/latest.html"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Brian Wichmann's searchable collection of images of geometric tiling patterns, many of them Islamic, classified by symmetry group and other geometric properties."
 authors:
   - name: Brian Wichmann
   - name: Tony Lee
+tags:
+  - "Islamic patterns"
+  - "symmetry groups"
+  - "wallpaper groups"
+  - "tessellations"
+  - "rosettes"
+  - "interlace"
+  - "zellij"
 badges:
   - versioned2
   - has_license

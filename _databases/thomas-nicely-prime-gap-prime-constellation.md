@@ -4,6 +4,10 @@ location: "http://www.trnicely.net/"
 title: "Thomas R. Nicely's tables of prime gaps, prime constellations and Brun's constants"
 area:
   - number theory
+msc:
+  - "11A41"
+  - "11Y11"
+  - "11Y60"
 kind: collection
 compiled_by: computed
 access:
@@ -28,6 +32,15 @@ references:
   - paper: "T. R. Nicely. Enumeration to 1e14 of the twin primes and Brun's constant. Virginia Journal of Science 46:3 (1995), 195-204."
   - paper: "T. R. Nicely. A new error analysis for Brun's constant. Virginia Journal of Science 52:1 (2001), 45-55."
   - paper: "B. Nyman and T. R. Nicely. New prime gaps between 1e15 and 5e16. Journal of Integer Sequences 6 (2003), Article 03.3.1."
+tags:
+  - "twin primes"
+  - "prime triplets"
+  - "prime quadruplets"
+  - "maximal gaps"
+  - "first occurrences"
+  - "prime counting function"
+  - "Baillie-PSW"
+  - "pseudoprimes"
 badges:
   - downloadable
   - content_documentation

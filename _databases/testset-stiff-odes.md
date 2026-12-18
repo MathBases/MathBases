@@ -5,12 +5,16 @@ title: "Testset of Stiff ODEs"
 area:
   - numerical analysis
   - classical analysis and ODEs
+msc:
+  - "65L04"
+  - "65L05"
 kind: collection
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 12
 mirrors:
   - "https://web.archive.org/web/20260410225814/https://www.unige.ch/~hairer/testset/testset.html"
@@ -19,8 +23,18 @@ short_description: "The stiff test problems of Hairer and Wanner's Solving Ordin
 authors:
   - name: Ernst Hairer
     homepage: "https://www.unige.ch/~hairer/"
+    orcid: "https://orcid.org/0000-0001-5057-2654"
 references:
-  - paper: "E. Hairer and G. Wanner. Solving Ordinary Differential Equations II: Stiff and Differential-Algebraic Problems. Springer."
+  - doi: 10.1007/978-3-642-05221-7
+tags:
+  - "test problems"
+  - "Van der Pol oscillator"
+  - "Robertson problem"
+  - "Oregonator"
+  - "Brusselator"
+  - "HIRES"
+  - "Kuramoto-Sivashinsky"
+  - "reference solutions"
 badges:
   - downloadable
   - has_code

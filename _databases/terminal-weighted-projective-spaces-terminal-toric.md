@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.5790079"
 title: "Terminal weighted projective spaces and terminal toric varieties of Picard rank 2"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14M25"
+  - "68T07"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,8 +20,11 @@ license: CC0-1.0
 num_objects: 350000
 num_datasets: 2
 size: 13793967
+doi: 10.5281/zenodo.5790078
+version: "1.0"
+version_date: 2022-01-05
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Random samples, not classifications: 150,000 terminal weighted projective
   spaces of dimensions 1 to 10 and 200,000 terminal Q-factorial toric varieties
@@ -26,14 +33,21 @@ short_description: "150,000 random terminal weighted projective spaces (dimensio
 authors:
   - name: Tom Coates
     orcid: "https://orcid.org/0000-0003-0779-9735"
+    homepage: "https://www.imperial.ac.uk/people/t.coates"
   - name: Alexander Kasprzyk
     orcid: "https://orcid.org/0000-0003-2340-5257"
+    homepage: "https://kasprzyk.work/"
   - name: Sara Veneziale
     orcid: "https://orcid.org/0000-0003-2851-3820"
 companion_papers:
   - "2309.05473"
 references:
-  - doi: 10.5281/zenodo.5790096
+  - doi: 10.5281/zenodo.5790095
+tags:
+  - "Fano varieties"
+  - "machine learning"
+  - "Q-factorial"
+  - "weight matrix"
 badges:
   - citable2
   - versioned

@@ -4,6 +4,9 @@ location: "https://www.eklhad.net/polyomino/"
 title: "Tiling Rectangles With Polyominoes"
 area:
   - combinatorics
+msc:
+  - "05B50"
+  - "05B45"
 kind: record table
 compiled_by: computed
 audience:
@@ -18,11 +21,17 @@ format:
 code_location: "https://github.com/eklhad/trec"
 license: other
 license_note: "Copyright Karl Dahlke; images and software may not be used for commercial purposes without written consent, personal use is allowed."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Orders of polyominoes (the fewest copies that tile a rectangle), with pictures of the tilings found by Karl Dahlke's search program."
 authors:
   - name: Karl Dahlke
     homepage: "https://www.eklhad.net/"
+tags:
+  - "order of a polyomino"
+  - "pentominoes"
+  - "hexominoes"
+  - "polycubes"
+  - "packing puzzles"
 badges:
   - downloadable
   - has_license

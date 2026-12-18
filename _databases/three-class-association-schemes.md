@@ -4,25 +4,35 @@ location: "https://caagt.ugent.be/tca/"
 title: "Three-class association schemes"
 area:
   - combinatorics
+msc:
+  - "05E30"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 896
 num_datasets: 4
 size: 351150
 is_compressed: true
 end_date: 2005
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The three-class association schemes on 35, 40, 45 and 64 points found in the Degraer-Coolsaet classification by backtracking, as relation matrices."
 authors:
   - name: Kris Coolsaet
-    homepage: "http://twizz.ugent.be/~kc/english.shtml"
+    homepage: "https://users.ugent.be/~kcoolsae/"
+    orcid: "https://orcid.org/0000-0002-7657-900X"
   - name: Jan Degraer
-references:
-  - paper: "J. Degraer and K. Coolsaet. Classification of three-class association schemes using backtracking with dynamic variable ordering. Discrete Mathematics 300 (1-3), 2005, pp. 71-81."
+companion_papers:
+  - "10.1016/j.disc.2005.06.014"
+tags:
+  - "strongly regular graphs"
+  - "distance-regular graphs"
+  - "antipodal covers"
+  - "Kirkman's schoolgirl problem"
+  - "relation matrices"
 badges:
   - downloadable2
   - content_documentation

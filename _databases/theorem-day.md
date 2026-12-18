@@ -5,6 +5,9 @@ title: "Theorem of the Day"
 area:
   - general mathematics
   - history and overview
+msc:
+  - "00A09"
+  - "00A05"
 kind: collection
 compiled_by: curated
 audience:
@@ -17,10 +20,16 @@ format:
 license: other
 license_note: "Free for any non-commercial use, except material reproduced with permission; mention of the site as source is requested."
 start_date: 2005
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Illustrated one-page descriptions of theorems, each with a statement, a picture, an explanation, a web link and further reading."
 authors:
   - name: Robin Whitty
+tags:
+  - "lemmas"
+  - "identities"
+  - "posters"
+  - "popularization"
+  - "women mathematicians"
 badges:
   - has_labels
   - has_license

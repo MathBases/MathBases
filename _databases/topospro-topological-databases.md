@@ -5,19 +5,25 @@ title: "ToposPro Topological Collections"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "05C90"
+  - "92E10"
+  - "74E15"
 kind: collection
 compiled_by: computed
 license: other
 license_note: "Proprietary: free demo databases ship with ToposPro and the complete databases require payment; the site's terms require an active hyperlink to topospro.com when using its data."
 num_objects: 3737680
 num_datasets: 8
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The ToposPro collections of topological types of periodic nets and finite graphs, their occurrences in crystal structures, net relations, molecules, nanoclusters, ligands and tiles."
 contact_email: team@topospro.com
 authors:
   - name: Vladislav Blatov
+    orcid: "https://orcid.org/0000-0002-4048-7218"
   - name: Alexander Shevchenko
   - name: Davide Proserpio
+    orcid: "https://orcid.org/0000-0001-6597-9406"
 companion_papers:
   - "10.1021/cg500498k"
 related:
@@ -27,6 +33,15 @@ related:
     relation: overlaps
   - id: reticular-chemistry-structure-resource
     relation: overlaps
+tags:
+  - "periodic nets"
+  - "crystal structures"
+  - "metal-organic frameworks"
+  - "coordination polymers"
+  - "nanoclusters"
+  - "zeolites"
+  - "natural tiles"
+  - "TTD"
 badges:
   - citable
   - has_license

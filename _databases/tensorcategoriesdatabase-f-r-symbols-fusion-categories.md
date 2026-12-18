@@ -5,6 +5,9 @@ title: "TensorCategoriesDatabase: F- and R-symbols of fusion categories and thei
 area:
   - quantum algebra
   - category theory
+msc:
+  - "18M20"
+  - "18M15"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,7 +18,7 @@ license: GPL-3.0-or-later
 start_date: 2025
 mirrors:
   - "https://doi.org/10.5281/zenodo.20825406"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 related:
   - id: anyonwiki
     relation: derived from
@@ -23,11 +26,25 @@ short_description: "F- and R-symbols of the multiplicity-free fusion categories 
 authors:
   - name: Fabian Mäurer
   - name: Ulrich Thiel
+    homepage: "https://agag-thiel.math.rptu.de/math/"
+    orcid: "https://orcid.org/0000-0002-8830-5882"
   - name: Gert Vercleyen
+    orcid: "https://orcid.org/0000-0002-3255-7175"
 code_location: "https://github.com/TensorCategories/TensorCategories.jl"
+doi: 10.5281/zenodo.20825406
+version: "0.1.0"
+version_date: 2026-06-24
 companion_papers:
   - "2406.13438"
   - "2601.20012"
+references:
+  - doi: 10.5281/zenodo.18760250
+tags:
+  - "F-symbols"
+  - "Drinfeld center"
+  - "Haagerup subfactor"
+  - "multiplicity-free"
+  - "anyons"
 badges:
   - citable3
   - versioned

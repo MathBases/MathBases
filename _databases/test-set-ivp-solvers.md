@@ -5,6 +5,10 @@ title: "Test Set for IVP Solvers"
 area:
   - numerical analysis
   - classical analysis and ODEs
+msc:
+  - "65L05"
+  - "65L04"
+  - "65L80"
 kind: collection
 compiled_by: curated
 access:
@@ -14,13 +18,29 @@ software:
 license: other
 license_note: "Non-exclusive license to use the Test Set software free of charge for research purposes."
 num_objects: 22
+version: "2.4"
+version_date: 2008-02
+changelog: "https://archimede.uniba.it/~testset/testsetivpsolvers/?page_id=12"
 start_date: 1996
 contact_email: testset@dm.uniba.it
 authors:
   - name: Francesca Mazzia
+    orcid: "https://orcid.org/0000-0003-1072-9578"
   - name: Cecilia Magherini
-last_checked: 2026-12-17
+    orcid: "https://orcid.org/0000-0002-2921-5756"
+last_checked: 2026-12-18
 short_description: "A standard test set of stiff and non-stiff ODE, DAE and implicit differential equation initial value problems, with reference solutions, Fortran code and solver comparisons."
+references:
+  - paper: "F. Mazzia and C. Magherini. Test set for initial value problem solvers, release 2.4. Technical Report 4/2008, Department of Mathematics, University of Bari, February 2008."
+tags:
+  - "initial value problems"
+  - "stiff ODEs"
+  - "differential-algebraic equations"
+  - "DAE"
+  - "implicit differential equations"
+  - "benchmark problems"
+  - "work-precision diagrams"
+  - "CWI test set"
 badges:
   - citable
   - versioned2

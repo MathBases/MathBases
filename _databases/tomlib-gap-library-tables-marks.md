@@ -4,6 +4,10 @@ location: "https://gap-packages.github.io/tomlib/"
 title: "TomLib: The GAP Library of Tables of Marks"
 area:
   - group theory
+msc:
+  - "19A22"
+  - "20D08"
+  - "20D30"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,9 +18,12 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/tomlib"
+version: "1.2.11"
+version_date: 2024-01-12
+changelog: "https://github.com/gap-packages/tomlib/blob/master/CHANGES.md"
 mirrors:
   - "https://github.com/gap-packages/tomlib"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Tables of marks of the alternating groups A5 to A13, the symmetric groups S4 to S13,
   L2(n) for the values of n up to 125 listed in the manual, several further linear and
@@ -27,7 +34,19 @@ short_description: "GAP package containing the Burnside tables of marks of sever
 authors:
   - name: Thomas Merkwitz
   - name: Liam Naughton
+    orcid: "https://orcid.org/0000-0003-2376-8744"
   - name: Götz Pfeiffer
+    orcid: "https://orcid.org/0000-0002-4512-3819"
+references:
+  - doi: 10.1080/10586458.1997.10504613
+tags:
+  - "Burnside ring"
+  - "subgroup lattice"
+  - "sporadic groups"
+  - "almost simple groups"
+  - "maximal subgroups"
+  - "permutation representations"
+  - "Mathieu groups"
 badges:
   - citable
   - versioned

@@ -4,6 +4,9 @@ location: "http://at.yorku.ca/"
 title: "Topology Atlas"
 area:
   - general topology
+msc:
+  - "54-00"
+  - "54-06"
 kind: link list
 compiled_by: community
 format:
@@ -20,6 +23,13 @@ short_description: "Website for topologists, active from 1995 to 2020, with prep
 authors:
   - name: Dmitri Shakhmatov
   - name: Stephen Watson
+tags:
+  - "preprints"
+  - "conference abstracts"
+  - "Ask a Topologist"
+  - "Topological Commentary"
+  - "research questions"
+  - "topologists"
 ---
 
 Topology Atlas was a website for the topology community, founded by Dmitri Shakhmatov and Stephen Watson in

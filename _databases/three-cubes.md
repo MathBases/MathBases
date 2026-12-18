@@ -4,19 +4,29 @@ location: "https://cr.yp.to/threecubes.html"
 title: "threecubes"
 area:
   - number theory
+msc:
+  - "11D25"
+  - "11Y50"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 3
 end_date: 2001
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "D. J. Bernstein's results of searches with Elkies's method for integer vectors (a,b,c) with a^3+b^3+c^3 between -10000 and 10000, with a summary of earlier computations on sums of three cubes."
 authors:
   - name: Daniel J. Bernstein
     homepage: "https://cr.yp.to/djb.html"
+references:
+  - arxiv: "math/0005139"
+tags:
+  - "sums of three cubes"
+  - "Diophantine equations"
+  - "Elkies's method"
 badges:
   - downloadable
   - content_documentation

@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.24717744"
 title: "Classification of terminal Fano 4-fold hypersurfaces in weighted projective space of index 1 up to degree 200"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14J35"
+  - "14J70"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,7 +23,10 @@ start_date: 2026
 related:
   - id: graded-ring
     relation: overlaps
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.23836798
+version: "1.1.0"
+version_date: 2026-12-01
+last_checked: 2026-12-18
 completeness: >
   All families of general hypersurfaces X_d in P(a_1,...,a_6) with
   d = a_1 + ... + a_6 - 1 <= 200 and at worst terminal singularities:
@@ -28,11 +35,18 @@ short_description: "All 84,703 families of terminal Fano 4-fold hypersurfaces of
 authors:
   - name: Marc Truter
     orcid: "https://orcid.org/0009-0009-5209-2238"
+    homepage: "https://warwick.ac.uk/fac/sci/maths/people/staff/truter"
 references:
-  - doi: 10.5281/zenodo.23836799
   - doi: 10.5281/zenodo.23884565
   - doi: 10.5281/zenodo.24723211
   - arxiv: "2603.15437"
+  - doi: 10.1080/10586458.2015.1054054
+tags:
+  - "terminal singularities"
+  - "quasismooth"
+  - "baskets"
+  - "anticanonical volume"
+  - "orbifold hypersurfaces"
 badges:
   - citable2
   - versioned

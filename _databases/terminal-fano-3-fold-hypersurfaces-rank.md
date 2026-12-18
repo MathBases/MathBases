@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.19817920"
 title: "Terminal Fano 3-fold hypersurfaces in rank 2 toric varieties database"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14J30"
+  - "14M25"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,9 +15,15 @@ access:
 format:
   - SQL
 license: CC-BY-4.0
+related:
+  - id: "graded-ring"
+    relation: "overlaps"
 size: 42846
+doi: 10.5281/zenodo.19817919
+version: "v1"
+version_date: 2026-04-29
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All pairs (F, O(d)) with F a simplicial, projective, torsion-free toric
   4-fold of rank 2 and X_d a general nef hypersurface, not a linear cone, such
@@ -22,6 +32,15 @@ short_description: "All terminal Fano 3-fold hypersurfaces, not linear cones, in
 authors:
   - name: Thamarai Valli Venkatachalam
     orcid: "https://orcid.org/0009-0002-1054-803X"
+references:
+  - doi: 10.5281/zenodo.5820337
+tags:
+  - "toric 4-folds"
+  - "terminal singularities"
+  - "baskets"
+  - "Hilbert series"
+  - "Graded Ring Database"
+  - "GIT quotient"
 badges:
   - citable2
   - versioned

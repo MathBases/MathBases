@@ -5,17 +5,23 @@ title: "TopCryst"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "05C90"
+  - "92E10"
+  - "74E15"
 kind: tool
 compiled_by: computed
 access:
   - search
   - API
+license: "none"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Online service of the Samara Topological Data Center that determines the topology of the underlying net of an uploaded crystal structure and searches topological types and their occurrences in crystal structures."
 contact_email: team@topospro.com
 authors:
   - name: Vladislav Blatov
+    orcid: "https://orcid.org/0000-0002-4048-7218"
   - name: Alexandr Shabalin
   - name: Igor Karpukhin
   - name: Alexandr Shevchenko
@@ -25,6 +31,15 @@ companion_papers:
 related:
   - id: topospro-topological-databases
     relation: overlaps
+tags:
+  - "crystal structures"
+  - "periodic nets"
+  - "network topology"
+  - "underlying net"
+  - "CIF"
+  - "metal-organic frameworks"
+  - "ToposPro"
+  - "crystallography"
 badges:
   - citable
   - has_api

@@ -4,6 +4,9 @@ location: "https://termination-portal.org/wiki/TPDB"
 title: "Termination Problems Data Base (TPDB)"
 area:
   - logic
+msc:
+  - "68Q42"
+  - "68Q60"
 kind: dataset
 compiled_by: community
 access:
@@ -11,17 +14,28 @@ access:
 format:
   - XML
   - plain text
+license: "none"
+version: "11.6"
+version_date: 2026-07-15
+changelog: "https://termination-portal.org/wiki/TPDB"
 start_date: 2003
 mirrors:
   - "https://github.com/TermCOMP/TPDB-ARI"
   - "https://github.com/TermCOMP/TPDB"
 contact_email: termtools@lists.rwth-aachen.de
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The collection of termination problems for term rewriting, string rewriting and programs used in the annual Termination Competition."
 authors:
   - name: Termination community
     type: organization
     homepage: "https://termination-portal.org/"
+tags:
+  - "term rewriting"
+  - "string rewriting"
+  - "termCOMP"
+  - "benchmarks"
+  - "complexity analysis"
+  - "integer transition systems"
 badges:
   - versioned
   - has_labels

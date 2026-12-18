@@ -5,6 +5,9 @@ title: "Three-Body Gallery"
 area:
   - dynamical systems
   - mathematical physics
+msc:
+  - "70F07"
+  - "70F15"
 kind: gallery
 compiled_by: computed
 license: other
@@ -20,10 +23,18 @@ authors:
     homepage: "https://milovan.suvakov.com/"
     orcid: "https://orcid.org/0000-0002-5839-9611"
   - name: V. Dmitrašinović
+    orcid: "https://orcid.org/0000-0001-9051-4838"
 companion_papers:
   - "1303.0181"
   - "1312.7002"
   - "1705.03728"
+tags:
+  - "periodic orbits"
+  - "figure-eight orbit"
+  - "shape sphere"
+  - "free group"
+  - "Newtonian gravity"
+  - "N-body problem"
 badges:
   - citable
   - has_license

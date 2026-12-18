@@ -5,14 +5,19 @@ title: "Tegula databases of periodic tilings"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C20"
 kind: dataset
 compiled_by: computed
 access:
   - download
 code_location: "https://github.com/odf/julia-dsymbols"
+version: "data-v1"
+version_date: 2026-09-26
+changelog: "https://github.com/husonlab/tegula/releases"
 mirrors:
   - "https://github.com/husonlab/tegula/releases/tag/data-v1"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All periodic tilings of the sphere, the Euclidean plane and the hyperbolic plane with Dress complexity
   at most 18, and all Euclidean and spherical tilings with Dress complexity at most 24.
@@ -20,9 +25,18 @@ short_description: "Databases of Delaney-Dress symbols of all two-dimensional pe
 authors:
   - name: Rüdiger Zeller
   - name: Olaf Delgado-Friedrichs
+    orcid: "https://orcid.org/0000-0001-8034-5057"
   - name: Daniel H. Huson
+    homepage: "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/people/daniel-huson/"
+    orcid: "https://orcid.org/0000-0002-2961-604X"
 companion_papers:
   - "2007.10625"
+tags:
+  - "Delaney-Dress symbols"
+  - "Dress complexity"
+  - "hyperbolic tilings"
+  - "spherical tilings"
+  - "Euclidean tilings"
 badges:
   - citable
   - versioned

@@ -35,6 +35,7 @@ badges:
 - completeness_guarantee
 - provenance2
 - collaborative
+- seal
 badge_evidence:
   citable: "Each database page lists the data's authors and the papers to cite, and About asks users to also reference the GRDB. https://www.grdb.co.uk/search/fano3"
   downloadable: "Several sub-databases are downloadable as text or Magma files; others are only searchable. https://www.grdb.co.uk/Downloads"

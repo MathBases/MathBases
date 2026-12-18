@@ -27,6 +27,7 @@ badges:
 - content_documentation2
 - provenance
 - collaborative2
+- seal
 
 badge_evidence:
   citable: "The About page gives a BibTeX citation with authors (H.N. de Ridder et al.), title and URL. https://www.graphclasses.org/about.html"

@@ -240,6 +240,9 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "invalid badge 'shiny'", 'sample.md' => entry(extra: 'badges: [shiny]')
     assert_rejected "invalid badge 'citable4'", 'sample.md' => entry(extra: 'badges: [citable4]')
     assert_rejected "invalid badge 'citable0'", 'sample.md' => entry(extra: 'badges: [citable0]')
+    ok, out = validate('sample.md' => entry(extra: 'badges: [seal]'))
+    assert ok, out
+    assert_rejected "invalid badge 'seal2'", 'sample.md' => entry(extra: 'badges: [seal2]')
     assert_rejected "badge 'citable' is listed more than once", 'sample.md' => entry(extra: 'badges: [citable, citable2]')
   end
 
@@ -264,7 +267,7 @@ class DatabaseEntryValidatorTest < Minitest::Test
     keys = data['badges'].map { |b| b['key'] }
     assert_equal keys.uniq, keys
     data['badges'].each do |badge|
-      assert_equal data['levels'].size, badge['levels'].size, badge['key']
+      assert_equal (badge['tiers'] || data['levels']).size, badge['levels'].size, badge['key']
       assert_includes groups, badge['group'], badge['key']
       refute_match(/\d\z/, badge['key'])
     end

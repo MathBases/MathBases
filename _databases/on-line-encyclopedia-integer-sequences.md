@@ -38,6 +38,7 @@ badges:
 - provenance3
 - archived
 - collaborative3
+- seal
 license: CC-BY-SA-4.0
 start_date: 1964
 date_added: 2023-12-06

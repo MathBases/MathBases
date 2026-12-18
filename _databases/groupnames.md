@@ -20,6 +20,7 @@ badges:
 - schema
 - completeness_guarantee2
 - collaborative
+- seal
 badge_evidence:
   cas_connection: "Each group page gives copyable Magma, GAP and Sage code that constructs the group. https://people.maths.bris.ac.uk/~matyd/GroupNames/1/C2.html"
   content_documentation: "About page states the purpose of the site and the groups it covers. https://people.maths.bris.ac.uk/~matyd/GroupNames/about.html"

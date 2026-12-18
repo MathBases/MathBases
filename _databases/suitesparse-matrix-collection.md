@@ -45,6 +45,7 @@ badges:
 - schema
 - provenance3
 - collaborative2
+- seal
 format:
   - Matrix Market
 badge_evidence:

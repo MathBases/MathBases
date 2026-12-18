@@ -31,6 +31,7 @@ badges:
 - data_validation
 - archived2
 - collaborative3
+- seal
 
 badge_evidence:
   citable: "The /cite/ page points to the dataset's CITATION.cff, which carries the dataset DOI 10.5281/zenodo.7745128. https://github.com/rschwiebert/dart_data/blob/master/CITATION.cff"

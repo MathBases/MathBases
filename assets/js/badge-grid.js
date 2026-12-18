@@ -11,6 +11,8 @@
     var byKey = {};
     defs.badges.forEach(function (b) { byKey[b.key] = b; });
 
+    function tiers(b) { return b.tiers || defs.levels; }
+
     function el(tag, cls, text) {
         var node = document.createElement(tag);
         if (cls) { node.className = cls; }
@@ -24,7 +26,7 @@
         tokens.split(/\s+/).forEach(function (token) {
             if (byKey[token]) { levels[token] = 1; return; }
             var key = token.slice(0, -1), level = Number(token.slice(-1));
-            if (byKey[key] && level >= 1 && level <= defs.levels.length) { levels[key] = level; }
+            if (byKey[key] && level >= 1 && level <= tiers(byKey[key]).length) { levels[key] = level; }
         });
         return levels;
     }
@@ -40,10 +42,10 @@
                 a.href = '/badges#' + b.key;
                 a.dataset.key = b.key;
                 a.dataset.level = level;
-                a.setAttribute('aria-label', b.name + ', ' + (level ? defs.levels[level - 1] : 'not recorded'));
+                a.setAttribute('aria-label', b.name + ', ' + (level ? tiers(b)[level - 1] : 'not recorded'));
                 var svg = document.createElementNS(SVG_NS, 'svg');
                 svg.setAttribute('class', 'mb-badge');
-                svg.dataset.state = level ? defs.levels[level - 1] : 'not-recorded';
+                svg.dataset.state = level ? tiers(b)[level - 1] : 'not-recorded';
                 svg.dataset.master = 'small';
                 svg.setAttribute('viewBox', '0 0 32 32');
                 svg.setAttribute('aria-hidden', 'true');
@@ -69,8 +71,8 @@
         var b = byKey[medal.dataset.key], level = Number(medal.dataset.level);
         var head = el('p', 'bcap-head');
         head.appendChild(el('strong', null, b.name));
-        head.appendChild(el('span', 'bcap-tier' + (level ? ' bcap-tier--' + defs.levels[level - 1] : ''),
-            level ? defs.levels[level - 1] : 'not recorded'));
+        var tier = level ? tiers(b)[level - 1] : null;
+        head.appendChild(el('span', 'bcap-tier' + (tier ? ' bcap-tier--' + tier : ''), tier || 'not recorded'));
         caption.appendChild(head);
         if (!level) {
             caption.appendChild(el('p', 'bcap-desc', b.description.replace(/`/g, '')));

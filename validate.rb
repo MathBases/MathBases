@@ -45,8 +45,7 @@ class DatabaseEntryValidator
     @relations = vocabulary(facets, 'relation')
     @licenses = vocabulary(facets, 'license')
     badges = YAML.load_file(badges_file)
-    @badge_keys = Set.new(badges['badges'].map { |b| b['key'] })
-    @badge_levels = badges['levels'].size
+    @badge_levels = badges['badges'].to_h { |b| [b['key'], (b['tiers'] || badges['levels']).size] }
     @related = {}
     @errors = []
     @warnings = []
@@ -297,11 +296,11 @@ class DatabaseEntryValidator
   # A badge is a key from badges.yml, optionally followed by a level digit.
   def badge_key(badge)
     return nil unless badge.is_a?(String)
-    return badge if @badge_keys.include?(badge)
+    return badge if @badge_levels.key?(badge)
 
     key = badge[0...-1]
     level = badge[-1].to_i
-    key if @badge_keys.include?(key) && level.between?(1, @badge_levels)
+    key if @badge_levels.key?(key) && level.between?(1, @badge_levels[key])
   end
 
   def check_mirrors(filename, fm)

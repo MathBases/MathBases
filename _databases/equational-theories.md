@@ -50,6 +50,7 @@ badges:
 - provenance3
 - data_validation3
 - collaborative3
+- seal
 badge_evidence:
   citable: "CITATION.cff gives the authors and title of the Equational Theories Project. https://github.com/teorth/equational_theories/blob/main/CITATION.cff"
   versioned: "Tagged releases (arxiv_v2, Lean-version tags) and dated data snapshots (2024-10-20, 2024-11-10). https://github.com/teorth/equational_theories/releases"

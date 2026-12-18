@@ -6,9 +6,13 @@
 # it. An entry names the level with a suffix: `citable` or `citable1` is
 # bronze, `citable2` silver, `citable3` gold. validate.rb rejects badges not
 # listed here.
-# Slots per row of the badge grid, filled in the order below; the rows interlock
-# as a honeycomb. Must sum to the number of badges.
-grid_rows: [6, 5, 6]
+#
+# A badge with its own `tiers` has that many levels, named by them, in place of
+# the shared ones: the seal has a single level and no level suffix.
+# Slots per row of the badge grid, filled in the order below. Rows must be of
+# equal length: the CSS staggers alternate rows by half a cell into a honeycomb.
+# Must sum to the number of badges.
+grid_rows: [6, 6, 6]
 
 levels:
   - bronze
@@ -26,6 +30,8 @@ groups:
     label: Trust
   - key: sustain
     label: Sustainability
+  - key: seal
+    label: Seal of approval
 
 badges:
   - key: citable
@@ -77,6 +83,15 @@ badges:
       - "There is a documented way to import or retrieve data within some computer algebra system."
       - "A documented package or interface provides usable mathematical objects within the system."
       - "Installation is supported, and compatibility is checked for stated versions of the system and the data."
+
+  # First in the middle row of the grid. bin/check_seal.rb limits who may add it.
+  - key: seal
+    name: Seal of approval
+    group: seal
+    tiers: [approved]
+    description: "The editors recognize the project as an exemplary resource."
+    levels:
+      - "The MathBases seal of approval is granted to projects manually by the editors using two criteria. First, the project should be a central and important resource in its discipline. Second, the site should demonstrate high standards in terms of usability and data practice."
   - key: fm_connection
     name: Formal connection
     group: access

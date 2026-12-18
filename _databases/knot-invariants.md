@@ -45,6 +45,7 @@ badges:
 - data_validation
 - archived
 - collaborative
+- seal
 badge_evidence:
   citable: "Recommended citation and BibTeX with authors Livingston and Moore and the site URL. https://knotinfo.org/homelinks/cite_info.html"
   versioned: "The database_knotinfo data snapshot is released with date versions (e.g. 2021.9.1). https://github.com/soehms/database_knotinfo"

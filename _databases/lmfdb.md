@@ -39,6 +39,7 @@ badges:
 - provenance2
 - data_validation
 - collaborative2
+- seal
 is_compressed: false
 start_date: 2007
 searchable: true

@@ -18,10 +18,11 @@ size: 2716171
 last_checked: 2026-12-17
 completeness: >
   Lowest Dirichlet eigenvalue of the 649 regular n-gons with 12 <= n <= 660 (estimated 801 to 1051 correct digits);
-  lowest Neumann eigenvalue of the 456 regular n-gons with 10 <= n <= 465 (estimated 671 to 808 digits); regular star polygons {n,2} with 12 <= n <= 263 to almost 300 digits
+  lowest nonzero Neumann eigenvalue among fully dihedrally symmetric eigenfunctions (not the first positive
+  Neumann eigenvalue of the polygon) of the 456 regular n-gons with 10 <= n <= 465 (estimated 671 to 808 digits); regular star polygons {n,2} with 12 <= n <= 263 to almost 300 digits
   and {n,q} with 3 <= q <= 8 to about 100 digits; smooth star shapes and hypocycloids. All shapes are normalised
   to area pi.
-short_description: "Ancillary files of arXiv:2210.13229 with lowest Laplacian eigenvalues of regular polygons, star polygons, smooth star shapes and hypocycloids to hundreds of digits, and fitted 1/n expansion coefficients."
+short_description: "Ancillary files of arXiv:2210.13229 with lowest Laplacian eigenvalues, among eigenfunctions with the full dihedral symmetry, of regular polygons, star polygons, smooth star shapes and hypocycloids to hundreds of digits, and fitted 1/n expansion coefficients."
 authors:
   - name: David Berghaus
   - name: Robert Stephen Jones
@@ -43,12 +44,14 @@ badges:
 ---
 
 The 21 ancillary text files of the paper "Computation of Laplacian eigenvalues of two-dimensional shapes with
-dihedral symmetry" give the lowest Laplacian eigenvalues of planar shapes with n-fold dihedral symmetry, computed with
+dihedral symmetry" give the lowest Laplacian eigenvalues of planar shapes with n-fold dihedral symmetry, restricted to
+eigenfunctions that have the full dihedral symmetry, computed with
 the method of particular solutions and domain decomposition in arbitrary-precision arithmetic (Julia, Arb):
 
 - regular polygons with Dirichlet boundary condition: 649 polygons (n = 12 to 660), mostly to at least 980 digits by
   the file's own estimates (21 fall below, down to 801), with the coefficients of the 1/n expansion;
-- regular polygons with Neumann boundary condition: 456 polygons (n = 10 to 465), with estimated precision from 671 to
+- regular polygons with Neumann boundary condition: the lowest nonzero eigenvalue in the fully symmetric
+  sector (its limit for the disk is j_{1,1}^2, about 14.68), for 456 polygons (n = 10 to 465), with estimated precision from 671 to
   808 digits, with expansion coefficients;
 - regular star polygons {n,q} for q = 2, ..., 8 (expansion coefficients for q = 2, 3, 4);
 - smooth star shapes (two families) and hypocycloids (four files).

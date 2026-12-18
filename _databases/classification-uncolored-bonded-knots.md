@@ -14,8 +14,8 @@ format:
   - PDF
 num_objects: 30
 last_checked: 2026-12-17
-completeness: "Uncolored bonded knots and links with singularity number at most seven."
-short_description: "Classification of uncolored bonded knots, handcuff links and links with singularity number at most seven, a model for proteins with intramolecular bridges."
+completeness: "Prime uncolored bonded knots and links with singularity number at most seven, one representative of each mirror pair; connected sums of order 1 and 2 and disjoint unions are left out, connected sums of order 3 are kept."
+short_description: "Classification of prime uncolored bonded knots, handcuff links and links with singularity number at most seven, a model for proteins with intramolecular bridges."
 authors:
   - name: Matic Simonič
   - name: Boštjan Gabrovšek
@@ -36,5 +36,7 @@ library) and the data for the classification of the uncolored case: planar graph
 bonded knot diagrams, simplified by Reidemeister moves and distinguished by the Yamada polynomial.
 
 Up to seven singularities the companion paper finds 20 bonded knots, 6 bonded handcuff links and 4
-bonded links. The repository holds the intermediate lists for each step, the final lists of unique
+bonded links. These 30 are representatives: the classification covers prime objects in the paper's sense
+(connected sums of order 1 and 2 and disjoint unions are left out, connected sums of order 3 are kept) and
+lists one of each mirror pair, so the 20 chiral entries each stand for two types and 10 are achiral. The repository holds the intermediate lists for each step, the final lists of unique
 bonded knots as text and PDF, and a CSV table of invariants.

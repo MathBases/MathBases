@@ -22,7 +22,7 @@ end_date: 2020
 last_checked: 2026-12-17
 completeness: >
   Q-gonality of X1(N) exact for N <= 40 (lower bounds proved by Magma files) and upper bounds, each
-  witnessed by an explicit modular unit, for N <= 300. Low degree places (one per diamond orbit) for
+  witnessed by a function of that degree, for N <= 300 (an explicit modular unit for 4 <= N <= 300). Low degree places (one per diamond orbit) for
   N <= 60 from a probabilistic search aiming at all places of each degree d for which X1(N) has no
   function of degree d; for N = 37 and N > 40 orbits may be missing. For 60 < N <= 80 the aim is only one
   place for each such degree.
@@ -49,8 +49,9 @@ badges:
 Data accompanying Derickx and van Hoeij, "Gonality of the modular curve X1(N)", and van Hoeij's preprint
 "Low Degree Places on the Modular Curve X1(N)"; the file `Comments.html` in the directory explains them.
 
-- `gonality`: for N = 1..300, a modular unit of the lowest degree found by an LLL search, which gives the
-  Q-gonality for N <= 40 and an upper bound beyond.
+- `gonality`: for N = 4..300, a modular unit of the lowest degree found by an LLL search, which gives the
+  Q-gonality for N <= 40 and an upper bound beyond. For N = 1 the witness is the j-invariant (there is no
+  modular unit of degree 1), and for N = 2 and 3 a modular unit of degree 1 exists but is not written out.
 - `LowerBoundsGonality/`: Magma files and outputs proving the matching lower bounds for N <= 40 (N = 37 in
   its own sub-folder).
 - `LowDegreePlaces` (N <= 60) and `LowDegreePlaces_61_80`: non-cuspidal places of degrees for which no

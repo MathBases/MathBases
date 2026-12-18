@@ -11,7 +11,7 @@ format:
 num_objects: 17560
 end_date: 2013
 last_checked: 2026-12-17
-short_description: "A table of 17,560 number fields of degree 2 to 8 with their class number, Euclidean minimum, critical points and norm-Euclidean status."
+short_description: "A table of 17,560 number fields of degree 2 to 8 with their class number and norm-Euclidean status, and the Euclidean minimum and critical points for 3,727 of them."
 authors:
   - name: Pierre Lezowski
 badges:
@@ -21,8 +21,9 @@ badges:
 Pierre Lezowski's tables, built to study the norm-Euclideanity of number fields. The SQLite database
 behind the page holds 17,560 number fields of degrees 2 to 8, of which 15,675 are
 norm-Euclidean. For each field it records the signature, discriminant, class number, a defining
-polynomial, the Euclidean minimum (exact and approximate), and the number and list of critical points
-where the minimum is attained. A second table holds 840 fields of class number
+polynomial and norm-Euclidean status; for 3,727 of the fields it also gives the Euclidean minimum (exact and
+approximate) and the number and list of critical points where the minimum is attained, and for the other
+13,833 those columns are empty. A second table holds 840 fields of class number
 greater than one.
 
 The page was a search form over the database by signature, discriminant and class number. When checked

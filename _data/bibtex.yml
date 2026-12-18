@@ -913,7 +913,7 @@ doi:10.5281/zenodo.7745128: |-
     doi       = {10.5281/ZENODO.7745128},
     url       = {https://zenodo.org/record/7745128},
     author    = {{Rschwiebert}},
-    title     = {rschwiebert/dart_data: Release of version 23.03},
+    title     = {rschwiebert/dart\_data: Release of version 23.03},
     publisher = {Zenodo},
     year      = {2023},
     copyright = {Open Access}

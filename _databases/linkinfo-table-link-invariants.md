@@ -2,13 +2,17 @@
 authors:
 - homepage: https://livingst.pages.iu.edu
   name: Charles Livingston
-- homepage: https://people.vcu.edu/~moorea14/
+- homepage: "https://allisonhmoore.github.io"
   name: Allison Moore
+  orcid: "https://orcid.org/0000-0002-3266-9601"
 id: linkinfo-table-link-invariants
 location: https://knotinfo.org/linkinfo/
 title: 'LinkInfo: Table of Link Invariants'
 area:
 - geometric topology
+msc:
+- "57K10"
+- "57K14"
 compiled_by: computed
 access:
 - download
@@ -18,13 +22,20 @@ software:
 format:
 - images
 - Excel
+license: "MIT"
 mirrors:
 - https://linkinfo.sitehost.iu.edu/
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - knot invariant
 - knot theory
+- "Jones polynomial"
+- "HOMFLYPT polynomial"
+- "Khovanov polynomial"
+- "multivariable Alexander polynomial"
+- "linking matrix"
+- "hyperbolic volume"
 searchable: true
 badges:
 - citable

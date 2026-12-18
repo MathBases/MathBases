@@ -5,19 +5,29 @@ title: New modular non-hyperelliptic genus 3 curves
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G35"
+  - "14H45"
 compiled_by: computed
+license: "none"
 num_objects: 44
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: Table of new modular non-hyperelliptic genus-3 curves over Q (smooth plane quartics) with defining equations.
 authors:
   - name: Enrique González-Jiménez
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
+    orcid: "https://orcid.org/0000-0002-0469-5431"
 companion_papers:
   - "2602.17167"
 tags:
   - modular curves
   - plane quartics
+  - "X_1(N)"
+  - "Jacobian"
+  - "level"
+  - "abelian surfaces"
 completeness: "New modular non-hyperelliptic genus 3 curves found by searching levels N <= 10000 (case A, Q-simple Jacobian), N <= 4000 (case AE) and N <= 130000 (case EEE); not claimed to be complete."
 badges:
 - has_labels

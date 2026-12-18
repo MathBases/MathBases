@@ -18,15 +18,30 @@ access:
 format:
   - plain text
 date_added: 2025-06-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 title: The Multiply Perfect Numbers Page
+msc:
+- "11A25"
+- "11Y70"
+license: "none"
 searchable: true
 short_description: Records for multiply perfect numbers
 num_objects: 5932
 size: 1121000
 is_compressed: true
+version: "2022-12-31"
+version_date: 2022-12-31
 start_date: 1995
 completeness: "All 730 multiply perfect numbers below e^350 were found by exhaustive tree search (Flammenkamp, 2008). Beyond that bound nothing is proven: the site calls it extremely probable that all proper MPNs of abundancy at most 7 are known, marks abundancies 9 to 11 incomplete, and lists the infinitude of perfect numbers as a conjecture."
+contact_email: "achim@mathematik.uni-bielefeld.de"
+tags:
+- "multiperfect numbers"
+- "pluperfect numbers"
+- "k-fold perfect numbers"
+- "sum of divisors"
+- "abundancy"
+- "MPN"
+- "Mersenne primes"
 badges:
 - versioned
 - has_labels

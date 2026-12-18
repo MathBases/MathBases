@@ -4,24 +4,36 @@ location: "https://mgnbar.info/"
 title: The geometry of the moduli space of curves
 area:
   - algebraic geometry
+msc:
+  - "14H10"
+  - "14C15"
 kind: knowledge base
 compiled_by: curated
 license: CC-BY-4.0
 code_location: "https://github.com/pbelmans/mgnbar"
 doi: 10.5281/zenodo.21296960
+version: "1.0.0"
+version_date: 2026-07-10
+changelog: "https://github.com/pbelmans/mgnbar/releases"
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 searchable: true
 short_description: Interactive overview of what is known about the geometry of the moduli spaces of stable n-pointed genus-g curves and their interiors.
 authors:
   - name: Ignacio Barros
     homepage: "https://sites.google.com/view/ibarros/home"
+    orcid: "https://orcid.org/0000-0002-7729-9413"
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
 tags:
   - moduli spaces
-  - curves
   - kodaira dimension
+  - "M_g,n"
+  - "tautological ring"
+  - "Chow ring"
+  - "stable curves"
+  - "point counts"
 badges:
 - citable3
 - versioned

@@ -4,6 +4,10 @@ location: "https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/"
 title: Bordeaux number field tables (nftables)
 area:
   - number theory
+msc:
+  - "11R29"
+  - "11R21"
+  - "11Y40"
 compiled_by: computed
 access:
   - download
@@ -21,21 +25,27 @@ is_compressed: true
 start_date: 1995
 end_date: 2008
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: "The corrected Bordeaux ('megrez') tables of 1.15 million number fields of degrees 2-7, with discriminant, defining polynomial, class number and class group."
 authors:
   - name: Henri Cohen
     homepage: "https://www.math.u-bordeaux.fr/~hecohen/"
+    orcid: "https://orcid.org/0000-0003-0000-6296"
   - name: Francisco Diaz y Diaz
-    homepage: "https://www.math.u-bordeaux.fr/~frdiazyd/"
+    homepage: "http://web.archive.org/web/20250215225827/https://www.math.u-bordeaux.fr/~frdiazyd/"
   - name: Michel Olivier
     homepage: "https://www.math.u-bordeaux.fr/~molivier/"
   - name: Karim Belabas
     homepage: "https://www.math.u-bordeaux.fr/~kbelabas/"
+    orcid: "https://orcid.org/0000-0002-8237-7500"
 tags:
   - number fields
   - class groups
   - discriminants
+  - "megrez"
+  - "class number"
+  - "signature"
+  - "defining polynomials"
 completeness: "Number fields of degree 2 to 7, one table per signature, with discriminant bounds from |disc| < 2*10^5 (T60) to < 1.5*10^8 (T77), 1,153,447 fields in all; the README does not state a completeness claim."
 badges:
 - versioned2

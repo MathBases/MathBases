@@ -4,24 +4,33 @@ location: "https://math.mit.edu/~primegaps/"
 title: Narrow admissible tuples
 area:
   - number theory
+msc:
+  - "11N05"
+  - "11N35"
 kind: record table
 compiled_by: community
 format:
   - plain text
+license: "none"
 num_objects: 4999
 start_date: 2013
 end_date: 2019
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 searchable: true
 short_description: Database of the narrowest known admissible k-tuples for every k from 2 to 5000.
+contact_email: "drew@math.mit.edu"
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 tags:
   - prime gaps
-  - admissible tuples
   - polymath
+  - "bounded gaps between primes"
+  - "Polymath8"
+  - "k-tuples"
+  - "diameter"
 badges:
 - downloadable
 - provenance

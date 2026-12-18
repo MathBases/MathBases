@@ -4,8 +4,9 @@ authors:
   name: Yoshitake Matsumoto
 - homepage: http://www.is.chs.nihon-u.ac.jp/moriyama/
   name: Sonoko Moriyama
+  orcid: "https://orcid.org/0000-0003-3358-7779"
 - name: Hiroshi Imai
-- homepage: https://www.researchgate.net/scientific-contributions/7303453_David_Bremner
+- homepage: "https://www.cs.unb.ca/~bremner/"
   name: David Bremner
 id: matroids
 location: https://pypi.org/project/matroid-database/
@@ -26,11 +27,20 @@ mirrors:
 - https://github.com/gmou3/matroid-database
 - http://web.archive.org/web/20221128054737/https://www-imai.is.s.u-tokyo.ac.jp/~ymatsu/matroid/index.html
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: "Python package holding the Matsumoto–Moriyama–Imai–Bremner database of small matroids, retrieved from its original Tokyo site."
-tags:
-- matroid
 title: Database of Matroids
+msc:
+- "05B35"
+- "52C40"
+version: "0.3"
+version_date: 2024-03-26
+changelog: "https://github.com/gmou3/matroid-database/releases"
+tags:
+- "oriented matroids"
+- "non-orientable matroids"
+- "incidence geometry"
+- "bases"
 badges:
 - versioned
 - downloadable

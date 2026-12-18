@@ -54,7 +54,7 @@ classes: index-page
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
             {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
-            <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
+            <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-badges="{{ p.badges | join: ' ' }}" data-n="{{ p.num_objects }}">
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}
                 <td data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">

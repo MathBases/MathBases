@@ -4,6 +4,9 @@ location: "https://doi.org/10.5281/zenodo.25042264"
 title: "All primitive solutions of X^3+Y^3=A^4+B^4 with max(A,B) <= 5*10^7"
 area:
   - number theory
+msc:
+  - "11D41"
+  - "11Y50"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +18,10 @@ num_objects: 22209
 size: 2100000
 is_compressed: true
 code_location: "https://github.com/cavedave/diophantine"
+version: "v1"
+version_date: 2026-12-10
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 mirrors:
   - "https://github.com/cavedave/diophantine/tree/main/results"
 completeness: >
@@ -29,6 +34,9 @@ authors:
 references:
   - paper: "S. S. Wagstaff, Jr. Equal Sums of Two Distinct Like Powers. J. Integer Sequences 25 (2022)."
   - arxiv: "2402.06567"
+tags:
+  - "equal sums of like powers"
+  - "Diophantine equations"
 badges:
   - citable2
   - versioned

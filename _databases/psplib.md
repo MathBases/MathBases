@@ -4,6 +4,9 @@ location: "https://www.om-db.wi.tum.de/psplib/"
 title: "PSPLIB: Project Scheduling Problem Library"
 area:
   - optimization and control
+msc:
+  - "90B35"
+  - "90-11"
 kind: record table
 compiled_by:
   - computed
@@ -13,9 +16,10 @@ access:
 format:
   - plain text
   - JSON
+license: "none"
 num_objects: 14592
 num_datasets: 2
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Single-mode RCPSP sets j30, j60, j90 (480 instances each) and j120 (600);
   multi-mode MRCPSP sets of 480 to 640 instances each. Per set, the number of
@@ -23,9 +27,20 @@ completeness: >
 short_description: "Benchmark instances for resource-constrained project scheduling problems (single-mode RCPSP and multi-mode MRCPSP), with optimal solutions, best heuristic solutions and lower bounds."
 authors:
   - name: Rainer Kolisch
+    homepage: "https://www.professoren.tum.de/en/kolisch-rainer"
+    orcid: "https://orcid.org/0000-0002-8001-3009"
   - name: Arno Sprecher
 companion_papers:
   - "10.1016/S0377-2217(96)00170-1"
+tags:
+  - "RCPSP"
+  - "MRCPSP"
+  - "resource-constrained project scheduling"
+  - "ProGen"
+  - "multi-mode"
+  - "makespan"
+  - "benchmark instances"
+  - "operations research"
 badges:
   - downloadable2
   - content_documentation

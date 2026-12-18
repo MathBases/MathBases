@@ -4,19 +4,27 @@ location: "http://www.primenumbers.net/prptop/prptop.php"
 title: "PRP Records"
 area:
   - number theory
+msc:
+  - "11Y11"
+  - "11A41"
 kind: record table
 compiled_by: community
 access:
   - search
 searchable: true
-num_objects: 303567
-start_date: 2000
+num_objects: 303576
+start_date: 2000-10-26
 verification: heuristic
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Henri and Renaud Lifchitz's database of the largest known probable primes, with form, number of digits, discoverer and date."
 authors:
   - name: Henri Lifchitz
   - name: Renaud Lifchitz
+tags:
+  - "probable primes"
+  - "primality testing"
+  - "repunits"
 badges:
   - content_documentation
   - provenance

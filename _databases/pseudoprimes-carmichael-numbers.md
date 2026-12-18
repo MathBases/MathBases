@@ -4,6 +4,9 @@ location: "http://www.chalcedon.demon.co.uk/rgep/carpsp.html"
 title: "Pseudoprimes and Carmichael numbers (Richard Pinch)"
 area:
   - number theory
+msc:
+  - "11A51"
+  - "11Y11"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,14 +16,16 @@ format:
   - plain text
   - PostScript
   - PDF
+license: "none"
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20200219204240/http://www.chalcedon.demon.co.uk:80/rgep/carpsp.html"
   - "http://web.archive.org/web/20200214112714/http://www.chalcedon.demon.co.uk:80/rgep/cartable.html"
+  - "https://doi.org/10.5281/zenodo.13755235"
 related:
   - id: carmichael-numbers-up-1021
     relation: overlaps
-end_date: 2008
+end_date: 2024-09-12
 last_checked: 2026-12-17
 completeness: >
   The computations cover all Carmichael numbers up to 10^21 and all base-2 Fermat pseudoprimes up to
@@ -28,11 +33,15 @@ completeness: >
 short_description: "Richard Pinch's page of counts, statistics and lists of Carmichael numbers up to 10^21 and base-2 pseudoprimes up to 10^13, with the papers describing the computations."
 authors:
   - name: Richard G. E. Pinch
+    homepage: "http://www.chalcedon.co.uk/rgep/"
+    orcid: "https://orcid.org/0000-0002-4370-5882"
 companion_papers:
   - "math/9803082"
-references:
-  - paper: "R. G. E. Pinch. The Carmichael numbers up to 10^15. Math. Comp. 61 (1993), no. 203, 381-391."
-  - paper: "R. G. E. Pinch. The pseudoprimes up to 10^13. ANTS-IV, Lecture Notes in Computer Science 1838 (2000), 459-474."
+  - "10.1090/S0025-5718-1993-1202611-7"
+  - "10.1007/10722028_30"
+tags:
+  - "Fermat pseudoprimes"
+  - "primality testing"
 badges:
   - content_documentation
   - completeness_guarantee

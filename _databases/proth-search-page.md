@@ -4,16 +4,31 @@ location: "http://www.prothsearch.com/"
 title: "Proth Search Page"
 area:
   - number theory
+msc:
+  - "11A41"
+  - "11Y05"
+  - "11Y11"
 kind: collection
 compiled_by: curated
 format:
   - HTML
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Wilfrid Keller's tables of primes k*2^n+1 and k*2^n-1, factors of Fermat and generalized Fermat numbers, and the status of the Sierpinski and Riesel problems, Brier numbers and Cullen and Woodall primes."
 authors:
   - name: Wilfrid Keller
+    homepage: "http://www.prothsearch.com/WKeller.html"
   - name: Ray Ballinger
+tags:
+  - "Proth primes"
+  - "Fermat numbers"
+  - "generalized Fermat numbers"
+  - "Sierpinski problem"
+  - "Riesel problem"
+  - "Cullen primes"
+  - "Woodall primes"
+  - "Brier numbers"
 badges:
   - content_documentation
   - provenance

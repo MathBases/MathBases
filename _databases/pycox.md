@@ -5,21 +5,37 @@ title: "PyCox"
 area:
   - representation theory
   - group theory
+msc:
+  - "20F55"
+  - "20C08"
+  - "20C40"
 kind: tool
 compiled_by: computed
 software:
   - Python
   - SageMath
 license: GPL-3.0-or-later
+version: "1r6p180"
+version_date: 2014-01-27
+changelog: "https://github.com/geckmf/PyCox/blob/main/chv1r6180.py"
 start_date: 2011
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A Python version of parts of the GAP-CHEVIE package for finite Coxeter groups and Iwahori-Hecke algebras."
 authors:
   - name: Meinolf Geck
+    homepage: "https://pnp.mathematik.uni-stuttgart.de/idsr/idsr1/geckmf/"
 companion_papers:
   - "10.1112/S1461157012001064"
 references:
   - doi: "10.1090/mcom/2963"
+tags:
+  - "Coxeter groups"
+  - "Iwahori-Hecke algebras"
+  - "CHEVIE"
+  - "Kazhdan-Lusztig cells"
+  - "Weyl groups"
+  - "character tables"
+  - "Schur elements"
 badges:
   - versioned
   - has_license2

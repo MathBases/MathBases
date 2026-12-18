@@ -4,24 +4,39 @@ location: "https://www.qbflib.org/"
 title: "QBFLIB"
 area:
   - logic
+msc:
+  - "03B70"
+  - "68T20"
 kind: dataset
 compiled_by: community
 access:
   - download
 format:
   - plain text
+license: "none"
 size: 10035622919
 is_compressed: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The Quantified Boolean Formulas satisfiability library: more than 13,000 QBF instances, with lists of solvers and the datasets of the QBFEVAL evaluations."
 contact_email: info@qbflib.org
 authors:
   - name: Enrico Giunchiglia
+    orcid: "https://orcid.org/0000-0001-5758-2556"
   - name: Massimo Narizzano
+    orcid: "https://orcid.org/0000-0002-0268-4843"
   - name: Luca Pulina
+    orcid: "https://orcid.org/0000-0003-0258-3222"
   - name: Armando Tacchella
+    orcid: "https://orcid.org/0000-0001-9487-331X"
 references:
-  - paper: "M. Narizzano, L. Pulina, A. Tacchella. The QBFEVAL web portal. Logics in Artificial Intelligence (JELIA 2006), 494-497."
+  - doi: 10.1007/11853886_45
+tags:
+  - "QBF"
+  - "quantified Boolean formulas"
+  - "satisfiability"
+  - "QSAT"
+  - "QBFEVAL"
+  - "PSPACE"
 badges:
   - citable
   - downloadable3

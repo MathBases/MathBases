@@ -6,6 +6,9 @@ area:
   - number theory
   - combinatorics
   - mathematics education
+msc:
+  - "00A08"
+  - "97U40"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -15,8 +18,14 @@ format:
   - HTML
 license: CC-BY-NC-SA-4.0
 num_objects: 1023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A series of computational mathematics problems that need both mathematical insight and programming to solve, with counts of solvers."
+tags:
+  - "programming problems"
+  - "recreational mathematics"
+  - "puzzles"
+  - "algorithms"
+  - "competitive programming"
 badges:
   - has_labels
   - has_license

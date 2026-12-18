@@ -6,6 +6,9 @@ ascii_name: "Zadachi (problems.ru)"
 area:
   - mathematics education
   - general mathematics
+msc:
+  - "97U40"
+  - "00A07"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -23,8 +26,15 @@ authors:
     type: organization
     homepage: "https://mccme.ru/"
 start_date: 2004
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Russian-language database of school olympiad and math-circle problems with solutions, catalogued by topic, method, source and author."
+tags:
+  - "olympiad problems"
+  - "math circles"
+  - "competition problems"
+  - "solutions"
+  - "school mathematics"
+  - "MCCME"
 badges:
   - has_labels
   - has_license

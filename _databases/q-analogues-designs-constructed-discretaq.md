@@ -4,15 +4,29 @@ location: "http://www.algorithm.uni-bayreuth.de/en/research/qdiscreta/index.html
 title: "DISCRETAQ: constructed q-analogs of designs"
 area:
   - combinatorics
+msc:
+  - "05B05"
+  - "51E20"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
+code_location: "http://www.algorithm.uni-bayreuth.de/en/research/qdiscreta/discretaq2003.tar"
 end_date: 2004
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "q-analogs of 2- and 3-designs over GF(2) constructed with Singer cycle and normaliser groups, with the DISCRETAQ program used to find them."
 authors:
   - name: Michael Braun
+companion_papers:
+  - "10.1007/s10623-003-4194-z"
+tags:
+  - "subspace designs"
+  - "designs over finite fields"
+  - "Kramer-Mesner matrix"
+  - "Singer cycle"
+  - "t-designs"
+  - "automorphism groups"
 badges:
   - has_code
   - content_documentation

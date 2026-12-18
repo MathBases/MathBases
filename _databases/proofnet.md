@@ -5,6 +5,9 @@ title: "ProofNet"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "68T50"
 kind: dataset
 compiled_by: curated
 access:
@@ -20,18 +23,30 @@ code_location: "https://github.com/zhangir-azerbayev/ProofNet"
 start_date: 2022
 mirrors:
   - "https://huggingface.co/datasets/hoskinson-center/proofnet"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark of 371 undergraduate textbook theorems, each with a natural-language statement and proof and a Lean 3 formal statement"
 authors:
   - name: Zhangir Azerbayev
     homepage: "https://zhangir-azerbayev.github.io/"
   - name: Bartosz Piotrowski
   - name: Hailey Schoelkopf
+    homepage: "https://haileyschoelkopf.github.io/"
   - name: Edward W. Ayers
+    homepage: "https://www.edayers.com/"
   - name: Dragomir Radev
+    homepage: "https://www.cs.yale.edu/homes/radev/"
   - name: Jeremy Avigad
+    homepage: "https://www.andrew.cmu.edu/user/avigad/"
+    orcid: "https://orcid.org/0000-0003-1275-315X"
 companion_papers:
   - "2302.12433"
+tags:
+  - "autoformalization"
+  - "formal theorem proving"
+  - "benchmark"
+  - "undergraduate mathematics"
+  - "large language models"
+  - "textbook exercises"
 badges:
   - citable
   - downloadable2

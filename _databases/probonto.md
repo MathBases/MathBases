@@ -5,6 +5,9 @@ title: "ProbOnto"
 area:
   - probability
   - statistics
+msc:
+  - "60E05"
+  - "62E10"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -14,20 +17,34 @@ format:
   - RDF
   - PDF
 license: CC-BY-4.0
+version: "2.5"
+version_date: 2017-01-16
+changelog: "https://sites.google.com/site/probonto/news"
 end_date: 2018
 mirrors:
   - "https://github.com/probonto/ontology"
   - "https://www.ebi.ac.uk/ols4/ontologies/probonto"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Ontology and knowledge base of probability distributions and their parameterisations, with density, distribution and hazard functions, moments, and relationships and re-parameterisation formulas between them."
 authors:
   - name: Maciej J. Swat
   - name: Pierre Grenon
+    orcid: "https://orcid.org/0000-0003-4614-562X"
   - name: Sarala Wimalaratne
+    orcid: "https://orcid.org/0000-0002-5355-2576"
 companion_papers:
   - "10.1093/bioinformatics/btw170"
 references:
   - url: "https://en.wikipedia.org/wiki/ProbOnto"
+tags:
+  - "probability distributions"
+  - "ontology"
+  - "knowledge base"
+  - "PharmML"
+  - "pharmacometrics"
+  - "reparameterisation"
+  - "hazard function"
+  - "moments"
 badges:
   - versioned
   - downloadable

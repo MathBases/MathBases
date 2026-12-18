@@ -5,6 +5,9 @@ title: "The Putnam Archive"
 area:
   - mathematics education
   - general mathematics
+msc:
+  - "97U40"
+  - "00A07"
 kind: collection
 compiled_by: curated
 audience:
@@ -19,11 +22,25 @@ start_date: 1985
 authors:
   - name: Kiran Kedlaya
     homepage: "https://kskedlaya.org/"
+    orcid: "https://orcid.org/0000-0001-8700-8758"
   - name: Manjul Bhargava
+    homepage: "https://www.math.princeton.edu/people/manjul-bhargava"
   - name: Lenhard Ng
-last_checked: 2026-12-17
+    homepage: "https://sites.math.duke.edu/~ng/"
+    orcid: "https://orcid.org/0000-0002-2443-5696"
+last_checked: 2026-12-18
 completeness: "Problems for every competition from 1985 to 2026, solutions from 1995 on; results summaries for most years."
 short_description: "Unofficial archive of William Lowell Putnam Competition problems, solutions and results from 1985 to the present."
+references:
+  - doi: 10.1090/prb/033
+  - doi: 10.1090/prb/037
+tags:
+  - "William Lowell Putnam Mathematical Competition"
+  - "competition problems"
+  - "solutions"
+  - "undergraduate"
+  - "MAA"
+  - "problem solving"
 badges:
   - downloadable
   - has_license

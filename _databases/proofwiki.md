@@ -4,6 +4,8 @@ location: "https://proofwiki.org/wiki/Main_Page"
 title: "ProofWiki"
 area:
   - general mathematics
+msc:
+  - "00A05"
 kind: knowledge base
 compiled_by: community
 audience:
@@ -15,8 +17,14 @@ searchable: true
 format:
   - HTML
 license: CC-BY-SA-3.0
-last_checked: 2026-12-17
+start_date: 2008-04
+last_checked: 2026-12-18
 short_description: "A wiki of mathematical definitions and fully written-out proofs, cross-linked to the results they use."
+tags:
+  - "proofs"
+  - "definitions"
+  - "axioms"
+  - "wiki"
 badges:
   - has_license2
   - content_documentation

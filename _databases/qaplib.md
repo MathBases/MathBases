@@ -5,6 +5,10 @@ title: "QAPLIB - A Quadratic Assignment Problem Library"
 area:
   - optimization and control
   - combinatorics
+msc:
+  - "90C27"
+  - "90B80"
+  - "90-11"
 kind: record table
 compiled_by: curated
 access:
@@ -14,20 +18,33 @@ format:
 verification:
   - proven
   - heuristic
+license: "none"
 num_objects: 136
 start_date: 1991
 end_date: 2011
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Test instances of the quadratic assignment problem with best known solutions, optimality status and lower bounds."
 authors:
   - name: Rainer E. Burkard
   - name: Eranda Çela
+    homepage: "https://tugraz.elsevierpure.com/en/persons/31ef4404-52cd-4d9f-82bf-157d6758422c"
+    orcid: "https://orcid.org/0000-0002-5099-8804"
   - name: Stefan E. Karisch
   - name: Franz Rendl
+    orcid: "https://orcid.org/0000-0003-1578-9414"
   - name: Peter Hahn
   - name: Miguel F. Anjos
+    homepage: "https://www.miguelanjos.com/"
+    orcid: "https://orcid.org/0000-0002-8258-9116"
 companion_papers:
   - "10.1023/A:1008293323270"
+  - "10.1016/0377-2217(91)90197-4"
+tags:
+  - "QAP"
+  - "lower bounds"
+  - "branch and bound"
+  - "benchmark instances"
+  - "combinatorial optimization"
 badges:
   - downloadable3
   - content_documentation2

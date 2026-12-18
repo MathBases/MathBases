@@ -287,8 +287,8 @@
 
         // On this page the masthead's Random button picks among the rows the
         // filters and search box leave (with none left it keeps /random). The
-        // pick goes onto the href before any click, so new-tab, middle and
-        // context-menu clicks open it too.
+        // pick lives on the href, redrawn with the results and re-rolled on
+        // each press, so new-tab, middle and context-menu opens use it too.
         const randomEl = document.getElementById('random-entry');
         if (randomEl) {
             const fallback = randomEl.getAttribute('href');
@@ -297,6 +297,7 @@
                     .map(tr => tr.querySelector('.entry-details')).filter(Boolean);
                 randomEl.href = links.length ? links[Math.floor(Math.random() * links.length)].href : fallback;
             };
+            table.on('draw', pick);
             randomEl.addEventListener('pointerdown', pick);
             randomEl.addEventListener('keydown', function (e) { if (e.key === 'Enter') { pick(); } });
         }

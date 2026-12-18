@@ -3,6 +3,11 @@
 Changes to the front-matter fields of `_databases` entries (`template.md`,
 `validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
 
+## 2026-12-18
+
+- Added `license: none`, for a database that states no terms. A missing `license` now
+  means only that nobody has checked. An entry with `none` cannot claim `has_license`.
+
 ## 2026-12-17
 
 - Added `doi`, the dataset's own DOI. DOIs previously listed under `mirrors` moved here.

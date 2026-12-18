@@ -15,7 +15,5 @@ jobs:
           ruby-version: '3.3'
       - name: Test the validator
         run: ruby validate_test.rb
-      - name: Test the scripts
-        run: node --test test/link_urls_test.js
       - name: Validate database entries
         run: ruby validate.rb

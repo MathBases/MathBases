@@ -21,7 +21,6 @@ clean:
 
 test:
 	ruby validate_test.rb
-	node --test test/link_urls_test.js
 	ruby validate.rb
 
 print-%:

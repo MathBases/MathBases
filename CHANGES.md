@@ -5,7 +5,7 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-17
 
-- Added `badge_evidence`, a note of at most 255 characters per badge on where its evidence is.
+- Added `badge_evidence`, a note of at most 255 characters per badge on where its evidence is. It is for reviewers and is not shown on the site.
 - Added `doi`, the dataset's own DOI. DOIs previously listed under `mirrors` moved here.
 - Added `version`, `version_date` and `changelog` for the database's current release.
 - Added `date_added`, backfilled from the repository history.

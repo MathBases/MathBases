@@ -59,6 +59,7 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
   - name: The Favorite Database collaboration
     type: organization # OPTIONAL, for a collaboration, team or institution; individual people need no type
 companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv identifiers or DOIs
+  # The index labels them alpha-style (Ked17) from _data/ref_labels.yml; run `ruby bin/gen_ref_labels.rb` to add new ones.
   - "9999.54321"
   - "10.0000/0000"
 references: # OPTIONAL, anything else worth citing; include as many as you like

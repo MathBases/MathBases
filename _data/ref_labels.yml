@@ -1,0 +1,289 @@
+---
+arxiv:0807.0468:
+  label: BDJ+08
+  cite: Robert L. Benedetto, Benjamin Dickman, Sasha Joseph et al. Computing points
+    of small height for cubic polynomials. 2008
+arxiv:0909.1744:
+  label: Wei09
+  cite: Rainer Weissauer. The trace of Hecke operators on the space of classical holomorphic
+    Siegel modular forms of genus two. 2009
+arxiv:0909.4625:
+  label: BRT09
+  cite: Benjamin A. Burton, J. Hyam Rubinstein, Stephan Tillmann. The Weber-Seifert
+    dodecahedral space is non-Haken. 2009
+arxiv:1001.0402:
+  label: BLS10
+  cite: Reinier Broker, Kristin Lauter, Andrew V. Sutherland. Modular polynomials
+    via isogeny volcanoes. 2010
+arxiv:1301.5672:
+  label: BOS13
+  cite: Jan Hendrik Bruinier, Ken Ono, Andrew V. Sutherland. Class polynomials for
+    nonholomorphic modular functions. 2013
+arxiv:1302.2698:
+  label: JMÖ+13
+  cite: Mohammadreza Jooyandeh, Brendan D. McKay, Patric R. J. Östergård et al. Planar
+    Hypohamiltonian Graphs on 40 Vertices. 2013
+arxiv:1303.1832:
+  label: GHL13
+  cite: James Gray, Alexander S. Haupt, Andre Lukas. All Complete Intersection Calabi-Yau
+    Four-Folds. 2013
+arxiv:1306.4820:
+  label: CL13
+  cite: Thomas Connor, Dimitri Leemans. An Atlas of subgroup lattices of finite almost
+    simple groups. 2013
+arxiv:1311.7077:
+  label: BG13
+  cite: 'Michael A. Bennett, Amir Ghadermarzi. Mordell''s equation : a classical approach.
+    2013'
+arxiv:1312.0491:
+  label: BCH+13
+  cite: Robert L. Benedetto, Ruqian Chen, Trevor Hyde et al. Small dynamical heights
+    for quadratic polynomials and rational functions. 2013
+arxiv:1404.0266:
+  label: JR14
+  cite: John W. Jones, David P. Roberts. A database of number fields. 2014
+arxiv:1405.2073:
+  label: GHL14
+  cite: James Gray, Alexander S. Haupt, Andre Lukas. Topological Invariants and Fibration
+    Structure of Complete Intersection Calabi-Yau Four-Folds. 2014
+arxiv:1411.1418:
+  label: AGH+14
+  cite: 'Ross Altman, James Gray, Yang-Hui He et al. A Calabi-Yau Database: Threefolds
+    Constructed from the Kreuzer-Skarke List. 2014'
+arxiv:1508.02531:
+  label: Fir15
+  cite: Moritz Firsching. Realizability and inscribability for simplicial polytopes
+    via nonlinear optimization. 2015
+arxiv:1605.06079:
+  label: KM16
+  cite: Rafael von Känel, Benjamin Matschke. Solving S-unit, Mordell, Thue, Thue-Mahler
+    and generalized Ramanujan-Nagell equations via Shimura-Taniyama conjecture. 2016
+arxiv:1608.04158:
+  label: WP16
+  cite: Steve Wilson, Primož Potočnik. Recipes for Edge-Transitive Tetravalent Graphs.
+    2016
+arxiv:1706.09070:
+  label: AHJN17
+  cite: Ross Altman, Yang-Hui He, Vishnu Jejjala, Brent D. Nelson. New Large Volume
+    Solutions. 2017
+arxiv:1708.03750:
+  label: Koh17
+  cite: Jukka Kohonen. Generating modular lattices of up to 30 elements. 2017
+arxiv:1708.06298:
+  label: HESG17
+  cite: Felix Huber, Christopher Eltschka, Jens Siewert, Otfried Gühne. Bounds on
+    absolutely maximally entangled states from shadow inequalities, and the quantum
+    MacWilliams identity. 2017
+arxiv:1711.02936:
+  label: Paf17
+  cite: 'Andreas Paffenholz. polyDB: A Database for Polytopes and Related Objects.
+    2017'
+arxiv:1711.03513:
+  label: BEGY17
+  cite: Juliette Bruce, Daniel Erman, Steve Goldstein, Jay Yang. Conjectures and computations
+    about Veronese syzygies. 2017
+arxiv:1712.07861:
+  label: DHM17
+  cite: Gauvain Devillez, Pierre Hauweele, Hadrien Mélot. PHOEG Helps Obtaining Extremal
+    Graphs. 2017
+arxiv:1803.05205:
+  label: Fir18
+  cite: Moritz Firsching. The complete enumeration of 4-polytopes and 3-spheres with
+    nine vertices. 2018
+arxiv:1907.07848:
+  label: JKM19
+  cite: 'John Jasper, Emily J. King, Dustin G. Mixon. Game of Sloanes: Best known
+    packings in complex projective space. 2019'
+arxiv:1908.08447:
+  label: AGZ19
+  cite: K. T. Arasu, Daniel M. Gordon, Yiran Zhang. New Nonexistence Results on Circulant
+    Weighing Matrices. 2019
+arxiv:2109.13117:
+  label: BR21
+  cite: Robert R. Bruner, John Rognes. The cohomology of the mod 2 Steenrod algebra.
+    2021
+arxiv:2111.03078:
+  label: ACGN21
+  cite: Ross Altman, Jonathan Carifio, Xin Gao, Brent Nelson. Orientifold Calabi-Yau
+    Threefolds with Divisor Involutions and String Landscape. 2021
+arxiv:2210.17253:
+  label: CDG22
+  cite: 'Kris Coolsaet, Sven D''hondt, Jan Goedgebeur. House of Graphs 2.0: a database
+    of interesting graphs and more. 2022'
+arxiv:2212.10630:
+  label: Gor22
+  cite: Daniel M. Gordon. Signed Difference Sets. 2022
+arxiv:2409.06086:
+  label: Coh24
+  cite: Henri Cohen. A Database of Continued Fractions of Polynomial Type. 2024
+arxiv:2501.14924:
+  label: Gor25
+  cite: Daniel M. Gordon. Cyclic relative difference sets and circulant weighing matrices.
+    2025
+arxiv:2501.16779:
+  label: TTY25
+  cite: 'Terence Tao, Tim Trudgian, Andrew Yang. New exponent pairs, zero density
+    estimates, and zero additive energy estimates: a systematic approach. 2025'
+arxiv:2504.06901:
+  label: GSG25
+  cite: Bartosz Ambrozy Gren, Joanna Ida Sulkowska, Boštjan Gabrovšek. Classification
+    of algebraic tangles. 2025
+arxiv:2506.19768:
+  label: DBD+25
+  cite: Valentin Dusollier, Sébastien Bonte, Gauvain Devillez et al. Complete polyhedral
+    description of chemical graphs of maximum degree at most 3. 2025
+arxiv:2511.20249:
+  label: BDD+25
+  cite: 'Sébastien Bonte, Gauvain Devillez, Valentin Dusollier et al. ChemicHull:
+    an online tool for determining extremal chemical graphs of maximum degree at most
+    3 for any degree-based topological indices. 2025'
+arxiv:2512.07087:
+  label: BBB+25
+  cite: 'Matthew Bolan, Joachim Breitner, Jose Brox et al. The Equational Theories
+    Project: Advancing Collaborative Mathematical Research at Scale. 2025'
+arxiv:2602.17167:
+  label: GO26
+  cite: Enrique González-Jiménez, Roger Oyono. Non-hyperelliptic modular curves of
+    genus 3. 2026
+arxiv:2603.27242:
+  label: BDDM26
+  cite: 'Sébastien Bonte, Gauvain Devillez, Valentin Dusollier, Hadrien Mélot. PHOEG:
+    an online tool for discovery and education in extremal graph theory. 2026'
+arxiv:2606.11484:
+  label: AF26
+  cite: Victor V. Albert, Philippe Faist. Handbook of Error-Correcting Codes. 2026
+arxiv:2611.26727:
+  label: Hut26
+  cite: 'Benjamin Hutz. Dynabase: A Database of Extreme Examples in Arithmetic Dynamics.
+    2026'
+arxiv:hep-th/0002240:
+  label: KS00
+  cite: Maximilian Kreuzer, Harald Skarke. Complete classification of reflexive polyhedra
+    in four dimensions. 2000
+arxiv:math/0005104:
+  label: MP00
+  cite: Bruno Martelli, Carlo Petronio. 3-Manifolds with complexity at most 9. 2000
+arxiv:math/0105232:
+  label: GG01
+  cite: Enrique Gonzalez-Jimenez, Josep Gonzalez. Modular Curves Of Genus 2. 2001
+arxiv:math/0209214:
+  label: DT02
+  cite: 'Nathan M Dunfield, William P Thurston. The virtual Haken conjecture: Experiments
+    and examples. 2002'
+arxiv:math/0211394:
+  label: BGGP02
+  cite: Matthew Baker, Enrique Gonzalez-Jimenez, Josep Gonzalez, Bjorn Poonen. Finiteness
+    results for modular curves of genus at least 2. 2002
+arxiv:math/0211425:
+  label: FMP02
+  cite: Roberto Frigerio, Bruno Martelli, Carlo Petronio. Small hyperbolic 3-manifolds
+    with geodesic boundary. 2002
+arxiv:math/0508271:
+  label: CD05
+  cite: Frank Calegari, Nathan M Dunfield. Automorphic forms and rational homology
+    3--spheres. 2005
+doi:10.1002/jcd.3180030404:
+  label: GPK95
+  cite: Daniel M. Gordon, Oren Patashnik, Greg Kuperberg. New constructions for covering
+    designs. 1995
+doi:10.1007/3-540-45455-1_15:
+  label: GGG02
+  cite: Enrique González-Jiménez, Josep González, Jordi Guàrdia. Computations on Modular
+    Jacobian Surfaces. 2002
+doi:10.1007/978-3-319-58961-9_12:
+  label: CFSV17
+  cite: 'Vincenzo Carletti, Pasquale Foggia, Alessia Saggese, Mario Vento. Introducing
+    VF3: A New Algorithm for Subgraph Isomorphism. 2017'
+doi:10.1007/978-3-540-24847-7_22:
+  label: JR04
+  cite: John W. Jones, David P. Roberts. Nonic 3-adic Fields. 2004
+doi:10.1007/978-3-540-37634-7_13:
+  label: Gra07
+  cite: Markus Grassl. Searching for linear codes with large minimum distance. 2007
+doi:10.1007/s00010-006-2843-9:
+  label: LV06
+  cite: Dimitri Leemans, Laurence Vauthier. An atlas of abstract regular polytopes
+    for small groups. 2006
+doi:10.1007/s00180-015-0594-6:
+  label: DSP+15
+  cite: 'Ivo D. Dinov, Kyle Siegrist, Dennis K. Pearl et al. Probability Distributome:
+    a web computational infrastructure for exploring the properties, interrelations,
+    and applications of probability distributions. 2015'
+doi:10.1007/s00283-025-10467-1:
+  label: Des25
+  cite: 'Sloan Evans Despeaux. The Educational Times and woollymathematics.com: Gateways
+    to a Dynamic Mathematical Problem-Solving Community from the Past. 2025'
+doi:10.1007/s00454-011-9388-y:
+  label: MMIB11
+  cite: Yoshitake Matsumoto, Sonoko Moriyama, Hiroshi Imai, David Bremner. Matroid
+    Enumeration for Incidence Geometry. 2011
+doi:10.1007/s10801-026-01515-w:
+  label: Gor26
+  cite: Daniel M. Gordon. Cyclic relative difference sets and circulant weighing matrices.
+    2026
+doi:10.1007/s10998-006-0028-x:
+  label: Har06
+  cite: Michael I. Hartley. An Atlas of Small Regular Abstract Polytopes. 2006
+doi:10.1007/s44207-026-00011-0:
+  label: SBD+26
+  cite: 'Matthew W. Scroggs, Pablo D. Brubeck, Joseph P. Dean et al. DefElement: an
+    encyclopedia of finite element definitions. 2026'
+doi:10.1016/j.dam.2012.07.018:
+  label: BCGM13
+  cite: 'Gunnar Brinkmann, Kris Coolsaet, Jan Goedgebeur, Hadrien Mélot. House of
+    Graphs: A database of interesting graphs. 2013'
+doi:10.1016/j.jalgebra.2018.10.017:
+  label: GT20
+  cite: Volker Gebhardt, Stephen Tawn. Constructing unlabelled lattices. 2020
+doi:10.1016/j.jnt.2007.12.014:
+  label: JR08
+  cite: John W. Jones, David P. Roberts. Octic 2-adic fields. 2008
+doi:10.1016/j.jsc.2005.09.003:
+  label: JR06
+  cite: John W. Jones, David P. Roberts. A database of local fields. 2006
+doi:10.1023/a:1021231927255:
+  label: AAK02
+  cite: Oswin Aichholzer, Franz Aurenhammer, Hannes Krasser. Enumerating Order Types
+    for Small Point Sets with Applications. 2002
+doi:10.1080/10586458.2003.10504495:
+  label: CP03
+  cite: C. J. Cummins, S. Pauli. Congruence Subgroups of PSL(2, Z) of Genus Less than
+    or Equal to 24. 2003
+doi:10.1090/s0025-5718-04-01626-6:
+  label: KÖ04
+  cite: Petteri Kaski, Patric Östergård. The Steiner triple systems of order 19. 2004
+doi:10.1090/s0273-0979-1990-15937-3:
+  label: BM90
+  cite: Armand Brumer, Oisín McGuinness. The behavior of the Mordell-Weil group of
+    elliptic curves. 1990
+doi:10.1109/tpami.2017.2696940:
+  label: CFSV18
+  cite: Vincenzo Carletti, Pasquale Foggia, Alessia Saggese, Mario Vento. Challenging
+    the Time Complexity of Exact Subgraph Isomorphism for Huge and Dense Graphs with
+    VF3. 2018
+doi:10.1112/s1461157000000851:
+  label: KM01
+  cite: Jürgen Klüners, Gunter Malle. A Database for Field Extensions of the Rationals.
+    2001
+doi:10.1142/s0218196702001115:
+  label: BEO02
+  cite: 'HANS ULRICH BESCHE, BETTINA EICK, E. A. O''BRIEN. A MILLENNIUM PROJECT: CONSTRUCTING
+    SMALL GROUPS. 2002'
+doi:10.1145/2049662.2049663:
+  label: DH11
+  cite: Timothy A. Davis, Yifan Hu. The university of Florida sparse matrix collection.
+    2011
+doi:10.11575/cdm.v5i2.61945:
+  label: HH10
+  cite: Michael Ian Hartley, Alexander Hulpke. Polytopes derived from sporadic simple
+    groups. 2010
+doi:10.26493/1855-3974.204.f8b:
+  label: HHL12
+  cite: Michael Ian Hartley, Isabel Hubard, Dimitri Leemans. Two atlases of abstract
+    chiral polytopes for small groups. 2012
+doi:10.37236/21:
+  label: Rad11
+  cite: Stanisław Radziszowski. Small Ramsey Numbers. 2011
+doi:10.4230/lipics.socg.2020.25:
+  label: Bur20
+  cite: Benjamin A. Burton. The Next 350 Million Knots. 2020

@@ -132,6 +132,20 @@ module Citations
     URI("https://doi.org/#{doi.gsub(%r{[^A-Za-z0-9\-._~/]}) { |c| c.bytes.map { |b| '%%%02X' % b }.join }}")
   end
 
+  # Registries reuse keys (Crossref gives two 2006 Aroyo papers `Aroyo_2006`). Records sharing a key
+  # get a suffix from their own identifier, so keys stay put when other records are added.
+  def unique_keys(cache)
+    key_of = ->(bib) { bib[/\A@\w+\{([^,]*),/, 1] }
+    shared = cache.values.map(&key_of).tally.select { |_, n| n > 1 }.keys
+    cache.to_h do |id, bib|
+      key = key_of.call(bib)
+      next [id, bib] unless shared.include?(key)
+
+      suffix = id.sub(/\A\w+:/, '').sub(%r{\A10\.\d+/}, '').gsub(/[^\w.-]+/, '_')
+      [id, bib.sub("{#{key},", "{#{key}_#{suffix},")]
+    end
+  end
+
   def fetch(id)
     kind, value = id.split(':', 2)
     if kind == 'doi'
@@ -223,8 +237,9 @@ module Citations
       File.write(cache_file, cache.slice(*wanted).sort.to_h.to_yaml) unless todo.empty?
     end
 
+    keyed = unique_keys(cache)
     citations = entries.to_h do |slug, fm|
-      found = identifiers(fm).filter_map { |id| cache[id] }
+      found = identifiers(fm).filter_map { |id| keyed[id] }
       list = found.map { |b| { 'bibtex' => b, 'generated' => false } }
       list = [{ 'bibtex' => misc(slug, fm), 'generated' => true }] if list.empty?
       [slug, list]

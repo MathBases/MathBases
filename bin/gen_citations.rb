@@ -27,6 +27,8 @@ require 'cgi'
 
 module Citations
   ROOT = File.expand_path('..', __dir__)
+  # Stands in for the access date in a generated @misc; _includes/cite.html fills it in.
+  ACCESSED = '@ACCESSED@'
 
   module_function
 
@@ -158,6 +160,7 @@ module Citations
     fields << ['howpublished', "\\url{#{fm['location']}}"] if fm['location']
     fields << ['version', escape(fm['version'])] if fm['version']
     fields << ['year', year] if year.match?(/\A\d{4}\z/)
+    fields << ['note', "Accessed #{ACCESSED}"]
     format('misc', slug.gsub(/[^\w.-]+/, '_'), fields)
   end
 

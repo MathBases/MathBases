@@ -52,6 +52,7 @@ class CitationsTest < Minitest::Test
     assert_includes bib, 'author       = {Emmy Noether and {The X collaboration}},'
     assert_includes bib, 'title        = {{Tables of 50\% of things}},'
     assert_includes bib, 'howpublished = {\url{https://example.org}},'
-    assert_includes bib, 'year         = {2019}'
+    assert_includes bib, 'year         = {2019},'
+    assert bib.end_with?("note         = {Accessed @ACCESSED@}\n}")
   end
 end

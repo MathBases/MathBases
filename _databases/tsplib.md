@@ -5,18 +5,34 @@ title: "TSPLIB"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "90C27"
+  - "90C35"
+  - "90B06"
 kind: collection
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 196
 num_datasets: 5
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Library of benchmark instances for the symmetric and asymmetric traveling salesman, Hamiltonian cycle, sequential ordering and capacitated vehicle routing problems, with optimal or best known solution values."
 authors:
   - name: Gerhard Reinelt
+companion_papers:
+  - "10.1287/ijoc.3.4.376"
+tags:
+  - "traveling salesman problem"
+  - "TSP"
+  - "ATSP"
+  - "Hamiltonian cycle"
+  - "vehicle routing"
+  - "CVRP"
+  - "sequential ordering problem"
+  - "benchmark instances"
 badges:
   - downloadable3
   - content_documentation2

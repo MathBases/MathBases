@@ -5,18 +5,30 @@ title: "TSP Test Data"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "90C27"
+  - "90C35"
 kind: record table
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 5
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Large travelling salesman instances in TSPLIB format (national, VLSI, World, Mona Lisa and USA collections) with best known tours, lower bounds and computation logs."
 authors:
   - name: William Cook
-    homepage: "http://www.math.uwaterloo.ca/~bico/"
+    homepage: "https://www.math.uwaterloo.ca/~bico/"
+tags:
+  - "traveling salesman problem"
+  - "TSPLIB"
+  - "VLSI"
+  - "World TSP"
+  - "Mona Lisa"
+  - "optimal tours"
+  - "benchmark instances"
 badges:
   - downloadable2
   - content_documentation

@@ -4,6 +4,10 @@ location: "https://github.com/Sjoerd-deVries/DMF_Trace_Formula"
 title: "Traces and slopes of Hecke operators on Drinfeld modular forms: code and sample data"
 area:
   - number theory
+msc:
+  - "11F52"
+  - "11G09"
+  - "11F72"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,10 +19,20 @@ format:
 license: CC0-1.0
 num_datasets: 15
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma code and sample tables of traces and characteristic polynomials of Hecke operators T_P on spaces of Drinfeld cusp forms over F_q[T], computed with the trace formula."
 authors:
   - name: Sjoerd de Vries
+    orcid: "https://orcid.org/0009-0007-7993-367X"
+companion_papers:
+  - "2407.04555"
+tags:
+  - "trace formula"
+  - "T-adic slopes"
+  - "Drinfeld modules"
+  - "cusp forms"
+  - "characteristic polynomials"
+  - "function fields"
 badges:
   - downloadable2
   - has_license2

@@ -4,6 +4,9 @@ location: "https://www.math.colostate.edu/~hulpke/transgrp/"
 title: "TransGrp: Transitive Groups Library"
 area:
   - group theory
+msc:
+  - "20B35"
+  - "20-08"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,7 +23,9 @@ related:
     relation: overlaps
   - id: galois-group-data
     relation: overlaps
-last_checked: 2026-12-17
+version: "3.6.5"
+version_date: 2023-12-15
+last_checked: 2026-12-18
 completeness: >
   Representatives of all transitive permutation groups up to conjugacy in the symmetric group, of degree up
   to 47; degree 48 (195,826,352 groups) can be added from a separate Zenodo deposit. Degree 32 (almost 3
@@ -29,6 +34,16 @@ short_description: "GAP package containing all transitive permutation groups of 
 authors:
   - name: Alexander Hulpke
     homepage: "https://www.math.colostate.edu/~hulpke"
+    orcid: "https://orcid.org/0000-0002-5210-6283"
+companion_papers:
+  - "10.1112/S1461157000000115"
+  - "10.1016/j.jsc.2004.08.002"
+  - "10.1080/10586458.2008.10129046"
+  - "1811.09015"
+tags:
+  - "permutation groups"
+  - "TransitiveGroup"
+  - "TransitiveIdentification"
 badges:
   - versioned
   - has_labels

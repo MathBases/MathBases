@@ -4,6 +4,9 @@ location: "https://tptp.tptp.org/"
 title: "The TPTP Problem Library"
 area:
   - logic
+msc:
+  - "68V15"
+  - "03B35"
 kind: dataset
 compiled_by: curated
 access:
@@ -16,18 +19,31 @@ license_note: "Copyright Geoff Sutcliffe and Christian Suttner; verbatim redistr
 num_objects: 26719
 size: 870318080
 is_compressed: true
+version: "10.0.1"
+version_date: 2026-12-16
+changelog: "https://seetptp.tptp.org/file/TPTPWorld/TPTP/Documents/History"
 start_date: 1993
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Thousands of Problems for Theorem Provers: the standard library of test problems for automated theorem proving systems, in the TPTP language."
 authors:
   - name: Geoff Sutcliffe
     homepage: "https://www.cs.miami.edu/home/geoff/"
+    orcid: "https://orcid.org/0000-0001-9120-3927"
   - name: Christian Suttner
 companion_papers:
   - "10.1007/s10817-017-9407-7"
 references:
   - url: "https://www.tptp.org/"
   - url: "https://tstp.tptp.org"
+tags:
+  - "automated theorem proving"
+  - "ATP"
+  - "first-order logic"
+  - "higher-order logic"
+  - "CNF"
+  - "benchmarks"
+  - "SZS"
+  - "CASC"
 badges:
   - citable
   - versioned3

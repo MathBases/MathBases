@@ -5,6 +5,9 @@ title: "UniMath"
 area:
   - logic
   - category theory
+msc:
+  - "68V20"
+  - "03B38"
 kind: collection
 compiled_by: community
 access:
@@ -14,18 +17,30 @@ software:
 verification: formally verified
 license: MIT
 code_location: "https://github.com/UniMath/UniMath"
+doi: 10.5281/zenodo.7848571
+version: "v20261202"
+version_date: 2026-12-02
+changelog: "https://github.com/UniMath/UniMath/releases"
 start_date: 2014
 mirrors:
   - "https://doi.org/10.5281/zenodo.10849216"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Rocq library formalizing mathematics from the univalent point of view"
 authors:
   - name: Vladimir Voevodsky
   - name: Benedikt Ahrens
+    orcid: "https://orcid.org/0000-0002-6786-4538"
   - name: Daniel Grayson
 references:
   - url: "http://unimath.org/"
   - url: "https://unimath.github.io/UniMath/gen/rocqdoc/toc"
+tags:
+  - "univalent foundations"
+  - "homotopy type theory"
+  - "formalized mathematics"
+  - "proof assistant"
+  - "type theory"
+  - "bicategories"
 badges:
   - citable2
   - versioned

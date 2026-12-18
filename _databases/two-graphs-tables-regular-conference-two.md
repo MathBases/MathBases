@@ -4,13 +4,17 @@ location: "https://www.maths.gla.ac.uk/~es/twograph/reg2Graph.php"
 title: "Two-graphs (Spence)"
 area:
   - combinatorics
+msc:
+  - "05E30"
+  - "05C50"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   All two-graphs on 4 to 10 vertices; all regular two-graphs on at most 50 vertices and all conference
   two-graphs on at most 50 vertices known to the author. The 227 regular two-graphs on 36 vertices are
@@ -27,6 +31,14 @@ companion_papers:
 references:
   - paper: "B. D. McKay and E. Spence. The classification of regular two-graphs on 36 and 38 vertices. Australas. J. Combin. 24 (2001) 293-300."
   - paper: "F. C. Bussemaker, R. A. Mathon and J. J. Seidel. Tables of two-graphs. Technical Report 79-WSK-05, Technische Hogeschool Eindhoven, 1979."
+tags:
+  - "regular two-graphs"
+  - "conference two-graphs"
+  - "strongly regular graphs"
+  - "switching class"
+  - "Seidel spectrum"
+  - "descendants"
+  - "automorphism group"
 badges:
   - downloadable2
   - content_documentation

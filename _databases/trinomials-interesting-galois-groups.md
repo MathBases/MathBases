@@ -4,11 +4,16 @@ location: "https://people.math.harvard.edu/~elkies/trinomial.html"
 title: "Trinomials with interesting Galois groups (Elkies)"
 area:
   - number theory
+msc:
+  - "12F12"
+  - "11R32"
+  - "11G30"
 kind: gallery
 compiled_by: computed
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Trinomials ax^n + bx^k + c over Q with unusual Galois groups, including the four septic trinomials with group in PSL(2,7) and new quintic and octic examples, with the curves that parametrize them."
 authors:
   - name: Noam D. Elkies
@@ -16,6 +21,14 @@ authors:
 references:
   - url: "https://people.math.harvard.edu/~elkies/trinomials_bruin.g"
   - url: "https://people.math.harvard.edu/~elkies/compnt.html"
+tags:
+  - "PSL(2,7)"
+  - "G168"
+  - "septic"
+  - "quintic"
+  - "rational points"
+  - "genus 2 curves"
+  - "Chabauty"
 badges:
   - has_code
   - content_documentation2

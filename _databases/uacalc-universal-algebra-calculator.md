@@ -5,20 +5,36 @@ title: "UACalc: Universal Algebra Calculator"
 area:
   - rings and algebras
   - logic
+msc:
+  - "08-04"
+  - "08A30"
+  - "08B05"
 kind: tool
 access:
   - download
+license: "none"
 code_location: "https://github.com/UACalc/uacalcsrc"
+version: "1.19"
+version_date: 2022-06-10
+changelog: "https://github.com/UACalc/uacalcsrc/releases"
 authors:
   - name: Ralph Freese
     homepage: "http://www.math.hawaii.edu/~ralph/"
+    orcid: "https://orcid.org/0000-0002-3441-0687"
   - name: Emil Kiss
   - name: Matthew Valeriote
-last_checked: 2026-12-17
+    orcid: "https://orcid.org/0000-0001-6568-7526"
+last_checked: 2026-12-18
 short_description: "A Java program for computing with finite universal algebras: congruence and subalgebra lattices, free algebras, varieties and tame congruence theory types."
 references:
   - doi: "10.5281/zenodo.595266"
   - url: "https://github.com/UACalc/AlgebraFiles"
+tags:
+  - "congruence lattices"
+  - "tame congruence theory"
+  - "free algebras"
+  - "finite algebras"
+  - "varieties"
 badges:
   - citable
   - versioned

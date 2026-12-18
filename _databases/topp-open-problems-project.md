@@ -5,6 +5,9 @@ title: "TOPP: The Open Problems Project"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "68U05"
+  - "52C"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -13,19 +16,31 @@ access:
 format:
   - HTML
   - PDF
+license: "none"
 num_objects: 78
 start_date: 2001
 mirrors:
   - "https://github.com/edemaine/topp"
 companion_papers:
   - "cs/0108021"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A numbered list of 78 open problems in computational geometry and related fields, each with origin, status and partial results."
 authors:
   - name: Erik D. Demaine
     homepage: "http://erikdemaine.org/"
+    orcid: "https://orcid.org/0000-0003-3803-5703"
   - name: Joseph S. B. Mitchell
+    orcid: "https://orcid.org/0000-0002-0152-2279"
   - name: Joseph O'Rourke
+    homepage: "https://www.science.smith.edu/~jorourke/"
+    orcid: "https://orcid.org/0000-0001-5844-506X"
+tags:
+  - "computational geometry"
+  - "art galleries"
+  - "unfolding"
+  - "graph drawing"
+  - "Voronoi diagrams"
+  - "combinatorial geometry"
 badges:
   - has_labels2
   - downloadable

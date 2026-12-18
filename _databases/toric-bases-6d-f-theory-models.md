@@ -5,6 +5,10 @@ title: "Toric bases for 6D F-theory models"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "81T30"
+  - "14M25"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,19 +20,27 @@ format:
 num_objects: 61539
 mirrors:
   - "http://ctp.lns.mit.edu/wati/data/6D-toric/toric-bases.m"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 61,539 smooth toric surfaces that can serve as bases of elliptically fibered Calabi-Yau threefolds
   (and hence of 6D F-theory models).
 short_description: "The 61,539 smooth toric bases supporting elliptically fibered Calabi-Yau threefolds, as lists of curve self-intersection numbers in a Mathematica file."
 authors:
   - name: David R. Morrison
+    homepage: "https://web.math.ucsb.edu/~drm/"
   - name: Washington Taylor
+    orcid: "https://orcid.org/0000-0001-8566-6706"
 related:
   - id: washington-taylor-f-theory-calabi-yau
     relation: part of
 companion_papers:
   - "1204.0283"
+tags:
+  - "toric surfaces"
+  - "Calabi-Yau threefolds"
+  - "elliptic fibrations"
+  - "supergravity"
+  - "self-intersection numbers"
 badges:
   - versioned
   - downloadable2

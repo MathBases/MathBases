@@ -5,14 +5,28 @@ title: "Tropical Grassmannian TGr(3,8) data (Singular/GPI-Space)"
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14T15"
+  - "14M15"
+  - "68W10"
 compiled_by: computed
+license: "none"
 accessible: false
 last_checked: 2026-12-17
 short_description: "Former data page for the tropical Grassmannian TGr(3,8) computed with the massively parallel Singular/GPI-Space framework; no copy found."
 authors:
   - name: Janko Böhm
+    homepage: "https://agag-jboehm.math.rptu.de/~boehm/"
+    orcid: "https://orcid.org/0000-0003-1702-5864"
 companion_papers:
   - "2003.13752"
+tags:
+  - "Dressian"
+  - "positive tropical Grassmannian"
+  - "Gröbner fan"
+  - "Plücker ideal"
+  - "tropicalization"
+  - "polyhedral fans"
 ---
 
 A data page of the Singular/GPI-Space project in Kaiserslautern for the tropical Grassmannian TGr(3,8). The project

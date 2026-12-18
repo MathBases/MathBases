@@ -5,6 +5,10 @@ title: "toricpf 1.0.0 data: Picard-Fuchs ideals of toric Calabi-Yau threefold hy
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J33"
+  - "14J32"
+  - "32G20"
 kind: dataset
 compiled_by: computed
 access:
@@ -24,7 +28,10 @@ start_date: 2026
 related:
   - id: calabi-yau-data
     relation: derived from
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.24211099
+version: "1.0.0"
+version_date: 2026-12-12
+last_checked: 2026-12-18
 completeness: >
   Every GLSM class of the favourable reflexive polytopes in toricpf's list for
   h11 = 1 to 6: all classes proven for h11 <= 5 (4, 35, 240, 1,181 and 4,897
@@ -40,6 +47,14 @@ companion_papers:
   - "2612.23426"
 references:
   - doi: 10.5281/zenodo.25130392
+tags:
+  - "mirror symmetry"
+  - "GKZ systems"
+  - "Kreuzer-Skarke"
+  - "reflexive polytopes"
+  - "GLSM"
+  - "periods"
+  - "D-modules"
 badges:
   - citable2
   - versioned

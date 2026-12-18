@@ -5,6 +5,10 @@ title: "Triangular modular curves of low genus"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14H52"
+  - "11F06"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,18 +18,28 @@ software:
 format:
   - Magma
   - plain text
+license: "none"
 num_objects: 362
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Lists all triangular modular curves X_0(a,b,c;p) and X_1(a,b,c;p) of genus at most 2 with
   prime p admissible for (a,b,c).
 short_description: "Magma code and lists of all Borel-type triangular modular curves X_0(a,b,c;p) and X_1(a,b,c;p) of prime level and genus at most 2."
 authors:
   - name: Juanita Duque-Rosero
+    orcid: "https://orcid.org/0000-0002-2564-5767"
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
   - "2203.08593"
+tags:
+  - "triangle groups"
+  - "Belyi maps"
+  - "Shimura curves"
+  - "congruence subgroups"
+  - "passports"
 badges:
   - downloadable2
   - has_code

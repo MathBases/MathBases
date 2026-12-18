@@ -5,6 +5,10 @@ title: "UnitLib: Library of normalized unit groups of modular group algebras"
 area:
   - group theory
   - rings and algebras
+msc:
+  - "16U60"
+  - "16S34"
+  - "20D15"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,9 +19,12 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/unitlib"
+version: "5.1.0"
+version_date: 2026-08-11
+changelog: "https://github.com/gap-packages/unitlib/blob/master/CHANGES.md"
 mirrors:
   - "https://github.com/gap-packages/unitlib"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The normalized unit group V(KG) for every finite p-group G of order at most 243,
   where K is the field with p elements.
@@ -25,9 +32,16 @@ short_description: "GAP package with precomputed pc-presentations of the normali
 authors:
   - name: Olexandr Konovalov
     homepage: "https://olexandr-konovalov.github.io/"
+    orcid: "https://orcid.org/0000-0001-5299-3292"
   - name: Olena Yakimenko
   - name: Kamil Zabielski
     homepage: "https://limakzi.me"
+    orcid: "https://orcid.org/0009-0009-4335-7425"
+tags:
+  - "group rings"
+  - "p-groups"
+  - "LAGUNA"
+  - "pc presentations"
 badges:
   - citable
   - versioned2

@@ -5,6 +5,10 @@ title: "Toric degenerations of cubic surfaces"
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14M25"
+  - "14T20"
+  - "14D06"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,21 +18,29 @@ software:
   - Macaulay2
 format:
   - plain text
+license: "none"
 start_date: 2019
 end_date: 2019
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Maximal cones of a fan structure on the tropical Grassmannian TGr(3,6), moneric classes, Khovanskii bases and toric ideals of the resulting toric degenerations of cubic surfaces, up to symmetry."
 authors:
   - name: Maria Donten-Bury
+    orcid: "https://orcid.org/0000-0002-2138-4109"
   - name: Paul Görlach
+    orcid: "https://orcid.org/0000-0002-4507-5677"
   - name: Milena Wrobel
+    orcid: "https://orcid.org/0009-0001-4439-4633"
 companion_papers:
   - "1909.06690"
-references:
-  - doi: 10.4418/2020.75.2.9
 related:
   - id: mathrepo
     relation: part of
+tags:
+  - "Khovanskii bases"
+  - "tropical Grassmannian"
+  - "TGr(3,6)"
+  - "toric ideals"
+  - "moneric classes"
 badges:
   - downloadable2
   - has_code

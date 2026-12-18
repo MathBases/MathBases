@@ -4,6 +4,9 @@ location: "https://doi.org/10.5281/zenodo.5935751"
 title: "Transitive groups of degree 48"
 area:
   - group theory
+msc:
+  - "20B35"
+  - "20-08"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,7 +23,10 @@ start_date: 2022
 related:
   - id: transgrp-transitive-groups-library
     relation: feeds
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.5935750
+version: "v1"
+version_date: 2022-02-01
+last_checked: 2026-12-18
 completeness: "All 195,826,352 transitive permutation groups of degree 48, up to conjugacy in S48, as enumerated by Holt, Royle and Tracey."
 short_description: "Generators for all 195,826,352 transitive permutation groups of degree 48, numbered as in Magma, with a GAP function to read one group at a time."
 authors:
@@ -30,8 +36,9 @@ authors:
     orcid: "https://orcid.org/0000-0003-2669-4437"
 companion_papers:
   - "2102.07183"
-references:
-  - doi: 10.1016/j.jalgebra.2021.06.018
+tags:
+  - "permutation groups"
+  - "TransitiveGroup48"
 badges:
   - citable2
   - versioned

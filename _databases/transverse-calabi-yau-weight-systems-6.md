@@ -5,6 +5,10 @@ title: "Transverse Calabi-Yau weight systems with 6, 7 and 8 weights (P5CY4ML)"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "14J35"
+  - "14J70"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,20 +17,30 @@ software:
   - Python
 format:
   - plain text
+license: "none"
 num_datasets: 4
 size: 91458623
 is_compressed: true
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The 7-weight and 8-weight files contain transverse weight systems with sum of weights at most 200.
   Hodge numbers for the 8-weight (Calabi-Yau sixfold candidate) systems are approximated.
 short_description: "Transverse weight systems defining Calabi-Yau hypersurfaces in weighted projective spaces: the 6-weight Calabi-Yau fourfold list with Hodge numbers, new lists of 7- and 8-weight transverse systems with weight sum at most 200, and 6-weight systems partitioned by IP, reflexivity, intradivisibility and transversality."
 authors:
   - name: Edward Hirst
+    orcid: "https://orcid.org/0000-0003-1699-4399"
   - name: Tancredi Schettini Gherardini
+    orcid: "https://orcid.org/0000-0003-4067-0941"
 companion_papers:
   - "2311.17146"
+tags:
+  - "weighted projective spaces"
+  - "Hodge numbers"
+  - "Calabi-Yau fourfolds"
+  - "Calabi-Yau fivefolds"
+  - "machine learning"
+  - "intradivisibility"
 badges:
   - citable
   - downloadable2

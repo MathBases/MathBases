@@ -4,6 +4,8 @@ location: "https://www.p196.org/"
 title: "196 and other Lychrel numbers"
 area:
   - number theory
+msc:
+  - "11A63"
 kind: record table
 compiled_by: community
 audience:
@@ -12,10 +14,17 @@ access:
   - download
 format:
   - binary
-last_checked: 2026-12-17
+license: "none"
+start_date: 2001
+end_date: 2016-02
+last_checked: 2026-12-18
 short_description: "Wade VanLandingham's site on the reverse-and-add problem for 196 and other Lychrel numbers, with iteration milestones, Lychrel records, counts of seed numbers by digit length and downloadable seed lists."
 authors:
   - name: Wade VanLandingham
+tags:
+  - "palindromes"
+  - "reverse-and-add"
+  - "196 problem"
 badges:
   - downloadable
   - content_documentation

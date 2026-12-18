@@ -5,22 +5,35 @@ title: "100 Open Problems"
 area:
   - combinatorics
   - number theory
+msc:
+  - "11B30"
+  - "11B25"
+  - "00A27"
 kind: knowledge base
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
 num_objects: 100
 start_date: 2018
 short_description: "Ben Green's annotated list of 100 open problems in additive combinatorics and related areas, with comments on progress and solved problems kept under their original numbers."
 authors:
   - name: Ben Green
     homepage: "https://people.maths.ox.ac.uk/greenbj/"
+    orcid: "https://orcid.org/0000-0002-2224-1193"
 related:
   - id: erdosproblems
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+tags:
+  - "additive combinatorics"
+  - "sum-free sets"
+  - "arithmetic progressions"
+  - "sumsets"
+  - "Sidon sets"
+  - "sieve"
 badges:
   - has_labels
   - content_documentation

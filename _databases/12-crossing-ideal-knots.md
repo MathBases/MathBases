@@ -4,6 +4,9 @@ location: "https://doi.org/10.7910/DVN/6AXP61"
 title: "12 Crossing Ideal Knots"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "53A04"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,15 +16,27 @@ license: CC0-1.0
 num_objects: 2176
 size: 4726124
 is_compressed: true
+doi: 10.7910/DVN/6AXP61
+version: "1.0"
+version_date: 2023-05-26
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 2176 prime knots with 12 crossings: 1288 alternating and 888 non-alternating.
 short_description: "Ropelength, writhe and average crossing number of tight (ideal) configurations of all 2176 knots with 12 crossings."
 authors:
   - name: Alex Klotz
+    homepage: "https://www.csulb.edu/physics-astronomy/page/alex-klotz"
+    orcid: "https://orcid.org/0000-0002-1581-6956"
 companion_papers:
   - "2305.17204"
+tags:
+  - "ropelength"
+  - "writhe"
+  - "average crossing number"
+  - "tight knots"
+  - "alternating knots"
+  - "hyperbolic volume"
 badges:
   - citable2
   - versioned

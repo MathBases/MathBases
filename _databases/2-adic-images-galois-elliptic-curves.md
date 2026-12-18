@@ -6,6 +6,10 @@ area:
   - number theory
   - algebraic geometry
   - group theory
+msc:
+  - "11G05"
+  - "11F80"
+  - "11G18"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,19 +21,26 @@ format:
   - plain text
   - HTML
 verification: proven
+license: "none"
 completeness: "All 1208 possible 2-adic images of non-CM elliptic curves over Q. The data cover 727 arithmetically maximal subgroups of GL2(Z_2) containing -I and 1006 subgroups not containing -I, with models of 345 modular curves X_H."
 related:
   - id: l-adic-images-galois-elliptic-curves
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Companion data to the classification of 2-adic Galois images of non-CM elliptic curves over Q: subgroups of GL2(Z_2), models of modular curves, covering maps and Magma scripts."
 authors:
   - name: Jeremy Rouse
     homepage: "http://users.wfu.edu/rouseja/"
+    orcid: "https://orcid.org/0009-0001-0452-7411"
   - name: David Zureick-Brown
-    homepage: "http://www.mathcs.emory.edu/~dzb/"
+    homepage: "https://dmzb.github.io/"
 companion_papers:
   - "1402.5997"
+tags:
+  - "Galois representations"
+  - "modular curves"
+  - "rational points"
+  - "GL2(Z_2)"
 badges:
   - downloadable2
   - cas_connection

@@ -5,6 +5,9 @@ title: "1000+ theorems"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "03B35"
 kind: knowledge base
 compiled_by: community
 audience:
@@ -18,15 +21,23 @@ format:
 license: Unlicense
 num_objects: 1200
 code_location: "https://github.com/1000-plus/1000-plus.github.io"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 searchable: true
 completeness: "Entries are the theorems on Wikipedia's List of theorems; entries not on that list are not accepted."
 short_description: "Table of the theorems on Wikipedia's List of theorems, recording for each whether and where it has been formalized in Isabelle, HOL Light, Rocq, Lean, Metamath and Mizar."
 related:
   - id: formalizing-100-theorems
     relation: overlaps
+start_date: 2024-07
 references:
   - url: "https://leanprover-community.github.io/1000.html"
+tags:
+  - "formalization"
+  - "proof assistants"
+  - "formal proofs"
+  - "100 theorems"
+  - "Wikidata"
+  - "List of theorems"
 badges:
   - has_labels
   - downloadable3

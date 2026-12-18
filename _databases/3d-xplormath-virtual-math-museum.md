@@ -5,6 +5,9 @@ title: "3DXM Virtual Math Museum"
 area:
   - differential geometry
   - dynamical systems
+msc:
+  - "53A10"
+  - "53A04"
 kind: gallery
 compiled_by: curated
 audience:
@@ -13,12 +16,22 @@ audience:
 format:
   - images
   - HTML
-last_checked: 2026-12-17
+license: "none"
+start_date: 2004
+last_checked: 2026-12-18
 short_description: "A gallery of images, animations and explanations of minimal and other surfaces, curves, conformal maps, fractals and polyhedra made with the 3D-XplorMath program."
 authors:
   - name: Richard S. Palais
   - name: Hermann Karcher
     homepage: "https://www.math.uni-bonn.de/people/karcher/"
+tags:
+  - "minimal surfaces"
+  - "conformal maps"
+  - "plane curves"
+  - "space curves"
+  - "fractals"
+  - "polyhedra"
+  - "math art"
 badges:
   - content_documentation
 ---

@@ -4,6 +4,9 @@ location: "https://github.com/maksimenko-a-n/2neighborly-01polytopes"
 title: "The database of 2-neighborly 0/1-polytopes of dimensions 6 and 7"
 area:
   - combinatorics
+msc:
+  - "52B05"
+  - "52B11"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,7 +16,8 @@ format:
   - plain text
   - PDF
 verification: proven
-last_checked: 2026-12-17
+start_date: 2019-04
+last_checked: 2026-12-18
 completeness: >
   All 2-neighborly 0/1-polytopes of dimension 6. For dimension 7 the
   enumeration is complete (13,959,358,918 0/1-equivalence classes), but only
@@ -23,8 +27,13 @@ completeness: >
 short_description: "All 2-neighborly 0/1-polytopes of dimension 6 and the f-vectors of those of dimension 7, by combinatorial type and 0/1-equivalence class."
 authors:
   - name: Aleksandr N. Maksimenko
+    orcid: "https://orcid.org/0000-0002-0887-1500"
 companion_papers:
   - "1904.03638"
+tags:
+  - "f-vector"
+  - "neighborly polytopes"
+  - "combinatorial types"
 badges:
   - downloadable
   - content_documentation2

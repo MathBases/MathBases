@@ -4,6 +4,10 @@ location: "https://github.com/edhirst/IsoSigPGML"
 title: "3-manifold triangulation Pachner graphs and IsoSig databases"
 area:
   - geometric topology
+msc:
+  - "57Q15"
+  - "57K30"
+  - "68T05"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,16 +17,33 @@ software:
   - SnapPy
 format:
   - plain text
+license: "none"
 code_location: "https://github.com/edhirst/IsoSigPGML"
-last_checked: 2026-12-17
+start_date: 2024-04
+last_checked: 2026-12-18
 short_description: "Pachner graphs of triangulations of several 3-manifolds and databases of their isomorphism signatures, generated for machine-learning classification of manifolds from triangulations."
 authors:
   - name: Francesco Costantino
+    homepage: "https://www.math.univ-toulouse.fr/~fcostant/"
+    orcid: "https://orcid.org/0000-0002-6067-2285"
   - name: Yang-Hui He
+    homepage: "https://lims.ac.uk/yang-hui-he/"
+    orcid: "https://orcid.org/0000-0002-0787-8380"
   - name: Elli Heyes
+    orcid: "https://orcid.org/0000-0002-7608-3485"
   - name: Edward Hirst
+    homepage: "https://edhirst.github.io/personal-website/"
+    orcid: "https://orcid.org/0000-0003-1699-4399"
 companion_papers:
   - "2405.09610"
+tags:
+  - "isomorphism signatures"
+  - "Pachner moves"
+  - "machine learning"
+  - "neural networks"
+  - "lens spaces"
+  - "knot complements"
+  - "cusped census"
 badges:
   - citable
   - downloadable2

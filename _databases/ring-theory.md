@@ -42,7 +42,7 @@ badge_evidence:
   has_code: "MIT-licensed RingApp repo holds the Soufflé deduction rules (datalog/ringspeclogic.dl) and LogicUtils that derive ring properties. https://github.com/rschwiebert/RingApp"
   content_documentation: "Properties carry definitions (definition field, property pages); the FAQ fixes conventions such as all rings having identity. https://ringtheory.herokuapp.com/faq/"
   schema: "Documents object types, id prefixes, fields with types and meanings (e.g. krull_dim string) and cross-table relations. https://github.com/rschwiebert/dart_data/blob/master/docs/db_organization.md"
-  provenance: "Each ring and each ring-property assertion records citation ids and a reason (e.g. the logic rule used). https://github.com/rschwiebert/dart_data/blob/master/docs/db_organization.md"
+  provenance: "Ring entries can cite construction sources; ring-property assertions retain supporting citations or explanations such as the deduction rule used. https://github.com/rschwiebert/dart_data/blob/master/docs/db_organization.md"
   data_validation: "CONTRIBUTING documents dart-lean as a correctness checker for logic and data; dart-lean's README states its scope and limits. https://github.com/rschwiebert/dart_data/blob/master/CONTRIBUTING.md"
   archived: "Release v23.03 of the data is deposited on Zenodo with a DOI and checksum. https://zenodo.org/records/7745128"
   collaborative: "Issues and PRs on dart_data; reviewers check correctness and citations per CONTRIBUTING; contributors credited on the contribute page. https://ringtheory.herokuapp.com/contribute/"

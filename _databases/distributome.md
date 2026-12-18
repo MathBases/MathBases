@@ -34,9 +34,8 @@ title: Distributome
 msc:
 - "60E05"
 - "62-08"
-license: "other"
-license_note: "The database and learning materials are stated to be CC-BY licensed, with no version given."
-num_objects: 94
+license: "CC-BY-3.0"
+num_objects: 93
 code_location: "https://github.com/Distributome/distributome"
 start_date: 2008
 badges:

@@ -58,9 +58,10 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
   - name: Nameless Undergrad
   - name: The Favorite Database collaboration
     type: organization # OPTIONAL, for a collaboration, team or institution; individual people need no type
-companion_papers: # OPTIONAL, papers the data was produced for, each with its DOI or quoted arXiv identifier, and optional details
+companion_papers: # OPTIONAL, papers the data was produced for, one item per work, each with its DOI or quoted arXiv identifier, and optional details
   - arxiv: "9999.54321"
-  - doi: 10.0000/0000
+  - arxiv: "9999.12345" # a preprint and its published version are one item with both identifiers
+    doi: 10.0000/0000
     authors: Noether, Euler # OPTIONAL, surnames separated by commas; end a long list with "et al."
     year: 1879 # OPTIONAL; with authors, it gives the label in the index, here NE79
     title: The Best Paper # OPTIONAL
@@ -69,7 +70,7 @@ cite: # OPTIONAL, what the maintainers ask users to cite: DOIs and quoted arXiv 
   - text: "E. Noether and L. Euler, My Favorite Database, https://my-favorite-database.org, {year}, accessed {accessed}" # as the site words it; {year} and {accessed} become the reader's year and date
   - doi: 10.0000/0000
   - arxiv: "9999.54321"
-references: # OPTIONAL, anything else worth citing; include as many as you like, each with the same optional details
+references: # OPTIONAL, anything else worth citing; include as many as you like, each with the same identifiers and optional details
   - url: "https://other_databaase.com"
   - doi: 10.0000/0000
     type: dataset # OPTIONAL, one of paper, preprint, book, thesis, dataset, software, talk (see reference_type in _data/facets.yml); without it, arxiv and eprint mean preprint, isbn means book, doi and paper mean paper

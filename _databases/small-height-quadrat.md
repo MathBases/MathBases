@@ -19,9 +19,11 @@ authors:
 - name: Colin White
 companion_papers:
 - arxiv: "1312.0491"
+  doi: 10.1080/10586458.2014.938203
   authors: Benedetto, Chen, Hyde, Kovacheva, White
-  year: 2013
-  title: Small dynamical heights for quadratic polynomials and rational functions
+  year: 2014
+  title: Small Dynamical Heights for Quadratic Polynomials and Rational Functions
+  published_in: Experimental Mathematics 23(4), 433-447
 area:
 - dynamical systems
 - number theory

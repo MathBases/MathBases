@@ -19,6 +19,11 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
   quoted identifier is no longer accepted; the existing ones were converted. The labels in the index
   come from these fields, which replaces `_data/ref_labels.yml` and `bin/gen_ref_labels.rb`.
 - An item of `references` takes only the keys listed in `template.md`, and its `doi` must be a DOI.
+- One item of `companion_papers` or `references` is one work. A preprint and its published
+  version share an item with both `arxiv` and `doi`: the index label opens the preprint, and
+  the entry page links to both. `companion_papers` takes the same keys as `references`, so a
+  paper without an arXiv identifier or DOI can be a companion paper. Published versions of
+  companion papers moved there from `references`.
 
 ## 2026-12-17
 

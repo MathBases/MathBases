@@ -28,7 +28,8 @@ companion_papers:
     authors: Arasu, Gordon, Zhang
     year: 2019
     title: New Nonexistence Results on Circulant Weighing Matrices
-  - doi: 10.1007/s10801-026-01515-w
+  - arxiv: "2501.14924"
+    doi: 10.1007/s10801-026-01515-w
     authors: Gordon
     year: 2026
     title: Cyclic relative difference sets and circulant weighing matrices

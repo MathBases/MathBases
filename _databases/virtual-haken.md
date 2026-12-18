@@ -21,11 +21,11 @@ authors:
   - name: Bill Thurston
 companion_papers:
   - arxiv: "math/0209214"
+    doi: 10.2140/gt.2003.7.399
     authors: Dunfield, Thurston
-    year: 2002
+    year: 2003
     title: "The virtual Haken conjecture: Experiments and examples"
-references:
-  - paper: "N. M. Dunfield and W. P. Thurston, The virtual Haken conjecture: experiments and examples, Geometry & Topology 7 (2003), 399-441"
+    published_in: Geometry & Topology 7(1), 399-441
 tags:
   - 3-manifolds
   - covers

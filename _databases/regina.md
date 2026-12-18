@@ -35,9 +35,11 @@ companion_papers:
   title: The Next 350 Million Knots
   published_in: 36th International Symposium on Computational Geometry (SoCG 2020), LIPIcs 164
 - arxiv: "0909.4625"
+  doi: 10.1090/S0002-9947-2011-05419-X
   authors: Burton, Rubinstein, Tillmann
-  year: 2009
+  year: 2012
   title: The Weber-Seifert dodecahedral space is non-Haken
+  published_in: Transactions of the American Mathematical Society 364(2), 911-932
 completeness: "Complete for all prime knots up to 19 crossings, virtual knots up to 6 crossings, minimal triangulations of closed orientable prime manifolds up to 11 tetrahedra, closed non-orientable P2-irreducible up to 11, and cusped hyperbolic up to 9; the closed hyperbolic and knot/link complement censuses are not complete."
 badges:
 - citable

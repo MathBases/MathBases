@@ -15,9 +15,11 @@ authors:
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
 companion_papers:
   - arxiv: "2602.17167"
+    doi: 10.1016/j.jnt.2009.12.002
     authors: González-Jiménez, Oyono
-    year: 2026
+    year: 2010
     title: Non-hyperelliptic modular curves of genus 3
+    published_in: Journal of Number Theory 130(4), 862-878
 tags:
   - modular curves
   - plane quartics

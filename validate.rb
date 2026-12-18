@@ -22,7 +22,7 @@ class DatabaseEntryValidator
   AUTHOR_TYPES = %w[person organization].freeze
   CITE_PLACEHOLDERS = %w[accessed year].freeze
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
-  # Keys of an item of `references`; an item of `companion_papers` takes `arxiv` or `doi`.
+  # Keys of an item of `references` or `companion_papers`: identifiers, then details.
   REFERENCE_SCHEMES = %w[arxiv doi eprint isbn issn mr rg url web blog paper other].freeze
   REFERENCE_DETAILS = %w[type authors year title published_in].freeze
   # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
@@ -392,10 +392,11 @@ class DatabaseEntryValidator
     end
 
     papers.each do |paper|
-      if paper.is_a?(Hash) && (paper.keys & %w[arxiv doi]).size == 1
-        check_reference_item(filename, 'companion paper', paper, %w[arxiv doi])
+      # One item is one work: a preprint and its published version share an item.
+      if paper.is_a?(Hash) && (paper.keys & (REFERENCE_SCHEMES + ['title'])).any?
+        check_reference_item(filename, 'companion paper', paper, REFERENCE_SCHEMES)
       else
-        @errors << "#{filename}: companion paper '#{paper}' must be a mapping with an `arxiv` or `doi` key, " \
+        @errors << "#{filename}: companion paper '#{paper}' must be a mapping with an identifier or a title, " \
                    'as in `- arxiv: "2403.16147"`'
       end
     end

@@ -21,8 +21,6 @@ companion_papers:
     year: 2002
     title: Computations on Modular Jacobian Surfaces
     published_in: "In: Algorithmic Number Theory, Lecture Notes in Computer Science, 189-197"
-references:
-  - paper: E. González-Jiménez, J. González, J. Guàrdia, Computations on modular Jacobian surfaces, Algorithmic Number Theory (Sydney, 2002), Lecture Notes in Comput. Sci. 2369, Springer, Berlin, 2002, 189-197
 tags:
   - genus 2 curves
   - modular abelian surfaces

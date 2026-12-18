@@ -212,8 +212,8 @@ class DatabaseEntryValidatorTest < Minitest::Test
     PAPERS
     ok, out = validate('sample.md' => entry(extra: papers))
     assert ok, out
-    assert_rejected 'must be a mapping with an `arxiv` or `doi` key', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147"]')
-    assert_rejected 'must be a mapping with an `arxiv` or `doi` key', 'sample.md' => entry(extra: 'companion_papers: ["10.1000/182"]')
+    assert_rejected 'must be a mapping with an identifier or a title', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147"]')
+    assert_rejected 'must be a mapping with an identifier or a title', 'sample.md' => entry(extra: 'companion_papers: ["10.1000/182"]')
     assert_rejected 'must be a quoted arXiv identifier',
                     'sample.md' => entry(extra: "companion_papers:\n  - arxiv: \"https://arxiv.org/abs/2403.16147\"")
     assert_rejected 'must be a quoted arXiv identifier', 'sample.md' => entry(extra: "companion_papers:\n  - arxiv: \"2403.16147v0\"")
@@ -244,15 +244,20 @@ class DatabaseEntryValidatorTest < Minitest::Test
           title: A database of local fields
           published_in: Journal of Symbolic Computation 41(1), 80-97
         - arxiv: "2403.16147"
+          doi: 10.1000/182
+        - title: A paper with no identifier
+          authors: Noether
+          year: 1921
+          published_in: An old journal 1, 1-16
     PAPERS
     ok, out = validate('sample.md' => entry(extra: papers))
     assert ok, out
-    assert_rejected 'must be a mapping with an `arxiv` or `doi` key',
-                    'sample.md' => entry(extra: "companion_papers:\n  - title: A paper without an identifier")
+    assert_rejected 'must be a mapping with an identifier or a title',
+                    'sample.md' => entry(extra: "companion_papers:\n  - authors: Noether\n    year: 1921")
     assert_rejected "companion paper arxiv '2403.16147' must be a quoted arXiv identifier",
                     'sample.md' => entry(extra: "companion_papers:\n  - arxiv: 2403.16147")
-    assert_rejected 'companion paper has unknown key(s): isbn',
-                    'sample.md' => entry(extra: "companion_papers:\n  - doi: 10.1000/1\n    isbn: 0198526504")
+    assert_rejected 'companion paper has unknown key(s): pages',
+                    'sample.md' => entry(extra: "companion_papers:\n  - doi: 10.1000/1\n    pages: 80-97")
   end
 
   def test_reference_details

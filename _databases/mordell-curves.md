@@ -20,9 +20,11 @@ authors:
   - name: Amir Ghadermarzi
 companion_papers:
   - arxiv: "1311.7077"
+    doi: 10.1112/S1461157015000182
     authors: Bennett, Ghadermarzi
-    year: 2013
-    title: "Mordell's equation : a classical approach"
+    year: 2015
+    title: "Mordell’s equation: a classical approach"
+    published_in: LMS Journal of Computation and Mathematics 18(1), 633-646
 tags:
   - mordell curves
   - integral points

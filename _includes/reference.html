@@ -1,19 +1,22 @@
 {%- comment -%}
   Reads one item of `companion_papers` or `references`, passed as `ref`, and sets:
 
-    ref_href      where the item links to, or nil
+    ref_href      where the item links to, or nil; the free copy when there are two versions
+    ref_published the published version, when the item also has a preprint; else nil
     ref_type      paper, preprint, book, ...; nil when neither the item nor its identifier says
     ref_alpha     the BibTeX "alpha" label, such as JR06 or AGH+15; nil without authors and year
     ref_fallback  the label to show when there is no alpha label
     ref_cite      the citation as plain text: "Authors (year). Title. Published in."
     ref_arxiv, ref_doi  the identifiers
 
-  An item is a mapping with an identifier and the optional keys type, authors,
-  year, title and published_in.
+  An item is one work: a mapping with its identifiers and the optional keys
+  type, authors, year, title and published_in. A preprint and its published version
+  are one item with both `arxiv` and `doi`.
   Liquid assigns are global, so the caller reads these variables after the include.
 {%- endcomment -%}
 {%- assign r = include.ref -%}
 {%- assign ref_href = nil -%}
+{%- assign ref_published = nil -%}
 {%- assign ref_type = nil -%}
 {%- assign ref_alpha = nil -%}
 {%- assign ref_fallback = nil -%}
@@ -24,6 +27,14 @@
 {%- if ref_doi -%}
   {%- assign ref_href = "https://doi.org/" | append: ref_doi -%}
   {%- assign ref_type = "paper" -%}
+  {%- comment -%} The label opens the copy that is free to read; the entry page links to both. {%- endcomment -%}
+  {%- if ref_arxiv -%}
+    {%- assign ref_published = ref_href -%}
+    {%- assign ref_href = "https://arxiv.org/abs/" | append: ref_arxiv -%}
+  {%- elsif r.eprint -%}
+    {%- assign ref_published = ref_href -%}
+    {%- assign ref_href = "https://eprint.iacr.org/" | append: r.eprint -%}
+  {%- endif -%}
 {%- elsif ref_arxiv -%}
   {%- assign ref_href = "https://arxiv.org/abs/" | append: ref_arxiv -%}
   {%- assign ref_type = "preprint" -%}

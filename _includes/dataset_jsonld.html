@@ -61,7 +61,8 @@
           , "author": [{% for n in cite_names %}{"@type": "Person", "familyName": {{ n | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}]
         {%- endif -%}
         {%- if c.year %}, "datePublished": "{{ c.year }}"{% endif -%}
-        {%- if ref_href %}, "url": {{ ref_href | jsonify }}{% endif -%}}
+        {%- if ref_href %}, "url": {{ ref_href | jsonify }}{% endif -%}
+        {%- if ref_published %}, "sameAs": {{ ref_published | jsonify }}{% endif -%}}
       {%- else -%}
       {{ ref_href | jsonify }}
       {%- endif -%}

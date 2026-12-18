@@ -20,9 +20,11 @@ authors:
 - name: Gerard Finol
 references:
 - arxiv: "1909.07779"
+  doi: 10.1080/10586458.2021.1926009
   authors: Arpin, Camacho-Navarro, Lauter, et al.
-  year: 2019
+  year: 2023
   title: Adventures in Supersingularland
+  published_in: Experimental Mathematics 32(2), 241-268
 - doi: 10.1109/MS.2020.3029994
   authors: Sampe, Garcia-Lopez, Sanchez-Artigas, Vernik, Roca-Llaberia, Arjona
   year: 2021

@@ -21,9 +21,11 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
 companion_papers:
   - arxiv: "1301.5672"
+    doi: 10.1016/j.jnt.2015.07.002
     authors: Bruinier, Ono, Sutherland
-    year: 2013
+    year: 2016
     title: Class polynomials for nonholomorphic modular functions
+    published_in: Journal of Number Theory 161, 204-229
 tags:
   - partitions
   - class polynomials

@@ -18,11 +18,11 @@ authors:
     homepage: "https://nmd.web.illinois.edu/"
 companion_papers:
   - arxiv: "math/0508271"
+    doi: 10.2140/gt.2006.10.295
     authors: Calegari, Dunfield
-    year: 2005
-    title: Automorphic forms and rational homology 3--spheres
-references:
-  - paper: "F. Calegari and N. M. Dunfield, Automorphic forms and rational homology 3-spheres, Geometry & Topology 10 (2006), 295-329"
+    year: 2006
+    title: Automorphic forms and rational homology 3–spheres
+    published_in: Geometry & Topology 10(1), 295-329
 tags:
   - 3-manifolds
   - orbifolds

@@ -80,7 +80,9 @@ classes: index-page
                     {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
                     {%- comment -%} One label per companion paper: the BibTeX alpha label when the
                         item gives authors and a year, else its kind. The citation is the tooltip
-                        and the accessible name. Equal labels within an entry get a, b, c. {%- endcomment -%}
+                        and the accessible name. Equal labels within an entry get a, b, c. A work with
+                        a preprint and a published version is one item: its label opens the
+                        preprint, and the entry page links to both. {%- endcomment -%}
                     {%- assign alphas = "" | split: "" -%}
                     {%- for c in p.companion_papers -%}
                         {%- include reference.html ref=c -%}

@@ -4,6 +4,9 @@ location: "https://mathshistory.st-andrews.ac.uk/Miller/mathword/"
 title: "Earliest Uses of Some Words of Mathematics"
 area:
   - history and overview
+msc:
+  - "01A99"
+  - "00A20"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -16,8 +19,15 @@ authors:
 related:
   - id: mactutor-history-mathematics
     relation: part of
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Jeff Miller's alphabetical pages on the first known uses of mathematical terms, with citations, hosted by MacTutor."
+references:
+  - url: "https://web.archive.org/web/20170630161644/http://www.economics.soton.ac.uk/staff/aldrich/Mathematical%20Words.htm"
+tags:
+  - "etymology"
+  - "terminology"
+  - "word origins"
+  - "first use"
 badges:
   - content_documentation
   - provenance

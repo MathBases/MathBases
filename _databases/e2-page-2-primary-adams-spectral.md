@@ -4,6 +4,10 @@ location: "https://zenodo.org/records/8021736"
 title: "The E2 page of the 2-primary Adams spectral sequence in a large range"
 area:
   - algebraic topology
+msc:
+  - "55T15"
+  - "55S10"
+  - "55Q45"
 compiled_by: computed
 access:
   - download
@@ -17,7 +21,10 @@ code_location: "https://github.com/SpectralSequences/sseq"
 related:
   - id: mod-2-steenrod
     relation: overlaps
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.7339847
+version: "1.0.1"
+version_date: 2023-06-09
+last_checked: 2026-12-18
 completeness: "Additive structure complete up to stem 256 and homological degree 132; products and Adams d2 complete up to stem 200 and homological degree 128."
 short_description: "The cohomology of the mod 2 Steenrod algebra with complete additive data to stem 256 and products and Adams d2 differentials to stem 200, computed with ext-rs."
 authors:
@@ -26,6 +33,16 @@ authors:
   - name: Hood Chatham
   - name: Dexter Chua
     orcid: "https://orcid.org/0000-0003-1946-8570"
+    homepage: "https://dec41.user.srcf.net/"
+references:
+  - arxiv: "2109.13117"
+tags:
+  - "Steenrod algebra"
+  - "Ext"
+  - "stable homotopy groups of spheres"
+  - "minimal resolution"
+  - "Adams differentials"
+  - "stable homotopy theory"
 badges:
   - citable2
   - versioned

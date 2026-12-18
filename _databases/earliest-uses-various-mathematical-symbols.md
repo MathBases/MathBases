@@ -4,6 +4,8 @@ location: "https://mathshistory.st-andrews.ac.uk/Miller/mathsym/"
 title: "Earliest Uses of Various Mathematical Symbols"
 area:
   - history and overview
+msc:
+  - "01A99"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -16,8 +18,14 @@ authors:
 related:
   - id: mactutor-history-mathematics
     relation: part of
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Jeff Miller's pages on who first used common mathematical symbols and when, with written sources, hosted by MacTutor."
+references:
+  - paper: "Florian Cajori. A History of Mathematical Notations."
+tags:
+  - "notation"
+  - "history of notation"
+  - "first use"
 badges:
   - content_documentation
   - provenance

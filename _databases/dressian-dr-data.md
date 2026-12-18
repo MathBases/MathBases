@@ -5,6 +5,10 @@ title: "The Dressian Dr(3,8)"
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14T15"
+  - "14M15"
+  - "52B40"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,18 +18,31 @@ software:
 format:
   - XML
 verification: proven
+license: "none"
 size: 7619936
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The entire fan Dr(3,8): all 15,470 rays, and one cone per Sym(8)-orbit in
   each dimension from 2 to 9 with the orbit size.
 short_description: "The polyhedral fan Dr(3,8) parametrizing tropical planes in 7-space: all 15,470 rays and orbit representatives of its cones in dimensions 2 to 9, as polymake files."
+contact_email: "maths@svenherrmann.net"
 authors:
   - name: Sven Herrmann
+    homepage: "https://www.svenherrmann.net/"
   - name: Michael Joswig
+    homepage: "https://page.math.tu-berlin.de/~joswig/"
+    orcid: "https://orcid.org/0000-0002-4974-9659"
   - name: David Speyer
 companion_papers:
   - "1112.1278"
+tags:
+  - "tropical geometry"
+  - "tropical Grassmannian"
+  - "tropical planes"
+  - "tropical linear spaces"
+  - "polyhedral fan"
+  - "f-vector"
+  - "hypersimplex"
 badges:
   - downloadable3
   - cas_connection

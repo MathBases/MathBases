@@ -5,6 +5,9 @@ title: "Plane Geometry: An Elementary Textbook by Shalosh B. Ekhad, XIV"
 area:
   - metric geometry
   - mathematics education
+msc:
+  - "51M04"
+  - "68V15"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -15,14 +18,22 @@ software:
 format:
   - Maple
   - HTML
+license: "none"
 num_objects: 44
 code_location: "http://sites.math.rutgers.edu/~zeilberg/PG/RENE.txt"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A hypertext textbook of classical plane-geometry theorems, each stated as a Maple procedure that proves the theorem when run."
 authors:
   - name: Doron Zeilberger
     homepage: "https://sites.math.rutgers.edu/~zeilberg/"
   - name: Shalosh B. Ekhad
+tags:
+  - "Euclidean geometry"
+  - "automated theorem proving"
+  - "computer proofs"
+  - "Morley's theorem"
+  - "nine-point circle"
+  - "Euler line"
 badges:
   - cas_connection
   - has_code

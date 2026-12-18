@@ -4,11 +4,14 @@ location: "https://www.distributed.net/OGR"
 title: "distributed.net Project OGR"
 area:
   - combinatorics
+msc:
+  - "05B10"
 kind: record table
 compiled_by: computed
 verification: proven
+license: "none"
 code_location: "https://github.com/dcti/dnetc-client-base"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Volunteer distributed computing project that proved the optimality of the known Golomb rulers with 24 to 28 marks by exhaustive search."
 authors:
   - name: distributed.net
@@ -17,6 +20,14 @@ authors:
 related:
   - id: table-golomb-rulers
     relation: overlaps
+references:
+  - doi: 10.1109/18.651068
+tags:
+  - "Golomb rulers"
+  - "optimal Golomb rulers"
+  - "Sidon sets"
+  - "distributed computing"
+  - "volunteer computing"
 badges:
   - has_code
   - content_documentation

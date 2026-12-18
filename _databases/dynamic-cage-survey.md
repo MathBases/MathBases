@@ -4,18 +4,25 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS16"
 title: "Dynamic Cage Survey"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C25"
 kind: record table
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
 start_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Survey of (k,g)-cages listing all known cages and tables of the current best lower and upper bounds on cage orders n(k,g)."
 authors:
   - name: Geoffrey Exoo
+    orcid: "https://orcid.org/0000-0003-2023-8887"
   - name: Robert Jajcay
+    homepage: "https://fmph.uniba.sk/en/contact/emplyoees/jajcay6"
+    orcid: "https://orcid.org/0000-0002-2166-2092"
 companion_papers:
   - "10.37236/37"
 related:
@@ -23,9 +30,20 @@ related:
     relation: part of
   - id: cages
     relation: overlaps
+version: "3"
+version_date: 2013-07-26
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS16/versions"
 completeness: >
   Lists all cages known at the time of the 2013 edition; bound tables cover trivalent cages of girth up
   to 32, girth-5 and girth-6 cages, and a summary of upper bounds for n(k,g).
+tags:
+  - "girth"
+  - "regular graphs"
+  - "cubic graphs"
+  - "Petersen graph"
+  - "Heawood graph"
+  - "Hoffman-Singleton graph"
+  - "Tutte-Coxeter graph"
 badges:
   - citable
   - versioned

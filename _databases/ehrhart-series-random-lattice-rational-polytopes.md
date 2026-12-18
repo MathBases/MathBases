@@ -5,6 +5,9 @@ title: "Ehrhart series coefficients for random lattice and rational polytopes"
 area:
   - combinatorics
   - algebraic geometry
+msc:
+  - "52B20"
+  - "68T05"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,8 +19,9 @@ num_objects: 86918
 num_datasets: 2
 size: 1970000000
 is_compressed: true
+doi: 10.5281/zenodo.6614820
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Random samples, not classifications: 2,918 lattice polytopes of dimensions 2 to 8, and 84,000
   rational polytopes of dimensions 2 to 4 with quasi-period 2 to 15 (2,000 for each pair of
@@ -26,14 +30,25 @@ short_description: "Ehrhart data for 2,918 random lattice polytopes (dimensions 
 authors:
   - name: Tom Coates
     orcid: "https://orcid.org/0000-0003-0779-9735"
+    homepage: "https://profiles.imperial.ac.uk/t.coates"
   - name: Johannes Hofscheier
     orcid: "https://orcid.org/0000-0001-8642-3984"
+    homepage: "https://www.johannes-hofscheier.de/"
   - name: Alexander Kasprzyk
     orcid: "https://orcid.org/0000-0003-2340-5257"
+    homepage: "https://kasprzyk.work/"
 companion_papers:
   - "2207.07717"
 references:
-  - doi: 10.5281/zenodo.6614829
+  - doi: 10.5281/zenodo.6614828
+tags:
+  - "Ehrhart polynomial"
+  - "Ehrhart quasi-polynomial"
+  - "delta-vector"
+  - "quasi-period"
+  - "lattice points"
+  - "normalized volume"
+  - "machine learning"
 badges:
   - citable2
   - versioned

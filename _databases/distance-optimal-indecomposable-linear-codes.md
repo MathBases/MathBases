@@ -5,20 +5,33 @@ title: "Distance-optimal indecomposable linear codes"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 8
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tables, over eight finite fields, of the numbers of inequivalent indecomposable [n,k,d] linear codes of large minimum distance, with generator matrices and automorphism groups."
 authors:
   - name: Anton Betten
     homepage: "https://www.math.colostate.edu/~betten/"
+    orcid: "https://orcid.org/0000-0003-0194-0777"
 references:
   - url: "https://www.math.colostate.edu/~betten/mathematical_data.html"
+tags:
+  - "error-correcting codes"
+  - "minimum distance"
+  - "isometry classes"
+  - "automorphism groups"
+  - "generator matrices"
+  - "finite fields"
+  - "Golay code"
+  - "Hamming code"
 badges:
   - downloadable
 ---

@@ -5,10 +5,14 @@ title: "Egres Open"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "90C27"
+  - "05B35"
 kind: knowledge base
 compiled_by: community
 format:
   - HTML
+license: "none"
 num_objects: 122
 accessible: false
 mirrors:
@@ -17,8 +21,18 @@ mirrors:
 authors:
   - name: "Egerváry Research Group"
     type: organization
+    homepage: "https://egres.elte.hu/"
 last_checked: 2026-12-17
 short_description: "The Egerváry Research Group's wiki of open problems in combinatorial optimization, sorted into categories such as matroids, connectivity, orientations and submodular functions."
+tags:
+  - "open problems"
+  - "combinatorial optimization"
+  - "matroids"
+  - "submodular functions"
+  - "orientations"
+  - "chip-firing"
+  - "stable matchings"
+  - "rigidity"
 badges:
   - content_documentation
   - collaborative

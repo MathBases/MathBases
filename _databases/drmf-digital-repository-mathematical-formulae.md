@@ -4,12 +4,18 @@ location: "https://drmf.wmflabs.org/"
 title: "DRMF: Digital Repository of Mathematical Formulae"
 area:
   - classical analysis and ODEs
+msc:
+  - "33-00"
+  - "33C45"
+  - "33D45"
 kind: knowledge base
 compiled_by:
   - curated
   - community
 format:
   - HTML
+license: "other"
+license_note: "A work of the US Government (NIST), stated to be in the public domain; the wiki footer also says content is under Creative Commons Attribution."
 accessible: false
 related:
   - id: dlmf
@@ -20,14 +26,28 @@ last_checked: 2026-12-17
 short_description: "Wiki of semantically annotated formulae for orthogonal polynomials and special functions, seeded from the DLMF and the Koekoek-Lesky-Swarttouw book, with one page per formula and definition."
 authors:
   - name: Howard S. Cohl
+    homepage: "https://math.nist.gov/~HCohl/"
+    orcid: "https://orcid.org/0000-0002-9398-455X"
   - name: Marjorie A. McClain
+    homepage: "https://math.nist.gov/~MMcClain/"
   - name: Bonita V. Saunders
+    homepage: "https://math.nist.gov/~BSaunders/"
   - name: Moritz Schubotz
+    homepage: "https://schubotz.org"
+    orcid: "https://orcid.org/0000-0001-7141-4997"
   - name: Janelle C. Williams
 companion_papers:
   - "1404.6519"
 references:
   - doi: 10.1007/978-3-319-20615-8_18
+tags:
+  - "orthogonal polynomials"
+  - "special functions"
+  - "OPSF"
+  - "DLMF"
+  - "Koekoek-Lesky-Swarttouw"
+  - "semantic LaTeX"
+  - "NIST"
 badges:
   - has_license
   - content_documentation

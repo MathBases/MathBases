@@ -4,6 +4,10 @@ location: "https://github.com/williamgilpin/dysts"
 title: "dysts: a database of chaotic dynamical systems"
 area:
   - dynamical systems
+msc:
+  - "37D45"
+  - "37M10"
+  - "37M25"
 kind: dataset
 compiled_by: curated
 access:
@@ -18,20 +22,34 @@ format:
 verification: heuristic
 license: Apache-2.0
 num_objects: 222
-code_location: "https://github.com/williamgilpin/dysts"
+code_location: "https://github.com/GilpinLab/dysts"
 start_date: 2020
 mirrors:
   - "https://huggingface.co/datasets/williamgilpin/dysts"
 related:
   - id: sprott-common-chaotic-systems
     relation: overlaps
+version: "1.0"
+version_date: 2026-11-09
+changelog: "https://github.com/GilpinLab/dysts/releases"
 authors:
   - name: William Gilpin
+    homepage: "https://www.wgilpin.com/"
+    orcid: "https://orcid.org/0000-0001-8666-6951"
 companion_papers:
   - "2110.05266"
   - "2303.08011"
 last_checked: 2026-12-17
 short_description: "Python implementations and JSON metadata for 222 named continuous-time chaotic systems and a set of discrete maps, with precomputed trajectories."
+tags:
+  - "strange attractors"
+  - "chaos"
+  - "Lyapunov exponents"
+  - "time series"
+  - "forecasting"
+  - "benchmark"
+  - "Kaplan-Yorke dimension"
+  - "correlation dimension"
 badges:
   - citable
   - versioned

@@ -4,20 +4,30 @@ location: "https://members.loria.fr/PZimmermann/records/top50.html"
 title: "50 largest factors found by ECM"
 area:
   - number theory
+msc:
+  - "11Y05"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 num_objects: 50
 last_checked: 2026-12-17
 short_description: "The 50 largest prime factors found by the elliptic curve method, with digits, number factored, B1 bound, sigma, date and finder."
 authors:
   - name: Paul Zimmermann
+    homepage: "https://members.loria.fr/PZimmermann/"
+    orcid: "https://orcid.org/0000-0003-0718-4458"
 related:
   - id: some-number-records-ecmnet
     relation: part of
   - id: large-factors-found-ecm-champs-list
     relation: overlaps
+tags:
+  - "elliptic curve method"
+  - "integer factorization"
+  - "ECMNET"
+  - "prime factors"
 badges:
   - content_documentation
   - schema

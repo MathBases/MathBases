@@ -4,6 +4,9 @@ location: "https://www-users.cse.umn.edu/~odlyzko/unpublished/index.html"
 title: "Discriminant bounds tables (Odlyzko)"
 area:
   - number theory
+msc:
+  - "11R29"
+  - "11Y40"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,14 +17,22 @@ format:
 verification:
   - proven
   - conditional
+license: "none"
 num_datasets: 4
 start_date: 1976
 end_date: 1976
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Odlyzko's 1976 tables of lower bounds for the discriminants of number fields, unconditional and assuming GRH."
 authors:
   - name: Andrew Odlyzko
     homepage: "https://www-users.cse.umn.edu/~odlyzko/"
+references:
+  - doi: 10.5802/jtnb.22
+tags:
+  - "number fields"
+  - "GRH"
+  - "generalized Riemann hypothesis"
+  - "totally real fields"
 badges:
   - downloadable2
   - content_documentation2

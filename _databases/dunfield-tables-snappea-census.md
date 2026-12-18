@@ -4,20 +4,34 @@ location: "https://nmd.web.illinois.edu/snappea/tables/index.html"
 title: "Tables associated to SnapPea"
 area:
   - geometric topology
+msc:
+  - "57K32"
+  - "57K30"
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 4
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Nathan Dunfield's tables on the cusped SnapPea census manifolds: which of the 4815 manifolds fiber over the circle, lists of cyclic and finite Dehn surgeries, and A-polynomials of some census manifolds."
 authors:
   - name: Nathan Dunfield
     homepage: "https://dunfield.info/"
+    orcid: "https://orcid.org/0000-0002-9152-6598"
 related:
   - id: snappy-census-manifolds
     relation: derived from
+tags:
+  - "hyperbolic 3-manifolds"
+  - "cusped manifolds"
+  - "fibered 3-manifolds"
+  - "Dehn surgery"
+  - "cyclic surgeries"
+  - "finite surgeries"
+  - "A-polynomial"
+  - "BNS invariant"
 badges:
   - has_labels
   - downloadable

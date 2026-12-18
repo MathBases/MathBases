@@ -6,6 +6,10 @@ area:
   - algebraic geometry
   - mathematical physics
   - group theory
+msc:
+  - "14J32"
+  - "14J50"
+  - "81T30"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,10 +18,11 @@ software:
   - Mathematica
 format:
   - Mathematica
+license: "none"
 num_objects: 381
 size: 301353
 is_compressed: false
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Generic discrete symmetries were classified for all 1695 quotients of CICY threefolds by the
   freely-acting symmetries in Braun's classification; the file lists the 381 quotients with non-trivial
@@ -25,15 +30,28 @@ completeness: >
 short_description: "Classification of the generic discrete symmetries of the 1695 quotients of complete intersection Calabi-Yau threefolds, 381 of which carry non-trivial symmetries, with matrix generators as a Mathematica list."
 authors:
   - name: Philip Candelas
+    homepage: "https://www.maths.ox.ac.uk/people/philip.candelas"
+    orcid: "https://orcid.org/0000-0002-0114-3463"
   - name: Andre Lukas
+    homepage: "https://www.physics.ox.ac.uk/our-people/lukas"
+    orcid: "https://orcid.org/0000-0003-4969-0447"
   - name: Challenger Mishra
+    homepage: "https://science.ai.cam.ac.uk/team/challenger-mishra"
+    orcid: "https://orcid.org/0000-0001-7920-0897"
 companion_papers:
   - "1708.08943"
 references:
   - arxiv: "1003.3235"
+  - doi: 10.1016/0550-3213(88)90352-5
 related:
   - id: list-complete-intersection-calabi-yau-three
     relation: derived from
+tags:
+  - "CICY"
+  - "Calabi-Yau threefolds"
+  - "freely acting symmetries"
+  - "heterotic string"
+  - "string compactification"
 badges:
   - downloadable2
   - content_documentation

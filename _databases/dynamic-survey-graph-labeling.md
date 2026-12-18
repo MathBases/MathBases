@@ -4,22 +4,38 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS6"
 title: "A Dynamic Survey of Graph Labeling"
 area:
   - combinatorics
+msc:
+  - "05C78"
 kind: knowledge base
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
 start_date: 1998
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Continually revised survey of graph labelings (graceful, harmonious, magic, antimagic, prime and many others) with summary tables of which graph families admit each labeling."
 authors:
   - name: Joseph A. Gallian
+    homepage: "https://www.d.umn.edu/~jgallian/"
+    orcid: "https://orcid.org/0009-0008-6024-7626"
 companion_papers:
   - "10.37236/27"
 related:
   - id: electronic-journal-combinatorics-dynamic-surveys
     relation: part of
+version: "29"
+version_date: 2026-11-06
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS6/versions"
+tags:
+  - "graceful labeling"
+  - "harmonious labeling"
+  - "magic labeling"
+  - "antimagic labeling"
+  - "prime labeling"
+  - "edge-graceful labeling"
+  - "sum graphs"
 badges:
   - citable
   - versioned

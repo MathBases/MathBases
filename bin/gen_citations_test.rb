@@ -86,6 +86,11 @@ class CitationsTest < Minitest::Test
     assert_equal bib, Citations.normalise(bib, 'doi:10.1/x')
   end
 
+  def test_math_wrapped_across_lines_keeps_its_subscripts
+    bib = Citations.normalise("@misc{k,\n  title = {The $x_i +\ny_j$ family, a_b}\n}", 'doi:10.1/x')
+    assert_includes bib, 'title = {The $x_i + y_j$ family, a\\_b}'
+  end
+
   def test_rejects_non_bibtex
     assert_nil Citations.normalise('<html>not found</html>', 'doi:10.1/x')
   end

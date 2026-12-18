@@ -407,11 +407,17 @@ class DatabaseEntryValidator
       key, value = item.first if item.is_a?(Hash) && item.size == 1
       next if key == 'doi' && value.is_a?(String) && value.match?(DOI_RE)
       next if key == 'arxiv' && value.is_a?(String) && value.match?(ARXIV_RE)
-      next if key == 'text' && text?(value) && (value.scan(/\{(\w+)\}/).flatten - CITE_PLACEHOLDERS).empty?
+      next if key == 'text' && text?(value) && (cite_placeholders(value) - CITE_PLACEHOLDERS).empty?
 
       @errors << "#{filename}: cite item #{i + 1} must be a single doi, quoted arxiv identifier, " \
                  "or text (whose only placeholders are {accessed} and {year})"
     end
+  end
+
+  # Lowercase {word}s in prose are placeholders; TeX groups (in math, or a command's argument) are not.
+  def cite_placeholders(text)
+    prose = text.gsub(/(?<!\\)\$.*?(?<!\\)\$/m, '')
+    prose.scan(/(\\[A-Za-z]+)?\{(\w+)\}/).filter_map { |command, word| word if command.nil? && word.match?(/\A[a-z]+\z/) }
   end
 
   # An unquoted identifier is read by YAML as a number, which drops zeros: 2011.05000 becomes 2011.05.

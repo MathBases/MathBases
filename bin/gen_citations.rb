@@ -114,7 +114,7 @@ module Citations
 
   # Registries write & and _ bare (Zenodo: `dart_data`), which stop LaTeX outside math mode.
   def tex_text(value)
-    value.gsub(/((?<!\\)\$.*?(?<!\\)\$)|(?<!\\)([&_])/) { Regexp.last_match(1) || "\\#{Regexp.last_match(2)}" }
+    value.gsub(/((?<!\\)\$.*?(?<!\\)\$)|(?<!\\)([&_])/m) { Regexp.last_match(1) || "\\#{Regexp.last_match(2)}" }
   end
 
   # Registry keys are sometimes URLs (DataCite); use the identifier instead.

@@ -1,0 +1,799 @@
+---
+arxiv:0807.0468: |-
+  @misc{benedetto2008computingpointssmallheight,
+    title         = {Computing points of small height for cubic polynomials},
+    author        = {Robert L. Benedetto and Benjamin Dickman and Sasha Joseph and Benjamin Krause and Daniel Rubin and Xinwen Zhou},
+    year          = {2008},
+    eprint        = {0807.0468},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    url           = {https://arxiv.org/abs/0807.0468}
+  }
+arxiv:0909.1744: |-
+  @misc{weissauer2009traceheckeoperatorsspace,
+    title         = {The trace of Hecke operators on the space of classical holomorphic Siegel modular forms of genus two},
+    author        = {Rainer Weissauer},
+    year          = {2009},
+    eprint        = {0909.1744},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    url           = {https://arxiv.org/abs/0909.1744}
+  }
+arxiv:1001.0402: |-
+  @misc{broker2012modularpolynomialsisogenyvolcanoes,
+    title         = {Modular polynomials via isogeny volcanoes},
+    author        = {Reinier Broker and Kristin Lauter and Andrew V. Sutherland},
+    year          = {2012},
+    eprint        = {1001.0402},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    doi           = {https://doi.org/10.1090/S0025-5718-2011-02508-1},
+    url           = {https://arxiv.org/abs/1001.0402}
+  }
+arxiv:1301.5672: |-
+  @misc{bruinier2015classpolynomialsnonholomorphicmodular,
+    title         = {Class polynomials for nonholomorphic modular functions},
+    author        = {Jan Hendrik Bruinier and Ken Ono and Andrew V. Sutherland},
+    year          = {2015},
+    eprint        = {1301.5672},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    doi           = {https://doi.org/10.1016/j.jnt.2015.07.002},
+    url           = {https://arxiv.org/abs/1301.5672}
+  }
+arxiv:1302.2698: |-
+  @misc{jooyandeh2015planarhypohamiltoniangraphs40,
+    title         = {Planar Hypohamiltonian Graphs on 40 Vertices},
+    author        = {Mohammadreza Jooyandeh and Brendan D. McKay and Patric R. J. Östergård and Ville H. Pettersson and Carol T. Zamfirescu},
+    year          = {2015},
+    eprint        = {1302.2698},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/1302.2698}
+  }
+arxiv:1303.1832: |-
+  @misc{gray2013completeintersectioncalabiyaufourfolds,
+    title         = {All Complete Intersection Calabi-Yau Four-Folds},
+    author        = {James Gray and Alexander S. Haupt and Andre Lukas},
+    year          = {2013},
+    eprint        = {1303.1832},
+    archiveprefix = {arXiv},
+    primaryclass  = {hep-th},
+    doi           = {https://doi.org/10.1007/JHEP07(2013)070},
+    url           = {https://arxiv.org/abs/1303.1832}
+  }
+arxiv:1306.4820: |-
+  @misc{connor2013atlassubgrouplatticesfinite,
+    title         = {An Atlas of subgroup lattices of finite almost simple groups},
+    author        = {Thomas Connor and Dimitri Leemans},
+    year          = {2013},
+    eprint        = {1306.4820},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.GR},
+    url           = {https://arxiv.org/abs/1306.4820}
+  }
+arxiv:1311.7077: |-
+  @misc{bennett2013mordellsequationclassical,
+    title         = {Mordell's equation : a classical approach},
+    author        = {Michael A. Bennett and Amir Ghadermarzi},
+    year          = {2013},
+    eprint        = {1311.7077},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    doi           = {https://doi.org/10.1112/S1461157015000182},
+    url           = {https://arxiv.org/abs/1311.7077}
+  }
+arxiv:1312.0491: |-
+  @misc{benedetto2015smalldynamicalheightsquadratic,
+    title         = {Small dynamical heights for quadratic polynomials and rational functions},
+    author        = {Robert L. Benedetto and Ruqian Chen and Trevor Hyde and Yordanka Kovacheva and Colin White},
+    year          = {2015},
+    eprint        = {1312.0491},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    url           = {https://arxiv.org/abs/1312.0491}
+  }
+arxiv:1404.0266: |-
+  @misc{jones2014databasenumberfields,
+    title         = {A database of number fields},
+    author        = {John W. Jones and David P. Roberts},
+    year          = {2014},
+    eprint        = {1404.0266},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    doi           = {https://doi.org/10.1112/S1461157014000424},
+    url           = {https://arxiv.org/abs/1404.0266}
+  }
+arxiv:1411.1418: |-
+  @misc{altman2014calabiyaudatabasethreefoldsconstructed,
+    title         = {A Calabi-Yau Database: Threefolds Constructed from the Kreuzer-Skarke List},
+    author        = {Ross Altman and James Gray and Yang-Hui He and Vishnu Jejjala and Brent D. Nelson},
+    year          = {2014},
+    eprint        = {1411.1418},
+    archiveprefix = {arXiv},
+    primaryclass  = {hep-th},
+    doi           = {https://doi.org/10.1007/JHEP02(2015)158},
+    url           = {https://arxiv.org/abs/1411.1418}
+  }
+arxiv:1605.06079: |-
+  @misc{1605.06079,
+    title         = {Solving S-unit, Mordell, Thue, Thue-Mahler and generalized Ramanujan-Nagell equations via Shimura-Taniyama conjecture},
+    author        = {Rafael von Känel and Benjamin Matschke},
+    year          = {2016},
+    eprint        = {1605.06079},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    url           = {https://arxiv.org/abs/1605.06079}
+  }
+arxiv:1608.04158: |-
+  @misc{wilson2016recipesedgetransitivetetravalentgraphs,
+    title         = {Recipes for Edge-Transitive Tetravalent Graphs},
+    author        = {Steve Wilson and Primož Potočnik},
+    year          = {2016},
+    eprint        = {1608.04158},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/1608.04158}
+  }
+arxiv:1708.03750: |-
+  @misc{kohonen2018generatingmodularlattices30,
+    title         = {Generating modular lattices of up to 30 elements},
+    author        = {Jukka Kohonen},
+    year          = {2018},
+    eprint        = {1708.03750},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    doi           = {https://doi.org/10.1007/s11083-018-9475-2},
+    url           = {https://arxiv.org/abs/1708.03750}
+  }
+arxiv:1708.06298: |-
+  @misc{huber2017boundsabsolutelymaximallyentangled,
+    title         = {Bounds on absolutely maximally entangled states from shadow inequalities, and the quantum MacWilliams identity},
+    author        = {Felix Huber and Christopher Eltschka and Jens Siewert and Otfried Gühne},
+    year          = {2017},
+    eprint        = {1708.06298},
+    archiveprefix = {arXiv},
+    primaryclass  = {quant-ph},
+    doi           = {https://doi.org/10.1088/1751-8121/aaade5},
+    url           = {https://arxiv.org/abs/1708.06298}
+  }
+arxiv:1711.02936: |-
+  @misc{paffenholz2017polydbdatabasepolytopesrelated,
+    title         = {polyDB: A Database for Polytopes and Related Objects},
+    author        = {Andreas Paffenholz},
+    year          = {2017},
+    eprint        = {1711.02936},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/1711.02936}
+  }
+arxiv:1711.03513: |-
+  @misc{bruce2017conjecturescomputationsveronesesyzygies,
+    title         = {Conjectures and computations about Veronese syzygies},
+    author        = {Juliette Bruce and Daniel Erman and Steve Goldstein and Jay Yang},
+    year          = {2017},
+    eprint        = {1711.03513},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.AC},
+    url           = {https://arxiv.org/abs/1711.03513}
+  }
+arxiv:1712.07861: |-
+  @misc{devillez2017phoeghelpsobtainingextremal,
+    title         = {PHOEG Helps Obtaining Extremal Graphs},
+    author        = {Gauvain Devillez and Pierre Hauweele and Hadrien Mélot},
+    year          = {2017},
+    eprint        = {1712.07861},
+    archiveprefix = {arXiv},
+    primaryclass  = {cs.DM},
+    url           = {https://arxiv.org/abs/1712.07861}
+  }
+arxiv:1803.05205: |-
+  @misc{firsching2018completeenumeration4polytopes3spheres,
+    title         = {The complete enumeration of 4-polytopes and 3-spheres with nine vertices},
+    author        = {Moritz Firsching},
+    year          = {2018},
+    eprint        = {1803.05205},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.MG},
+    url           = {https://arxiv.org/abs/1803.05205}
+  }
+arxiv:1907.07848: |-
+  @misc{jasper2019gamesloanesbestknown,
+    title         = {Game of Sloanes: Best known packings in complex projective space},
+    author        = {John Jasper and Emily J. King and Dustin G. Mixon},
+    year          = {2019},
+    eprint        = {1907.07848},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.MG},
+    url           = {https://arxiv.org/abs/1907.07848}
+  }
+arxiv:2109.13117: |-
+  @misc{bruner2022cohomologymod2steenrod,
+    title         = {The cohomology of the mod 2 Steenrod algebra},
+    author        = {Robert R. Bruner and John Rognes},
+    year          = {2022},
+    eprint        = {2109.13117},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.AT},
+    doi           = {https://doi.org/10.11582/2021.00077},
+    url           = {https://arxiv.org/abs/2109.13117}
+  }
+arxiv:2210.17253: |-
+  @misc{coolsaet2022housegraphs20database,
+    title         = {House of Graphs 2.0: a database of interesting graphs and more},
+    author        = {Kris Coolsaet and Sven D'hondt and Jan Goedgebeur},
+    year          = {2022},
+    eprint        = {2210.17253},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    doi           = {https://doi.org/10.1016/j.dam.2022.10.013},
+    url           = {https://arxiv.org/abs/2210.17253}
+  }
+arxiv:2409.06086: |-
+  @misc{cohen2026databasecontinuedfractionspolynomial,
+    title         = {A Database of Continued Fractions of Polynomial Type},
+    author        = {Henri Cohen},
+    year          = {2026},
+    eprint        = {2409.06086},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    url           = {https://arxiv.org/abs/2409.06086}
+  }
+arxiv:2501.16779: |-
+  @misc{tao2025newexponentpairszero,
+    title         = {New exponent pairs, zero density estimates, and zero additive energy estimates: a systematic approach},
+    author        = {Terence Tao and Tim Trudgian and Andrew Yang},
+    year          = {2025},
+    eprint        = {2501.16779},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    url           = {https://arxiv.org/abs/2501.16779}
+  }
+arxiv:2504.06901: |-
+  @misc{gren2025classificationalgebraictangles,
+    title         = {Classification of algebraic tangles},
+    author        = {Bartosz Ambrozy Gren and Joanna Ida Sulkowska and Boštjan Gabrovšek},
+    year          = {2025},
+    eprint        = {2504.06901},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.GT},
+    url           = {https://arxiv.org/abs/2504.06901}
+  }
+arxiv:2506.19768: |-
+  @misc{dusollier2025completepolyhedraldescriptionchemical,
+    title         = {Complete polyhedral description of chemical graphs of maximum degree at most 3},
+    author        = {Valentin Dusollier and Sébastien Bonte and Gauvain Devillez and Alain Hertz and Hadrien Mélot and David Schindl},
+    year          = {2025},
+    eprint        = {2506.19768},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.CO},
+    url           = {https://arxiv.org/abs/2506.19768}
+  }
+arxiv:2512.07087: |-
+  @misc{bolan2025equationaltheoriesprojectadvancing,
+    title         = {The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale},
+    author        = {Matthew Bolan and Joachim Breitner and Jose Brox and Nicholas Carlini and Mario Carneiro and Floris van Doorn and Martin Dvorak and Andrés Goens and Aaron Hill and Harald Husum and Hernán Ibarra Mejia and Zoltan A. Kocsis and Bruno Le Floch and Amir Livne Bar-on and Lorenzo Luccioli and Douglas McNeil and Alex Meiburg and Pietro Monticone and Pace P. Nielsen and Emmanuel Osalotioman Osazuwa and Giovanni Paolini and Marco Petracci and Bernhard Reinke and David Renshaw and Marcus Rossel and Cody Roux and Jérémy Scanvic and Shreyas Srinivas and Anand Rao Tadipatri and Terence Tao and Vlad Tsyrklevich and Fernando Vaquerizo-Villar and Daniel Weber and Fan Zheng},
+    year          = {2025},
+    eprint        = {2512.07087},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.RA},
+    url           = {https://arxiv.org/abs/2512.07087}
+  }
+arxiv:2602.17167: |-
+  @misc{2602.17167,
+    title         = {Non-hyperelliptic modular curves of genus 3},
+    author        = {Enrique González-Jiménez and Roger Oyono},
+    year          = {2026},
+    eprint        = {2602.17167},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    doi           = {https://doi.org/10.1016/j.jnt.2009.12.002},
+    url           = {https://arxiv.org/abs/2602.17167}
+  }
+arxiv:2606.11484: |-
+  @misc{albert2026handbookerrorcorrectingcodes,
+    title         = {Handbook of Error-Correcting Codes},
+    author        = {Victor V. Albert and Philippe Faist},
+    year          = {2026},
+    eprint        = {2606.11484},
+    archiveprefix = {arXiv},
+    primaryclass  = {quant-ph},
+    url           = {https://arxiv.org/abs/2606.11484}
+  }
+arxiv:hep-th/0002240: |-
+  @misc{kreuzer2000completeclassificationreflexivepolyhedra,
+    title         = {Complete classification of reflexive polyhedra in four dimensions},
+    author        = {Maximilian Kreuzer and Harald Skarke},
+    year          = {2000},
+    eprint        = {hep-th/0002240},
+    archiveprefix = {arXiv},
+    primaryclass  = {hep-th},
+    url           = {https://arxiv.org/abs/hep-th/0002240}
+  }
+arxiv:math/0005104: |-
+  @misc{martelli20003manifoldscomplexity9,
+    title         = {3-Manifolds with complexity at most 9},
+    author        = {Bruno Martelli and Carlo Petronio},
+    year          = {2000},
+    eprint        = {math/0005104},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.GT},
+    url           = {https://arxiv.org/abs/math/0005104}
+  }
+arxiv:math/0105232: |-
+  @misc{gonzalezjimenez2001modularcurvesgenus2,
+    title         = {Modular Curves Of Genus 2},
+    author        = {Enrique Gonzalez-Jimenez and Josep Gonzalez},
+    year          = {2001},
+    eprint        = {math/0105232},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.NT},
+    doi           = {https://doi.org/10.1090/S0025-5718-02-01458-8},
+    url           = {https://arxiv.org/abs/math/0105232}
+  }
+arxiv:math/0209214: |-
+  @misc{dunfield2003virtualhakenconjectureexperiments,
+    title         = {The virtual Haken conjecture: Experiments and examples},
+    author        = {Nathan M Dunfield and William P Thurston},
+    year          = {2003},
+    eprint        = {math/0209214},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.GT},
+    doi           = {https://doi.org/10.2140/gt.2003.7.399},
+    url           = {https://arxiv.org/abs/math/0209214}
+  }
+arxiv:math/0508271: |-
+  @misc{calegari2009automorphicformsrationalhomology,
+    title         = {Automorphic forms and rational homology 3--spheres},
+    author        = {Frank Calegari and Nathan M Dunfield},
+    year          = {2009},
+    eprint        = {math/0508271},
+    archiveprefix = {arXiv},
+    primaryclass  = {math.GT},
+    doi           = {https://doi.org/10.2140/gt.2006.10.295},
+    url           = {https://arxiv.org/abs/math/0508271}
+  }
+doi:10.1007/3-540-45455-1_15: |-
+  @inbook{Gonz_lez_Jim_nez_2002,
+    title     = {Computations on Modular Jacobian Surfaces},
+    isbn      = {9783540454557},
+    issn      = {0302-9743},
+    url       = {http://dx.doi.org/10.1007/3-540-45455-1_15},
+    doi       = {10.1007/3-540-45455-1_15},
+    booktitle = {Algorithmic Number Theory},
+    publisher = {Springer Berlin Heidelberg},
+    author    = {González-Jiménez, Enrique and González, Josep and Guàrdia, Jordi},
+    year      = {2002},
+    pages     = {189–197}
+  }
+doi:10.1007/978-3-540-37634-7_13: |-
+  @inbook{Grassl,
+    title     = {Searching for linear codes with large minimum distance},
+    isbn      = {9783540376323},
+    url       = {http://dx.doi.org/10.1007/978-3-540-37634-7_13},
+    doi       = {10.1007/978-3-540-37634-7_13},
+    booktitle = {Discovering Mathematics with Magma},
+    publisher = {Springer Berlin Heidelberg},
+    author    = {Grassl, Markus},
+    pages     = {287–313}
+  }
+doi:10.1007/s00010-006-2843-9: |-
+  @article{Leemans_2006,
+    title     = {An atlas of abstract regular polytopes for small groups},
+    volume    = {72},
+    issn      = {1420-8903},
+    url       = {http://dx.doi.org/10.1007/s00010-006-2843-9},
+    doi       = {10.1007/s00010-006-2843-9},
+    number    = {3},
+    journal   = {Aequationes mathematicae},
+    publisher = {Springer Science and Business Media LLC},
+    author    = {Leemans, Dimitri and Vauthier, Laurence},
+    year      = {2006},
+    month     = {Dec},
+    pages     = {313–320}
+  }
+doi:10.1007/s00180-015-0594-6: |-
+  @article{Dinov_2015,
+    title     = {Probability Distributome: a web computational infrastructure for exploring the properties, interrelations, and applications of probability distributions},
+    volume    = {31},
+    issn      = {1613-9658},
+    url       = {http://dx.doi.org/10.1007/s00180-015-0594-6},
+    doi       = {10.1007/s00180-015-0594-6},
+    number    = {2},
+    journal   = {Computational Statistics},
+    publisher = {Springer Science and Business Media LLC},
+    author    = {Dinov, Ivo D. and Siegrist, Kyle and Pearl, Dennis K. and Kalinin, Alexandr and Christou, Nicolas},
+    year      = {2015},
+    month     = {June},
+    pages     = {559–577}
+  }
+doi:10.1007/s00283-025-10467-1: |-
+  @article{Despeaux_2025,
+    title     = {The Educational Times and woollymathematics.com: Gateways to a Dynamic Mathematical Problem-Solving Community from the Past},
+    volume    = {47},
+    issn      = {1866-7414},
+    url       = {http://dx.doi.org/10.1007/s00283-025-10467-1},
+    doi       = {10.1007/s00283-025-10467-1},
+    number    = {4},
+    journal   = {The Mathematical Intelligencer},
+    publisher = {Springer Science and Business Media LLC},
+    author    = {Despeaux, Sloan Evans},
+    year      = {2025},
+    month     = {Nov},
+    pages     = {336–341}
+  }
+doi:10.1007/s00454-011-9388-y: |-
+  @article{Matsumoto_2011,
+    title     = {Matroid Enumeration for Incidence Geometry},
+    volume    = {47},
+    issn      = {1432-0444},
+    url       = {http://dx.doi.org/10.1007/s00454-011-9388-y},
+    doi       = {10.1007/s00454-011-9388-y},
+    number    = {1},
+    journal   = {Discrete \& Computational Geometry},
+    publisher = {Springer Science and Business Media LLC},
+    author    = {Matsumoto, Yoshitake and Moriyama, Sonoko and Imai, Hiroshi and Bremner, David},
+    year      = {2011},
+    month     = {Nov},
+    pages     = {17–43}
+  }
+doi:10.1007/s10998-006-0028-x: |-
+  @article{Hartley_2006,
+    title     = {An Atlas of Small Regular Abstract Polytopes},
+    volume    = {53},
+    issn      = {1588-2829},
+    url       = {http://dx.doi.org/10.1007/s10998-006-0028-x},
+    doi       = {10.1007/s10998-006-0028-x},
+    number    = {1-2},
+    journal   = {Periodica Mathematica Hungarica},
+    publisher = {Springer Science and Business Media LLC},
+    author    = {Hartley, Michael I.},
+    year      = {2006},
+    month     = {Sept},
+    pages     = {149–156}
+  }
+doi:10.1007/s44207-026-00011-0: |-
+  @article{Scroggs_2026,
+    title     = {DefElement: an encyclopedia of finite element definitions},
+    volume    = {3},
+    issn      = {2948-1597},
+    url       = {http://dx.doi.org/10.1007/s44207-026-00011-0},
+    doi       = {10.1007/s44207-026-00011-0},
+    number    = {1},
+    journal   = {Computational Science and Engineering},
+    publisher = {Springer Science and Business Media LLC},
+    author    = {Scroggs, Matthew W. and Brubeck, Pablo D. and Dean, Joseph P. and Dokken, Jørgen S. and Marsden, India},
+    year      = {2026},
+    month     = {Apr}
+  }
+doi:10.1016/j.jalgebra.2018.10.017: |-
+  @article{Gebhardt_2020,
+    title     = {Constructing unlabelled lattices},
+    volume    = {545},
+    issn      = {0021-8693},
+    url       = {http://dx.doi.org/10.1016/j.jalgebra.2018.10.017},
+    doi       = {10.1016/j.jalgebra.2018.10.017},
+    journal   = {Journal of Algebra},
+    publisher = {Elsevier BV},
+    author    = {Gebhardt, Volker and Tawn, Stephen},
+    year      = {2020},
+    month     = {Mar},
+    pages     = {213–236}
+  }
+doi:10.1016/j.jsc.2005.09.003: |-
+  @article{Jones_2006,
+    title     = {A database of local fields},
+    volume    = {41},
+    issn      = {0747-7171},
+    url       = {http://dx.doi.org/10.1016/j.jsc.2005.09.003},
+    doi       = {10.1016/j.jsc.2005.09.003},
+    number    = {1},
+    journal   = {Journal of Symbolic Computation},
+    publisher = {Elsevier BV},
+    author    = {Jones, John W. and Roberts, David P.},
+    year      = {2006},
+    month     = {Jan},
+    pages     = {80–97}
+  }
+doi:10.1023/a:1021231927255: |-
+  @article{Aichholzer_2002,
+    title     = {Enumerating Order Types for Small Point Sets with Applications},
+    volume    = {19},
+    issn      = {1572-9273},
+    url       = {http://dx.doi.org/10.1023/a:1021231927255},
+    doi       = {10.1023/a:1021231927255},
+    number    = {3},
+    journal   = {Order},
+    publisher = {Springer Science and Business Media LLC},
+    author    = {Aichholzer, Oswin and Aurenhammer, Franz and Krasser, Hannes},
+    year      = {2002},
+    month     = {Sept},
+    pages     = {265–281}
+  }
+doi:10.1080/10586458.2003.10504495: |-
+  @article{Cummins_2003,
+    title     = {Congruence Subgroups of PSL(2, Z) of Genus Less than or Equal to 24},
+    volume    = {12},
+    issn      = {1944-950X},
+    url       = {http://dx.doi.org/10.1080/10586458.2003.10504495},
+    doi       = {10.1080/10586458.2003.10504495},
+    number    = {2},
+    journal   = {Experimental Mathematics},
+    publisher = {Informa UK Limited},
+    author    = {Cummins, C. J. and Pauli, S.},
+    year      = {2003},
+    month     = {Jan},
+    pages     = {243–255}
+  }
+doi:10.1090/s0025-5718-04-01626-6: |-
+  @article{Kaski_2004,
+    title     = {The Steiner triple systems of order 19},
+    volume    = {73},
+    issn      = {0025-5718},
+    url       = {http://dx.doi.org/10.1090/s0025-5718-04-01626-6},
+    doi       = {10.1090/s0025-5718-04-01626-6},
+    number    = {248},
+    journal   = {Mathematics of Computation},
+    publisher = {American Mathematical Society (AMS)},
+    author    = {Kaski, Petteri and Östergård, Patric},
+    year      = {2004},
+    month     = {Jan},
+    pages     = {2075–2092}
+  }
+doi:10.1090/s0273-0979-1990-15937-3: |-
+  @article{Brumer_1990,
+    title     = {The behavior of the Mordell-Weil group of elliptic curves},
+    volume    = {23},
+    issn      = {0273-0979},
+    url       = {http://dx.doi.org/10.1090/s0273-0979-1990-15937-3},
+    doi       = {10.1090/s0273-0979-1990-15937-3},
+    number    = {2},
+    journal   = {Bulletin of the American Mathematical Society},
+    publisher = {American Mathematical Society (AMS)},
+    author    = {Brumer, Armand and McGuinness, Oisín},
+    year      = {1990},
+    pages     = {375–382}
+  }
+doi:10.1109/tpami.2017.2696940: |-
+  @article{Carletti_2018,
+    title     = {Challenging the Time Complexity of Exact Subgraph Isomorphism for Huge and Dense Graphs with VF3},
+    volume    = {40},
+    issn      = {2160-9292},
+    url       = {http://dx.doi.org/10.1109/tpami.2017.2696940},
+    doi       = {10.1109/tpami.2017.2696940},
+    number    = {4},
+    journal   = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+    publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+    author    = {Carletti, Vincenzo and Foggia, Pasquale and Saggese, Alessia and Vento, Mario},
+    year      = {2018},
+    month     = {Apr},
+    pages     = {804–818}
+  }
+doi:10.1112/s1461157000000851: |-
+  @article{Kl_ners_2001,
+    title     = {A Database for Field Extensions of the Rationals},
+    volume    = {4},
+    issn      = {1461-1570},
+    url       = {http://dx.doi.org/10.1112/s1461157000000851},
+    doi       = {10.1112/s1461157000000851},
+    journal   = {LMS Journal of Computation and Mathematics},
+    publisher = {Wiley},
+    author    = {Klüners, Jürgen and Malle, Gunter},
+    year      = {2001},
+    pages     = {182–196}
+  }
+doi:10.1142/s0218196702001115: |-
+  @article{BESCHE_2002,
+    title     = {A MILLENNIUM PROJECT: CONSTRUCTING SMALL GROUPS},
+    volume    = {12},
+    issn      = {1793-6500},
+    url       = {http://dx.doi.org/10.1142/s0218196702001115},
+    doi       = {10.1142/s0218196702001115},
+    number    = {05},
+    journal   = {International Journal of Algebra and Computation},
+    publisher = {World Scientific Pub Co Pte Lt},
+    author    = {BESCHE, HANS ULRICH and EICK, BETTINA and O’BRIEN, E. A.},
+    year      = {2002},
+    month     = {Oct},
+    pages     = {623–644}
+  }
+doi:10.1145/2049662.2049663: |-
+  @article{Davis_2011,
+    title     = {The university of Florida sparse matrix collection},
+    volume    = {38},
+    issn      = {1557-7295},
+    url       = {http://dx.doi.org/10.1145/2049662.2049663},
+    doi       = {10.1145/2049662.2049663},
+    number    = {1},
+    journal   = {ACM Transactions on Mathematical Software},
+    publisher = {Association for Computing Machinery (ACM)},
+    author    = {Davis, Timothy A. and Hu, Yifan},
+    year      = {2011},
+    month     = {Nov},
+    pages     = {1–25}
+  }
+doi:10.11575/cdm.v5i2.61945: |-
+  @article{Hartley_2010,
+    title     = {Polytopes derived from sporadic simple groups},
+    volume    = {5},
+    issn      = {1715-0868},
+    url       = {http://dx.doi.org/10.55016/ojs/cdm.v5i2.61945},
+    doi       = {10.55016/ojs/cdm.v5i2.61945},
+    number    = {2},
+    journal   = {Contributions to Discrete Mathematics},
+    publisher = {University of Calgary},
+    author    = {Hartley, Michael Ian and Hulpke, Alexander},
+    year      = {2010},
+    month     = {Sept}
+  }
+doi:10.26493/1855-3974.204.f8b: |-
+  @article{Hartley_2012,
+    title     = {Two atlases of abstract chiral polytopes for small groups},
+    volume    = {5},
+    issn      = {1855-3966},
+    url       = {http://dx.doi.org/10.26493/1855-3974.204.f8b},
+    doi       = {10.26493/1855-3974.204.f8b},
+    number    = {2},
+    journal   = {Ars Mathematica Contemporanea},
+    publisher = {University of Primorska Press},
+    author    = {Hartley, Michael Ian and Hubard, Isabel and Leemans, Dimitri},
+    year      = {2012},
+    month     = {June},
+    pages     = {371–382}
+  }
+doi:10.37236/21: |-
+  @article{Radziszowski_2011,
+    title     = {Small Ramsey Numbers},
+    volume    = {1000},
+    issn      = {1077-8926},
+    url       = {http://dx.doi.org/10.37236/21},
+    doi       = {10.37236/21},
+    journal   = {The Electronic Journal of Combinatorics},
+    publisher = {The Electronic Journal of Combinatorics},
+    author    = {Radziszowski, Stanisław},
+    year      = {2011},
+    month     = {Aug}
+  }
+doi:10.4230/lipics.socg.2020.25: |-
+  @inproceedings{lipics.socg.2020.25,
+    doi       = {10.4230/LIPICS.SOCG.2020.25},
+    url       = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SoCG.2020.25},
+    author    = {Burton, Benjamin A.},
+    keywords  = {Computational topology, knots, 3-manifolds, implementation, Mathematics of computing → Topology},
+    language  = {en},
+    title     = {The Next 350 Million Knots},
+    journal   = {LIPIcs, Volume 164, SoCG 2020},
+    volume    = {164},
+    pages     = {25:1-25:17},
+    publisher = {Schloss Dagstuhl – Leibniz-Zentrum für Informatik},
+    year      = {2020},
+    copyright = {Creative Commons Attribution 3.0 Unported license}
+  }
+doi:10.5281/zenodo.10775927: |-
+  @misc{zenodo.10775927,
+    doi       = {10.5281/ZENODO.10775927},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.10775927},
+    author    = {Gordon, Daniel M.},
+    title     = {La Jolla Circulant Weighing Matrices Repository},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.10775931: |-
+  @misc{zenodo.10775931,
+    doi       = {10.5281/ZENODO.10775931},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.10775931},
+    author    = {Gordon, Daniel M.},
+    title     = {La Jolla Difference Sets Repository},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.10779736: |-
+  @misc{zenodo.10779736,
+    doi       = {10.5281/ZENODO.10779736},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.10779736},
+    author    = {Gordon, Daniel},
+    title     = {La Jolla Coverings Repository},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.14735633: |-
+  @misc{zenodo.14735633,
+    doi       = {10.5281/ZENODO.14735633},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.14735633},
+    author    = {Gordon, Daniel M.},
+    title     = {La Jolla Relative Difference Sets Repository},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.15850332: |-
+  @misc{zenodo.15850332,
+    doi       = {10.5281/ZENODO.15850332},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.15850332},
+    author    = {{The pi-Base Community} and Clontz, Steven and Dabbs, James},
+    keywords  = {mathematics, topology, examples, counterexamples},
+    title     = {pi-Base/data},
+    publisher = {Zenodo},
+    year      = {2025},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.21296718: |-
+  @misc{zenodo.21296718,
+    doi       = {10.5281/ZENODO.21296718},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.21296718},
+    author    = {Belmans, Pieter},
+    keywords  = {Fano varieties, Fano 3-folds, algebraic geometry, classification},
+    title     = {Fanography},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.21296785: |-
+  @misc{zenodo.21296785,
+    doi       = {10.5281/ZENODO.21296785},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.21296785},
+    author    = {Belmans, Pieter},
+    keywords  = {Grassmannians, generalised Grassmannians, homogeneous varieties, algebraic geometry},
+    title     = {Grassmannian.info: a periodic table of (generalised) Grassmannians},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.21296892: |-
+  @misc{zenodo.21296892,
+    doi       = {10.5281/ZENODO.21296892},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.21296892},
+    author    = {Belmans, Pieter},
+    keywords  = {hyperkähler varieties, irreducible holomorphic symplectic varieties, algebraic geometry, classification},
+    title     = {hyperkaehler.info: the geography of compact irreducible holomorphic symplectic (or hyperkähler) varieties},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.21296960: |-
+  @misc{zenodo.21296960,
+    doi       = {10.5281/ZENODO.21296960},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.21296960},
+    author    = {Barros, Ignacio and Belmans, Pieter},
+    keywords  = {moduli of curves, Kodaira dimension, tautological ring, algebraic geometry},
+    title     = {Mgnbar.info: the geometry of the moduli space of curves},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.24377331: |-
+  @misc{zenodo.24377331,
+    doi       = {10.5281/ZENODO.24377331},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.24377331},
+    author    = {Hutz, Benjamin},
+    keywords  = {Arithmetic Dynamics, Algebraic Dynamics, Rational Preperiodic Points, Canonical Height, Automorphisms, Postcritically Finite},
+    title     = {Dynabase: A Database of Extreme Examples in Arithmetic Dynamics},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }
+doi:10.5281/zenodo.4303870: |-
+  @misc{zenodo.4303870,
+    doi       = {10.5281/ZENODO.4303870},
+    url       = {https://zenodo.org/record/4303870},
+    author    = {Florit, Enric and Finol, Gerard},
+    keywords  = {isogeny graphs, elliptic curves},
+    title     = {Isogeny graphs of supersingular elliptic curves},
+    publisher = {Zenodo},
+    year      = {2020},
+    copyright = {Open Data Commons Attribution License v1.0}
+  }
+doi:10.5281/zenodo.7473882: |-
+  @misc{zenodo.7473882,
+    doi       = {10.5281/ZENODO.7473882},
+    url       = {https://zenodo.org/doi/10.5281/zenodo.7473882},
+    author    = {Gordon, Daniel M.},
+    keywords  = {difference sets circulant weighing matrices two-level autocorrelation},
+    title     = {La Jolla Combinatorics Repository},
+    publisher = {Zenodo},
+    year      = {2026},
+    copyright = {Creative Commons Attribution 4.0 International}
+  }

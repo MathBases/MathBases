@@ -1,0 +1,54 @@
+{%- comment -%} BibTeX built by bin/gen_citations.rb, keyed by the entry's file name. {%- endcomment -%}
+{%- assign cites = site.data.citations[page.slug] -%}
+{%- assign texts = page.cite | where_exp: "item", "item.text" -%}
+{%- if cites.size > 0 or texts.size > 0 -%}
+  {%- capture today -%}<span class="ds-cite-date">{{ site.time | date: "%Y-%m-%d" }}</span>{%- endcapture -%}
+  {%- assign ph_accessed = "{accessed}" -%}
+  {%- assign ph_year = "{year}" -%}
+  {%- capture year -%}<span class="ds-cite-year">{{ site.time | date: "%Y" }}</span>{%- endcapture -%}
+  <section class="ds-section ds-cite">
+    <h2 class="ds-h">Cite</h2>
+    {%- for t in texts -%}
+      <div class="ds-cite-entry ds-cite-entry--text">
+        <button type="button" class="ds-cite-copy" title="Copy citation" aria-label="Copy citation"><i class="far fa-copy" aria-hidden="true"></i></button>
+        <p>{{ t.text | escape | replace: ph_accessed, today | replace: ph_year, year }}</p>
+      </div>
+    {%- endfor -%}
+    {%- for c in cites -%}
+      <div class="ds-cite-entry">
+        <button type="button" class="ds-cite-copy" title="Copy BibTeX" aria-label="Copy BibTeX"><i class="far fa-copy" aria-hidden="true"></i></button>
+        <pre><code>{{ c.bibtex | escape | replace: "@ACCESSED@", today }}</code></pre>
+      </div>
+    {%- endfor -%}
+    {%- if cites.first.generated -%}
+      {%- assign badge_list = page.badges | join: " " -%}
+      <p class="ds-cite-note">
+        {%- if texts.size > 0 -%}The BibTeX is built from this entry's details.
+        {%- else -%}Built from this entry's details, which record no paper or DOI to cite.
+          {%- if badge_list contains "citable" %} The database gives its own recommended citation: see <a href="{{ page.location }}">its site</a>.{% endif -%}
+        {%- endif -%}
+      </p>
+    {%- endif -%}
+  </section>
+  <script>
+    // The build date above is a fallback; a citation should carry the day the reader consulted the page.
+    var now = new Date(), pad = function (n) { return String(n).padStart(2, '0'); };
+    var today = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+    document.querySelectorAll('.ds-cite-date').forEach(function (d) { d.textContent = today; });
+    document.querySelectorAll('.ds-cite-year').forEach(function (d) { d.textContent = now.getFullYear(); });
+    document.querySelectorAll('.ds-cite-copy').forEach(function (b) {
+      var title = b.title;
+      b.addEventListener('click', function () {
+        var pre = b.nextElementSibling, icon = b.firstElementChild;
+        var select = function () { window.getSelection().selectAllChildren(pre); };
+        // No Clipboard API over plain HTTP; select the text for the reader to copy instead.
+        if (!(navigator.clipboard && navigator.clipboard.writeText)) { select(); return; }
+        navigator.clipboard.writeText(pre.textContent).then(function () {
+          icon.className = 'fas fa-check';
+          b.title = 'Copied';
+          setTimeout(function () { icon.className = 'far fa-copy'; b.title = title; }, 1500);
+        }, select);
+      });
+    });
+  </script>
+{%- endif -%}

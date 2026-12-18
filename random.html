@@ -1,0 +1,22 @@
+---
+layout: none
+permalink: /random
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Random entry · {{ site.title }}</title>
+<script>
+(function () {
+    var urls = {{ site.databases | map: "url" | jsonify }};
+    window.location.replace(urls[Math.floor(Math.random() * urls.length)]);
+})();
+</script>
+</head>
+<body>
+<p>Picking a random entry… Without JavaScript, browse the <a href="{{ '/' | relative_url }}">index</a> instead.</p>
+</body>
+</html>

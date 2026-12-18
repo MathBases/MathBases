@@ -2,7 +2,7 @@
 id: prime-pages
 location: https://t5k.org/
 date_added: 2025-06-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 code_location: https://github.com/t5kowner/t5k.org
 authors:
 - name: Reginald McLean
@@ -15,9 +15,21 @@ audience:
   - research
   - recreational
 title: The PrimePages
+msc:
+- "11A41"
+- "11Y11"
+start_date: 1994
 searchable: true
 short_description: Records for primes of different types
 completeness: "Aims to keep the 5000 largest known proven primes (currently at least 955,892 digits) plus primes of selected archivable forms meeting their own size thresholds; probable primes are excluded. Not claimed to be complete."
+tags:
+- "largest known primes"
+- "Mersenne primes"
+- "twin primes"
+- "titanic primes"
+- "prime curios"
+- "Top Twenty"
+- "primality proofs"
 badges:
 - versioned
 - downloadable2

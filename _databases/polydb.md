@@ -3,7 +3,8 @@ id: polydb
 location: https://polydb.org/
 authors:
 - name: Andreas Paffenholz
-  homepage: https://www.mathematik.tu-darmstadt.de/~paffenholz
+  homepage: "https://www2.mathematik.tu-darmstadt.de/~paffenholz/"
+  orcid: "https://orcid.org/0000-0001-9718-523X"
 - name: The polymake team
   type: organization
   homepage: https://polymake.org/doku.php/team
@@ -23,10 +24,21 @@ software:
 num_datasets: 21
 searchable: true
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - polytopes
+- "lattice polytopes"
+- "reflexive polytopes"
+- "smooth Fano polytopes"
+- "0/1-polytopes"
+- "matroids"
+- "tropical geometry"
+- "combinatorial manifolds"
 title: polyDB
+msc:
+- "52B20"
+- "52B05"
+- "14T15"
 contact_email: paffenholz@opt.tu-darmstadt.de
 companion_papers:
 - "1711.02936"

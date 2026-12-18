@@ -5,26 +5,34 @@ title: Partition class polynomials
 area:
   - number theory
   - combinatorics
+msc:
+  - "11F03"
+  - "11Y35"
+  - "11P82"
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 750
 size: 15451643
 is_compressed: true
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: The partition class polynomials H_n(X) for 1 <= n <= 750, whose traces encode the partition numbers p(n).
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1301.5672"
 tags:
-  - partitions
-  - class polynomials
   - modular forms
+  - "partition numbers"
+  - "singular moduli"
+  - "weak Maass forms"
+  - "class number"
 completeness: "Gives the partition class polynomials H_n(X) for every n from 1 to 750, as defined in Bruinier, Ono and Sutherland (arXiv 1301.5672). Nothing beyond n = 750 is included."
 badges:
 - has_labels2

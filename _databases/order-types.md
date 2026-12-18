@@ -5,6 +5,10 @@ title: Point Set Order Type Data Base
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C40"
+  - "52C10"
+  - "68U05"
 compiled_by: computed
 access:
   - download
@@ -18,18 +22,23 @@ short_description: Database of all combinatorially inequivalent point configurat
 authors:
   - name: Oswin Aichholzer
     homepage: "http://www.ist.tugraz.at/staff/aichholzer/"
+    orcid: "https://orcid.org/0000-0002-2364-0583"
   - name: Hannes Krasser
 companion_papers:
   - "10.1023/A:1021231927255"
 references:
   - paper: "O. Aichholzer, H. Krasser, The point set order type data base: a collection of applications and results, Proc. 13th Canadian Conference on Computational Geometry (CCCG 2001), 17-20"
-  - paper: "O. Aichholzer, H. Krasser, Abstract order type extension and new results on the rectilinear crossing number, Computational Geometry: Theory and Applications 36(1) (2006), 2-15"
+  - doi: 10.1016/j.comgeo.2005.07.005
 tags:
-  - order types
-  - point sets
   - computational geometry
+  - "rectilinear crossing number"
+  - "point configurations"
+  - "triangulations"
+  - "empty convex polygons"
+  - "k-sets"
 date_added: 2026-07-14
 completeness: "All order types of n points in the plane in general position for 3 <= n <= 10, one point set per reflection pair (14,309,547 for n = 10), are given. The 11-point extension (2,334,512,907 order types) is available only on request and result files for n >= 10 are not online."
+contact_email: "oaich@ist.tugraz.at"
 badges:
 - has_labels
 - downloadable

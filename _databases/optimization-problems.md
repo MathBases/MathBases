@@ -13,7 +13,7 @@ num_objects: 145
 code_location: "https://github.com/teorth/optimizationproblems"
 start_date: 2026
 date_added: 2026-02-02
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 completeness: >
   A curated collection focused on recording the best known upper and lower bounds 
   on constants that have an active literature. Includes constants arising from 
@@ -22,12 +22,25 @@ short_description: "A crowdsourced repository of best known bounds for optimizat
 authors:
   - name: Terence Tao
     homepage: "https://terrytao.wordpress.com"
+    orcid: "https://orcid.org/0000-0002-0140-7641"
   - name: Damek Davis
+    homepage: "https://damek.github.io"
   - name: Paata Ivanisvili
+    homepage: "https://paatai.github.io"
+    orcid: "https://orcid.org/0000-0002-0644-9090"
 references:
   - url: "https://terrytao.wordpress.com/2026/01/22/a-crowdsourced-repository-for-optimization-constants/"
 format:
   - Markdown
+tags:
+  - "best constants"
+  - "functional inequalities"
+  - "variational problems"
+  - "Sidon sets"
+  - "Grothendieck constant"
+  - "Ramsey numbers"
+  - "kissing number"
+  - "matrix multiplication exponent"
 badges:
 - citable
 - versioned2

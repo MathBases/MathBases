@@ -15,6 +15,7 @@ compiled_by: curated
 tags:
 - polygon geometry
 title: Encyclopedia of Poly Geometry
+short_description: "A collaborative archive of points, lines, curves and transformations determined by n arbitrary points or lines, together with conics, cubics and curves of higher degree."
 
 badges:
 - citable

@@ -5,6 +5,10 @@ title: "Green's Function Library"
 area:
   - analysis of PDEs
   - mathematical physics
+msc:
+  - "35K05"
+  - "35J05"
+  - "80A19"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -12,15 +16,24 @@ audience:
   - education
 format:
   - HTML
-license: other
-license_note: "Copyright 2000 by Kevin D. Cole, all rights reserved."
+license: "none"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Catalogue of Green's functions for linear diffusion-type equations (heat, Laplace and Helmholtz) organised by coordinate system, geometry and a systematic numbering of boundary conditions"
 authors:
   - name: Kevin D. Cole
+    homepage: "https://engineering.unl.edu/mme/person/kevin-d-cole/"
+    orcid: "https://orcid.org/0000-0002-7298-7479"
 references:
-  - paper: "K. D. Cole, J. V. Beck, A. Haji-Sheikh and B. Litkouhi. Heat Conduction Using Green's Functions, 2nd ed. CRC/Taylor and Francis, 2011."
+  - doi: 10.1201/9781439895214
+tags:
+  - "heat conduction"
+  - "heat equation"
+  - "diffusion"
+  - "Laplace equation"
+  - "Helmholtz equation"
+  - "fundamental solutions"
+  - "boundary conditions"
 badges:
   - has_labels
   - content_documentation2

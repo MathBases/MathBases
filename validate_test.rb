@@ -275,6 +275,8 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert ok, out
     assert_rejected "citation key 'author' is used by other.md, sample.md for different works",
                     'sample.md' => entry(extra: citation), 'other.md' => entry(id: 'other', extra: citation)
+    assert_rejected "citation key 'author' is used by other.md, sample.md for different works",
+                    'sample.md' => entry(extra: citation), 'other.md' => entry(id: 'other', extra: citation.sub('key: author', 'key: Author'))
     assert_rejected "citation key 'other' is used by other.md, sample.md",
                     'sample.md' => entry(extra: citation.sub('key: author', 'key: other')), 'other.md' => entry(id: 'other')
   end

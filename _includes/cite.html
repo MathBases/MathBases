@@ -15,6 +15,9 @@
       {%- if a.type == "organization" -%}{%- assign name = lb | append: name | append: rb -%}{%- endif -%}
       {%- assign bib_names = bib_names | append: name -%}
     {%- endfor -%}
+    {%- comment -%} A finished or versioned resource keeps its year; otherwise cite the reader's. {%- endcomment -%}
+    {%- assign fallback_year = page.version_date | default: page.end_date | append: "" | slice: 0, 4 -%}
+    {%- if fallback_year == "" -%}{%- assign fallback_year = "@YEAR@" -%}{%- endif -%}
     {%- capture bibtex -%}@misc{{ lb }}{{ page.slug | remove: "-" }},
 {%- if bib_names != "" %}
   author    = {{ lb }}{{ bib_names }}{{ rb }},
@@ -22,15 +25,15 @@
   key       = {{ lb }}{% include cite_tex.html s=page.title %}{{ rb }},
 {%- endif %}
   title     = {{ lb }}{{ lb }}{% include cite_tex.html s=page.title %}{{ rb }}{{ rb }},
-  year      = {{ lb }}@YEAR@{{ rb }},
+  year      = {{ lb }}{{ fallback_year }}{{ rb }},
 {%- if page.doi %}
   doi       = {{ lb }}{{ page.doi }}{{ rb }},
 {%- endif %}
-  url       = {{ lb }}{{ page.location }}{{ rb }},
+  howpublished = {{ lb }}\url{{ lb }}{{ page.location }}{{ rb }}{{ rb }},
   note      = {{ lb }}Accessed @ACCESSED@{{ rb }}
 {{ rb }}{%- endcapture -%}
     <div class="ds-cite-item">
-      <p class="ds-cite-ref">{% if text_names != "" %}{{ text_names | escape }}. {% endif %}{{ page.title | escape }}. @YEAR@. <a href="{{ page.location }}">{{ page.location | escape }}</a>. Accessed @ACCESSED@.</p>
+      <p class="ds-cite-ref">{% if text_names != "" %}{{ text_names | escape }}. {% endif %}{{ page.title | escape }}. {{ fallback_year }}. <a href="{{ page.location }}">{{ page.location | escape }}</a>. Accessed @ACCESSED@.</p>
       <div class="ds-cite-entry">
         <button type="button" class="ds-cite-copy" title="Copy BibTeX" aria-label="Copy BibTeX"><i class="far fa-copy" aria-hidden="true"></i></button>
         <pre><code>{{ bibtex | escape }}</code></pre>

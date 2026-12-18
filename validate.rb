@@ -414,7 +414,7 @@ class DatabaseEntryValidator
     end
     unless fm.key?('citation')
       # The page's fallback @misc is keyed by its file name.
-      @citation_keys[File.basename(filename, '.md').delete('-')] << [filename, nil]
+      @citation_keys[File.basename(filename, '.md').delete('-').downcase] << [filename, nil]
       return
     end
 
@@ -431,7 +431,8 @@ class DatabaseEntryValidator
         next
       end
       citation_item_errors(item).each { |e| @errors << "#{where} #{e}" }
-      @citation_keys[item['key']] << [filename, citation_work(item)] if item['key'].is_a?(String)
+      # BibTeX compares keys ignoring case.
+      @citation_keys[item['key'].downcase] << [filename, citation_work(item)] if item['key'].is_a?(String)
     end
   end
 

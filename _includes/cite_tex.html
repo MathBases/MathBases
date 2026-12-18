@@ -1,9 +1,13 @@
 {%- comment -%}
-  include.s as BibTeX text: escapes & % # _ outside $...$, which validate.rb guarantees is the only TeX.
+  include.s as BibTeX text: escapes & % # _ < > outside $...$, which validate.rb guarantees is the only TeX
+  in a citation; < and > print as other glyphs in the default OT1 font encoding.
   replace runs Ruby's gsub, where \& in a replacement means the match: \\& gives a literal \&.
 {%- endcomment -%}
+{%- comment -%} A } inside {{ }} would end the tag, so these are assigned first. {%- endcomment -%}
+{%- assign tex_lt = "\\textless{}" -%}
+{%- assign tex_gt = "\\textgreater{}" -%}
 {%- assign parts = include.s | append: "" | split: "$" -%}
 {%- for p in parts -%}
   {%- assign odd = forloop.index0 | modulo: 2 -%}
-  {%- if odd == 1 -%}${{ p }}${%- else -%}{{ p | replace: "&", "\\&" | replace: "%", "\%" | replace: "#", "\#" | replace: "_", "\_" }}{%- endif -%}
+  {%- if odd == 1 -%}${{ p }}${%- else -%}{{ p | replace: "&", "\\&" | replace: "%", "\%" | replace: "#", "\#" | replace: "_", "\_" | replace: "<", tex_lt | replace: ">", tex_gt }}{%- endif -%}
 {%- endfor -%}

@@ -99,10 +99,16 @@
   eprint    = {{ lb }}{{ c.arxiv }}{{ rb }},
   archiveprefix = {{ lb }}arXiv{{ rb }},
 {%- endif -%}
-{%- if c.url %}
-  url       = {{ lb }}{{ c.url }}{{ rb }},
-{%- elsif c.arxiv and c.doi == nil -%}{%- comment -%} plainnat ignores eprint, so a preprint keeps its link here. {%- endcomment %}
-  url       = {{ lb }}https://arxiv.org/abs/{{ c.arxiv }}{{ rb }},
+{%- comment -%}
+  plainnat ignores eprint, so a preprint without a url links to arXiv. plain.bst prints no url field,
+  so @misc carries its link in howpublished, which both print.
+{%- endcomment -%}
+{%- assign link = c.url -%}
+{%- if link == nil and c.arxiv and c.doi == nil -%}{%- assign link = "https://arxiv.org/abs/" | append: c.arxiv -%}{%- endif -%}
+{%- if link and entry == "misc" %}
+  howpublished = {{ lb }}\url{{ lb }}{{ link }}{{ rb }}{{ rb }},
+{%- elsif link %}
+  url       = {{ lb }}{{ link }}{{ rb }},
 {%- endif -%}
 {%- if note != "" %}
   note      = {{ lb }}{{ note }}{{ rb }},

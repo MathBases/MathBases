@@ -4,6 +4,10 @@ location: "https://github.com/JorikJooken/vertexGirthRegularGraphs"
 title: "Vertex-girth-regular graphs: code and data"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C30"
+  - "05C38"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,17 +15,25 @@ access:
 format:
   - graph6
   - plain text
+license: "none"
 num_objects: 197
 code_location: "https://github.com/JorikJooken/vertexGirthRegularGraphs"
 start_date: 2024
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The 197 vertex-girth-regular graphs found in the paper of Jajcay, Jooken and Porupsánszki, in graph6, with the C programs that generate them."
 authors:
   - name: Robert Jajcay
   - name: Jorik Jooken
+    homepage: "https://people.cs.kuleuven.be/~jorik.jooken/"
+    orcid: "https://orcid.org/0000-0002-5256-1921"
   - name: István Porupsánszki
 companion_papers:
   - "2408.14557"
+tags:
+  - "vgr graphs"
+  - "cycles"
+  - "cages"
+  - "exhaustive generation"
 badges:
   - downloadable2
   - has_code

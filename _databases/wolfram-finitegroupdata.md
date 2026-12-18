@@ -4,6 +4,9 @@ location: "https://reference.wolfram.com/language/ref/FiniteGroupData.html"
 title: "Wolfram FiniteGroupData"
 area:
   - group theory
+msc:
+  - "20-11"
+  - "20C15"
 kind: dataset
 compiled_by: curated
 access:
@@ -11,11 +14,18 @@ access:
 software:
   - Mathematica
 start_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Curated Wolfram Language data on named finite groups and small groups by order, with structural, representation-theoretic, permutation-group and crystallographic properties."
 authors:
   - name: Wolfram Research
     type: organization
+tags:
+  - "small groups"
+  - "character tables"
+  - "conjugacy classes"
+  - "sporadic groups"
+  - "crystallographic point groups"
+  - "permutation representations"
 badges:
   - has_labels
   - cas_connection2

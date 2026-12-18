@@ -6,6 +6,9 @@ area:
   - analysis of PDEs
   - mathematical physics
   - numerical analysis
+msc:
+  - "76-10"
+  - "68T07"
 kind: collection
 compiled_by: computed
 access:
@@ -18,14 +21,23 @@ size: 15000000000000
 code_location: "https://github.com/PolymathicAI/the_well"
 mirrors:
   - "https://huggingface.co/polymathic-ai"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A collection of machine-learning datasets of numerical simulations of spatiotemporal physical systems (fluids, acoustics, MHD, active matter, astrophysics), about 15 TB in total."
+contact_email: "rohana@flatironinstitute.org"
 authors:
   - name: Polymathic AI
     type: organization
     homepage: "https://polymathic-ai.org/"
 companion_papers:
   - "2412.00568"
+tags:
+  - "machine learning"
+  - "benchmark"
+  - "fluid dynamics"
+  - "magnetohydrodynamics"
+  - "surrogate models"
+  - "supernova"
+  - "acoustic scattering"
 badges:
   - citable
   - downloadable2

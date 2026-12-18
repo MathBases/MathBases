@@ -5,6 +5,9 @@ title: "VBF.jl catalog database: prebuilt SQLite files"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94D10"
+  - "11T71"
 kind: dataset
 compiled_by:
   - curated
@@ -23,11 +26,23 @@ start_date: 2026
 related:
   - id: millions-inequivalent-quadratic-apn-functions-eight
     relation: derived from
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.24297661
+version: "2026-11-19+1a6a55b448e6"
+version_date: 2026-11-19
+last_checked: 2026-12-18
 short_description: "Prebuilt SQLite files of the VBF.jl catalog of APN functions, S-boxes and corpora, including the 3,775,599 quadratic APN functions of Beierle et al. (2025)."
 authors:
   - name: Tiago Faustino de Siqueira
   - name: Gustavo Zambonin
+    homepage: "https://zambonin.org"
+    orcid: "https://orcid.org/0000-0002-6962-9347"
+tags:
+  - "APN functions"
+  - "vectorial Boolean functions"
+  - "CCZ equivalence"
+  - "EA equivalence"
+  - "S-boxes"
+  - "cryptography"
 badges:
   - citable3
   - versioned

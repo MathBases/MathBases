@@ -5,17 +5,31 @@ title: "The Wolfram Atlas of Simple Programs"
 area:
   - dynamical systems
   - combinatorics
+msc:
+  - "37B15"
+  - "68Q80"
+  - "03D10"
 kind: collection
 compiled_by: computed
 format:
   - HTML
   - images
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 contact_email: atlas@wolfram.com
 short_description: "Per-rule pages for elementary and other one-dimensional cellular automata, simple Turing machines, mobile automata, substitution systems and tag systems, with computed evolutions and properties."
 authors:
   - name: Wolfram Research
     type: organization
+tags:
+  - "cellular automata"
+  - "elementary cellular automata"
+  - "Turing machines"
+  - "mobile automata"
+  - "substitution systems"
+  - "tag systems"
+  - "totalistic"
+  - "A New Kind of Science"
 ---
 
 An atlas of rule spaces of simple programs in the sense of *A New Kind of Science*, organised by system category.

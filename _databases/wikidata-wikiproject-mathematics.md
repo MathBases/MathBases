@@ -13,11 +13,15 @@ format:
   - RDF
   - JSON
 license: CC0-1.0
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The Wikidata project that coordinates mathematical items and properties: theorems, formulas, numbers, mathematicians, knots, groups and their relations, queryable through SPARQL."
 references:
   - url: "https://query.wikidata.org/"
   - url: "https://www.wikidata.org/wiki/Template:Mathematics_properties"
+tags:
+  - "SPARQL"
+  - "formulas"
+  - "Wikipedia"
 badges:
   - has_labels2
   - downloadable

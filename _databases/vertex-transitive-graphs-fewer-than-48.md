@@ -5,6 +5,9 @@ title: "Vertex-transitive Graphs On Fewer Than 48 Vertices"
 area:
   - combinatorics
   - group theory
+msc:
+  - "05C25"
+  - "05E18"
 kind: dataset
 compiled_by: computed
 access:
@@ -21,17 +24,24 @@ start_date: 2020
 related:
   - id: cubic-vertex-transitive-graphs-up-1280
     relation: overlaps
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.4010121
+version: "1.0.0"
+version_date: 2020-09-01
+last_checked: 2026-12-18
 completeness: "All vertex-transitive graphs on 10 to 47 vertices, of every valency, connected or not."
 short_description: "All vertex-transitive graphs on 10 to 47 vertices in graph6 format, one tar file per order."
 authors:
   - name: Gordon Royle
     orcid: "https://orcid.org/0000-0003-2669-4437"
   - name: Derek Holt
+    homepage: "https://warwick.ac.uk/fac/sci/maths/people/staff/derek_holt/"
+    orcid: "https://orcid.org/0009-0008-6499-0505"
 companion_papers:
   - "1811.09015"
-references:
-  - doi: "10.1016/j.jsc.2019.06.006"
+tags:
+  - "transitive groups"
+  - "Cayley graphs"
+  - "census"
 badges:
   - citable3
   - versioned

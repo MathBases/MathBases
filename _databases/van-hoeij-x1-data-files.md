@@ -5,6 +5,10 @@ title: "Gonality and low degree places of the modular curves X1(N)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "14G35"
+  - "14H51"
+  - "14G05"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,9 +21,10 @@ format:
   - Magma
   - Maple
 verification: certified
+license: "none"
 start_date: 2012
 end_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Q-gonality of X1(N) exact for N <= 40 (lower bounds proved by Magma files) and upper bounds, each
   witnessed by a function of that degree, for N <= 300 (an explicit modular unit for 4 <= N <= 300). Low degree places (one per diamond orbit) for
@@ -29,13 +34,24 @@ completeness: >
 short_description: "Data files for the Q-gonality and the low degree places of the modular curves X1(N): gonality for N <= 300, places for N <= 80, cusp degrees and divisors of modular units."
 authors:
   - name: Mark van Hoeij
+    homepage: "https://www.math.fsu.edu/~hoeij/"
+    orcid: "https://orcid.org/0000-0003-0789-1523"
   - name: Maarten Derickx
+    homepage: "https://www.maartenderickx.nl/"
+    orcid: "https://orcid.org/0000-0001-7186-2087"
 companion_papers:
   - "1307.5719"
   - "1202.4355"
 related:
   - id: isolated-sporadic-points-modular-curves-x1
     relation: feeds
+tags:
+  - "modular units"
+  - "cusps"
+  - "torsion points"
+  - "elliptic curves"
+  - "sporadic points"
+  - "LLL"
 badges:
   - downloadable2
   - has_code

@@ -5,6 +5,9 @@ title: "Values of the FK3-polynomial of knots"
 area:
   - geometric topology
   - quantum algebra
+msc:
+  - "57K14"
+  - "16T05"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,20 +21,31 @@ format:
   - plain text
 license: CC0-1.0
 size: 507599400
+doi: 10.7910/DVN/LUOFXC
+version: "1.0"
+version_date: 2026-09-02
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All knots with at most 16 crossings in the Hoste-Thistlethwaite table
   (mirrors not listed separately, since the polynomial is unchanged under
   mirroring).
 short_description: "The FK3 knot polynomial, from the 12-dimensional Nichols algebra FK3, for all knots with at most 16 crossings, as CSV and SQLite with Mathematica and Python code."
+contact_email: "yl202@illinois.edu"
 authors:
   - name: Shana Yunsheng Li
     orcid: "https://orcid.org/0009-0006-5320-106X"
   - name: Stavros Garoufalidis
     orcid: "https://orcid.org/0000-0001-5381-1593"
+    homepage: "https://people.mpim-bonn.mpg.de/stavros/"
 companion_papers:
   - "2609.01506"
+tags:
+  - "Nichols algebra"
+  - "knot invariant"
+  - "Alexander polynomial"
+  - "Hoste-Thistlethwaite table"
+  - "PD code"
 badges:
   - citable2
   - versioned

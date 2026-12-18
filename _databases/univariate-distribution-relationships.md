@@ -5,6 +5,9 @@ title: "Univariate Distribution Relationships"
 area:
   - probability
   - statistics
+msc:
+  - "60E05"
+  - "62E10"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -15,23 +18,35 @@ access:
 format:
   - HTML
   - PDF
+license: "none"
 num_objects: 76
 related:
   - id: distributome
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   76 univariate distributions (19 discrete, 57 continuous); the About page lists
   known errors, unproven properties and relationships, and distributions not on the chart.
 short_description: "An interactive chart of 76 univariate probability distributions and the special-case, transformation, limiting and Bayesian relationships between them."
 authors:
   - name: Lawrence Leemis
+    homepage: "https://www.math.wm.edu/~leemis/"
   - name: Daniel Luckett
   - name: Austin Powell
   - name: Jackie Taber
   - name: Peter Vermeer
-references:
-  - doi: 10.1198/000313008X270448
+companion_papers:
+  - "10.1080/10691898.2012.11889648"
+  - "10.1198/000313008X270448"
+tags:
+  - "normal"
+  - "gamma"
+  - "Poisson"
+  - "binomial"
+  - "exponential"
+  - "memoryless"
+  - "skewness"
+  - "kurtosis"
 badges:
   - content_documentation2
   - completeness_guarantee

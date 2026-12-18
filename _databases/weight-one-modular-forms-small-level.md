@@ -5,6 +5,9 @@ title: "Weight one modular forms: a computation of modular forms of weight one a
 area:
   - number theory
   - representation theory
+msc:
+  - "11F11"
+  - "11F80"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +18,9 @@ software:
 format:
   - Magma
   - SageMath
+license: "none"
 num_datasets: 4
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All cuspidal eigenforms of weight one, new at their level, for levels up to 1500 (one Dirichlet character
   from each Galois conjugacy class); dimensions of old and new spaces for levels 1 to 1500. Sage files of
@@ -24,6 +28,8 @@ completeness: >
 short_description: "q-expansions of all weight one cuspidal eigenforms of level up to 1500, sorted by level and by projective image, with dimensions and bases of the cusp form spaces, in Magma and Sage formats."
 authors:
   - name: Kevin Buzzard
+    homepage: "https://www.ma.imperial.ac.uk/~buzzard/"
+    orcid: "https://orcid.org/0000-0002-7187-5109"
   - name: Alan Lauder
     homepage: "https://people.maths.ox.ac.uk/lauder/"
 companion_papers:
@@ -31,6 +37,14 @@ companion_papers:
 related:
   - id: lmfdb
     relation: overlaps
+tags:
+  - "Galois representations"
+  - "projective image"
+  - "dihedral"
+  - "exotic forms"
+  - "q-expansions"
+  - "eigenforms"
+  - "Dirichlet characters"
 badges:
   - downloadable2
   - cas_connection

@@ -5,6 +5,8 @@ title: The Wolfram Functions Site
 area:
   - classical analysis and ODEs
   - complex variables
+msc:
+  - "33-00"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -23,9 +25,21 @@ format:
 num_objects: 307409
 start_date: 1998
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 contact_email: comments@functions.wolfram.com
 short_description: "Wolfram Research's collection of formulas and visualizations for elementary and special functions, organized function by function."
+authors:
+  - name: "Oleg Marichev"
+  - name: "Michael Trott"
+tags:
+  - "special functions"
+  - "identities"
+  - "formulas"
+  - "Bessel functions"
+  - "hypergeometric functions"
+  - "gamma function"
+  - "elliptic integrals"
+  - "zeta function"
 badges:
   - downloadable
   - cas_connection

@@ -4,6 +4,9 @@ location: "http://users.ox.ac.uk/~vlee/PORC/"
 title: "Vaughan-Lee's PORC data: groups of order p^8 and exponent p"
 area:
   - group theory
+msc:
+  - "20D15"
+  - "20D60"
 kind: collection
 compiled_by: computed
 software:
@@ -11,12 +14,19 @@ software:
 format:
   - Magma
   - PDF
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20220120121823/https://users.ox.ac.uk/~vlee/PORC/"
 short_description: "Directory of papers and Magma files on Higman's PORC conjecture, including Magma programs generating the groups of order p^8 and exponent p."
 authors:
   - name: Michael Vaughan-Lee
+companion_papers:
+  - "10.22108/ijgt.2015.5758"
+tags:
+  - "p-groups"
+  - "nilpotent groups"
+  - "class two groups"
 badges:
   - content_documentation
 ---

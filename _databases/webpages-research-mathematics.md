@@ -9,10 +9,20 @@ compiled_by: curated
 audience:
   - research
   - education
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "A list of links to research-related online resources in mathematics, organised by area, collected at Durham University."
+contact_email: "anna.felikson@durham.ac.uk"
 authors:
   - name: Anna Felikson
+    homepage: "https://www.maths.dur.ac.uk/users/anna.felikson/"
+    orcid: "https://orcid.org/0000-0002-4820-6775"
+tags:
+  - "links"
+  - "online resources"
+  - "conferences"
+  - "seminars"
+  - "digital libraries"
 badges:
   - collaborative
 ---

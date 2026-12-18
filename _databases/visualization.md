@@ -4,6 +4,8 @@ location: "http://www.nilesjohnson.net/Aof2/"
 title: "Visualization of A(2)"
 area:
   - algebraic topology
+msc:
+  - "55S10"
 kind: gallery
 compiled_by: computed
 audience:
@@ -15,15 +17,24 @@ license: GPL-3.0-or-later
 num_objects: 64
 code_location: "https://github.com/nilesjohnson/Aof2"
 start_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An interactive diagram of the subalgebra A(2) of the mod 2 Steenrod algebra, showing its 64 basis elements in Adem and Milnor bases and the left action of Sq1, Sq2 and Sq4."
 authors:
   - name: Robert Bruner
-    homepage: "http://www.math.wayne.edu/~rrb/"
+    homepage: "https://rrb.wayne.edu/"
+    orcid: "https://orcid.org/0000-0001-6699-5184"
   - name: Niles Johnson
     homepage: "http://www.nilesjohnson.net"
+    orcid: "https://orcid.org/0000-0002-4838-4651"
 references:
   - arxiv: "1608.06250"
+tags:
+  - "Steenrod algebra"
+  - "Steenrod squares"
+  - "Milnor basis"
+  - "admissible basis"
+  - "A(1)"
+  - "cosets"
 badges:
   - versioned
   - has_license2

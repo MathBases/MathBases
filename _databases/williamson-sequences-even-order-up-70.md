@@ -4,6 +4,9 @@ location: "https://uwaterloo.ca/mathcheck/download/williamson-sequences"
 title: "Williamson sequences of orders divisible by 2 or 3 up to 70"
 area:
   - combinatorics
+msc:
+  - "05B20"
+  - "68W30"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,21 +19,30 @@ num_datasets: 47
 start_date: 2018
 mirrors:
   - "https://doi.org/10.5281/zenodo.1195693"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All inequivalent Williamson sequences of every order n <= 70 divisible by 2 or 3, under the equivalence operations listed on the page."
 short_description: "All inequivalent Williamson sequences of each order up to 70 divisible by 2 or 3, one text file per order, found with a SAT+CAS search."
 authors:
   - name: Curtis Bright
     homepage: "https://cs.uwaterloo.ca/~cbright/"
+    orcid: "https://orcid.org/0000-0002-0462-625X"
   - name: Ilias Kotsireas
+    homepage: "https://web.wlu.ca/science/physcomp/ikotsireas/"
   - name: Vijay Ganesh
+    homepage: "https://www.cc.gatech.edu/people/vijay-ganesh"
+    orcid: "https://orcid.org/0000-0002-6029-2047"
 companion_papers:
   - "1804.01172"
-references:
-  - doi: 10.1016/j.jsc.2019.07.024
 related:
   - id: mathcheck-data
     relation: part of
+doi: 10.5281/zenodo.1172259
+tags:
+  - "Hadamard matrices"
+  - "Williamson matrices"
+  - "SAT solvers"
+  - "Williamson conjecture"
+  - "MathCheck"
 badges:
   - citable2
   - versioned

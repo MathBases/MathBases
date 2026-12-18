@@ -5,16 +5,31 @@ title: "Unsolved Problems in OR"
 area:
   - optimization and control
   - probability
+msc:
+  - "90C40"
+  - "90B40"
+  - "90B36"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
+license: "none"
 num_objects: 7
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Richard Weber's list of easy-to-state open problems in stochastic dynamic programming, search and scheduling, with references and notes on progress."
 authors:
   - name: Richard Weber
     homepage: "http://www.statslab.cam.ac.uk/~rrw1/"
+    orcid: "https://orcid.org/0000-0002-2336-5534"
+tags:
+  - "operations research"
+  - "open problems"
+  - "bomber problem"
+  - "rendezvous search"
+  - "bandits"
+  - "stochastic scheduling"
+  - "dynamic programming"
+  - "accumulation games"
 badges:
   - content_documentation
   - provenance

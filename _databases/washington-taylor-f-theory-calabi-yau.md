@@ -5,6 +5,9 @@ title: "Washington Taylor's data files on F-theory and Calabi-Yau geometry"
 area:
   - mathematical physics
   - algebraic geometry
+msc:
+  - "14J32"
+  - "81T30"
 kind: collection
 compiled_by: computed
 access:
@@ -15,11 +18,13 @@ format:
 software:
   - Mathematica
   - Julia
+license: "none"
 num_datasets: 6
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Data files from papers of Washington Taylor and collaborators: bases for 6D and 4D F-theory models and fibration structures of Kreuzer-Skarke Calabi-Yau threefolds."
 authors:
   - name: Washington Taylor
+    orcid: "https://orcid.org/0000-0001-8566-6706"
 companion_papers:
   - "1204.0283"
   - "1504.07689"
@@ -29,6 +34,14 @@ companion_papers:
 related:
   - id: toric-bases-6d-f-theory-models
     relation: overlaps
+tags:
+  - "Kreuzer-Skarke"
+  - "reflexive polytopes"
+  - "elliptic fibrations"
+  - "toric bases"
+  - "supergravity"
+  - "heterotic"
+  - "Hodge numbers"
 badges:
   - downloadable2
   - has_code

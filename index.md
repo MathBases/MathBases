@@ -64,9 +64,9 @@ classes: index-page
                 {%- endif -%}
                 <td class="name-td" data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
                     {%- if p.accessible != null and p.accessible == false -%}
-                    <span class="entry-title">{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
+                    <span class="entry-title"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a class="entry-title" href="{{ p.location }}" target="_blank">
+                    <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
                         <i class="fas fa-external-link-alt"></i>
                     </a>
@@ -85,7 +85,7 @@ classes: index-page
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
                     </div>
                     {%- if desc != "" -%}
-                    <div class="desc-popup">{{ desc }}</div>
+                    <span class="desc-text" id="desc-{{ p.slug }}" hidden>{{ desc }}</span>
                     {%- endif -%}
                 </td>
                 <td class="badge-cell" data-search="{{ p.badges | join: ' ' }}">
@@ -168,6 +168,7 @@ classes: index-page
 </div>
 
 <script src="/assets/js/index-facets.js"></script>
+<script src="/assets/js/index-desc.js"></script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "DataCatalog", "name": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}, "url": {{ site.url | jsonify }}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
 </script>

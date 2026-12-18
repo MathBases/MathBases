@@ -7,8 +7,8 @@ area:
   - group theory
 msc:
   - "20C33"
-  - "20C40"
   - "20C08"
+  - "20-08"
 kind: tool
 compiled_by: curated
 access:

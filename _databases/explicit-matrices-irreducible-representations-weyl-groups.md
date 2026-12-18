@@ -6,8 +6,8 @@ area:
   - representation theory
   - group theory
 msc:
-  - "20C40"
   - "20F55"
+  - "20-08"
 kind: dataset
 compiled_by: computed
 access:

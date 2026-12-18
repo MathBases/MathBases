@@ -6,7 +6,7 @@ area:
   - group theory
 msc:
   - "20B15"
-  - "20B40"
+  - "20-08"
 kind: dataset
 compiled_by: computed
 access:

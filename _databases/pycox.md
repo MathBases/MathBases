@@ -8,7 +8,7 @@ area:
 msc:
   - "20F55"
   - "20C08"
-  - "20C40"
+  - "20-08"
 kind: tool
 compiled_by: computed
 software:

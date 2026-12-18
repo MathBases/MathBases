@@ -5,11 +5,19 @@ title: Gopakumar-Vafa Invariants for CICYs
 area:
   - mathematical physics
   - algebraic geometry
+msc:
+  - "14N35"
+  - "14J32"
+  - "81T30"
 compiled_by: computed
 access:
   - download
 format:
   - Mathematica
+license: "none"
+related:
+  - id: "fibrations-cicy-threefolds"
+    relation: "derived from"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20231114060437/http://www.desy.de/~westphal/GV_CICY_webpage/GVInvariants.html"
@@ -18,15 +26,27 @@ completeness: "Gopakumar-Vafa invariants up to degree 10 for all non-product fav
 short_description: "Gopakumar-Vafa invariants up to degree 10 of all non-product favourable complete intersection Calabi-Yau threefolds, as zip files by h^{1,1}."
 authors:
   - name: Federico Carta
+    orcid: "https://orcid.org/0000-0002-3131-5457"
   - name: Alessandro Mininno
+    homepage: "https://www.amininno.com"
+    orcid: "https://orcid.org/0000-0002-9593-0440"
   - name: Nicole Righi
+    orcid: "https://orcid.org/0000-0002-3127-1773"
   - name: Alexander Westphal
+    orcid: "https://orcid.org/0000-0003-1578-6539"
 companion_papers:
   - "2101.07272"
 references:
   - arxiv: "hep-th/9308122"
   - arxiv: "hep-th/9406055"
   - arxiv: "1708.07907"
+tags:
+  - "Calabi-Yau threefolds"
+  - "complete intersection"
+  - "favourable"
+  - "h11"
+  - "Wall's theorem"
+  - "enumerative invariants"
 badges:
   - has_labels
   - downloadable

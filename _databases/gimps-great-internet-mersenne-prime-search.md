@@ -4,6 +4,9 @@ location: "https://www.mersenne.org/"
 title: "GIMPS - Great Internet Mersenne Prime Search"
 area:
   - number theory
+msc:
+  - "11A41"
+  - "11Y11"
 kind: record table
 compiled_by: community
 access:
@@ -12,10 +15,12 @@ access:
 format:
   - plain text
   - HTML
+license: "other"
+license_note: "GIMPS Terms and Conditions of Use: GIMPS owns all collected data and publishes limited subsets for public reference; no reuse licence is granted."
 searchable: true
 num_objects: 52
 start_date: 1996
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The 52 known Mersenne primes; the ranking of M136279841 as the 52nd is provisional, since not all
   exponents between 82589933 and 136279841 have been eliminated.
@@ -24,6 +29,14 @@ authors:
   - name: George Woltman
 references:
   - url: "https://www.mersenne.org/primes/"
+tags:
+  - "Lucas-Lehmer test"
+  - "PRP"
+  - "perfect numbers"
+  - "largest known prime"
+  - "PrimeNet"
+  - "volunteer computing"
+  - "factoring"
 badges:
   - downloadable
   - content_documentation

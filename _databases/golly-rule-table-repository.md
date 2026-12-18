@@ -5,6 +5,9 @@ title: Golly Rule Table Repository
 area:
   - dynamical systems
   - combinatorics
+msc:
+  - "37B15"
+  - "68Q80"
 kind: collection
 compiled_by: community
 audience:
@@ -15,8 +18,21 @@ access:
 format:
   - plain text
   - images
-last_checked: 2026-12-17
+license: "none"
+related:
+  - id: "lifewiki"
+    relation: "overlaps"
+last_checked: 2026-12-18
 short_description: "A library of rule tables for specific cellular automata, in the open rule-table format used by Golly."
+tags:
+  - "cellular automata"
+  - "self-replication"
+  - "Langton's loops"
+  - "von Neumann"
+  - "WireWorld"
+  - "turmites"
+  - "Margolus neighbourhood"
+  - "busy beavers"
 badges:
   - downloadable2
   - content_documentation

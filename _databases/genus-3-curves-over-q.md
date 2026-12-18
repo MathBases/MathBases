@@ -5,17 +5,22 @@ title: "Genus 3 curves over Q of small discriminant"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "14H25"
+  - "11G30"
+  - "14H45"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 150119
 num_datasets: 2
 size: 10485945
 is_compressed: false
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   67,879 hyperelliptic and 82,240 nonhyperelliptic (smooth plane quartic) curves over Q with
   absolute discriminant at most 10^7. Genus 3 curves that are degree-two covers of pointless
@@ -24,9 +29,17 @@ short_description: "Global minimal models of 67,879 hyperelliptic and 82,240 pla
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1602.03715"
   - "1806.06289"
+tags:
+  - "hyperelliptic curves"
+  - "plane quartics"
+  - "nonhyperelliptic"
+  - "conductor"
+  - "global minimal model"
+  - "Jacobian"
 badges:
   - citable
   - downloadable2

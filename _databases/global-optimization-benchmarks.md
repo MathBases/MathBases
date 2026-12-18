@@ -4,17 +4,30 @@ location: "http://infinity77.net/global_optimization/"
 title: "Global Optimization Benchmarks and AMPGO"
 area:
   - optimization and control
+msc:
+  - "90C26"
+  - "90C56"
 kind: collection
 compiled_by: curated
 format:
   - HTML
   - images
+license: "none"
 num_objects: 202
 start_date: 2013
 authors:
   - name: Andrea Gavana
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A suite of 202 univariate and multivariate global optimization test functions with plots and known minima, and a comparison of derivative-free solvers on it."
+contact_email: "andrea.gavana@gmail.com"
+tags:
+  - "test functions"
+  - "derivative-free optimization"
+  - "basin hopping"
+  - "differential evolution"
+  - "CMA-ES"
+  - "box constraints"
+  - "global minimum"
 badges:
   - content_documentation
   - provenance

@@ -4,6 +4,9 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS21"
 title: "The Graph Crossing Number and its Variants: A Survey"
 area:
   - combinatorics
+msc:
+  - "05C10"
+  - "05C62"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -11,15 +14,28 @@ access:
 format:
   - PDF
 start_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Survey of the many crossing number variants of graphs, with their definitions, notations and known results."
 authors:
   - name: Marcus Schaefer
+    homepage: "http://ovid.cs.depaul.edu/"
+    orcid: "https://orcid.org/0000-0001-7005-8599"
 companion_papers:
   - "10.37236/2713"
 related:
   - id: electronic-journal-combinatorics-dynamic-surveys
     relation: part of
+version: "9"
+version_date: 2026-07-17
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS21/versions"
+tags:
+  - "graph drawing"
+  - "rectilinear crossing number"
+  - "pair crossing number"
+  - "odd crossing number"
+  - "book crossing number"
+  - "planarity"
+  - "dynamic survey"
 badges:
   - citable
   - versioned

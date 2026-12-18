@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.7298788"
 title: "On Gorenstein Fano threefolds with an action of a two-dimensional torus (database)"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14J30"
+  - "14L30"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,10 +18,13 @@ verification: proven
 license: CC-BY-4.0
 num_objects: 538
 size: 495700
+doi: 10.5281/zenodo.7298787
+version: "1.0"
+version_date: 2022-11-07
 start_date: 2022
 mirrors:
   - "https://github.com/abaeuerle/fano-3d-lt-gor-rho-1"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The 538 families of non-toric, Q-factorial, log terminal Gorenstein Fano threefolds of
   Picard number one with an effective action of a two-dimensional torus, as classified in
@@ -25,11 +32,17 @@ completeness: >
 short_description: "The 538 families of non-toric, Q-factorial, log terminal Gorenstein Fano threefolds of Picard number one with an effective 2-torus action, with Cox ring and anticanonical data, in one CSV file."
 authors:
   - name: Andreas Bäuerle
+    orcid: "https://orcid.org/0000-0002-1722-6941"
   - name: Jürgen Hausen
 companion_papers:
   - "2108.03029"
-references:
-  - doi: 10.3842/SIGMA.2022.088
+tags:
+  - "Picard number one"
+  - "Cox ring"
+  - "log terminal"
+  - "anticanonical degree"
+  - "Fano index"
+  - "torus action"
 badges:
   - citable2
   - versioned

@@ -4,6 +4,10 @@ location: "https://act.esa.int/projects/gtop/"
 title: "Global Trajectory Optimisation Problems Database (GTOP)"
 area:
   - optimization and control
+msc:
+  - "90C26"
+  - "70M20"
+  - "90C56"
 kind: record table
 compiled_by: curated
 access:
@@ -11,17 +15,29 @@ access:
 software:
   - MATLAB
   - Python
+license: "other"
+license_note: "ESA website terms: material may be downloaded and copied for personal non-commercial use; redistribution or derivative works need ESA's prior written authorisation."
 code_location: "https://github.com/esa/pagmo"
 start_date: 2005
 authors:
   - name: ESA Advanced Concepts Team
     type: organization
     homepage: "https://act.esa.int/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Black-box global optimisation problems from spacecraft trajectory design, with the best putative solutions submitted over time."
+contact_email: "act@esa.int"
 references:
   - paper: "T. Vinko and D. Izzo. Global Optimisation Heuristics and Test Problems for Preliminary Spacecraft Trajectory Design. ESA Advanced Concepts Team, technical report GOHTPPSTD (2008)."
   - doi: "10.1145/3520304.3533666"
+tags:
+  - "spacecraft"
+  - "gravity assist"
+  - "MGA"
+  - "MGA-1DSM"
+  - "interplanetary"
+  - "black-box optimization"
+  - "ESA"
+  - "GTOC"
 badges:
   - has_code2
   - content_documentation

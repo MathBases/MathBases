@@ -5,6 +5,10 @@ title: "Files relating to curves of genus 2"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14H40"
+  - "14H45"
 kind: collection
 compiled_by: computed
 access:
@@ -16,13 +20,25 @@ format:
   - Maple
   - PostScript
   - PDF
+license: "none"
 short_description: "E. Victor Flynn's directory of explicit formulae and Maple programs for genus 2 curves: Jacobian embeddings, Kummer surfaces, biquadratic forms, formal groups, covers and rank computations."
 authors:
   - name: E. Victor Flynn
     homepage: "https://people.maths.ox.ac.uk/~flynn/"
+last_checked: 2026-12-18
+companion_papers:
+  - "10.1017/CBO9780511526084"
 references:
-  - paper: "J. W. S. Cassels and E. V. Flynn. Prolegomena to a Middlebrow Arithmetic of Curves of Genus 2. London Mathematical Society Lecture Note Series 230, Cambridge University Press, 1996."
-last_checked: 2026-12-17
+  - doi: 10.1017/S0305004102006448
+  - doi: 10.1016/j.jsc.2007.11.001
+tags:
+  - "Jacobian"
+  - "Kummer surface"
+  - "formal group"
+  - "group law"
+  - "hyperelliptic curves"
+  - "descent"
+  - "Mordell-Weil rank"
 badges:
   - downloadable
   - content_documentation

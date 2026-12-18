@@ -4,10 +4,14 @@ location: "http://www.gamsworld.org/global/globallib.htm"
 title: "GLOBALLib"
 area:
   - optimization and control
+msc:
+  - "90C26"
+  - "90C30"
 kind: dataset
 compiled_by: curated
 access:
   - download
+license: "none"
 num_objects: 397
 accessible: false
 mirrors:
@@ -17,6 +21,13 @@ related:
     relation: superseded by
 last_checked: 2026-12-17
 short_description: "Collection of 397 nonlinear programming models in scalar GAMS format, with best known solutions, for testing global optimization codes"
+tags:
+  - "nonlinear programming"
+  - "NLP"
+  - "global optimization"
+  - "GAMS"
+  - "test models"
+  - "best known solutions"
 badges:
   - has_labels
   - downloadable2

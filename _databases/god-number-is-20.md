@@ -5,6 +5,10 @@ title: "God's Number is 20"
 area:
   - group theory
   - combinatorics
+msc:
+  - "05C12"
+  - "20B25"
+  - "68W30"
 kind: dataset
 compiled_by: computed
 audience:
@@ -15,23 +19,38 @@ access:
 format:
   - plain text
 verification: proven
+license: "none"
 num_objects: 102772698
 size: 15000000
 is_compressed: true
 start_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The diameter of the Rubik's Cube group is 20 in the half-turn metric and
   26 in the quarter-turn metric. The distance-20 file holds all
   distance-20 positions known as of 25 July 2025, not all that exist.
 short_description: "Proof data for the diameter of the Rubik's Cube group: distance counts, source code, and all known distance-20 positions."
+contact_email: "rokicki@gmail.com"
 authors:
   - name: Tomas Rokicki
+    homepage: "https://tomas.rokicki.com/"
+    orcid: "https://orcid.org/0009-0005-5815-7507"
   - name: Herbert Kociemba
+    homepage: "https://kociemba.org/"
+    orcid: "https://orcid.org/0009-0006-1477-974X"
   - name: Morley Davidson
+    orcid: "https://orcid.org/0009-0003-4657-8668"
   - name: John Dethridge
 companion_papers:
   - "10.1137/120867366"
+tags:
+  - "Rubik's Cube"
+  - "diameter"
+  - "God's algorithm"
+  - "half-turn metric"
+  - "quarter-turn metric"
+  - "cosets"
+  - "superflip"
 badges:
   - downloadable2
   - has_code

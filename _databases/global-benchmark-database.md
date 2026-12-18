@@ -5,6 +5,9 @@ title: "Global Benchmark Database (GBD)"
 area:
   - combinatorics
   - logic
+msc:
+  - "68R07"
+  - "68T20"
 kind: collection
 compiled_by: community
 access:
@@ -16,19 +19,32 @@ software:
 format:
   - plain text
   - SQLite
+license: "none"
 num_objects: 81190
 code_location: "https://github.com/Udopia/gbd"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Queryable database of SAT, MaxSAT and pseudo-Boolean benchmark instances with instance features, families, authors, results and competition tracks, identified by content hashes."
 authors:
   - name: Ashlin Iser
+    homepage: "https://udopia.github.io/"
+    orcid: "https://orcid.org/0000-0003-2904-232X"
   - name: Christoph Jabs
+    homepage: "https://christophjabs.info"
+    orcid: "https://orcid.org/0000-0003-3532-696X"
 related:
   - id: sat-competitions
     relation: overlaps
 companion_papers:
   - "10.4230/LIPIcs.SAT.2024.18"
+tags:
+  - "SAT"
+  - "satisfiability"
+  - "MaxSAT"
+  - "pseudo-Boolean"
+  - "CNF"
+  - "SAT competition"
+  - "instance features"
 badges:
   - citable
   - has_labels2

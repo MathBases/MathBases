@@ -5,6 +5,9 @@ title: "Graph Coloring Instances"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "05C15"
+  - "90C27"
 kind: collection
 compiled_by: curated
 access:
@@ -12,13 +15,25 @@ access:
 format:
   - plain text
   - binary
+license: "none"
 num_objects: 79
 size: 3907584
 is_compressed: false
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "79 benchmark graphs for graph colouring in DIMACS format, each with its numbers of vertices and edges, its chromatic number where known, and its source."
 authors:
   - name: Michael Trick
+    homepage: "https://mat.tepper.cmu.edu/trick/"
+    orcid: "https://orcid.org/0000-0002-9357-4681"
+tags:
+  - "chromatic number"
+  - "DIMACS"
+  - "Mycielski graphs"
+  - "queen graphs"
+  - "Leighton graphs"
+  - "register allocation"
+  - "Stanford GraphBase"
+  - "benchmark"
 badges:
   - downloadable2
   - content_documentation

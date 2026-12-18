@@ -5,21 +5,34 @@ title: "Elementary Divisors of Gram Matrices for Specht Modules of Symmetric Gro
 area:
   - representation theory
   - combinatorics
+msc:
+  - "20C30"
+  - "20C20"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
+end_date: 2004-07-12
 authors:
   - name: Frank Lübeck
     homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
-last_checked: 2026-12-17
+    orcid: "https://orcid.org/0009-0001-5424-9237"
+last_checked: 2026-12-18
 completeness: >
   All Specht modules S(lambda) of the symmetric groups with n < 13 or of dimension below a bound of
   about 11700, with tables for n = 6 to 43. Hook partitions and a few other families with a known
   generic formula are left out of the tables.
 short_description: "Elementary divisors of the Gram matrices of Specht modules of symmetric groups, with derived Jantzen filtrations."
+contact_email: "Frank.Luebeck@Math.RWTH-Aachen.De"
 references:
-  - paper: "A. Mathas. Iwahori-Hecke algebras and Schur algebras of the symmetric group. AMS University Lecture Series 15 (1999)."
+  - doi: 10.1090/ulect/015
+tags:
+  - "decomposition numbers"
+  - "Jantzen-Schaper formula"
+  - "partitions"
+  - "bilinear form"
+  - "modular representations"
 badges:
   - content_documentation2
   - completeness_guarantee

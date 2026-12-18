@@ -5,19 +5,26 @@ title: "Genus 2 curves over Q (Booker-Sijsling-Sutherland-Voight-Yasaki)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14H45"
+  - "14Q05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 2
 size: 37105884
 is_compressed: false
 related:
   - id: lmfdb
     relation: feeds
-last_checked: 2026-12-17
+  - id: "g2c-data-raw-genus-2-curve"
+    relation: "overlaps"
+last_checked: 2026-12-18
 completeness: >
   The 66,158 curves of absolute discriminant at most 10^6 found by the search described in the
   companion paper, and 487,493 curves with 5-smooth discriminant found by the same methods.
@@ -25,13 +32,28 @@ completeness: >
 short_description: "Global minimal models of 66,158 genus 2 curves over Q with absolute discriminant at most 10^6, and of 487,493 curves with 5-smooth discriminant."
 authors:
   - name: Andrew R. Booker
+    homepage: "https://people.maths.bris.ac.uk/~maarb/"
+    orcid: "https://orcid.org/0000-0002-8393-5877"
   - name: Jeroen Sijsling
+    orcid: "https://orcid.org/0000-0002-0632-9910"
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
   - name: Dan Yasaki
+    homepage: "https://sites.google.com/view/danyasaki"
+    orcid: "https://orcid.org/0000-0001-8179-8197"
 companion_papers:
   - "1602.03715"
+tags:
+  - "hyperelliptic curves"
+  - "conductor"
+  - "discriminant"
+  - "global minimal model"
+  - "Jacobian"
+  - "5-smooth"
 badges:
   - citable
   - downloadable3

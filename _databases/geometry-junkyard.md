@@ -5,17 +5,30 @@ title: "The Geometry Junkyard"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C"
+  - "00A08"
 kind: link list
 compiled_by: curated
 audience:
   - research
   - education
   - recreational
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Annotated collection of pointers, usenet clippings, notes and problems on discrete, computational and recreational geometry, sorted by topic."
 authors:
   - name: David Eppstein
     homepage: "https://www.ics.uci.edu/~eppstein/"
+tags:
+  - "discrete geometry"
+  - "computational geometry"
+  - "polyhedra"
+  - "tilings"
+  - "packing"
+  - "dissection"
+  - "recreational mathematics"
+  - "knot theory"
 badges:
   - content_documentation
 ---

@@ -5,18 +5,22 @@ title: "Genus 2 curves with small odd discriminant (Stoll)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14H45"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 823
 num_datasets: 2
 size: 594966
 is_compressed: false
 end_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All genus 2 curves with good reduction at 2 of the form y^2 + h(x)y = f_0(x) + 2f(x), with
   (h, f_0) from the 160 admissible pairs and the coefficients of f bounded by 5 in absolute value,
@@ -26,6 +30,16 @@ short_description: "Genus 2 curves over Q with good reduction at 2, small odd di
 authors:
   - name: Michael Stoll
     homepage: "https://mathe2.uni-bayreuth.de/stoll/"
+    orcid: "https://orcid.org/0000-0001-5868-2962"
+tags:
+  - "hyperelliptic curves"
+  - "good reduction"
+  - "Euler factor"
+  - "Mordell-Weil rank"
+  - "torsion subgroup"
+  - "conductor"
+  - "reduction type"
+  - "rational points"
 badges:
   - downloadable2
   - has_code

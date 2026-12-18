@@ -6,9 +6,10 @@
 # shows on the authors line.
 #
 # Metadata comes from doi.org as CSL JSON; arXiv ids go through their DataCite
-# DOIs (10.48550/arXiv.<id>). Identifiers already in the file are kept, so a
-# label corrected by hand survives; pass --refresh to refetch everything.
-# Needs network access, so it is run by hand after adding papers, not by the build.
+# DOIs (10.48550/arXiv.<id>). Run by `make` and the deploy workflow before
+# `jekyll build`. The committed file is a cache: only papers missing from it are
+# fetched, and a label corrected there by hand survives (--refresh refetches all).
+# It never fails the build: a paper it cannot fetch shows as "arXiv" or "DOI".
 
 require 'yaml'
 require 'json'
@@ -31,7 +32,7 @@ def csl(key)
   doi = key.start_with?('arxiv:') ? "10.48550/arXiv.#{key.delete_prefix('arxiv:')}" : key.delete_prefix('doi:')
   uri = URI("https://doi.org/#{doi}")
   5.times do
-    res = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 15, read_timeout: 30) do |http|
+    res = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 10, read_timeout: 20) do |http|
       req = Net::HTTP::Get.new(uri)
       req['Accept'] = 'application/vnd.citationstyles.csl+json'
       req['User-Agent'] = 'MathBases-ref-labels (https://mathbases.org)'
@@ -85,15 +86,27 @@ wanted = Dir.glob(File.join(DB_DIR, '*')).sort.flat_map do |path|
   next [] unless File.read(path, encoding: 'utf-8') =~ /\A---\s*\n(.*?)\n---[ \t]*(?:\r?\n|\z)/m
 
   ref_keys(YAML.safe_load($1, permitted_classes: [Date, Time], aliases: true) || {})
+rescue StandardError => e
+  warn "gen_ref_labels: skipping #{File.basename(path)}: #{e.message}"
+  []
 end.uniq
 
 failed = []
+streak = 0
 (wanted - labels.keys).each do |key|
+  # Three failures in a row means doi.org is unreachable; don't wait out every timeout.
+  if streak >= 3
+    failed << key
+    next
+  end
+
   c = csl(key)
   yr = year(c)
   labels[key] = { 'label' => alpha(Array(c['author']), yr), 'cite' => citation(c, yr) }
+  streak = 0
 rescue StandardError => e
   failed << key
+  streak += 1
   warn "gen_ref_labels: #{key}: #{e.message}"
 end
 

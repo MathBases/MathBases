@@ -13,6 +13,7 @@ access:
   - search
 format:
   - HTML
+license: "none"
 searchable: true
 num_objects: 125
 start_date: 2026
@@ -22,6 +23,7 @@ completeness: >
   Verlinde modular categories C(g, k) of Cartan types A-G, mostly those of rank below 40; the choice of
   types and levels is limited by computation time and browser rendering, so the list is not complete.
 short_description: "Reference list of 125 Verlinde modular categories of rank up to 39 with fusion rules, Frobenius-Perron dimensions and modular data."
+contact_email: "abaxi@tamu.edu"
 references:
   - doi: 10.1007/s00220-024-05097-1
 tags:

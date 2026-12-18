@@ -13,6 +13,7 @@ format:
   - HTML
   - plain text
   - Mathematica
+license: "none"
 mirrors:
   - "https://web.archive.org/web/20250418130402/http://math.lfc.edu/~yuen/paramodular/"
 last_checked: 2026-12-18

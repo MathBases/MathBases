@@ -18,6 +18,7 @@ software:
 format:
   - plain text
   - Mathematica
+license: "none"
 num_objects: 7890
 last_checked: 2026-12-18
 completeness: "The list of 7890 Calabi-Yau threefolds defined as complete intersections in products of projective spaces, as first compiled by Candelas, Dale, Lütken and Schimmrigk (1988)."

@@ -12,6 +12,7 @@ kind: record table
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_datasets: 4
 start_date: 2005-07
 end_date: 2005

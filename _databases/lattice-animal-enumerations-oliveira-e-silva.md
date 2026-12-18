@@ -12,6 +12,7 @@ kind: record table
 compiled_by: computed
 format:
   - HTML
+license: "none"
 last_checked: 2026-12-18
 short_description: "Counts of polyominoes of area up to 28, fixed and free, classified by symmetry and by number of holes."
 authors:

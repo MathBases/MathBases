@@ -11,6 +11,7 @@ kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 related:
   - id: elliptic-curve-rank-records
     relation: overlaps

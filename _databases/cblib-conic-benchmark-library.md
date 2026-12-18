@@ -4,6 +4,10 @@ location: "https://cblib.zib.de/"
 title: "CBLIB: The Conic Benchmark Library"
 area:
   - optimization and control
+msc:
+  - "90C25"
+  - "90C11"
+  - "90C22"
 kind: collection
 compiled_by:
   - curated
@@ -22,15 +26,24 @@ size: 7520969281
 is_compressed: true
 code_location: "https://github.com/HFriberg/cblib-base"
 start_date: 2012
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark library of conic continuous and mixed-integer optimization instances (second-order, semidefinite and other cones) in the CBF file format."
 authors:
   - name: Henrik A. Friberg
+    orcid: "https://orcid.org/0000-0001-9109-2155"
   - name: Erling D. Andersen
+    orcid: "https://orcid.org/0000-0001-6351-8761"
 companion_papers:
   - "10.1007/s12532-015-0092-4"
 references:
   - doi: 10.1007/s12532-015-0098-y
+tags:
+  - "second-order cone"
+  - "semidefinite programming"
+  - "mixed-integer"
+  - "CBF"
+  - "SOCP"
+  - "test set"
 badges:
   - downloadable3
   - has_license2

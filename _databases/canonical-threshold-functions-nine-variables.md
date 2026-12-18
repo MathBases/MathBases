@@ -4,6 +4,9 @@ location: "https://doi.org/10.5281/zenodo.25219291"
 title: "Canonical threshold functions of nine variables with verified integer weights"
 area:
   - combinatorics
+msc:
+  - "06E30"
+  - "05A15"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,18 +19,29 @@ num_objects: 993061484
 size: 18700000000
 is_compressed: true
 code_location: "https://github.com/tejaswigowda/tlf-enum"
+doi: 10.5281/zenodo.25219290
+version: "n9-records"
+version_date: 2026-11-28
+changelog: "https://github.com/tejaswigowda/tlf-enum/releases"
 start_date: 2026
 mirrors:
   - "https://github.com/tejaswigowda/tlf-enum/releases/tag/n9-records"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All canonical threshold functions of nine variables, one per class under
   permuting and complementing inputs.
 short_description: "All 993,061,484 canonical threshold (linearly separable Boolean) functions of nine variables, each with integer weights verified on all 512 inputs."
 authors:
   - name: Tejaswi Gowda
+    orcid: "https://orcid.org/0000-0002-0896-6526"
 companion_papers:
   - "2612.02719"
+tags:
+  - "linearly separable Boolean functions"
+  - "threshold logic"
+  - "A000609"
+  - "A000617"
+  - "self-dual functions"
 badges:
   - citable2
   - versioned

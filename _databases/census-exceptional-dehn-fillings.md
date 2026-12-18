@@ -4,23 +4,40 @@ location: "https://doi.org/10.7910/DVN/6WNVG0"
 title: "A census of exceptional Dehn fillings"
 area:
   - geometric topology
+msc:
+  - "57K32"
+  - "57K35"
 kind: dataset
 compiled_by: computed
 access:
   - download
 license: CC0-1.0
 num_objects: 205822
+related:
+  - id: "snappy-census-manifolds"
+    relation: "derived from"
 size: 6943744
+doi: 10.7910/DVN/6WNVG0
+version: "1.0"
+version_date: 2018-12-31
 start_date: 2018
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 205,822 exceptional Dehn fillings on the orientable 1-cusped hyperbolic 3-manifolds that have ideal
   triangulations with at most 9 ideal tetrahedra.
 short_description: "The complete list of 205,822 exceptional Dehn fillings on orientable 1-cusped hyperbolic 3-manifolds with ideal triangulations of at most 9 tetrahedra, with the code used to generate it."
+contact_email: "nmd@illinois.edu"
 authors:
   - name: Nathan Dunfield
+    homepage: "https://nmd.web.illinois.edu/"
+    orcid: "https://orcid.org/0000-0002-9152-6598"
 companion_papers:
   - "1812.11940"
+tags:
+  - "hyperbolic 3-manifolds"
+  - "cusped manifolds"
+  - "ideal triangulations"
+  - "ideal tetrahedra"
 badges:
   - citable2
   - versioned

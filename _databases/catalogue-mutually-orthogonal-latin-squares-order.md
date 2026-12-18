@@ -4,6 +4,8 @@ location: "https://users.monash.edu.au/~iwanless/data/MOLS/"
 title: "Data on mutually orthogonal Latin squares (MOLS)"
 area:
   - combinatorics
+msc:
+  - "05B15"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,7 +13,8 @@ access:
 format:
   - plain text
 verification: proven
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Exhaustive lists of species representatives of sets of k MOLS of order n for 1 < k < n <= 9, split
   into maximal and non-maximal sets, except that for n = 9 only counts are given for single squares
@@ -22,8 +25,10 @@ short_description: "Catalogues of species representatives of sets of mutually or
 authors:
   - name: Ian Wanless
     homepage: "https://users.monash.edu.au/~iwanless/"
+    orcid: "https://orcid.org/0000-0001-8085-0387"
   - name: Judith Egan
   - name: Michael Gill
+    orcid: "https://orcid.org/0000-0003-0206-3374"
 related:
   - id: combinatorial-data-iw
     relation: part of
@@ -31,6 +36,12 @@ companion_papers:
   - "1406.3681"
   - "2204.10996"
   - "1703.04764"
+tags:
+  - "maximal MOLS"
+  - "bachelor Latin squares"
+  - "species"
+  - "transversals"
+  - "Graeco-Latin squares"
 badges:
   - citable
   - downloadable2

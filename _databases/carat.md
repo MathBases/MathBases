@@ -4,6 +4,9 @@ location: "https://lbfm-rwth.github.io/carat/"
 title: "CARAT: Crystallographic AlgoRithms And Tables"
 area:
   - group theory
+msc:
+  - "20H15"
+  - "20-04"
 kind: tool
 compiled_by: computed
 access:
@@ -12,17 +15,31 @@ software:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/lbfm-rwth/carat"
-last_checked: 2026-12-17
+version: "2.1b1"
+version_date: 2008-07-19
+changelog: "https://github.com/lbfm-rwth/carat/blob/master/CHANGES.md"
+last_checked: 2026-12-18
 short_description: "Programs and built-in tables for enumerating, constructing, naming and comparing crystallographic groups up to dimension 6."
 contact_email: carat@momo.math.rwth-aachen.de
 authors:
   - name: Jürgen Opgenorth
   - name: Wilhelm Plesken
+    homepage: "https://www.mathb.rwth-aachen.de/cms/MATHB/Der-Lehrstuhl/Team/Professorinnen-und-Professoren/~rnmq/Univ-Prof-i-R-Dr-rer-nat-Wilhelm-Pl/lidx/1/"
   - name: Tilman Schulz
 references:
-  - paper: "J. Opgenorth, W. Plesken, T. Schulz. Crystallographic algorithms and tables. Acta Cryst. (1998), 517-531."
-  - paper: "W. Plesken, T. Schulz. Counting crystallographic groups in low dimensions. Experimental Mathematics."
-  - paper: "C. Cid, T. Schulz. Computation of five and six dimensional Bieberbach groups. Experimental Mathematics."
+  - doi: 10.1107/S010876739701547X
+  - doi: 10.1080/10586458.2000.10504417
+  - doi: 10.1080/10586458.2001.10504433
+  - doi: 10.1107/S0021889897019468
+tags:
+  - "space groups"
+  - "Bieberbach groups"
+  - "Q-classes"
+  - "Z-classes"
+  - "Bravais groups"
+  - "affine classes"
+  - "Hermann-Mauguin symbols"
+  - "klassengleich subgroups"
 badges:
   - citable
   - versioned

@@ -6,6 +6,9 @@ area:
   - number theory
   - group theory
   - K-theory and homology
+msc:
+  - "11F75"
+  - "20H10"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,12 +16,24 @@ access:
 license: CC-BY-4.0
 size: 6100000000
 is_compressed: true
+doi: 10.5281/zenodo.18328563
+version: "v1"
+version_date: 2016-05-18
 start_date: 2016
-last_checked: 2026-12-17
+mirrors:
+  - "https://gaati.org/rahm/cellComplexes/cellComplexesDatabase.htm"
+last_checked: 2026-12-18
 short_description: "Quotients by the Bianchi groups SL(2, O_{-m}) of two-dimensional equivariant retracts of hyperbolic 3-space, computed with Bianchi.gp, for many imaginary quadratic fields."
 authors:
   - name: Alexander D. Rahm
     orcid: "https://orcid.org/0000-0002-5534-2716"
+    homepage: "https://gaati.org/rahm/"
+tags:
+  - "imaginary quadratic fields"
+  - "hyperbolic 3-space"
+  - "equivariant retract"
+  - "class number"
+  - "discriminant"
 badges:
   - citable2
   - versioned

@@ -5,6 +5,9 @@ title: "Catagolue"
 area:
   - combinatorics
   - dynamical systems
+msc:
+  - "37B15"
+  - "68Q80"
 kind: dataset
 compiled_by:
   - computed
@@ -18,15 +21,27 @@ access:
 searchable: true
 format:
   - CSV
+license: "none"
 code_location: "https://gitlab.com/hatsya/open-source/catagolue"
 start_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Census of the objects (still lifes, oscillators, spaceships and others) that arise from a distributed search of random soups in Conway's Game of Life and many other cellular automaton rules."
 authors:
   - name: Adam P. Goucher
+    homepage: "https://cp4space.hatsya.com"
+    orcid: "https://orcid.org/0000-0002-2532-6950"
 references:
   - url: "https://gitlab.com/apgoucher/apgmera"
   - url: "https://conwaylife.com/wiki/History_of_Catagolue"
+tags:
+  - "Game of Life"
+  - "cellular automata"
+  - "still lifes"
+  - "oscillators"
+  - "spaceships"
+  - "apgcode"
+  - "glider synthesis"
+  - "soups"
 badges:
   - downloadable
   - has_code2

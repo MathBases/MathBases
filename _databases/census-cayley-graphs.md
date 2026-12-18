@@ -5,6 +5,10 @@ title: "A census of Cayley graphs (cubic up to 5000 and quartic up to 1025 verti
 area:
   - combinatorics
   - group theory
+msc:
+  - "05C25"
+  - "05C30"
+  - "20B25"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +18,11 @@ format:
 license: CC-BY-4.0
 num_objects: 13301464
 num_datasets: 2
+doi: 10.5281/zenodo.15775469
+version: "0.1"
+version_date: 2025-07-01
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All connected cubic Cayley graphs on up to 5000 vertices (1,939,864 graphs) and all connected quartic
   Cayley graphs on up to 1025 vertices (11,361,600 graphs), up to isomorphism.
@@ -25,10 +32,17 @@ authors:
     orcid: "https://orcid.org/0000-0002-2837-582X"
   - name: Primož Potočnik
     orcid: "https://orcid.org/0000-0001-5028-3545"
+    homepage: "https://users.fmf.uni-lj.si/potocnik/"
 companion_papers:
   - "2512.05406"
 references:
-  - doi: "10.5281/zenodo.15775678"
+  - doi: 10.5281/zenodo.15775677
+  - arxiv: "1201.5317"
+tags:
+  - "3-valent"
+  - "4-valent"
+  - "4-regular graphs"
+  - "Cayley sets"
 badges:
   - citable2
   - versioned

@@ -5,6 +5,8 @@ title: "Categorical data for low rank unitary fusion categories"
 area:
   - quantum algebra
   - mathematical physics
+msc:
+  - "18M20"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,7 +21,9 @@ num_objects: 136
 related:
   - id: anyonwiki
     relation: overlaps
-last_checked: 2026-12-17
+  - id: "tensorcategoriesdatabase-f-r-symbols-fusion-categories"
+    relation: "overlaps"
+last_checked: 2026-12-18
 completeness: >
   All multiplicity-free unitary fusion categories of rank at most 6 up to equivalence,
   with all inequivalent braidings for those that admit braidings.
@@ -27,6 +31,15 @@ short_description: "F-symbols and R-symbols of all multiplicity-free unitary fus
 authors:
   - name: Jacob C. Bridgeman
     homepage: "https://jcbridgeman.github.io"
+    orcid: "https://orcid.org/0000-0002-5638-6681"
+tags:
+  - "F-symbols"
+  - "R-symbols"
+  - "braided fusion categories"
+  - "fusion rings"
+  - "fusion rules"
+  - "multiplicity-free"
+  - "anyons"
 badges:
   - has_labels
   - downloadable2

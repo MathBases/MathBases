@@ -4,6 +4,10 @@ location: "https://www.12000.org/my_notes/CAS_ode_tests/index.htm"
 title: "Computer Algebra Independent Differential Equations Tests"
 area:
   - classical analysis and ODEs
+msc:
+  - "34-04"
+  - "68W30"
+  - "34A05"
 kind: dataset
 compiled_by:
   - curated
@@ -18,12 +22,23 @@ format:
   - HTML
   - PDF
 verification: unverified
+license: "none"
 num_objects: 28076
+changelog: "https://www.12000.org/my_notes/CAS_ode_tests/index.htm#S2"
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "28,076 differential equations collected from textbooks and the Kamke and Murphy collections, each with the solutions returned by Maple, Mathematica and SymPy"
 authors:
   - name: Nasser M. Abbasi
+    homepage: "https://www.12000.org/"
+    orcid: "https://orcid.org/0000-0003-1333-1549"
+tags:
+  - "ODE"
+  - "ordinary differential equations"
+  - "Kamke"
+  - "CAS"
+  - "benchmark"
+  - "initial conditions"
 badges:
   - versioned
   - content_documentation

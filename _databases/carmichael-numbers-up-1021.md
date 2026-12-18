@@ -4,6 +4,9 @@ location: "https://doi.org/10.5281/zenodo.13755236"
 title: "The Carmichael numbers up to 10^21"
 area:
   - number theory
+msc:
+  - "11A51"
+  - "11Y11"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,7 +19,10 @@ start_date: 2024
 related:
   - id: pseudoprimes-carmichael-numbers
     relation: overlaps
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.13755235
+version: "v1"
+version_date: 2024-09-12
+last_checked: 2026-12-18
 completeness: "All Carmichael numbers below 10^21 (20,138,200 of them, per the author's paper)."
 short_description: "The list of Carmichael numbers up to 10^21 computed by Richard Pinch, as a single gzipped file."
 authors:
@@ -26,6 +32,8 @@ references:
   - url: "https://antsmath.org/ANTSVIII/files/pinch.pdf"
   - paper: "R. G. E. Pinch. The Carmichael numbers up to 10^21. Proceedings Conference on Algorithmic Number Theory, Turku, May 2007. Turku Centre for Computer Science General Publications 46."
   - arxiv: math/0604376
+tags:
+  - "A002997"
 badges:
   - citable2
   - versioned

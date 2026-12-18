@@ -5,27 +5,34 @@ title: "Inverse semigroups of order at most 15"
 area:
   - group theory
   - rings and algebras
+msc:
+  - "20M18"
+  - "05A15"
 kind: dataset
 compiled_by: computed
 access:
   - download
 software:
   - SageMath
+license: "none"
 start_date: 2013
 end_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Cayley tables of all non-idempotent inverse semigroups of orders 2 to 14 up to isomorphism; order 15 only through the Sage worksheet. Idempotent inverse semigroups (semilattices) are obtained from the lattices on the companion page."
 short_description: "Cayley tables of the non-idempotent inverse semigroups of order up to 14, with a Sage worksheet that enumerates them up to order 15."
 authors:
   - name: Martin E. Malandro
     homepage: "https://profiles.shsu.edu/mem037/"
+    orcid: "https://orcid.org/0000-0001-9729-9157"
 companion_papers:
   - "1312.7192"
-references:
-  - doi: 10.1007/s00233-019-10054-9
 related:
   - id: smallsemi-library-small-semigroups
     relation: overlaps
+tags:
+  - "Cayley tables"
+  - "meet-semilattices"
+  - "non-idempotent"
 badges:
   - downloadable
   - has_code

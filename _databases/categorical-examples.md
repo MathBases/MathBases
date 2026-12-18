@@ -5,12 +5,21 @@ title: "Categorical Examples"
 area:
   - commutative algebra
   - algebraic geometry
+msc:
+  - "14A15"
+  - "13"
 kind: knowledge base
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20221002040804/https://categoricalexamples.math.leidenuniv.nl/"
 last_checked: 2026-12-17
 short_description: "Former Leiden website for finding examples of rings, modules, schemes and morphisms between them with given properties."
+tags:
+  - "counterexamples"
+  - "schemes"
+  - "rings"
+  - "modules"
+  - "morphisms"
 ---
 
 A website hosted at Leiden University for finding examples of rings, modules, schemes and morphisms

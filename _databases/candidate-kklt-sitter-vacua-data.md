@@ -5,6 +5,9 @@ title: Candidate KKLT de Sitter vacua
 area:
   - mathematical physics
   - algebraic geometry
+msc:
+  - "81T30"
+  - "14J32"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,18 +17,38 @@ software:
 format:
   - Python
 license: Apache-2.0
+doi: 10.5281/zenodo.15005040
+version: "v1.0.0"
+version_date: 2025-03-11
+changelog: "https://github.com/AndreasSchachner/kklt_de_sitter_vacua/releases"
 mirrors:
   - "https://doi.org/10.5281/zenodo.15005040"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Data for explicit candidate de Sitter vacua of type IIB string theory on Calabi-Yau orientifolds, and for a set of anti-de Sitter vacua, with validation notebooks."
+contact_email: "a.schachner@lmu.de"
 authors:
   - name: Liam McAllister
+    homepage: "https://physics.cornell.edu/liam-mcallister"
+    orcid: "https://orcid.org/0000-0001-5830-5577"
   - name: Jakob Moritz
+    homepage: "https://www.physics.wisc.edu/directory/moritz-jakob/"
+    orcid: "https://orcid.org/0000-0001-8949-8084"
   - name: Richard Nally
+    orcid: "https://orcid.org/0009-0000-3356-9445"
   - name: Andreas Schachner
     homepage: "https://andreasschachner.github.io"
+    orcid: "https://orcid.org/0000-0002-7287-1476"
 companion_papers:
   - "2406.13751"
+tags:
+  - "type IIB string theory"
+  - "Calabi-Yau orientifolds"
+  - "moduli stabilization"
+  - "anti-de Sitter vacua"
+  - "Klebanov-Strassler throat"
+  - "Gopakumar-Vafa invariants"
+  - "anti-D3-brane"
+  - "supergravity"
 badges:
   - citable2
   - versioned

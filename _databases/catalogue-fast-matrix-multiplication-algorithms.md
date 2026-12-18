@@ -5,6 +5,9 @@ title: "Catalogue of fast matrix multiplication algorithms"
 area:
   - linear algebra
   - numerical analysis
+msc:
+  - "68Q25"
+  - "15A69"
 kind: record table
 compiled_by: curated
 access:
@@ -15,17 +18,28 @@ format:
   - Maple
   - JSON
   - HTML
+license: "none"
 num_objects: 5426
 authors:
   - name: Alexandre Sedoglavic
+    homepage: "https://pro.univ-lille.fr/alexandre-sedoglavic"
+    orcid: "https://orcid.org/0000-0003-3225-8631"
 related:
   - id: alphatensor-matrix-multiplication-factorizations
     relation: overlaps
 references:
   - url: "https://github.com/sedoglavic/fmm_digest"
-  - url: "https://hal.archives-ouvertes.fr/hal-01572046v2"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Table of 5426 fast matrix multiplication algorithms (tensor decompositions) for almost all formats from 2×2 up to 32×32, with ranks, sources and symmetry groups."
+companion_papers:
+  - "1712.07935"
+tags:
+  - "tensor rank"
+  - "tensor decomposition"
+  - "bilinear algorithms"
+  - "Strassen"
+  - "matrix multiplication exponent"
+  - "isotropy group"
 badges:
   - versioned
   - has_labels

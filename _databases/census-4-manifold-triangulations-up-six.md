@@ -4,6 +4,9 @@ location: "https://github.com/davelofa/Census6Pentachora"
 title: Census of closed orientable 4-manifold triangulations with up to six pentachora
 area:
   - geometric topology
+msc:
+  - "57Q15"
+  - "57K40"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,7 +16,8 @@ software:
   - polymake
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   The Regina census of closed orientable triangulated 4-manifolds with 2, 4 or 6 pentachora,
   sorted into PL-spheres, non-spheres, and a list of complexes the heuristic
@@ -21,10 +25,17 @@ completeness: >
 short_description: "Isomorphism signatures of all closed orientable triangulated 4-manifolds with up to six pentachora, sorted into PL-spheres, non-spheres and unclassified cases."
 authors:
   - name: Davide Lofano
+    orcid: "https://orcid.org/0000-0002-9478-316X"
 companion_papers:
   - "1405.3848"
 references:
   - arxiv: "2412.04768"
+tags:
+  - "PL-spheres"
+  - "sphere recognition"
+  - "isomorphism signatures"
+  - "4-simplices"
+  - "discrete Morse theory"
 badges:
   - downloadable2
   - cas_connection

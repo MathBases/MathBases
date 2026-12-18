@@ -4,6 +4,10 @@ location: "https://dmg.tuwien.ac.at/kellner/CCViewer.html"
 title: "Cardinal Characteristics Viewer"
 area:
   - logic
+msc:
+  - "03E17"
+  - "03E35"
+  - "03E40"
 kind: tool
 compiled_by: curated
 access:
@@ -11,12 +15,21 @@ access:
 format:
   - HTML
 license: MIT
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Interactive diagrams of the known ZFC relations between cardinal characteristics of the continuum and of their values in Cichoń's Maximum and other forcing models."
 authors:
   - name: Jakob Kellner
+    homepage: "https://dmg.tuwien.ac.at/kellner/"
+    orcid: "https://orcid.org/0000-0002-8815-7357"
 references:
   - paper: "Diego A. Mejía, Martin Goldstern, Jakob Kellner, Saharon Shelah. CCC Forcing Constructions for the Real Line."
+tags:
+  - "Cichoń's diagram"
+  - "Cichoń's Maximum"
+  - "forcing"
+  - "ccc forcing"
+  - "set theory"
+  - "ZFC"
 badges:
   - has_license3
   - has_code

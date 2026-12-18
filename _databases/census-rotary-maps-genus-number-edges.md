@@ -6,6 +6,10 @@ area:
   - combinatorics
   - geometric topology
   - group theory
+msc:
+  - "05C10"
+  - "57M15"
+  - "20B25"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +19,9 @@ software:
 format:
   - Excel
   - Magma
+license: "none"
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All rotary maps (chiral and fully regular) with 2 to 6000 edges in the orientable case and 2 to 3000
   edges in the non-orientable case, and all rotary maps of orientable genus 2 to 1501 and non-orientable
@@ -25,11 +30,22 @@ short_description: "Complete lists of rotary maps, chiral and fully regular, on 
 authors:
   - name: Marston Conder
     homepage: "https://www.math.auckland.ac.nz/~conder/"
+    orcid: "https://orcid.org/0000-0002-0256-6978"
   - name: Primož Potočnik
     homepage: "https://users.fmf.uni-lj.si/potocnik/"
+    orcid: "https://orcid.org/0000-0001-5028-3545"
 related:
   - id: regular-maps-hypermaps-polytopes
     relation: overlaps
+tags:
+  - "regular maps"
+  - "chiral maps"
+  - "reflexible maps"
+  - "Petrie length"
+  - "Wilson operators"
+  - "polyhedral maps"
+  - "skeletons"
+  - "non-orientable surfaces"
 badges:
   - has_labels
   - downloadable2

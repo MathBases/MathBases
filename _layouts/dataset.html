@@ -47,7 +47,7 @@ layout: single
   </div>
 
   <dl class="ds-facts">
-    {%- if page.kind -%}<dt>Kind</dt><dd>{{ page.kind }}</dd>{%- endif -%}
+    {%- if page.kind -%}<dt>Kind</dt><dd class="ds-chips"><span class="ds-chip ds-chip--kind">{{ page.kind }}</span></dd>{%- endif -%}
     {%- if page.area.size > 0 -%}
       <dt>{% if page.area.size == 1 %}Area{% else %}Areas{% endif %}</dt>
       <dd class="ds-chips">{% for a in page.area %}<span class="ds-chip">{{ a }}</span>{% endfor %}</dd>
@@ -180,6 +180,8 @@ layout: single
     </ul>
   </section>
 {%- endif -%}
+
+{% include cite.html %}
 
 </div>{%- comment -%} /.ds-main {%- endcomment -%}
 

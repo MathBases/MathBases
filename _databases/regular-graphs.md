@@ -15,6 +15,8 @@ tags:
 title: Regular Graphs
 
 completeness: "Counts of connected k-regular graphs on n vertices with girth at least g, for k = 3 to 7 and n up to about 40 depending on k and g, plus bipartite and planar tables. Blank cells mean the count is unknown, and 0 means none exist; not claimed complete."
+cite:
+  - doi: "10.1002/(SICI)1097-0118(199902)30:2<137::AID-JGT7>3.0.CO;2-G"
 badges:
 - citable
 - downloadable

@@ -16,6 +16,8 @@ tags:
 - graph theory
 title: ARG Database
 
+cite:
+  - doi: "10.1016/S0167-8655(02)00253-2"
 badges:
 - citable
 - downloadable2

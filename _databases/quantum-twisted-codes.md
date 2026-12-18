@@ -5,6 +5,9 @@ title: "Some good quantum twisted codes"
 area:
   - information theory
   - combinatorics
+msc:
+  - "81P73"
+  - "94B60"
 kind: record table
 compiled_by: computed
 format:
@@ -17,7 +20,7 @@ related:
     relation: feeds
 mirrors:
   - "http://web.archive.org/web/20250101191839/https://www.mathi.uni-heidelberg.de/~yves/Matritzen/QTBCH/QTBCHIndex.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tables of parameters of GF(q)-linear quantum twisted (BCH-type) stabilizer codes for q = 2, 3, 4, 5, 7, 8, 9 and length up to 1000."
 authors:
   - name: Yves Edel
@@ -25,6 +28,10 @@ authors:
     orcid: "https://orcid.org/0009-0004-3419-4867"
 companion_papers:
   - "10.1002/(SICI)1520-6610(2000)8:3<174::AID-JCD3>3.0.CO;2-T"
+tags:
+  - "quantum codes"
+  - "BCH bound"
+  - "stabilizer codes"
 badges:
   - has_license
   - content_documentation

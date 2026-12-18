@@ -4,6 +4,10 @@ location: "https://mathrepo.mis.mpg.de/circlesTangentConics/index.html"
 title: "Real circles tangent to three conics: data sets"
 area:
   - algebraic geometry
+msc:
+  - "14P05"
+  - "14N10"
+  - "14Q30"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,23 +16,34 @@ software:
   - Julia
 format:
   - CSV
+license: "none"
 num_datasets: 2
 size: 35308743
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "CSV data sets of triples of conics with their numbers of real tritangent circles, from random sampling and hill climbing, plus certification data for an instance with 136 real circles."
 authors:
   - name: Paul Breiding
+    homepage: "https://pbrdng.github.io/"
   - name: Julia Lindberg
+    homepage: "https://sites.google.com/view/julialindberg"
+    orcid: "https://orcid.org/0000-0002-6840-6053"
   - name: Wern Juin Gabriel Ong
+    homepage: "https://wgabrielong.github.io/"
+    orcid: "https://orcid.org/0000-0002-4955-5205"
   - name: Linus Sommer
 companion_papers:
   - "2211.06876"
-references:
-  - doi: 10.4418/2023.78.1.5
 related:
   - id: mathrepo
     relation: part of
+contact_email: "julia.lindberg@mis.mpg.de"
+tags:
+  - "tritangent circles"
+  - "enumerative geometry"
+  - "machine learning"
+  - "hill climbing"
+  - "real discriminant"
 badges:
   - downloadable2
   - has_code

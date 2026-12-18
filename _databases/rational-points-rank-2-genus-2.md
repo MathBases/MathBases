@@ -5,6 +5,10 @@ title: "Rational points on rank 2 genus 2 bielliptic curves in the LMFDB"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14G05"
+  - "11Y50"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,12 +19,13 @@ format:
   - JSON
   - Magma
 verification: proven
+license: "none"
 num_objects: 411
 related:
   - id: lmfdb
     relation: derived from
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The 411 locally solvable genus 2 curves in the LMFDB whose automorphism
   group over Q contains C2 x C2 and whose Jacobian is isogenous to E1 x E2 with
@@ -28,9 +33,17 @@ completeness: >
 short_description: "The sets of rational points of the 411 locally solvable bielliptic genus 2 curves of Mordell-Weil rank 2 in the LMFDB, found by bielliptic quadratic Chabauty and the Mordell-Weil sieve."
 authors:
   - name: Francesca Bianchi
+    homepage: "https://sites.google.com/view/francescabianchi"
   - name: Oana Padurariu
+    homepage: "https://sites.google.com/view/oanapadurariu"
+    orcid: "https://orcid.org/0000-0003-2616-4639"
 companion_papers:
   - "2212.11635"
+tags:
+  - "quadratic Chabauty"
+  - "Mordell-Weil sieve"
+  - "Jacobians"
+  - "hyperelliptic curves"
 badges:
   - downloadable2
   - has_code

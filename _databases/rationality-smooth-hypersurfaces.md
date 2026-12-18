@@ -4,17 +4,31 @@ location: "https://rationality.fanography.info/"
 title: "Rationality of smooth hypersurfaces"
 area:
   - algebraic geometry
+msc:
+  - "14E08"
+  - "14J70"
+  - "14M20"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 code_location: "https://github.com/pbelmans/rationality"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Interactive table of what is known about rationality, stable rationality, unirationality and rational connectedness of smooth complex hypersurfaces of each degree and dimension, with methods and references."
 authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
+references:
+  - url: "https://perso.imj-prg.fr/olivier-debarre/wp-content/uploads/sites/34/2023/02/On-rationality-problems-copie.pdf"
+tags:
+  - "stable rationality"
+  - "unirationality"
+  - "rationally connected"
+  - "retract rationality"
+  - "birational geometry"
 badges:
   - downloadable
   - content_documentation2

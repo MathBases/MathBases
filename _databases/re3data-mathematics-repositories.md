@@ -19,6 +19,9 @@ short_description: "The mathematics subject listing of re3data, the global regis
 contact_email: info@re3data.org
 references:
   - doi: "10.17616/R3D"
+tags:
+  - "research data repositories"
+  - "registry"
 badges:
   - citable2
   - has_labels2

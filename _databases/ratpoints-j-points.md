@@ -5,17 +5,32 @@ title: "ratpoints and j-points (Stoll)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11Y50"
+  - "14G05"
+  - "11G30"
 kind: tool
+license_note: "j-points is under GPL-2.0-or-later."
 code_location: "https://github.com/MichaelStollBayreuth/ratpoints"
-last_checked: 2026-12-17
+version: "3.2.0"
+version_date: 2026-11-23
+changelog: "https://github.com/MichaelStollBayreuth/ratpoints/releases"
+last_checked: 2026-12-18
 short_description: "Command-line programs that search for rational points on hyperelliptic curves (ratpoints) and on Jacobians of genus 2 curves via the Kummer surface (j-points) using a quadratic sieve."
 authors:
   - name: Michael Stoll
     homepage: "https://mathe2.uni-bayreuth.de/stoll/"
+    orcid: "https://orcid.org/0000-0001-5868-2962"
 companion_papers:
   - "0803.3165"
 references:
   - url: "https://github.com/MichaelStollBayreuth/j-points"
+tags:
+  - "hyperelliptic curves"
+  - "Jacobians"
+  - "Kummer surface"
+  - "quadratic sieve"
+  - "genus 2"
 badges:
   - versioned2
   - has_license2

@@ -4,6 +4,9 @@ location: "https://qplib.zib.de/"
 title: "QPLIB: A Library of Quadratic Programming Instances"
 area:
   - optimization and control
+msc:
+  - "90C20"
+  - "90C11"
 kind: dataset
 compiled_by: curated
 access:
@@ -16,24 +19,53 @@ start_date: 2014
 related:
   - id: minlplib
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A curated library of quadratic programming instances (continuous, binary and mixed-integer) with instance statistics and best known solution points."
+contact_email: "fabio.furini@uniroma1.it"
 authors:
   - name: Fabio Furini
+    homepage: "https://sites.google.com/view/fabiofurini"
+    orcid: "https://orcid.org/0000-0002-1839-5827"
   - name: Emiliano Traversi
+    orcid: "https://orcid.org/0000-0003-4673-3982"
   - name: Pietro Belotti
+    homepage: "https://www.deib.polimi.it/eng/people/details/85850"
+    orcid: "https://orcid.org/0000-0001-6591-6886"
   - name: Antonio Frangioni
+    homepage: "https://pages.di.unipi.it/frangio/"
+    orcid: "https://orcid.org/0000-0002-5704-3170"
   - name: Ambros Gleixner
+    homepage: "https://www.zib.de/userpage/gleixner/"
+    orcid: "https://orcid.org/0000-0003-0391-5903"
   - name: Nick Gould
+    homepage: "https://www.numerical.rl.ac.uk/people/nick-gould"
+    orcid: "https://orcid.org/0000-0002-1031-1588"
   - name: Leo Liberti
+    homepage: "https://www.lix.polytechnique.fr/~liberti/"
+    orcid: "https://orcid.org/0000-0003-3139-6821"
   - name: Andrea Lodi
+    homepage: "https://tech.cornell.edu/people/andrea-lodi/"
+    orcid: "https://orcid.org/0000-0001-9269-633X"
   - name: Ruth Misener
+    homepage: "https://wp.doc.ic.ac.uk/rmisener/"
+    orcid: "https://orcid.org/0000-0001-5612-5417"
   - name: Hans Mittelmann
+    homepage: "https://plato.asu.edu/"
+    orcid: "https://orcid.org/0000-0003-1961-657X"
   - name: Nikolaos Sahinidis
+    homepage: "https://sahinidis.coe.gatech.edu/nick"
+    orcid: "https://orcid.org/0000-0003-2087-9131"
   - name: Stefan Vigerske
+    homepage: "https://www.gams.com/~svigerske/"
+    orcid: "https://orcid.org/0009-0001-2262-0601"
   - name: Angelika Wiegele
+    homepage: "https://www.aau.at/team/wiegele-angelika/"
+    orcid: "https://orcid.org/0000-0003-1670-7951"
 companion_papers:
   - "10.1007/s12532-018-0147-4"
+tags:
+  - "mixed integer programming"
+  - "QCQP"
 badges:
   - citable
   - downloadable2

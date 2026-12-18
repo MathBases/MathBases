@@ -5,6 +5,10 @@ title: "Quintic spectrahedra: witnesses for the 65 combinatorial types"
 area:
   - algebraic geometry
   - optimization and control
+msc:
+  - "14P10"
+  - "90C22"
+  - "14J17"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,22 +19,31 @@ format:
   - plain text
   - images
 verification: certified
+license: "none"
 num_objects: 65
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "One explicit witness spectrahedron for each of the 65 generic combinatorial types (rho, sigma) of quintic spectrahedra; the paper shows there are at most 65 types (Corollary 2.10)."
 short_description: "Explicit quintic spectrahedra realising each of the 65 generic combinatorial types, with HomotopyContinuation.jl certificates and pictures."
 authors:
   - name: Taylor Brysiewicz
+    homepage: "https://sites.google.com/view/taylorbrysiewicz"
+    orcid: "https://orcid.org/0000-0003-4272-5934"
   - name: Khazhgali Kozhasov
   - name: Mario Kummer
+    homepage: "https://tu-dresden.de/mn/math/geometrie/kummer"
+    orcid: "https://orcid.org/0000-0001-6378-4808"
 companion_papers:
   - "2011.13860"
-references:
-  - doi: 10.4418/2021.76.2.8
 related:
   - id: mathrepo
     relation: part of
+contact_email: "Taylor.Brysiewicz@mis.mpg.de"
+tags:
+  - "symmetroids"
+  - "nodes"
+  - "semidefinite"
+  - "numerical algebraic geometry"
 badges:
   - downloadable2
   - has_code

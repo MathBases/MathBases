@@ -5,6 +5,10 @@ title: "omf5_data: paramodular forms from quinary orthogonal modular forms"
 area:
   - number theory
   - representation theory
+msc:
+  - "11F55"
+  - "11F46"
+  - "11-11"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,8 +20,11 @@ format:
   - JSON
   - SageMath
 code_location: "https://github.com/assaferan/omf5"
+version: "1.0.2"
+version_date: 2023-07-02
+changelog: "https://github.com/assaferan/omf5_data/releases"
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Hecke matrices, Hecke eigensystems and single rows of Hecke matrices for
   paramodular forms of weight (3,0) and level N < 1000; eigensystems of
@@ -25,12 +32,24 @@ completeness: >
 short_description: "Hecke matrices and eigensystems of orthogonal modular forms on quinary lattices, giving paramodular forms of degree two of level below 1000 in weight (3,0) and up to 150 in three further weights."
 authors:
   - name: Eran Assaf
+    homepage: "https://assaferan.github.io/"
+    orcid: "https://orcid.org/0000-0003-3591-6687"
   - name: Watson Ladd
+    orcid: "https://orcid.org/0000-0002-1674-8529"
   - name: Gustavo Rama
   - name: Gonzalo Tornaría
+    homepage: "https://www.cmat.edu.uy/~tornaria/"
+    orcid: "https://orcid.org/0000-0002-3283-9439"
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
   - "2308.09824"
+tags:
+  - "Siegel modular forms"
+  - "Hecke eigenvalues"
+  - "Atkin-Lehner"
+  - "Saito-Kurokawa lifts"
 badges:
   - versioned
   - downloadable2

@@ -5,6 +5,9 @@ title: "Srinivasa Ramanujan: Published Papers and Unpublished Notebooks"
 area:
   - history and overview
   - number theory
+msc:
+  - "01A75"
+  - "11-03"
 kind: collection
 compiled_by: curated
 audience:
@@ -13,12 +16,17 @@ audience:
 format:
   - HTML
   - PDF
+license: "none"
 num_datasets: 2
 start_date: 2013
 authors:
   - name: C. S. Yogananda
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Online edition of Ramanujan's published papers (HTML with MathJax, and PDF) and scans of his notebooks and lost notebook (DjVu)."
+tags:
+  - "lost notebook"
+  - "manuscripts"
+  - "collected papers"
 badges:
   - content_documentation
   - provenance

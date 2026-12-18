@@ -4,6 +4,9 @@ location: "https://gap-packages.github.io/QuimpGrp/"
 title: "QuimpGrp: a database of quasiprimitive imprimitive permutation groups"
 area:
   - group theory
+msc:
+  - "20B15"
+  - "20B40"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,13 +20,23 @@ num_objects: 5918
 size: 199721325
 is_compressed: true
 code_location: "https://github.com/gap-packages/QuimpGrp"
+version: "0.1"
+version_date: 2021-11-25
 start_date: 2021
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All quasiprimitive but imprimitive permutation groups of degree at most 4095.
 short_description: "A GAP package with a database of all quasiprimitive, imprimitive permutation groups of degree at most 4095."
+contact_email: "dominik.bernhardt@rwth-aachen.de"
 authors:
   - name: Dominik Bernhardt
+    homepage: "https://dominikbernhardt.de/"
+    orcid: "https://orcid.org/0000-0002-2609-9796"
+references:
+  - doi: 10.1112/jlms/s2-47.2.227
+  - doi: 10.1016/S0021-8693(03)00113-3
+tags:
+  - "O'Nan-Scott"
 badges:
   - citable
   - versioned

@@ -5,6 +5,9 @@ title: "Quiver mutation in JavaScript and Java"
 area:
   - representation theory
   - combinatorics
+msc:
+  - "13F60"
+  - "16G20"
 kind: tool
 compiled_by: computed
 audience:
@@ -12,10 +15,21 @@ audience:
   - education
 access:
   - download
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Browser and Java applications for quiver and cluster mutation, with example files including the mutation class of the quiver of type E8++."
 authors:
   - name: Bernhard Keller
+    homepage: "https://webusers.imj-prg.fr/~bernhard.keller/"
+    orcid: "https://orcid.org/0000-0002-4493-2040"
+references:
+  - arxiv: "math/0104151"
+tags:
+  - "cluster algebras"
+  - "mutation class"
+  - "Dynkin quivers"
+  - "green mutation"
+  - "Seiberg duality"
 badges:
   - downloadable
   - has_code

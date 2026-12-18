@@ -12,10 +12,16 @@ audience:
   - education
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "A Chinese-language page of recommended mathematical resources, with a section linking to databases, atlases and online tools across many areas."
 authors:
   - name: Xiaoxiang Zhou
+    homepage: "https://ramified.github.io/"
+tags:
+  - "atlases"
+  - "computer algebra systems"
+  - "Chinese"
 badges:
   - content_documentation
 ---

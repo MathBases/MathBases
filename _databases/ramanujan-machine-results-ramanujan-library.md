@@ -5,6 +5,9 @@ title: "The Ramanujan Machine: results and the Ramanujan Library"
 area:
   - number theory
   - classical analysis and ODEs
+msc:
+  - "11Y65"
+  - "11Y60"
 kind: collection
 compiled_by: computed
 access:
@@ -15,20 +18,30 @@ software:
 format:
   - PDF
 verification: heuristic
+license: "none"
 code_location: "https://github.com/RamanujanMachine/LIReC"
 start_date: 2019
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Algorithmically discovered conjectural formulas (mostly polynomial continued fractions) for fundamental constants, and the Ramanujan Library of constants and the integer relations between them, queryable with the LIReC Python package."
 authors:
   - name: Ido Kaminer
     homepage: "https://ramanujanmachine.com/ido-kaminer/"
+    orcid: "https://orcid.org/0000-0003-2691-1892"
   - name: Itay Beit-Halachmi
+    orcid: "https://orcid.org/0009-0000-5068-4592"
 companion_papers:
   - "1907.00205"
   - "2412.12361"
 references:
   - url: "https://ramanujanmachine.com/results/"
   - url: "https://ramanujanmachine.com/ramanujan-library-the-hub-for-mathematical-constants-and-their-surprising-relations/"
+tags:
+  - "continued fractions"
+  - "mathematical constants"
+  - "integer relations"
+  - "PSLQ"
+  - "Catalan's constant"
+  - "zeta values"
 badges:
   - has_api
   - has_code

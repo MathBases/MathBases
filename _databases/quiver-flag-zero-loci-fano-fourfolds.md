@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.17742467"
 title: "On the geometry of some quiver zero loci Fano fourfolds: ancillary files"
 area:
   - algebraic geometry
+msc:
+  - "14J45"
+  - "14J35"
+  - "14M15"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,17 +20,27 @@ format:
 license: CC-BY-4.0
 num_objects: 170
 size: 157998
+doi: 10.5281/zenodo.17742466
+version: "v1"
+version_date: 2025-11-28
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Macaulay2 database of 170 four-dimensional quiver flag zero loci, as zero loci of vector bundles on products of Grassmannians, with their Hodge numbers and main invariants."
 authors:
   - name: Fabio Tanturri
     orcid: "https://orcid.org/0000-0001-5130-9698"
+    homepage: "https://hello.cv/fabiotanturri"
   - name: Enrico Fatighenti
     orcid: "https://orcid.org/0000-0002-4157-5535"
+    homepage: "https://sites.google.com/view/enricofatighenti"
   - name: Federico Tufo
+    orcid: "https://orcid.org/0009-0003-4738-4013"
 companion_papers:
   - "2406.04389"
+tags:
+  - "Hodge numbers"
+  - "Grassmannians"
+  - "homogeneous vector bundles"
 badges:
   - citable2
   - versioned

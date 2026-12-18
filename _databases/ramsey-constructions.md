@@ -4,20 +4,34 @@ location: "https://cs.indstate.edu/ge/RAMSEY/"
 title: "Ramsey constructions (Exoo)"
 area:
   - combinatorics
+msc:
+  - "05C55"
+  - "05D10"
 kind: record table
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Explicit colourings giving lower bounds for classical, multicolour and hypergraph Ramsey numbers."
 authors:
   - name: Geoffrey Exoo
     homepage: "https://cs.indstate.edu/ge/"
+    orcid: "https://orcid.org/0000-0003-2023-8887"
+companion_papers:
+  - "2310.17099"
 references:
-  - arxiv: "2310.17099"
   - url: "https://cs.indstate.edu/ge/SmallRamsey/index.html"
+  - doi: 10.37236/21
+tags:
+  - "Ramsey numbers"
+  - "lower bounds"
+  - "colorings"
+  - "hypergraph Ramsey numbers"
+  - "multicolor"
+  - "Cayley coloring"
 badges:
   - downloadable
   - provenance

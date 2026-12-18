@@ -5,22 +5,34 @@ title: "QPTP: Quasigroup Problems for Theorem Provers"
 area:
   - rings and algebras
   - logic
+msc:
+  - "20N05"
+  - "68V15"
 kind: collection
 compiled_by: curated
 access:
   - download
+license: "none"
+version: "12/2008"
+version_date: 2008-12
+changelog: "https://www2.karlin.mff.cuni.cz/~stanovsk/qptp/"
 end_date: 2008
 authors:
   - name: J. D. Phillips
   - name: David Stanovský
     homepage: "https://www2.karlin.mff.cuni.cz/~stanovsk/"
+    orcid: "https://orcid.org/0000-0001-9775-851X"
 companion_papers:
   - "10.3233/AIC-2010-0460"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All results in quasigroup and loop theory obtained with the assistance of automated theorem provers
   up to 2008. The section of non-quasigroup problems is incomplete.
 short_description: "A catalogue of quasigroup and loop theory results obtained with automated theorem provers up to 2008, as problem files for theorem provers."
+contact_email: "stanovsk@karlin.mff.cuni.cz"
+tags:
+  - "loops"
+  - "automated reasoning"
 badges:
   - versioned
   - downloadable2

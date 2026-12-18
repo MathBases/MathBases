@@ -5,6 +5,10 @@ title: Rank 3 Lorentzian lattices from Allcock's enumeration
 area:
   - number theory
   - group theory
+msc:
+  - "11H56"
+  - "20F55"
+  - "11E12"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +18,9 @@ software:
 format:
   - plain text
   - GAP
+license: "none"
 num_objects: 8595
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 8595 reflective Lorentzian lattices of rank 3, up to isometry and
   scaling, from Allcock's unabridged table.
@@ -23,8 +28,14 @@ short_description: "Machine-readable plain and GAP versions of Allcock's table o
 authors:
   - name: Mathieu Dutour Sikirić
     homepage: "https://mathieudutsik.github.io/"
+    orcid: "https://orcid.org/0000-0001-7641-4785"
 companion_papers:
   - "1111.1264"
+  - "1010.0486"
+tags:
+  - "reflection groups"
+  - "Coxeter groups"
+  - "Gram matrix"
 badges:
   - downloadable2
   - has_code

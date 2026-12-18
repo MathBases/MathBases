@@ -4,6 +4,8 @@ location: "https://huggingface.co/datasets/linxy/RamseyGraph"
 title: "RamseyGraph dataset"
 area:
   - combinatorics
+msc:
+  - "05C55"
 kind: dataset
 compiled_by: curated
 audience:
@@ -24,8 +26,17 @@ related:
     relation: overlaps
 authors:
   - name: Xueyuan Lin
-last_checked: 2026-12-17
+    homepage: "https://linxueyuan.online/"
+    orcid: "https://orcid.org/0000-0002-8489-7796"
+last_checked: 2026-12-18
 short_description: "Ramsey(s,t) graphs in graph6 format, repackaged as a Hugging Face dataset with a Python loader and a table of known Ramsey numbers."
+references:
+  - doi: 10.37236/21
+tags:
+  - "Ramsey numbers"
+  - "clique"
+  - "independent set"
+  - "graph machine learning"
 badges:
   - downloadable2
   - has_api

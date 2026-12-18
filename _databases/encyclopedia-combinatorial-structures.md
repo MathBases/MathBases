@@ -4,10 +4,14 @@ location: "http://ecs.inria.fr/"
 title: "Encyclopedia of Combinatorial Structures"
 area:
   - combinatorics
+msc:
+  - "05A15"
+  - "05A16"
 kind: knowledge base
 compiled_by: computed
 software:
   - Maple
+license: "none"
 num_objects: 1075
 accessible: false
 mirrors:
@@ -17,8 +21,20 @@ last_checked: 2026-12-17
 short_description: "Combinatorial structures given by grammar specifications, each with its counting sequence, generating function, recurrence, closed form and asymptotics."
 authors:
   - name: Stéphanie Petit
+  - name: "Alexis Darrasse"
+  - name: "Frédéric Chyzak"
+    homepage: "https://mathexp.eu/chyzak/"
+    orcid: "https://orcid.org/0000-0003-3114-1191"
 references:
   - url: "https://web.archive.org/web/20011222090903/http://algo.inria.fr:80/bin/encyclopedia?Search=ECSnb&argsearch=10"
+tags:
+  - "ECS"
+  - "generating functions"
+  - "linear recurrences"
+  - "asymptotics"
+  - "integer sequences"
+  - "decomposable structures"
+  - "combstruct grammars"
 badges:
   - has_labels
   - content_documentation2

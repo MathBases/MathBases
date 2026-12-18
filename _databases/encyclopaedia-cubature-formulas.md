@@ -5,23 +5,37 @@ title: "Encyclopaedia of Cubature Formulas"
 area:
   - numerical analysis
   - classical analysis and ODEs
+msc:
+  - "65D32"
+  - "41A55"
 kind: dataset
 compiled_by: curated
+license: "none"
 start_date: 1997
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Aims to list all known cubature rules for the hypercube, the hypersphere (ball), the simplex,
   and the whole space with weights exp(-r) and exp(-r^2), in dimensions 2-4 (2-5 for exp(-r^2))
   and in general dimension. Rules of degree 2m-1 with more than m^n points are excluded unless
   they have special properties; non-western literature is mostly not covered.
 short_description: "Tables of known cubature rules for the cube, ball, simplex and whole space with Gaussian-type weights, with references and (on request) points and weights."
+contact_email: "Ronald.Cools@kuleuven.be"
 authors:
   - name: Ronald Cools
+    homepage: "https://people.cs.kuleuven.be/~ronald.cools/"
+    orcid: "https://orcid.org/0000-0002-5567-5836"
 companion_papers:
   - "10.1016/S0885-064X(03)00011-6"
 references:
   - doi: 10.1016/S0377-0427(99)00229-0
-  - paper: "R. Cools and P. Rabinowitz. Monomial cubature rules since Stroud: a compilation. J. Comput. Appl. Math. 48 (1993), 309-326."
+  - doi: 10.1016/0377-0427(93)90027-9
+tags:
+  - "numerical integration"
+  - "quadrature"
+  - "multivariate integration"
+  - "hypercube"
+  - "simplex"
+  - "hypersphere"
 badges:
   - citable
   - content_documentation2

@@ -4,6 +4,10 @@ location: "https://github.com/elliptic-curve-data/ec-data-S6"
 title: "Elliptic curves over Q with good reduction outside {2, 3, 5, 7, 11, 13}"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "11D25"
+  - "14H52"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,7 +22,7 @@ num_objects: 4576128
 size: 521920405
 is_compressed: true
 start_date: 2019
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The table lists 4,576,128 rational elliptic curves, up to Q-isomorphism, with good reduction outside
   {2, 3, 5, 7, 11, 13}. The authors expect it to be complete (by a heuristic using the abc and BSD
@@ -29,10 +33,23 @@ related:
 short_description: "The 4,576,128 rational elliptic curves with good reduction outside the first six primes, with conductors, discriminants, analytic ranks and L-value leading terms, and the Mordell-Weil bases of Mordell curves used to find them."
 authors:
   - name: Alex J. Best
+    homepage: "https://alexjbest.github.io/"
   - name: Benjamin Matschke
+    homepage: "https://bmatschke.github.io/math"
+    orcid: "https://orcid.org/0000-0003-0574-6840"
   - name: Edgar Costa
+    homepage: "https://www.edgarcosta.org/"
+    orcid: "https://orcid.org/0000-0003-1367-7785"
 companion_papers:
   - "2007.10535"
+tags:
+  - "Mordell curves"
+  - "S-integral points"
+  - "S-units"
+  - "Mordell-Weil bases"
+  - "conductor"
+  - "analytic rank"
+  - "bad reduction"
 badges:
   - downloadable2
   - has_license

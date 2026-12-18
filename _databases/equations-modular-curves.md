@@ -5,6 +5,9 @@ title: "Equations for modular curves (Galbraith thesis)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G35"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,13 +15,23 @@ access:
 format:
   - PDF
   - PostScript
+license: "none"
 end_date: 1996
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Steven Galbraith's 1996 Oxford thesis giving explicit equations for modular curves X_0(N), X_0^+(N) and their quotients, with rational points, and a bibliography of related tables."
 authors:
   - name: Steven Galbraith
+    homepage: "https://www.math.auckland.ac.nz/~sgal018/"
+    orcid: "https://orcid.org/0000-0001-7114-8377"
 references:
-  - paper: "Steven Galbraith. Rational points on X0+(p). Experimental Math. 8 (1999), no. 4, 311-318."
+  - doi: 10.1080/10586458.1999.10504621
+tags:
+  - "X_0(N)"
+  - "Atkin-Lehner quotients"
+  - "hyperelliptic modular curves"
+  - "canonical embedding"
+  - "rational points"
+  - "Jacobians"
 badges:
   - content_documentation
 ---

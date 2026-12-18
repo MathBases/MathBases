@@ -5,6 +5,10 @@ title: "Elsenhans-Jahnel data on cubic surfaces, K3 surfaces and sums of three c
 area:
   - algebraic geometry
   - number theory
+msc:
+  - "14J26"
+  - "14J28"
+  - "11D25"
 kind: collection
 compiled_by: computed
 access:
@@ -12,6 +16,7 @@ access:
 format:
   - plain text
   - Magma
+license: "none"
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20221006043506/http://www.uni-math.gwdg.de/jahnel/linkstopapers.html"
@@ -24,10 +29,21 @@ completeness: >
 short_description: "Data files and Magma code from Jörg Jahnel's research page: cubic surfaces over Q for every subgroup of W(E6), raw data from K3 and Brauer-Manin experiments, and 14288 sums of three cubes below 1000."
 authors:
   - name: Andreas-Stephan Elsenhans
+    homepage: "https://www.mathematik.uni-wuerzburg.de/en/computeralgebra/team/elsenhans-stephan-prof-dr/"
   - name: Jörg Jahnel
+    homepage: "https://wwwuser.gwdguser.de/~jjahnel/indexe.html"
 companion_papers:
-  - "10.1090/S0002-9947-2015-06277-1"
   - "10.1090/S0025-5718-08-02168-6"
+  - "1209.5591"
+tags:
+  - "27 lines"
+  - "Weyl group W(E6)"
+  - "inverse Galois problem"
+  - "Brauer-Manin obstruction"
+  - "Hasse principle"
+  - "Kummer surfaces"
+  - "Frobenius trace distributions"
+  - "del Pezzo surfaces"
 badges:
   - downloadable
   - has_code

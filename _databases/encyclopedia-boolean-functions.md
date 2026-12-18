@@ -5,6 +5,10 @@ title: "Encyclopedia of Boolean Functions"
 area:
   - information theory
   - combinatorics
+msc:
+  - "94D10"
+  - "94A60"
+  - "06E30"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -15,9 +19,19 @@ format:
   - HTML
   - Magma
   - PDF
+license: "none"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Wiki on Boolean and vectorial Boolean functions for cryptography (bent, APN, plateaued functions, equivalence relations, nonlinearity), with tables of known APN functions and Magma code."
+tags:
+  - "bent functions"
+  - "APN functions"
+  - "almost perfect nonlinear"
+  - "plateaued functions"
+  - "nonlinearity"
+  - "CCZ-equivalence"
+  - "S-boxes"
+  - "cryptography"
 badges:
   - versioned
   - downloadable

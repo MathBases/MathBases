@@ -5,6 +5,8 @@ title: "Encyclopedia of Mathematics"
 area:
   - general mathematics
   - history and overview
+msc:
+  - "00A20"
 kind: knowledge base
 compiled_by: community
 audience:
@@ -19,6 +21,9 @@ mirrors:
   - "https://web.archive.org/web/20260928051152/https://encyclopediaofmath.org/wiki/Main_Page"
 last_checked: 2026-12-17
 short_description: "Open-access wiki edition of the Encyclopaedia of Mathematics, with more than 8,000 graduate-level articles across mathematics, overseen by an EMS editorial board."
+tags:
+  - "Encyclopaedia of Mathematics"
+  - "EoM"
 badges:
   - has_license
   - content_documentation

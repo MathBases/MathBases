@@ -5,19 +5,23 @@ title: "Elements of order 3 in Sha (Fisher)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G05"
+  - "14H52"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 related:
   - id: cremona-ecdata
     relation: derived from
   - id: elements-order-5-sha
     relation: overlaps
 end_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   For every elliptic curve over Q in Cremona's tables with conductor below 300000 and analytic order of
   Sha divisible by 3, a subgroup of Sha isomorphic to (Z/3Z)^2 (in 14 cases (Z/3Z)^4) is given.
@@ -25,6 +29,17 @@ short_description: "Ternary cubics representing explicit subgroups (Z/3Z)^k of t
 authors:
   - name: Tom Fisher
     homepage: "https://www.dpmms.cam.ac.uk/~taf1000/"
+    orcid: "https://orcid.org/0009-0001-2022-6328"
+references:
+  - arxiv: "0908.1741"
+  - arxiv: "math/0606580"
+tags:
+  - "Tate-Shafarevich group"
+  - "elliptic curves"
+  - "ternary cubics"
+  - "Selmer group"
+  - "Hasse principle"
+  - "3-descent"
 badges:
   - downloadable2
   - schema

@@ -6,6 +6,9 @@ ascii_name: "The Erdos Number Project"
 area:
   - combinatorics
   - history and overview
+msc:
+  - "05C82"
+  - "05C90"
 kind: dataset
 compiled_by: curated
 audience:
@@ -16,17 +19,27 @@ access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 14297
+version: "2025"
+version_date: 2025-08
 start_date: 1995
 completeness: >
   All coauthors of Paul Erdös (Erdös number 1) and their coauthors (Erdös number 2), based mainly
   on items in MathSciNet and DBLP through mid-2025; the 2025 update was still in progress in
   December 2025.
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Lists of Paul Erdös's 514 coauthors and the 13,782 people with Erdös number 2, with statistics on the mathematical collaboration graph."
+contact_email: "grossman@oakland.edu"
 authors:
   - name: Jerrold W. Grossman
     homepage: "https://sites.google.com/oakland.edu/grossman/home"
+tags:
+  - "Erdős number"
+  - "collaboration graph"
+  - "coauthors"
+  - "small world"
+  - "six degrees of separation"
 badges:
   - versioned
   - downloadable

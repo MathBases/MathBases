@@ -5,19 +5,31 @@ title: Enumerations series data (Jensen)
 area:
   - combinatorics
   - mathematical physics
+msc:
+  - "05A15"
+  - "82B41"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Series data for further enumeration problems, currently the gerrymander sequence and related polynomials on the square grid."
 authors:
   - name: Iwan Jensen
-references:
-  - arxiv: "2211.14482"
+    orcid: "https://orcid.org/0000-0001-6618-8470"
+companion_papers:
+  - "2211.14482"
+tags:
+  - "gerrymander sequence"
+  - "A348456"
+  - "series expansions"
+  - "square lattice"
+  - "self-avoiding walks"
+  - "OEIS"
 badges:
   - downloadable2
   - collaborative

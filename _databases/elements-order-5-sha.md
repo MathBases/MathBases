@@ -5,19 +5,23 @@ title: "Elements of order 5 in Sha (Fisher)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G05"
+  - "14H52"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 related:
   - id: cremona-ecdata
     relation: derived from
   - id: elements-order-3-sha
     relation: overlaps
 end_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   For every elliptic curve over Q in Cremona's tables with conductor below 350000 and analytic order of
   Sha divisible by 5, a subgroup of Sha isomorphic to (Z/5Z)^2 (for 165066d3, (Z/5Z)^4) is given.
@@ -25,9 +29,19 @@ short_description: "Genus one models of degree 5 representing explicit subgroups
 authors:
   - name: Tom Fisher
     homepage: "https://www.dpmms.cam.ac.uk/~taf1000/"
+    orcid: "https://orcid.org/0009-0001-2022-6328"
 references:
-  - paper: "T. A. Fisher. Minimisation and reduction of 5-coverings of elliptic curves. Algebra & Number Theory 7 (2013), no. 5, 1179-1205."
-  - paper: "T. A. Fisher. Explicit 5-descent on elliptic curves. ANTS X, Open Book Series 1, MSP, 2013."
+  - arxiv: "1112.5131"
+  - doi: 10.2140/obs.2013.1.395
+tags:
+  - "Tate-Shafarevich group"
+  - "elliptic curves"
+  - "genus one models"
+  - "Selmer group"
+  - "Hasse principle"
+  - "5-descent"
+  - "visibility"
+  - "Pfaffians"
 badges:
   - downloadable2
   - schema

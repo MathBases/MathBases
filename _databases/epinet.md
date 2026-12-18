@@ -5,6 +5,10 @@ title: "EPINET: Euclidean Patterns in Non-Euclidean Tilings"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C22"
+  - "05B45"
+  - "53A10"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,15 +21,31 @@ num_datasets: 4
 related:
   - id: reticular-chemistry-structure-resource
     relation: overlaps
-last_checked: 2026-12-17
+version: "3.0"
+version_date: 2022-04
+changelog: "https://epinet.anu.edu.au/page/release_notes"
+last_checked: 2026-12-18
 short_description: "A catalogue of 3-periodic nets obtained from tilings of the hyperbolic plane reticulating triply periodic minimal surfaces, with the hyperbolic nets and tilings they come from."
 contact_email: webmaster@epinet.anu.edu.au
 authors:
   - name: Stephen Hyde
+    orcid: "https://orcid.org/0000-0003-2003-9992"
   - name: Stuart Ramsden
   - name: Vanessa Robins
+    homepage: "https://physics.anu.edu.au/contact/people/profile.php?ID=75"
+    orcid: "https://orcid.org/0000-0001-7118-8491"
 companion_papers:
   - "10.1107/S0108767308040592"
+  - "10.1098/rsfs.2025.0087"
+tags:
+  - "3-periodic nets"
+  - "crystal nets"
+  - "hyperbolic tilings"
+  - "triply periodic minimal surfaces"
+  - "Delaney-Dress symbols"
+  - "orbifolds"
+  - "space groups"
+  - "crystallography"
 badges:
   - citable
   - versioned2

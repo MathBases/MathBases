@@ -5,17 +5,31 @@ title: "Euclid's Elements (Joyce)"
 area:
   - history and overview
   - metric geometry
+msc:
+  - "01A20"
+  - "51M04"
 kind: knowledge base
 compiled_by: curated
 audience:
   - education
 format:
   - HTML
+license: "none"
 num_objects: 468
+start_date: 1996
 authors:
   - name: David E. Joyce
-last_checked: 2026-12-17
+    homepage: "https://mathcs.clarku.edu/~djoyce/"
+last_checked: 2026-12-18
 short_description: "The text of all thirteen books of Euclid's Elements with illustrated figures, commentary guides and a subject index."
+tags:
+  - "Euclidean geometry"
+  - "Greek mathematics"
+  - "propositions"
+  - "plane geometry"
+  - "solid geometry"
+  - "regular solids"
+  - "Geometry Applet"
 badges:
   - has_labels
   - content_documentation

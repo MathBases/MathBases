@@ -4,15 +4,30 @@ location: "https://github.com/ESICUP/datasets"
 title: "ESICUP cutting and packing datasets"
 area:
   - optimization and control
+msc:
+  - "90C27"
+  - "90-11"
 kind: collection
 compiled_by: community
 access:
   - download
 license: CC0-1.0
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark instances for cutting and packing problems (bin packing, cutting stock, rectangular and irregular nesting, container loading) collected by the EURO working group ESICUP"
+contact_email: "esicup@gmail.com"
+authors:
+  - name: "EURO Special Interest Group on Cutting and Packing (ESICUP)"
+    type: "organization"
 references:
   - url: "https://www.euro-online.org/websites/esicup/data-sets/"
+tags:
+  - "bin packing"
+  - "cutting stock"
+  - "strip packing"
+  - "knapsack"
+  - "nesting"
+  - "container loading"
+  - "benchmark instances"
 badges:
   - versioned
   - downloadable2

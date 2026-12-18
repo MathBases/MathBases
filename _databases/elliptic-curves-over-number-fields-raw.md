@@ -5,20 +5,34 @@ title: "ecnf-data: raw data files for elliptic curves over number fields"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G05"
+  - "14H52"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 related:
   - id: lmfdb
     relation: feeds
 start_date: 2014
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Raw text files of elliptic curves over number fields other than Q, from several contributors, prepared for upload to the LMFDB."
 authors:
   - name: John Cremona
+    homepage: "https://johncremona.github.io/"
+    orcid: "https://orcid.org/0000-0002-7212-0162"
+tags:
+  - "LMFDB"
+  - "isogeny classes"
+  - "conductor"
+  - "Mordell-Weil"
+  - "Galois representations"
+  - "imaginary quadratic fields"
+  - "real quadratic fields"
 badges:
   - has_labels
   - downloadable3

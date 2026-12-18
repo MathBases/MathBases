@@ -5,6 +5,9 @@ title: "EqWorld: The World of Mathematical Equations"
 area:
   - classical analysis and ODEs
   - analysis of PDEs
+msc:
+  - "34A05"
+  - "35C05"
 kind: knowledge base
 compiled_by:
   - curated
@@ -15,12 +18,23 @@ audience:
 format:
   - HTML
   - PDF
+license: "none"
 start_date: 2004
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 contact_email: eqworld@ipmnet.ru
 short_description: "Website of exact solutions and solution methods for ordinary and partial differential, integral, functional and other equations, edited by Andrei D. Polyanin."
 authors:
   - name: Andrei D. Polyanin
+    homepage: "https://eqworld.ipmnet.ru/polyanin-ew.htm"
+    orcid: "https://orcid.org/0000-0002-2610-0590"
+tags:
+  - "exact solutions"
+  - "differential equations"
+  - "integral equations"
+  - "functional equations"
+  - "nonlinear equations"
+  - "first integrals"
+  - "handbook"
 badges:
   - content_documentation
   - provenance

@@ -4,6 +4,8 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/issue/view/Surveys"
 title: "Electronic Journal of Combinatorics Dynamic Surveys"
 area:
   - combinatorics
+msc:
+  - "05"
 kind: collection
 compiled_by: curated
 access:
@@ -11,9 +13,21 @@ access:
 format:
   - PDF
   - HTML
+license: "none"
 start_date: 1994
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The continuously revised survey articles of the Electronic Journal of Combinatorics, several of which are tables of current records and bounds."
+references:
+  - issn: 1077-8926
+tags:
+  - "Ramsey numbers"
+  - "graph labeling"
+  - "Venn diagrams"
+  - "cages"
+  - "Steiner systems"
+  - "degree/diameter problem"
+  - "crossing number"
+  - "E-JC"
 badges:
   - citable
   - versioned

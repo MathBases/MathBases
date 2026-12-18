@@ -53,28 +53,36 @@
 {%- elsif r.rg -%}
   {%- assign ref_href = "https://www.researchgate.net/publication/" | append: r.rg -%}
   {%- assign ref_fallback = "RG" -%}
-{%- elsif r.url -%}
-  {%- assign ref_text = r.url -%}
-  {%- assign ref_fallback = "url" -%}
-{%- elsif r.web -%}
-  {%- assign ref_text = r.web -%}
-  {%- assign ref_fallback = "web" -%}
-{%- elsif r.blog -%}
-  {%- assign ref_text = r.blog -%}
-  {%- assign ref_fallback = "blog" -%}
-{%- elsif r.paper -%}
-  {%- assign ref_text = r.paper -%}
-  {%- assign ref_type = "paper" -%}
-{%- elsif r.other -%}
-  {%- assign ref_text = r.other -%}
-  {%- assign ref_fallback = "other" -%}
 {%- endif -%}
-{%- comment -%} A url, web or blog value is a link; any other free text is a citation. {%- endcomment -%}
-{%- assign scheme = ref_text | slice: 0, 4 -%}
-{%- if scheme == "http" -%}
-  {%- assign ref_href = ref_text -%}
-  {%- assign ref_text = nil -%}
-{%- endif -%}
+
+{%- comment -%}
+  The words of a citation (`paper`, `other`) are kept whatever the item links to.
+  A `url`, `web` or `blog` value that is a web address is a link, and the item
+  links there when it has no identifier; any other value is read as words.
+{%- endcomment -%}
+{%- assign ref_text = r.paper | default: r.other -%}
+{%- assign web_values = "" | split: "" -%}
+{%- if r.url -%}{%- assign web_values = web_values | push: r.url -%}{%- endif -%}
+{%- if r.web -%}{%- assign web_values = web_values | push: r.web -%}{%- endif -%}
+{%- if r.blog -%}{%- assign web_values = web_values | push: r.blog -%}{%- endif -%}
+{%- for value in web_values -%}
+  {%- assign scheme = value | slice: 0, 4 -%}
+  {%- if scheme == "http" -%}
+    {%- unless ref_href -%}{%- assign ref_href = value -%}{%- endunless -%}
+  {%- elsif ref_text -%}
+    {%- assign ref_text = ref_text | append: " " | append: value -%}
+  {%- else -%}
+    {%- assign ref_text = value -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- unless ref_type or ref_fallback -%}
+  {%- if r.paper -%}{%- assign ref_type = "paper" -%}
+  {%- elsif r.url -%}{%- assign ref_fallback = "url" -%}
+  {%- elsif r.web -%}{%- assign ref_fallback = "web" -%}
+  {%- elsif r.blog -%}{%- assign ref_fallback = "blog" -%}
+  {%- elsif r.other -%}{%- assign ref_fallback = "other" -%}
+  {%- endif -%}
+{%- endunless -%}
 {%- if r.type -%}{%- assign ref_type = r.type -%}{%- endif -%}
 {%- unless ref_fallback -%}{%- assign ref_fallback = ref_type | default: "reference" -%}{%- endunless -%}
 

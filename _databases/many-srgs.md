@@ -4,23 +4,34 @@ location: "https://math.ihringer.org/srgs.php"
 title: "Many SRGs"
 area:
   - combinatorics
+msc:
+  - "05E30"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - graph6
+license: "none"
 code_location: "https://github.com/ferihr/graphswitching"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Large collections of strongly regular graphs, up to tens of millions per parameter set, obtained by Godsil-McKay, Wang-Qiu-Hu and Kantor switching, as gzipped graph6 files."
 authors:
   - name: Ferdinand Ihringer
     homepage: "https://math.ihringer.org/"
+    orcid: "https://orcid.org/0000-0001-5939-5623"
 companion_papers:
   - "2012.08390"
   - "2107.00076"
 references:
   - arxiv: "2204.04755"
+tags:
+  - "strongly regular graphs"
+  - "switching"
+  - "Godsil-McKay switching"
+  - "Wang-Qiu-Hu switching"
+  - "4-vertex condition"
+  - "cospectral graphs"
 badges:
   - downloadable2
   - has_code2

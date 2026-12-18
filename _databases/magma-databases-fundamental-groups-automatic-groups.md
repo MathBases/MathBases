@@ -5,13 +5,17 @@ title: "Magma databases of fundamental groups and automatic groups of 3-manifold
 area:
   - group theory
   - geometric topology
+msc:
+  - "57K32"
+  - "57M05"
+  - "20F65"
 kind: dataset
 compiled_by: computed
 software:
   - Magma
 num_objects: 10986
 num_datasets: 2
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Fundamental groups of all 10,986 small-volume closed hyperbolic 3-manifolds in the Hodgson-Weeks census;
   automatic structures for 5,389 of them.
@@ -20,6 +24,14 @@ companion_papers:
   - "math/0209214"
 references:
   - url: "https://magma.maths.usyd.edu.au/magma/handbook/text/831"
+tags:
+  - "Hodgson-Weeks census"
+  - "hyperbolic manifolds"
+  - "virtual Haken conjecture"
+  - "finite covers"
+  - "Betti number"
+  - "presentations"
+  - "SnapPea"
 badges:
   - has_labels
   - cas_connection2

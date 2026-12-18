@@ -4,6 +4,9 @@ location: "https://portal.mardi4nfdi.de/wiki/Portal"
 title: "MaRDI Portal and Knowledge Graph"
 area:
   - general mathematics
+msc:
+  - "68T30"
+  - "68P20"
 kind: knowledge base
 access:
   - search
@@ -19,7 +22,17 @@ authors:
     homepage: "https://www.mardi4nfdi.de/"
 references:
   - url: "https://query.portal.mardi4nfdi.de"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+companion_papers:
+  - "2309.11484"
+tags:
+  - "Wikibase"
+  - "SPARQL"
+  - "NFDI"
+  - "FAIR data"
+  - "mathematical software"
+  - "formulas"
+  - "mathematical models"
 badges:
   - has_api
   - has_license2

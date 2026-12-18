@@ -4,6 +4,10 @@ location: "https://uwaterloo.ca/mathcheck/"
 title: "MathCheck"
 area:
   - combinatorics
+msc:
+  - "05B20"
+  - "51E15"
+  - "68V15"
 kind: collection
 compiled_by: computed
 access:
@@ -11,22 +15,46 @@ access:
 format:
   - plain text
 verification: certified
+license: "CC-BY-4.0"
+license_note: "Applies to the Zenodo deposits; the eight-Williamson files on the site and the weight 15 certificates on Bitbucket state no terms."
 num_datasets: 5
 code_location: "https://bitbucket.org/cbright/mathcheck2"
 start_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Combinatorial objects and nonexistence certificates produced by the MathCheck SAT+CAS system: Williamson, best and eight-Williamson sequences, complex Golay pairs, and DRAT proofs for Lam's problem."
 authors:
   - name: Curtis Bright
     homepage: "http://cs.curtisbright.com/"
+    orcid: "https://orcid.org/0000-0002-0462-625X"
   - name: Vijay Ganesh
     homepage: "https://vganesh1.github.io/"
+    orcid: "https://orcid.org/0000-0002-6029-2047"
   - name: Ilias Kotsireas
+    homepage: "https://wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/ilias-s-kotsireas/index.html"
+companion_papers:
+  - "1804.01172"
+  - "1907.04987"
+  - "1805.05488"
+  - "1907.11981"
+  - "1911.04032"
+  - "2001.11973"
+  - "2012.04715"
 references:
   - doi: 10.1145/3500921
   - url: "https://zenodo.org/record/2582592"
   - url: "https://zenodo.org/record/3767062"
   - url: "https://zenodo.org/record/3842255"
+  - doi: 10.5281/zenodo.1195693
+  - doi: 10.5281/zenodo.1492023
+tags:
+  - "Williamson sequences"
+  - "Hadamard matrices"
+  - "complex Golay pairs"
+  - "best matrices"
+  - "Lam's problem"
+  - "projective plane of order ten"
+  - "SAT solvers"
+  - "DRAT proofs"
 badges:
   - citable
   - downloadable

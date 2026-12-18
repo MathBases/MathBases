@@ -6,6 +6,10 @@ ascii_name: "MathCurve: Encyclopedie des formes mathematiques remarquables"
 area:
   - differential geometry
   - history and overview
+msc:
+  - "53A04"
+  - "14H50"
+  - "53A05"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -14,13 +18,24 @@ audience:
   - research
 format:
   - HTML
+license: "none"
 start_date: 1993
 authors:
   - name: Robert Ferréol
     homepage: "https://mathcurve.com/index3.htm"
   - name: Jacques Mandonnet
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A French encyclopedia of remarkable mathematical shapes, with one illustrated page per plane curve, space curve, surface, fractal or polyhedron."
+contact_email: "mathcurves@gmail.com"
+tags:
+  - "plane curves"
+  - "space curves"
+  - "surfaces"
+  - "fractals"
+  - "polyhedra"
+  - "classical curves"
+  - "courbes"
+  - "animations"
 badges:
   - content_documentation
   - collaborative

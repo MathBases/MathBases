@@ -6,17 +6,29 @@ area:
   - geometric topology
   - algebraic topology
   - differential geometry
+msc:
+  - "57"
 kind: knowledge base
 compiled_by: community
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A wiki on manifolds, their constructions, invariants, theory, definitions, open problems and history, whose refereed pages are published in the Bulletin of the Manifold Atlas."
 authors:
   - name: Matthias Kreck
     homepage: "http://www.him.uni-bonn.de/kreck"
   - name: Diarmuid Crowley
     homepage: "http://www.dcrowley.net/"
+    orcid: "https://orcid.org/0000-0001-5544-6833"
 references:
   - url: "http://www.boma.mpim-bonn.mpg.de/"
+tags:
+  - "BoMA"
+  - "bordism"
+  - "exotic spheres"
+  - "surgery"
+  - "lens spaces"
+  - "embeddings"
+  - "intersection form"
+  - "wiki"
 badges:
   - has_license
   - collaborative

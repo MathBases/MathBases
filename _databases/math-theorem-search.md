@@ -4,6 +4,9 @@ location: "https://theoremsearch.com/"
 title: "TheoremSearch"
 area:
   - general mathematics
+msc:
+  - "68P20"
+  - "68T50"
 kind: tool
 compiled_by: computed
 access:
@@ -12,7 +15,7 @@ access:
   - API
 license: CC-BY-SA-4.0
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 searchable: true
 short_description: "Semantic search over millions of theorem statements extracted from arXiv papers, the Stacks Project, ProofWiki and other sources"
 authors:
@@ -20,13 +23,16 @@ authors:
   - name: Eric Leonen
     homepage: "https://github.com/ericleonen"
   - name: Sophie Szeto
+    orcid: "https://orcid.org/0009-0003-6299-7635"
   - name: Artemii Remizov
   - name: Ignacio Tejeda
     homepage: "https://www.ignaciotejeda.com/"
   - name: Jarod Alper
     homepage: "https://sites.math.washington.edu//~jarod/"
+    orcid: "https://orcid.org/0000-0002-6170-7443"
   - name: Giovanni Inchiostro
     homepage: "https://sites.math.washington.edu/~ginchios/"
+    orcid: "https://orcid.org/0000-0002-9989-5937"
   - name: Vasily Ilin
     homepage: "https://vilin97.github.io/"
 related:
@@ -35,11 +41,20 @@ related:
   - id: proofwiki
     relation: derived from
 code_location: "https://github.com/uw-math-ai/arXiTeX"
+contact_email: "vilin@uw.edu"
 companion_papers:
   - "2602.05216"
 references:
   - url: "https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset"
   - url: "https://huggingface.co/spaces/uw-math-ai/theorem-search"
+tags:
+  - "semantic search"
+  - "arXiv"
+  - "Stacks Project"
+  - "ProofWiki"
+  - "embeddings"
+  - "language models"
+  - "slogans"
 badges:
   - citable
   - downloadable

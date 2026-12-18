@@ -5,6 +5,9 @@ title: "MathAlgoDB"
 area:
   - numerical analysis
   - optimization and control
+msc:
+  - "65-11"
+  - "68T30"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -14,14 +17,25 @@ access:
 searchable: true
 format:
   - RDF
+license: "none"
 num_objects: 1958
 short_description: "A knowledge graph linking numerical algorithms to the problems they solve, the software implementing them, benchmarks and publications, with SPARQL access and RDF downloads."
 authors:
   - name: MaRDI Task Area 2
     homepage: "https://www.mardi4nfdi.de/"
+    type: "organization"
 references:
   - url: "https://portal.mardi4nfdi.de/wiki/MathAlgoDB_Knowledge_Graph_for_Scientific_Computing"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+tags:
+  - "numerical algorithms"
+  - "knowledge graph"
+  - "SPARQL"
+  - "MaRDI"
+  - "benchmarks"
+  - "model order reduction"
+  - "Runge-Kutta methods"
+  - "numerical linear algebra"
 badges:
   - downloadable3
   - has_api

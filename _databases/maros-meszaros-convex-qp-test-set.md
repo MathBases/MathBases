@@ -4,23 +4,37 @@ location: "https://bitbucket.org/optrove/maros-meszaros"
 title: Maros-Meszaros convex QP test set
 area:
   - optimization and control
+msc:
+  - "90C20"
+  - "90-11"
 kind: collection
 compiled_by: curated
 access:
   - download
+license: "none"
 num_objects: 138
 mirrors:
   - "https://github.com/optimizers/maros-meszaros-mirror"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The Maros and Mészáros set of 138 convex quadratic programming test problems in QPS (SIF) format."
 authors:
   - name: Istvan Maros
+    homepage: "http://www.doc.ic.ac.uk/~im/"
   - name: Csaba Mészáros
 companion_papers:
   - "10.1080/10556789908805768"
 related:
   - id: cutest
     relation: overlaps
+version: "0.1"
+version_date: 2016-02-11
+tags:
+  - "quadratic programming"
+  - "CUTEst"
+  - "CUTE"
+  - "benchmark"
+  - "QPS"
+  - "SIF"
 badges:
   - downloadable2
   - content_documentation

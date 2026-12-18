@@ -4,6 +4,9 @@ location: "https://github.com/mossinghoff/Mahler-Measure-Database"
 title: "Mahler Measure Database"
 area:
   - number theory
+msc:
+  - "11R06"
+  - "11C08"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,16 +16,27 @@ format:
 license: CC-BY-4.0
 num_objects: 10236
 num_datasets: 12
+version: "1.0"
+version_date: 2026-07-01
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The list of primitive, irreducible, noncyclotomic polynomials with Mahler
   measure less than 1.3 and degree at most 200 contains all known ones; it is
   known to be complete through degree 44.
 short_description: "Lists of integer polynomials with small or large Mahler measure, small Salem numbers and bivariate polynomials with small measure, for Lehmer's and Mahler's problems."
+contact_email: "m.mossinghoff@ccr-princeton.org"
 authors:
   - name: Michael J. Mossinghoff
     orcid: "https://orcid.org/0000-0002-7983-5427"
+tags:
+  - "Lehmer's problem"
+  - "Salem numbers"
+  - "Littlewood polynomials"
+  - "Mahler's problem"
+  - "bivariate polynomials"
+  - "noncyclotomic polynomials"
+  - "height"
 badges:
   - citable
   - versioned

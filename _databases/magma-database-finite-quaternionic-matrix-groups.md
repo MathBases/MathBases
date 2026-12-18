@@ -5,6 +5,10 @@ title: "Magma database of finite quaternionic matrix groups"
 area:
   - group theory
   - number theory
+msc:
+  - "20H25"
+  - "11H06"
+  - "11R52"
 kind: dataset
 compiled_by: curated
 software:
@@ -12,15 +16,22 @@ software:
 related:
   - id: invariant-forms-maximal-finite-quaternionic-matrix
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Finite absolutely irreducible subgroups of GL_n(D), D a definite quaternion algebra whose centre has
   degree d over Q, with nd at most 10, following Nebe's classification.
 short_description: "A Magma database of the finite absolutely irreducible quaternionic matrix groups of Nebe's classification, accessible as matrix groups or as lattices with invariant forms."
 authors:
   - name: Gabriele Nebe
+    homepage: "https://www.math.rwth-aachen.de/~Gabriele.Nebe/"
+    orcid: "https://orcid.org/0000-0002-5297-5542"
 companion_papers:
   - "10.1090/s1088-4165-98-00011-9"
+tags:
+  - "quaternion algebras"
+  - "lattices"
+  - "invariant forms"
+  - "absolutely irreducible"
 badges:
   - has_labels
   - cas_connection2

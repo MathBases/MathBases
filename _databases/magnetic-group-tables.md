@@ -5,19 +5,34 @@ title: "Magnetic Group Tables"
 area:
   - group theory
   - mathematical physics
+msc:
+  - "20H15"
+  - "82D25"
 kind: dataset
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
+doi: 10.1107/9780955360220001
 start_date: 2014
 last_checked: 2026-12-17
 short_description: "A free PDF e-book by D. B. Litvin, published by the IUCr, tabulating the magnetic point, subperiodic and space groups in one, two and three dimensions."
 authors:
   - name: Daniel B. Litvin
+    homepage: "https://sites.psu.edu/ecsphysicslitvin/"
 references:
-  - other: "ISBN 978-0-9553602-2-0"
+  - isbn: 978-0-9553602-2-0
+tags:
+  - "space groups"
+  - "point groups"
+  - "subperiodic groups"
+  - "frieze groups"
+  - "rod groups"
+  - "layer groups"
+  - "crystallography"
+  - "Opechowski-Guccione"
 badges:
   - content_documentation
 ---

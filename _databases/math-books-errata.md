@@ -4,6 +4,8 @@ location: "http://mathbookserrata.wikidot.com/home"
 title: "Math Books Errata"
 area:
   - general mathematics
+msc:
+  - "00"
 kind: link list
 compiled_by: community
 audience:
@@ -12,8 +14,12 @@ audience:
 format:
   - HTML
 license: CC-BY-SA-3.0
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A wiki page of links to errata and correction lists for mathematics textbooks, grouped by subject."
+tags:
+  - "corrections"
+  - "textbooks"
+  - "typos"
 badges:
   - has_license2
   - collaborative

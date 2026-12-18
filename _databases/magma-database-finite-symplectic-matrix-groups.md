@@ -5,16 +5,27 @@ title: "Magma database of finite symplectic matrix groups"
 area:
   - group theory
   - number theory
+msc:
+  - "20H20"
+  - "20C10"
+  - "11E57"
 kind: dataset
 compiled_by: curated
 software:
   - Magma
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A Magma database of the maximal finite irreducible subgroups of Sp_2n(Q) up to conjugacy in GL_2n(Q), from Kirschmer's classification."
 authors:
   - name: Markus Kirschmer
+companion_papers:
+  - "0909.3989"
 references:
   - paper: "M. Kirschmer. Finite symplectic matrix groups. Dissertation, RWTH Aachen, 2009."
+tags:
+  - "lattices"
+  - "skew-symmetric forms"
+  - "maximal finite subgroups"
+  - "Sp(2n,Q)"
 badges:
   - has_labels
   - cas_connection2

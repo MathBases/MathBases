@@ -4,6 +4,9 @@ location: "https://magma.maths.usyd.edu.au/magma/handbook/text/826"
 title: "Magma database of irreducible matrix groups"
 area:
   - group theory
+msc:
+  - "20H30"
+  - "20B15"
 kind: dataset
 compiled_by: computed
 software:
@@ -13,14 +16,21 @@ related:
     relation: overlaps
   - id: primgrp-library-primitive-permutation-groups
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All irreducible subgroups of GL_k(p), p prime, k >= 1 and p^k < 2500, one representative per
   conjugacy class.
 short_description: "A Magma database of all irreducible subgroups of GL_k(p) with p prime and p^k < 2500, up to conjugacy."
-references:
-  - paper: "C. M. Roney-Dougal and W. R. Unger. The affine primitive permutation groups of degree less than 1000. J. Symbolic Comp. 35 (2003) 421-439."
-  - paper: "C. M. Roney-Dougal. The primitive permutation groups of degree less than 2500. J. Algebra 292 (2005) 154-183."
+companion_papers:
+  - "10.1016/s0747-7171(03)00031-2"
+  - "10.1016/j.jalgebra.2005.04.017"
+tags:
+  - "general linear group"
+  - "finite fields"
+  - "soluble groups"
+  - "affine primitive groups"
+  - "primitive permutation groups"
+  - "conjugacy classes"
 badges:
   - has_labels
   - cas_connection2

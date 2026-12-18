@@ -86,6 +86,7 @@ ul.authors-list li:last-child:after {
   white-space: nowrap;
 }
 .greedy-nav .visible-links a.random-btn:hover { background: #FBE6C5; }
+.random-btn .random-d20 { width: 2.1em; height: 2.1em; vertical-align: middle; margin: -0.5em 0.15em -0.5em -0.3em; }
 .greedy-nav .visible-links a.random-btn::before { display: none; }
 .greedy-nav .hidden-links a.random-btn { background: none; }
 .initial-content {

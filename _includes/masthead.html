@@ -16,7 +16,7 @@
         </a>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__random">
-            <a id="random-entry" class="random-btn" href="{{ '/random' | relative_url }}" title="Go to a random entry"><i class="fas fa-dice-d20" aria-hidden="true"></i> Random</a>
+            <a id="random-entry" class="random-btn" href="{{ '/random' | relative_url }}" title="Go to a random entry"><svg class="random-d20" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linejoin="round"><path stroke-width="4" d="M50 3 91 27V73L50 97 9 73V27Z"/><path stroke-width="2.5" d="M50 22 77 68H23ZM50 3V22M91 27 50 22 9 27M91 27 77 68 91 73M50 97 77 68M50 97 23 68M9 27 23 68 9 73"/></g><g fill="currentColor" font-family="sans-serif" font-weight="700" text-anchor="middle"><text x="50" y="63" font-size="28">20</text><text x="50" y="86" font-size="19">2</text><text x="27" y="46" font-size="18">8</text><text x="73" y="46" font-size="18">14</text></g></svg> Random</a>
           </li>
           {%- for link in site.data.navigation.main -%}
             <li class="masthead__menu-item">

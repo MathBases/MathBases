@@ -5,21 +5,32 @@ title: "Cospectral graph data (Spence)"
 area:
   - combinatorics
   - spectral theory
+msc:
+  - "05C50"
+  - "05C30"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_datasets: 4
 related:
   - id: number-cospectral-graphs
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Numbers of graphs, characteristic polynomials and graphs with a cospectral mate on up to 12 vertices, by number of edges, for the adjacency, Laplacian and signless Laplacian matrices."
+contact_email: "ted@maths.gla.ac.uk"
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
   - "10.1016/S0195-6698(03)00100-8"
+tags:
+  - "characteristic polynomials"
+  - "adjacency matrix"
+  - "Laplacian"
+  - "signless Laplacian"
+  - "graph spectra"
 ---
 
 Tables from the enumeration of cospectral graphs by Haemers and Spence. The main page gives, for each

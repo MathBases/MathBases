@@ -5,6 +5,9 @@ title: "Conway Polynomials for Finite Fields"
 area:
   - number theory
   - rings and algebras
+msc:
+  - "11T06"
+  - "12-08"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,12 +18,15 @@ format:
   - plain text
   - GAP
   - HTML
+license: "none"
 num_objects: 47090
 size: 1328000
+start_date: 2001
 authors:
   - name: Frank Lübeck
     homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
-last_checked: 2026-12-17
+    orcid: "https://orcid.org/0009-0001-5424-9237"
+last_checked: 2026-12-18
 completeness: >
   Almost all currently known Conway polynomials f_{p,n}, for primes p up to about 110000.
   Some polynomials of prime degree n that are easy to compute in GAP are not listed explicitly.
@@ -28,6 +34,9 @@ short_description: "Tables of almost all currently known Conway polynomials for 
 references:
   - arxiv: "2107.02257"
   - paper: "L. S. Heath and N. A. Loehr. New algorithms for generating Conway polynomials over finite fields. Proc. 10th ACM-SIAM SODA (1999), 429-437."
+tags:
+  - "primitive polynomials"
+  - "irreducible polynomials"
 badges:
   - downloadable3
   - cas_connection

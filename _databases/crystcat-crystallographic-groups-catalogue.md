@@ -5,6 +5,9 @@ title: "CrystCat: the crystallographic groups catalog"
 area:
   - group theory
   - metric geometry
+msc:
+  - "20H15"
+  - "20-04"
 compiled_by: curated
 access:
   - download
@@ -14,19 +17,31 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/crystcat"
+version: "1.1.14"
+version_date: 2026-12-14
+changelog: "https://github.com/gap-packages/crystcat/blob/master/CHANGES.md"
 start_date: 2000
 completeness: "Crystallographic groups of dimensions 2, 3 and 4, covering most of the data in Brown, Bülow, Neubüser, Wondratschek and Zassenhaus, Crystallographic groups of four-dimensional space (1978)."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A GAP package with a catalog of the crystallographic groups of dimensions 2, 3 and 4, covering most of the data in the book of Brown, Bülow, Neubüser, Wondratschek and Zassenhaus."
 authors:
   - name: Volkmar Felsch
-    homepage: "http://www.math.rwth-aachen.de/~Volkmar.Felsch"
+    homepage: "http://www.math.rwth-aachen.de/homes/Volkmar.Felsch/"
   - name: Franz Gähler
-    homepage: "http://www.math.uni-bielefeld.de/~gaehler/"
+    homepage: "https://www.math.uni-bielefeld.de/~gaehler/"
+    orcid: "https://orcid.org/0000-0002-1012-7692"
 mirrors:
   - "https://github.com/gap-packages/crystcat"
+contact_email: "gaehler@math.uni-bielefeld.de"
 references:
   - paper: "H. Brown, R. Bülow, J. Neubüser, H. Wondratschek, H. Zassenhaus, Crystallographic groups of four-dimensional space, John Wiley, New York, 1978."
+tags:
+  - "space groups"
+  - "Bravais flocks"
+  - "Q-classes"
+  - "Z-classes"
+  - "crystal systems"
+  - "crystal families"
 badges:
   - versioned2
   - has_labels

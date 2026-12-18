@@ -5,6 +5,9 @@ title: "CSPLib: A problem library for constraints"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "68T20"
+  - "90C27"
 kind: collection
 compiled_by: community
 access:
@@ -15,17 +18,36 @@ start_date: 1999
 code_location: "https://github.com/csplib/csplib"
 mirrors:
   - "https://github.com/csplib/csplib"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Library of structured test problems for constraint solvers, such as Golomb rulers, social golfers and car sequencing, with specifications, data, models and results"
 authors:
   - name: Christopher Jefferson
     homepage: "https://heather.cafe"
+    orcid: "https://orcid.org/0000-0003-2979-5989"
   - name: Özgür Akgün
     homepage: "https://ozgurakgun.github.io"
+    orcid: "https://orcid.org/0000-0001-9519-938X"
   - name: Ian Miguel
+    homepage: "https://www.st-andrews.ac.uk/computer-science/people/ijm"
+    orcid: "https://orcid.org/0000-0002-6930-2686"
   - name: Brahim Hnich
+    orcid: "https://orcid.org/0000-0001-8875-8390"
   - name: Ian P. Gent
+    homepage: "https://sites.cs.st-andrews.ac.uk/people/ipg1/"
+    orcid: "https://orcid.org/0000-0002-5604-7006"
   - name: Toby Walsh
+    homepage: "https://cgi.cse.unsw.edu.au/~tw/"
+    orcid: "https://orcid.org/0000-0003-2998-8668"
+companion_papers:
+  - "10.1007/978-3-540-48085-3_36"
+tags:
+  - "constraint programming"
+  - "constraint satisfaction"
+  - "CSP"
+  - "Golomb rulers"
+  - "social golfers"
+  - "car sequencing"
+  - "quasigroup existence"
 badges:
   - citable
   - has_labels

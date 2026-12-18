@@ -4,6 +4,9 @@ location: "https://cops.uibk.ac.at/"
 title: "COPS: Confluence Problems Database"
 area:
   - logic
+msc:
+  - "68Q42"
+  - "68V15"
 kind: dataset
 compiled_by: community
 access:
@@ -12,16 +15,34 @@ access:
 searchable: true
 format:
   - plain text
+license: "none"
 num_objects: 1655
+version: "cops2022"
+version_date: 2022
 end_date: 2022
 authors:
   - name: Nao Hirokawa
+    homepage: "https://www.jaist.ac.jp/~hirokawa/"
+    orcid: "https://orcid.org/0000-0002-8499-0501"
   - name: Julian Nagele
+    homepage: "https://jnagele.net/"
+    orcid: "https://orcid.org/0000-0002-4727-4637"
   - name: Aart Middeldorp
+    homepage: "https://cl-informatik.uibk.ac.at/ami"
+    orcid: "https://orcid.org/0000-0001-7366-8464"
 companion_papers:
   - "10.1007/978-3-319-94205-6_23"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Database of 1655 confluence problems for first-order, conditional, context-sensitive, many-sorted and higher-order rewrite systems, used by the Confluence Competition."
+references:
+  - doi: 10.1007/978-3-032-32592-1_21
+tags:
+  - "term rewriting"
+  - "rewrite systems"
+  - "Confluence Competition"
+  - "CoCo"
+  - "conditional rewriting"
+  - "higher-order rewriting"
 badges:
   - has_labels2
   - downloadable2

@@ -4,6 +4,9 @@ location: "https://www.tamps.cinvestav.mx/~oc/"
 title: "Covering arrays (Torres-Jimenez)"
 area:
   - combinatorics
+msc:
+  - "05B15"
+  - "05B40"
 kind: dataset
 compiled_by: computed
 accessible: false
@@ -13,6 +16,10 @@ last_checked: 2026-12-17
 short_description: "Jose Torres-Jimenez's former CINVESTAV Tamaulipas pages of covering arrays, orthogonal arrays and sequence covering arrays; the arrays were not archived."
 authors:
   - name: Jose Torres-Jimenez
+    orcid: "https://orcid.org/0000-0002-5029-5340"
+tags:
+  - "sequence covering arrays"
+  - "orthogonal arrays"
 ---
 
 Jose Torres-Jimenez's homepage at CINVESTAV Tamaulipas offered covering arrays in a menu with sections for uniform

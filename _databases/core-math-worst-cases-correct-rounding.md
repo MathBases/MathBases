@@ -4,6 +4,10 @@ location: "https://core-math.gitlabpages.inria.fr/worst.html"
 title: "CORE-MATH worst cases for correct rounding"
 area:
   - numerical analysis
+msc:
+  - "65G50"
+  - "65Y04"
+  - "65D20"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,10 +16,13 @@ format:
   - plain text
 license: MIT
 num_objects: 72
+related:
+  - id: "worst-cases-correct-rounding-c-math"
+    relation: "overlaps"
 code_location: "https://gitlab.inria.fr/zimmerma/bacsel"
 mirrors:
   - "https://gitlab.inria.fr/core-math/core-math"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   For binary64, the worst cases cover the full range of each function, except outputs beyond the underflow or
   overflow thresholds and trivial worst cases (such as cos(x) for tiny x); for pow(x,y) they are mainly computed for
@@ -25,6 +32,17 @@ authors:
   - name: CORE-MATH project
     type: organization
     homepage: "https://core-math.gitlabpages.inria.fr/"
+references:
+  - doi: 10.1109/arith54963.2022.00014
+  - doi: 10.1109/tc.2005.55
+tags:
+  - "IEEE 754"
+  - "floating-point"
+  - "elementary functions"
+  - "libm"
+  - "binary64"
+  - "binary128"
+  - "hardest-to-round cases"
 badges:
   - versioned
   - downloadable2

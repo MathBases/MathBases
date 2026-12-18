@@ -4,6 +4,9 @@ location: "https://github.com/Newcombe-math/crossing-number-benchmark"
 title: "Crossing Number Benchmark Dataset"
 area:
   - combinatorics
+msc:
+  - "05C10"
+  - "68R10"
 kind: dataset
 compiled_by: curated
 access:
@@ -14,14 +17,28 @@ format:
 verification: proven
 license: CC-BY-4.0
 num_objects: 4750
+version: "1.0"
+version_date: 2026-03-06
+changelog: "https://github.com/Newcombe-math/crossing-number-benchmark/releases"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark graphs from many families whose crossing numbers are known exactly, as edge lists and GraphML."
 authors:
   - name: Alex Newcombe
+    homepage: "https://www.flinders.edu.au/people/alex.newcombe"
+    orcid: "https://orcid.org/0000-0002-4401-0951"
   - name: Michael Haythorpe
+    homepage: "https://www.flinders.edu.au/people/michael.haythorpe"
+    orcid: "https://orcid.org/0000-0001-8143-6583"
 references:
-  - paper: "Kieran Clancy, Michael Haythorpe, Alex Newcombe. A survey of graphs with known or bounded crossing numbers. Australas. J. Combin. 78(2) (2019), 209-296."
+  - arxiv: "1901.05155"
+tags:
+  - "generalized Petersen graphs"
+  - "circulant graphs"
+  - "complete multipartite graphs"
+  - "Cartesian products"
+  - "join products"
+  - "Sierpinski graphs"
 badges:
   - citable
   - versioned

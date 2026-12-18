@@ -4,21 +4,36 @@ location: "https://tromp.github.io/go/legal.html"
 title: "Counting Legal Positions in Go"
 area:
   - combinatorics
+msc:
+  - "05A15"
+  - "91A46"
 kind: record table
 compiled_by: computed
 format:
   - HTML
+license: "none"
 code_location: "https://github.com/tromp/golegal"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Exact counts of legal Go positions on n x n boards for n up to 19, and on m x n boards, computed with a transfer-matrix method."
 authors:
   - name: John Tromp
     homepage: "https://tromp.github.io/"
+    orcid: "https://orcid.org/0000-0002-1062-8710"
 companion_papers:
   - "10.1007/978-3-540-75538-8_8"
+  - "10.1007/978-3-319-50935-8_17"
 related:
   - id: on-line-encyclopedia-integer-sequences
     relation: overlaps
+contact_email: "john.tromp@gmail.com"
+references:
+  - url: "https://oeis.org/A094777"
+tags:
+  - "transfer matrix"
+  - "A094777"
+  - "board game"
+  - "baduk"
+  - "weiqi"
 badges:
   - has_code
   - content_documentation

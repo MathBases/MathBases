@@ -4,6 +4,10 @@ location: "http://www.costasarrays.org/"
 title: "Costas Arrays"
 area:
   - combinatorics
+msc:
+  - "05A15"
+  - "05B10"
+  - "05A05"
 kind: dataset
 compiled_by: computed
 software:
@@ -20,6 +24,15 @@ completeness: >
 short_description: "Clearinghouse for Costas arrays with the complete enumeration for sizes up to 29 and a database file of all arrays, distributed with a MATLAB toolbox."
 authors:
   - name: Scott Rickard
+companion_papers:
+  - "10.1109/tit.2008.928979"
+  - "10.3934/amc.2011.5.69"
+  - "10.3934/amc.2011.5.547"
+references:
+  - url: "https://oeis.org/A008404"
+tags:
+  - "permutation matrices"
+  - "sonar"
 badges:
   - versioned
   - content_documentation

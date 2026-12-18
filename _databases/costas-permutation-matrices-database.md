@@ -4,6 +4,9 @@ location: "https://github.com/sona-tau/costas"
 title: "Costas Permutation Matrices"
 area:
   - combinatorics
+msc:
+  - "05A15"
+  - "05A05"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,14 +22,22 @@ start_date: 2026
 related:
   - id: costas-arrays
     relation: overlaps
-last_checked: 2026-12-17
+version: "v2026.04.03"
+version_date: 2026-04-03
+changelog: "https://github.com/sona-tau/costas/releases"
+last_checked: 2026-12-18
 completeness: "Files of all Costas arrays of each order up to 20 and of their D4 classes; counts are tabulated for arrays up to order 14 and classes up to order 20."
 short_description: "Plain-text files of all Costas arrays and their D4 equivalence classes up to order 20, with search and classification code in C++ and Julia."
 authors:
   - name: Sona Tau Estrada Rivera
     orcid: "https://orcid.org/0009-0000-6779-8166"
+    homepage: "https://stau.space"
   - name: Gustavo Torres Hance
   - name: Sergio Rodríguez de Jesús
+tags:
+  - "Costas arrays"
+  - "dihedral group"
+  - "D4 orbits"
 badges:
   - citable
   - versioned2

@@ -4,6 +4,9 @@ location: "https://coveringarraytools.org/"
 title: "Covering Array Tools: table of best known covering arrays"
 area:
   - combinatorics
+msc:
+  - "05B15"
+  - "05B40"
 kind: record table
 compiled_by: community
 access:
@@ -18,13 +21,13 @@ verification:
   - proven
   - certified
 license: CC-BY-4.0
-num_objects: 18480
+num_objects: 18997
 code_location: "https://github.com/chrispbsmolen/ca-tools"
 start_date: 2026
 mirrors:
   - "https://github.com/chrispbsmolen/ca-tools"
   - "https://doi.org/10.5281/zenodo.24168008"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Smallest known sizes CA(N; t, k, v) for strengths 2 to 6 with up to 25
   symbols and binary arrays of strengths 7 to 10, for up to 100,000 columns,
@@ -38,6 +41,18 @@ authors:
 related:
   - id: covering-array-tables
     relation: overlaps
+doi: 10.5281/zenodo.24168008
+version: "table-2026.11.14"
+version_date: 2026-11-14
+changelog: "https://github.com/chrispbsmolen/ca-tools/releases"
+references:
+  - doi: 10.5281/zenodo.23751687
+tags:
+  - "combinatorial testing"
+  - "combinatorial design"
+  - "covering array number"
+  - "CAN(t,k,v)"
+  - "lower bounds"
 badges:
   - citable3
   - versioned3

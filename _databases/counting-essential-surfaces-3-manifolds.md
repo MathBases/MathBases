@@ -4,6 +4,9 @@ location: "https://doi.org/10.7910/DVN/FZIHMB"
 title: "Counting essential surfaces in 3-manifolds (code and data)"
 area:
   - geometric topology
+msc:
+  - "57K30"
+  - "57K32"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +17,11 @@ software:
 license: CC0-1.0
 size: 4903971
 is_compressed: true
+doi: 10.7910/DVN/FZIHMB
+version: "2.0"
+version_date: 2020-10-06
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The companion paper's sample: the 44,692 orientable one-cusped hyperbolic
   3-manifolds with ideal triangulations of at most 9 tetrahedra and
@@ -25,11 +31,20 @@ completeness: >
   all the census manifolds but only the 4,052 knot exteriors found to be
   large.
 short_description: "Counts of closed essential surfaces by Euler characteristic, as generating functions, for the 44,692 census manifolds and 4,052 large knot exteriors of the companion paper, with the code that computes them."
+contact_email: "nmd@illinois.edu"
 authors:
   - name: Nathan Dunfield
     orcid: "https://orcid.org/0000-0002-9152-6598"
+    homepage: "https://nmd.web.illinois.edu/"
 companion_papers:
   - "2007.10053"
+tags:
+  - "normal surfaces"
+  - "generating functions"
+  - "Euler characteristic"
+  - "hyperbolic 3-manifolds"
+  - "knot exteriors"
+  - "census manifolds"
 badges:
   - citable2
   - versioned

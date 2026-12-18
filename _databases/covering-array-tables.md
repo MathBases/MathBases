@@ -4,10 +4,14 @@ location: "https://www.public.asu.edu/~ccolbou/src/tabby/catable.html"
 title: "Covering Array Tables (Colbourn)"
 area:
   - combinatorics
+msc:
+  - "05B15"
+  - "05B40"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20250211193915/https://www.public.asu.edu/~ccolbou/src/tabby/catable.html"
@@ -21,6 +25,10 @@ completeness: >
 short_description: "Charles Colbourn's tables of the best known upper bounds on covering array numbers CAN(t,k,v) for strengths 2 to 6 and up to 25 symbols, with construction labels."
 authors:
   - name: Charles J. Colbourn
+tags:
+  - "covering array number"
+  - "CAN(t,k,v)"
+  - "combinatorial testing"
 badges:
   - versioned
   - content_documentation

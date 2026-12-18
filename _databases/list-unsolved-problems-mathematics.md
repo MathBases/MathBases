@@ -20,7 +20,6 @@ short_description: "Wikipedia's list of notable open problems in mathematics, ar
 badges:
   - citable
   - versioned
-  - downloadable
   - has_api2
   - has_license2
   - content_documentation

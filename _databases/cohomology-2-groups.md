@@ -26,7 +26,7 @@ companion_papers:
   - "0905.3121"
 badges:
   - has_labels
-  - downloadable2
+  - downloadable
   - cas_connection2
   - has_code
   - content_documentation

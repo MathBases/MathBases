@@ -18,7 +18,7 @@ num_objects: 1023
 last_checked: 2026-12-17
 short_description: "A series of computational mathematics problems that need both mathematical insight and programming to solve, with counts of solvers."
 badges:
-  - has_labels2
+  - has_labels
   - has_license
   - content_documentation
 ---

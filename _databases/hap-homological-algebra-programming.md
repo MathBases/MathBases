@@ -25,7 +25,7 @@ badges:
   - downloadable
   - cas_connection3
   - has_license2
-  - has_code2
+  - has_code
   - content_documentation
   - collaborative
 ---

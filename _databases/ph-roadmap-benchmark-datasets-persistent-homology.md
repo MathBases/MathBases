@@ -24,7 +24,6 @@ badges:
   - downloadable2
   - has_license2
   - has_code2
-  - content_documentation
   - provenance
   - collaborative
 ---

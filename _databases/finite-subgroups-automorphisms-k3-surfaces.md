@@ -31,7 +31,7 @@ companion_papers:
   - "2112.07715"
 badges:
   - citable2
-  - versioned2
+  - versioned
   - downloadable2
   - has_license3
   - has_code

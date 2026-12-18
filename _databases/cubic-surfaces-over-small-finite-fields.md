@@ -19,7 +19,6 @@ authors:
 references:
   - doi: "10.1007/s10623-018-0590-2"
 badges:
-  - downloadable
   - has_code
   - provenance
 ---

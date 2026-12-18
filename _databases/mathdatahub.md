@@ -30,7 +30,6 @@ last_checked: 2026-12-17
 short_description: "Hosting and searchable interface, from the KWARC group at FAU Erlangen-Nürnberg, for imported mathematical datasets with typed schemas and provenance."
 badges:
   - has_api
-  - has_code2
   - content_documentation
   - schema2
   - provenance2

@@ -39,7 +39,6 @@ related:
 badges:
   - citable
   - downloadable2
-  - cas_connection
   - content_documentation
   - schema
   - completeness_guarantee

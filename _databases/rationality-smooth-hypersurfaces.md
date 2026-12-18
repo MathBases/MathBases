@@ -17,7 +17,6 @@ authors:
     homepage: "https://pbelmans.ncag.info"
 badges:
   - downloadable
-  - has_code
   - content_documentation2
   - provenance2
   - collaborative2

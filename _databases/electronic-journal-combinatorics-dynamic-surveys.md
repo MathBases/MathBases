@@ -17,7 +17,6 @@ short_description: "The continuously revised survey articles of the Electronic J
 badges:
   - citable
   - versioned
-  - downloadable
 ---
 
 The Dynamic Surveys section of the Electronic Journal of Combinatorics holds 28 survey articles

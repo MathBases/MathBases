@@ -19,7 +19,6 @@ references:
 badges:
   - content_documentation
   - provenance
-  - collaborative
 ---
 
 The online continuation of Paul Howard and Jean E. Rubin's book Consequences of the Axiom of Choice (AMS,

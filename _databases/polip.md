@@ -23,7 +23,7 @@ related:
   - id: minlplib
     relation: overlaps
 badges:
-  - versioned3
+  - versioned2
   - downloadable2
   - content_documentation
   - schema

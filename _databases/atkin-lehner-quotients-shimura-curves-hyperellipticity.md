@@ -33,7 +33,7 @@ badges:
   - downloadable2
   - cas_connection2
   - has_license
-  - has_code2
+  - has_code
   - schema
   - completeness_guarantee
   - provenance2

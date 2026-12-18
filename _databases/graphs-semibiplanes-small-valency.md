@@ -26,7 +26,6 @@ companion_papers:
   - "10.1016/j.jcta.2006.03.023"
   - "10.1016/j.disc.2008.07.037"
 badges:
-  - has_labels
   - downloadable
   - content_documentation2
   - schema

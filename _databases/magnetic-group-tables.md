@@ -19,7 +19,6 @@ authors:
 references:
   - other: "ISBN 978-0-9553602-2-0"
 badges:
-  - downloadable
   - content_documentation
 ---
 

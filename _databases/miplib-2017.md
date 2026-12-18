@@ -26,7 +26,6 @@ short_description: "The sixth edition of the standard library of mixed integer p
 badges:
   - citable
   - versioned2
-  - has_labels
   - downloadable2
   - has_code
   - content_documentation2

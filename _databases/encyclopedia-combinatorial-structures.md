@@ -24,7 +24,6 @@ badges:
   - content_documentation2
   - schema
   - provenance
-  - collaborative2
 ---
 
 A database of decomposable combinatorial structures from the INRIA Algorithms project, conceived as a

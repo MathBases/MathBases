@@ -43,7 +43,6 @@ short_description: "Supplementary data and GAP code for papers on quandles: smal
 badges:
   - downloadable2
   - has_code
-  - content_documentation
   - completeness_guarantee
   - provenance2
 ---

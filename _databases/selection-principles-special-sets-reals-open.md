@@ -25,7 +25,6 @@ references:
 badges:
   - citable
   - versioned
-  - has_license
   - content_documentation
   - archived2
 ---

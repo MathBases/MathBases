@@ -20,8 +20,6 @@ short_description: "Website for topologists, active from 1995 to 2020, with prep
 authors:
   - name: Dmitri Shakhmatov
   - name: Stephen Watson
-badges:
-  - has_license
 ---
 
 Topology Atlas was a website for the topology community, founded by Dmitri Shakhmatov and Stephen Watson in

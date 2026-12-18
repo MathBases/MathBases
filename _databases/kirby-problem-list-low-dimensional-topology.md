@@ -18,8 +18,6 @@ references:
   - mr: 520548
 last_checked: 2026-12-17
 short_description: "Rob Kirby's problem list in low-dimensional topology (380 pages, PostScript), with his paper of problems in low dimensional manifold theory."
-badges:
-  - downloadable
 ---
 
 Rob Kirby's homepage at Berkeley offers "Problems in Low-Dimensional Topology", a 380-page problem list

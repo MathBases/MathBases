@@ -23,7 +23,7 @@ badges:
   - has_labels
   - downloadable2
   - content_documentation
-  - schema2
+  - schema
   - provenance2
   - collaborative
 ---

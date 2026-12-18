@@ -24,7 +24,6 @@ references:
   - arxiv: "1003.3235"
 badges:
   - downloadable2
-  - cas_connection
   - content_documentation
   - schema
   - completeness_guarantee

@@ -22,7 +22,6 @@ last_checked: 2026-12-17
 short_description: "Scans of the Lwów Scottish Book manuscript and its English typescript, with a list of its 193 numbered problems by author and date."
 badges:
   - has_labels
-  - downloadable
   - provenance
 ---
 

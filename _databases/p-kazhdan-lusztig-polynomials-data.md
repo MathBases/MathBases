@@ -34,7 +34,6 @@ badges:
   - schema
   - completeness_guarantee
   - provenance
-  - data_validation
   - collaborative
 ---
 

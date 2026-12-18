@@ -23,7 +23,7 @@ references:
 badges:
   - versioned
   - has_license2
-  - has_code2
+  - has_code
   - content_documentation
 ---
 

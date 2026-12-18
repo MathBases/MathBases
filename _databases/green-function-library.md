@@ -23,7 +23,6 @@ references:
   - paper: "K. D. Cole, J. V. Beck, A. Haji-Sheikh and B. Litkouhi. Heat Conduction Using Green's Functions, 2nd ed. CRC/Taylor and Francis, 2011."
 badges:
   - has_labels
-  - has_license
   - content_documentation2
 ---
 

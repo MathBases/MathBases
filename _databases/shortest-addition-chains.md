@@ -40,7 +40,6 @@ badges:
   - completeness_guarantee2
   - provenance2
   - data_validation
-  - collaborative
 ---
 
 Values of l(n), the length of a shortest addition chain for n, and derived statistics. A table gives,

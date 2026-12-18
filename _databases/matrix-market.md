@@ -36,7 +36,6 @@ references:
   - paper: "R. Boisvert, R. Pozo, K. Remington, R. Barrett, J. Dongarra. Matrix Market: a web resource for test matrix collections. In The Quality of Numerical Software: Assessment and Enhancement (R. Boisvert, ed.), Chapman and Hall, London, 1997, pp. 125-137."
   - paper: "R. Boisvert, R. Pozo, K. Remington. The Matrix Market Exchange Formats: Initial Design. NIST Internal Report NISTIR 5935, December 1996."
 badges:
-  - has_labels
   - downloadable
   - has_code
   - content_documentation

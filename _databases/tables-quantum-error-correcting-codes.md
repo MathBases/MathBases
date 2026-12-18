@@ -23,7 +23,6 @@ authors:
 companion_papers:
   - "quant-ph/9608006"
 badges:
-  - content_documentation
   - provenance2
   - collaborative
 ---

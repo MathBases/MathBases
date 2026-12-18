@@ -19,7 +19,6 @@ references:
 badges:
   - content_documentation
   - provenance2
-  - collaborative2
 ---
 
 Home page for the second edition of the Handbook of Combinatorial Designs, maintained by Jeff Dinitz. Its

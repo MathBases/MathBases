@@ -23,7 +23,6 @@ references:
   - paper: "G. Brinkmann and B. D. McKay. Construction of planar triangulations with minimum degree 5. Discrete Mathematics 301 (2005) 147-163."
 badges:
   - versioned
-  - downloadable
   - has_license2
   - has_code
   - content_documentation

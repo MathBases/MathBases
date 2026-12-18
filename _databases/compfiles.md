@@ -26,7 +26,6 @@ authors:
 last_checked: 2026-12-17
 short_description: "Growing collection of olympiad problems (IMO, USAMO and others) formalized in Lean 4, most with complete formal solutions."
 badges:
-  - has_labels
   - downloadable2
   - fm_connection2
   - has_license2

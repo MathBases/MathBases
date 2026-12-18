@@ -30,7 +30,6 @@ badges:
   - versioned
   - has_labels
   - has_license
-  - has_code
   - content_documentation
   - collaborative2
 ---

@@ -23,7 +23,6 @@ authors:
   - name: Xavier Gourdon
   - name: Pascal Sebah
 badges:
-  - has_license
   - content_documentation
 ---
 

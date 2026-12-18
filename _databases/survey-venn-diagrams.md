@@ -30,7 +30,6 @@ related:
 badges:
   - citable
   - versioned
-  - has_license
   - content_documentation
   - collaborative
 ---

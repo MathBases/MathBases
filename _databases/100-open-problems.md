@@ -22,7 +22,6 @@ related:
     relation: overlaps
 last_checked: 2026-12-17
 badges:
-  - versioned
   - has_labels
   - content_documentation
   - provenance

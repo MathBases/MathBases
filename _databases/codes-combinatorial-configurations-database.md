@@ -20,7 +20,6 @@ authors:
 badges:
   - content_documentation
   - provenance
-  - collaborative
 ---
 
 The CCC site collects computational results obtained by participants of the Bulgarian National Seminar on Coding

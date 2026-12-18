@@ -24,7 +24,6 @@ authors:
 badges:
   - content_documentation
   - provenance
-  - collaborative
 ---
 
 An international scientific-educational website with about 2,000 pages on exact solutions of mathematical

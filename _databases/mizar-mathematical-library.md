@@ -36,7 +36,6 @@ badges:
   - has_license3
   - has_code2
   - content_documentation2
-  - archived
   - collaborative3
 ---
 

@@ -37,12 +37,11 @@ references:
   - url: "https://dspace.mit.edu/handle/1721.1/153312"
   - url: "https://dspace.mit.edu/handle/1721.1/178306"
 badges:
-  - citable2
+  - citable
   - downloadable
   - content_documentation2
   - completeness_guarantee
   - provenance3
-  - archived2
   - collaborative
 ---
 

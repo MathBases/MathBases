@@ -33,7 +33,6 @@ authors:
 companion_papers:
   - "10.1137/120867366"
 badges:
-  - versioned
   - downloadable2
   - has_code
   - content_documentation2

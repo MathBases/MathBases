@@ -29,7 +29,6 @@ references:
   - url: "https://documents.uow.edu.au/~jennie/D-optimal.html"
   - url: "https://documents.uow.edu.au/~jennie/inequivalent.html"
 badges:
-  - downloadable
   - content_documentation
   - completeness_guarantee
   - provenance2

@@ -34,7 +34,7 @@ references:
   - doi: "10.12958/adm2427"
 badges:
   - citable
-  - versioned2
+  - versioned
   - has_labels
   - downloadable2
   - cas_connection3

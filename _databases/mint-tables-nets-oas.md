@@ -23,7 +23,6 @@ companion_papers:
   - "10.1007/3-540-31186-6_28"
   - "10.1016/j.matcom.2007.09.010"
 badges:
-  - versioned
   - content_documentation2
   - provenance3
   - collaborative

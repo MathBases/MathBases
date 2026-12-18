@@ -36,7 +36,6 @@ companion_papers:
   - "10.1007/s12532-018-0147-4"
 badges:
   - citable
-  - has_labels
   - downloadable2
   - has_license2
   - content_documentation2

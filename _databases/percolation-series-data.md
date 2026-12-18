@@ -19,7 +19,6 @@ authors:
   - name: Iwan Jensen
 badges:
   - downloadable2
-  - content_documentation
   - collaborative
 ---
 

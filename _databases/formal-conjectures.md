@@ -31,7 +31,6 @@ short_description: "Lean 4 statements of open and solved conjectures from Erdős
 badges:
   - citable
   - versioned
-  - has_labels
   - downloadable2
   - fm_connection2
   - has_license2

@@ -23,7 +23,6 @@ references:
   - url: "https://aimath.org/problemlists/"
 badges:
   - versioned
-  - downloadable
   - has_license2
   - content_documentation
   - collaborative2

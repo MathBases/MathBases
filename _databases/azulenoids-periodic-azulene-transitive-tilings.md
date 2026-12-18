@@ -24,7 +24,6 @@ references:
   - paper: "G. Brinkmann, O. Delgado-Friedrichs, E. Kirby and N. Van Cleemput. A Catalogue of Periodic Fully-Resonant Azulene-Transitive Azulenoid Tilings Analogous to Clar Structures. Croat. Chem. Acta 82 (4), 2009, pp. 781-789."
 badges:
   - downloadable2
-  - content_documentation
   - provenance
 ---
 

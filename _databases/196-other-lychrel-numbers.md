@@ -20,7 +20,6 @@ badges:
   - downloadable
   - content_documentation
   - provenance
-  - collaborative
 ---
 
 A site on numbers that appear never to reach a palindrome under reverse-and-add, starting with 196. It

@@ -25,7 +25,6 @@ badges:
   - downloadable2
   - schema
   - content_documentation
-  - provenance
 ---
 
 Numerical data accompanying Farmer and Lemurell's paper on the Phillips-Sarnak conjecture. Each line of

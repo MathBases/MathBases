@@ -18,7 +18,6 @@ authors:
 references:
   - paper: "Diego A. Mejía, Martin Goldstern, Jakob Kellner, Saharon Shelah. CCC Forcing Constructions for the Real Line."
 badges:
-  - downloadable
   - has_license3
   - has_code
   - content_documentation

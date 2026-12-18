@@ -35,7 +35,6 @@ companion_papers:
   - "2007.10535"
 badges:
   - downloadable2
-  - cas_connection
   - has_license
   - has_code
   - content_documentation2

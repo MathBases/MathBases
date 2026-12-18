@@ -27,7 +27,6 @@ companion_papers:
   - "2206.12298"
 badges:
   - downloadable2
-  - cas_connection
   - has_code
   - content_documentation
   - provenance

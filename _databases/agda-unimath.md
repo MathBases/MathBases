@@ -40,7 +40,7 @@ badges:
   - has_license3
   - has_code2
   - content_documentation2
-  - collaborative3
+  - collaborative2
 ---
 
 agda-unimath is a community formalization project for univalent mathematics in Agda, created by

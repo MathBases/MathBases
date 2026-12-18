@@ -32,8 +32,7 @@ badges:
   - citable2
   - versioned
   - downloadable2
-  - cas_connection
-  - has_license3
+  - has_license
   - has_code
   - content_documentation
   - completeness_guarantee

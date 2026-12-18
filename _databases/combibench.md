@@ -23,11 +23,9 @@ companion_papers:
 last_checked: 2026-12-17
 short_description: "100 combinatorics problems manually formalized in Lean 4, including fill-in-the-blank problems, as a benchmark for automated theorem provers."
 badges:
-  - has_labels
   - downloadable2
   - fm_connection2
   - has_license2
-  - has_code2
   - content_documentation
   - provenance2
   - collaborative

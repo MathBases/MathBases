@@ -28,7 +28,6 @@ related:
     relation: derived from
 badges:
   - downloadable
-  - content_documentation
   - completeness_guarantee
   - provenance
   - collaborative

@@ -29,7 +29,6 @@ badges:
   - content_documentation
   - completeness_guarantee
   - provenance2
-  - collaborative
 ---
 
 The Hadamard maximal determinant problem asks for the largest determinant of an N x N matrix with entries

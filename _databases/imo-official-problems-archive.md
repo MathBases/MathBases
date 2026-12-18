@@ -24,7 +24,6 @@ authors:
   - name: International Mathematical Olympiad
     homepage: "https://www.imo-official.org/"
 badges:
-  - downloadable
   - provenance
 ---
 

@@ -36,7 +36,6 @@ badges:
   - citable
   - downloadable2
   - has_license2
-  - content_documentation
   - schema
 ---
 

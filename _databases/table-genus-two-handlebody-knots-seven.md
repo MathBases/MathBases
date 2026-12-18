@@ -39,7 +39,6 @@ badges:
   - has_labels
   - downloadable3
   - has_license3
-  - has_code
   - content_documentation
   - schema2
   - completeness_guarantee2

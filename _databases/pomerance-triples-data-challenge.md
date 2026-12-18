@@ -24,7 +24,6 @@ authors:
 badges:
   - downloadable2
   - has_license2
-  - has_code
   - content_documentation
   - completeness_guarantee2
   - collaborative

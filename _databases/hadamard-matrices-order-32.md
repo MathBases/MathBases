@@ -28,7 +28,6 @@ companion_papers:
   - "10.1002/jcd.21323"
 badges:
   - downloadable2
-  - content_documentation
   - schema
   - completeness_guarantee2
   - provenance2

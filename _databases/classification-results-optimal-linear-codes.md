@@ -26,7 +26,6 @@ references:
   - paper: "I. Boukliev. Cyclotomic description of some optimal codes. Proc. ACCT, Pskov, 1998, 52-56."
   - paper: "I. Boukliev. Some binary linear codes with dimension 8 constructed from subgroups of F*_{2^8}. Proc. OCRT, Sozopol, 1998, 28-32."
 badges:
-  - downloadable
   - provenance2
 ---
 

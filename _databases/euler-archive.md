@@ -29,11 +29,9 @@ authors:
   - name: Chris Goff
 badges:
   - has_labels2
-  - downloadable
   - content_documentation
   - completeness_guarantee
   - provenance3
-  - collaborative
 ---
 
 The Euler Archive is a digital library of Leonhard Euler's writings, created by Dominic Klyve and

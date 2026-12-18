@@ -20,7 +20,6 @@ last_checked: 2026-12-17
 short_description: "Printable nets for paper models of a few hundred polyhedra, from the Platonic and Archimedean solids to compounds, pyramids, prisms and kaleidocycles."
 contact_email: info@polyhedra.net
 badges:
-  - downloadable
   - has_license2
   - content_documentation
 ---

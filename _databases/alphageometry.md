@@ -29,7 +29,6 @@ last_checked: 2026-12-17
 short_description: "Olympiad geometry problems in AlphaGeometry's construction language: 30 IMO problems (IMO-AG-30) and 231 JGEX problems (JGEX-AG-231)."
 badges:
   - citable
-  - has_labels
   - downloadable2
   - has_license2
   - has_code2

@@ -27,7 +27,6 @@ companion_papers:
   - "1904.03638"
 badges:
   - downloadable
-  - has_code
   - content_documentation2
   - schema2
   - completeness_guarantee2

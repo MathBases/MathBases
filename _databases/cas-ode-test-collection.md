@@ -26,7 +26,6 @@ authors:
   - name: Nasser M. Abbasi
 badges:
   - versioned
-  - has_labels
   - content_documentation
   - provenance3
 ---

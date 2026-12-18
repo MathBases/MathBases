@@ -24,7 +24,6 @@ authors:
   - name: IMAGINARY gGmbH
     homepage: "https://imaginary.org/"
 badges:
-  - downloadable
   - has_license
   - content_documentation
   - provenance2

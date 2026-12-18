@@ -30,7 +30,7 @@ badges:
   - citable
   - versioned
   - has_labels
-  - downloadable2
+  - downloadable
   - cas_connection
   - content_documentation2
   - provenance2

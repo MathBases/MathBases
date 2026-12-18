@@ -20,8 +20,6 @@ last_checked: 2026-12-17
 short_description: "Patrick De Geest's long-running site of tables on palindromic and other digit-pattern numbers, primes and related curiosities."
 authors:
   - name: Patrick De Geest
-badges:
-  - has_license
 ---
 
 A recreational number theory site by Patrick De Geest, running since 1996 and still updated (last modified

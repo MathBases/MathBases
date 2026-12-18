@@ -22,7 +22,6 @@ references:
   - paper: "M.-O. Pavcevic and E. Spence, Some new symmetric designs, J. Combin. Des. 7 (1999) 426-430."
 badges:
   - downloadable
-  - content_documentation
   - completeness_guarantee
   - provenance
 ---

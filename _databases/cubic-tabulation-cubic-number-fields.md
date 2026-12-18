@@ -19,7 +19,7 @@ companion_papers:
 references:
   - paper: "Karim Belabas. On quadratic fields with large 3-rank. Math. Comp. 73 (2004), no. 248, 2061-2074."
 badges:
-  - versioned2
+  - versioned
   - has_license2
   - has_code
   - content_documentation

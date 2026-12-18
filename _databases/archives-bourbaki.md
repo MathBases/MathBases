@@ -16,7 +16,6 @@ start_date: 2001
 last_checked: 2026-12-17
 short_description: "Digitised working documents of the Bourbaki group from 1934 to 1973: drafts (rédactions), the internal newsletter La Tribu, and congress reports."
 badges:
-  - downloadable
   - has_license2
   - content_documentation
   - provenance2

@@ -25,7 +25,6 @@ companion_papers:
 badges:
   - downloadable2
   - has_code
-  - content_documentation
   - provenance
   - data_validation
 ---

@@ -19,7 +19,6 @@ authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"
 badges:
-  - versioned
   - downloadable2
   - content_documentation
   - schema

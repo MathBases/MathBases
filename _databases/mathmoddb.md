@@ -52,7 +52,7 @@ badges:
   - versioned
   - downloadable3
   - has_api
-  - has_license3
+  - has_license
   - has_code
   - content_documentation2
   - schema2

@@ -26,7 +26,6 @@ badges:
   - downloadable2
   - fm_connection
   - has_license2
-  - has_code2
   - content_documentation
   - provenance
 ---

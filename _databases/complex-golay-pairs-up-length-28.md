@@ -37,7 +37,6 @@ badges:
   - versioned
   - downloadable2
   - has_license2
-  - content_documentation2
   - schema
   - completeness_guarantee2
   - provenance

@@ -21,7 +21,6 @@ badges:
   - has_code
   - content_documentation
   - provenance
-  - data_validation
 ---
 
 Project OGR of distributed.net searches exhaustively for optimal Golomb rulers (sets of marks on a line

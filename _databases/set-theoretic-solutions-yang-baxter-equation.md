@@ -42,7 +42,6 @@ badges:
   - content_documentation2
   - completeness_guarantee2
   - provenance2
-  - archived2
   - collaborative
 ---
 

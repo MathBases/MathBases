@@ -42,7 +42,6 @@ badges:
   - content_documentation2
   - completeness_guarantee
   - provenance2
-  - data_validation
   - archived2
 ---
 

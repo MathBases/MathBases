@@ -21,7 +21,7 @@ authors:
 badges:
   - downloadable2
   - schema
-  - provenance2
+  - provenance
   - collaborative
 ---
 

@@ -36,7 +36,6 @@ related:
     relation: derived from
 badges:
   - downloadable2
-  - cas_connection
   - content_documentation
   - schema
   - completeness_guarantee

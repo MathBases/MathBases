@@ -23,8 +23,6 @@ authors:
   - name: Sergei Duzhin
     homepage: "http://www.pdmi.ras.ru/~duzhin/"
 badges:
-  - versioned
-  - downloadable2
   - collaborative
 ---
 

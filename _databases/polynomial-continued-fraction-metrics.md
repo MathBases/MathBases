@@ -30,7 +30,7 @@ badges:
   - downloadable
   - has_code
   - content_documentation
-  - schema2
+  - schema
   - provenance
 ---
 

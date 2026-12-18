@@ -23,8 +23,6 @@ authors:
 last_checked: 2026-12-17
 short_description: "A 663-page book listing more than 10,000 real numbers in lexicographic order of their decimal expansions, each with expressions that share its initial digits."
 badges:
-  - downloadable
-  - has_license
   - content_documentation
 ---
 

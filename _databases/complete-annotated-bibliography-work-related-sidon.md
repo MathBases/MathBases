@@ -22,9 +22,8 @@ related:
 references:
   - doi: 10.37236/32
 badges:
-  - citable2
+  - citable
   - versioned
-  - downloadable
   - content_documentation
 ---
 

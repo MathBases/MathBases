@@ -24,7 +24,6 @@ badges:
   - versioned
   - content_documentation
   - completeness_guarantee2
-  - collaborative
 ---
 
 Costas arrays are permutation matrices with ideal auto-ambiguity properties, introduced for sonar. This

@@ -23,7 +23,6 @@ companion_papers:
 last_checked: 2026-12-17
 short_description: "Database of 1655 confluence problems for first-order, conditional, context-sensitive, many-sorted and higher-order rewrite systems, used by the Confluence Competition."
 badges:
-  - versioned
   - has_labels2
   - downloadable2
   - content_documentation

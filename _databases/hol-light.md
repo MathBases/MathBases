@@ -20,7 +20,7 @@ references:
 badges:
   - versioned
   - downloadable2
-  - fm_connection3
+  - fm_connection2
   - has_license2
   - content_documentation
 ---

@@ -32,7 +32,6 @@ badges:
   - has_license
   - content_documentation
   - provenance
-  - collaborative
 ---
 
 A NIST project on a MediaWiki at Wikimedia Labs, aimed at mathematicians and scientists interested in compendia of

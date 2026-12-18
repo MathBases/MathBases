@@ -35,7 +35,6 @@ badges:
   - schema
   - completeness_guarantee2
   - provenance
-  - data_validation
 ---
 
 N. J. A. Sloane's library of Hadamard matrices. It contains all Hadamard matrices of orders up to 28 up to

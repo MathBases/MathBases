@@ -16,9 +16,8 @@ short_description: "Richard Klitzing's catalogue of 5071 polytopes (spherical in
 authors:
   - name: Richard Klitzing
 badges:
-  - versioned2
+  - versioned
   - content_documentation2
-  - collaborative
 ---
 
 A catalogue of polytopes, each on its own page with its incidence matrix (or several), Dynkin-diagram or other

@@ -20,8 +20,6 @@ authors:
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
   - "10.1016/S0195-6698(03)00100-8"
-badges:
-  - content_documentation
 ---
 
 Tables from the enumeration of cospectral graphs by Haemers and Spence. The main page gives, for each

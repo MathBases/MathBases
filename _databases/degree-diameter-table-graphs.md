@@ -29,7 +29,7 @@ companion_papers:
 badges:
   - citable2
   - versioned
-  - downloadable2
+  - downloadable
   - has_license2
   - has_code
   - content_documentation2

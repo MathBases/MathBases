@@ -19,7 +19,7 @@ authors:
 badges:
   - downloadable
   - cas_connection
-  - has_code2
+  - has_code
   - provenance
   - collaborative
 ---

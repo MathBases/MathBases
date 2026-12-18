@@ -27,7 +27,7 @@ related:
   - id: smallsemi-library-small-semigroups
     relation: overlaps
 badges:
-  - downloadable2
+  - downloadable
   - has_code
   - content_documentation
   - completeness_guarantee

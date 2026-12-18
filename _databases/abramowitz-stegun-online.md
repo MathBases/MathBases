@@ -32,7 +32,6 @@ related:
     relation: overlaps
 badges:
   - versioned2
-  - downloadable2
   - has_license
   - content_documentation
   - archived

@@ -30,7 +30,6 @@ authors:
 companion_papers:
   - "2502.16007"
 badges:
-  - has_labels
   - downloadable2
   - has_license2
   - has_code2

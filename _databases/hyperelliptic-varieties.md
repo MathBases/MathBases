@@ -36,7 +36,6 @@ badges:
   - completeness_guarantee2
   - provenance2
   - data_validation
-  - archived
   - collaborative
 ---
 

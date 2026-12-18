@@ -23,7 +23,6 @@ short_description: "Tables of Euclidean minima and numbers of critical points of
 authors:
   - name: Jean-Paul Cerri
 badges:
-  - downloadable
   - content_documentation2
   - completeness_guarantee
   - provenance

@@ -25,7 +25,6 @@ badges:
   - has_code
   - content_documentation
   - provenance
-  - data_validation
 ---
 
 Magma language files for much of the material on sporadic groups in the ATLAS of Finite Group

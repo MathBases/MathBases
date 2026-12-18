@@ -24,7 +24,6 @@ companion_papers:
 badges:
   - citable
   - downloadable
-  - cas_connection
   - content_documentation2
   - provenance
   - collaborative

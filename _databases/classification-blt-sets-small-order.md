@@ -24,7 +24,6 @@ authors:
     homepage: "https://www.math.colostate.edu/~betten/"
 badges:
   - downloadable
-  - content_documentation
   - completeness_guarantee2
   - provenance2
 ---

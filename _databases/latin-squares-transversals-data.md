@@ -30,7 +30,7 @@ badges:
   - downloadable2
   - content_documentation
   - schema
-  - provenance2
+  - provenance
 ---
 
 Data from three papers of Wanless with McKay and McLeod (the number of transversals in a Latin square),

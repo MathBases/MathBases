@@ -24,7 +24,6 @@ short_description: "Twelve explicit matrix groups over finite fields, posed as c
 badges:
   - downloadable2
   - content_documentation
-  - collaborative
 ---
 
 Twelve matrix groups over finite fields, constructed by Frank Lübeck and Jürgen Müller at the

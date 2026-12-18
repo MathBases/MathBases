@@ -21,7 +21,6 @@ authors:
 last_checked: 2026-12-17
 short_description: "Eight PDF tables of combinatorial identities edited by Jocelyn Quaintance from seven unpublished notebooks (1945-1990) of H. W. Gould."
 badges:
-  - downloadable
   - provenance
 ---
 

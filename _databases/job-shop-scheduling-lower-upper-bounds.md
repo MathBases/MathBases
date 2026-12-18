@@ -19,9 +19,7 @@ short_description: "Tables of the best known lower and upper bounds on the makes
 authors:
   - name: Oleg Shylo
 badges:
-  - has_labels
   - downloadable
-  - content_documentation
   - provenance2
   - collaborative2
 ---

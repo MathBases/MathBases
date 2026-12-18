@@ -23,7 +23,6 @@ authors:
   - name: Joseph Myers
     homepage: "https://www.polyomino.org.uk/"
 badges:
-  - downloadable
   - content_documentation2
   - completeness_guarantee2
   - provenance2

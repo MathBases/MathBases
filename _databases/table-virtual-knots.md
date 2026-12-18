@@ -20,7 +20,7 @@ authors:
   - name: Dror Bar-Natan
     homepage: "http://www.math.toronto.edu/~drorbn/"
 badges:
-  - downloadable2
+  - downloadable
   - has_code
   - content_documentation
   - schema

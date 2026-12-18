@@ -21,7 +21,6 @@ short_description: "Wiki on Boolean and vectorial Boolean functions for cryptogr
 badges:
   - versioned
   - downloadable
-  - cas_connection
   - has_code
   - content_documentation2
 ---

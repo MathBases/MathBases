@@ -22,7 +22,6 @@ short_description: "Open-access wiki edition of the Encyclopaedia of Mathematics
 badges:
   - has_license
   - content_documentation
-  - collaborative2
 ---
 
 The Encyclopedia of Mathematics wiki grew out of the online Encyclopaedia of Mathematics published

@@ -28,7 +28,6 @@ companion_papers:
 badges:
   - downloadable2
   - has_license2
-  - has_code
   - collaborative
 ---
 

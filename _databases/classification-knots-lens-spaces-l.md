@@ -4,6 +4,9 @@ location: "https://github.com/bgabrovsek/lpq-classification"
 title: "Classification of knots in lens spaces L(p,q)"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K14"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,15 +17,24 @@ format:
   - PDF
 license: other
 license_note: "MIT License with a citation requirement: publications, presentations or derived works using the software must cite Gabrovšek, Tabulation of Prime Knots in Lens Spaces, Mediterr. J. Math. 14, 88 (2017)."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Prime knots up to five crossings in the solid torus and in the lens spaces
   L(p,q); a handful of 5-crossing cases for p >= 13 remain unresolved.
 short_description: "Program and output tables classifying prime knots up to five crossings in the solid torus and in the lens spaces L(p,q)."
 authors:
   - name: Boštjan Gabrovšek
+    orcid: "https://orcid.org/0000-0002-8272-5392"
 companion_papers:
   - "1611.07006"
+tags:
+  - "Kauffman bracket skein module"
+  - "HOMFLYPT skein module"
+  - "solid torus"
+  - "Gauss codes"
+  - "prime knots"
+  - "knot tables"
+  - "3-manifolds"
 badges:
   - citable
   - downloadable

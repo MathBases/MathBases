@@ -4,6 +4,9 @@ location: "https://arxiv.org/abs/1502.00383"
 title: "A census of tetrahedral hyperbolic manifolds"
 area:
   - geometric topology
+msc:
+  - "57K32"
+  - "57Q15"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,22 +17,36 @@ software:
 format:
   - SQLite
   - plain text
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All tetrahedral cusped hyperbolic 3-manifolds and all of their combinatorial tetrahedral tessellations
   with at most 25 regular ideal tetrahedra (orientable) and at most 21 (non-orientable).
 short_description: "All cusped hyperbolic 3-manifolds built from at most 25 (orientable) or 21 (non-orientable) regular ideal tetrahedra, with their tetrahedral tessellations, as SnapPy and Regina censuses."
 authors:
   - name: Evgeny Fominykh
+    orcid: "https://orcid.org/0000-0001-8223-4713"
   - name: Stavros Garoufalidis
+    homepage: "https://people.mpim-bonn.mpg.de/stavros/"
+    orcid: "https://orcid.org/0000-0001-5381-1593"
   - name: Matthias Goerner
+    homepage: "https://unhyperbolic.org/"
   - name: Vladimir Tarkaev
+    orcid: "https://orcid.org/0000-0002-0159-1047"
   - name: Andrei Vesnin
+    homepage: "http://math.nsc.ru/~vesnin/"
+    orcid: "https://orcid.org/0000-0001-7553-1269"
 related:
   - id: snappy-census-manifolds
     relation: overlaps
 companion_papers:
   - "1502.00383"
+tags:
+  - "3-manifolds"
+  - "cusped manifolds"
+  - "regular ideal tetrahedra"
+  - "tessellations"
+  - "isomorphism signatures"
+  - "canonical cell decomposition"
 badges:
   - versioned
   - downloadable2

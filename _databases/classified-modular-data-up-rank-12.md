@@ -6,6 +6,9 @@ area:
   - quantum algebra
   - representation theory
   - mathematical physics
+msc:
+  - "18M20"
+  - "18M15"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,7 +18,7 @@ software:
 format:
   - GAP
 num_datasets: 11
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All modular data of modular tensor categories of rank 2 to 12, with a few possible exceptions at rank
   12 and levels 5, 7 and 14, which are eliminated only up to a bound by a finite search. The list may
@@ -23,10 +26,24 @@ completeness: >
 short_description: "GAP-readable lists of the modular data (fusion coefficients, topological spins, quantum dimensions) from the classification of modular data up to rank 12."
 authors:
   - name: Siu-Hung Ng
+    homepage: "https://www.math.lsu.edu/~rng/"
+    orcid: "https://orcid.org/0009-0006-6791-5776"
   - name: Eric C. Rowell
+    homepage: "https://people.tamu.edu/~rowell/"
+    orcid: "https://orcid.org/0000-0002-2338-9819"
   - name: Xiao-Gang Wen
+    orcid: "https://orcid.org/0000-0002-5874-581X"
 companion_papers:
   - "2308.09670"
+tags:
+  - "modular tensor categories"
+  - "fusion rules"
+  - "topological spins"
+  - "quantum dimensions"
+  - "S-matrix"
+  - "anyons"
+  - "topological order"
+  - "SL(2,Z) representations"
 badges:
   - versioned
   - downloadable2

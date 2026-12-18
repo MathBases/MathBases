@@ -4,6 +4,10 @@ location: "http://www.bohemianmatrices.com/cpdb/"
 title: "Characteristic Polynomial Database"
 area:
   - linear algebra
+msc:
+  - "15B36"
+  - "15A18"
+  - "11C08"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,13 +24,26 @@ mirrors:
   - "https://huggingface.co/datasets/bohemian-matrices/upper-hessenberg-polynomials"
   - "https://huggingface.co/datasets/bohemian-matrices/unstructured-minimal-polynomials"
   - "https://huggingface.co/datasets/bohemian-matrices/polynomial-properties"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Characteristic and minimal polynomials and their properties for families of Bohemian matrices: 1.76 billion distinct characteristic polynomials from 2.37 trillion matrices"
+contact_email: "sthornt7@uwo.ca"
 authors:
   - name: Steven Thornton
     homepage: "http://steventhornton.ca"
   - name: Rob Corless
-    homepage: "http://www.apmaths.uwo.ca/~rcorless/"
+    homepage: "https://rcorless.github.io/"
+    orcid: "https://orcid.org/0000-0003-0515-1572"
+references:
+  - arxiv: "1809.10653"
+tags:
+  - "Bohemian matrices"
+  - "minimal polynomials"
+  - "upper Hessenberg"
+  - "eigenvalues"
+  - "Jordan form"
+  - "nilpotent"
+  - "determinant"
+  - "OEIS"
 badges:
   - downloadable
   - cas_connection

@@ -5,6 +5,10 @@ title: "Classification of quadratic APN functions up to EA-equivalence"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94A60"
+  - "06E30"
+  - "11T71"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +18,9 @@ format:
 verification: proven
 license: CC-BY-4.0
 size: 164100000
+doi: 10.5281/zenodo.22010375
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All EA-equivalence classes of quadratic (n,m)-APN functions for the
   computationally feasible dimensions n ≤ m in the deposit (files from
@@ -24,16 +29,28 @@ short_description: "Look-up tables of canonical representatives of all EA-equiva
 authors:
   - name: Christof Beierle
     orcid: "https://orcid.org/0000-0002-5558-0722"
+    homepage: "https://informatik.rub.de/symcrypt/personen/Beierle/"
   - name: Philippe Langevin
     orcid: "https://orcid.org/0000-0002-3661-048X"
+    homepage: "https://langevin.univ-tln.fr/"
   - name: Gregor Leander
     orcid: "https://orcid.org/0000-0002-2579-8587"
+    homepage: "https://informatik.rub.de/leander/"
   - name: Alexandr Polujan
     orcid: "https://orcid.org/0000-0002-0461-4793"
+    homepage: "https://math.ovgu.de/Institute/IAG/Diskrete+Mathematik/Mitglieder/Polujan.html"
   - name: Shahram Rasoolzadeh
     orcid: "https://orcid.org/0000-0001-6848-2227"
+    homepage: "https://informatik.rub.de/symcrypt/personen/rasoolzadeh/"
 companion_papers:
   - "2508.04644"
+tags:
+  - "almost perfect nonlinear"
+  - "vectorial Boolean functions"
+  - "S-boxes"
+  - "extended affine equivalence"
+  - "differential uniformity"
+  - "look-up tables"
 badges:
   - citable2
   - versioned

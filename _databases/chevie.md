@@ -5,6 +5,10 @@ title: "CHEVIE"
 area:
   - representation theory
   - group theory
+msc:
+  - "20C33"
+  - "20C40"
+  - "20C08"
 kind: tool
 compiled_by: curated
 access:
@@ -15,18 +19,36 @@ software:
 format:
   - GAP
   - Maple
+license: "none"
 authors:
   - name: Meinolf Geck
+    homepage: "https://pnp.mathematik.uni-stuttgart.de/idsr/idsr1/geckmf/"
   - name: Gerhard Hiss
+    homepage: "https://www.math.rwth-aachen.de/homes/Gerhard.Hiss/"
   - name: Frank Lübeck
+    homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
+    orcid: "https://orcid.org/0009-0001-5424-9237"
   - name: Gunter Malle
+    homepage: "https://agag-malle.math.rptu.de/~malle/en/"
   - name: Jean Michel
+    homepage: "https://webusers.imj-prg.fr/~jean.michel/"
   - name: Götz Pfeiffer
+    homepage: "https://www.universityofgalway.ie/our-research/people/goetzpfeiffer/"
+    orcid: "https://orcid.org/0000-0002-4512-3819"
 companion_papers:
   - "10.1007/BF01190329"
   - "1310.7905"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A computer algebra project in GAP and Maple for generic character tables of groups of Lie type, finite Coxeter groups and Iwahori-Hecke algebras."
+tags:
+  - "generic character tables"
+  - "groups of Lie type"
+  - "Coxeter groups"
+  - "Iwahori-Hecke algebras"
+  - "Weyl groups"
+  - "Green functions"
+  - "unipotent characters"
+  - "Kazhdan-Lusztig polynomials"
 badges:
   - citable
   - versioned

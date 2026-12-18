@@ -6,22 +6,42 @@ area:
   - group theory
   - rings and algebras
   - representation theory
+msc:
+  - "15A66"
+  - "20F55"
+  - "17B22"
 kind: dataset
 compiled_by: computed
 access:
   - download
+license: "none"
 code_location: "https://github.com/edhirst/ML_Clifford_Invariants"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "For every Coxeter element of the A8, D8 and E8 Weyl groups, written as an ordering of the simple reflections, the nine Clifford-algebra invariants of the Coxeter transformation."
 authors:
   - name: Siqi Chen
   - name: Pierre-Philippe Dechant
+    homepage: "https://eps.leeds.ac.uk/maths/staff/10612/pierre-dechant"
+    orcid: "https://orcid.org/0000-0002-4694-4010"
   - name: Yang-Hui He
+    homepage: "https://lims.ac.uk/yang-hui-he/"
+    orcid: "https://orcid.org/0000-0002-0787-8380"
   - name: Elli Heyes
+    orcid: "https://orcid.org/0000-0002-7608-3485"
   - name: Edward Hirst
+    homepage: "https://edhirst.github.io/personal-website/"
+    orcid: "https://orcid.org/0000-0003-1699-4399"
   - name: Dmitrii Riabchenko
+    orcid: "https://orcid.org/0009-0005-8099-8628"
 companion_papers:
   - "2310.00041"
+tags:
+  - "Coxeter transformation"
+  - "Weyl groups"
+  - "ADE"
+  - "geometric algebra"
+  - "machine learning"
+  - "root systems"
 badges:
   - citable
   - downloadable2

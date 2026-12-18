@@ -5,6 +5,10 @@ title: "Character Tables for Point Groups used in Chemistry"
 area:
   - group theory
   - representation theory
+msc:
+  - "20C15"
+  - "20H15"
+  - "92E10"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,9 +17,10 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 size: 2602600
 is_compressed: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 searchable: true
 completeness: >
   The web pages cover the axial point groups C_n, C_nv, C_nh, D_n, D_nh, D_nd and S_n with
@@ -25,6 +30,14 @@ short_description: "Character tables of the three-dimensional point groups used 
 authors:
   - name: Gernot Katzer
     homepage: "https://gernot-katzers-spice-pages.com/"
+tags:
+  - "Schoenflies notation"
+  - "irreducible representations"
+  - "molecular symmetry"
+  - "spectroscopy"
+  - "correlation tables"
+  - "direct products"
+  - "symmetry-adapted linear combinations"
 badges:
   - has_labels
   - downloadable2

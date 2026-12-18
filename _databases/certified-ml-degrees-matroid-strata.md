@@ -6,6 +6,10 @@ area:
   - algebraic geometry
   - statistics
   - combinatorics
+msc:
+  - "62R01"
+  - "52B40"
+  - "14Q65"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,27 +18,40 @@ verification: certified
 license: CC-BY-4.0
 size: 2200000000
 is_compressed: true
+doi: 10.5281/zenodo.7454825
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Certificates and summaries giving lower bounds for the ML degrees of the strata of matroids of rank 3 on 5 to 9 elements and of rank 4 on 8 elements, made for the paper Likelihood Degenerations."
 authors:
   - name: Daniele Agostini
     orcid: "https://orcid.org/0000-0001-7606-9889"
+    homepage: "https://www.math.uni-tuebingen.de/de/forschung/kombinatorische-algebraische-geometrie/personen/daniele-agostini"
   - name: Taylor Brysiewicz
     orcid: "https://orcid.org/0000-0003-4272-5934"
+    homepage: "https://sites.google.com/view/taylorbrysiewicz"
   - name: Claudia Fevola
     orcid: "https://orcid.org/0000-0001-5050-9209"
+    homepage: "https://claudiafevola.github.io/"
   - name: Lukas Kühne
     orcid: "https://orcid.org/0000-0001-6393-5610"
+    homepage: "https://www.math.uni-bielefeld.de/~lkuehne"
   - name: Bernd Sturmfels
     orcid: "https://orcid.org/0000-0002-6642-1479"
+    homepage: "https://math.berkeley.edu/~bernd/"
   - name: Simon Telen
     orcid: "https://orcid.org/0000-0002-3459-5845"
+    homepage: "https://simontelen.webnode.page"
 companion_papers:
   - "2107.10518"
 references:
   - url: "https://mathrepo.mis.mpg.de/LikelihoodDegenerations/index.html"
   - arxiv: "2011.05000"
+tags:
+  - "ML degree"
+  - "homotopy continuation"
+  - "interval arithmetic"
+  - "Euler characteristic"
+  - "likelihood degenerations"
 badges:
   - citable2
   - versioned

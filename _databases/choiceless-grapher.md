@@ -4,10 +4,14 @@ location: "https://cgraph.inters.co/"
 title: "Choiceless Grapher"
 area:
   - logic
+msc:
+  - "03E25"
+  - "03E35"
 kind: tool
 compiled_by: curated
 format:
   - images
+license: "none"
 code_location: "https://github.com/ioannad/jeffrey"
 accessible: false
 mirrors:
@@ -21,6 +25,12 @@ authors:
 related:
   - id: consequences-axiom-choice-project
     relation: derived from
+tags:
+  - "axiom of choice"
+  - "Howard-Rubin forms"
+  - "ZF"
+  - "set theory"
+  - "implication diagrams"
 badges:
   - downloadable
   - has_code

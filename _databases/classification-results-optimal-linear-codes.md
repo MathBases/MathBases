@@ -5,26 +5,38 @@ title: "Classification results for linear codes (Bouyukliev)"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B05"
+  - "94B65"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Generator matrices of optimal linear codes over GF(2), GF(3), GF(4) and GF(5) constructed or classified in papers by Iliya Bouyukliev and coauthors from 1997 to 1998."
 authors:
   - name: Iliya Bouyukliev
     homepage: "https://www.moi.math.bas.bg/~iliya/index.html"
+    orcid: "https://orcid.org/0000-0002-6730-1129"
 related:
   - id: codes-combinatorial-configurations-database
     relation: part of
+companion_papers:
+  - "10.1023/a:1008215724132"
+  - "10.1016/s0012-365x(96)00104-5"
+  - "10.1109/18.567723"
 references:
-  - paper: "I. Boukliev. Some new optimal ternary linear codes. Designs, Codes and Cryptography 12 (1997) 5-11."
-  - paper: "I. Boukliev. New bounds on minimum length for quaternary linear codes of dimension five. Discrete Math. 169 (1997) 185-192."
-  - paper: "I. Boukliev, S. Kapralov, T. Maruta and M. Fukui. Optimal linear codes of dimension 4 over F5. IEEE Trans. Inform. Theory 43 (1997) 308-313."
   - paper: "I. Boukliev. Cyclotomic description of some optimal codes. Proc. ACCT, Pskov, 1998, 52-56."
   - paper: "I. Boukliev. Some binary linear codes with dimension 8 constructed from subgroups of F*_{2^8}. Proc. OCRT, Sozopol, 1998, 28-32."
+  - doi: 10.1016/j.disc.2003.11.003
+tags:
+  - "generator matrices"
+  - "optimal codes"
+  - "ternary codes"
+  - "quaternary codes"
 badges:
   - provenance2
 ---

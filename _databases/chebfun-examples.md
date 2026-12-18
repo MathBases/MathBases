@@ -5,6 +5,9 @@ title: "Chebfun Examples"
 area:
   - numerical analysis
   - classical analysis and ODEs
+msc:
+  - "65D15"
+  - "41A10"
 kind: gallery
 compiled_by: community
 audience:
@@ -14,14 +17,22 @@ software:
   - MATLAB
 format:
   - HTML
+license: "none"
 num_objects: 319
 start_date: 2010
 code_location: "https://github.com/chebfun/examples"
 mirrors:
   - "https://github.com/chebfun/examples"
 contact_email: help@chebfun.org
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Several hundred short worked examples of computing with Chebfun, in approximation, ODEs, PDEs, quadrature, rootfinding, optimization and more"
+tags:
+  - "Chebyshev polynomials"
+  - "spectral methods"
+  - "rootfinding"
+  - "quadrature"
+  - "differential equations"
+  - "approximation theory"
 badges:
   - content_documentation
   - collaborative2

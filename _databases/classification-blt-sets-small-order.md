@@ -4,6 +4,10 @@ location: "https://www.math.colostate.edu/~betten/blt.html"
 title: "A Classification of BLT-sets of Small Order"
 area:
   - combinatorics
+msc:
+  - "51E20"
+  - "51E12"
+  - "05B25"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,9 +16,10 @@ access:
 format:
   - PDF
 verification: proven
+license: "none"
 num_objects: 133
 end_date: 2009
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   For each odd prime power q from 3 to 67 the list of BLT-sets in O(5,q) up to equivalence is stated
   to be complete. The machine-readable coordinates file covers q up to 61.
@@ -22,6 +27,15 @@ short_description: "Complete classification of BLT-sets in O(5,q) for all odd pr
 authors:
   - name: Anton Betten
     homepage: "https://www.math.colostate.edu/~betten/"
+    orcid: "https://orcid.org/0000-0003-0194-0777"
+references:
+  - doi: 10.1145/2465506.2465508
+tags:
+  - "flocks"
+  - "generalized quadrangles"
+  - "finite geometry"
+  - "orthogonal group"
+  - "parabolic quadric"
 badges:
   - downloadable
   - completeness_guarantee2

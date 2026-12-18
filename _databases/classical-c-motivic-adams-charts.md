@@ -4,6 +4,10 @@ location: "https://zenodo.org/records/6987157"
 title: "Classical and C-motivic Adams charts"
 area:
   - algebraic topology
+msc:
+  - "55Q45"
+  - "55T15"
+  - "14F42"
 compiled_by: computed
 access:
   - download
@@ -12,18 +16,28 @@ format:
   - PDF
 license: CC-BY-4.0
 size: 2800000
+doi: 10.5281/zenodo.6987156
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Adams charts essentially complete through the 90-stem, with partial results to the 110-stem."
 short_description: "Large-format Adams charts and the CSV data behind them for the 2-complete classical and C-motivic stable stems, essentially complete through stem 90 and partial to stem 110."
 authors:
   - name: Daniel C. Isaksen
+    homepage: "https://isaksendan.github.io/"
+    orcid: "https://orcid.org/0009-0001-3825-0625"
   - name: Guozhen Wang
+    homepage: "https://pouiyter.github.io"
   - name: Zhouli Xu
+    homepage: "https://sites.google.com/view/xuzhouli/"
+    orcid: "https://orcid.org/0000-0001-8546-715X"
 companion_papers:
   - "2001.04511"
-references:
-  - doi: 10.5281/zenodo.6987156
+tags:
+  - "stable homotopy groups of spheres"
+  - "stable stems"
+  - "Adams spectral sequence"
+  - "Steenrod algebra"
+  - "motivic homotopy"
 badges:
   - citable2
   - versioned

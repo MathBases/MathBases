@@ -5,6 +5,8 @@ title: "Cluster Algebras Portal"
 area:
   - representation theory
   - combinatorics
+msc:
+  - "13F60"
 kind: link list
 compiled_by: curated
 audience:
@@ -16,6 +18,10 @@ last_checked: 2026-12-17
 short_description: "Collection of links on cluster algebras and related topics: papers, expository material, conferences, seminars, courses, software and data, and programs."
 authors:
   - name: Sergey Fomin
+    orcid: "https://orcid.org/0000-0002-4714-6141"
+tags:
+  - "quivers"
+  - "mutation"
 ---
 
 A page of links on cluster algebras and related topics maintained by Sergey Fomin. Its sections cover

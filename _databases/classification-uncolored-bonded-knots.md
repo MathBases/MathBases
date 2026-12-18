@@ -4,6 +4,9 @@ location: "https://github.com/bgabrovsek/classification_bonded_knots"
 title: Classification of uncolored bonded knots
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57M15"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,15 +15,24 @@ format:
   - plain text
   - CSV
   - PDF
+license: "none"
 num_objects: 30
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Prime uncolored bonded knots and links with singularity number at most seven, one representative of each mirror pair; connected sums of order 1 and 2 and disjoint unions are left out, connected sums of order 3 are kept."
 short_description: "Classification of prime uncolored bonded knots, handcuff links and links with singularity number at most seven, a model for proteins with intramolecular bridges."
 authors:
   - name: Matic Simonič
+    orcid: "https://orcid.org/0009-0008-2003-1054"
   - name: Boštjan Gabrovšek
+    orcid: "https://orcid.org/0000-0002-8272-5392"
 companion_papers:
   - "2603.18768"
+tags:
+  - "handcuff links"
+  - "knotted graphs"
+  - "proteins"
+  - "Yamada polynomial"
+  - "intramolecular bridges"
 badges:
   - downloadable2
   - has_code

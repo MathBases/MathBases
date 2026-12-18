@@ -28,9 +28,9 @@ classes: index-page
             <th data-hide-column="true">Sort Key</th>
             <th>Name</th>
             <th data-dt-order="disable" data-orderable="false">Badges</th>
-            <th>References</th>
-            <th>Area</th>
-            <th>Tags</th>
+            <th class="col-wide">References</th>
+            <th class="col-wide">Area</th>
+            <th class="col-wide">Tags</th>
             <th data-hide-column="true">Description</th>
         </tr>
     </thead>
@@ -85,7 +85,7 @@ classes: index-page
                     <button type="button" class="bfp" data-badges="{{ p.badges | join: ' ' }}" aria-label="Badges of {{ p.title | escape }}" aria-expanded="false">{% include badge-grid.html badges=p.badges mode="mini" %}</button>
                     {%- endif -%}
                 </td>
-                <td>
+                <td class="col-wide">
                     {%- if p.references or p.companion_papers or p.doi -%}
                         <ul class="reference-list">
                         {%- if p.doi -%}
@@ -132,7 +132,7 @@ classes: index-page
                         </ul>
                     {%- endif -%}
                 </td>
-                <td data-search="{%- if p.area -%}|{{ p.area | join: '|' }}|{%- endif -%}">
+                <td class="col-wide" data-search="{%- if p.area -%}|{{ p.area | join: '|' }}|{%- endif -%}">
                     {%- if p.area -%}
                        <ul class="area-list">
                        {%- for a in p.area -%}
@@ -141,7 +141,7 @@ classes: index-page
                        </ul>
                     {%- endif -%}
                 </td>
-                <td>
+                <td class="col-wide">
                     {%- if p.tags -%}
                         <ul class="tag-list">
                         {%- for t in p.tags -%}

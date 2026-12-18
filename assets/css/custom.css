@@ -602,6 +602,10 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 .kind-badge, .ds-chip--kind { background: #DCE6EF; }
 .ds-chip--tag { background: #e6dcc9; }
 
+/* Phones get the name and badges only; area and tags stay searchable and
+   filterable, and references are on the entry page. */
+@media (max-width: 700px) { .datatable .col-wide { display: none; } }
+
 /* Footer: the tagline and the site-wide links, on every page. */
 .page__footer footer { margin-top: 0; padding: 1.25em 1em; }
 .site-footer {

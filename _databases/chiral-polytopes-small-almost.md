@@ -29,7 +29,7 @@ badges:
 - content_documentation
 - completeness_guarantee
 badge_evidence:
-  downloadable: "Each group page links a plain-text Magma file (GENS/<group>.gens) listing generator pairs for its chiral polytopes. https://www.math.auckland.ac.nz/~dleemans/CHIRAL/m11.html"
+  downloadable: "Each group page links a plain-text Magma file (GENS/<group>.gens) listing generator sequences for its chiral polytopes. https://www.math.auckland.ac.nz/~dleemans/CHIRAL/m11.html"
   content_documentation: "States the scope and purpose (chiral polytopes for almost simple groups) and organises them by group family. https://leemans.dimitri.web.ulb.be/CHIRAL/index.html"
   completeness_guarantee: "Scope stated: all chiral polytopes whose automorphism group is almost simple with socle S of order below one million in the ATLAS. https://leemans.dimitri.web.ulb.be/CHIRAL/index.html"
 ---

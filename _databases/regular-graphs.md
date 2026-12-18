@@ -27,7 +27,7 @@ badges:
 - provenance2
 badge_evidence:
   citable: "Requests citation of Meringer, J. Graph Theory 30 (1999) 137-146. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
-  downloadable: "Adjacency-list or shortcode files are linked for each (n,k,g) case. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
+  downloadable: "Adjacency-list or shortcode files are linked for selected (n,k,g) cases, those whose count in the table is a link. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
   has_code: "The GENREG generator source is public on SourceForge, and the original source package is on ResearchGate. https://sourceforge.net/projects/genreg/"
   content_documentation: "Explains the tables of connected k-regular graphs on n vertices by girth, and the bipartite and planar cases. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
   schema: "The shortcode file format is documented in the GENREG manual. http://www.mathe2.uni-bayreuth.de/markus/manual/genreg.html"

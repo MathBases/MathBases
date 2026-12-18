@@ -15,7 +15,6 @@ software:
   - Python
 format:
   - binary
-license: "CC-BY-4.0"
 code_location: "https://codeberg.org/zsamboki/dbs-udg"
 start_date: 2025
 last_checked: 2026-12-18

@@ -16,6 +16,7 @@ require 'yaml'
 require 'json'
 require 'net/http'
 require 'date'
+require 'erb'
 
 ROOT   = File.expand_path('..', __dir__)
 DB_DIR = File.join(ROOT, '_databases')
@@ -36,7 +37,8 @@ class RecordError < StandardError; end
 def csl(key)
   # arXiv mints one DOI per article, shared by all its versions.
   doi = key.start_with?('arxiv:') ? "10.48550/arXiv.#{key.delete_prefix('arxiv:').sub(/v\d+\z/, '')}" : key.delete_prefix('doi:')
-  uri = URI("https://doi.org/#{doi}")
+  # Older DOIs can hold characters like <>;() that a URL path must escape.
+  uri = URI("https://doi.org/#{doi.split('/', -1).map { |seg| ERB::Util.url_encode(seg) }.join('/')}")
   5.times do
     res = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 10, read_timeout: 20) do |http|
       req = Net::HTTP::Get.new(uri)
@@ -94,7 +96,7 @@ end
 refresh = ARGV.include?('--refresh')
 labels = File.exist?(OUT) && !refresh ? (YAML.safe_load(File.read(OUT)) || {}) : {}
 
-wanted = Dir.glob(File.join(DB_DIR, '*')).sort.flat_map do |path|
+wanted = Dir.glob(File.join(DB_DIR, '**', '*')).sort.flat_map do |path|
   next [] unless File.file?(path)
   next [] unless File.read(path, encoding: 'utf-8') =~ /\A---\s*\n(.*?)\n---[ \t]*(?:\r?\n|\z)/m
 
@@ -115,11 +117,18 @@ streak = 0
   end
 
   c = csl(key)
-  yr = year(c)
-  labels[key] = { 'label' => alpha(Array(c['author']), yr), 'cite' => citation(c, yr) }
   streak = 0
+  begin
+    raise 'not a CSL record' unless c.is_a?(Hash)
+
+    yr = year(c)
+    labels[key] = { 'label' => alpha(Array(c['author']), yr), 'cite' => citation(c, yr) }
+  rescue StandardError => e
+    raise RecordError, "unusable metadata: #{e.message}"
+  end
 rescue RecordError => e
   failed << key
+  streak = 0
   warn "gen_ref_labels: #{key}: #{e.message}"
 rescue StandardError => e
   failed << key

@@ -4,6 +4,9 @@ location: "https://members.loria.fr/PZimmermann/records/"
 title: "Some number records"
 area:
   - number theory
+msc:
+  - "11Y05"
+  - "11Y11"
 kind: record table
 compiled_by: curated
 audience:
@@ -16,6 +19,7 @@ short_description: "Paul Zimmermann's pages of number-theory records: aliquot se
 authors:
   - name: Paul Zimmermann
     homepage: "https://members.loria.fr/PZimmermann/"
+    orcid: "https://orcid.org/0000-0003-0718-4458"
 related:
   - id: aliquot-sequences-zimmermann
     relation: overlaps
@@ -24,6 +28,13 @@ related:
   - id: records-prime-numbers
     relation: overlaps
 last_checked: 2026-12-17
+tags:
+  - "integer factorization"
+  - "ECM"
+  - "elliptic curve method"
+  - "aliquot sequences"
+  - "Mersenne primes"
+  - "Goldbach conjecture"
 badges:
   - provenance
 ---

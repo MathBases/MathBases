@@ -5,6 +5,9 @@ title: "SpinSym: Brauer tables of spin-symmetric groups"
 area:
   - representation theory
   - group theory
+msc:
+  - "20C30"
+  - "20C20"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,13 +18,23 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/spinsym"
-last_checked: 2026-12-17
+version: "1.6.0"
+version_date: 2026-11-27
+changelog: "https://github.com/gap-packages/spinsym/blob/master/CHANGES.md"
+last_checked: 2026-12-18
 completeness: >
   Complete Brauer tables of 2.Sym(n) and 2.Alt(n) up to n = 18 in characteristic 3, 5 and 7, and of
   Sym(n) and Alt(n) up to n = 19 in characteristic 2.
 short_description: "GAP package with Brauer tables of the double covers of symmetric and alternating groups, extending the GAP Character Table Library"
 authors:
   - name: Lukas Maas
+tags:
+  - "modular characters"
+  - "double covers"
+  - "Schur covers"
+  - "spin characters"
+  - "alternating groups"
+  - "Young subgroups"
 badges:
   - citable
   - versioned2

@@ -4,6 +4,8 @@ location: "https://webspace.maths.qmul.ac.uk/l.h.soicher/soma/"
 title: "SOMA Update"
 area:
   - combinatorics
+msc:
+  - "05B15"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,14 +15,22 @@ format:
   - HTML
 software:
   - GAP
+license: "none"
+start_date: 2000
 end_date: 2012
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "New SOMAs (simple orthogonal multi-arrays) and classifications, including all SOMA(k,6)s and SOMA(k,n)s with n < 6, a SOMA(4,10), and SOMA(k,10)s invariant under a group of order 25."
 authors:
   - name: Leonard H. Soicher
-    homepage: "http://www.maths.qmul.ac.uk/~leonard/"
+    homepage: "https://webspace.maths.qmul.ac.uk/l.h.soicher/"
+    orcid: "https://orcid.org/0000-0001-5836-8914"
 companion_papers:
   - "10.37236/1464"
+tags:
+  - "semi-Latin squares"
+  - "simple orthogonal multi-arrays"
+  - "mutually orthogonal Latin squares"
+  - "GRAPE"
 badges:
   - citable
   - downloadable

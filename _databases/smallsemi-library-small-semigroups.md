@@ -4,6 +4,8 @@ location: "https://gap-packages.github.io/smallsemi/"
 title: "Smallsemi: A library of small semigroups"
 area:
   - rings and algebras
+msc:
+  - "20M10"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,7 +19,10 @@ num_objects: 1843973431
 size: 30000000
 is_compressed: true
 code_location: "https://github.com/gap-packages/smallsemi"
-last_checked: 2026-12-17
+version: "0.7.4"
+version_date: 2026-10-06
+changelog: "https://github.com/gap-packages/smallsemi/blob/main/CHANGES.md"
+last_checked: 2026-12-18
 completeness: >
   All semigroups with at most 8 elements, up to isomorphism and anti-isomorphism.
 short_description: "GAP data library of all semigroups with at most 8 elements up to isomorphism and anti-isomorphism, with precomputed properties"
@@ -25,12 +30,20 @@ authors:
   - name: Andreas Distler
   - name: Max Horn
     homepage: "https://www.quendi.de/math"
+    orcid: "https://orcid.org/0000-0003-1996-4777"
   - name: Jerry James
   - name: James Mitchell
     homepage: "https://jdbm.me"
+    orcid: "https://orcid.org/0000-0002-5489-1617"
   - name: Pramoth Ragavan
+    homepage: "https://pramothragavan.github.io/"
+    orcid: "https://orcid.org/0009-0005-8180-0839"
   - name: Wilf A. Wilson
     homepage: "https://wilf.me"
+    orcid: "https://orcid.org/0000-0002-3382-9603"
+tags:
+  - "multiplication tables"
+  - "anti-isomorphism"
 badges:
   - citable
   - versioned2

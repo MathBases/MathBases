@@ -4,22 +4,29 @@ location: "https://mathoverflow.net/questions/400714/can-you-solve-the-listed-sm
 title: "Smallest open Diophantine equations (MathOverflow)"
 area:
   - number theory
+msc:
+  - "11D25"
+  - "11D41"
 kind: record table
 compiled_by:
   - curated
   - community
 license: CC-BY-SA-4.0
 start_date: 2021
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A MathOverflow question, kept up to date by Bogdan Grechuk, listing the smallest polynomial Diophantine equations whose integer solvability is open, ordered by a size measure H and by length, with the solved ones and who solved them."
 authors:
   - name: Bogdan Grechuk
     homepage: "https://mathoverflow.net/users/89064/bogdan-grechuk"
+    orcid: "https://orcid.org/0000-0002-2624-5765"
 companion_papers:
   - "2108.08705"
 references:
   - doi: "10.1007/978-3-031-62949-5"
   - arxiv: "2404.08518"
+tags:
+  - "integer solutions"
+  - "Hilbert's tenth problem"
 badges:
   - has_license2
   - content_documentation

@@ -5,6 +5,10 @@ title: "Space vectors forming rational angles: code and data"
 area:
   - metric geometry
   - number theory
+msc:
+  - "52B10"
+  - "51M04"
+  - "11R18"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,8 +20,9 @@ format:
   - plain text
   - Magma
 verification: proven
+license: "none"
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The companion paper classifies all sets of nonzero vectors in R^3 whose pairwise angles are
   rational multiples of pi; for tetrahedra whose dihedral angles are all rational multiples of
@@ -25,11 +30,23 @@ completeness: >
 short_description: "Code and output data for the classification of configurations of lines in R^3 forming rational angles, including all tetrahedra with rational dihedral angles."
 authors:
   - name: Kiran S. Kedlaya
+    homepage: "https://kskedlaya.org"
+    orcid: "https://orcid.org/0000-0001-8700-8758"
   - name: Alexander Kolpakov
+    orcid: "https://orcid.org/0000-0002-6764-8894"
   - name: Bjorn Poonen
+    homepage: "https://math.mit.edu/~poonen/"
+    orcid: "https://orcid.org/0000-0002-8593-2792"
   - name: Michael Rubinstein
+    homepage: "https://www.math.uwaterloo.ca/~mrubinst/"
 companion_papers:
   - "2011.14232"
+tags:
+  - "tetrahedra"
+  - "dihedral angles"
+  - "roots of unity"
+  - "Gram determinant"
+  - "line configurations"
 badges:
   - downloadable2
   - has_code

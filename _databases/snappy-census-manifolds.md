@@ -4,6 +4,9 @@ location: "https://snappy.computop.org/censuses.html"
 title: "SnapPy census manifolds"
 area:
   - geometric topology
+msc:
+  - "57K32"
+  - "57K10"
 kind: collection
 compiled_by: computed
 access:
@@ -18,7 +21,7 @@ license: GPL-2.0-or-later
 code_location: "https://github.com/3-manifolds/snappy_manifolds"
 mirrors:
   - "https://github.com/3-manifolds/snappy_manifolds"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   OrientableCuspedCensus is described as all orientable cusped hyperbolic 3-manifolds that can be
   triangulated with at most 10 ideal tetrahedra, and NonorientableCuspedCensus as all nonorientable ones
@@ -30,16 +33,31 @@ authors:
     homepage: "http://math.uic.edu/~culler"
   - name: Nathan Dunfield
     homepage: "http://dunfield.info"
+    orcid: "https://orcid.org/0000-0002-9152-6598"
   - name: Matthias Goerner
     homepage: "http://www.unhyperbolic.org/"
   - name: Jeffrey Weeks
+    homepage: "http://www.geometrygames.org"
 companion_papers:
   - "1502.00383"
+  - "2512.02142"
+  - "2512.21825"
 related:
   - id: complete-10-tetrahedra-census-orientable-cusped
     relation: overlaps
   - id: census-tetrahedral-hyperbolic-manifolds
     relation: overlaps
+version: "1.4"
+version_date: 2026-01-02
+changelog: "https://github.com/3-manifolds/snappy_manifolds/releases"
+tags:
+  - "cusped hyperbolic manifolds"
+  - "ideal triangulations"
+  - "knot exteriors"
+  - "Hoste-Thistlethwaite"
+  - "Rolfsen table"
+  - "Platonic manifolds"
+  - "isosig"
 badges:
   - citable
   - versioned

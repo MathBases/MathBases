@@ -5,6 +5,9 @@ title: "Sphere packing"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C17"
+  - "11H31"
 kind: record table
 compiled_by: curated
 access:
@@ -12,14 +15,27 @@ access:
 format:
   - PDF
   - plain text
+related:
+  - id: "henry-cohn-data-tables"
+    relation: "part of"
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153311"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Best known packing densities and upper bounds for congruent spheres in each dimension from 1 to 48."
 short_description: "Table of the best known packing densities of congruent spheres and the best upper bounds in dimensions 1 through 48, with references and archived explicit coordinates."
 authors:
   - name: Henry Cohn
     homepage: "https://cohn.mit.edu/"
+    orcid: "https://orcid.org/0000-0001-9261-4656"
+references:
+  - doi: 10.1007/978-1-4757-6568-7
+tags:
+  - "packing density"
+  - "upper bounds"
+  - "center density"
+  - "lattices"
+  - "Leech lattice"
+  - "Kepler conjecture"
 badges:
   - citable2
   - downloadable

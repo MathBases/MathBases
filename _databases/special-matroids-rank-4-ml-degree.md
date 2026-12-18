@@ -6,6 +6,10 @@ area:
   - statistics
   - algebraic geometry
   - combinatorics
+msc:
+  - "62R01"
+  - "05B35"
+  - "13P15"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,12 +21,15 @@ format:
 license: CC-BY-4.0
 num_objects: 185821
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Distribution of beta invariants over all 568 special matroids of rank 4 for n = 4 and all 185,253 for n = 5; second-hypersimplex ML degree data for d = 4 to 8."
 short_description: "Distributions of beta invariants of all special rank-4 matroids for n = 4 and 5, which give ML degrees of scaled Segre embeddings, plus ML degree data for the second hypersimplex."
 authors:
   - name: Oliver Clarke
+    homepage: "https://sites.google.com/view/oclarke-homepage/"
+    orcid: "https://orcid.org/0000-0003-1191-541X"
   - name: Serkan Hoşten
+    orcid: "https://orcid.org/0000-0002-3965-4349"
   - name: Nataliia Kushnerchuk
   - name: Janike Oldekop
 companion_papers:
@@ -32,6 +39,13 @@ references:
 related:
   - id: mathrepo
     relation: part of
+contact_email: "oldekop@math.tu-berlin.de"
+tags:
+  - "maximum likelihood degree"
+  - "beta invariant"
+  - "Segre embedding"
+  - "hypersimplex"
+  - "algebraic statistics"
 badges:
   - downloadable2
   - has_license2

@@ -5,17 +5,21 @@ title: "Spherical Designs (Hardin-Sloane)"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "05B30"
+  - "65D32"
 kind: record table
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 112
 end_date: 2002
 mirrors:
   - "https://hdl.handle.net/1721.1/147004"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   For each N up to 100 the table gives the largest t for which the authors
   found an N-point spherical t-design in 3 dimensions; these values are
@@ -26,11 +30,16 @@ authors:
   - name: R. H. Hardin
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
 related:
   - id: sloane-tables-spherical-point-configurations
     relation: superseded by
 companion_papers:
   - "math/0207211"
+tags:
+  - "numerical integration"
+  - "snub cube"
+  - "points on a sphere"
 badges:
   - has_labels
   - downloadable

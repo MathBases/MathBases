@@ -5,6 +5,8 @@ title: "Spherical Codes (Sloane)"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C17"
 kind: record table
 compiled_by: computed
 access:
@@ -12,18 +14,28 @@ access:
 format:
   - plain text
 verification: heuristic
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Putatively optimal packings of n points on spheres in 3, 4 and 5 dimensions for n up to 130, and other good packings in dimensions up to 24, with coordinates."
 authors:
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
   - name: R. H. Hardin
   - name: W. D. Smith
 related:
   - id: table-spherical-codes
     relation: superseded by
+contact_email: "njasloane@gmail.com"
 references:
   - paper: "R. H. Hardin, N. J. A. Sloane and W. D. Smith. Spherical Codes. Book in preparation."
+tags:
+  - "points on a sphere"
+  - "spherical packings"
+  - "minimal angle"
+  - "Leech lattice"
+  - "E8 lattice"
+  - "Platonic solids"
 badges:
   - citable
   - downloadable

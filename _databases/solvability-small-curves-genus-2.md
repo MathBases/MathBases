@@ -5,6 +5,10 @@ title: "Solvability of small curves of genus 2"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14G05"
+  - "11D41"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,19 +18,32 @@ software:
 format:
   - Magma
 verification: conditional
+license: "none"
 size: 2700000
 is_compressed: true
 mirrors:
   - "https://web.archive.org/web/20250831120613/http://www.cecm.sfu.ca/~nbruin/smallgenus2curves/"
+last_checked: 2026-12-18
 completeness: "All curves y^2 = f(x) with f squarefree of degree 5 or 6 and integer coefficients between -3 and 3, up to isomorphism, sorted by whether they have a rational point."
 short_description: "All genus 2 curves y^2 = f(x) with coefficients in {-3,...,3}, up to isomorphism, sorted by solvability: rational points, local or 2-cover obstructions, Mordell-Weil sieve proofs, and unresolved cases."
 authors:
   - name: Nils Bruin
+    homepage: "http://www.cecm.sfu.ca/~nbruin/"
+    orcid: "https://orcid.org/0000-0002-0649-2486"
   - name: Michael Stoll
+    homepage: "https://www.mathe2.uni-bayreuth.de/stoll/"
+    orcid: "https://orcid.org/0000-0001-5868-2962"
 companion_papers:
   - "math/0604524"
 references:
   - arxiv: "0906.1934"
+tags:
+  - "rational points"
+  - "hyperelliptic curves"
+  - "Mordell-Weil sieve"
+  - "2-cover descent"
+  - "local obstruction"
+  - "Tate-Shafarevich group"
 badges:
   - downloadable2
   - content_documentation

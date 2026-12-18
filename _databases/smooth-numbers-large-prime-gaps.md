@@ -5,6 +5,9 @@ title: "Smooth numbers in large prime gaps"
 area:
   - number theory
   - group theory
+msc:
+  - "20B30"
+  - "11Y16"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,17 +21,27 @@ size: 97700000
 is_compressed: true
 generation_time: 12960000
 code_location: "https://github.com/RussWoodroofe/invgen"
+doi: 10.5281/zenodo.5914767
+version: "1"
+version_date: 2022-02-05
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "All n from 25 up to the stated bound for which r + p_a is at most n, where r is the largest prime below n - 1 and p_a the largest prime-power divisor of n, computed for a paper on invariable generation of alternating groups."
 authors:
   - name: Robert M. Guralnick
     orcid: "https://orcid.org/0000-0002-9094-857X"
+    homepage: "https://dornsife.usc.edu/profile/robert-guralnick/"
   - name: John Shareshian
+    homepage: "https://www.math.wustl.edu/~shareshi/"
   - name: Russ Woodroofe
     orcid: "https://orcid.org/0000-0002-8199-3483"
+    homepage: "https://woodroofe.net/"
 companion_papers:
   - "2201.12371"
+tags:
+  - "invariable generation"
+  - "alternating groups"
+  - "prime powers"
 badges:
   - citable2
   - versioned

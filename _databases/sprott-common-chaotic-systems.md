@@ -4,6 +4,9 @@ location: "https://sprott.physics.wisc.edu/chaos/comchaos.htm"
 title: "Common Chaotic Systems"
 area:
   - dynamical systems
+msc:
+  - "37D45"
+  - "37M25"
 kind: dataset
 compiled_by:
   - curated
@@ -11,17 +14,32 @@ compiled_by:
 format:
   - HTML
 verification: heuristic
+license: "none"
 num_objects: 8
+related:
+  - id: "dysts-database-chaotic-dynamical-systems"
+    relation: "overlaps"
 start_date: 1998
 end_date: 2004
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Reference values of Lyapunov exponents, Kaplan-Yorke dimension and correlation dimension for eight standard chaotic maps and flows."
 authors:
   - name: J. C. Sprott
     homepage: "https://sprott.physics.wisc.edu/sprott.htm"
+    orcid: "https://orcid.org/0000-0001-7014-3283"
 references:
   - url: "https://sprott.physics.wisc.edu/pubs/paper255.htm"
-  - paper: "J. C. Sprott. Chaos and Time-Series Analysis. Oxford University Press, 2003. Appendix A."
+  - doi: 10.1142/S021812740100305X
+  - doi: 10.1093/oso/9780198508397.001.0001
+tags:
+  - "Lyapunov exponents"
+  - "Kaplan-Yorke dimension"
+  - "correlation dimension"
+  - "Lorenz attractor"
+  - "Hénon map"
+  - "logistic map"
+  - "Rössler attractor"
+  - "strange attractors"
 badges:
   - content_documentation
   - provenance

@@ -4,6 +4,9 @@ location: "https://web.maths.unsw.edu.au/~fkuo/sobol/"
 title: "Sobol sequence generator: Joe-Kuo direction numbers"
 area:
   - numerical analysis
+msc:
+  - "65D32"
+  - "65C10"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,7 +16,7 @@ format:
 license: BSD-3-Clause
 num_datasets: 8
 end_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Primitive polynomials and initial direction numbers up to dimension 21201 for search criteria D(5),
   D(6) and D(7) (Property A holds up to dimension 1111); older sets go up to dimensions 1111, 3900, 5600,
@@ -21,11 +24,20 @@ completeness: >
 short_description: "Primitive polynomials and initial direction numbers for Sobol sequences up to dimension 21201, chosen for good two-dimensional projections"
 authors:
   - name: Stephen Joe
+    orcid: "https://orcid.org/0000-0002-7652-9205"
   - name: Frances Y. Kuo
     homepage: "https://web.maths.unsw.edu.au/~fkuo/"
+    orcid: "https://orcid.org/0000-0003-2123-6971"
 companion_papers:
   - "10.1137/070709359"
   - "10.1145/641876.641879"
+tags:
+  - "quasi-Monte Carlo"
+  - "low-discrepancy sequences"
+  - "quasirandom sequences"
+  - "primitive polynomials"
+  - "Property A"
+  - "t-value"
 badges:
   - citable
   - versioned

@@ -4,6 +4,8 @@ location: "https://gap-packages.github.io/sonata/"
 title: "SONATA: System of nearrings and their applications"
 area:
   - rings and algebras
+msc:
+  - "16Y30"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,20 +16,30 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/sonata"
-last_checked: 2026-12-17
+version: "2.9.8"
+version_date: 2026-07-29
+changelog: "https://github.com/gap-packages/sonata/blob/master/CHANGES.md"
+last_checked: 2026-12-18
 completeness: >
   All nearrings up to order 15 and all nearrings with identity up to order 31.
 short_description: "GAP package for finite nearrings with a library of all nearrings of order up to 15 and all nearrings with identity of order up to 31"
 authors:
   - name: Erhard Aichinger
     homepage: "https://www.jku.at/institut-fuer-algebra/team/erhard-aichinger/"
+    orcid: "https://orcid.org/0000-0001-8998-4138"
   - name: Franz Binder
     homepage: "http://www.algebra.uni-linz.ac.at/~xbx/"
   - name: Jürgen Ecker
     homepage: "http://research.fh-ooe.at/en/staff/113"
   - name: Peter Mayr
     homepage: "https://www.colorado.edu/math/peter-mayr"
+    orcid: "https://orcid.org/0000-0003-1163-313X"
   - name: Christof Nöbauer
+tags:
+  - "near-rings"
+  - "Frobenius groups"
+  - "fixed-point-free automorphisms"
+  - "endomorphisms"
 badges:
   - citable
   - versioned

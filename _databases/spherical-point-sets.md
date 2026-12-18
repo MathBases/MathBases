@@ -5,6 +5,9 @@ title: "Interpolation and Cubature on the Sphere"
 area:
   - metric geometry
   - numerical analysis
+msc:
+  - "65D32"
+  - "65D05"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,13 +15,23 @@ access:
 format:
   - plain text
 verification: heuristic
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Point sets on the sphere S^2 for polynomial interpolation and cubature: maximum determinant (extremal) points, minimum energy points, and efficient and symmetric spherical t-designs."
 authors:
   - name: Robert Womersley
-    homepage: "http://www.maths.unsw.edu.au/~rsw"
+    homepage: "https://web.maths.unsw.edu.au/~rsw/"
+    orcid: "https://orcid.org/0000-0002-1271-6001"
 companion_papers:
   - "1709.01624"
+  - "10.1023/B:ACOM.0000016428.25905.da"
+tags:
+  - "spherical t-designs"
+  - "Fekete points"
+  - "maximum determinant points"
+  - "minimum energy points"
+  - "Lebesgue constant"
+  - "mesh norm"
 badges:
   - downloadable2
   - content_documentation2

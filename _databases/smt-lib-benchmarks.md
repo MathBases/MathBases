@@ -4,24 +4,51 @@ location: "https://smt-lib.org/benchmarks.shtml"
 title: "SMT-LIB benchmark library"
 area:
   - logic
+msc:
+  - "03B70"
+  - "68V15"
 kind: dataset
 compiled_by: community
 access:
   - download
+license: "other"
+license_note: "Each benchmark carries its own licence; the Zenodo deposits are CC-BY-4.0 as collections."
 size: 8049914148
 is_compressed: true
+version: "2026"
+version_date: 2026-12-04
+changelog: "https://zenodo.org/communities/smt-lib"
 start_date: 2002
 mirrors:
   - "https://doi.org/10.5281/zenodo.24841427"
   - "https://doi.org/10.5281/zenodo.24842359"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The standard library of Satisfiability Modulo Theories benchmarks in the SMT-LIB language, released yearly on Zenodo."
 authors:
   - name: Clark Barrett
+    homepage: "https://theory.stanford.edu/~barrett/"
+    orcid: "https://orcid.org/0000-0002-9522-3084"
   - name: Pascal Fontaine
+    orcid: "https://orcid.org/0000-0003-4700-6031"
   - name: Cesare Tinelli
+    homepage: "https://homepage.divms.uiowa.edu/~tinelli/"
+    orcid: "https://orcid.org/0000-0002-6726-775X"
+  - name: "Aina Niemetz"
+    homepage: "https://cs.stanford.edu/~niemetz/"
+    orcid: "https://orcid.org/0000-0003-2600-5283"
+  - name: "Mathias Preiner"
+    homepage: "https://cs.stanford.edu/~preiner/"
+    orcid: "https://orcid.org/0000-0002-7142-6258"
+  - name: "Hans-Jörg Schurr"
+    homepage: "https://team.inria.fr/veridis/schurr/"
+    orcid: "https://orcid.org/0000-0002-0829-5056"
 references:
   - paper: "Clark Barrett, Aaron Stump and Cesare Tinelli. The SMT-LIB Standard - Version 2.0. Proceedings of the 8th International Workshop on Satisfiability Modulo Theories, Edinburgh, 2010."
+tags:
+  - "satisfiability modulo theories"
+  - "SMT solvers"
+  - "SMT-COMP"
+  - "StarExec"
 badges:
   - citable3
   - versioned

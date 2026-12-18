@@ -32,7 +32,7 @@ short_description: "S and T matrices (modular data) of the Drinfeld centers Z(Ve
 authors:
   - name: Angus Gruen
     orcid: "https://orcid.org/0000-0003-0284-009X"
-  - name: Scott Morrison
+  - name: Kim Morrison
     homepage: "https://tqft.net/"
     orcid: "https://orcid.org/0000-0003-4918-4552"
 companion_papers:
@@ -57,7 +57,7 @@ badges:
 
 Modular data (the S and T matrices) of the modular tensor categories Z(Vec_G^ω), the Drinfeld
 centers of the pointed fusion categories Vec_G^ω, computed with GAP code written for Angus Gruen's
-2017 ANU honours thesis (supervised by Scott Morrison) and the paper of Gruen and Morrison. The
+2017 ANU honours thesis (supervised by Kim Morrison) and the paper of Gruen and Morrison. The
 thesis and paper derive the formulas for the modular data from the representation category of the
 quasi-Hopf algebra D^ω G; the code uses Galois symmetries of the S and T matrices.
 

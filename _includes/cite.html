@@ -11,7 +11,10 @@
       </div>
     {%- endfor -%}
     {%- if cites.first.generated -%}
-      <p class="ds-cite-note">Built from this entry's details, as the database lists no paper or DOI to cite.</p>
+      {%- assign badge_list = page.badges | join: " " -%}
+      <p class="ds-cite-note">Built from this entry's details, which record no paper or DOI to cite.
+        {%- if badge_list contains "citable" %} The database gives its own recommended citation: see <a href="{{ page.location }}">its site</a>.{% endif -%}
+      </p>
     {%- endif -%}
   </section>
   <script>

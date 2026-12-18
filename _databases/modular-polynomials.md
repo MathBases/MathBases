@@ -20,7 +20,7 @@ companion_papers:
   - arxiv: "1001.0402"
     doi: 10.1090/S0025-5718-2011-02508-1
     authors: Bröker, Lauter, Sutherland
-    year: 2011
+    year: 2012
     title: Modular polynomials via isogeny volcanoes
     published_in: Mathematics of Computation 81(278), 1201-1231
   - arxiv: "1301.5672"

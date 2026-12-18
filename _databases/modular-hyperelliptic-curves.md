@@ -16,7 +16,7 @@ companion_papers:
   - arxiv: "math/0105232"
     doi: 10.1090/S0025-5718-02-01458-8
     authors: González-Jiménez, González
-    year: 2002
+    year: 2003
     title: Modular curves of genus 2
     published_in: Mathematics of Computation 72(241), 397-418
   - arxiv: "math/0211394"

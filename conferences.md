@@ -12,7 +12,7 @@ The following conferences are focused on mathematical databases generally, rathe
       <th>Name</th>
       <th>Dates</th>
       <th>Location</th>
-      <th>Abstract deadline</th>
+      <th>Submission deadline</th>
     </tr>
   </thead>
   <tbody>
@@ -44,7 +44,7 @@ The following conferences are focused on mathematical databases generally, rathe
             {%- endif %}
           </td>
           <td>{{ c.location }}</td>
-          <td>{%- if c.abstract_deadline -%}{{ c.abstract_deadline | date: "%B %e, %Y" }}{%- endif -%}</td>
+          <td>{%- if c.abstract_deadline -%}{{ c.abstract_deadline | date: "%B %e, %Y" }} (abstract){%- elsif c.paper_deadline -%}{{ c.paper_deadline | date: "%B %e, %Y" }} (full paper){%- endif -%}</td>
         </tr>
       {%- endif -%}
     {%- endfor -%}

@@ -208,9 +208,11 @@ presets:
     filters:
       kind: [dataset, collection, record table]
       audience: [research]
+      status: [active, static]
   - label: Plus reference works
     filters:
       kind: [dataset, collection, record table, knowledge base, gallery]
       audience: [research, education]
+      status: [active, static]
   - label: Everything
     filters: {}

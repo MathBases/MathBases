@@ -5,6 +5,10 @@ title: "A complete catalog of the 5,472,730,538 essentially different 9×9 Sudok
 ascii_name: "A complete catalog of the 5,472,730,538 essentially different 9x9 Sudoku grids"
 area:
   - combinatorics
+msc:
+  - "05B15"
+  - "05A15"
+  - "00A08"
 kind: dataset
 compiled_by: computed
 audience:
@@ -20,8 +24,11 @@ num_objects: 5472730538
 size: 1470000000
 is_compressed: true
 code_location: "https://github.com/sraaphorst/sudoku-generation"
+doi: 10.5281/zenodo.25162189
+version: "v1"
+version_date: 2026-12-13
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   One canonical representative of every equivalence class of completed 9×9
   Sudoku grids under band, row, stack and column permutations, transposition
@@ -32,6 +39,12 @@ authors:
     orcid: "https://orcid.org/0000-0002-5805-703X"
 references:
   - doi: 10.5281/zenodo.25166959
+tags:
+  - "Latin squares"
+  - "canonical forms"
+  - "equivalence classes"
+  - "automorphism groups"
+  - "combinatorial designs"
 badges:
   - citable2
   - versioned

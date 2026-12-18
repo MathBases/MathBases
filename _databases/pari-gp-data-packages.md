@@ -4,6 +4,8 @@ location: "https://pari.math.u-bordeaux.fr/packages.html"
 title: "PARI/GP optional data packages"
 area:
   - number theory
+msc:
+  - "11Y"
 kind: collection
 compiled_by: computed
 access:
@@ -14,7 +16,7 @@ format:
   - PARI/GP
 license: GPL-2.0-or-later
 num_datasets: 6
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Optional data packages for PARI/GP: Cremona's elliptic curve data, the GALPOL database, modular polynomials for SEA point counting, the Bordeaux number field tables, and data for polgalois and nflist."
 authors:
   - name: The PARI Group
@@ -27,6 +29,15 @@ related:
     relation: overlaps
   - id: cremona-ecdata
     relation: overlaps
+tags:
+  - "elldata"
+  - "galpol"
+  - "seadata"
+  - "nftables"
+  - "galdata"
+  - "nflistdata"
+  - "modular polynomials"
+  - "Cremona tables"
 badges:
   - versioned
   - downloadable2

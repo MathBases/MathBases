@@ -5,6 +5,8 @@ title: "History of elliptic curve rank records (Dujella)"
 area:
   - number theory
   - history and overview
+msc:
+  - "11G05"
 kind: record table
 compiled_by: curated
 format:
@@ -14,11 +16,20 @@ related:
     relation: overlaps
   - id: elliptic-curve-rank-leaderboard
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Chronological table of record lower bounds for the rank of an elliptic curve over Q, from Billing's rank 3 in 1938 to rank 32 in 2026, with the record curves."
 authors:
   - name: Andrej Dujella
     homepage: "https://web.math.pmf.unizg.hr/~duje/"
+    orcid: "https://orcid.org/0000-0001-6867-5811"
+references:
+  - arxiv: "0709.2908"
+tags:
+  - "Mordell-Weil group"
+  - "Mordell's theorem"
+  - "Mazur's theorem"
+  - "torsion group"
+  - "high rank"
 badges:
   - content_documentation
   - provenance2

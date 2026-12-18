@@ -6,16 +6,30 @@ area:
   - combinatorics
   - probability
   - number theory
+msc:
+  - "00A08"
+  - "05A15"
+  - "60C05"
 kind: collection
 compiled_by: computed
 audience:
   - recreational
 format:
   - HTML
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A personal site with computed enumerations and probabilities for games, puzzles and small problems in graph theory and number theory."
 authors:
   - name: Bill Butler
+    homepage: "http://www.durangobill.com/"
+tags:
+  - "N-queens"
+  - "peg solitaire"
+  - "Euler bricks"
+  - "taxicab numbers"
+  - "Beal's conjecture"
+  - "poker"
+  - "lottery"
+  - "graph enumeration"
 ---
 
 Alongside pages on geology and other topics, this personal site has a mathematics section of computed

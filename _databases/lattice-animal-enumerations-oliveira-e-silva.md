@@ -5,18 +5,31 @@ title: "Animal Enumerations on Regular Tilings (Oliveira e Silva)"
 area:
   - combinatorics
   - mathematical physics
+msc:
+  - "05B50"
+  - "82B41"
 kind: record table
 compiled_by: computed
 format:
   - HTML
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Counts of polyominoes of area up to 28, fixed and free, classified by symmetry and by number of holes."
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"
+    orcid: "https://orcid.org/0000-0002-8878-3219"
 related:
   - id: lattice-animal-enumerations
     relation: overlaps
+tags:
+  - "polyominoes"
+  - "lattice animals"
+  - "free polyominoes"
+  - "fixed polyominoes"
+  - "holes"
+  - "chirality"
+  - "percolation"
+  - "Redelmeier algorithm"
 badges:
   - content_documentation2
   - provenance

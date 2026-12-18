@@ -1,25 +1,37 @@
 ---
 id: poor-yuen-paramodular-cusp-forms-website
-location: "http://math.lfc.edu/~yuen/paramodular/"
+location: "http://www.siegelmodularforms.org/pages/degree2/paramodular-wt2-prime/"
 title: "The Paramodular Forms Website"
 area:
   - number theory
+msc:
+  - "11F46"
+  - "11F50"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
   - plain text
   - Mathematica
-accessible: false
 mirrors:
   - "https://web.archive.org/web/20250418130402/http://math.lfc.edu/~yuen/paramodular/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Computations of weight 2 paramodular cusp forms of prime level below 600, with proofs of the absence of nonlifts and Fourier coefficients of nonlift candidates."
 authors:
   - name: David S. Yuen
+    homepage: "http://yuen.siegelmodularforms.org/"
   - name: Cris Poor
+    homepage: "https://faculty.fordham.edu/poor/"
+    orcid: "https://orcid.org/0000-0002-2290-8947"
 companion_papers:
   - "0912.0049"
+tags:
+  - "Siegel modular forms"
+  - "nonlifts"
+  - "Gritsenko lifts"
+  - "Fourier coefficients"
+  - "theta blocks"
+  - "paramodular conjecture"
 badges:
   - content_documentation
   - provenance2
@@ -36,7 +48,7 @@ in an appendix to the paper. Each level page records the Gritsenko lifts, the di
 weight 4 spaces and the theta blocks and quadratic forms used; an Excel table comments on all the
 calculations.
 
-A second section gives some Fourier coefficients of paramodular newforms of weight 2 and levels
-249, 295 and 713, as Mathematica files. The host math.lfc.edu no longer serves the site; the
-Wayback Machine holds the index pages and the pages and coefficient files of the nonlift levels,
-but not many of the other level pages or the Excel table.
+The site has moved from math.lfc.edu to siegelmodularforms.org, which also hosts a sequel
+project. The old site had a second section with some Fourier coefficients of paramodular newforms
+of weight 2 and levels 249, 295 and 713, as Mathematica files; the new site does not carry it, and
+the Wayback Machine copy of the old address is listed as a mirror.

@@ -5,16 +5,31 @@ title: "Integral point sets"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C10"
+  - "51K05"
 kind: record table
 compiled_by: computed
 format:
   - HTML
 num_datasets: 4
+start_date: 2005-07
 end_date: 2005
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tables of upper and lower bounds on the minimum diameter of n-point integral point sets in m-dimensional Euclidean space, plain, in semi-general and in general position, and counts of integral simplices."
 authors:
   - name: Sascha Kurz
+    homepage: "https://www.wm.uni-bayreuth.de/de/team/kurz_sascha/index.php"
+    orcid: "https://orcid.org/0000-0003-4597-2041"
+references:
+  - arxiv: "0804.1296"
+tags:
+  - "integral distances"
+  - "minimum diameter"
+  - "semi-general position"
+  - "general position"
+  - "integral simplices"
+  - "Euclidean space"
 badges:
   - content_documentation
 ---

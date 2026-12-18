@@ -5,6 +5,9 @@ title: "Tropical Moduli Data"
 area:
   - algebraic geometry
   - combinatorics
+msc:
+  - "14T15"
+  - "14H10"
 kind: collection
 compiled_by: computed
 access:
@@ -17,24 +20,38 @@ size: 52603904
 num_datasets: 3
 code_location: "https://github.com/micjoswig/TropicalModuliData"
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "polymake data and scripts for moduli spaces of tropical plane curves of genus 3 to 5 and related generalised cone complexes, organised by publication."
 authors:
   - name: Sarah Brodsky
+    orcid: "https://orcid.org/0000-0001-5731-2273"
   - name: Dominic Bunnett
-    homepage: "http://page.math.tu-berlin.de/~bunnett"
+    homepage: "https://dombunnett.github.io"
+    orcid: "https://orcid.org/0009-0007-6921-3177"
   - name: Holger Eble
     homepage: "http://page.math.tu-berlin.de/~eble"
   - name: Michael Joswig
     homepage: "http://page.math.tu-berlin.de/~joswig"
+    orcid: "https://orcid.org/0000-0002-4974-9659"
   - name: Julian Pfeifle
     homepage: "https://mat.upc.edu/en/people/julian.pfeifle/"
+    orcid: "https://orcid.org/0000-0001-9777-2602"
   - name: Ayush Kumar Tewari
     homepage: "https://sites.google.com/view/ayushkumartewari/home"
+    orcid: "https://orcid.org/0000-0002-3494-2691"
 companion_papers:
   - "1409.4395"
   - "2002.02270"
   - "2101.07316"
+tags:
+  - "tropical plane curves"
+  - "metric graphs"
+  - "stacky fans"
+  - "unimodular triangulations"
+  - "Newton polygons"
+  - "secondary fan"
+  - "cone complexes"
+  - "honeycomb curves"
 badges:
   - citable
   - downloadable2

@@ -5,6 +5,10 @@ title: "The List of Complete Intersection Calabi-Yau Three-Folds"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "14M10"
+  - "14J81"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,13 +19,21 @@ format:
   - plain text
   - Mathematica
 num_objects: 7890
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "The list of 7890 Calabi-Yau threefolds defined as complete intersections in products of projective spaces, as first compiled by Candelas, Dale, Lütken and Schimmrigk (1988)."
 short_description: "The 7890 complete intersection Calabi-Yau threefolds in products of projective spaces, with configuration matrices, Hodge numbers and Chern class data, and in the Mathematica version Braun's freely-acting symmetries."
+companion_papers:
+  - "10.1016/0550-3213(88)90352-5"
 references:
-  - paper: "P. Candelas, A. M. Dale, C. A. Lütken and R. Schimmrigk, Nucl. Phys. B298 (1988) 493"
-  - paper: "P. S. Green, T. Hübsch and C. A. Lütken, Class. Quant. Grav. 6 (1989) 105"
   - arxiv: "1003.3235"
+  - doi: 10.1088/0264-9381/6/2/006
+tags:
+  - "CICY"
+  - "Hodge numbers"
+  - "configuration matrix"
+  - "products of projective spaces"
+  - "freely acting symmetries"
+  - "Chern classes"
 badges:
   - downloadable2
   - content_documentation

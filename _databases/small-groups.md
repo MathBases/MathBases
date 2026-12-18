@@ -47,7 +47,7 @@ badge_evidence:
   content_documentation: "Manual describes the library organisation, how the groups were determined and the identification algorithms. https://github.com/gap-packages/smallgrp"
   completeness_guarantee: "README states which orders are covered completely and irredundantly (<=2000 except 1024, cubefree <=50000, p^7 ...). https://github.com/gap-packages/smallgrp"
   provenance: "Construction papers are listed for each order range (millennium project, cube-free, p^6, p^7, ...). http://www.icm.tu-bs.de/ag_algebra/software/small/"
-  data_validation: "Consistency tests (verify-indices.g, verify-idgroup-perm.g, count.tst) are published and run in CI. https://github.com/gap-packages/smallgrp/tree/master/tst"
+  data_validation: "CI runs the .tst suite, including count.tst; the heavier verify-indices.g and verify-idgroup-perm.g checks are published for manual execution. https://github.com/gap-packages/smallgrp/tree/master/tst"
   archived: "Complete copies are distributed with GAP and Magma and as GitHub releases, independent of the TU-BS page. https://github.com/gap-packages/smallgrp/releases"
   collaborative: "README directs bug reports to the GitHub issue tracker. https://github.com/gap-packages/smallgrp/issues"
 ---

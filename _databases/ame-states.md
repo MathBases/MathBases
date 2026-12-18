@@ -24,7 +24,7 @@ badges:
 badge_evidence:
   citable: "'How to cite' gives F. Huber and N. Wyderka, 'Table of AME states', with the site URL. https://huberfe.github.io/cite.html"
   content_documentation: "Explains AME(n,D) states, the table and the general constructions behind its entries. https://huberfe.github.io/constructions.html"
-  provenance: "Each of the 525 table cells carries its own literature references. https://huberfe.github.io/table.html"
+  provenance: "520 of the 525 cells carry literature references; cells also carry construction notes, such as Bell/GHZ states or propagation from another cell. https://huberfe.github.io/table.html"
   collaborative: "'Comments, corrections, and updates are welcome', with a contact page. https://huberfe.github.io/cite.html"
 ---
 

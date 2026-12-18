@@ -19,6 +19,7 @@ searchable: true
 short_description: Records for primes of different types
 completeness: "Aims to keep the 5000 largest known proven primes (currently at least 955,892 digits) plus primes of selected archivable forms meeting their own size thresholds; probable primes are excluded. Not claimed to be complete."
 badges:
+- versioned
 - downloadable2
 - has_code2
 - content_documentation2
@@ -27,6 +28,7 @@ badges:
 - data_validation2
 - collaborative2
 badge_evidence:
+  versioned: "The downloadable list is a dated snapshot: all.txt carries its generation timestamp in the header, and the download page gives its modification time. https://t5k.org/primes/download.php"
   downloadable: "Complete top-5000 list as plain text (all.txt) or zip (all.zip). https://t5k.org/primes/download.php"
   has_code: "The site's source, including the verification client pool run by cron, is on GitHub under GPL-3.0. https://github.com/t5kowner/t5k.org"
   content_documentation: "Glossary, FAQ and 'Proving Primality' pages define the prime forms and proof methods. https://t5k.org/glossary/"

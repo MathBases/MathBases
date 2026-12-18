@@ -4,6 +4,9 @@ location: "http://amicable.homepage.dk/tables.htm"
 title: "Known amicable pairs and aliquot cycles"
 area:
   - number theory
+msc:
+  - "11A25"
+  - "11Y55"
 kind: record table
 compiled_by: curated
 format:
@@ -23,6 +26,14 @@ authors:
 related:
   - id: amicable-pairs-list
     relation: overlaps
+tags:
+  - "amicable numbers"
+  - "sociable numbers"
+  - "perfect numbers"
+  - "unitary divisors"
+  - "infinitary divisors"
+  - "exponential divisors"
+  - "sum of divisors"
 badges:
   - content_documentation
   - completeness_guarantee2

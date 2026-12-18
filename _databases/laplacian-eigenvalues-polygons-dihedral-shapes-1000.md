@@ -5,6 +5,9 @@ title: "Laplacian eigenvalues of polygons and dihedral shapes to high precision"
 area:
   - spectral theory
   - numerical analysis
+msc:
+  - "65N25"
+  - "35P20"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,7 +18,7 @@ verification: heuristic
 license: other
 license_note: "arXiv non-exclusive distribution license; no reuse terms beyond that are stated."
 size: 2716171
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Lowest Dirichlet eigenvalue of the 649 regular n-gons with 12 <= n <= 660 (estimated 801 to 1051 correct digits);
   lowest nonzero Neumann eigenvalue among fully dihedrally symmetric eigenfunctions (not the first positive
@@ -25,11 +28,24 @@ completeness: >
 short_description: "Ancillary files of arXiv:2210.13229 with lowest Laplacian eigenvalues, among eigenfunctions with the full dihedral symmetry, of regular polygons, star polygons, smooth star shapes and hypocycloids to hundreds of digits, and fitted 1/n expansion coefficients."
 authors:
   - name: David Berghaus
+    orcid: "https://orcid.org/0000-0002-0740-154X"
   - name: Robert Stephen Jones
   - name: Hartmut Monien
+    orcid: "https://orcid.org/0000-0002-2046-4641"
   - name: Danylo Radchenko
+    homepage: "http://danrad.net"
+    orcid: "https://orcid.org/0000-0003-1457-6214"
 companion_papers:
   - "2210.13229"
+references:
+  - doi: 10.1007/s10444-024-10138-3
+tags:
+  - "Dirichlet eigenvalue"
+  - "Neumann eigenvalue"
+  - "star polygons"
+  - "hypocycloids"
+  - "method of particular solutions"
+  - "regular n-gons"
 badges:
   - citable
   - versioned

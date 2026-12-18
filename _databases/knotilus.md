@@ -4,6 +4,8 @@ location: "http://knotilus.math.uwo.ca/"
 title: "Knotilus"
 area:
   - geometric topology
+msc:
+  - "57K10"
 kind: tool
 compiled_by: computed
 accessible: false
@@ -19,6 +21,17 @@ authors:
   - name: Ralph Furmaniak
   - name: Peter de Vries
   - name: Bruce Fontaine
+companion_papers:
+  - "10.1142/S0218216504003044"
+  - "10.1142/S0218216504003056"
+  - "10.1142/S0218216504003068"
+tags:
+  - "alternating knots"
+  - "Dowker code"
+  - "Gauss code"
+  - "Rolfsen table"
+  - "Thistlethwaite numbers"
+  - "knot diagrams"
 badges:
   - has_labels
   - content_documentation

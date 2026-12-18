@@ -4,21 +4,34 @@ location: "https://konect.unamur.be/"
 title: "KONECT: the Koblenz Network Collection"
 area:
   - combinatorics
+msc:
+  - "05C82"
+  - "91D30"
 kind: collection
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 1326
 code_location: "https://github.com/kunegis/konect-extr"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "About 1,300 network datasets from many fields, each with computed graph statistics and plots, most with a file to download."
 authors:
   - name: Jérôme Kunegis
+companion_papers:
+  - "10.1145/2487788.2488173"
 references:
-  - paper: "Jérôme Kunegis. KONECT - The Koblenz Network Collection. Proc. Int. Conf. on World Wide Web Companion (2013), pp. 1343-1350."
   - url: "https://github.com/kunegis/konect-handbook"
+tags:
+  - "complex networks"
+  - "network science"
+  - "graph statistics"
+  - "social networks"
+  - "clustering coefficient"
+  - "degree distribution"
+  - "assortativity"
 badges:
   - citable
   - downloadable

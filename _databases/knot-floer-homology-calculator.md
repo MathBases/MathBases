@@ -4,19 +4,34 @@ location: "https://web.math.princeton.edu/~szabo/HFKcalc.html"
 title: "Knot Floer homology calculator"
 area:
   - geometric topology
+msc:
+  - "57K18"
+  - "57K10"
 kind: tool
 compiled_by: computed
 software:
   - Python
+license: "none"
 code_location: "https://web.math.princeton.edu/~szabo/ComputeHFKv3.zip"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Zoltán Szabó's C++ program computing knot Floer homology with coefficients mod p from a planar diagram code, a companion to Ozsváth and Szabó's work on bordered knot algebras."
 authors:
   - name: Zoltán Szabó
+    homepage: "https://web.math.princeton.edu/~szabo/"
+    orcid: "https://orcid.org/0009-0005-3680-0901"
 companion_papers:
   - "1707.00597"
+  - "1912.01657"
 references:
   - url: "https://github.com/3-manifolds/knot_floer_homology"
+tags:
+  - "HFK"
+  - "Heegaard Floer homology"
+  - "PD code"
+  - "Seifert genus"
+  - "tau invariant"
+  - "fibered knots"
+  - "L-space knots"
 badges:
   - cas_connection
   - has_code

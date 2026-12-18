@@ -4,6 +4,10 @@ location: "https://zenodo.org/records/16631322"
 title: "Knot Invariants Data"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K14"
+  - "57K18"
 compiled_by: computed
 access:
   - download
@@ -12,20 +16,39 @@ format:
 license: MIT
 size: 7100000000
 is_compressed: true
+doi: 10.5281/zenodo.16631321
+version: "v1"
+version_date: 2025-08-08
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "CSV tables of Alexander, Jones, HOMFLYPT and Theta polynomials, knot Floer homology and Khovanov homology for tabulated knots up to 17 crossings (HOMFLYPT and Theta up to 15)."
 authors:
   - name: Davide Gurnari
     orcid: "https://orcid.org/0000-0002-3668-8711"
+    homepage: "https://dgurnari.github.io/"
   - name: Paweł Dłotko
     orcid: "https://orcid.org/0000-0001-5352-3102"
+    homepage: "https://dioscuri-tda.org/members/pawel.html"
   - name: Radmila Sazdanovic
     orcid: "https://orcid.org/0000-0003-1321-1651"
+    homepage: "https://sazdanovic.wordpress.ncsu.edu/"
   - name: Dirk Schütz
+    homepage: "https://www.maths.dur.ac.uk/users/dirk.schuetz/"
+    orcid: "https://orcid.org/0000-0003-4520-5301"
   - name: Dror Bar-Natan
     orcid: "https://orcid.org/0000-0001-9549-9243"
+    homepage: "https://www.math.toronto.edu/drorbn/"
   - name: Roland van der Veen
+    homepage: "https://www.rug.nl/staff/r.i.van.der.veen/"
+tags:
+  - "Alexander polynomial"
+  - "Jones polynomial"
+  - "HOMFLYPT polynomial"
+  - "Theta polynomial"
+  - "Khovanov homology"
+  - "knot Floer homology"
+  - "crossing number"
+  - "signature"
 badges:
   - citable2
   - versioned

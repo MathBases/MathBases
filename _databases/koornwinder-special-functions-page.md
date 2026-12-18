@@ -4,13 +4,27 @@ location: "https://staff.fnwi.uva.nl/t.h.koornwinder/specfun/"
 title: "Special functions (Tom Koornwinder's links page)"
 area:
   - classical analysis and ODEs
+msc:
+  - "33-00"
+  - "33C45"
+  - "33D45"
 kind: link list
 compiled_by: curated
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Tom Koornwinder's curated page of links to special-function handbooks, formula collections, Askey-scheme material and online tools."
 authors:
   - name: Tom H. Koornwinder
     homepage: "https://staff.fnwi.uva.nl/t.h.koornwinder/"
+    orcid: "https://orcid.org/0000-0001-6541-4499"
+tags:
+  - "orthogonal polynomials"
+  - "Askey scheme"
+  - "hypergeometric orthogonal polynomials"
+  - "q-analogues"
+  - "Macdonald polynomials"
+  - "DLMF"
+  - "Abramowitz and Stegun"
 ---
 
 A page of annotated links on special functions and orthogonal polynomials, maintained by Tom

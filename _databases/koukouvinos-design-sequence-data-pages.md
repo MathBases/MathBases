@@ -5,6 +5,10 @@ title: "Designs (Koukouvinos)"
 area:
   - combinatorics
   - statistics
+msc:
+  - "05B20"
+  - "62K05"
+  - "05B05"
 kind: collection
 compiled_by: curated
 access:
@@ -12,10 +16,21 @@ access:
 format:
   - plain text
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Christos Koukouvinos's pages of combinatorial matrices, sequences and experimental designs: Hadamard, conference, weighing, Williamson and good matrices, base and Golay sequences, D-optimal, Plackett-Burman and supersaturated designs."
 authors:
   - name: Christos Koukouvinos
+    homepage: "http://www.math.ntua.gr/~ckoukouv/"
+tags:
+  - "Hadamard matrices"
+  - "conference matrices"
+  - "weighing matrices"
+  - "Williamson matrices"
+  - "Golay sequences"
+  - "D-optimal designs"
+  - "supersaturated designs"
+  - "base sequences"
 badges:
   - downloadable
   - content_documentation

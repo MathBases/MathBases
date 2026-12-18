@@ -4,22 +4,42 @@ location: "https://web.math.utk.edu/~mthistle/knotscape.html"
 title: "Knotscape"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K14"
+  - "57K32"
 kind: tool
 compiled_by: computed
 access:
   - download
+license: "none"
 end_date: 1999
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Jim Hoste and Morwen Thistlethwaite's interactive program giving access to their tables of prime knots up to 16 crossings, with knot identification and computation of polynomial and hyperbolic invariants."
 authors:
   - name: Jim Hoste
+    homepage: "https://pzacad.pitzer.edu/~jhoste/"
   - name: Morwen Thistlethwaite
     homepage: "https://web.math.utk.edu/~mthistle/"
+    orcid: "https://orcid.org/0000-0003-4890-0123"
 references:
   - url: "https://pzacad.pitzer.edu/~jhoste/HosteWebPages/kntscp.html"
 related:
   - id: snappy-census-manifolds
     relation: overlaps
+version: "1.01"
+version_date: 1999-05-20
+companion_papers:
+  - "10.1007/BF03025227"
+tags:
+  - "Hoste-Thistlethwaite tables"
+  - "HOMFLY polynomial"
+  - "Kauffman polynomial"
+  - "Jones polynomial"
+  - "Alexander polynomial"
+  - "Dowker-Thistlethwaite code"
+  - "knot tables"
+  - "hyperbolic invariants"
 badges:
   - downloadable
 ---

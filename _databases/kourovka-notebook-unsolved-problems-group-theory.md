@@ -4,6 +4,9 @@ location: "https://arxiv.org/abs/1401.0300"
 title: "Unsolved Problems in Group Theory. The Kourovka Notebook"
 area:
   - group theory
+msc:
+  - "20-02"
+  - "00A27"
 kind: knowledge base
 compiled_by:
   - curated
@@ -14,12 +17,20 @@ format:
   - PDF
 license: other
 license_note: "Distributed under the arXiv non-exclusive license to distribute; no reuse terms are granted."
+version: "21st edition, v52"
+version_date: 2026-12-14
+changelog: "https://arxiv.org/abs/1401.0300"
 start_date: 1965
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Collection of open problems in group theory proposed by hundreds of mathematicians, published since 1965 and now in its 21st edition"
+contact_email: "khukhro@yahoo.co.uk"
 authors:
   - name: Evgeny Khukhro
+    orcid: "https://orcid.org/0000-0001-8276-0617"
   - name: Victor Mazurov
+tags:
+  - "open problems"
+  - "finite groups"
 badges:
   - citable
   - versioned

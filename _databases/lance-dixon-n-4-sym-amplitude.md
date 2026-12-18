@@ -4,6 +4,10 @@ location: "https://s3df.slac.stanford.edu/people/lance/Steinmann/"
 title: "Hexagon bootstrapping with Steinmann: computer-readable files for planar N=4 SYM amplitudes"
 area:
   - mathematical physics
+msc:
+  - "81T60"
+  - "81U20"
+  - "81T18"
 kind: collection
 compiled_by: computed
 access:
@@ -13,19 +17,35 @@ software:
 format:
   - Mathematica
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Computer-readable bases of hexagon and heptagon functions and the six- and seven-point MHV and NMHV amplitudes of planar N=4 super-Yang-Mills theory, as Mathematica and text files."
 authors:
   - name: Simon Caron-Huot
+    homepage: "https://www.physics.mcgill.ca/~schuot/"
+    orcid: "https://orcid.org/0000-0002-7005-9652"
   - name: Lance Dixon
+    homepage: "https://www.slac.stanford.edu/~lance/"
+    orcid: "https://orcid.org/0000-0003-4985-7518"
   - name: Andrew McLeod
+    orcid: "https://orcid.org/0000-0001-7685-2929"
   - name: Matt von Hippel
+    orcid: "https://orcid.org/0000-0002-6328-2936"
   - name: Yu-Ting Liu
 companion_papers:
   - "1609.00669"
   - "2007.12966"
 references:
   - url: "https://s3df.slac.stanford.edu/people/lance/hepfns/"
+tags:
+  - "scattering amplitudes"
+  - "super-Yang-Mills"
+  - "hexagon functions"
+  - "heptagon functions"
+  - "Steinmann relations"
+  - "multiple polylogarithms"
+  - "MHV"
+  - "remainder function"
 badges:
   - downloadable2
   - cas_connection

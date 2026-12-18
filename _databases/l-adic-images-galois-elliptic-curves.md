@@ -7,6 +7,10 @@ area:
   - number theory
   - algebraic geometry
   - group theory
+msc:
+  - "11G05"
+  - "11F80"
+  - "14G35"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,14 +22,27 @@ format:
   - plain text
 license: MIT
 start_date: 2021
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma code and data for the classification of ℓ-adic images of Galois for elliptic curves over Q: open subgroups of GL(2,Z_ℓ), models of modular curves, point counts, Jacobian decompositions and rational point searches."
 authors:
   - name: Jeremy Rouse
+    homepage: "https://users.wfu.edu/rouseja/"
+    orcid: "https://orcid.org/0009-0001-0452-7411"
   - name: Andrew V. Sutherland
+    homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
   - name: David Zureick-Brown
+    homepage: "https://dmzb.github.io/"
 companion_papers:
   - "2106.11141"
+tags:
+  - "modular curves"
+  - "Galois representations"
+  - "open subgroups"
+  - "rational points"
+  - "canonical models"
+  - "isogeny decomposition"
+  - "Jacobians"
 badges:
   - citable
   - downloadable2

@@ -4,6 +4,9 @@ location: "http://www.mayhematics.com/t/t.htm"
 title: "Knight's Tour Notes"
 area:
   - combinatorics
+msc:
+  - "05C45"
+  - "00A08"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -13,11 +16,20 @@ access:
 format:
   - HTML
   - PDF
+license: "none"
 start_date: 2000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "George Jelliss's notes on the history, theory and enumeration of knight's tours and related chessboard paths, with catalogues of tours on boards of many shapes, including all 8x8 magic knight's tours."
+contact_email: "george.jelliss@btinternet.com"
 authors:
   - name: George Jelliss
+    homepage: "http://www.mayhematics.com/"
+tags:
+  - "magic tours"
+  - "leapers"
+  - "chessboard"
+  - "figured tours"
+  - "Hamiltonian paths"
 badges:
   - content_documentation
   - provenance

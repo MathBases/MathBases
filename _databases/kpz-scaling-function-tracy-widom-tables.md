@@ -5,6 +5,10 @@ title: "Exact scaling functions for one-dimensional stationary KPZ growth: table
 area:
   - probability
   - mathematical physics
+msc:
+  - "82C44"
+  - "33E17"
+  - "60B20"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,16 +18,28 @@ software:
 format:
   - plain text
 verification: heuristic
+license: "none"
 num_datasets: 7
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "High-precision tables of the Hastings-McLeod solution of Painlevé II, the GUE and GOE Tracy-Widom distributions, the Baik-Rains distribution F_0 and the stationary KPZ scaling function g(y)."
 authors:
   - name: Michael Prähofer
+    orcid: "https://orcid.org/0000-0002-5289-7898"
   - name: Herbert Spohn
+    homepage: "https://www-m5.ma.tum.de/Allgemeines/HerbertSpohn"
 companion_papers:
   - "cond-mat/0212519"
 references:
   - url: "https://www-m5.ma.tum.de/KPZ/"
+tags:
+  - "Tracy-Widom distribution"
+  - "Painlevé II"
+  - "Hastings-McLeod solution"
+  - "Baik-Rains distribution"
+  - "Kardar-Parisi-Zhang"
+  - "polynuclear growth model"
+  - "GUE"
+  - "GOE"
 badges:
   - downloadable3
   - cas_connection

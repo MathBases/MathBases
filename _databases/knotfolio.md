@@ -4,6 +4,10 @@ location: "https://knotfol.io/"
 title: "KnotFolio"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K12"
+  - "57K14"
 kind: tool
 compiled_by: computed
 audience:
@@ -15,13 +19,27 @@ code_location: "https://github.com/kmill/knotfolio"
 start_date: 2019
 authors:
   - name: Kyle Miller
+    homepage: "https://kmill.github.io/"
+    orcid: "https://orcid.org/0000-0001-7400-5304"
 related:
   - id: knot-invariants
     relation: derived from
   - id: linkinfo-table-link-invariants
     relation: derived from
-last_checked: 2026-12-17
+version: "2023-06-19"
+version_date: 2023-06-19
+changelog: "https://knotfol.io/versions.html"
+last_checked: 2026-12-18
 short_description: "A browser tool for drawing knot and link diagrams, or importing pictures of them, that computes invariants and identifies the knot against KnotInfo and LinkInfo."
+contact_email: "kymiller@ucsc.edu"
+tags:
+  - "virtual knots"
+  - "PD code"
+  - "Jones polynomial"
+  - "Conway potential"
+  - "arrow polynomial"
+  - "knot identification"
+  - "KnotInfo"
 badges:
   - versioned2
   - has_license2

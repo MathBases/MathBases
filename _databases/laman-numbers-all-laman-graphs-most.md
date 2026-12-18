@@ -5,6 +5,10 @@ title: "The number of realizations of all Laman graphs with at most 12 vertices"
 area:
   - combinatorics
   - algebraic geometry
+msc:
+  - "52C25"
+  - "05C30"
+  - "14T15"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +18,9 @@ license: CC-BY-NC-4.0
 size: 346500000
 is_compressed: true
 code_location: "https://doi.org/10.5281/zenodo.1245506"
+doi: 10.5281/zenodo.1245516
 start_date: 2018
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All Laman (minimally rigid) graphs with at most 12 vertices.
 short_description: "All Laman (minimally rigid) graphs with at most 12 vertices together with their Laman numbers, the numbers of complex realizations."
@@ -28,11 +33,20 @@ authors:
     orcid: "https://orcid.org/0000-0001-7421-8115"
   - name: Christoph Koutschan
     orcid: "https://orcid.org/0000-0003-1135-3082"
+    homepage: "https://www.oeaw.ac.at/ricam/staff/Christoph-Koutschan"
   - name: Niels Lubbes
+    homepage: "http://nielslubbes.com"
+    orcid: "https://orcid.org/0000-0001-7018-2725"
   - name: Josef Schicho
     orcid: "https://orcid.org/0000-0002-5556-4001"
+    homepage: "https://www.risc.jku.at/home/jschicho/"
 companion_papers:
   - "1701.05500"
+tags:
+  - "minimally rigid graphs"
+  - "rigidity"
+  - "graph realization"
+  - "Laman numbers"
 badges:
   - citable2
   - downloadable2

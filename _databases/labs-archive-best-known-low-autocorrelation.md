@@ -5,6 +5,9 @@ title: "A GitHub Archive for Solvers and Solutions of the labs problem"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94A55"
+  - "90C27"
 kind: record table
 compiled_by: computed
 access:
@@ -16,14 +19,26 @@ start_date: 2016
 related:
   - id: low-autocorrelation-binary-sequences-records-optimal
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Best known skew-symmetric solutions of the low autocorrelation binary sequence problem, with their energies and merit factors, together with the solvers that found them."
 authors:
   - name: Borko Bošković
+    homepage: "http://labraj.feri.um.si/en/Borko"
+    orcid: "https://orcid.org/0000-0002-7595-2845"
   - name: Franc Brglez
   - name: Janez Brest
+    homepage: "http://labraj.feri.um.si/en/Janez_Brest"
+    orcid: "https://orcid.org/0000-0001-5864-3533"
 companion_papers:
   - "1406.5301"
+tags:
+  - "low autocorrelation binary sequences"
+  - "merit factor"
+  - "aperiodic autocorrelation"
+  - "Bernasconi model"
+  - "Ising spin"
+  - "skew-symmetric sequences"
+  - "best-known values"
 badges:
   - citable
   - versioned

@@ -5,6 +5,8 @@ title: "Undergraduate mathematics in mathlib"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
 kind: knowledge base
 compiled_by: community
 audience:
@@ -16,11 +18,17 @@ format:
   - YAML
   - HTML
 license: Apache-2.0
+code_location: "https://github.com/leanprover-community/mathlib4/blob/master/docs/undergrad.yaml"
 authors:
   - name: Lean community
     type: organization
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Topic-by-topic maps of which undergraduate and broader mathematical notions are formalized in Lean's mathlib, each linked to its declaration."
+tags:
+  - "formalization"
+  - "curriculum"
+  - "agrégation"
+  - "formal proofs"
 badges:
   - downloadable2
   - fm_connection

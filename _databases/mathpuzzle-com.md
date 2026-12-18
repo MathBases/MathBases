@@ -4,14 +4,26 @@ location: "https://www.mathpuzzle.com/"
 title: "MathPuzzle.com"
 area:
   - combinatorics
+msc:
+  - "00A08"
 kind: collection
 compiled_by: curated
 audience:
   - recreational
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Ed Pegg Jr.'s recreational mathematics site: news pages archived from 2000, his Math Games columns, topic pages on puzzles and monthly Mathematical Games talks."
 authors:
   - name: Ed Pegg Jr.
+    homepage: "https://community.wolfram.com/u/edp"
+tags:
+  - "recreational mathematics"
+  - "Math Games"
+  - "mathematical games"
+  - "polyominoes"
+  - "dissections"
+  - "tilings"
+  - "unit-distance graphs"
 badges:
   - content_documentation
 ---

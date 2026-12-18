@@ -5,6 +5,9 @@ title: "Matrix Market"
 area:
   - linear algebra
   - numerical analysis
+msc:
+  - "65F50"
+  - "65F"
 kind: collection
 compiled_by: curated
 access:
@@ -15,26 +18,45 @@ software:
 format:
   - Matrix Market
   - plain text
+license: "none"
 searchable: true
 num_objects: 482
 start_date: 1996
 related:
   - id: suitesparse-matrix-collection
     relation: overlaps
-last_checked: 2026-12-17
+mirrors:
+  - "http://phase.hpcc.jp/mirrors/MatrixMarket/"
+last_checked: 2026-12-18
 short_description: "NIST repository of test matrices for numerical linear algebra, with 482 matrices and 25 matrix generators from the Harwell-Boeing, SPARSKIT and NEP collections and other sources."
 contact_email: matrixmarket@nist.gov
 authors:
   - name: Ronald Boisvert
+    homepage: "https://www.nist.gov/people/ronald-f-boisvert"
+    orcid: "https://orcid.org/0000-0002-4445-1044"
   - name: Roldan Pozo
+    homepage: "https://math.nist.gov/~RPozo/"
+    orcid: "https://orcid.org/0000-0002-6239-8726"
   - name: Karin Remington
   - name: Bruce Miller
+    homepage: "https://www.nist.gov/people/bruce-r-miller"
+    orcid: "https://orcid.org/0000-0002-2300-0367"
   - name: Robert Lipman
   - name: Richard Barrett
   - name: Jack Dongarra
+    homepage: "https://netlib.org/utk/people/JackDongarra/"
+    orcid: "https://orcid.org/0000-0003-3247-1782"
+companion_papers:
+  - "10.1007/978-1-5041-2940-4_9"
 references:
-  - paper: "R. Boisvert, R. Pozo, K. Remington, R. Barrett, J. Dongarra. Matrix Market: a web resource for test matrix collections. In The Quality of Numerical Software: Assessment and Enhancement (R. Boisvert, ed.), Chapman and Hall, London, 1997, pp. 125-137."
-  - paper: "R. Boisvert, R. Pozo, K. Remington. The Matrix Market Exchange Formats: Initial Design. NIST Internal Report NISTIR 5935, December 1996."
+  - doi: 10.6028/NIST.IR.5935
+tags:
+  - "sparse matrices"
+  - "test matrices"
+  - "Harwell-Boeing"
+  - "SPARSKIT"
+  - "matrix generators"
+  - "NIST"
 badges:
   - downloadable
   - has_code

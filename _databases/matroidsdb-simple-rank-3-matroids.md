@@ -5,25 +5,45 @@ title: "MatroidsDB: simple rank 3 matroids"
 area:
   - combinatorics
   - algebraic geometry
+msc:
+  - "05B35"
+  - "52C35"
+  - "32S22"
 compiled_by: computed
 access:
   - search
   - API
 software:
   - GAP
+license: "none"
 searchable: true
 code_location: "https://github.com/homalg-project/MatroidGeneration"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All non-isomorphic simple matroids of rank 3 with at most 14 atoms whose characteristic polynomial splits (integrally), per arXiv:1907.01073."
 short_description: "Read-only ArangoDB collection of all simple rank 3 matroids with at most 14 atoms and splitting characteristic polynomial, with representability, moduli spaces, freeness properties, Tutte polynomials and automorphism groups."
 authors:
   - name: Mohamed Barakat
+    homepage: "https://mohamed-barakat.github.io/"
+    orcid: "https://orcid.org/0000-0003-3642-4190"
   - name: Reimer Behrends
   - name: Christopher Jefferson
+    homepage: "https://www.st-andrews.ac.uk/computer-science/people/caj21"
+    orcid: "https://orcid.org/0000-0003-2979-5989"
   - name: Lukas Kühne
+    homepage: "https://www.math.uni-bielefeld.de/~lkuehne/"
+    orcid: "https://orcid.org/0000-0001-6393-5610"
   - name: Martin Leuner
 companion_papers:
   - "1907.01073"
+tags:
+  - "Terao's freeness conjecture"
+  - "hyperplane arrangements"
+  - "free arrangements"
+  - "Tutte polynomial"
+  - "characteristic polynomial"
+  - "moduli spaces"
+  - "representability"
+  - "inductively free"
 badges:
   - has_labels
   - has_api

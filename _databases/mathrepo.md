@@ -6,6 +6,9 @@ area:
   - algebraic geometry
   - commutative algebra
   - statistics
+msc:
+  - "14Q"
+  - "13P"
 kind: collection
 compiled_by: curated
 access:
@@ -17,12 +20,18 @@ software:
   - SageMath
   - Mathematica
   - Magma
+license: "other"
+license_note: "Each contribution chooses its own licence, stated on its subpage; open permissive licences are recommended."
+code_location: "https://gitlab.mis.mpg.de/rok/mathrepo/"
 start_date: 2017
 contact_email: mathrepo@mis.mpg.de
 companion_papers:
   - "2202.04022"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The Max Planck Institute for Mathematics in the Sciences' repository of research data, code and supplementary computations for papers, mostly from its nonlinear algebra group."
+tags:
+  - "nonlinear algebra"
+  - "supplementary material"
 badges:
   - content_documentation
   - provenance

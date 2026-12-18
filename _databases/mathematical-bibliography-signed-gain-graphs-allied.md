@@ -4,6 +4,10 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS8"
 title: "A Mathematical Bibliography of Signed and Gain Graphs and Allied Areas"
 area:
   - combinatorics
+msc:
+  - "05C22"
+  - "05B35"
+  - "05-00"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -12,20 +16,36 @@ format:
   - PDF
 license: CC-BY-4.0
 start_date: 1998
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Annotated bibliography of the mathematical literature on signed graphs, gain graphs, biased graphs and related structures."
 authors:
   - name: Thomas Zaslavsky
+    homepage: "https://people.math.binghamton.edu/zaslav/"
+    orcid: "https://orcid.org/0000-0003-0851-7963"
 companion_papers:
   - "10.37236/29"
 related:
   - id: electronic-journal-combinatorics-dynamic-surveys
     relation: part of
+version: "9"
+version_date: 2018-12-21
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS8/versions"
+mirrors:
+  - "https://people.math.binghamton.edu/zaslav/Bsg/index.html"
 completeness: >
   A selection by stated principles: works with mathematical content in which signed graphs or gain
   graphs appear, or in which balance of circles plays a role, plus a few representative applied papers.
   Binary clutters, postman theory, two-graphs, qualitative matrix theory and knot theory are covered
   only selectively.
+tags:
+  - "signed graphs"
+  - "biased graphs"
+  - "bidirected graphs"
+  - "Dowling lattices"
+  - "balance"
+  - "frustration index"
+  - "signless Laplacian"
+  - "correlation clustering"
 badges:
   - citable
   - versioned

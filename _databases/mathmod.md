@@ -5,16 +5,29 @@ title: MathMod
 area:
   - differential geometry
   - algebraic geometry
+msc:
+  - "53A05"
+  - "14Q10"
 kind: tool
 compiled_by: curated
 access:
   - download
 format:
   - JSON
-last_checked: 2026-12-17
+license: "GPL-2.0-or-later"
+version: "13.0"
+version_date: 2025-10-28
+changelog: "https://github.com/parisolab/mathmod/releases"
+last_checked: 2026-12-18
 short_description: "Program for plotting implicit and parametric surfaces, with a built-in collection of scripted mathematical surface models."
 authors:
   - name: Abderrahman Taha
+tags:
+  - "implicit surfaces"
+  - "parametric surfaces"
+  - "isosurfaces"
+  - "visualization"
+  - "3D models"
 badges:
   - versioned
   - downloadable

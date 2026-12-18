@@ -6,6 +6,10 @@ area:
   - logic
   - group theory
   - rings and algebras
+msc:
+  - "68V20"
+  - "03B35"
+  - "20D"
 kind: collection
 compiled_by: community
 access:
@@ -14,9 +18,24 @@ software:
   - Rocq
 verification: formally verified
 code_location: "https://github.com/math-comp/math-comp"
+version: "2.6.0"
+version_date: 2026-07-10
+changelog: "https://github.com/math-comp/math-comp/blob/master/CHANGELOG.md"
 contact_email: mathcomp-dev@inria.fr
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Libraries of formalized mathematics for the Rocq prover, written in SSReflect, behind the formal proofs of the Four Color and Odd Order theorems."
+companion_papers:
+  - "10.1007/978-3-642-39634-2_14"
+references:
+  - doi: 10.5281/zenodo.3999478
+tags:
+  - "MathComp"
+  - "SSReflect"
+  - "odd order theorem"
+  - "Feit-Thompson theorem"
+  - "four color theorem"
+  - "finite groups"
+  - "formal proofs"
 badges:
   - versioned2
   - downloadable2

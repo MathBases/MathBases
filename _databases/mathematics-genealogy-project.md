@@ -4,6 +4,8 @@ location: "https://www.mathgenealogy.org/"
 title: "Mathematics Genealogy Project"
 area:
   - history and overview
+msc:
+  - "01A"
 kind: dataset
 compiled_by:
   - curated
@@ -13,9 +15,10 @@ audience:
   - education
 access:
   - search
+license: "none"
 searchable: true
 num_objects: 342528
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Aims to list every individual who has received a doctorate in mathematics, taken in an inclusive sense
   (mathematics education, statistics, computer science and operations research included); no completeness
@@ -23,7 +26,18 @@ completeness: >
 short_description: "Records of people holding doctorates in mathematics, with degree, university, year, dissertation title and advisors, linked into advisor-student trees."
 authors:
   - name: Mitchel T. Keller
+    orcid: "https://orcid.org/0000-0003-1102-6102"
   - name: Harry B. Coonce
+references:
+  - url: "http://www.ams.org/notices/200708/tx070801002p.pdf"
+tags:
+  - "PhD"
+  - "doctorates"
+  - "advisors"
+  - "dissertations"
+  - "academic genealogy"
+  - "mathematical ancestry"
+  - "MGP"
 badges:
   - content_documentation
   - schema

@@ -5,20 +5,32 @@ title: "MathDataHub"
 area:
   - combinatorics
   - group theory
+msc:
+  - "20D"
+  - "05C"
 kind: collection
 compiled_by: computed
 access:
   - search
   - API
+license: "none"
 searchable: true
 num_objects: 12255338
 num_datasets: 6
 code_location: "https://github.com/MathHubInfo/mhd"
 authors:
   - name: Katja Berčič
+    homepage: "https://katja.not.si/"
+    orcid: "https://orcid.org/0000-0002-6678-8975"
   - name: Michael Kohlhase
+    homepage: "https://kwarc.info/people/mkohlhase/"
+    orcid: "https://orcid.org/0000-0002-9859-6337"
   - name: Florian Rabe
+    homepage: "https://kwarc.info/people/frabe/"
+    orcid: "https://orcid.org/0000-0003-3040-3655"
   - name: Tom Wiesing
+    homepage: "https://tkw01536.de/"
+    orcid: "https://orcid.org/0009-0002-7392-0556"
 related:
   - id: small-groups
     relation: overlaps
@@ -26,8 +38,19 @@ related:
     relation: overlaps
   - id: regular-maps-hypermaps-polytopes
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Hosting and searchable interface, from the KWARC group at FAU Erlangen-Nürnberg, for imported mathematical datasets with typed schemas and provenance."
+companion_papers:
+  - "10.1007/978-3-030-23250-4_3"
+tags:
+  - "FAIR"
+  - "small groups"
+  - "vertex-transitive graphs"
+  - "maniplexes"
+  - "regular polyhedra"
+  - "additive bases"
+  - "lattices"
+  - "MathHub"
 badges:
   - has_api
   - content_documentation

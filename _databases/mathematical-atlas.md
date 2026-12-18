@@ -5,6 +5,9 @@ title: "Mathematical Atlas: A Gateway to Mathematics"
 area:
   - general mathematics
   - history and overview
+msc:
+  - "00A20"
+  - "01A"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -20,6 +23,10 @@ last_checked: 2026-12-17
 short_description: "Dave Rusin's collection of short articles and archived expositions on the areas of modern mathematics, indexed by the Mathematics Subject Classification."
 authors:
   - name: Dave Rusin
+tags:
+  - "Mathematics Subject Classification"
+  - "MSC"
+  - "MathMap"
 ---
 
 A collection of short articles introducing the areas of modern mathematics, with pointers to further

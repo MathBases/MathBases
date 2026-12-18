@@ -4,16 +4,27 @@ location: "https://github.com/gmou3/matroid-generator"
 title: "matroid-generator"
 area:
   - combinatorics
+msc:
+  - "05B35"
+  - "68R05"
 kind: tool
 compiled_by: computed
 code_location: "https://github.com/gmou3/matroid-generator"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "C++ program that generates all non-isomorphic matroids of a given rank on a given number of elements, used to complete the generation of all matroids on 10 elements."
 authors:
   - name: Giorgos Mousa
 companion_papers:
   - "2612.14521"
+references:
+  - doi: 10.1007/s00454-011-9388-y
+tags:
+  - "orderly algorithm"
+  - "single-element extensions"
+  - "modular cuts"
+  - "canonical form"
+  - "non-isomorphic"
 badges:
   - has_code2
   - content_documentation

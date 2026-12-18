@@ -6,6 +6,9 @@ area:
   - mathematical physics
   - numerical analysis
   - analysis of PDEs
+msc:
+  - "00A71"
+  - "68T30"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -20,25 +23,30 @@ num_objects: 2226
 code_location: "https://github.com/MaRDI4NFDI/MathModDB"
 mirrors:
   - "https://github.com/MaRDI4NFDI/MathModDB"
-  - "https://doi.org/10.5281/zenodo.22010129"
 related:
   - id: mardi-portal-knowledge-graph
     relation: part of
+doi: 10.5281/zenodo.14887874
+version: "2.0.0"
+version_date: 2026-08-05
+changelog: "https://github.com/MaRDI4NFDI/MathModDB/releases"
 companion_papers:
   - "2606.27933"
 references:
   - doi: 10.1007/978-3-031-81974-2_8
   - doi: 10.1007/978-3-031-65990-4_14
   - doi: 10.52825/cordi.v1i.255
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An ontology and knowledge graph of mathematical models, with their formulas, quantities, computational tasks and research problems, hosted on the MaRDI Portal."
 authors:
   - name: Aurela Shehu
     orcid: "https://orcid.org/0000-0002-1994-0612"
   - name: Björn Schembera
     orcid: "https://orcid.org/0000-0003-2860-6621"
+    homepage: "https://www.ians.uni-stuttgart.de/institute/team/Schembera-00001/"
   - name: Burkhard Schmidt
     orcid: "https://orcid.org/0000-0002-9658-499X"
+    homepage: "https://www.wias-berlin.de/people/schmidt/"
   - name: Christine Biedinger
     orcid: "https://orcid.org/0009-0002-5082-8386"
   - name: Jochen Fiedler
@@ -47,6 +55,15 @@ authors:
     orcid: "https://orcid.org/0000-0002-1919-1834"
   - name: Thomas Koprucki
     orcid: "https://orcid.org/0000-0001-6235-9412"
+    homepage: "https://www.wias-berlin.de/~koprucki/"
+tags:
+  - "mathematical models"
+  - "ontology"
+  - "knowledge graph"
+  - "MaRDI"
+  - "research problems"
+  - "computational tasks"
+  - "quantities"
 badges:
   - citable3
   - versioned

@@ -6,6 +6,9 @@ area:
   - rings and algebras
   - logic
   - category theory
+msc:
+  - "08B"
+  - "03G"
 kind: knowledge base
 compiled_by:
   - curated
@@ -16,13 +19,23 @@ format:
   - Markdown
 license: Apache-2.0
 start_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Collaborative database of classes of algebraic structures and related logics and categories, with definitions, examples, properties and counts of finite members."
 authors:
   - name: Peter Jipsen
+    homepage: "https://math.chapman.edu/~jipsen/"
+    orcid: "https://orcid.org/0000-0001-8608-808X"
 references:
   - url: "https://math.chapman.edu/~jipsen/structures/doku.php"
   - paper: "E. W. Kiss, L. Márki, P. Pröhle, W. Tholen. Categorical algebraic properties. A compendium on amalgamation, congruence extension, epimorphisms, residual smallness, and injectivity. Studia Sci. Math. Hungar. 18 (1982) 79-140."
+tags:
+  - "universal algebra"
+  - "varieties"
+  - "algebraic logic"
+  - "residuated lattices"
+  - "substructural logics"
+  - "amalgamation"
+  - "congruence properties"
 badges:
   - citable
   - versioned

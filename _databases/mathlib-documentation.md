@@ -5,6 +5,9 @@ title: "Mathlib (Lean 4) documentation"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "03B35"
 kind: collection
 compiled_by: community
 audience:
@@ -22,11 +25,20 @@ verification: formally verified
 license: Apache-2.0
 num_contributors: 772
 code_location: "https://github.com/leanprover-community/mathlib4"
+version: "v4.37.0"
+version_date: 2026-12-15
+changelog: "https://github.com/leanprover-community/mathlib4/releases"
 searchable: true
 companion_papers:
   - "1910.09336"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Browsable and searchable API documentation for mathlib, the Lean community's library of formalized mathematics, with about 143,000 definitions and 300,000 theorems."
+tags:
+  - "mathlib4"
+  - "formalization"
+  - "formal proofs"
+  - "proof assistant"
+  - "declarations"
 badges:
   - citable
   - downloadable2

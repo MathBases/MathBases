@@ -4,6 +4,9 @@ location: "https://etudes.ru/"
 title: "Mathematical Etudes"
 area:
   - mathematics education
+msc:
+  - "00A09"
+  - "97U"
 kind: gallery
 compiled_by: curated
 audience:
@@ -20,8 +23,17 @@ authors:
   - name: Roman Koksharov
   - name: Alexander Leshchinsky
   - name: Nikita Panyunin
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Animated films, physical models and short sketches illustrating classical and modern mathematical problems, from the Steklov Mathematical Institute."
+tags:
+  - "animations"
+  - "mathematical models"
+  - "popularization"
+  - "Möbius strip"
+  - "Chebyshev mechanisms"
+  - "polyhedra"
+  - "conic sections"
+  - "Steklov Institute"
 badges:
   - has_license
   - content_documentation

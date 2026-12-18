@@ -4,17 +4,28 @@ location: "https://mathdb.mathhub.info/"
 title: "MathDB: catalogue of mathematical datasets"
 area:
   - general mathematics
+msc:
+  - "00A20"
 kind: link list
 compiled_by: curated
 access:
   - API
 format:
   - JSON
+license: "none"
 num_objects: 85
-last_checked: 2026-12-17
+code_location: "https://github.com/MathHubInfo/MathDBDjango"
+last_checked: 2026-12-18
 short_description: "A catalogue of 85 collections of mathematical objects with authors, references, object counts and an assessment against the FAIR principles."
+authors:
+  - name: "Katja Berčič"
+    homepage: "https://katja.not.si/"
+    orcid: "https://orcid.org/0000-0002-6678-8975"
 references:
   - url: "https://github.com/MathHubInfo/Documentation/wiki/Math-Databases"
+tags:
+  - "FAIR"
+  - "MathHub"
 badges:
   - content_documentation
 ---

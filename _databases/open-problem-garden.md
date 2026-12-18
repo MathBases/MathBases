@@ -1,6 +1,6 @@
 ---
 id: open-problem-garden
-location: "http://www.openproblemgarden.org/"
+location: "https://www.openproblemgarden.org/"
 title: "Open Problem Garden"
 area:
   - combinatorics

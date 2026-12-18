@@ -45,6 +45,6 @@ badges:
 - collaborative
 ---
 
-A database of graded rings in algebraic geometry, including classifications of toric varieties, polarised K3 surfaces, and Fano 3-folds and 4-folds.
+A database of graded rings in algebraic geometry, including classifications of toric varieties, polarised K3 surfaces, and Fano 3-folds and 4-folds. Much of the data was computed with Magma, and some with PALP, polymake and LattE.
 
 The papers to cite depend on the collection used: each collection's search page lists them, and the site asks that the database itself be referenced as well.

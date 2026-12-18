@@ -5,15 +5,20 @@ title: "SafeCurves: choosing safe curves for elliptic-curve cryptography"
 area:
   - number theory
   - information theory
+msc:
+  - "94A60"
+  - "11T71"
+  - "14G50"
 kind: dataset
 compiled_by: computed
 software:
   - SageMath
 format:
   - HTML
+license: "none"
 num_objects: 20
 code_location: "https://safecurves.cr.yp.to/verify.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tables checking 20 standard and proposed elliptic curves for cryptography against security criteria on their parameters, the ECDLP and implementation safety."
 authors:
   - name: Daniel J. Bernstein
@@ -23,6 +28,15 @@ authors:
 related:
   - id: standard-curve-database
     relation: overlaps
+tags:
+  - "ECDLP"
+  - "discrete logarithm"
+  - "ECC"
+  - "Curve25519"
+  - "NIST P-256"
+  - "twist security"
+  - "Edwards curves"
+  - "Montgomery ladder"
 badges:
   - citable
   - has_code

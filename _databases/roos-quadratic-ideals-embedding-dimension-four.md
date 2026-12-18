@@ -4,16 +4,22 @@ location: "https://macaulay2.com/doc/Macaulay2/share/doc/Macaulay2/QuadraticIdea
 title: "QuadraticIdealExamplesByRoos: Roos's quadratic ideals of embedding dimension four"
 area:
   - commutative algebra
+msc:
+  - "13D03"
+  - "13P20"
 kind: dataset
 compiled_by: curated
 software:
   - Macaulay2
 format:
   - Macaulay2
+license: "GPL-2.0-or-later"
 num_objects: 83
 code_location: "https://github.com/Macaulay2/M2/blob/stable/M2/Macaulay2/packages/QuadraticIdealExamplesByRoos.m2"
+version: "0.1"
+version_date: 2023-06
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The 83 known cases of bi-graded Poincare series of quadratic ideals of embedding dimension four in
   characteristic zero from the Main Theorem and Tables 3-7 of Roos (2016).
@@ -22,13 +28,23 @@ authors:
   - name: Jan-Erik Roos
   - name: David Eisenbud
   - name: Michael Perlman
+    orcid: "https://orcid.org/0000-0002-8970-1801"
   - name: Ritvik Ramkumar
+    orcid: "https://orcid.org/0000-0003-0255-4763"
   - name: Deepak Sireeshan
   - name: Aleksandra Sobieska
+    orcid: "https://orcid.org/0000-0002-1150-3725"
   - name: Teresa Yu
   - name: Jacob Zoromski
+    homepage: "https://jzoromski.github.io/"
+    orcid: "https://orcid.org/0009-0000-5008-3164"
 companion_papers:
   - "10.1016/j.jalgebra.2016.06.033"
+tags:
+  - "Poincaré series"
+  - "Koszul complex"
+  - "toric ideals"
+  - "local rings"
 badges:
   - citable
   - versioned

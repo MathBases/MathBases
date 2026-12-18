@@ -4,6 +4,9 @@ location: "https://rulebasedintegration.org/testProblems.html"
 title: "Rubi integration test suite"
 area:
   - classical analysis and ODEs
+msc:
+  - "26A36"
+  - "68W30"
 kind: dataset
 compiled_by: curated
 access:
@@ -20,12 +23,19 @@ mirrors:
   - "https://github.com/RuleBasedIntegration/MapleSyntaxTestSuite"
   - "https://github.com/RuleBasedIntegration/MaximaSyntaxTestSuite"
   - "https://github.com/RuleBasedIntegration/AxiomSyntaxTestSuite"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Over 72,000 indefinite-integration problems with optimal antiderivatives, in Mathematica, Maple, Maxima and Axiom syntax."
 authors:
   - name: Albert D. Rich
+    orcid: "https://orcid.org/0000-0002-0792-2775"
 companion_papers:
   - "10.21105/joss.01073"
+tags:
+  - "symbolic integration"
+  - "antiderivatives"
+  - "indefinite integrals"
+  - "computer algebra"
+  - "benchmark"
 badges:
   - downloadable2
   - cas_connection2

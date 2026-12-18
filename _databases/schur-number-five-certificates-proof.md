@@ -5,6 +5,9 @@ title: "Schur Number Five: Certificates and Proof"
 area:
   - combinatorics
   - logic
+msc:
+  - "05D10"
+  - "68R07"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,13 +15,21 @@ access:
 format:
   - plain text
 verification: proven
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "SAT encodings, backdoors and proof files for the result that the Schur number S(5) is 160."
 authors:
   - name: Marijn J. H. Heule
-    homepage: "http://www.cs.utexas.edu/~marijn/"
+    homepage: "https://www.cs.cmu.edu/~mheule/"
+    orcid: "https://orcid.org/0000-0002-5587-8801"
 companion_papers:
   - "1711.08076"
+tags:
+  - "Ramsey theory"
+  - "SAT"
+  - "DRAT"
+  - "cube-and-conquer"
+  - "sum-free sets"
 badges:
   - downloadable
   - has_code

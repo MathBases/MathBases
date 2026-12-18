@@ -4,6 +4,8 @@ location: "https://documents.uow.edu.au/~jennie/hadamard.html"
 title: "Library of Hadamard Matrices (Seberry)"
 area:
   - combinatorics
+msc:
+  - "05B20"
 kind: dataset
 compiled_by: curated
 access:
@@ -11,16 +13,26 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 end_date: 2001
 related:
   - id: hadamard-matrices-orders-16-36
     relation: overlaps
   - id: library-hadamard-matrices
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Hadamard matrices of orders 16 to 36 from known constructions and other researchers, with conjectures on the numbers of inequivalent matrices of orders 32 and 36."
+contact_email: "j.seberry@uow.edu.au"
 authors:
   - name: Jennifer Seberry
+    homepage: "https://documents.uow.edu.au/~jennie/"
+tags:
+  - "Paley construction"
+  - "Sylvester construction"
+  - "regular Hadamard matrices"
+  - "Bush-type"
+  - "two-graphs"
+  - "difference sets"
 badges:
   - downloadable
   - provenance2

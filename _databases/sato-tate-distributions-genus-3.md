@@ -6,27 +6,44 @@ area:
   - number theory
   - algebraic geometry
   - group theory
+msc:
+  - "11M50"
+  - "11G10"
+  - "11G20"
 kind: gallery
 compiled_by: computed
 format:
   - HTML
   - images
+license: "none"
 num_objects: 410
 related:
   - id: lmfdb
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 410 Sato-Tate groups of abelian threefolds (33 maximal, 14 minimal), following the
   classification previewed in the companion paper.
 short_description: "The 410 Sato-Tate groups of abelian threefolds, each with distribution plots of the Frobenius traces a1 to a3 and moment data."
 authors:
   - name: Francesc Fité
+    homepage: "https://www.ub.edu/nt/ffite/"
+    orcid: "https://orcid.org/0000-0002-9402-0728"
   - name: Kiran S. Kedlaya
+    homepage: "https://kskedlaya.org/"
+    orcid: "https://orcid.org/0000-0001-8700-8758"
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1911.02071"
+  - "2106.13759"
+tags:
+  - "Sato-Tate groups"
+  - "abelian threefolds"
+  - "genus 3 curves"
+  - "Frobenius traces"
+  - "moment sequences"
 badges:
   - has_labels2
   - content_documentation2

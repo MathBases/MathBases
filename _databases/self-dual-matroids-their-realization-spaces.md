@@ -5,6 +5,10 @@ title: "Self-dual matroids from canonical curves: realization spaces and data"
 area:
   - combinatorics
   - algebraic geometry
+msc:
+  - "05B35"
+  - "14H45"
+  - "14N20"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,7 +20,7 @@ format:
   - plain text
 license: MIT
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All non-uniform self-dual matroids of rank 4 on 8 elements and the 1041 non-uniform self-dual matroids
   of rank 5 on 10 elements. Groebner bases of realization spaces are given for all but 9 of the rank 5
@@ -28,13 +32,25 @@ related:
 short_description: "The self-dual matroids of rank 4 on 8 and rank 5 on 10 elements with Groebner bases of their realization and self-dual realization spaces, explicit self-dual point configurations over Q and number fields, genus 6 curves through them, and a census of matroids from graph curves of genus 4 to 7."
 authors:
   - name: Alheydis Geiger
+    orcid: "https://orcid.org/0009-0001-5843-3453"
   - name: Sachi Hashimoto
+    homepage: "https://www.colorado.edu/math/sachi-hashimoto"
+    orcid: "https://orcid.org/0000-0002-8936-5545"
   - name: Bernd Sturmfels
+    homepage: "https://math.berkeley.edu/~bernd/"
   - name: Raluca Vlad
+    orcid: "https://orcid.org/0009-0009-4410-5385"
 companion_papers:
   - "2212.05910"
 references:
   - url: "https://mathrepo.mis.mpg.de/selfdual/"
+tags:
+  - "self-dual Grassmannian"
+  - "graph curves"
+  - "Gröbner bases"
+  - "point configurations"
+  - "valuated matroids"
+  - "tropical geometry"
 badges:
   - downloadable2
   - cas_connection

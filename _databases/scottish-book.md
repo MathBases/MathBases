@@ -5,6 +5,9 @@ title: "The Scottish Book (Home Page of Stefan Banach)"
 area:
   - functional analysis
   - history and overview
+msc:
+  - "01A60"
+  - "46-03"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -14,12 +17,23 @@ access:
   - PDF
 format:
   - PDF
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20251205111729/http://kielich.amu.edu.pl/Stefan_Banach/e-scottish-book.html"
   - "https://web.archive.org/web/20260517193713/http://kielich.amu.edu.pl/Stefan_Banach/pdf/ks-szkocka/ks-szkocka3ang.pdf"
 last_checked: 2026-12-17
 short_description: "Scans of the Lwów Scottish Book manuscript and its English typescript, with a list of its 193 numbered problems by author and date."
+authors:
+  - name: "Adam Miranowicz"
+  - name: "Emilia Jakimowicz"
+references:
+  - doi: 10.1007/978-3-319-22897-6
+tags:
+  - "Lwów school"
+  - "open problems"
+  - "manuscript"
+  - "Księga Szkocka"
 badges:
   - has_labels
   - provenance

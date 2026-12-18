@@ -4,6 +4,9 @@ location: "https://satcompetition.github.io/"
 title: "SAT Competitions"
 area:
   - logic
+msc:
+  - "68R07"
+  - "03B05"
 kind: collection
 compiled_by: community
 access:
@@ -11,14 +14,25 @@ access:
 format:
   - plain text
   - PDF
+license: "none"
 start_date: 2002
 related:
   - id: global-benchmark-database
     relation: overlaps
   - id: satlib
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The pages of the annual International SAT Competitions, Races and Challenges since 2002, with their benchmark instances, solvers, proceedings and results."
+companion_papers:
+  - "10.1609/aimag.v33i1.2395"
+tags:
+  - "satisfiability"
+  - "SAT solvers"
+  - "CNF"
+  - "DIMACS"
+  - "SAT Race"
+  - "SAT Challenge"
+  - "benchmarks"
 badges:
   - downloadable
   - content_documentation

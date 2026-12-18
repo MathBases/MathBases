@@ -6,6 +6,9 @@ area:
   - combinatorics
   - representation theory
   - rings and algebras
+msc:
+  - "13F60"
+  - "16G20"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,12 +20,22 @@ format:
 size: 174280
 is_compressed: true
 code_location: "https://github.com/sagemath/sage/tree/develop/build/pkgs/database_mutation_class"
-last_checked: 2026-12-17
+version: "1.0"
+last_checked: 2026-12-18
 short_description: "An optional SageMath package containing all quivers in each exceptional mutation class, used to determine quiver mutation types."
 authors:
   - name: Christian Stump
+    homepage: "https://math.ruhr-uni-bochum.de/fakultaet/arbeitsbereiche/algebra/research-team-stump/team/prof-dr-christian-stump/"
+    orcid: "https://orcid.org/0000-0002-9271-8436"
 mirrors:
   - "https://mirrors.mit.edu/sage/spkg/upstream/database_mutation_class/database_mutation_class-1.0.tar.gz"
+companion_papers:
+  - "1102.4844"
+tags:
+  - "cluster algebras"
+  - "mutation type"
+  - "quiver mutation"
+  - "exceptional types"
 badges:
   - versioned
   - downloadable

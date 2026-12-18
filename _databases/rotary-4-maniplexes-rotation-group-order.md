@@ -5,6 +5,10 @@ title: "Rotary 4-maniplexes with rotation group of order at most 5000"
 area:
   - combinatorics
   - group theory
+msc:
+  - "52B15"
+  - "20B25"
+  - "05E18"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +19,11 @@ license: CC-BY-4.0
 num_datasets: 9
 size: 41800000000
 is_compressed: true
+doi: 10.5281/zenodo.19323532
+version: "1.1"
+version_date: 2026-07-01
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All rotary (regular or chiral) 4-maniplexes whose rotation group has order 5000 or less."
 short_description: "Permutation representations of the automorphism groups of all rotary 4-maniplexes whose rotation group has order at most 5000, split by orientability, chirality and polytopality."
 authors:
@@ -28,6 +35,15 @@ authors:
     orcid: "https://orcid.org/0000-0001-5028-3545"
   - name: Micael Toledo
     orcid: "https://orcid.org/0000-0002-9531-3506"
+references:
+  - arxiv: "2612.25478"
+tags:
+  - "abstract polytopes"
+  - "chiral polytopes"
+  - "regular polytopes"
+  - "maps"
+  - "Schläfli symbol"
+  - "automorphism groups"
 badges:
   - citable2
   - versioned

@@ -6,6 +6,9 @@ area:
   - combinatorics
   - mathematical physics
   - probability
+msc:
+  - "82B41"
+  - "05A15"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,18 +18,29 @@ format:
   - Maple
 software:
   - Maple
+license: "none"
 code_location: "https://github.com/IwanJensen/Self-avoiding-walks-and-polygons/tree/WCAS(H)"
 start_date: 2022
 authors:
   - name: Iwan Jensen
+    orcid: "https://orcid.org/0000-0001-6618-8470"
 related:
   - id: series-expansions-lattice-models
     relation: overlaps
 companion_papers:
   - "2208.06744"
   - "2207.09731"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Exact enumeration series for self-avoiding walks and polygons on the square, triangular, hexagonal and other lattices, including walks and polygons crossing a domain."
+tags:
+  - "SAW"
+  - "SAP"
+  - "square lattice"
+  - "triangular lattice"
+  - "hexagonal lattice"
+  - "radius of gyration"
+  - "end-to-end distance"
+  - "worms"
 badges:
   - downloadable2
   - has_code

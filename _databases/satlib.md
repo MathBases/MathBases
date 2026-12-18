@@ -5,26 +5,42 @@ title: "SATLIB - The Satisfiability Library"
 area:
   - logic
   - combinatorics
+msc:
+  - "68R07"
+  - "03B05"
 kind: collection
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
 end_date: 2005
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Library of SAT benchmark instances in DIMACS CNF format (random 3-SAT, SAT-encoded graph colouring, planning, quasigroup and other problems), with solvers and tools."
 authors:
   - name: Holger H. Hoos
+    orcid: "https://orcid.org/0000-0003-0629-0099"
   - name: Thomas Stützle
+    orcid: "https://orcid.org/0000-0002-5820-0473"
 related:
   - id: dimacs-implementation-challenges
     relation: overlaps
   - id: sat-competitions
     relation: overlaps
+version: "1.4.4"
+version_date: 2001-05-11
+changelog: "https://www.cs.ubc.ca/~hoos/SATLIB/history.html"
 references:
   - paper: "Holger H. Hoos and Thomas Stützle. SATLIB: An Online Resource for Research on SAT. In: I. P. Gent, H. v. Maaren, T. Walsh (eds.), SAT 2000, pp. 283-292, IOS Press, 2000."
   - url: "http://www.cs.ubc.ca/~hoos/Publ/sat2000-satlib.pdf"
+tags:
+  - "SAT"
+  - "CNF"
+  - "DIMACS"
+  - "random 3-SAT"
+  - "graph colouring"
+  - "benchmarks"
 badges:
   - citable
   - versioned

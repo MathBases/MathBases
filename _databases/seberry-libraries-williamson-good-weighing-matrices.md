@@ -4,6 +4,10 @@ location: "https://documents.uow.edu.au/~jennie/WILLIAMSON/williamson.html"
 title: "Seberry's libraries of Williamson, good, weighing matrices, SBIBDs and D-optimal designs"
 area:
   - combinatorics
+msc:
+  - "05B20"
+  - "05B05"
+  - "62K05"
 kind: collection
 compiled_by: curated
 access:
@@ -11,9 +15,10 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 start_date: 1999
 end_date: 2014
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Williamson matrices for odd m up to 63, exhaustive for the orders the page
   marks (for example 29 and 31, and 37, 39, 45 and 51 according to van
@@ -21,6 +26,7 @@ completeness: >
 short_description: "Lists of Williamson matrices, good matrices, weighing matrices, base sequences, SBIBDs and D-optimal designs, with counts of inequivalent Hadamard matrices."
 authors:
   - name: Jennifer Seberry
+    homepage: "https://documents.uow.edu.au/~jennie/"
   - name: Christos Koukouvinos
 references:
   - url: "https://documents.uow.edu.au/~jennie/good.html"
@@ -28,6 +34,12 @@ references:
   - url: "https://documents.uow.edu.au/~jennie/SBIBD.html"
   - url: "https://documents.uow.edu.au/~jennie/D-optimal.html"
   - url: "https://documents.uow.edu.au/~jennie/inequivalent.html"
+tags:
+  - "Hadamard matrices"
+  - "skew Hadamard matrices"
+  - "base sequences"
+  - "SBIBD"
+  - "block designs"
 badges:
   - content_documentation
   - completeness_guarantee

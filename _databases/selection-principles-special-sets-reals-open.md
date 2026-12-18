@@ -5,6 +5,10 @@ title: "Selection Principles and special sets of reals: Open problems"
 area:
   - general topology
   - logic
+msc:
+  - "54D20"
+  - "03E17"
+  - "54-02"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -13,15 +17,29 @@ format:
   - PDF
 license: other
 license_note: "Distributed under the arXiv non-exclusive license to distribute; no reuse terms are granted."
+version: "5"
+version_date: 2011-10-18
+changelog: "https://arxiv.org/abs/math/0609601"
 start_date: 2006
 end_date: 2011
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Survey of major open problems on selective properties, diagonalizations and covering properties of sets of reals."
 authors:
   - name: Boaz Tsaban
+    homepage: "https://u.math.biu.ac.il/~tsaban/"
+    orcid: "https://orcid.org/0000-0002-8677-6509"
 references:
   - doi: "10.1016/B978-044452208-5/50009-0"
   - arxiv: "math/0312182"
+tags:
+  - "Menger property"
+  - "Hurewicz property"
+  - "Rothberger property"
+  - "γ-sets"
+  - "strong measure zero"
+  - "covering properties"
+  - "diagonalizations"
+  - "cardinal characteristics"
 badges:
   - citable
   - versioned

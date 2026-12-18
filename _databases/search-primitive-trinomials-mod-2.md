@@ -4,6 +4,10 @@ location: "https://maths-people.anu.edu.au/~brent/trinom.html"
 title: "Search for primitive trinomials (mod 2)"
 area:
   - number theory
+msc:
+  - "11T06"
+  - "12E05"
+  - "94A55"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,7 +16,7 @@ format:
   - plain text
 verification: certified
 end_date: 2016
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   For every Mersenne exponent r in the summary table, up to r = 74207281, the
   primitive trinomials x^r + x^s + 1 over GF(2) with 0 < 2s < r are listed and
@@ -23,12 +27,20 @@ short_description: "Primitive trinomials x^r + x^s + 1 over GF(2) for Mersenne e
 authors:
   - name: Richard P. Brent
     homepage: "https://maths-people.anu.edu.au/~brent/"
+    orcid: "https://orcid.org/0000-0002-8495-7437"
   - name: Paul Zimmermann
     homepage: "http://www.loria.fr/~zimmerma/"
+    orcid: "https://orcid.org/0000-0003-0718-4458"
 companion_papers:
   - "1005.1967"
 references:
   - url: "https://maths-people.anu.edu.au/~brent/trinomlg.html"
+tags:
+  - "primitive polynomials"
+  - "irreducible polynomials"
+  - "Mersenne exponents"
+  - "GF(2)"
+  - "finite fields"
 badges:
   - downloadable2
   - has_code

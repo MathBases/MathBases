@@ -4,6 +4,9 @@ location: "https://rulebasedintegration.org/"
 title: "Rubi integration rules"
 area:
   - classical analysis and ODEs
+msc:
+  - "26A36"
+  - "68W30"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -22,16 +25,25 @@ code_location: "https://github.com/RuleBasedIntegration/Rubi"
 start_date: 2008
 mirrors:
   - "https://github.com/RuleBasedIntegration/IntegrationRules"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The over 6,700 indefinite-integration rules of the Rubi rule-based integrator, each with its formula and application conditions, organised as a decision tree on the form of the integrand."
 authors:
   - name: Albert D. Rich
+    orcid: "https://orcid.org/0000-0002-0792-2775"
   - name: Patrick Scheibe
+    orcid: "https://orcid.org/0000-0003-0361-9063"
   - name: Nasser M. Abbasi
+    orcid: "https://orcid.org/0000-0003-1333-1549"
 companion_papers:
   - "10.21105/joss.01073"
 references:
   - doi: "10.1145/2768577.2768649"
+tags:
+  - "symbolic integration"
+  - "antiderivatives"
+  - "indefinite integrals"
+  - "computer algebra"
+  - "Gradshteyn-Ryzhik"
 badges:
   - citable
   - versioned

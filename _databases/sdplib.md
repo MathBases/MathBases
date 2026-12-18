@@ -4,23 +4,38 @@ location: "http://euler.nmt.edu/~brian/sdplib/sdplib.html"
 title: SDPLIB
 area:
   - optimization and control
+msc:
+  - "90C22"
 kind: dataset
 compiled_by: curated
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 92
+version: "1.2"
+version_date: 1999-06
 mirrors:
   - "https://github.com/vsdp/SDPLIB"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Version 1.2 (June 1999): 92 problems; hinf37 was removed as identical to hinf9.
 short_description: "A library of 92 semidefinite programming test problems in SDPA sparse format, with optimal objective values."
 authors:
   - name: Brian Borchers
+    homepage: "http://euler.nmt.edu/~brian/"
+    orcid: "https://orcid.org/0000-0001-5370-5811"
 companion_papers:
   - "10.1080/10556789908805769"
+tags:
+  - "semidefinite programming"
+  - "SDP"
+  - "SDPA format"
+  - "max cut"
+  - "Lovász theta"
+  - "truss topology design"
+  - "test problems"
 badges:
   - citable
   - versioned2

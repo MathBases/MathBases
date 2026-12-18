@@ -6,6 +6,9 @@ ascii_name: "The Hales-Jewett Explorer and Certificate Archive"
 area:
   - combinatorics
   - number theory
+msc:
+  - "05D10"
+  - "11B25"
 license: "MIT"
 num_datasets: 4
 code_location:
@@ -15,17 +18,24 @@ code_location:
   - "https://github.com/ysmouhib/vdw-exact-research"
   - "https://github.com/ysmouhib/ramsey-bounds-repo"
   - "https://github.com/ysmouhib/hj-certificates"
+version: "2.18.0"
+version_date: 2026-12-14
+changelog: "https://github.com/ysmouhib/hj-vdw-reproducibility/releases"
 start_date: 2026
+last_checked: 2026-12-18
 searchable: true
 contact_email: ysmouhib@gmail.com
 short_description: "Interactive explorer and machine-checkable certificate archives for Hales–Jewett, van der Waerden, Gallai, Rado, and small Ramsey numbers."
 authors:
   - name: Younes Mouhib
     homepage: "https://ysmouhib.github.io/"
+    orcid: "https://orcid.org/0009-0009-4338-4933"
+companion_papers:
+  - "2606.22155"
+  - "2607.02226"
+  - "2611.22205"
+  - "2612.00469"
 references:
-  - arxiv: "2606.22155"
-  - arxiv: "2611.22205"
-  - arxiv: "2612.00469"
   - doi: 10.5281/zenodo.24297573
   - doi: 10.5281/zenodo.21537624
   - doi: 10.5281/zenodo.24861932
@@ -44,6 +54,9 @@ tags:
   - Hales-Jewett numbers
   - van der Waerden numbers
   - SAT certificates
+  - "Ramsey numbers"
+  - "Rado numbers"
+  - "combinatorial lines"
 badges:
   - has_license
   - downloadable

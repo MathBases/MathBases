@@ -4,6 +4,7 @@ authors:
   name: Charles Livingston
 - homepage: https://allisonhmoore.github.io
   name: Allison H. Moore
+  orcid: "https://orcid.org/0000-0002-3266-9601"
 id: knot-invariants
 location: https://knotinfo.org
 area:
@@ -25,11 +26,22 @@ related:
   relation: overlaps
 start_date: 2004
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
-- knot invariant
 - knot theory
+- "LinkInfo"
+- "Jones polynomial"
+- "Alexander polynomial"
+- "HOMFLY polynomial"
+- "Khovanov homology"
+- "unknotting number"
+- "hyperbolic volume"
 title: 'KnotInfo: Table of Knot Invariants'
+msc:
+- "57K10"
+- "57K14"
+- "57K18"
+license: "MIT"
 searchable: true
 badges:
 - citable

@@ -5,6 +5,10 @@ title: "GPT-Erdos"
 area:
   - number theory
   - combinatorics
+msc:
+  - "11"
+  - "05"
+  - "68V15"
 kind: knowledge base
 compiled_by: computed
 format:
@@ -17,7 +21,7 @@ related:
 code_location: "https://github.com/neelsomani/gpt-erdos"
 start_date: 2026
 date_added: 2026-02-02
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 completeness: >
   Contains candidate solutions and autoformalizations for Erdős problems produced
   via LLM-driven proof search (specifically GPT 5.2 Pro and Deep Research).
@@ -28,6 +32,13 @@ short_description: "A database of Erdős problems and candidate proofs generated
 authors:
   - name: Neel Somani
     homepage: "https://www.ocf.berkeley.edu/~neel/"
+tags:
+  - "Erdős problems"
+  - "autoformalization"
+  - "large language models"
+  - "LLM"
+  - "proof search"
+  - "benchmark"
 badges:
 - downloadable2
 - has_license2

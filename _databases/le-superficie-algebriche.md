@@ -5,7 +5,7 @@ title: "Le Superficie Algebriche"
 code_location: "https://github.com/superficie/superficie-algebriche"
 start_date: 2014
 date_added: 2024-06-25
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 completeness: >
   We include all minimal surfaces not of general type. In the case of surfaces of general type, there is a reasonable base collection, but there also still many entries missing.
 searchable: true
@@ -17,6 +17,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-0140-2824"
   - name: Johan Commelin
     homepage: https://math.commelin.net
+    orcid: "https://orcid.org/0009-0000-2025-9771"
 badges:
 - citable
 - versioned
@@ -28,6 +29,20 @@ badges:
 - collaborative2
 area:
 - algebraic geometry
+msc:
+  - "14J10"
+  - "14J29"
+version: "1.0.0"
+version_date: 2026-07-10
+tags:
+  - "algebraic surfaces"
+  - "Enriques-Kodaira classification"
+  - "Kodaira dimension"
+  - "Chern numbers"
+  - "Hodge diamond"
+  - "geography of surfaces"
+  - "surfaces of general type"
+  - "Betti numbers"
 ---
 
 This database visualizes the classification of minimal smooth compact complex algebraic surfaces.

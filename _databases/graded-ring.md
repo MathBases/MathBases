@@ -1,9 +1,11 @@
 ---
 authors:
-- homepage: http://www-staff.lboro.ac.uk/~magdb/
+- homepage: "https://warwick.ac.uk/fac/sci/maths/people/staff/brown/"
   name: Gavin Brown
-- homepage: http://magma.maths.usyd.edu.au/~kasprzyk/
+  orcid: "https://orcid.org/0000-0002-4087-5624"
+- homepage: "https://kasprzyk.work/"
   name: Alexander Kasprzyk
+  orcid: "https://orcid.org/0000-0003-2340-5257"
 id: graded-ring
 location: https://www.grdb.co.uk/
 num_contributors: 14
@@ -18,12 +20,28 @@ format:
 - plain text
 searchable: true
 date_added: 2023-12-06
-last_checked: 2026-12-16
-tags:
-- graded ring
+last_checked: 2026-12-18
 title: Graded Ring Database
 
+msc:
+- "14J45"
+- "14J28"
+- "14M25"
+changelog: "https://www.grdb.co.uk/Updates"
 completeness: "Covers several classifications of graded rings, including Fano 3-folds searchable by codimension, index and basket; the lists for Fano index above 2 are under construction and provisional. Not claimed to be complete."
+companion_papers:
+- "2201.07178"
+references:
+- doi: 10.5281/zenodo.5820338
+tags:
+- "Fano 3-folds"
+- "K3 surfaces"
+- "toric varieties"
+- "Calabi-Yau 3-folds"
+- "log del Pezzo surfaces"
+- "Hilbert series"
+- "weighted projective space"
+- "quantum periods"
 badges:
 - citable
 - downloadable

@@ -4,6 +4,8 @@ location: "http://www.research.ibm.com/people/s/shearer/grtab.html"
 title: "Table of Golomb rulers (Shearer)"
 area:
   - combinatorics
+msc:
+  - "05B10"
 kind: record table
 compiled_by: curated
 format:
@@ -19,6 +21,8 @@ completeness: >
 short_description: "James Shearer's table of the lengths of the shortest known Golomb rulers with up to 150 marks, with who found and who proved each value and the construction used."
 authors:
   - name: James B. Shearer
+tags:
+  - "Sidon sets"
 badges:
   - content_documentation
   - completeness_guarantee

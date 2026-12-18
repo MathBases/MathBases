@@ -4,22 +4,30 @@ location: "https://www.maths.gla.ac.uk/~es/symmdes/2designs.php"
 title: "Symmetric 2-designs (Spence)"
 area:
   - combinatorics
+msc:
+  - "05B05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 17
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Files of symmetric 2-(v,k,λ) designs for 16 parameter sets from 7-3-1 to 113-49-21, complete for several of them, as incidence matrices."
+contact_email: "ted@maths.gla.ac.uk"
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
   - "10.1016/S0012-365X(98)00205-2"
-references:
-  - paper: "M.-O. Pavcevic and E. Spence, Some new symmetric designs, J. Combin. Des. 7 (1999) 426-430."
+  - "10.1002/(SICI)1520-6610(1999)7:6<426::AID-JCD3>3.0.CO;2-P"
+tags:
+  - "Hadamard matrices"
+  - "incidence matrices"
+  - "automorphism group"
+  - "block designs"
 badges:
   - downloadable
   - completeness_guarantee

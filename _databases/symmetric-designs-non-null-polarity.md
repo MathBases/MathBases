@@ -4,17 +4,27 @@ location: "https://www.maths.gla.ac.uk/~es/polar/polarities.php"
 title: "Designs with a Polarity (Spence)"
 area:
   - combinatorics
+msc:
+  - "05B05"
+  - "05E30"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Examples of symmetric designs with a polarity having each possible number of absolute points, for the parameter sets (35,17,8), (36,15,6), (40,13,4), (45,12,3) and several others."
+contact_email: "ted@maths.gla.ac.uk"
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
+tags:
+  - "absolute points"
+  - "symmetric designs"
+  - "strongly regular graphs"
+  - "automorphism group"
 badges:
   - downloadable
   - content_documentation

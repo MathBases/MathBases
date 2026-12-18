@@ -5,12 +5,25 @@ title: "Table of bounds on three dimensional linear codes or (n,r) arcs in PG(2,
 area:
   - combinatorics
   - information theory
+msc:
+  - "51E21"
+  - "94B05"
+  - "94B65"
 kind: record table
 compiled_by: curated
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Largest known (n,r)-arcs in PG(2,q), equivalently longest linear [n,3,d] codes with n-d=r, for q up to 19 and r up to 18."
 authors:
   - name: Simeon Ball
+    homepage: "https://web.mat.upc.edu/simeon.michael.ball/"
+    orcid: "https://orcid.org/0000-0003-4845-2084"
+tags:
+  - "Griesmer bound"
+  - "projective plane"
+  - "finite geometry"
+  - "blocking sets"
+  - "minimum distance"
 badges:
   - content_documentation2
   - provenance2

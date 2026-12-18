@@ -4,6 +4,10 @@ location: "https://zenodo.org/records/21512666"
 title: "Supplementary computational material for \"A table of genus two handlebody-knots with seven crossings\""
 area:
   - geometric topology
+msc:
+  - "57K12"
+  - "57M15"
+  - "05C30"
 compiled_by: computed
 access:
   - download
@@ -17,9 +21,13 @@ size: 68800000
 is_compressed: true
 start_date: 2026
 code_location: "https://github.com/giove91/handlebody-knots-seven-crossings"
+doi: 10.5281/zenodo.21512665
+version: "1.0.0"
+version_date: 2026-07-23
+changelog: "https://github.com/giove91/handlebody-knots-seven-crossings/releases"
 mirrors:
   - "https://github.com/giove91/handlebody-knots-seven-crossings"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All genus two handlebody-knots with seven crossings up to mirror image; the 69 irreducible ones are HK7_1 to HK7_69."
 short_description: "Candidate lists, diagrams, invariants and machine-checkable equivalence proofs for the table of genus two handlebody-knots with seven crossings, with a Python checker."
 authors:
@@ -27,12 +35,19 @@ authors:
     orcid: "https://orcid.org/0000-0001-8110-8723"
   - name: Giovanni Paolini
     orcid: "https://orcid.org/0000-0002-3964-9101"
+    homepage: "https://www.giovannipaolini.org"
   - name: Maurizio Paolini
     orcid: "https://orcid.org/0000-0001-9703-5813"
+    homepage: "https://publicatt.unicatt.it/cris/rp/rp21631"
   - name: Yi-Sheng Wang
     orcid: "https://orcid.org/0000-0001-7006-9319"
 companion_papers:
   - "2511.12194"
+tags:
+  - "spatial graphs"
+  - "Reidemeister moves"
+  - "IH-move"
+  - "knotted handlebodies"
 badges:
   - citable2
   - versioned

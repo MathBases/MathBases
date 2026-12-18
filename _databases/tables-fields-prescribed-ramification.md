@@ -4,6 +4,10 @@ location: "https://numberfields.asu.edu/NumberFields/FieldTables/FieldTables.htm
 title: "Tables of Fields With Prescribed Ramification (NumberFields@home)"
 area:
   - number theory
+msc:
+  - "11R21"
+  - "11R32"
+  - "11Y40"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,7 +17,8 @@ software:
 format:
   - plain text
   - PARI/GP
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Unless a table says otherwise, for each degree and each finite set S of
   primes in the tables, every number field of that degree unramified outside S
@@ -23,6 +28,13 @@ short_description: "Complete lists of number fields of degree 3 to 10 unramified
 related:
   - id: lmfdb
     relation: feeds
+tags:
+  - "Galois group"
+  - "unramified"
+  - "sextics"
+  - "octics"
+  - "decics"
+  - "BOINC"
 badges:
   - downloadable2
   - content_documentation

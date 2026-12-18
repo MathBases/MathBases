@@ -4,6 +4,9 @@ location: "https://github.com/bgabrovsek/knotoids"
 title: "A table of knotoids in S^3 up to seven crossings"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K12"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,7 +18,7 @@ format:
   - PDF
 license: MIT
 num_objects: 427
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Complete classification of prime spherical knotoids up to six crossings,
   up to rotation and mirror image;
@@ -24,9 +27,19 @@ completeness: >
 short_description: "Classification of prime spherical knotoids up to seven crossings with their polynomial invariants, with the code that produced it."
 authors:
   - name: Boštjan Gabrovšek
+    orcid: "https://orcid.org/0000-0002-8272-5392"
   - name: Paolo Cavicchioli
+    orcid: "https://orcid.org/0000-0002-5082-146X"
 companion_papers:
   - "2603.06335"
+tags:
+  - "spherical knotoids"
+  - "Kauffman bracket"
+  - "arrow polynomial"
+  - "affine index polynomial"
+  - "mock Alexander polynomial"
+  - "Yamada polynomial"
+  - "Reidemeister moves"
 badges:
   - downloadable2
   - has_license2

@@ -4,10 +4,15 @@ location: "https://math.dartmouth.edu/~jvoight/nf-tables/index.html"
 title: "Tables of Totally Real Number Fields"
 area:
   - number theory
+msc:
+  - "11R80"
+  - "11R29"
+  - "11Y40"
 kind: dataset
 compiled_by: computed
 format:
   - plain text
+license: "none"
 num_datasets: 21
 accessible: false
 mirrors:
@@ -20,8 +25,12 @@ completeness: >
 short_description: "Lists of all totally real number fields of degree 2 to 9 with root discriminant below given bounds, plus 792 small totally real decic fields, as discriminant and defining polynomial."
 authors:
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
   - "0802.0194"
+tags:
+  - "root discriminant"
 badges:
   - content_documentation
   - schema

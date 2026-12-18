@@ -5,16 +5,26 @@ title: "Binary and Ternary Self-Dual Codes (Koukouvinos)"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B05"
+  - "94B65"
 kind: record table
 compiled_by: curated
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Two short tables of the highest known minimum distance, and the number of known codes attaining it, for binary self-dual codes of lengths 36 to 72 and ternary self-dual codes of lengths 36 to 72."
 authors:
   - name: Christos Koukouvinos
+    homepage: "http://www.math.ntua.gr/~ckoukouv/"
 references:
   - url: "http://www.math.ntua.gr/~ckoukouv/ternary_self-dual_codes.htm"
+tags:
+  - "extremal codes"
+  - "minimum weight"
+  - "Type I"
+  - "Type II"
 badges:
   - content_documentation
 ---

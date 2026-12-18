@@ -4,6 +4,9 @@ location: "http://www.cecm.sfu.ca/Pseudoprimes/"
 title: "Tables of pseudoprimes and related data (CECM / Feitsma)"
 area:
   - number theory
+msc:
+  - "11Y11"
+  - "11A51"
 kind: dataset
 compiled_by: computed
 access:

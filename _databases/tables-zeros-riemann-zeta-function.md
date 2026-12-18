@@ -4,6 +4,9 @@ location: "https://www-users.cse.umn.edu/~odlyzko/zeta_tables/index.html"
 title: "Tables of zeros of the Riemann zeta function (Odlyzko)"
 area:
   - number theory
+msc:
+  - "11M26"
+  - "11Y35"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,14 +15,18 @@ software:
   - SageMath
 format:
   - plain text
+license: "none"
 num_datasets: 6
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The first 2,001,052 zeros of the Riemann zeta function, the first 100 to over 1000 digits, and blocks of 10^4 zeros beyond the 10^12th, 10^21st and 10^22nd zeros."
 authors:
   - name: Andrew Odlyzko
     homepage: "https://www-users.cse.umn.edu/~odlyzko/"
 references:
   - url: "https://doc.sagemath.org/html/en/reference/databases/sage/databases/odlyzko.html"
+tags:
+  - "Riemann hypothesis"
+  - "nontrivial zeros"
 badges:
   - downloadable2
   - cas_connection2

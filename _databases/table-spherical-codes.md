@@ -6,6 +6,9 @@ area:
   - metric geometry
   - combinatorics
   - information theory
+msc:
+  - "52C17"
+  - "05B40"
 kind: record table
 compiled_by:
   - curated
@@ -15,10 +18,11 @@ access:
 format:
   - plain text
   - CSV
-num_objects: 16752
+license: "none"
+num_objects: 17174
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153543"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Best known codes in dimensions 3 to 32 with more than 2n and at most 1024 points, plus a few
   exceptions (dimensions 52 and 64); cases solved systematically (dimension below 3, at most 2n
@@ -27,11 +31,16 @@ short_description: "The best known spherical codes (point sets maximising the mi
 authors:
   - name: Henry Cohn
     homepage: "https://cohn.mit.edu"
+    orcid: "https://orcid.org/0000-0001-9261-4656"
 related:
   - id: henry-cohn-data-tables
     relation: part of
   - id: spherical-codes
     relation: overlaps
+tags:
+  - "Tammes problem"
+  - "minimal angle"
+  - "point configurations"
 badges:
   - citable2
   - has_labels2

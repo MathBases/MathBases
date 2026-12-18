@@ -4,10 +4,13 @@ location: "https://zbmath.org/software/"
 title: "swMATH"
 area:
   - general mathematics
+msc:
+  - "68U35"
 kind: link list
 compiled_by: curated
 access:
   - search
+num_objects: 43936
 searchable: true
 short_description: "Information service for mathematical software, now part of zbMATH Open, linking each software package to the publications in zbMATH Open that use or cite it."
 companion_papers:
@@ -17,6 +20,9 @@ references:
 related:
   - id: zbmath-open
     relation: part of
+tags:
+  - "mathematical software"
+  - "zbMATH Open"
 ---
 
 swMATH indexes mathematical software. Each package has a record with its homepage, authors, keywords, MSC

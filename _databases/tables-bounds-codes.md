@@ -5,21 +5,32 @@ title: "Tables of bounds on A(n,d) for small codes (Brouwer)"
 area:
   - information theory
   - combinatorics
+msc:
+  - "94B65"
+  - "94B25"
 kind: record table
 compiled_by: curated
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   Binary codes: lower and upper bounds on A(n,d) for word length n from 6 to 28 and even d from 4 to 16; other
   cases follow from the rules stated on the page. Ternary, quaternary and 5-ary tables cover small n with
   3 <= d < n.
 short_description: "Andries Brouwer's tables of lower and upper bounds on A_q(n,d), the largest size of a q-ary code of length n and minimum distance d, for binary, ternary, quaternary and 5-ary codes, with references for each improvement."
+contact_email: "aeb@cwi.nl"
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 companion_papers:
   - "10.1109/TIT.1978.1055827"
+tags:
+  - "Hamming distance"
+  - "binary codes"
+  - "ternary codes"
+  - "quaternary codes"
+  - "error-correcting codes"
 badges:
   - content_documentation2
   - completeness_guarantee

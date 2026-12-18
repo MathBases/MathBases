@@ -5,14 +5,19 @@ title: "Table of immersions and embeddings of real projective spaces"
 area:
   - algebraic topology
   - geometric topology
+msc:
+  - "57R42"
+  - "57R40"
 kind: record table
 compiled_by: curated
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Best known immersion and embedding (and non-immersion and non-embedding) dimensions of real projective spaces, with a reference for each value."
 authors:
   - name: Donald M. Davis
+    homepage: "https://www.lehigh.edu/~dmd1/"
 badges:
   - content_documentation
   - completeness_guarantee
@@ -22,6 +27,11 @@ completeness: >
   Writing n = 2^i + d, the table covers d = 0 to 63 (n up to 127 in the exceptional cases listed
   separately), giving bounds in terms of e where the Euclidean dimension is m = 2^(i+1) + e; each row is valid for i at
   least the minimum it lists.
+contact_email: "dmd1@lehigh.edu"
+tags:
+  - "RP^n"
+  - "nonimmersion"
+  - "Euclidean space"
 ---
 
 A plain-text table of the best known results on immersing and embedding the real projective space RP^n

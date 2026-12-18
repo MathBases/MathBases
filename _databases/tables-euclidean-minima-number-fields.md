@@ -4,16 +4,26 @@ location: "https://www.math.u-bordeaux.fr/~plezowsk/tables/?langue=en"
 title: "Tables of Euclidean minima of number fields (Lezowski)"
 area:
   - number theory
+msc:
+  - "11Y40"
+  - "11R04"
+  - "11A05"
 kind: dataset
 compiled_by: computed
 format:
   - SQLite
+license: "none"
 num_objects: 17560
 end_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A table of 17,560 number fields of degree 2 to 8 with their class number and norm-Euclidean status, and the Euclidean minimum and critical points for 3,727 of them."
 authors:
   - name: Pierre Lezowski
+    homepage: "https://www.math.u-bordeaux.fr/~plezowsk/"
+tags:
+  - "critical points"
+  - "class number"
+  - "discriminant"
 badges:
   - content_documentation
 ---

@@ -5,23 +5,34 @@ title: "Quantum Error-Correcting Codes (Grassl, old tables)"
 area:
   - information theory
   - combinatorics
+msc:
+  - "81P70"
+  - "94B65"
 kind: record table
 compiled_by: curated
 format:
   - HTML
+license: "none"
 end_date: 2008
 related:
   - id: code
     relation: superseded by
 mirrors:
   - "https://www.codetables.de/TableIII.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Markus Grassl's early tables of bounds on the minimum distance of qubit [[n,k,d]] codes, with encoding circuits, superseded by codetables.de."
 authors:
   - name: Markus Grassl
     homepage: "https://www.markus-grassl.de/"
+    orcid: "https://orcid.org/0000-0002-3720-5195"
 companion_papers:
   - "quant-ph/9608006"
+tags:
+  - "QECC"
+  - "CSS codes"
+  - "cyclic codes"
+  - "encoding circuits"
+  - "qubit"
 badges:
   - provenance2
   - collaborative

@@ -4,6 +4,8 @@ location: "https://jaanos.github.io/tables/qpoly/qprim3table.html"
 title: "Tables of feasible parameters for Q-polynomial association schemes"
 area:
   - combinatorics
+msc:
+  - "05E30"
 kind: record table
 compiled_by: curated
 access:
@@ -11,16 +13,26 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 num_objects: 997
 end_date: 2025
 mirrors:
   - "http://web.archive.org/web/20250429113016/https://www.uwyo.edu/jwilliford/files/data/qprim3table.html"
   - "https://github.com/jaanos/tables"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Williford's tables of feasible parameter sets for primitive 3-class and Q-bipartite 4- and 5-class Q-polynomial association schemes, with existence status."
 authors:
   - name: Jason S. Williford
-    homepage: "https://www.uwyo.edu/jwilliford/"
+    homepage: "https://www.uwyo.edu/mathstats/people/faculty/williford/index.html"
+    orcid: "https://orcid.org/0000-0002-8697-5997"
+companion_papers:
+  - "1908.10081"
+tags:
+  - "Krein array"
+  - "Q-bipartite"
+  - "distance-regular graphs"
+  - "strongly regular graphs"
+  - "eigenmatrices"
 badges:
   - downloadable2
   - content_documentation

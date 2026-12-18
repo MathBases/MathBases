@@ -285,6 +285,19 @@
         const search = wrapper && wrapper.querySelector('.dataTables_filter');
         if (search) { toolbar.appendChild(search); }
 
+        // On this page the masthead's Random button picks among the rows the
+        // filters and search box leave; with none left it goes to /random.
+        const randomEl = document.getElementById('random-entry');
+        if (randomEl) {
+            randomEl.addEventListener('click', function (e) {
+                const links = table.rows({ search: 'applied' }).nodes().toArray()
+                    .map(tr => tr.querySelector('.entry-details')).filter(Boolean);
+                if (!links.length) { return; }
+                e.preventDefault();
+                window.location.href = links[Math.floor(Math.random() * links.length)].href;
+            });
+        }
+
         table.on('draw', render);
         panel.hidden = false;
         toolbar.hidden = false;

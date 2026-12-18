@@ -6,7 +6,7 @@
     <h2 class="ds-h">Cite</h2>
     {%- for c in cites -%}
       <div class="ds-cite-entry">
-        <button type="button" class="ds-cite-copy">Copy</button>
+        <button type="button" class="ds-cite-copy" title="Copy BibTeX" aria-label="Copy BibTeX"><i class="far fa-copy" aria-hidden="true"></i></button>
         <pre><code>{{ c.bibtex | escape | replace: "@ACCESSED@", today }}</code></pre>
       </div>
     {%- endfor -%}
@@ -21,13 +21,14 @@
     document.querySelectorAll('.ds-cite-date').forEach(function (d) { d.textContent = today; });
     document.querySelectorAll('.ds-cite-copy').forEach(function (b) {
       b.addEventListener('click', function () {
-        var pre = b.nextElementSibling;
+        var pre = b.nextElementSibling, icon = b.firstElementChild;
         var select = function () { window.getSelection().selectAllChildren(pre); };
         // No Clipboard API over plain HTTP; select the text for the reader to copy instead.
         if (!(navigator.clipboard && navigator.clipboard.writeText)) { select(); return; }
         navigator.clipboard.writeText(pre.textContent).then(function () {
-          b.textContent = 'Copied';
-          setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+          icon.className = 'fas fa-check';
+          b.title = 'Copied';
+          setTimeout(function () { icon.className = 'far fa-copy'; b.title = 'Copy BibTeX'; }, 1500);
         }, select);
       });
     });

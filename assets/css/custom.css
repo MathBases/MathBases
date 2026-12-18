@@ -586,9 +586,10 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 }
 .ds-cite-copy {
   position: absolute; top: 6px; right: 6px;
-  font-size: 0.75em; padding: 2px 8px; cursor: pointer;
-  border: 1px solid #ccc; border-radius: 4px; background: #fff;
+  font-size: 0.8em; padding: 3px 6px; line-height: 1; cursor: pointer;
+  border: 1px solid #ccc; border-radius: 4px; background: #fff; color: #555;
 }
+.ds-cite-copy:hover { color: #000; border-color: #999; }
 .ds-cite-note { font-size: 0.85em; color: #666; margin: 4px 0; }
 
 @media (max-width: 767px) {

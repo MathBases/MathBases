@@ -53,7 +53,7 @@ badge_evidence:
   has_code: "MATLAB and Mathematica tools are public in the repo; there is no license file. https://github.com/gnikylime/GameofSloanes/tree/master/MatlabTools"
   content_documentation: "Defines coherence, Grassmannian frames and each lower bound used (Welch-Rankin, orthoplex, Levenstein, Bukh-Cox). https://github.com/gnikylime/GameofSloanes"
   schema: "File layout and leaderboard columns are described. https://github.com/gnikylime/GameofSloanes"
-  completeness_guarantee: "Scope 2<=d<=7, d+2<=n<=49 plus sporadic cases, with each entry marked provably or conjecturally optimal. https://github.com/gnikylime/GameofSloanes"
+  completeness_guarantee: "Scope 2<=d<=7, d+2<=n<=49 plus sporadic cases; entries known to be provably or conjecturally optimal are marked, and the rest are unmarked. https://github.com/gnikylime/GameofSloanes"
   provenance: "Every packing carries a creator code (including AUTO and oai derivations), with a legend. https://github.com/gnikylime/GameofSloanes"
   data_validation: "Each entry shows the best lower bound beside the coherence; the acceptance threshold is 8 decimal places. https://github.com/gnikylime/GameofSloanes"
   collaborative: "Documented PR submission route with an explicit acceptance criterion, and creators credited per packing. https://github.com/gnikylime/GameofSloanes"

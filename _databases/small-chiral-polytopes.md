@@ -18,7 +18,11 @@ format:
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-- "10.26493/1855-3974.204.f8b"
+- doi: 10.26493/1855-3974.204.f8b
+  authors: Hartley, Hubard, Leemans
+  year: 2012
+  title: Two atlases of abstract chiral polytopes for small groups
+  published_in: Ars Mathematica Contemporanea 5(2), 371-382
 tags:
 - abstract polytope
 title: The Atlas of Small Chiral Polytopes

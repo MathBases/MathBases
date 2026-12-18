@@ -31,9 +31,17 @@ license: CC-BY-4.0
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-- "10.1145/2049662.2049663"
+- doi: 10.1145/2049662.2049663
+  authors: Davis, Hu
+  year: 2011
+  title: The university of Florida sparse matrix collection
+  published_in: ACM Transactions on Mathematical Software 38(1), 1-25
 references:
 - doi: 10.21105/joss.01244
+  authors: Kolodziej, Aznaveh, Bullock, et al.
+  year: 2019
+  title: The SuiteSparse Matrix Collection Website Interface
+  published_in: Journal of Open Source Software 4(35), 1244
 badges:
 - citable
 - has_labels

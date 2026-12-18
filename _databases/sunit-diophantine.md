@@ -13,7 +13,10 @@ area:
 - number theory
 compiled_by: computed
 companion_papers:
-- "1605.06079"
+- arxiv: "1605.06079"
+  authors: von Känel, Matschke
+  year: 2016
+  title: Solving S-unit, Mordell, Thue, Thue-Mahler and generalized Ramanujan-Nagell equations via Shimura-Taniyama conjecture
 license: CC-BY-NC-3.0
 access:
 - download

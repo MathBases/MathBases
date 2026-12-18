@@ -21,8 +21,14 @@ authors:
     email: david.schindl@unifr.ch
     orcid: "https://orcid.org/0000-0002-7009-5530"
 companion_papers:
-  - "2506.19768"
-  - "2511.20249"
+  - arxiv: "2506.19768"
+    authors: Dusollier, Bonte, Devillez, Hertz, Mélot, Schindl
+    year: 2025
+    title: Complete polyhedral description of chemical graphs of maximum degree at most 3
+  - arxiv: "2511.20249"
+    authors: Bonte, Devillez, Dusollier, Hertz, Mélot, Schindl
+    year: 2025
+    title: "ChemicHull: an online tool for determining extremal chemical graphs of maximum degree at most 3 for any degree-based topological indices"
 area:
   - combinatorics
 compiled_by: computed

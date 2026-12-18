@@ -28,7 +28,10 @@ authors:
   - name: Dustin G. Mixon
     homepage: "https://people.math.osu.edu/mixon.23/"
 companion_papers:
-  - "1907.07848"
+  - arxiv: "1907.07848"
+    authors: Jasper, King, Mixon
+    year: 2019
+    title: "Game of Sloanes: Best known packings in complex projective space"
 tags:
   - arXiv.MG
   - arXiv.FA

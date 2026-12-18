@@ -10,7 +10,12 @@ last_checked: 2026-12-16
 num_datasets: 6
 num_objects: 470000000
 companion_papers:
-- "hep-th/0002240"
+- arxiv: "hep-th/0002240"
+  doi: 10.4310/ATMP.2000.v4.n6.a2
+  authors: Kreuzer, Skarke
+  year: 2000
+  title: Complete classification of reflexive polyhedra in four dimensions
+  published_in: Advances in Theoretical and Mathematical Physics 4(6), 1209-1230
 tags:
 - manifolds
 - Calabi-Yau

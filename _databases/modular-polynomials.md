@@ -17,8 +17,18 @@ authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
 companion_papers:
-  - "1001.0402"
-  - "1301.5672"
+  - arxiv: "1001.0402"
+    doi: 10.1090/S0025-5718-2011-02508-1
+    authors: Bröker, Lauter, Sutherland
+    year: 2012
+    title: Modular polynomials via isogeny volcanoes
+    published_in: Mathematics of Computation 81(278), 1201-1231
+  - arxiv: "1301.5672"
+    doi: 10.1016/j.jnt.2015.07.002
+    authors: Bruinier, Ono, Sutherland
+    year: 2016
+    title: Class polynomials for nonholomorphic modular functions
+    published_in: Journal of Number Theory 161, 204-229
 tags:
   - modular polynomials
   - elliptic curves

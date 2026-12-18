@@ -25,7 +25,8 @@
       <p class="ds-cite-note">
         {%- if texts.size > 0 -%}The BibTeX is built from this entry's details.
         {%- else -%}Built from this entry's details, which record no paper or DOI to cite.
-          {%- if badge_list contains "citable" %} The database gives its own recommended citation: see <a href="{{ page.location }}">its site</a>.{% endif -%}
+          {%- include location-url.html location=page.location -%}
+          {%- if badge_list contains "citable" %} The database gives its own recommended citation: see <a href="{{ location_url }}">its site</a>.{% endif -%}
         {%- endif -%}
       </p>
     {%- endif -%}

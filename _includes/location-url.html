@@ -1,0 +1,18 @@
+{%- comment -%}
+  Reads an entry's `location`, passed as `location`, and sets:
+
+    location_url   the address to link to
+    location_isbn  the ISBN, when the location is one; else nil
+
+  A location is a web address, or `ISBN:` and the number for a book that has
+  no site of its own. A book links to its record in WorldCat, the worldwide
+  library catalogue.
+  Liquid assigns are global, so the caller reads these variables after the include.
+{%- endcomment -%}
+{%- assign location_url = include.location -%}
+{%- assign location_isbn = nil -%}
+{%- assign location_scheme = include.location | slice: 0, 5 -%}
+{%- if location_scheme == "ISBN:" -%}
+  {%- assign location_isbn = include.location | remove_first: "ISBN:" -%}
+  {%- assign location_url = "https://search.worldcat.org/isbn/" | append: location_isbn -%}
+{%- endif -%}

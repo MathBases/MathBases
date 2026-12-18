@@ -17,7 +17,10 @@ format:
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-- "1608.04158"
+- arxiv: "1608.04158"
+  authors: Wilson, Potočnik
+  year: 2016
+  title: Recipes for Edge-Transitive Tetravalent Graphs
 area:
 - combinatorics
 compiled_by: computed

@@ -65,7 +65,8 @@ classes: index-page
                     {%- if p.accessible != null and p.accessible == false -%}
                     <span class="entry-title"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
+                    {%- include location-url.html location=p.location -%}
+                    <a class="entry-title" href="{{ location_url }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
                         <i class="fas fa-external-link-alt"></i>
                     </a>
@@ -83,16 +84,37 @@ classes: index-page
                     {%- endif -%}
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
                     {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
+                    {%- comment -%} One label per companion paper: the BibTeX alpha label when the
+                        item gives authors and a year, else its kind. The citation is the tooltip
+                        and the accessible name. Equal labels within an entry get a, b, c. A work with
+                        a preprint and a published version is one item: its label opens the
+                        preprint, and the entry page links to both. {%- endcomment -%}
+                    {%- assign alphas = "" | split: "" -%}
                     {%- for c in p.companion_papers -%}
-                        {%- assign head = c | slice: 0, 3 -%}
-                        {%- if head == "10." -%}
-                            {%- assign key = "doi:" | append: c | downcase -%}{%- assign href = "https://doi.org/" | append: c -%}{%- assign fallback = "DOI" -%}
-                        {%- else -%}
-                            {%- assign key = "arxiv:" | append: c -%}{%- assign href = "https://arxiv.org/abs/" | append: c -%}{%- assign fallback = "arXiv" -%}
+                        {%- include reference.html ref=c -%}
+                        {%- if ref_alpha -%}{%- assign alphas = alphas | push: ref_alpha -%}{%- endif -%}
+                    {%- endfor -%}
+                    {%- assign seen = "" | split: "" -%}
+                    {%- for c in p.companion_papers -%}
+                        {%- include reference.html ref=c -%}
+                        {%- assign label = ref_alpha | default: ref_fallback -%}
+                        {%- if ref_alpha -%}
+                            {%- assign total = 0 -%}
+                            {%- for a in alphas -%}{%- if a == ref_alpha -%}{%- assign total = total | plus: 1 -%}{%- endif -%}{%- endfor -%}
+                            {%- if total > 1 -%}
+                                {%- assign before = 0 -%}
+                                {%- for a in seen -%}{%- if a == ref_alpha -%}{%- assign before = before | plus: 1 -%}{%- endif -%}{%- endfor -%}
+                                {%- assign label = "abcdefghijklmnopqrstuvwxyz" | slice: before, 1 | prepend: ref_alpha -%}
+                            {%- endif -%}
+                            {%- assign seen = seen | push: ref_alpha -%}
                         {%- endif -%}
-                        {%- assign ref = site.data.ref_labels[key] -%}
+                        {%- capture tip -%}{% if ref_cite != "" %}{% if ref_type %}{{ ref_type }}: {% endif %}{{ ref_cite }}{% endif %}{%- endcapture -%}
                         {%- unless forloop.first %}, {% endunless -%}
-                        <a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}</a>
+                        {%- if ref_href -%}
+                            <a href="{{ ref_href }}" target="_blank"{% if tip != "" %} title="{{ tip | escape }}" aria-label="{{ label }}, {{ tip | escape }}"{% endif %}>{{ label }}</a>
+                        {%- else -%}
+                            <span{% if tip != "" %} title="{{ tip | escape }}"{% endif %}>{{ label }}</span>
+                        {%- endif -%}
                     {%- endfor -%}
                     ]</span>
                     {%- endif %}

@@ -25,7 +25,10 @@ authors:
 - name: Henri Cohen
   homepage: https://www.math.u-bordeaux.fr/~hecohen/
 companion_papers:
-- "2409.06086"
+- arxiv: "2409.06086"
+  authors: Cohen
+  year: 2024
+  title: A Database of Continued Fractions of Polynomial Type
 start_date: 2024
 badges:
 - citable

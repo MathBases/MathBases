@@ -48,9 +48,11 @@ module Citations
       cited
     elsif fm['doi'].is_a?(String)
       [key_for('doi', fm['doi'])]
-    elsif fm['companion_papers'].is_a?(Array) && fm['companion_papers'].first.is_a?(String)
+    elsif fm['companion_papers'].is_a?(Array) && fm['companion_papers'].first.is_a?(Hash)
+      # A companion paper is a mapping; one with both identifiers is cited by its arXiv copy.
       first = fm['companion_papers'].first
-      [key_for(first.start_with?('10.') ? 'doi' : 'arxiv', first)]
+      kind = %w[arxiv doi].find { |k| first[k].is_a?(String) }
+      kind ? [key_for(kind, first[kind])] : []
     else
       []
     end
@@ -193,10 +195,15 @@ module Citations
     fields = []
     fields << ['author', authors.join(' and ')] unless authors.empty?
     fields << ['title', "{#{escape(fm['title'])}}"]
-    fields << ['howpublished', "\\url{#{fm['location']}}"] if fm['location']
+    isbn = fm['location'].to_s[/\AISBN:(.+)\z/, 1]
+    if isbn
+      fields << ['isbn', isbn]
+    elsif fm['location']
+      fields << ['howpublished', "\\url{#{fm['location']}}"]
+    end
     fields << ['version', escape(fm['version'])] if fm['version']
     fields << ['year', year] if year.match?(/\A\d{4}\z/)
-    fields << ['note', "Accessed #{ACCESSED}"]
+    fields << ['note', "Accessed #{ACCESSED}"] unless isbn
     format('misc', slug.gsub(/[^\w.-]+/, '_'), fields)
   end
 

@@ -23,8 +23,16 @@ authors:
   - name: Moritz Firsching
     homepage: "https://firsching.ch/"
 companion_papers:
-  - "1803.05205"
-  - "1508.02531"
+  - arxiv: "1803.05205"
+    authors: Firsching
+    year: 2018
+    title: The complete enumeration of 4-polytopes and 3-spheres with nine vertices
+  - arxiv: "1508.02531"
+    doi: 10.1007/s10107-017-1120-0
+    authors: Firsching
+    year: 2017
+    title: Realizability and inscribability for simplicial polytopes via nonlinear optimization
+    published_in: Mathematical Programming 166(1-2), 273-295
 tags:
   - polytopes
   - spheres

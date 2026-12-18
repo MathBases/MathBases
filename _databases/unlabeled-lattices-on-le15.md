@@ -12,8 +12,11 @@ end_date: 2013
 date_added: 2023-12-06
 last_checked: 2026-12-16
 references:
-  - paper: "Heitzig, J., Reinhold, J. Counting Finite Lattices. Algebra univers. 48, 43–53 (2002)"
-    doi: 10.1007/PL00013837
+  - doi: 10.1007/PL00013837
+    authors: Heitzig, Reinhold
+    year: 2002
+    title: Counting Finite Lattices
+    published_in: Algebra Universalis 48(1), 43-53
 area:
 - combinatorics
 compiled_by: computed

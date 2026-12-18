@@ -21,7 +21,10 @@ authors:
 - name: Jay Yang
   homepage: https://www.math.wustl.edu/~jayy/
 companion_papers:
-- "1711.03513"
+- arxiv: "1711.03513"
+  authors: Bruce, Erman, Goldstein, Yang
+  year: 2017
+  title: Conjectures and computations about Veronese syzygies
 license: CC-BY-3.0
 start_date: 2017
 end_date: 2017

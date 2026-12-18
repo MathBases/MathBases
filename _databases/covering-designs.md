@@ -24,7 +24,11 @@ start_date: 1996
 end_date: 2026
 short_description: "Good (v,k,t)-covering designs, giving upper bounds on C(v,k,t) for v <= 100, k <= 25, t <= 8."
 companion_papers:
-- "10.1002/jcd.3180030404"
+- doi: 10.1002/jcd.3180030404
+  authors: Gordon, Patashnik, Kuperberg
+  year: 1995
+  title: New constructions for covering designs
+  published_in: Journal of Combinatorial Designs 3(4), 269-284
 tags:
 - covering design
 title: Covering Designs

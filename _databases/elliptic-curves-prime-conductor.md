@@ -24,9 +24,12 @@ authors:
   - name: Oisin McGuinness
     homepage: "https://www.math.columbia.edu/~om/"
 companion_papers:
-  - "10.1090/S0273-0979-1990-15937-3"
-references:
-  - paper: "A. Brumer, O. McGuinness, The behavior of the Mordell-Weil group of elliptic curves, Bull. Amer. Math. Soc. (N.S.) 23 (1990), no. 2, 375-382 (MR 91b:11076)"
+  - doi: 10.1090/S0273-0979-1990-15937-3
+    mr: 91b:11076
+    authors: Brumer, McGuinness
+    year: 1990
+    title: The behavior of the Mordell-Weil group of elliptic curves
+    published_in: Bulletin of the American Mathematical Society 23(2), 375-382
 tags:
   - elliptic curves
   - prime conductor

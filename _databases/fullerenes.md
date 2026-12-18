@@ -5,12 +5,10 @@ authors:
 - homepage: http://manolopoulos.chem.ox.ac.uk/
   name: David Manolopoulos
 id: fullerenes
-location: https://openlibrary.org/books/OL1098372M
+location: "ISBN:9780198557876"
 end_date: 1995
 date_added: 2023-12-06
 last_checked: 2026-12-16
-references:
-- isbn: 9780198557876
 title: An atlas of fullerenes
 area:
 - metric geometry

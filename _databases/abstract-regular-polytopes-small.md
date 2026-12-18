@@ -7,7 +7,11 @@ id: abstract-regular-polytopes-small
 location: https://www.math.auckland.ac.nz/~dleemans/polytopes/
 num_objects: 5354
 companion_papers:
-- "10.1007/s00010-006-2843-9"
+- doi: 10.1007/s00010-006-2843-9
+  authors: Leemans, Vauthier
+  year: 2006
+  title: An atlas of abstract regular polytopes for small groups
+  published_in: Aequationes mathematicae 72(3), 313-320
 area:
 - metric geometry
 compiled_by: computed

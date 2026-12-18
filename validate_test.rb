@@ -174,6 +174,19 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "'changelog' must be an http(s) URL", 'sample.md' => entry(extra: 'changelog: see website')
   end
 
+  def test_isbn_location
+    ok, out = validate('sample.md' => entry(location: '"ISBN:9780198557876"'))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(location: '"ISBN:0198526504"'))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(location: '"ISBN:080442957X"'))
+    assert ok, out
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"ISBN:9780198557877"')
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"ISBN:978-0-19-855787-6"')
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"isbn:9780198557876"')
+    assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: '"ISBN 9780198557876"')
+  end
+
   def test_doi
     ok, out = validate('sample.md' => entry(extra: 'doi: 10.5281/zenodo.1234567'))
     assert ok, out
@@ -202,13 +215,21 @@ class DatabaseEntryValidatorTest < Minitest::Test
   end
 
   def test_companion_papers
-    papers = 'companion_papers: ["2403.16147", "2403.16147v2", "math/0309285", "math/0309285v1", "10.1023/A:1021231927255"]'
+    papers = <<~PAPERS
+      companion_papers:
+        - arxiv: "2403.16147"
+        - arxiv: "2403.16147v2"
+        - arxiv: "math/0309285"
+        - arxiv: "math/0309285v1"
+        - doi: 10.1023/A:1021231927255
+    PAPERS
     ok, out = validate('sample.md' => entry(extra: papers))
     assert ok, out
-    assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: [2403.16147]')
-    assert_rejected 'must be a quoted arXiv identifier or DOI',
-                    'sample.md' => entry(extra: 'companion_papers: ["https://arxiv.org/abs/2403.16147"]')
-    assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
+    assert_rejected 'must be a mapping with an identifier or a title', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147"]')
+    assert_rejected 'must be a mapping with an identifier or a title', 'sample.md' => entry(extra: 'companion_papers: ["10.1000/182"]')
+    assert_rejected 'must be a quoted arXiv identifier',
+                    'sample.md' => entry(extra: "companion_papers:\n  - arxiv: \"https://arxiv.org/abs/2403.16147\"")
+    assert_rejected 'must be a quoted arXiv identifier', 'sample.md' => entry(extra: "companion_papers:\n  - arxiv: \"2403.16147v0\"")
   end
 
   def test_cite
@@ -225,6 +246,56 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - arxiv: 2403.16147")
     assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - url: \"https://example.org\"")
     assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n    arxiv: \"2403.16147\"")
+  end
+
+  def test_companion_paper_details
+    papers = <<~PAPERS
+      companion_papers:
+        - doi: 10.1016/j.jsc.2005.09.003
+          authors: Jones, Roberts
+          year: 2006
+          title: A database of local fields
+          published_in: Journal of Symbolic Computation 41(1), 80-97
+        - arxiv: "2403.16147"
+          doi: 10.1000/182
+        - title: A paper with no identifier
+          authors: Noether
+          year: 1921
+          published_in: An old journal 1, 1-16
+    PAPERS
+    ok, out = validate('sample.md' => entry(extra: papers))
+    assert ok, out
+    assert_rejected 'must be a mapping with an identifier or a title',
+                    'sample.md' => entry(extra: "companion_papers:\n  - authors: Noether\n    year: 1921")
+    assert_rejected "companion paper arxiv '2403.16147' must be a quoted arXiv identifier",
+                    'sample.md' => entry(extra: "companion_papers:\n  - arxiv: 2403.16147")
+    assert_rejected 'companion paper has unknown key(s): pages',
+                    'sample.md' => entry(extra: "companion_papers:\n  - doi: 10.1000/1\n    pages: 80-97")
+  end
+
+  def test_reference_details
+    refs = <<~REFS
+      references:
+        - doi: 10.11582/2021.00077
+          type: dataset
+          authors: Bruner, Rognes
+          year: 2021
+          title: The cohomology of the mod 2 Steenrod algebra
+        - paper: "A citation in words."
+        - isbn: 0198526504
+    REFS
+    ok, out = validate('sample.md' => entry(extra: refs))
+    assert ok, out
+    assert_rejected "reference has invalid type 'article'",
+                    'sample.md' => entry(extra: "references:\n  - doi: 10.1000/1\n    type: article")
+    assert_rejected "reference year '06' must be a four-digit year",
+                    'sample.md' => entry(extra: "references:\n  - doi: 10.1000/1\n    year: \"06\"")
+    assert_rejected "reference 'authors' must be text",
+                    'sample.md' => entry(extra: "references:\n  - doi: 10.1000/1\n    authors: [Jones, Roberts]")
+    assert_rejected 'reference has unknown key(s): pages',
+                    'sample.md' => entry(extra: "references:\n  - doi: 10.1000/1\n    pages: 80-97")
+    assert_rejected "reference doi 'https://doi.org/10.1000/1' must be a DOI",
+                    'sample.md' => entry(extra: "references:\n  - doi: https://doi.org/10.1000/1")
   end
 
   def test_author_type

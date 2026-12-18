@@ -36,7 +36,11 @@ mirrors:
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-  - "10.1142/S0218196702001115"
+  - doi: 10.1142/S0218196702001115
+    authors: Besche, Eick, O'Brien
+    year: 2002
+    title: "A millennium project: constructing small groups"
+    published_in: International Journal of Algebra and Computation 12(5), 623-644
 badge_evidence:
   citable: "Package page gives a recommended citation (Besche, Eick, O'Brien, SmallGrp 1.7.0) with BibTeX and Cite(\"SmallGrp\"). https://gap-packages.github.io/smallgrp/"
   versioned: "Numbered releases (v1.1 to v1.7.0) with CHANGES.md describing changes. https://github.com/gap-packages/smallgrp/blob/master/CHANGES.md"

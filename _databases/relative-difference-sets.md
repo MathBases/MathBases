@@ -23,7 +23,12 @@ authors:
   - name: Daniel M. Gordon
     homepage: https://www.dmgordon.org/
 companion_papers:
-  - "2501.14924"
+  - arxiv: "2501.14924"
+    doi: 10.1007/s10801-026-01515-w
+    authors: Gordon
+    year: 2026
+    title: Cyclic relative difference sets and circulant weighing matrices
+    published_in: Journal of Algebraic Combinatorics 63(2), 24
 tags:
   - difference sets
   - combinatorial designs

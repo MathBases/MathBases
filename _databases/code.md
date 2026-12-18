@@ -7,7 +7,11 @@ location: http://www.codetables.de/
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-- "10.1007/978-3-540-37634-7_13"
+- doi: 10.1007/978-3-540-37634-7_13
+  authors: Grassl
+  year: 2006
+  title: Searching for linear codes with large minimum distance
+  published_in: "In: Discovering Mathematics with Magma, Algorithms and Computation in Mathematics, 287-313"
 title: Code Tables
 area:
 - combinatorics

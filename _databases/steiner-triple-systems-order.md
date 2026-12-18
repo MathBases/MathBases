@@ -18,7 +18,11 @@ verification: proven
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-- "10.1090/S0025-5718-04-01626-6"
+- doi: 10.1090/S0025-5718-04-01626-6
+  authors: Kaski, Östergård
+  year: 2004
+  title: The Steiner triple systems of order 19
+  published_in: Mathematics of Computation 73(248), 2075-2092
 references:
 - paper: "P. Kaski, P. R. J. Östergård, O. Pottonen, L. Kiviluoto. A Catalogue of the Steiner Triple Systems of Order 19. Bull. Inst. Combin. Appl. 57 (2009), 35-41."
 area:

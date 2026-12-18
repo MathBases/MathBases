@@ -24,8 +24,17 @@ tags:
 title: The House of Graphs
 contact_email: info@houseofgraphs.org
 companion_papers:
-- "2210.17253"
-- "10.1016/j.dam.2012.07.018"
+- arxiv: "2210.17253"
+  doi: 10.1016/j.dam.2022.10.013
+  authors: Coolsaet, D’hondt, Goedgebeur
+  year: 2023
+  title: "House of Graphs 2.0: A database of interesting graphs and more"
+  published_in: Discrete Applied Mathematics 325, 97-107
+- doi: 10.1016/j.dam.2012.07.018
+  authors: Brinkmann, Coolsaet, Goedgebeur, Mélot
+  year: 2013
+  title: "House of Graphs: A database of interesting graphs"
+  published_in: Discrete Applied Mathematics 161(1-2), 311-314
 badges:
 - citable
 - has_labels2

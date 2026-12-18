@@ -20,7 +20,11 @@ authors:
     homepage: "http://www.ist.tugraz.at/staff/aichholzer/"
   - name: Hannes Krasser
 companion_papers:
-  - "10.1023/A:1021231927255"
+  - doi: 10.1023/A:1021231927255
+    authors: Aichholzer, Aurenhammer, Krasser
+    year: 2002
+    title: Enumerating Order Types for Small Point Sets with Applications
+    published_in: Order 19(3), 265-281
 references:
   - paper: "O. Aichholzer, H. Krasser, The point set order type data base: a collection of applications and results, Proc. 13th Canadian Conference on Computational Geometry (CCCG 2001), 17-20"
   - paper: "O. Aichholzer, H. Krasser, Abstract order type extension and new results on the rectilinear crossing number, Computational Geometry: Theory and Applications 36(1) (2006), 2-15"

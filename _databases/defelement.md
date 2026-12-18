@@ -22,7 +22,11 @@ authors:
   - name: India Marsden
     email: marsden@maths.ox.ac.uk
 companion_papers:
-  - "10.1007/s44207-026-00011-0"
+  - doi: 10.1007/s44207-026-00011-0
+    authors: Scroggs, Brubeck, Dean, Dokken, Marsden
+    year: 2026
+    title: "DefElement: an encyclopedia of finite element definitions"
+    published_in: Computational Science and Engineering 3(1), 2
 area:
   - analysis of PDEs
 kind: knowledge base

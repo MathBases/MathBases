@@ -16,7 +16,10 @@ authors:
   - name: Andrew Yang
     homepage: "https://www.unsw.edu.au/hdr/andrew-yang"
 companion_papers:
-  - "2501.16779"
+  - arxiv: "2501.16779"
+    authors: Tao, Trudgian, Yang
+    year: 2025
+    title: "New exponent pairs, zero density estimates, and zero additive energy estimates: a systematic approach"
 references:
   - blog: https://terrytao.wordpress.com/2025/01/28/new-exponent-pairs-zero-density-estimates-and-zero-additive-energy-estimates-a-systematic-approach/
 area:

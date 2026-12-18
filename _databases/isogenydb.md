@@ -20,7 +20,16 @@ authors:
 - name: Gerard Finol
 references:
 - arxiv: "1909.07779"
-- doi: "10.1109/MS.2020.3029994"
+  doi: 10.1080/10586458.2021.1926009
+  authors: Arpin, Camacho-Navarro, Lauter, et al.
+  year: 2023
+  title: Adventures in Supersingularland
+  published_in: Experimental Mathematics 32(2), 241-268
+- doi: 10.1109/MS.2020.3029994
+  authors: Sampe, Garcia-Lopez, Sanchez-Artigas, Vernik, Roca-Llaberia, Arjona
+  year: 2021
+  title: Toward Multicloud Access Transparency in Serverless Computing
+  published_in: IEEE Software 38(1), 68-74
 license: ODC-By-1.0
 doi: 10.5281/zenodo.4303870
 date_added: 2025-05-09

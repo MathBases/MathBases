@@ -19,9 +19,13 @@ class CitationsTest < Minitest::Test
   def test_identifiers_order_of_preference
     assert_equal ['doi:10.1/x', 'arxiv:math/0309285'],
                  Citations.identifiers('cite' => [{ 'doi' => '10.1/X' }, { 'arxiv' => 'math/0309285' }], 'doi' => '10.2/y')
-    assert_equal ['doi:10.2/y'], Citations.identifiers('doi' => '10.2/Y', 'companion_papers' => ['2403.16147'])
-    assert_equal ['arxiv:2403.16147'], Citations.identifiers('companion_papers' => ['2403.16147', '10.3/z'])
-    assert_equal ['doi:10.3/z'], Citations.identifiers('companion_papers' => ['10.3/z'])
+    assert_equal ['doi:10.2/y'], Citations.identifiers('doi' => '10.2/Y', 'companion_papers' => [{ 'arxiv' => '2403.16147' }])
+    assert_equal ['arxiv:2403.16147'],
+                 Citations.identifiers('companion_papers' => [{ 'arxiv' => '2403.16147' }, { 'doi' => '10.3/z' }])
+    assert_equal ['doi:10.3/z'], Citations.identifiers('companion_papers' => [{ 'doi' => '10.3/Z', 'year' => 2006 }])
+    assert_equal ['arxiv:2403.16147'],
+                 Citations.identifiers('companion_papers' => [{ 'arxiv' => '2403.16147', 'doi' => '10.3/z' }])
+    assert_empty Citations.identifiers('companion_papers' => [{ 'title' => 'A paper without an identifier' }])
     assert_empty Citations.identifiers({})
     assert_equal ['doi:10.2/y'], Citations.identifiers('cite' => [{ 'text' => 'A. Author, Sample' }], 'doi' => '10.2/Y')
     assert_equal ['arxiv:2403.16147'],
@@ -106,6 +110,13 @@ class CitationsTest < Minitest::Test
                          'title' => 'Unlabeled lattices on <=15 nodes', 'location' => 'https://example.org/data?a=1&b=2')
     assert_includes bib, '{{Unlabeled lattices on \\textless{}=15 nodes}}'
     assert_includes bib, '{\\url{https://example.org/data?a=1&b=2}}'
+  end
+
+  def test_misc_cites_a_book_by_its_isbn
+    bib = Citations.misc('fullerenes', 'title' => 'An atlas of fullerenes', 'location' => 'ISBN:9780198557876')
+    assert_includes bib, '{9780198557876}'
+    refute_includes bib, 'howpublished'
+    refute_includes bib, 'Accessed'
   end
 
   def test_misc_from_front_matter

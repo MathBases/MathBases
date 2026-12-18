@@ -24,14 +24,47 @@ authors:
     homepage: "https://ysmouhib.github.io/"
 references:
   - arxiv: "2606.22155"
+    authors: Mouhib
+    year: 2026
+    title: Lower Bounds for the Hales-Jewett Numbers via Symmetric and One-Weight Colorings
   - arxiv: "2611.22205"
+    authors: Mouhib
+    year: 2026
+    title: More lower bounds for Hales--Jewett and van der Waerden numbers
   - arxiv: "2612.00469"
+    authors: Mouhib
+    year: 2026
+    title: "Upper bounds and bracket ceilings for Hales-Jewett numbers: $\\mathrm{HJ}(4,2)\\le 134$, $\\mathrm{HJ}_{\\mathrm{sym}}(4,2)\\le 48$, and $\\mathrm{HJ}(3,r)<r^{2^r}$"
   - doi: 10.5281/zenodo.24297573
+    type: software
+    authors: Mouhib
+    year: 2026
+    title: "Hales-Jewett numbers: certificates, verifiers and Lean 4 proofs (v2.18.0)"
   - doi: 10.5281/zenodo.21537624
+    type: software
+    authors: Mouhib
+    year: 2026
+    title: Hales-Jewett lower-bound certificates and SAT encoders
   - doi: 10.5281/zenodo.24861932
+    type: software
+    authors: Mouhib
+    year: 2026
+    title: "The Hales-Jewett Explorer: Interactive Polymath-Style Studio & Certification Platform (v2.18.0)"
   - doi: 10.5281/zenodo.24862350
+    type: software
+    authors: Mouhib
+    year: 2026
+    title: "ramsey-vdw-upper-bounds: Zero-Float Machine-Verified Certificates for Classical Ramsey, Gallai, Rado, and Van der Waerden Upper Bounds (v1.6.0)"
   - doi: 10.5281/zenodo.24861906
+    type: software
+    authors: Mouhib
+    year: 2026
+    title: "vdw-exact-research: Van der Waerden Bounds, Exact UNSAT Research, and Lean 4 Formal Proofs (v1.3.0)"
   - doi: 10.5281/zenodo.24861908
+    type: software
+    authors: Mouhib
+    year: 2026
+    title: "ramsey-bounds-repo: Pure-Kernel Lean 4 Proofs and Verified Certificates for Book, Diagonal, and Nearly Classical Ramsey Bounds (v1.0.3)"
   - url: "https://ysmouhib.github.io/hales-jewett-explorer/datasets.html"
   - url: "https://github.com/ysmouhib/hj-vdw-reproducibility"
   - url: "https://github.com/ysmouhib/hales-jewett-explorer"

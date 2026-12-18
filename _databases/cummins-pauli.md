@@ -22,7 +22,11 @@ software:
 - Magma
 verification: proven
 companion_papers:
-- "10.1080/10586458.2003.10504495"
+- doi: 10.1080/10586458.2003.10504495
+  authors: Cummins, Pauli
+  year: 2003
+  title: Congruence Subgroups of PSL(2, Z) of Genus Less than or Equal to 24
+  published_in: Experimental Mathematics 12(2), 243-255
 tags:
 - congruence subgroup
 - modular curve

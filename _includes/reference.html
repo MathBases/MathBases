@@ -1,0 +1,132 @@
+{%- comment -%}
+  Reads one item of `companion_papers` or `references`, passed as `ref`, and sets:
+
+    ref_href      where the item links to, or nil; the free copy when there are two versions
+    ref_published the published version, when the item also has a preprint; else nil
+    ref_type      paper, preprint, book, ...; nil when neither the item nor its identifier says
+    ref_alpha     the BibTeX "alpha" label, such as JR06 or AGH+15; nil without authors and year
+    ref_fallback  the label to show when there is no alpha label
+    ref_cite      the citation as plain text: "Authors (year). Title. Published in."
+    ref_arxiv, ref_doi  the identifiers
+
+  An item is one work: a mapping with its identifiers and the optional keys
+  type, authors, year, title and published_in. A preprint and its published version
+  are one item with both `arxiv` and `doi`.
+  Liquid assigns are global, so the caller reads these variables after the include.
+{%- endcomment -%}
+{%- assign r = include.ref -%}
+{%- assign ref_href = nil -%}
+{%- assign ref_published = nil -%}
+{%- assign ref_type = nil -%}
+{%- assign ref_alpha = nil -%}
+{%- assign ref_fallback = nil -%}
+{%- assign ref_text = nil -%}
+{%- assign ref_arxiv = r.arxiv -%}
+{%- assign ref_doi = r.doi -%}
+
+{%- if ref_doi -%}
+  {%- assign ref_href = "https://doi.org/" | append: ref_doi -%}
+  {%- assign ref_type = "paper" -%}
+  {%- comment -%} The label opens the copy that is free to read; the entry page links to both. {%- endcomment -%}
+  {%- if ref_arxiv -%}
+    {%- assign ref_published = ref_href -%}
+    {%- assign ref_href = "https://arxiv.org/abs/" | append: ref_arxiv -%}
+  {%- elsif r.eprint -%}
+    {%- assign ref_published = ref_href -%}
+    {%- assign ref_href = "https://eprint.iacr.org/" | append: r.eprint -%}
+  {%- endif -%}
+{%- elsif ref_arxiv -%}
+  {%- assign ref_href = "https://arxiv.org/abs/" | append: ref_arxiv -%}
+  {%- assign ref_type = "preprint" -%}
+{%- elsif r.eprint -%}
+  {%- assign ref_href = "https://eprint.iacr.org/" | append: r.eprint -%}
+  {%- assign ref_type = "preprint" -%}
+{%- elsif r.isbn -%}
+  {%- assign ref_href = "https://www.google.com/search?tbm=bks&q=isbn:" | append: r.isbn -%}
+  {%- assign ref_type = "book" -%}
+{%- elsif r.issn -%}
+  {%- assign ref_href = "https://portal.issn.org/resource/ISSN/" | append: r.issn -%}
+  {%- assign ref_fallback = "ISSN" -%}
+{%- elsif r.mr -%}
+  {%- assign ref_href = "https://mathscinet.ams.org/mathscinet-getitem?mr=" | append: r.mr -%}
+  {%- assign ref_fallback = "MR" -%}
+{%- elsif r.rg -%}
+  {%- assign ref_href = "https://www.researchgate.net/publication/" | append: r.rg -%}
+  {%- assign ref_fallback = "RG" -%}
+{%- endif -%}
+
+{%- comment -%}
+  The words of a citation (`paper`, `other`) are kept whatever the item links to.
+  A `url`, `web` or `blog` value that is a web address is a link, and the item
+  links there when it has no identifier; any other value is read as words.
+{%- endcomment -%}
+{%- assign ref_text = r.paper | default: r.other -%}
+{%- assign web_values = "" | split: "" -%}
+{%- if r.url -%}{%- assign web_values = web_values | push: r.url -%}{%- endif -%}
+{%- if r.web -%}{%- assign web_values = web_values | push: r.web -%}{%- endif -%}
+{%- if r.blog -%}{%- assign web_values = web_values | push: r.blog -%}{%- endif -%}
+{%- for value in web_values -%}
+  {%- assign scheme = value | slice: 0, 4 -%}
+  {%- if scheme == "http" -%}
+    {%- unless ref_href -%}{%- assign ref_href = value -%}{%- endunless -%}
+  {%- elsif ref_text -%}
+    {%- assign ref_text = ref_text | append: " " | append: value -%}
+  {%- else -%}
+    {%- assign ref_text = value -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- unless ref_type or ref_fallback -%}
+  {%- if r.paper -%}{%- assign ref_type = "paper" -%}
+  {%- elsif r.url -%}{%- assign ref_fallback = "url" -%}
+  {%- elsif r.web -%}{%- assign ref_fallback = "web" -%}
+  {%- elsif r.blog -%}{%- assign ref_fallback = "blog" -%}
+  {%- elsif r.other -%}{%- assign ref_fallback = "other" -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- if r.type -%}{%- assign ref_type = r.type -%}{%- endif -%}
+{%- unless ref_fallback -%}{%- assign ref_fallback = ref_type | default: "reference" -%}{%- endunless -%}
+
+{%- comment -%}
+  The alpha label, as in BibTeX's alpha style. One author gives the first three
+  letters of the surname; two to four give their initials; more than four, or
+  a list that ends in "et al.", give at most three initials and a plus. A
+  surname of several words (van der Geer, Camacho-Navarro) gives an initial
+  for each word. The two-digit year follows.
+{%- endcomment -%}
+{%- if r.authors and r.year -%}
+  {%- assign names = r.authors | split: ", " -%}
+  {%- assign count = names.size -%}
+  {%- assign more = false -%}
+  {%- if names.last == "et al." -%}
+    {%- assign more = true -%}
+    {%- assign count = count | minus: 1 -%}
+  {%- endif -%}
+  {%- if count > 4 -%}{%- assign more = true -%}{%- endif -%}
+  {%- assign take = count -%}
+  {%- if more and count > 3 -%}{%- assign take = 3 -%}{%- endif -%}
+  {%- assign ref_alpha = "" -%}
+  {%- for name in names limit: take -%}
+    {%- assign words = name | replace: "-", " " | split: " " -%}
+    {%- if count == 1 and more == false and words.size == 1 -%}
+      {%- assign ref_alpha = name | slice: 0, 3 -%}
+    {%- else -%}
+      {%- for word in words -%}
+        {%- assign initial = word | slice: 0, 1 -%}
+        {%- assign ref_alpha = ref_alpha | append: initial -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if more -%}{%- assign ref_alpha = ref_alpha | append: "+" -%}{%- endif -%}
+  {%- assign yy = r.year | append: "" | slice: -2, 2 -%}
+  {%- assign ref_alpha = ref_alpha | append: yy -%}
+{%- endif -%}
+
+{%- capture ref_cite -%}
+  {%- if r.authors -%}{{ r.authors }}{% if r.year %} ({{ r.year }}){% endif %}. {% elsif r.year -%}({{ r.year }}). {% endif -%}
+  {%- if r.title -%}
+    {%- assign last = r.title | slice: -1, 1 -%}
+    {{- r.title }}{% unless last == "." or last == "?" or last == "!" %}.{% endunless %} {% endif -%}
+  {%- if r.published_in -%}{{ r.published_in }}. {% endif -%}
+  {%- if ref_text -%}{{ ref_text }}{%- endif -%}
+{%- endcapture -%}
+{%- assign ref_cite = ref_cite | strip -%}

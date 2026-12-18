@@ -29,7 +29,10 @@ tags:
 title: polyDB
 contact_email: paffenholz@opt.tu-darmstadt.de
 companion_papers:
-- "1711.02936"
+- arxiv: "1711.02936"
+  authors: Paffenholz
+  year: 2017
+  title: "polyDB: A Database for Polytopes and Related Objects"
 badges:
 - has_api2
 - cas_connection2

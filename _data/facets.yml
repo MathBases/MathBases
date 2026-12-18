@@ -199,6 +199,24 @@ vocabularies:
     - name: other
     - name: none
       description: "Checked: the database states no terms"
+  # The `type` of an item of `references` or `companion_papers`. Without one,
+  # `arxiv` and `eprint` mean preprint, `isbn` means book, and `doi` and
+  # `paper` mean paper. Add a value here when an entry needs a new one.
+  reference_type:
+    - name: paper
+      description: "An article in a journal, a proceedings volume or a book"
+    - name: preprint
+      description: "A paper that is not, or not yet, formally published"
+    - name: book
+      description: "A monograph, a handbook or a printed table"
+    - name: thesis
+      description: "A doctoral, master's or other thesis"
+    - name: dataset
+      description: "Data deposited in a repository"
+    - name: software
+      description: "Code deposited in a repository"
+    - name: talk
+      description: "A recorded talk or its slides"
 
 # Quick selections above the table. The one marked `default` is what a visitor
 # with no saved selection sees. An empty `filters` shows everything.

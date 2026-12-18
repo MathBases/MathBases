@@ -23,6 +23,10 @@ title: Atlas of primitive geometries of rank 2 for sporadic groups
 short_description: All primitive geometries of rank two obtained from the 12 smallest sporadic simple groups.
 references:
 - doi: 10.14288/1.0044865
+  type: talk
+  authors: Leemans
+  year: 2015
+  title: On primitive geometries of rank two
 
 completeness: "Covers the primitive rank-two geometries of the 12 smallest sporadic simple groups (M11 to Ru), computed with the algorithm of the companion paper, with counts per group (13,444 in all)."
 badges:

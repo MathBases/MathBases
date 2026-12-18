@@ -29,9 +29,16 @@ last_checked: 2026-12-16
 searchable: false
 short_description: data on the mod 2 Steenrod algebra
 companion_papers:
-- "2109.13117"
+- arxiv: "2109.13117"
+  authors: Bruner, Rognes
+  year: 2021
+  title: The cohomology of the mod 2 Steenrod algebra
 references:
 - doi: 10.11582/2021.00077
+  type: dataset
+  authors: Bruner, Rognes
+  year: 2021
+  title: The cohomology of the mod 2 Steenrod algebra
 badge_evidence:
   citable: "The NIRD archive gives a citation with authors and a dataset DOI, exportable via CrossCite. https://doi.org/10.11582/2021.00077"
   versioned: "The archive record identifies the deposit as Version 2, released 2021-09-24. https://archive.sigma2.no/dataset/6C607443-E4CD-4959-9B53-2F6BD54443E2"

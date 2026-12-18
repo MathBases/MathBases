@@ -7,7 +7,12 @@ authors:
 id: number-fields-jr
 location: https://hobbes.la.asu.edu/NFDB/
 companion_papers:
-- "1404.0266"
+- arxiv: "1404.0266"
+  doi: 10.1112/S1461157014000424
+  authors: Jones, Roberts
+  year: 2014
+  title: A database of number fields
+  published_in: LMS Journal of Computation and Mathematics 17(1), 595-618
 area:
 - number theory
 compiled_by: computed

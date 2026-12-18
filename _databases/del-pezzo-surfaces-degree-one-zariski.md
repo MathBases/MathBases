@@ -4,6 +4,9 @@ location: "https://doi.org/10.5281/zenodo.16148577"
 title: "Del Pezzo surfaces of degree one and examples of Zariski multiples: computational data"
 area:
   - algebraic geometry
+msc:
+  - "14J26"
+  - "14H50"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,14 +16,23 @@ format:
   - PDF
 license: CC-BY-4.0
 size: 1080976
+doi: 10.5281/zenodo.16148576
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Computational data on the 240 lines of a del Pezzo surface of degree one and the Weyl group W(E8) monodromy used to construct Zariski N-tuples with large N."
 authors:
   - name: Ichiro Shimada
     orcid: "https://orcid.org/0000-0002-9781-6342"
+    homepage: "https://home.hiroshima-u.ac.jp/ichiro-shimada/"
 companion_papers:
   - "2507.15210"
+tags:
+  - "Zariski pairs"
+  - "Zariski N-tuples"
+  - "Weyl group"
+  - "E8"
+  - "monodromy"
+  - "240 lines"
 badges:
   - citable2
   - versioned

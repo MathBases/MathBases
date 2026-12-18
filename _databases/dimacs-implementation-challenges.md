@@ -5,19 +5,36 @@ title: "DIMACS Implementation Challenges"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "90C27"
+  - "68W40"
 kind: collection
 compiled_by: community
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 11
 start_date: 1990
 end_date: 2014
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Archive page of the first eleven DIMACS Implementation Challenges (1990-2014), linking to their benchmark instances, instance generators, implementations and proceedings."
+authors:
+  - name: "DIMACS"
+    type: "organization"
+    homepage: "https://dimacs.rutgers.edu/"
 references:
   - url: "https://dimacs.rutgers.edu/programs/implementation-challenges"
+tags:
+  - "benchmark instances"
+  - "network flows"
+  - "graph coloring"
+  - "cliques"
+  - "satisfiability"
+  - "traveling salesman problem"
+  - "shortest paths"
+  - "Steiner tree"
 badges:
   - downloadable
   - content_documentation

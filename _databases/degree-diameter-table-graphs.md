@@ -4,6 +4,9 @@ location: "https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diamet
 title: "The (Degree, Diameter) Problem for Graphs"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C12"
 kind: record table
 compiled_by: community
 access:
@@ -17,15 +20,27 @@ software:
 license: CC-BY-4.0
 size: 120599994
 is_compressed: true
+doi: 10.17632/d75dzbjd4k
+version: "11"
+version_date: 2026-01-28
+changelog: "https://data.mendeley.com/datasets/d75dzbjd4k"
 mirrors:
   - "https://doi.org/10.17632/d75dzbjd4k"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Table of the largest known graphs of maximum degree 3 to 16 and diameter 2 to 10, with constructions, authors, references and adjacency lists."
 authors:
   - name: Francesc Comellas
     homepage: "https://web.mat.upc.edu/francesc.comellas/"
+    orcid: "https://orcid.org/0000-0003-4523-0240"
 companion_papers:
   - "2406.18994"
+tags:
+  - "degree-diameter problem"
+  - "Moore bound"
+  - "Moore graphs"
+  - "Cayley graphs"
+  - "largest known graphs"
+  - "adjacency lists"
 badges:
   - citable2
   - versioned

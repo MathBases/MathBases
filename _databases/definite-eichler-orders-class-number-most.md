@@ -5,6 +5,9 @@ title: "Definite Eichler Orders with Class Number At Most Two"
 area:
   - number theory
   - rings and algebras
+msc:
+  - "11R52"
+  - "16H10"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,18 +17,30 @@ software:
 format:
   - Magma
 verification: proven
+license: "none"
 num_objects: 370
 num_datasets: 2
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All totally definite Eichler orders (in quaternion algebras over totally real fields) with
   class number 1 (103 orders) or 2 (267 orders), as determined in the companion paper.
 short_description: "Complete lists of the totally definite Eichler quaternion orders with class number one or two, each given by its base field, discriminant and level."
 authors:
   - name: Markus Kirschmer
+    homepage: "https://www.math.uni-bielefeld.de/~mkirschm/"
   - name: John Voight
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
   - "0808.3833"
+references:
+  - doi: 10.1137/120866063
+tags:
+  - "totally real fields"
+  - "quaternion algebras"
+  - "ideal classes"
+  - "level"
+  - "discriminant"
 badges:
   - downloadable2
   - content_documentation

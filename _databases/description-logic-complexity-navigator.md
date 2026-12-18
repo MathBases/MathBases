@@ -4,14 +4,28 @@ location: "http://www.cs.man.ac.uk/~ezolin/dl/"
 title: "Description Logic Complexity Navigator"
 area:
   - logic
+msc:
+  - "03B70"
+  - "68Q17"
 kind: knowledge base
 compiled_by: curated
+license: "none"
+changelog: "http://www.cs.man.ac.uk/~ezolin/dl/news.html"
 start_date: 2005
 mirrors:
   - "http://web.archive.org/web/20261016164804/http://www.cs.man.ac.uk/~ezolin/dl/"
 short_description: "Interactive table of the complexity of reasoning problems for description logics built from ALC by adding concept and role constructors and axioms, with references"
 authors:
   - name: Evgeny Zolin
+tags:
+  - "ALC"
+  - "complexity of reasoning"
+  - "concept satisfiability"
+  - "ABox consistency"
+  - "conjunctive query answering"
+  - "finite model property"
+  - "SHOIQ"
+  - "ontologies"
 badges:
   - content_documentation2
   - provenance2

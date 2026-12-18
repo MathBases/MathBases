@@ -4,6 +4,9 @@ location: "https://www.cs.ru.nl/~freek/digimath/"
 title: "Digital Math by Alphabet"
 area:
   - logic
+msc:
+  - "68V15"
+  - "68W30"
 kind: link list
 compiled_by: curated
 audience:
@@ -11,8 +14,9 @@ audience:
   - education
 format:
   - HTML
+license: "none"
 num_objects: 302
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An overview of 302 systems and projects implementing mathematics in the computer, with a fixed set of fields for each."
 authors:
   - name: Freek Wiedijk
@@ -25,6 +29,13 @@ badges:
 completeness: >
   Systems qualify if they are about mathematics, have to do with computers, are significant, public
   and active; the author states that the list is still incomplete and probably has errors.
+tags:
+  - "proof assistants"
+  - "theorem provers"
+  - "computer algebra systems"
+  - "OpenMath"
+  - "formalization"
+  - "mathematical software"
 ---
 
 An alphabetical list of 302 systems implementing "mathematics in the computer": proof assistants,

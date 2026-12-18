@@ -5,6 +5,8 @@ title: "Densest Packing of Spheres in a Sphere"
 area:
   - metric geometry
   - optimization and control
+msc:
+  - "52C17"
 kind: record table
 compiled_by: curated
 access:
@@ -12,8 +14,9 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 num_objects: 72
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Best known packings of n equal spheres in a sphere for n = 1 to 72; optimality is not proved for n > 12."
 short_description: "Radii, coordinates and symmetry groups of the best known packings of n equal spheres in a sphere for n up to 72, including results of Liang Yu, with an interactive 3-d viewer."
 authors:
@@ -21,6 +24,11 @@ authors:
     homepage: "http://www.pfoertner.org/"
 references:
   - url: "https://oeis.org/A084829"
+tags:
+  - "best known packings"
+  - "symmetry groups"
+  - "radius"
+  - "contacts"
 badges:
   - downloadable2
   - content_documentation

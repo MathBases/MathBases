@@ -5,6 +5,9 @@ title: "DeepSeek-ProverBench"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "68V15"
 kind: dataset
 compiled_by: curated
 access:
@@ -14,9 +17,10 @@ software:
 format:
   - JSON
   - Lean
+license: "none"
 num_objects: 325
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   325 problems: 15 from AIME 2024 and 2025, and 310 textbook and tutorial problems in number theory (40),
   elementary algebra (30), linear algebra (50), abstract algebra (40), calculus (90), real analysis (30),
@@ -29,6 +33,13 @@ authors:
     homepage: "https://www.deepseek.com/"
 companion_papers:
   - "2504.21801"
+tags:
+  - "benchmark"
+  - "formal theorem proving"
+  - "formalization"
+  - "AIME"
+  - "Mathlib"
+  - "textbook problems"
 badges:
   - downloadable2
   - content_documentation

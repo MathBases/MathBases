@@ -5,6 +5,10 @@ title: "Definite quaternion orders with small type number (Kirschmer)"
 area:
   - number theory
   - rings and algebras
+msc:
+  - "11R52"
+  - "11E41"
+  - "16H10"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,10 +17,11 @@ format:
   - Magma
 software:
   - Magma
+license: "none"
 related:
   - id: lists-definite-quadratic-hermitian-lattices-class
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All definite Gorenstein quaternion orders over number fields with type number one or two, up to
   isomorphism; this classifies all definite quaternion orders of type number at most two.
@@ -24,6 +29,16 @@ short_description: "A Magma file of all definite Gorenstein quaternion orders ov
 authors:
   - name: Markus Kirschmer
     homepage: "https://www.math.uni-bielefeld.de/~mkirschm/"
+companion_papers:
+  - "10.1016/j.jnt.2014.11.001"
+tags:
+  - "Gorenstein orders"
+  - "Eichler orders"
+  - "Bass orders"
+  - "class number"
+  - "Brandt invariants"
+  - "ternary quadratic forms"
+  - "one-class genera"
 badges:
   - downloadable2
   - cas_connection2

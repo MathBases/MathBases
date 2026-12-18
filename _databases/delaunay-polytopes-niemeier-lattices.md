@@ -5,6 +5,9 @@ title: "Delaunay polytopes of Niemeier lattices"
 area:
   - metric geometry
   - number theory
+msc:
+  - "52C07"
+  - "11H31"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,18 +16,25 @@ license: CC-BY-4.0
 num_datasets: 14
 size: 486135235
 is_compressed: true
+doi: 10.17632/39h6sfhh5z
+version: "1"
+version_date: 2024-03-27
 start_date: 2024
-references:
-  - doi: 10.17632/39h6sfhh5z.1
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Delaunay polytopes for 14 of the 23 Niemeier lattices with roots: D24, A24, 2D12, A17E7, D10 2E7,
   A15D9, 3D8, 2A12, A11D7E6, 4E6, 2A9D6, 4D6, 6D4 and 24A1.
 short_description: "Enumeration of the Delaunay polytopes of 14 of the 23 Niemeier lattices with roots, from which their covering radii are computed."
 authors:
   - name: Mathieu Dutour Sikirić
+    orcid: "https://orcid.org/0000-0001-7641-4785"
 companion_papers:
   - "10.1016/j.ejc.2018.02.038"
+tags:
+  - "covering radius"
+  - "even unimodular lattices"
+  - "root systems"
+  - "Leech lattice"
 badges:
   - versioned
   - downloadable2

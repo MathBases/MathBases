@@ -5,27 +5,39 @@ title: "Diverse beam search for densest unit distance graphs (dbs-udg)"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C10"
+  - "05C10"
+  - "05C85"
 kind: dataset
 compiled_by: computed
 software:
   - Python
 format:
   - binary
+license: "CC-BY-4.0"
 code_location: "https://codeberg.org/zsamboki/dbs-udg"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Code and a database of over 60 million planar unit distance graphs found by diverse beam search, including dense examples up to 100 vertices."
 authors:
   - name: Peter Engel
   - name: Owen Hammond-Lee
+    orcid: "https://orcid.org/0009-0009-6810-9006"
   - name: Yiheng Su
   - name: Dániel Varga
+    orcid: "https://orcid.org/0009-0000-4843-1094"
   - name: Pál Zsámboki
+    orcid: "https://orcid.org/0000-0002-1703-6371"
 companion_papers:
   - "2406.15317"
 references:
-  - doi: 10.1080/10586458.2025.2507956
   - url: "https://figshare.com/s/a7e6426c318e1d550366"
+tags:
+  - "Erdős problem"
+  - "maximally dense"
+  - "Moser coordinates"
+  - "Zobrist hashing"
 badges:
   - citable
   - has_code

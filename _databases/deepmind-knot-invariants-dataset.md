@@ -4,6 +4,10 @@ location: "https://storage.googleapis.com/storage/v1/b/maths_conjectures/o?prefi
 title: "DeepMind knot invariants dataset (signature and cusp geometry)"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K32"
+  - "68T07"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,18 +23,27 @@ size: 1332346599
 start_date: 2021
 end_date: 2021
 code_location: "https://github.com/google-deepmind/mathematics_conjectures"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Hyperbolic invariants and signatures of large samples of knots, used with machine learning to discover the natural slope inequality."
 authors:
   - name: Alex Davies
   - name: András Juhász
+    homepage: "https://people.maths.ox.ac.uk/juhasza/"
+    orcid: "https://orcid.org/0000-0003-3705-2288"
   - name: Marc Lackenby
+    homepage: "https://people.maths.ox.ac.uk/lackenby/"
+    orcid: "https://orcid.org/0000-0001-8264-8086"
   - name: Nenad Tomasev
+    orcid: "https://orcid.org/0000-0003-1624-0220"
 companion_papers:
   - "2111.15323"
   - "10.1038/s41586-021-04086-x"
-references:
-  - doi: 10.2140/gt.2024.28.2313
+tags:
+  - "hyperbolic volume"
+  - "natural slope"
+  - "Chern-Simons invariant"
+  - "knot theory"
+  - "machine learning"
 badges:
   - downloadable2
   - has_license2

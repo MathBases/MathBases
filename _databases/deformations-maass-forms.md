@@ -5,6 +5,9 @@ title: "Deformations of Maass forms (Farmer-Lemurell)"
 area:
   - number theory
   - spectral theory
+msc:
+  - "11F72"
+  - "11F03"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,15 +15,25 @@ access:
 format:
   - plain text
 verification: heuristic
+license: "none"
 end_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Spectral parameters of Maass forms along deformations of groups related to Gamma_0(5), Gamma_0(6) and nonarithmetic groups, with some Fourier coefficients."
 authors:
   - name: David W. Farmer
   - name: Stefan Lemurell
-    homepage: "http://www.math.chalmers.se/~sj"
+    homepage: "https://www.math.chalmers.se/~sj/"
+    orcid: "https://orcid.org/0000-0001-9801-3448"
 companion_papers:
   - "math/0302214"
+tags:
+  - "Phillips-Sarnak conjecture"
+  - "spectral parameter"
+  - "Laplace eigenvalues"
+  - "Fourier coefficients"
+  - "Hecke congruence subgroups"
+  - "nonarithmetic groups"
+  - "avoided crossing"
 badges:
   - downloadable2
   - schema

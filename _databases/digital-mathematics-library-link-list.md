@@ -5,6 +5,8 @@ title: "DML: Digital Mathematics Library: Retrodigitized Mathematics Journals an
 area:
   - general mathematics
   - history and overview
+msc:
+  - "00A15"
 kind: link list
 compiled_by: curated
 access:
@@ -12,16 +14,25 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 num_objects: 5186
 num_datasets: 2
 size: 2172041
 is_compressed: false
 start_date: 2003
 end_date: 2013
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A registry of links to 4609 retro-digitized mathematics books and 577 digitized journals and seminars."
+contact_email: "rehmann@math.uni-bielefeld.de"
 authors:
   - name: Ulf Rehmann
+    homepage: "https://www.math.uni-bielefeld.de/~rehmann/"
+references:
+  - paper: "Allyn Jackson, The Digital Mathematics Library, Notices Amer. Math. Soc. 50 (8) (2003)"
+tags:
+  - "digitization"
+  - "scanned books"
+  - "digital libraries"
 badges:
   - downloadable2
   - has_code

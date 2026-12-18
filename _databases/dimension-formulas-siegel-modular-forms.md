@@ -4,6 +4,8 @@ location: "https://sites.math.unt.edu/~schmidt/dimension_formulas/"
 title: "Dimension formulas for spaces of Siegel modular forms of degree 2"
 area:
   - number theory
+msc:
+  - "11F46"
 kind: link list
 compiled_by: curated
 access:
@@ -11,11 +13,22 @@ access:
 format:
   - HTML
   - PDF
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "An annotated table of the papers giving dimension formulas, generating series and ring structures for spaces of degree 2 Siegel modular forms, by group and weight."
 authors:
   - name: Ralf Schmidt
     homepage: "https://sites.math.unt.edu/~schmidt/"
+    orcid: "https://orcid.org/0000-0002-1224-2678"
+tags:
+  - "paramodular groups"
+  - "Sp(4,Z)"
+  - "genus 2"
+  - "vector-valued modular forms"
+  - "congruence subgroups"
+  - "generating series"
+  - "cusp forms"
+  - "rings of modular forms"
 badges:
   - content_documentation
 ---

@@ -5,6 +5,8 @@ title: "Densest Packings of Equal Spheres in a Cube"
 area:
   - metric geometry
   - optimization and control
+msc:
+  - "52C17"
 kind: record table
 compiled_by: computed
 access:
@@ -13,8 +15,9 @@ format:
   - plain text
   - images
   - HTML
+license: "none"
 num_objects: 72
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Best known packings of n equal spheres in a unit cube for n = 1 to 72; optimality is not proved for n > 10."
 short_description: "Largest known diameters, sphere coordinates, symmetry groups and pictures for packings of n equal spheres in a cube, n = 1 to 72."
 authors:
@@ -23,6 +26,11 @@ authors:
 references:
   - url: "https://www.randomwalk.de/sphere/incube/spheresincube.html"
   - url: "http://www.randomwalk.de/sequences/a084824.txt"
+tags:
+  - "best known packings"
+  - "largest diameter"
+  - "symmetry groups"
+  - "unit cube"
 badges:
   - downloadable2
   - content_documentation

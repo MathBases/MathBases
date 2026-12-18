@@ -5,6 +5,8 @@ title: "DeepMind Mathematics Dataset"
 area:
   - general mathematics
   - mathematics education
+msc:
+  - "68T07"
 kind: dataset
 compiled_by: computed
 audience:
@@ -18,12 +20,27 @@ format:
   - plain text
 start_date: 2019
 code_location: "https://github.com/google-deepmind/mathematics_dataset"
+version: "1.0"
+version_date: 2019
 mirrors:
   - "https://huggingface.co/datasets/deepmind/math_dataset"
 companion_papers:
   - "1904.01557"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Generator and pre-generated sets of school-level mathematics question and answer pairs in algebra, arithmetic, calculus, probability and other modules."
+authors:
+  - name: "DeepMind"
+    type: "organization"
+    homepage: "https://deepmind.google/"
+tags:
+  - "question answering"
+  - "arithmetic"
+  - "calculus"
+  - "polynomials"
+  - "probability"
+  - "mathematical reasoning"
+  - "machine learning"
+  - "school-level"
 badges:
   - downloadable
   - has_code2

@@ -2,7 +2,7 @@
 id: dlmf
 location: https://dlmf.nist.gov/
 date_added: 2025-06-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 authors:
 - name: The DLMF Staff
   type: organization
@@ -16,9 +16,28 @@ area:
 kind: knowledge base
 compiled_by: curated
 title: NIST Digital Library of Mathematical Functions
+msc:
+- "33-00"
+license: "other"
+license_note: "Owned by NIST; limited copying for research and teaching is permitted, while commercial use and bulk copying or redistribution are prohibited."
+version: "1.2.9"
+version_date: 2026-12-15
+changelog: "https://dlmf.nist.gov/about/news"
 start_date: 1964
 searchable: true
 short_description: Special functions from both pure and applied math
+contact_email: "dlmf-feedback@nist.gov"
+references:
+- isbn: 9780521192255
+tags:
+- "DLMF"
+- "special functions"
+- "Abramowitz and Stegun"
+- "Bessel functions"
+- "hypergeometric functions"
+- "orthogonal polynomials"
+- "gamma function"
+- "elliptic integrals"
 badges:
 - citable
 - versioned2

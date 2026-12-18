@@ -2,22 +2,32 @@
 id: dedekind-zeta-values
 location: "https://www.math.mcgill.ca/goren/ZetaValues/zeta.html"
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 title: Tables of Values of Dedekind Zeta Functions
 area:
   - number theory
+msc:
+  - "11R42"
+  - "11Y40"
+  - "11R80"
 compiled_by: computed
 format:
   - HTML
 verification: heuristic
+license: "none"
 short_description: Tables of special values zeta_K(1-2i) at negative odd integers for the Riemann zeta function and Dedekind zeta functions of totally real fields of small degree.
 authors:
   - name: Eyal Goren
     homepage: "https://www.math.mcgill.ca/goren/"
+    orcid: "https://orcid.org/0000-0002-8167-3404"
 tags:
-  - zeta functions
   - special values
   - number fields
+  - "Riemann zeta function"
+  - "totally real fields"
+  - "quadratic fields"
+  - "cyclotomic fields"
+  - "cubic fields"
 completeness: "Covers the Riemann zeta function (i = 1..100), real subfields of cyclotomic fields of orders 5, 7, 8, 11, 12, 13, real quadratic fields of discriminant 5 to 44, three cyclic cubic fields and four non-Galois cubic fields; not claimed complete, and values can be wrong past the 180-digit working precision."
 badges:
 - content_documentation

@@ -2,16 +2,21 @@
 id: cummins-pauli
 location: https://mat112.uncg.edu/tables/congruence/
 date_added: 2025-05-09
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 title: Congruence Subgroups of PSL(2,Z)
 authors:
 - name: Chris Cummins
   homepage: https://www.concordia.ca/faculty/christopher-cummins.html
 - name: Sebastian Pauli
   homepage: https://mat112.uncg.edu/pauli/
+  orcid: "https://orcid.org/0000-0003-2488-6320"
 area:
 - number theory
 - group theory
+msc:
+- "11F06"
+- "30F35"
+- "11F22"
 compiled_by: computed
 access:
 - download
@@ -21,11 +26,15 @@ format:
 software:
 - Magma
 verification: proven
+license: "none"
 companion_papers:
 - "10.1080/10586458.2003.10504495"
 tags:
-- congruence subgroup
 - modular curve
+- "modular group"
+- "genus"
+- "level"
+- "cusp widths"
 completeness: "Complete tables of all congruence subgroups of PSL(2,Z) (equivalently, subgroups of SL(2,Z) containing -I) of genus 0 to 24, listed up to conjugacy in PGL(2,Z)."
 badges:
 - has_labels

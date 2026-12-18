@@ -27,7 +27,6 @@ related:
   - id: millions-inequivalent-quadratic-apn-functions-eight
     relation: derived from
 doi: 10.5281/zenodo.24297661
-version: "2026-11-19+1a6a55b448e6"
 version_date: 2026-11-19
 last_checked: 2026-12-18
 short_description: "Prebuilt SQLite files of the VBF.jl catalog of APN functions, S-boxes and corpora, including the 3,775,599 quadratic APN functions of Beierle et al. (2025)."

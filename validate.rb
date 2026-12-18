@@ -236,13 +236,16 @@ class DatabaseEntryValidator
     license = fm['license']
     if !license.is_a?(String) || !license.match?(SPDX_RE)
       @errors << "#{filename}: invalid license '#{license}' (use an SPDX identifier such as CC-BY-4.0, " \
-                 "from https://spdx.org/licenses/, or `other` with a license_note)"
+                 "from https://spdx.org/licenses/, `other` with a license_note, or `none`)"
     elsif !@licenses.include?(license)
       @errors << "#{filename}: license '#{license}' is not listed in _data/facets.yml " \
                  "(if it is on https://spdx.org/licenses/, add it there; otherwise use `other` with a license_note)"
     end
     if license == 'other' && !text?(fm['license_note'])
       @errors << "#{filename}: license 'other' needs a 'license_note' stating the terms"
+    end
+    if license == 'none' && Array(fm['badges']).any? { |b| b.is_a?(String) && b.start_with?('has_license') }
+      @errors << "#{filename}: license 'none' contradicts the has_license badge, which needs stated terms"
     end
   end
 
@@ -454,7 +457,7 @@ class DatabaseEntryValidator
   end
 
   def check_license_vocabulary
-    (@licenses - ['other']).each do |name|
+    (@licenses - %w[other none]).each do |name|
       next if name.is_a?(String) && name.match?(SPDX_RE)
 
       @errors << "_data/facets.yml: license '#{name}' is not an SPDX identifier (see https://spdx.org/licenses/)"

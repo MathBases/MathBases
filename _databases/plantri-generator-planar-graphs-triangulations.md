@@ -4,23 +4,42 @@ location: "https://users.cecs.anu.edu.au/~bdm/plantri/"
 title: "plantri and fullgen"
 area:
   - combinatorics
+msc:
+  - "05C10"
+  - "05C30"
+  - "05C85"
 kind: tool
 compiled_by: computed
 access:
   - download
 license: Apache-2.0
+version: "5.8"
+version_date: 2026-03-04
+changelog: "https://users.cecs.anu.edu.au/~bdm/plantri/plantri-guide.txt"
 start_date: 1996
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Programs that generate one representative of each isomorphism class of planar triangulations, quadrangulations, 3-connected planar graphs, planar cubic and quartic graphs, fullerenes and related classes."
 authors:
   - name: Gunnar Brinkmann
+    homepage: "https://research.ugent.be/web/person/gunnar-brinkmann-0/en"
+    orcid: "https://orcid.org/0000-0003-4168-0877"
   - name: Brendan McKay
     homepage: "https://users.cecs.anu.edu.au/~bdm/"
+    orcid: "https://orcid.org/0000-0002-3553-0496"
   - name: Heidi Van den Camp
+    homepage: "https://research.ugent.be/web/person/heidi-van-den-camp-0/en"
+    orcid: "https://orcid.org/0000-0001-7634-3681"
 references:
   - paper: "G. Brinkmann and B. D. McKay. Fast generation of planar graphs (expanded edition). MATCH Commun. Math. Comput. Chem. 58 (2007) 323-357."
-  - paper: "G. Brinkmann, S. Greenberg, C. Greenhill, B. D. McKay, R. Thomas and P. Wollan. Generation of simple quadrangulations of the sphere. Discrete Mathematics 305 (2005) 33-54."
-  - paper: "G. Brinkmann and B. D. McKay. Construction of planar triangulations with minimum degree 5. Discrete Mathematics 301 (2005) 147-163."
+tags:
+  - "planar graphs"
+  - "triangulations"
+  - "quadrangulations"
+  - "fullerenes"
+  - "planar cubic graphs"
+  - "isomorph-free generation"
+  - "planar code"
+  - "polyhedra"
 badges:
   - versioned
   - has_license2

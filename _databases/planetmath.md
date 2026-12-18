@@ -4,6 +4,8 @@ location: "https://planetmath.org/"
 title: "PlanetMath"
 area:
   - general mathematics
+msc:
+  - "00A20"
 kind: knowledge base
 compiled_by: community
 audience:
@@ -17,7 +19,10 @@ num_objects: 9043
 short_description: "A collaborative encyclopedia of mathematics written in LaTeX under a CC BY-SA licence, indexed by MSC subject, with sources kept in GitHub repositories."
 mirrors:
   - "https://github.com/planetmath"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+tags:
+  - "encyclopedia"
+  - "wiki"
 badges:
   - versioned
   - downloadable2

@@ -4,6 +4,10 @@ location: "https://gap-packages.github.io/perfgrp/"
 title: "PerfGrp: GAP Library of Finite Perfect Groups"
 area:
   - group theory
+msc:
+  - "20D60"
+  - "20-08"
+  - "20E22"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,7 +18,10 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/perfgrp"
-last_checked: 2026-12-17
+version: "1.0.0"
+version_date: 2026-08-11
+changelog: "https://github.com/gap-packages/perfgrp/blob/main/CHANGES.md"
+last_checked: 2026-12-18
 completeness: >
   All perfect groups of order less than 2,000,000 up to isomorphism. The data files for orders 1376256
   and 1966080 are not distributed with the package and must be obtained separately.
@@ -22,14 +29,14 @@ short_description: "GAP library of all finite perfect groups of order less than 
 authors:
   - name: Alexander Hulpke
     homepage: "https://www.math.colostate.edu/~hulpke/"
+    orcid: "https://orcid.org/0000-0002-5210-6283"
   - name: Derek F. Holt
-    homepage: "https://homepages.warwick.ac.uk/~mareg/"
+    homepage: "https://sites.google.com/view/derekholt/home"
+    orcid: "https://orcid.org/0009-0008-6499-0505"
   - name: Wilhelm Plesken
   - name: Volkmar Felsch
 companion_papers:
   - "2104.10828"
-references:
-  - paper: "Derek F. Holt and Wilhelm Plesken. Perfect Groups. Oxford University Press, 1989."
 badges:
   - citable
   - versioned2

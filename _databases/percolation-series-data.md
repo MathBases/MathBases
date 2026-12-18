@@ -5,18 +5,30 @@ title: Percolation series data (Jensen)
 area:
   - probability
   - mathematical physics
+msc:
+  - "82B43"
+  - "60K35"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 8
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Perimeter polynomials and high-density size moments for site and bond percolation on the square lattice."
 authors:
   - name: Iwan Jensen
+    orcid: "https://orcid.org/0000-0001-6618-8470"
+tags:
+  - "perimeter polynomials"
+  - "size moments"
+  - "site percolation"
+  - "bond percolation"
+  - "square lattice"
+  - "series expansions"
 badges:
   - downloadable2
   - collaborative

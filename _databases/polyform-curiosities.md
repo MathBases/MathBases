@@ -4,6 +4,10 @@ location: "https://sicherman.net/polycur.html"
 title: "Polyform Curiosities"
 area:
   - combinatorics
+msc:
+  - "05B50"
+  - "52C20"
+  - "00A08"
 kind: gallery
 compiled_by: curated
 audience:
@@ -11,13 +15,23 @@ audience:
 format:
   - HTML
   - images
+license: "none"
 mirrors:
   - "http://www.recmath.org/PolyCur/polycur.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "George Sicherman's illustrated explorations of polyominoes, polyiamonds, polyhexes and other polyforms: compatibility figures, tilings, symmetric figures and catalogues."
 authors:
   - name: George Sicherman
     homepage: "https://sicherman.net/"
+tags:
+  - "polyominoes"
+  - "polyiamonds"
+  - "polyhexes"
+  - "polysticks"
+  - "polycubes"
+  - "polyaboloes"
+  - "compatibility problems"
+  - "tilings"
 badges:
   - content_documentation
   - archived

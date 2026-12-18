@@ -5,6 +5,10 @@ title: "Polyform tiling (Myers)"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C20"
+  - "05B50"
+  - "05B45"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,16 +16,29 @@ access:
 format:
   - PostScript
   - PDF
+license: "none"
 start_date: 1996
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Tiling status of every polyomino up to 25 cells, polyhex up to 22 cells, polyiamond up to 30 cells and
   polykite up to 25 cells, holes included. Within these ranges every shape is resolved except two aperiodic
   polykites. The polymorphic-tile tables omit shapes the programs could not handle, and count them as skipped.
 short_description: "Counts of polyominoes to order 25, polyhexes to 22, polyiamonds to 30 and polykites to 25 by how simply they tile the plane (translation, 180-degree rotation, isohedral, k-anisohedral, non-tiling), with listings of shapes and tilings."
+contact_email: "jsm@polyomino.org.uk"
 authors:
   - name: Joseph Myers
     homepage: "https://www.polyomino.org.uk/"
+references:
+  - arxiv: "2303.10798"
+tags:
+  - "polyominoes"
+  - "polyhexes"
+  - "polyiamonds"
+  - "polykites"
+  - "isohedral"
+  - "anisohedral"
+  - "aperiodic monotile"
+  - "Heesch"
 badges:
   - content_documentation2
   - completeness_guarantee2

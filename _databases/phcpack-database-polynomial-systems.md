@@ -6,6 +6,9 @@ area:
   - algebraic geometry
   - numerical analysis
   - commutative algebra
+msc:
+  - "65H10"
+  - "65H20"
 kind: collection
 compiled_by: curated
 access:
@@ -21,12 +24,22 @@ mirrors:
 related:
   - id: polynomial-test-suite
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Benchmark polynomial systems from applications, with root counts, references and numerical solutions, distributed with the homotopy continuation solver PHCpack."
 authors:
   - name: Jan Verschelde
+    homepage: "https://homepages.math.uic.edu/~jan/"
 references:
   - doi: "10.1145/317275.317286"
+tags:
+  - "homotopy continuation"
+  - "mixed volume"
+  - "Bezout number"
+  - "root counts"
+  - "cyclic n-roots"
+  - "Katsura"
+  - "benchmark"
+  - "kinematics"
 badges:
   - downloadable2
   - has_code2

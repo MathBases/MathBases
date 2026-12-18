@@ -5,6 +5,9 @@ title: "Picard curves with good reduction outside two primes (picard_curves)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "14H45"
+  - "14H25"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,12 +17,19 @@ software:
 format:
   - SageMath
 start_date: 2019
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma and SageMath code for Picard curves, with a small database of Picard curves over Q having good reduction outside two primes in {2, 3, 5, 7}."
 authors:
   - name: Jeroen Sijsling
+    homepage: "https://jrsijsling.eu/"
+    orcid: "https://orcid.org/0000-0002-0632-9910"
 companion_papers:
   - "1902.09624"
+tags:
+  - "conductor"
+  - "discriminant"
+  - "genus 3"
+  - "Dixmier-Ohno invariants"
 badges:
   - downloadable2
   - cas_connection2

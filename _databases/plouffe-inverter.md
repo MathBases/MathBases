@@ -5,10 +5,14 @@ title: "Plouffe's Inverter"
 area:
   - number theory
   - general mathematics
+msc:
+  - "11Y60"
 kind: tool
 compiled_by: computed
 access:
   - search
+license: "none"
+start_date: 1998
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20050812010306/http://pi.lacim.uqam.ca/eng/"
@@ -17,6 +21,11 @@ last_checked: 2026-12-17
 short_description: "A former lookup service at LaCIM (UQAM) that tried to identify a real number from its digits against a table of more than 215 million mathematical constants."
 authors:
   - name: Simon Plouffe
+    homepage: "http://www.plouffe.fr/"
+tags:
+  - "mathematical constants"
+  - "constant recognition"
+  - "decimal digits"
 badges:
   - content_documentation
 ---

@@ -4,6 +4,9 @@ location: "https://doi.org/10.5281/zenodo.22238983"
 title: "Perfect one-factorizations of K18 with non-trivial automorphism group: a complete catalogue"
 area:
   - combinatorics
+msc:
+  - "05C70"
+  - "05C45"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +18,11 @@ license: CC0-1.0
 num_objects: 10710
 size: 12600000
 code_location: "https://github.com/LeAndr-Graph/P1F-Census"
+doi: 10.5281/zenodo.22238983
+version: "1.0.0"
+version_date: 2026-09-02
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Every isomorphism class of perfect one-factorization of K18 whose
   automorphism group is non-trivial appears exactly once; classes with
@@ -27,9 +33,19 @@ authors:
     orcid: "https://orcid.org/0000-0002-1574-6716"
   - name: Leonid M. Tertitski
     orcid: "https://orcid.org/0009-0002-7556-9552"
+companion_papers:
+  - "2611.01807"
 references:
   - doi: 10.5281/zenodo.22215011
   - doi: 10.5281/zenodo.22548329
+tags:
+  - "P1F"
+  - "1-factorization"
+  - "one-factorisation"
+  - "atomic Latin square"
+  - "Hamiltonian cycle"
+  - "combinatorial design"
+  - "complete graph"
 badges:
   - citable2
   - versioned

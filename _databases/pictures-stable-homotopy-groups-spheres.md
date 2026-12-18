@@ -4,6 +4,8 @@ location: "https://pi.math.cornell.edu/~hatcher/stemfigs/stems.html"
 title: "Pictures of Stable Homotopy Groups of Spheres"
 area:
   - algebraic topology
+msc:
+  - "55Q45"
 kind: gallery
 compiled_by: curated
 audience:
@@ -12,13 +14,17 @@ audience:
 format:
   - images
   - PDF
+license: "none"
+mirrors:
+  - "http://web.archive.org/web/20241202022137/https://pi.math.cornell.edu/~hatcher/stemfigs/stems.html"
 short_description: "Allen Hatcher's charts of the 2-, 3- and 5-primary parts of the stable homotopy groups of spheres, with composition by Hopf elements and other named elements drawn in."
 authors:
   - name: Allen Hatcher
     homepage: "https://pi.math.cornell.edu/~hatcher/"
-references:
-  - paper: "D. C. Ravenel. Complex Cobordism and Stable Homotopy Groups of Spheres. Academic Press."
 last_checked: 2026-12-17
+tags:
+  - "stable stems"
+  - "image of J"
 badges:
   - content_documentation2
   - provenance2

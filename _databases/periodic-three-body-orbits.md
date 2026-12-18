@@ -5,6 +5,10 @@ title: "Planar and three-dimensional periodic orbits for the Newtonian three-bod
 area:
   - dynamical systems
   - mathematical physics
+msc:
+  - "70F07"
+  - "37C27"
+  - "70F15"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,12 +16,14 @@ access:
 format:
   - plain text
 verification: heuristic
+license: "none"
 mirrors:
   - "https://web.archive.org/web/20251207133749/https://numericaltank.sjtu.edu.cn/three-body/three-body.htm"
 short_description: "Initial conditions, periods and movies of numerically found periodic orbits of the three-body problem: planar equal-mass, unequal-mass and free-fall families, and 10,059 three-dimensional orbits."
 authors:
   - name: Xiaoming Li
   - name: Shijun Liao
+    orcid: "https://orcid.org/0000-0002-2372-9502"
 related:
   - id: three-body-gallery
     relation: overlaps
@@ -30,6 +36,13 @@ companion_papers:
 references:
   - arxiv: "2106.11010"
   - url: "https://datarepository.wolframcloud.com/resources/6ba31ad7-211d-4cfa-a89a-782c0436c253"
+tags:
+  - "figure-eight"
+  - "choreographies"
+  - "free-fall problem"
+  - "celestial mechanics"
+  - "initial conditions"
+  - "clean numerical simulation"
 badges:
   - downloadable
   - content_documentation

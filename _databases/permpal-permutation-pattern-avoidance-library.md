@@ -4,6 +4,9 @@ location: "https://permpal.com/"
 title: "PermPAL: the Permutation Pattern Avoidance Library"
 area:
   - combinatorics
+msc:
+  - "05A05"
+  - "05A15"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,22 +16,40 @@ searchable: true
 format:
   - JSON
 verification: proven
+license: "none"
 num_objects: 24454
 code_location: "https://github.com/PermutaTriangle/Tilings"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A database of 24,454 permutation classes with automatically found combinatorial specifications, generating functions and counting sequences."
 authors:
   - name: Michael H. Albert
+    orcid: "https://orcid.org/0000-0002-4587-1104"
   - name: Christian Bean
+    orcid: "https://orcid.org/0000-0002-1391-6996"
   - name: Anders Claesson
+    homepage: "https://akc.is/"
+    orcid: "https://orcid.org/0000-0001-5797-8673"
   - name: Émile Nadeau
   - name: Jay Pantone
+    homepage: "https://jaypantone.com/"
+    orcid: "https://orcid.org/0000-0001-7510-8540"
   - name: Henning Ulfarsson
+    homepage: "https://ulfarsson.github.io/"
+    orcid: "https://orcid.org/0000-0001-6428-7117"
 companion_papers:
   - "2202.07715"
 related:
   - id: permutation-pattern-avoidance
     relation: overlaps
+contact_email: "jay.pantone@marquette.edu"
+tags:
+  - "permutation classes"
+  - "Wilf-equivalence"
+  - "generating functions"
+  - "combinatorial specifications"
+  - "Combinatorial Exploration"
+  - "counting sequences"
+  - "Av(B)"
 badges:
   - citable
   - has_labels

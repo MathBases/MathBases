@@ -4,6 +4,9 @@ location: "https://www.polyforms.eu/"
 title: "Peter's Puzzle and Polyform Pages"
 area:
   - combinatorics
+msc:
+  - "05B50"
+  - "00A08"
 kind: gallery
 compiled_by: computed
 audience:
@@ -11,8 +14,20 @@ audience:
 format:
   - HTML
   - images
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Constructions found by computer with sets of polyforms of many kinds, from modified pentominoes and polyabolos to polyrhons and coloured polycubes."
+authors:
+  - name: "Peter F. Esser"
+tags:
+  - "polyominoes"
+  - "polyiamonds"
+  - "polycubes"
+  - "polyhexes"
+  - "pentominoes"
+  - "polyspheres"
+  - "polysticks"
+  - "packing puzzles"
 badges:
   - content_documentation
 ---

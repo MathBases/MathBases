@@ -5,6 +5,9 @@ title: "PH-roadmap: data sets for benchmarking persistent homology software"
 area:
   - algebraic topology
   - statistics
+msc:
+  - "55N31"
+  - "62R40"
 kind: dataset
 compiled_by: curated
 access:
@@ -13,13 +16,22 @@ format:
   - plain text
   - binary
 license: MIT
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Point clouds, distance matrices and networks used to benchmark persistent homology software in 'A roadmap for the computation of persistent homology', with scripts and a list of PH libraries."
 authors:
   - name: Nina Otter
-    homepage: "http://people.maths.ox.ac.uk/otter/"
+    homepage: "https://www.ninaotter.com"
+    orcid: "https://orcid.org/0000-0002-3578-1420"
 companion_papers:
   - "1506.08903"
+tags:
+  - "topological data analysis"
+  - "TDA"
+  - "barcodes"
+  - "persistence diagrams"
+  - "point clouds"
+  - "Vietoris-Rips complex"
+  - "distance matrices"
 badges:
   - downloadable2
   - has_license2

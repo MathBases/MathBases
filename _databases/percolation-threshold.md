@@ -5,16 +5,26 @@ title: "Percolation threshold (Wikipedia tables)"
 area:
   - probability
   - mathematical physics
+msc:
+  - "82B43"
+  - "60K35"
 kind: record table
 compiled_by: community
 format:
   - HTML
 license: CC-BY-SA-4.0
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Wikipedia article with extensive tables of site and bond percolation thresholds for lattices and continuum models in two, three and higher dimensions, with references for the values."
 authors:
   - name: Wikipedia contributors
     type: organization
+tags:
+  - "critical probability"
+  - "site percolation"
+  - "bond percolation"
+  - "Archimedean lattices"
+  - "continuum percolation"
+  - "critical exponents"
 badges:
   - citable
   - versioned

@@ -4,6 +4,10 @@ location: "https://users.monash.edu.au/~iwanless/data/P1F/newP1F.html"
 title: "Perfect 1-factorisations"
 area:
   - combinatorics
+msc:
+  - "05C70"
+  - "05B15"
+  - "05C45"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,7 +15,8 @@ access:
 format:
   - plain text
 verification: proven
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   All 3155 perfect 1-factorisations of K_16 up to isomorphism; all P1Fs of K_{7,7} (2), K_{9,9} (37)
   and K_{11,11} (687121) up to isomorphism. The lists of new orders of P1Fs of K_n are additions to
@@ -20,8 +25,12 @@ short_description: "All perfect 1-factorisations of K_16, K_{7,7}, K_{9,9} and K
 authors:
   - name: Ian Wanless
     homepage: "https://users.monash.edu.au/~iwanless/"
+    orcid: "https://orcid.org/0000-0001-8085-0387"
   - name: Michael Gill
+    orcid: "https://orcid.org/0000-0003-0206-3374"
   - name: Jack Allsop
+    homepage: "https://sites.google.com/view/jack-allsop/"
+    orcid: "https://orcid.org/0009-0009-1504-8828"
 related:
   - id: combinatorial-data-iw
     relation: part of
@@ -29,6 +38,16 @@ companion_papers:
   - "1905.07535"
   - "2506.02455"
   - "2211.13826"
+  - "10.37236/1919"
+tags:
+  - "P1F"
+  - "1-factorization"
+  - "one-factorisation"
+  - "atomic Latin squares"
+  - "row-Hamiltonian Latin squares"
+  - "complete graphs"
+  - "complete bipartite graphs"
+  - "automorphism group"
 badges:
   - downloadable2
   - content_documentation

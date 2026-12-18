@@ -11,8 +11,7 @@ kind: link list
 compiled_by: community
 format:
   - HTML
-license: other
-license_note: "Copyright held by Dmitri Shakhmatov and Stephen Watson; all rights reserved."
+license: none
 start_date: 1995
 end_date: 2020
 accessible: false

@@ -6,13 +6,18 @@ area:
   - group theory
   - algebraic topology
   - commutative algebra
+msc:
+  - "20J06"
+  - "20D15"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
 verification: proven
+license: "none"
+code_location: "https://github.com/sagemath/p_group_cohomology"
 end_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Mod-p cohomology rings of all 2-, 3-, 5- and 7-groups of order at most 128, of all but 6 groups of order
   243, and of some further examples of order up to 1024.
@@ -20,11 +25,21 @@ short_description: "Mod-p cohomology rings of all p-groups of order at most 128 
 authors:
   - name: David J. Green
     homepage: "https://users.fmi.uni-jena.de/~green/index-en.php"
+    orcid: "https://orcid.org/0000-0001-7526-0665"
   - name: Simon A. King
+    homepage: "https://users.fmi.uni-jena.de/~king/"
 companion_papers:
   - "1001.2577"
 references:
   - url: "https://users.fmi.uni-jena.de/~king/cohomology/nonprimepower/"
+tags:
+  - "group cohomology"
+  - "mod-p cohomology"
+  - "Poincaré series"
+  - "depth"
+  - "a-invariants"
+  - "SmallGroups library"
+  - "groups of order 128"
 badges:
   - has_labels
   - has_code

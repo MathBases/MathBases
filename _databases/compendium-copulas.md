@@ -5,6 +5,8 @@ title: "A Compendium of Copulas"
 area:
   - probability
   - statistics
+msc:
+  - "62H05"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -12,16 +14,23 @@ access:
 format:
   - PDF
 license: CC-BY-4.0
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Review article cataloguing known parametric copula families, with applications and open problems."
 authors:
   - name: Saralees Nadarajah
+    homepage: "https://research.manchester.ac.uk/en/persons/f910b83e-ca38-4c37-bf9b-ee9e73fb1a9f"
+    orcid: "https://orcid.org/0000-0002-0481-0372"
   - name: Emmanuel Afuecheta
+    orcid: "https://orcid.org/0000-0002-9223-0799"
   - name: Stephen Chan
+    homepage: "https://www.aus.edu/faculty/stephen-chan"
+    orcid: "https://orcid.org/0000-0002-2312-2137"
 companion_papers:
   - "10.6092/issn.1973-2201/7202"
-references:
-  - paper: "S. Nadarajah, E. Afuecheta and S. Chan. A Compendium of Copulas. Statistica 77 (4) (2017), 279-328."
+tags:
+  - "dependence"
+  - "multivariate distributions"
+  - "parametric families"
 badges:
   - citable
   - has_license2

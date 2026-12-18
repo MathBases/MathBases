@@ -4,6 +4,10 @@ location: "https://pbelmans.ncag.info/cohomology-tables/"
 title: "Cohomology tables for complete intersections"
 area:
   - algebraic geometry
+msc:
+  - "14M10"
+  - "14C30"
+  - "14F06"
 kind: tool
 compiled_by: computed
 code_location: "https://github.com/pbelmans/cohomology-tables"
@@ -12,7 +16,16 @@ short_description: "A browser tool that computes the dimensions of H^i(X,O_X(r))
 authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
-last_checked: 2026-12-17
+    orcid: "https://orcid.org/0000-0002-0140-2824"
+last_checked: 2026-12-18
+tags:
+  - "Hodge numbers"
+  - "Hodge diamond"
+  - "twisted Hodge numbers"
+  - "polyvector fields"
+  - "sheaf cohomology"
+  - "Serre twist"
+  - "hypersurfaces"
 badges:
   - has_code
   - content_documentation

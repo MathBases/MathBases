@@ -4,14 +4,18 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS2"
 title: "Combinatorial Games: Selected Bibliography with a Succinct Gourmet Introduction"
 area:
   - combinatorics
+msc:
+  - "91A46"
+  - "91-00"
 kind: knowledge base
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
 start_date: 1994
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Selected bibliography of about 1,700 books and papers on combinatorial game theory, with an introductory essay."
 authors:
   - name: Aviezri S. Fraenkel
@@ -21,10 +25,21 @@ companion_papers:
 related:
   - id: electronic-journal-combinatorics-dynamic-surveys
     relation: part of
+version: "10"
+version_date: 2012-08-09
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS2/versions"
 completeness: >
   A selected bibliography: only works with original and nontrivial mathematical content on two-player
   perfect-information games and related material; most historical reviews and most work on heuristic or
   AI approaches (including computer chess) are excluded, and technical reports and theses normally are.
+tags:
+  - "Nim"
+  - "chess"
+  - "go"
+  - "tic-tac-toe"
+  - "perfect information"
+  - "two-player games"
+  - "game theory"
 badges:
   - citable
   - versioned

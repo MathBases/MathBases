@@ -5,6 +5,8 @@ title: "Mod-2 cohomology rings of 2-groups of order dividing 64 (Carlson)"
 area:
   - group theory
   - algebraic topology
+msc:
+  - "20J06"
 kind: dataset
 compiled_by: computed
 software:
@@ -12,6 +14,7 @@ software:
 format:
   - HTML
   - Magma
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20070703105251/http://www.math.uga.edu/~lvalero/cohointro.html"
@@ -19,11 +22,19 @@ last_checked: 2026-12-17
 short_description: "Mod-2 cohomology rings of all groups of order 8, 16, 32 and 64, computed in Magma, with maximal ideals, inflations from quotients and restrictions to elementary abelian and maximal subgroups."
 authors:
   - name: Jon F. Carlson
+    homepage: "https://jcar40.github.io/"
   - name: Luis Valero-Elizondo
+    orcid: "https://orcid.org/0000-0002-2850-0803"
   - name: Mucheng Zhang
-references:
-  - doi: "10.1007/978-94-017-0215-7"
-  - url: "https://jcar40.github.io/"
+companion_papers:
+  - "10.1007/978-94-017-0215-7"
+tags:
+  - "Hall-Senior numbers"
+  - "group cohomology"
+  - "Cohen-Macaulay"
+  - "associated primes"
+  - "elementary abelian subgroups"
+  - "groups of order 64"
 badges:
   - versioned
   - has_labels

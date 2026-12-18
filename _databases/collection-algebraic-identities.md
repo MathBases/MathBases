@@ -4,6 +4,10 @@ location: "http://sites.google.com/site/tpiezas/"
 title: "A Collection of Algebraic Identities"
 area:
   - number theory
+msc:
+  - "11D41"
+  - "11D72"
+  - "11D09"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -11,13 +15,24 @@ audience:
   - recreational
 format:
   - HTML
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20230326021830/https://sites.google.com/site/tpiezas/"
 last_checked: 2026-12-17
 short_description: "An online book of polynomial identities and parametric solutions of Diophantine equations, from sums of squares to equal sums of like powers, and of Ramanujan-style formulas."
+contact_email: "tpiezas@gmail.com"
 authors:
   - name: Tito Piezas III
+tags:
+  - "Diophantine equations"
+  - "equal sums of like powers"
+  - "Prouhet-Tarry-Escott problem"
+  - "sums of squares"
+  - "Pell equations"
+  - "sums of three cubes"
+  - "Ramanujan"
+  - "pi formulas"
 badges:
   - content_documentation
 ---

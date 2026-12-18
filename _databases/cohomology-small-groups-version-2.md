@@ -5,13 +5,17 @@ title: "Some small groups: cohomology calculations, version 2 (Green)"
 area:
   - group theory
   - algebraic topology
+msc:
+  - "20J06"
+  - "20D15"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_objects: 292
 end_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All groups of order 2, 4, 8, 16, 32, 3, 9, 27, 81, 5, 25, 125, 7, 49, 343 and 13 are listed and
   completely calculated; all 67 groups of order 243 and all 15 of order 625 are listed, of which 10 and 14
@@ -20,9 +24,20 @@ completeness: >
 short_description: "David Green's frozen 2003 calculations of mod-p cohomology rings of small p-groups, the last version to record the essential ideal."
 authors:
   - name: David J. Green
+    homepage: "https://users.fmi.uni-jena.de/~green/index-en.php"
+    orcid: "https://orcid.org/0000-0001-7526-0665"
 related:
   - id: cohomology-finite-p-groups
     relation: superseded by
+version: "2"
+version_date: 2003-11-25
+tags:
+  - "group cohomology"
+  - "p-groups"
+  - "mod-p cohomology"
+  - "essential ideal"
+  - "SmallGroups library"
+  - "Carlson's test"
 badges:
   - versioned
   - has_labels

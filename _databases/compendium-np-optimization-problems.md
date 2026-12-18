@@ -6,20 +6,25 @@ area:
   - optimization and control
   - combinatorics
   - logic
+msc:
+  - "68Q17"
+  - "68W25"
+  - "90C27"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
+license: "none"
 end_date: 2000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A catalogue of more than 200 NP optimization problems with the best known positive and negative approximability results."
 authors:
   - name: Pierluigi Crescenzi
     homepage: "https://www.irif.fr/users/piluc/index"
+    orcid: "https://orcid.org/0000-0001-8789-3195"
   - name: Viggo Kann
     homepage: "http://www.csc.kth.se/~viggo/index-en.html"
-references:
-  - paper: "P. Crescenzi and V. Kann. How to find the best approximation results - a follow-up to Garey and Johnson. ACM SIGACT News 29 (1998) no. 4, pp. 90-97."
+    orcid: "https://orcid.org/0000-0003-3199-8953"
 badges:
   - content_documentation2
   - schema
@@ -30,6 +35,18 @@ completeness: >
   More than 200 NPO problems; problems with obscure definitions or without guaranteed membership in NP
   are left out, and only ordinary polynomial-time approximation results are included (no bicriteria or
   on-line algorithms).
+companion_papers:
+  - "10.1145/306198.306210"
+references:
+  - doi: 10.1007/978-3-642-58412-1
+tags:
+  - "approximation algorithms"
+  - "approximability"
+  - "inapproximability"
+  - "NPO"
+  - "APX"
+  - "PTAS"
+  - "Garey and Johnson"
 ---
 
 A list of more than 200 NP optimization problems arranged in the twelve categories of Garey and

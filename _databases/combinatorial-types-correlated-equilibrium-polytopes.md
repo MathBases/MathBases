@@ -5,6 +5,10 @@ title: "Combinatorics of correlated equilibria: strata and combinatorial types"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "91A10"
+  - "52B05"
+  - "52C40"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,19 +19,30 @@ software:
   - Macaulay2
 format:
   - plain text
+license: "none"
 num_datasets: 3
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 related:
   - id: mathrepo
     relation: part of
 short_description: "Representatives of the oriented matroid strata of (2x3)-games and random-sampling archives on combinatorial types of correlated equilibrium polytopes for (2xn)- and (2x2x2)-games, with the code used in the proofs."
+contact_email: "marie.brandenburg@mis.mpg.de"
 authors:
   - name: Marie-Charlotte Brandenburg
+    orcid: "https://orcid.org/0000-0002-5721-2325"
   - name: Benjamin Hollering
+    homepage: "https://sites.google.com/view/benhollering/home"
+    orcid: "https://orcid.org/0000-0003-3803-2879"
   - name: Irem Portakal
+    orcid: "https://orcid.org/0000-0003-3189-5217"
 companion_papers:
   - "2209.13938"
+tags:
+  - "oriented matroids"
+  - "game theory"
+  - "polytopes"
+  - "normal-form games"
 badges:
   - downloadable
   - has_code

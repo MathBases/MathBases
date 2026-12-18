@@ -4,6 +4,9 @@ location: "https://coco-platform.org/"
 title: "COCO: COmparing Continuous Optimizers"
 area:
   - optimization and control
+msc:
+  - "90C56"
+  - "90-04"
 kind: collection
 compiled_by: community
 access:
@@ -14,17 +17,37 @@ software:
 format:
   - JSON
 code_location: "https://github.com/numbbo/coco"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A platform for benchmarking black-box continuous and mixed-integer optimizers, with the bbob test suites and an archive of officially registered benchmark experiments."
 authors:
   - name: N. Hansen
+    homepage: "http://www.cmap.polytechnique.fr/~nikolaus.hansen/"
+    orcid: "https://orcid.org/0000-0001-7788-4906"
   - name: A. Auger
+    homepage: "http://www.cmap.polytechnique.fr/~anne.auger/"
   - name: R. Ros
   - name: O. Mersmann
+    homepage: "https://p-value.net"
+    orcid: "https://orcid.org/0000-0002-7720-4939"
   - name: T. Tušar
+    homepage: "https://dis.ijs.si/tea/"
+    orcid: "https://orcid.org/0000-0002-6495-006X"
   - name: D. Brockhoff
+    homepage: "http://www.cmap.polytechnique.fr/~dimo.brockhoff/"
 companion_papers:
   - "1603.08785"
+references:
+  - doi: 10.1109/TEVC.2022.3210897
+  - arxiv: "1903.06396"
+tags:
+  - "bbob"
+  - "black-box optimization"
+  - "benchmarking"
+  - "test functions"
+  - "BBOB workshop"
+  - "GECCO"
+  - "multiobjective"
+  - "mixed-integer"
 badges:
   - citable
   - downloadable

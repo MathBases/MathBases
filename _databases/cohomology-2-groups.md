@@ -5,6 +5,10 @@ title: "The cohomology of 2-groups (Guillot)"
 area:
   - group theory
   - algebraic topology
+msc:
+  - "20J06"
+  - "55R40"
+  - "55S10"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,16 +18,25 @@ software:
 format:
   - HTML
   - Python
+license: "none"
 num_objects: 107
 related:
   - id: cohomology-rings-2-groups-order-64
     relation: derived from
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Mod-2 cohomology rings of 2-groups of order 8 to 64 with Stiefel-Whitney classes and Chern classes of their representations and Steenrod operations."
 authors:
   - name: Pierre Guillot
+    homepage: "https://pierrepguillot.wordpress.com/"
 companion_papers:
   - "0905.3121"
+tags:
+  - "Stiefel-Whitney classes"
+  - "Chern classes"
+  - "Steenrod operations"
+  - "group cohomology"
+  - "mod 2 cohomology"
+  - "SmallGroups library"
 badges:
   - has_labels
   - downloadable

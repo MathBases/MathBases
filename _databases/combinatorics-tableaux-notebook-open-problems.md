@@ -5,6 +5,9 @@ title: "On the combinatorics of tableaux: a notebook of open problems"
 area:
   - combinatorics
   - representation theory
+msc:
+  - "05A99"
+  - "05E10"
 kind: knowledge base
 compiled_by:
   - curated
@@ -14,11 +17,20 @@ access:
 format:
   - PDF
 license: CC-BY-4.0
+version: "3"
+version_date: 2026-04-05
+changelog: "https://arxiv.org/abs/2509.25446"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Notebook of unsolved problems in the combinatorics of tableaux, modelled on the Kourovka Notebook and open to contributions."
 authors:
   - name: Dale R. Worley
+companion_papers:
+  - "2509.25446"
+tags:
+  - "Young tableaux"
+  - "unsolved problems"
+  - "Kourovka Notebook"
 badges:
   - citable
   - versioned

@@ -4,6 +4,10 @@ location: "https://math.wvu.edu/~hgould/"
 title: "Tables of Combinatorial Identities (Gould)"
 area:
   - combinatorics
+msc:
+  - "05A19"
+  - "11B73"
+  - "05A10"
 kind: collection
 compiled_by: curated
 access:
@@ -11,6 +15,7 @@ access:
   - PDF
 format:
   - PDF
+license: "none"
 num_datasets: 8
 accessible: false
 mirrors:
@@ -18,8 +23,14 @@ mirrors:
 authors:
   - name: H. W. Gould
   - name: Jocelyn Quaintance
+    orcid: "https://orcid.org/0000-0002-1188-0758"
 last_checked: 2026-12-17
 short_description: "Eight PDF tables of combinatorial identities edited by Jocelyn Quaintance from seven unpublished notebooks (1945-1990) of H. W. Gould."
+tags:
+  - "Stirling numbers"
+  - "series techniques"
+  - "special numbers"
+  - "notebooks"
 badges:
   - provenance
 ---

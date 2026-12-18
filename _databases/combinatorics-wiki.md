@@ -4,15 +4,30 @@ location: "http://combinatoricswiki.org/wiki/Main_Page"
 title: "Combinatorics Wiki"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05B15"
 kind: knowledge base
 compiled_by: curated
+license: "none"
 start_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Wiki, edited by researchers in each field, on the current state of extremal problems such as the degree/diameter problem, the cage problem and extremal C_t-free graphs, with tables of best known results and open problems."
 authors:
   - name: E. Loz
   - name: H. Pérez-Rosés
+    orcid: "https://orcid.org/0000-0002-3569-3885"
   - name: G. Pineda-Villavicencio
+    homepage: "https://www.guillermo.com.au/"
+    orcid: "https://orcid.org/0000-0002-2904-6657"
+tags:
+  - "degree/diameter problem"
+  - "cages"
+  - "girth"
+  - "Latin squares"
+  - "Latin rectangles"
+  - "extremal graphs"
+  - "open problems"
 badges:
   - citable
   - versioned

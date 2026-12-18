@@ -5,16 +5,29 @@ title: GeometrieWerkstatt Surface Gallery (Tübingen)
 ascii_name: GeometrieWerkstatt Surface Gallery (Tuebingen)
 area:
   - differential geometry
+msc:
+  - "53A10"
+  - "53C42"
 kind: gallery
 compiled_by: curated
 format:
   - images
   - HTML
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20250726235620/https://www.math.uni-tuebingen.de/user/nick/gallery/"
 last_checked: 2026-12-17
 short_description: "Gallery of computed images of constant mean curvature surfaces, CMC tori and n-noids, pseudospherical, CMC-1 in hyperbolic space, Willmore surfaces and tori in the 3-sphere."
+tags:
+  - "constant mean curvature"
+  - "CMC"
+  - "Wente torus"
+  - "Delaunay surfaces"
+  - "Willmore surfaces"
+  - "pseudospherical surfaces"
+  - "n-noids"
+  - "integrable systems"
 badges:
   - content_documentation
 ---

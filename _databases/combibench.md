@@ -5,6 +5,9 @@ title: "CombiBench"
 area:
   - logic
   - combinatorics
+msc:
+  - "68V15"
+  - "05"
 kind: dataset
 compiled_by: curated
 access:
@@ -20,8 +23,16 @@ mirrors:
   - "https://huggingface.co/datasets/project-numina/CombiBench"
 companion_papers:
   - "2505.03171"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "100 combinatorics problems manually formalized in Lean 4, including fill-in-the-blank problems, as a benchmark for automated theorem provers."
+tags:
+  - "automated theorem proving"
+  - "formalization"
+  - "benchmark"
+  - "IMO"
+  - "olympiad problems"
+  - "LLM"
+  - "fill-in-the-blank"
 badges:
   - downloadable2
   - fm_connection2

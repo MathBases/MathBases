@@ -5,23 +5,36 @@ title: "Computational verification of the 5x+1 and 7x+1 conjectures"
 area:
   - number theory
   - dynamical systems
+msc:
+  - "11B83"
+  - "11B37"
 kind: record table
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 2
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The T_5 maximum excursion record-holders for all n < 10000002894004224 and the T_7 record-holders for all
   n < 10000000022400000.
 short_description: "Maximum excursion record-holders for the 5x+1 and 7x+1 analogues of the Collatz map, from a verification of all starting values below about 10^16."
+contact_email: "tos@ua.pt"
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"
+    orcid: "https://orcid.org/0000-0002-8878-3219"
 references:
   - paper: "Tomás Oliveira e Silva. Empirical verification of the 3x+1 and related conjectures. In The Ultimate Challenge: The 3x+1 Problem (J. C. Lagarias, ed.), pp. 189-207, American Mathematical Society, 2010."
+  - doi: 10.1214/aoap/1177005779
+tags:
+  - "Collatz conjecture"
+  - "3x+1"
+  - "generalized 3x+1 mapping"
+  - "maximum excursion"
+  - "trajectories"
 badges:
   - downloadable3
   - content_documentation2

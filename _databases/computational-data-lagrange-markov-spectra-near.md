@@ -5,6 +5,10 @@ title: "Computational data for the boundary of the Lagrange and Markov spectra n
 area:
   - number theory
   - dynamical systems
+msc:
+  - "11J06"
+  - "11J70"
+  - "28A80"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,14 +22,21 @@ license: CC-BY-4.0
 num_datasets: 3
 size: 439000000
 code_location: "https://github.com/harolderazo/Lagrange_and_Markov_spectra"
+doi: 10.5281/zenodo.24462296
+version: "1.0"
+version_date: 2026-11-23
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Finite central blocks, critical positions and joined interval coverings from the central-block algorithm used to study the boundary of the Lagrange and Markov spectra near Hall's ray."
 authors:
   - name: Harold Erazo
     orcid: "https://orcid.org/0009-0004-6581-116X"
 companion_papers:
   - "2611.27731"
+tags:
+  - "Diophantine approximation"
+  - "fractal geometry"
+  - "central blocks"
 badges:
   - citable2
   - versioned

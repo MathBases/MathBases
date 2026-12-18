@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.16731845"
 title: "Dataset of congruent number elliptic curves: Selmer ranks, Mordell-Weil ranks, BSD invariants and Frobenius traces"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "11G40"
+  - "11-11"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,8 +17,9 @@ format:
 license: CC-BY-4.0
 num_datasets: 9
 size: 203500000
+doi: 10.5281/zenodo.16731844
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   2-Selmer ranks and Mordell-Weil ranks of E_n: y^2 = x^3 - n^2 x for square-free n up to 3 million;
   regulators, Sha, conductors and BSD quantities for square-free n up to 1 million; Frobenius traces a_p
@@ -22,12 +27,22 @@ completeness: >
 short_description: "2-Selmer and Mordell-Weil ranks of the congruent number curves y^2 = x^3 - n^2 x for square-free n up to 3 million, with BSD quantities up to 1 million, analytic ranks, 3-Selmer ranks and Frobenius traces for the first 1000 primes."
 authors:
   - name: Priyavrat Deshpande
+    homepage: "https://www.cmi.ac.in/~pdeshpande/"
+    orcid: "https://orcid.org/0000-0002-4808-4309"
   - name: Aditya Karnataki
+    orcid: "https://orcid.org/0000-0002-0849-5672"
   - name: Pratiksha Shingavekar
+    orcid: "https://orcid.org/0000-0002-6903-2479"
 companion_papers:
   - "2509.03129"
 references:
   - url: "https://huggingface.co/datasets/Zenodo-ML/Congruent-Number-Elliptic-Curves-2-Selmer-3-Selmer-MW-Rank-Analytic-Rank-BSD"
+tags:
+  - "Birch-Swinnerton-Dyer conjecture"
+  - "Tate-Shafarevich group"
+  - "regulator"
+  - "analytic rank"
+  - "machine learning"
 badges:
   - citable2
   - versioned

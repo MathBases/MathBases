@@ -5,6 +5,9 @@ title: "Complex Golay pairs up to length 28"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94A55"
+  - "05A15"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,21 +20,32 @@ start_date: 2018
 mirrors:
   - "https://doi.org/10.5281/zenodo.1492023"
   - "https://cs.uwaterloo.ca/~cbright/cgpsat/enumeration/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All complex Golay pairs of every length n <= 28 (none exist for lengths 7, 9, 14, 15, 17, 19, 21, 23, 25, 27 and 28); 1,752 inequivalent pairs in total."
 short_description: "Complete enumeration of complex Golay pairs of each length up to 28, as lists of sequences, of all pairs and of inequivalent pairs."
 authors:
   - name: Curtis Bright
     homepage: "https://cs.uwaterloo.ca/~cbright/"
+    orcid: "https://orcid.org/0000-0002-0462-625X"
   - name: Ilias Kotsireas
+    homepage: "https://web.wlu.ca/science/physcomp/ikotsireas/"
   - name: Albert Heinle
   - name: Vijay Ganesh
+    homepage: "https://vganesh1.github.io/"
+    orcid: "https://orcid.org/0000-0002-6029-2047"
 companion_papers:
   - "1907.11981"
   - "1805.05488"
 related:
   - id: mathcheck-data
     relation: part of
+doi: 10.5281/zenodo.1246337
+version: "2"
+version_date: 2018-11-20
+tags:
+  - "Golay sequences"
+  - "SAT solver"
+  - "MathCheck"
 badges:
   - citable2
   - versioned

@@ -5,15 +5,30 @@ title: "Complexity Garden"
 area:
   - logic
   - combinatorics
+msc:
+  - "68Q17"
+  - "68Q15"
+  - "68Q25"
 kind: knowledge base
 compiled_by: community
 format:
   - HTML
+license: "none"
 num_objects: 42
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Wiki companion to the Complexity Zoo listing computational problems with their complexity-class memberships, best algorithms and relations."
 authors:
   - name: Hunter Monroe
+    orcid: "https://orcid.org/0000-0002-7109-3676"
+tags:
+  - "Complexity Zoo"
+  - "computational complexity"
+  - "complexity classes"
+  - "NP-complete"
+  - "graph isomorphism"
+  - "integer factorization"
+  - "SAT"
+  - "speedup"
 badges:
   - content_documentation
   - collaborative2

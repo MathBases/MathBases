@@ -4,6 +4,10 @@ location: "https://www.cmat.edu.uy/~tornaria/cnt/"
 title: "Computational Number Theory: Tables and Computations"
 area:
   - number theory
+msc:
+  - "11F67"
+  - "11G05"
+  - "11E20"
 kind: collection
 compiled_by: computed
 access:
@@ -16,24 +20,36 @@ format:
   - plain text
 software:
   - PARI/GP
+license: "none"
 num_datasets: 10
-start_date: 2004
-last_checked: 2026-12-17
+start_date: 2003-12-19
+last_checked: 2026-12-18
 short_description: "Browsable tables and companion data files on elliptic curves, ternary quadratic forms and modular forms, from computations by Tornaría and coauthors."
 authors:
   - name: Ariel Pacetti
-    homepage: "https://www.famaf.unc.edu.ar/~apacetti/"
+    homepage: "https://sweet.ua.pt/apacetti/"
+    orcid: "https://orcid.org/0000-0002-4539-1725"
   - name: Fernando Rodriguez-Villegas
-    homepage: "http://users.ictp.it/~villegas/"
+    homepage: "https://frvillegas.github.io/"
   - name: Gonzalo Tornaría
     homepage: "http://www.cmat.edu.uy/~tornaria/"
+    orcid: "https://orcid.org/0000-0002-3283-9439"
 companion_papers:
   - "2412.14289"
   - "10.2140/obs.2020.4.353"
   - "10.1007/s11139-020-00280-z"
 references:
   - doi: 10.60895/redata/F6H8R9
-  - paper: "Ariel Pacetti and Gonzalo Tornaría. Shimura correspondence for level p^2 and the central values of L-series. J. Number Theory 124 (2007), no. 2, 396-414."
+  - doi: 10.1016/j.jnt.2006.10.011
+tags:
+  - "elliptic curves"
+  - "ternary quadratic forms"
+  - "central values"
+  - "quadratic twists"
+  - "Hilbert modular forms"
+  - "paramodular forms"
+  - "Stark-Heegner points"
+  - "orthogonal modular forms"
 badges:
   - citable
   - downloadable

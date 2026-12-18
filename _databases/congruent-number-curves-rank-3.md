@@ -4,12 +4,16 @@ location: "https://people.math.harvard.edu/~elkies/cong_r3_7a.html"
 title: "Congruent number curves of numerically determined analytic rank at least 3 with |n| = 8k+7 < 10^6 (Elkies)"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "11G40"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_objects: 339
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 339 squarefree n = 8k+7 < 10^6 for which the Heegner point P(n) on
   ny^2 = x^3 - x appears numerically to be torsion, which indicates analytic
@@ -22,8 +26,15 @@ authors:
   - name: Noam D. Elkies
     homepage: "https://people.math.harvard.edu/~elkies/"
 references:
-  - paper: "N. D. Elkies. Heegner point computations. Lecture Notes in Computer Science 877 (ANTS-I, 1994), 122-133."
   - url: "https://people.math.harvard.edu/~elkies/compnt.html"
+  - doi: 10.1007/3-540-58691-1_49
+tags:
+  - "Heegner points"
+  - "Gross-Zagier formula"
+  - "Pythagorean triangles"
+  - "quadratic twists"
+  - "Tate-Shafarevich group"
+  - "2-descent"
 badges:
   - content_documentation2
   - completeness_guarantee2

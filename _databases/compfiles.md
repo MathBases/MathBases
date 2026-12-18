@@ -5,6 +5,9 @@ title: "Compfiles: Catalog of Math Problems Formalized in Lean"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "97U40"
 kind: collection
 compiled_by: community
 audience:
@@ -23,8 +26,16 @@ start_date: 2022
 code_location: "https://github.com/dwrensha/compfiles"
 authors:
   - name: David Renshaw
-last_checked: 2026-12-17
+    homepage: "https://dwrensha.ws"
+    orcid: "https://orcid.org/0000-0002-9987-9144"
+last_checked: 2026-12-18
 short_description: "Growing collection of olympiad problems (IMO, USAMO and others) formalized in Lean 4, most with complete formal solutions."
+tags:
+  - "olympiad"
+  - "IMO"
+  - "USAMO"
+  - "competition problems"
+  - "IMO Grand Challenge"
 badges:
   - downloadable2
   - fm_connection2

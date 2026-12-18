@@ -4,6 +4,10 @@ location: "http://www.complib.de/"
 title: "COMPleib: COnstraint Matrix-optimization Problem library"
 area:
   - optimization and control
+msc:
+  - "93B52"
+  - "90C22"
+  - "93-11"
 kind: dataset
 compiled_by: curated
 access:
@@ -15,15 +19,32 @@ license_note: "Free of charge; may not be redistributed as part of a commercial 
 num_objects: 168
 size: 4162813
 is_compressed: true
+version: "1.1"
+version_date: 2006-03
+changelog: "http://www.complib.de/"
 start_date: 2004
 end_date: 2006
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Library of 168 linear control system design problems, used as test examples for linear and nonlinear semidefinite programs and related matrix problems"
 authors:
   - name: Friedemann Leibfritz
+    homepage: "http://www.friedemann-leibfritz.de/"
+companion_papers:
+  - "10.1137/1.9780898718935.ch3"
 references:
   - paper: "F. Leibfritz. COMPleib: COnstraint Matrix-optimization Problem library - a collection of test examples for nonlinear semidefinite programs, control system design and related problems. Tech. report, 2004."
   - url: "http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_Main_Paper.pdf"
+  - url: "http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_User_Guide.pdf"
+  - url: "http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_Test_Set.pdf"
+tags:
+  - "COMPlib"
+  - "semidefinite programming"
+  - "SDP"
+  - "static output feedback"
+  - "bilinear matrix inequality"
+  - "Riccati equation"
+  - "Lyapunov equation"
+  - "benchmark"
 badges:
   - citable
   - versioned2

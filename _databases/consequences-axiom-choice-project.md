@@ -4,8 +4,15 @@ location: "http://consequences.emich.edu/conseq.htm"
 title: "Consequences of the Axiom of Choice Project"
 area:
   - logic
+msc:
+  - "03E25"
+  - "03E35"
 kind: knowledge base
 compiled_by: curated
+license: "none"
+related:
+  - id: "choiceless-grapher"
+    relation: "feeds"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20160303184235/http://consequences.emich.edu/conseq.htm"
@@ -15,7 +22,13 @@ authors:
   - name: Paul Howard
   - name: Jean E. Rubin
 references:
-  - paper: "Paul Howard and Jean E. Rubin. Consequences of the Axiom of Choice. Mathematical Surveys and Monographs 59, American Mathematical Society, 1998."
+  - doi: 10.1090/surv/059
+tags:
+  - "weak choice principles"
+  - "forms of choice"
+  - "ZF"
+  - "models of ZF"
+  - "implication table"
 badges:
   - content_documentation
   - provenance

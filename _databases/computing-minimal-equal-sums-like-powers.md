@@ -4,6 +4,10 @@ location: "http://euler.free.fr/"
 title: "Computing Minimal Equal Sums of Like Powers"
 area:
   - number theory
+msc:
+  - "11D41"
+  - "11D72"
+  - "11Y50"
 kind: record table
 compiled_by:
   - computed
@@ -16,13 +20,22 @@ access:
 format:
   - plain text
   - HTML
-start_date: 1999
-last_checked: 2026-12-17
+license: "none"
+start_date: 1999-01-01
+last_checked: 2026-12-18
 short_description: "Best known (fewest-term) solutions of equal sums of like powers a_1^k+...+a_m^k = b_1^k+...+b_n^k for powers k up to 32, with discoverers, from the EulerNet distributed search."
+contact_email: "euler@free.fr"
 authors:
   - name: Jean-Charles Meyrignac
 references:
   - arxiv: "1108.0462"
+tags:
+  - "EulerNet"
+  - "Euler's sum of powers conjecture"
+  - "Lander-Parkin-Selfridge conjecture"
+  - "Diophantine equations"
+  - "taxicab numbers"
+  - "distributed computing"
 badges:
   - downloadable
   - content_documentation

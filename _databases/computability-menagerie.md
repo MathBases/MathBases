@@ -4,8 +4,12 @@ location: "http://www.math.wisc.edu/~jmiller/menagerie.html"
 title: "The Computability Menagerie"
 area:
   - logic
+msc:
+  - "03D28"
+  - "03D32"
 kind: knowledge base
 compiled_by: curated
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20160425052248/http://www.math.wisc.edu/~jmiller/menagerie.html"
@@ -14,8 +18,20 @@ last_checked: 2026-12-17
 short_description: "An interactive diagram of downward closed classes of Turing degrees, built from a database of implications and non-implications between them."
 authors:
   - name: Joseph S. Miller
+    homepage: "https://people.math.wisc.edu/~jsmiller8/"
+    orcid: "https://orcid.org/0000-0002-6411-5670"
   - name: Mushfeq Khan
   - name: Bjørn Kjos-Hanssen
+    homepage: "https://math.hawaii.edu/wordpress/bjoern/"
+    orcid: "https://orcid.org/0000-0002-6199-1755"
+tags:
+  - "Turing degrees"
+  - "algorithmic randomness"
+  - "lowness"
+  - "highness"
+  - "genericity"
+  - "Hausdorff dimension"
+  - "implication diagram"
 badges:
   - content_documentation
   - provenance

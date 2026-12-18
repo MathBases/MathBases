@@ -4,6 +4,10 @@ location: "https://doi.org/10.7910/DVN/BFEXZA"
 title: "The complete 10-tetrahedra census of orientable cusped hyperbolic 3-manifolds"
 area:
   - geometric topology
+msc:
+  - "57K32"
+  - "57-11"
+  - "57K10"
 kind: dataset
 compiled_by: computed
 access:
@@ -22,17 +26,30 @@ start_date: 2025
 related:
   - id: snappy-census-manifolds
     relation: feeds
-last_checked: 2026-12-17
+doi: 10.7910/DVN/BFEXZA
+version: "2.1"
+version_date: 2026-09-01
+last_checked: 2026-12-18
 completeness: >
   All orientable cusped hyperbolic 3-manifolds whose minimal ideal
   triangulations have exactly 10 tetrahedra: 150,730 manifolds with 496,638
   minimal triangulations.
 short_description: "All 150,730 orientable cusped hyperbolic 3-manifolds with 10-tetrahedron minimal ideal triangulations, with their 439,898 exceptional Dehn fillings and further applications."
+contact_email: "yl202@illinois.edu"
 authors:
   - name: Shana Yunsheng Li
     orcid: "https://orcid.org/0009-0006-5320-106X"
+    homepage: "https://shana-y-li.github.io/"
 companion_papers:
   - "2512.02142"
+tags:
+  - "ideal triangulations"
+  - "Dehn filling"
+  - "knot exteriors"
+  - "homology spheres"
+  - "Thurston norm"
+  - "twisted Alexander polynomial"
+  - "isometry signature"
 badges:
   - citable2
   - versioned

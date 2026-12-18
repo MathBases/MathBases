@@ -5,6 +5,10 @@ title: "Complete classification of perfect lattices in dimension 9"
 area:
   - number theory
   - metric geometry
+msc:
+  - "11H55"
+  - "11H31"
+  - "11-11"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,8 +20,9 @@ license: CC-BY-4.0
 num_objects: 2237251040
 size: 160300000000
 is_compressed: true
+doi: 10.5281/zenodo.15707639
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 2,237,251,040 perfect lattices (perfect quadratic forms) in dimension 9, up to
   equivalence, enumerated with Voronoi's algorithm.
@@ -25,13 +30,23 @@ short_description: "All 2,237,251,040 perfect quadratic forms in dimension 9, fr
 authors:
   - name: Mathieu Dutour Sikirić
     orcid: "https://orcid.org/0000-0001-7641-4785"
+    homepage: "https://mathieudutsik.github.io/"
   - name: Wessel van Woerden
     orcid: "https://orcid.org/0000-0002-5565-4015"
+    homepage: "https://wesselvanwoerden.com/"
 companion_papers:
   - "2508.20719"
 references:
   - url: "https://github.com/WvanWoerden/AccessPerfectDim9Py"
   - url: "https://github.com/MathieuDutSik/AccessPerfectDim9"
+tags:
+  - "perfect forms"
+  - "perfect quadratic forms"
+  - "Voronoi algorithm"
+  - "lattice packing"
+  - "laminated lattice"
+  - "Voronoi graph"
+  - "minimal vectors"
 badges:
   - citable2
   - versioned

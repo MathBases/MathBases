@@ -6,6 +6,9 @@ area:
   - linear algebra
   - combinatorics
   - mathematical physics
+msc:
+  - "15B34"
+  - "05B20"
 kind: dataset
 compiled_by: curated
 access:
@@ -15,17 +18,25 @@ software:
 format:
   - HTML
 code_location: "https://github.com/matrix-toolbox/chm"
+changelog: "https://matrix-toolbox.github.io/chm/news.html"
 start_date: 2006
 authors:
   - name: Wojciech Bruzda
     homepage: "https://chaos.if.uj.edu.pl/~wojtek/"
+    orcid: "https://orcid.org/0000-0001-9743-7927"
   - name: Wojciech Tadej
   - name: Karol Życzkowski
     homepage: "https://chaos.if.uj.edu.pl/~karol/"
+    orcid: "https://orcid.org/0000-0002-0653-3639"
 companion_papers:
   - "quant-ph/0512154"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A catalogue of known families and isolated complex Hadamard matrices of orders 2 to 16 and 21, with defects, Butson types and Octave/Matlab scripts."
+tags:
+  - "Butson-type Hadamard matrices"
+  - "defect"
+  - "Fourier matrices"
+  - "mutually unbiased bases"
 badges:
   - citable
   - versioned

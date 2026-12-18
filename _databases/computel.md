@@ -4,6 +4,10 @@ location: "https://people.maths.bris.ac.uk/~matyd/computel/index.html"
 title: "ComputeL"
 area:
   - number theory
+msc:
+  - "11M41"
+  - "11Y35"
+  - "11G40"
 kind: tool
 compiled_by: computed
 access:
@@ -12,14 +16,26 @@ software:
   - PARI/GP
 format:
   - PARI/GP
+version: "1.3.8"
+version_date: 2018-07
 start_date: 2001
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A PARI/GP package by Tim Dokchitser computing special values and derivatives of motivic L-functions from functional-equation data, with worked examples."
+contact_email: "tim.dokchitser@bristol.ac.uk"
 authors:
   - name: Tim Dokchitser
-    homepage: "http://www.maths.bris.ac.uk/~matyd/"
+    homepage: "https://people.maths.bris.ac.uk/~matyd/"
+    orcid: "https://orcid.org/0000-0001-8902-6458"
 companion_papers:
   - "math/0207280"
+tags:
+  - "L-functions"
+  - "special values"
+  - "functional equation"
+  - "Birch-Swinnerton-Dyer conjecture"
+  - "Dedekind zeta function"
+  - "Dirichlet L-functions"
+  - "motivic L-functions"
 badges:
   - versioned
   - has_code

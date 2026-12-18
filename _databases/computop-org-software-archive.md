@@ -5,15 +5,30 @@ title: The CompuTop.org Software Archive
 area:
   - geometric topology
   - algebraic topology
+msc:
+  - "57-04"
+  - "57K30"
+  - "57K10"
 kind: link list
 compiled_by: curated
+license: "none"
 short_description: "Annotated list of programs and data sources for computation in low-dimensional topology, maintained by Nathan Dunfield."
 authors:
   - name: Nathan Dunfield
     homepage: "http://dunfield.info/"
+    orcid: "https://orcid.org/0000-0002-9152-6598"
 mirrors:
   - "https://nmd.web.illinois.edu/computop/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+tags:
+  - "low-dimensional topology"
+  - "3-manifolds"
+  - "knot theory"
+  - "Kleinian groups"
+  - "normal surfaces"
+  - "Floer homology"
+  - "train tracks"
+  - "hyperbolic geometry"
 badges:
   - collaborative
 ---

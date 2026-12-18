@@ -26,7 +26,6 @@ title: Encyclopedia of Poly Geometry
 msc:
 - "51M04"
 - "51N20"
-license: "none"
 badges:
 - citable
 - has_labels

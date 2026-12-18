@@ -1,0 +1,57 @@
+---
+id: farey-polynomials
+location: "https://mathrepo.mis.mpg.de/farey/index.html"
+title: "Farey polynomials"
+area:
+  - geometric topology
+  - combinatorics
+  - number theory
+kind: dataset
+compiled_by: computed
+access:
+  - download
+software:
+  - Mathematica
+format:
+  - Mathematica
+code_location: "https://github.com/aelzenaar/riley/"
+start_date: 2022
+date_added: 2026-12-18
+last_checked: 2026-12-18
+completeness: "The elliptic Farey polynomials for all fractions p/q in (0,1] with denominator q at most 10 (32 polynomials)."
+related:
+  - id: mathrepo
+    relation: part of
+short_description: "The elliptic Farey polynomials, trace polynomials of Farey words that coordinatise the Riley slice of two-generator Kleinian groups, for all p/q in (0,1] with q at most 10, with Mathematica code and pictures of their zero sets."
+authors:
+  - name: Alex Elzenaar
+  - name: Gaven Martin
+  - name: Jeroen Schillewaert
+companion_papers:
+  - "2204.08076"
+  - "10.4171/GGD/832"
+tags:
+  - "Farey polynomials"
+  - "Kleinian groups"
+  - "Riley slice"
+  - "trace polynomials"
+badges:
+  - downloadable2
+  - has_code
+  - content_documentation2
+  - completeness_guarantee
+  - provenance
+---
+
+Auxiliary page to "The combinatorics of the Farey words and their traces" by Elzenaar, Martin and
+Schillewaert (Groups, Geometry, and Dynamics, 2026). The Farey polynomials are indexed by rationals p/q;
+they are the traces of Farey words in two-generator Kleinian groups and give one axis of a coordinate
+system for the Riley slice. The page defines them by a recursion over Farey neighbours, in the parabolic
+case and in the elliptic case with parameters alpha = exp(pi i/a), beta = exp(pi i/b), and lists
+observations, conjectures and open questions about their coefficients and zeros.
+
+The data file `fareys_general.txt` (Mathematica format, 37 KB) holds the elliptic Farey polynomial for
+each p/q in (0,1] with q at most 10, as a polynomial in z with coefficients Laurent polynomials in a and
+b; the parabolic polynomials are the case a = b = 1 of these. The page also gives the Mathematica code
+used to generate and plot them, plots of their zero sets, and a PDF of the Farey tiling. A Python
+implementation is in the authors' `riley` repository on GitHub.

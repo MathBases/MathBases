@@ -1,0 +1,60 @@
+---
+id: hilbert-series-ml-datasets
+location: "https://github.com/edhirst/HilbertSeriesML"
+title: "HilbertSeriesML: datasets of generated and real Hilbert series"
+area:
+  - algebraic geometry
+  - commutative algebra
+kind: dataset
+compiled_by: computed
+access:
+  - download
+format:
+  - plain text
+license: "none"
+size: 93400000
+code_location: "https://github.com/edhirst/HilbertSeriesML/tree/master/Scripts"
+related:
+  - id: graded-ring
+    relation: derived from
+start_date: 2021
+end_date: 2022-07
+date_added: 2026-12-18
+last_checked: 2026-12-18
+short_description: "Generated Hilbert series of graded rings, as coefficient lists with the embedding weights, dimension and Gorenstein index that produced them, alongside real Hilbert series of Fano 3-folds from the Graded Ring Database, built for machine-learning experiments."
+authors:
+  - name: Jiakang Bao
+  - name: Yang-Hui He
+  - name: Edward Hirst
+  - name: Johannes Hofscheier
+  - name: Alexander Kasprzyk
+  - name: Suvajit Majumder
+companion_papers:
+  - "2103.13436"
+references:
+  - doi: 10.1016/j.physletb.2022.136966
+badges:
+  - citable
+  - downloadable2
+  - has_code
+  - content_documentation
+  - provenance
+---
+
+Data for the paper "Hilbert series, machine learning, and applications to physics" (Phys. Lett. B, 2022),
+which tests whether machine learning can recover geometric properties of a graded ring from the coefficients
+of its Hilbert series. Most of the data is synthetic: the README calls them "(fake) Hilbert Series",
+rational functions of the form a Hilbert series takes, with chosen parameters, expanded by a Mathematica
+notebook in the repository. Each dataset pairs the coefficient lists, of orders 0-100 or 1000-1009, with
+the parameters behind them:
+
+- `Regressor-HS.txt` and `Regressor-weights.txt`: series and their embedding weights;
+- `Classifier-HS.txt` and `Classifier-params.txt`: series with their dimension and Gorenstein index;
+- `BC-PalindromicHS.txt`, `BC-NonPalindromicHS.txt` and `BC-fakeHS.txt`: generated series for binary
+  classification by form, and generated series to be told apart from real ones;
+- `CI.db.zip` and `ci_big.db.gz`: successive quotients of coefficients, labelled by whether the series
+  comes from a complete intersection.
+
+The real part is `BC-realHS.txt`, the Hilbert series coefficients of Fano 3-folds taken from the Graded
+Ring Database. The files are text lists, one series or parameter tuple per line; the machine-learning
+scripts are in Python.

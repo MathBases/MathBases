@@ -48,9 +48,11 @@ module Citations
       cited
     elsif fm['doi'].is_a?(String)
       [key_for('doi', fm['doi'])]
-    elsif fm['companion_papers'].is_a?(Array) && fm['companion_papers'].first.is_a?(String)
+    elsif fm['companion_papers'].is_a?(Array) && fm['companion_papers'].first.is_a?(Hash)
+      # A companion paper is a mapping; one with both identifiers is cited by its arXiv copy.
       first = fm['companion_papers'].first
-      [key_for(first.start_with?('10.') ? 'doi' : 'arxiv', first)]
+      kind = %w[arxiv doi].find { |k| first[k].is_a?(String) }
+      kind ? [key_for(kind, first[kind])] : []
     else
       []
     end

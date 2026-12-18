@@ -31,7 +31,10 @@ authors:
   - name: Shreyas Srinivas
     homepage: "https://github.com/Shreyas4991"
 companion_papers:
-  - "2512.07087"
+  - arxiv: "2512.07087"
+    authors: Bolan, Breitner, Brox, et al.
+    year: 2025
+    title: "The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale"
 area:
   - group theory
 compiled_by: computed

@@ -27,7 +27,10 @@ tags:
   - website
   - enumeration
 companion_papers:
-  - "2606.11484"
+  - arxiv: "2606.11484"
+    authors: Albert, Faist
+    year: 2026
+    title: Handbook of Error-Correcting Codes
 badges:
 - citable
 - has_labels2

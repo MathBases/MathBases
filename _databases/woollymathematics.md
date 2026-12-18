@@ -25,7 +25,11 @@ completeness: "Contains 18,783 problems from The Educational Times (1848–1915)
 short_description: "A searchable database of 19th–20th century mathematical problems from The Educational Times and Mathematical Questions."
 contact_email: "woollymathematics@gmail.com"
 companion_papers:
-  - "10.1007/s00283-025-10467-1"
+  - doi: 10.1007/s00283-025-10467-1
+    authors: Despeaux
+    year: 2025
+    title: "The Educational Times and woollymathematics.com: Gateways to a Dynamic Mathematical Problem-Solving Community from the Past"
+    published_in: The Mathematical Intelligencer 47(4), 336-341
 badges:
 - has_labels2
 - content_documentation

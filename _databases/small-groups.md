@@ -36,6 +36,10 @@ mirrors:
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-  - "10.1142/S0218196702001115"
+  - doi: 10.1142/S0218196702001115
+    authors: Besche, Eick, O'Brien
+    year: 2002
+    title: "A millennium project: constructing small groups"
+    published_in: International Journal of Algebra and Computation 12(5), 623-644
 ---
 

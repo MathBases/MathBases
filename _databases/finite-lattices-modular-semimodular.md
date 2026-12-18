@@ -17,7 +17,10 @@ start_date: 2018
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-- "1708.03750"
+- arxiv: "1708.03750"
+  authors: Kohonen
+  year: 2017
+  title: Generating modular lattices of up to 30 elements
 area:
 - combinatorics
 compiled_by: computed

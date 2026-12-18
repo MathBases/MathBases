@@ -10,6 +10,15 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
   the citation the site recommends, with `{year}` and `{accessed}` filled in for the reader.
 - Added `license: none`, for a database that states no terms. A missing `license` now
   means only that nobody has checked. An entry with `none` cannot claim `has_license`.
+- An item of `references` or `companion_papers` may give `type`, `authors`, `year`, `title` and
+  `published_in` beside its identifier. With authors and a year, the index shows the item under its
+  BibTeX alpha label (JR06, AGH+15) and puts the citation in the tooltip. Existing items were
+  filled in from arXiv, Crossref and DataCite. The values of `type` are the `reference_type` list
+  in `_data/facets.yml`.
+- A companion paper is a mapping with an `arxiv` or `doi` key, as an item of `references` is. A bare
+  quoted identifier is no longer accepted; the existing ones were converted. The labels in the index
+  come from these fields, which replaces `_data/ref_labels.yml` and `bin/gen_ref_labels.rb`.
+- An item of `references` takes only the keys listed in `template.md`, and its `doi` must be a DOI.
 
 ## 2026-12-17
 

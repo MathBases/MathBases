@@ -13,8 +13,14 @@ authors:
   - name: Enrique González-Jiménez
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
 companion_papers:
-  - "math/0105232"
-  - "math/0211394"
+  - arxiv: "math/0105232"
+    authors: Gonzalez-Jimenez, Gonzalez
+    year: 2001
+    title: Modular Curves Of Genus 2
+  - arxiv: "math/0211394"
+    authors: Baker, Gonzalez-Jimenez, Gonzalez, Poonen
+    year: 2002
+    title: Finiteness results for modular curves of genus at least 2
 tags:
   - modular curves
   - hyperelliptic curves

@@ -6,7 +6,10 @@ authors:
 id: subgroup-lattices-finite-almost
 location: https://leemans.dimitri.web.ulb.be/atlaslat/
 companion_papers:
-- "1306.4820"
+- arxiv: "1306.4820"
+  authors: Connor, Leemans
+  year: 2013
+  title: An Atlas of subgroup lattices of finite almost simple groups
 area:
 - group theory
 compiled_by: computed

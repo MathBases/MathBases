@@ -22,6 +22,9 @@ class DatabaseEntryValidator
   AUTHOR_TYPES = %w[person organization].freeze
   CITE_PLACEHOLDERS = %w[accessed year].freeze
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
+  # Keys of an item of `references`; an item of `companion_papers` takes `arxiv` or `doi`.
+  REFERENCE_SCHEMES = %w[arxiv doi eprint isbn issn mr rg url web blog paper other].freeze
+  REFERENCE_DETAILS = %w[type authors year title published_in].freeze
   # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
   SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
   YEAR_MONTH_RE = /\A\d{4}-(0[1-9]|1[0-2])\z/
@@ -44,6 +47,7 @@ class DatabaseEntryValidator
     %w[verification format].each { |field| @facet_values[field] = vocabulary(facets, field) }
     @relations = vocabulary(facets, 'relation')
     @licenses = vocabulary(facets, 'license')
+    @reference_types = vocabulary(facets, 'reference_type')
     badges = YAML.load_file(badges_file)
     @badge_keys = Set.new(badges['badges'].map { |b| b['key'] })
     @badge_levels = badges['levels'].size
@@ -134,7 +138,7 @@ class DatabaseEntryValidator
     check_msc(filename, fm)
     check_companion_papers(filename, fm)
     check_cite(filename, fm)
-    check_reference_arxiv_ids(filename, fm)
+    check_references(filename, fm)
     check_related(filename, fm)
     check_id_matches_filename(filename, fm)
 
@@ -388,9 +392,12 @@ class DatabaseEntryValidator
     end
 
     papers.each do |paper|
-      next if paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE))
-
-      @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI"
+      if paper.is_a?(Hash) && (paper.keys & %w[arxiv doi]).size == 1
+        check_reference_item(filename, 'companion paper', paper, %w[arxiv doi])
+      else
+        @errors << "#{filename}: companion paper '#{paper}' must be a mapping with an `arxiv` or `doi` key, " \
+                   'as in `- arxiv: "2403.16147"`'
+      end
     end
   end
 
@@ -420,18 +427,38 @@ class DatabaseEntryValidator
     prose.scan(/(\\[A-Za-z]+)?\{(\w+)\}/).filter_map { |command, word| word if command.nil? && word.match?(/\A[a-z]+\z/) }
   end
 
-  # An unquoted identifier is read by YAML as a number, which drops zeros: 2011.05000 becomes 2011.05.
-  def check_reference_arxiv_ids(filename, fm)
+  def check_references(filename, fm)
     return unless fm['references'].is_a?(Array)
 
     fm['references'].each do |ref|
-      next unless ref.is_a?(Hash) && ref.key?('arxiv')
-
-      id = ref['arxiv']
-      next if id.is_a?(String) && id.match?(ARXIV_RE)
-
-      @errors << "#{filename}: reference arxiv '#{id}' must be a quoted arXiv identifier"
+      check_reference_item(filename, 'reference', ref, REFERENCE_SCHEMES) if ref.is_a?(Hash)
     end
+  end
+
+  # One item of `companion_papers` or `references`: identifiers, then the optional details
+  # that the index turns into a label (authors and year) and a tooltip.
+  def check_reference_item(filename, label, item, schemes)
+    unknown = item.keys - schemes - REFERENCE_DETAILS
+    @errors << "#{filename}: #{label} has unknown key(s): #{unknown.join(', ')}" unless unknown.empty?
+
+    # An unquoted identifier is read by YAML as a number, which drops zeros: 2011.05000 becomes 2011.05.
+    if item.key?('arxiv') && !(item['arxiv'].is_a?(String) && item['arxiv'].match?(ARXIV_RE))
+      @errors << "#{filename}: #{label} arxiv '#{item['arxiv']}' must be a quoted arXiv identifier"
+    end
+    if item.key?('doi') && !(item['doi'].is_a?(String) && item['doi'].match?(DOI_RE))
+      @errors << "#{filename}: #{label} doi '#{item['doi']}' must be a DOI such as 10.1000/182, without a URL prefix"
+    end
+    if item.key?('type') && !@reference_types.include?(item['type'])
+      @errors << "#{filename}: #{label} has invalid type '#{item['type']}' (see reference_type in _data/facets.yml)"
+    end
+    %w[authors title published_in].each do |detail|
+      next if !item.key?(detail) || text?(item[detail])
+
+      @errors << "#{filename}: #{label} '#{detail}' must be text"
+    end
+    return if !item.key?('year') || (item['year'].is_a?(Integer) && item['year'].between?(1000, 2100))
+
+    @errors << "#{filename}: #{label} year '#{item['year']}' must be a four-digit year"
   end
 
   def check_related(filename, fm)

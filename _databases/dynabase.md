@@ -16,7 +16,10 @@ doi: 10.5281/zenodo.24377331
 date_added: 2026-11-19
 last_checked: 2026-12-16
 companion_papers:
-- "2611.26727"
+- arxiv: "2611.26727"
+  authors: Hutz
+  year: 2026
+  title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
 tags:
 - arithmetic dynamics
 title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"

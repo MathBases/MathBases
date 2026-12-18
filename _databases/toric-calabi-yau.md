@@ -8,9 +8,18 @@ authors:
 id: toric-calabi-yau
 location: https://www.rossealtman.com/toriccy
 companion_papers:
-- "1411.1418"
-- "1706.09070"
-- "2111.03078"
+- arxiv: "1411.1418"
+  authors: Altman, Gray, He, Jejjala, Nelson
+  year: 2014
+  title: "A Calabi-Yau Database: Threefolds Constructed from the Kreuzer-Skarke List"
+- arxiv: "1706.09070"
+  authors: Altman, He, Jejjala, Nelson
+  year: 2017
+  title: New Large Volume Solutions
+- arxiv: "2111.03078"
+  authors: Altman, Carifio, Gao, Nelson
+  year: 2021
+  title: Orientifold Calabi-Yau Threefolds with Divisor Involutions and String Landscape
 title: Toric Calabi-Yau Database
 area:
 - algebraic geometry

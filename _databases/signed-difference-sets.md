@@ -22,7 +22,10 @@ authors:
   - name: Daniel M. Gordon
     homepage: "https://www.dmgordon.org/"
 companion_papers:
-  - "2212.10630"
+  - arxiv: "2212.10630"
+    authors: Gordon
+    year: 2022
+    title: Signed Difference Sets
 tags:
   - difference sets
   - combinatorial designs

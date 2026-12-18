@@ -12,7 +12,11 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 searchable: true
 companion_papers:
-- "10.1007/s00180-015-0594-6"
+- doi: 10.1007/s00180-015-0594-6
+  authors: Dinov, Siegrist, Pearl, Kalinin, Christou
+  year: 2016
+  title: "Probability Distributome: a web computational infrastructure for exploring the properties, interrelations, and applications of probability distributions"
+  published_in: Computational Statistics 31(2), 559-577
 area:
 - probability
 kind: knowledge base

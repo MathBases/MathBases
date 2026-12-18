@@ -29,9 +29,16 @@ last_checked: 2026-12-16
 searchable: false
 short_description: data on the mod 2 Steenrod algebra
 companion_papers:
-- "2109.13117"
+- arxiv: "2109.13117"
+  authors: Bruner, Rognes
+  year: 2021
+  title: The cohomology of the mod 2 Steenrod algebra
 references:
 - doi: 10.11582/2021.00077
+  type: dataset
+  authors: Bruner, Rognes
+  year: 2021
+  title: The cohomology of the mod 2 Steenrod algebra
 ---
 
 The dataset contains a minimal resolution of the mod 2 Steenrod algebra in the range 0 <= s <= 128, 0 <= t <= 184, together with chain maps for each cocycle in that range and for the squaring operation Sq^0 in the cohomology of the Steenrod algebra.

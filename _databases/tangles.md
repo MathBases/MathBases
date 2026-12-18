@@ -24,7 +24,10 @@ authors:
     email: j.sulkowska@cent.uw.edu.pl
   - name: Boštjan Gabrovšek 
 companion_papers:
-  - "2504.06901"
+  - arxiv: "2504.06901"
+    authors: Gren, Sulkowska, Gabrovšek
+    year: 2025
+    title: Classification of algebraic tangles
 tags:
   - tangles
   - knot theory

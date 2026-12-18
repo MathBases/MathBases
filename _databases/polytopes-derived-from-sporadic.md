@@ -10,7 +10,11 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 num_objects: 6047
 companion_papers:
-- "10.11575/cdm.v5i2.61945"
+- doi: 10.11575/cdm.v5i2.61945
+  authors: Hartley, Hulpke
+  year: 2010
+  title: Polytopes derived from sporadic simple groups
+  published_in: Contributions to Discrete Mathematics 5(2)
 area:
 - metric geometry
 - group theory

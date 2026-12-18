@@ -9,7 +9,10 @@ compiled_by: computed
 format:
 - binary
 companion_papers:
-- "1302.2698"
+- arxiv: "1302.2698"
+  authors: Jooyandeh, McKay, Östergård, Pettersson, Zamfirescu
+  year: 2013
+  title: Planar Hypohamiltonian Graphs on 40 Vertices
 tags:
 - graph theory
 title: Planar Hypohamiltonian Graphs

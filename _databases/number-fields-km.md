@@ -19,7 +19,11 @@ title: A Database for Number Fields
 searchable: true
 short_description: "Defining polynomials of number fields of degree up to 23 for every transitive Galois group except M23, including fields of minimal discriminant up to degree 7."
 companion_papers:
-- "10.1112/S1461157000000851"
+- doi: 10.1112/S1461157000000851
+  authors: Klüners, Malle
+  year: 2001
+  title: A Database for Field Extensions of the Rationals
+  published_in: LMS Journal of Computation and Mathematics 4, 182-196
 date_added: 2023-12-06
 ---
 

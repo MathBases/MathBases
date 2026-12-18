@@ -27,8 +27,14 @@ authors:
   - name: Roberto Frigerio
     homepage: "https://people.dm.unipi.it/frigerio/"
 companion_papers:
-  - "math/0005104"
-  - "math/0211425"
+  - arxiv: "math/0005104"
+    authors: Martelli, Petronio
+    year: 2000
+    title: 3-Manifolds with complexity at most 9
+  - arxiv: "math/0211425"
+    authors: Frigerio, Martelli, Petronio
+    year: 2002
+    title: Small hyperbolic 3-manifolds with geodesic boundary
 references:
   - paper: B. Martelli, C. Petronio, Three-manifolds having complexity at most 9, Experimental Math. 10 (2001), 207-237
   - paper: R. Frigerio, B. Martelli, C. Petronio, Small hyperbolic 3-manifolds with geodesic boundary, Experiment. Math. 13 (2004), 171-184

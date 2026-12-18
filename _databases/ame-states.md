@@ -7,7 +7,10 @@ authors:
 id: ame-states
 location: https://huberfe.github.io/ame
 companion_papers:
-- "1708.06298"
+- arxiv: "1708.06298"
+  authors: Huber, Eltschka, Siewert, Gühne
+  year: 2017
+  title: Bounds on absolutely maximally entangled states from shadow inequalities, and the quantum MacWilliams identity
 date_added: 2023-12-06
 last_checked: 2026-12-16
 title: Table of AME states

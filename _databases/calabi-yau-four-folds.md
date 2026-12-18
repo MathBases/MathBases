@@ -39,8 +39,14 @@ tags:
   - Calabi-Yau
   - manifolds
 companion_papers:
-  - "1303.1832"
-  - "1405.2073"
+  - arxiv: "1303.1832"
+    authors: Gray, Haupt, Lukas
+    year: 2013
+    title: All Complete Intersection Calabi-Yau Four-Folds
+  - arxiv: "1405.2073"
+    authors: Gray, Haupt, Lukas
+    year: 2014
+    title: Topological Invariants and Fibration Structure of Complete Intersection Calabi-Yau Four-Folds
 badges:
 - citable
 - downloadable2

@@ -23,7 +23,10 @@ authors:
   - name: Gerard van der Geer
     homepage: "http://van-der-geer.nl/~gerard/"
 companion_papers:
-  - "0909.1744"
+  - arxiv: "0909.1744"
+    authors: Weissauer
+    year: 2009
+    title: The trace of Hecke operators on the space of classical holomorphic Siegel modular forms of genus two
 references:
   - paper: J. Bergström, C. Faber, G. van der Geer, Siegel modular forms of degree three and the cohomology of local systems, Selecta Math. (N.S.) 20 (2014), no. 1, 83-124
   - paper: F. Cléry, C. Faber, G. van der Geer, Covariants of binary sextics and vector-valued Siegel modular forms of genus two, Math. Ann. 369 (2017), 1649-1669

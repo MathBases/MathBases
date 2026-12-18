@@ -20,7 +20,10 @@ authors:
     homepage: "https://nmd.web.illinois.edu/"
   - name: Bill Thurston
 companion_papers:
-  - "math/0209214"
+  - arxiv: "math/0209214"
+    authors: Dunfield, Thurston
+    year: 2002
+    title: "The virtual Haken conjecture: Experiments and examples"
 references:
   - paper: "N. M. Dunfield and W. P. Thurston, The virtual Haken conjecture: experiments and examples, Geometry & Topology 7 (2003), 399-441"
 tags:

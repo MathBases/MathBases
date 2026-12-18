@@ -14,7 +14,11 @@ authors:
 - name: Stanisław Radziszowski
   homepage: https://www.cs.rit.edu/~spr/
 companion_papers:
-- "10.37236/21"
+- doi: 10.37236/21
+  authors: Radziszowski
+  year: 2011
+  title: Small Ramsey Numbers
+  published_in: The Electronic Journal of Combinatorics, Dynamic Survey DS1
 area:
 - combinatorics
 kind: record table

@@ -10,7 +10,11 @@ authors:
 id: matroids
 location: https://pypi.org/project/matroid-database/
 companion_papers:
-- "10.1007/s00454-011-9388-y"
+- doi: 10.1007/s00454-011-9388-y
+  authors: Matsumoto, Moriyama, Imai, Bremner
+  year: 2012
+  title: Matroid Enumeration for Incidence Geometry
+  published_in: Discrete & Computational Geometry 47(1), 17-43
 area:
 - combinatorics
 compiled_by: computed

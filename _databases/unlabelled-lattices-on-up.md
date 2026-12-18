@@ -9,7 +9,11 @@ location: https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/
 date_added: 2023-12-06
 last_checked: 2026-12-16
 companion_papers:
-- "10.1016/j.jalgebra.2018.10.017"
+- doi: 10.1016/j.jalgebra.2018.10.017
+  authors: Gebhardt, Tawn
+  year: 2020
+  title: Constructing unlabelled lattices
+  published_in: Journal of Algebra 545, 213-236
 area:
 - combinatorics
 compiled_by: computed

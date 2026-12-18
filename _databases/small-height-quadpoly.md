@@ -18,7 +18,10 @@ authors:
 - name: Yordanka Kovacheva
 - name: Colin White
 companion_papers:
-- "1312.0491"
+- arxiv: "1312.0491"
+  authors: Benedetto, Chen, Hyde, Kovacheva, White
+  year: 2013
+  title: Small dynamical heights for quadratic polynomials and rational functions
 area:
 - dynamical systems
 - number theory

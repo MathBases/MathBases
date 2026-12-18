@@ -26,8 +26,14 @@ date_added: 2025-06-06
 last_checked: 2026-12-16
 short_description: A conjecture discovery system for extremal graphs
 companion_papers:
-- "1712.07861"
-- "2603.27242"
+- arxiv: "1712.07861"
+  authors: Devillez, Hauweele, Mélot
+  year: 2017
+  title: PHOEG Helps Obtaining Extremal Graphs
+- arxiv: "2603.27242"
+  authors: Bonte, Devillez, Dusollier, Mélot
+  year: 2026
+  title: "PHOEG: an online tool for discovery and education in extremal graph theory"
 badges:
 - has_api
 - content_documentation2

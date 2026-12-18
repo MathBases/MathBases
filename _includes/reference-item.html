@@ -1,0 +1,20 @@
+{%- comment -%}
+  One line of the "Companion papers" or "References" list on a dataset page:
+  the citation, when the item gives one, then a link for each identifier.
+  Pass the item of `companion_papers` or `references` as `ref`.
+{%- endcomment -%}
+{%- include reference.html ref=include.ref -%}
+{%- assign item = include.ref -%}
+<li>
+  {%- if ref_cite != "" -%}{{ ref_cite | escape }}{% if item.type %} ({{ item.type }}){% endif %} {% endif -%}
+  {%- if ref_arxiv -%}<a href="https://arxiv.org/abs/{{ ref_arxiv }}">arXiv:{{ ref_arxiv }}</a> {% endif -%}
+  {%- if ref_doi -%}<a href="https://doi.org/{{ ref_doi }}">doi:{{ ref_doi }}</a> {% endif -%}
+  {%- if item.eprint -%}<a href="https://eprint.iacr.org/{{ item.eprint }}">ePrint {{ item.eprint }}</a> {% endif -%}
+  {%- if item.mr -%}<a href="https://mathscinet.ams.org/mathscinet-getitem?mr={{ item.mr }}">MR {{ item.mr }}</a> {% endif -%}
+  {%- if item.isbn -%}ISBN&nbsp;<a href="https://www.google.com/search?tbm=bks&q=isbn:{{ item.isbn }}">{{ item.isbn }}</a> {% endif -%}
+  {%- if item.issn -%}ISSN&nbsp;<a href="https://portal.issn.org/resource/ISSN/{{ item.issn }}">{{ item.issn }}</a> {% endif -%}
+  {%- if item.rg -%}<a href="https://www.researchgate.net/publication/{{ item.rg }}">ResearchGate {{ item.rg }}</a> {% endif -%}
+  {%- if item.url and ref_text == nil -%}<a href="{{ item.url }}">{{ item.url }}</a> {% endif -%}
+  {%- if item.web and ref_text == nil -%}<a href="{{ item.web }}">{{ item.web }}</a> {% endif -%}
+  {%- if item.blog and ref_text == nil -%}<a href="{{ item.blog }}">{{ item.blog }}</a> {% endif -%}
+</li>

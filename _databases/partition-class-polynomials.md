@@ -20,7 +20,10 @@ authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
 companion_papers:
-  - "1301.5672"
+  - arxiv: "1301.5672"
+    authors: Bruinier, Ono, Sutherland
+    year: 2013
+    title: Class polynomials for nonholomorphic modular functions
 tags:
   - partitions
   - class polynomials

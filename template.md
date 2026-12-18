@@ -20,7 +20,7 @@ software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, Sag
 format: # OPTIONAL, file formats the data comes in (plain text, CSV, JSON, graph6, ...); see _data/facets.yml
   - CSV
 verification: proven # OPTIONAL, how far the data can be trusted: proven, formally verified, certified, conditional, heuristic or unverified (may be a list); see _data/facets.yml
-license: CC-BY-SA-4.0 # ENCOURAGED, the license under which the data may be used, as its SPDX identifier (https://spdx.org/licenses/), not its name or URL; see _data/facets.yml. Use `other` if the terms have no SPDX identifier, and `none` if you looked and the database states no terms; omit only if you have not looked
+license: CC-BY-SA-4.0 # ENCOURAGED, the license under which the data may be used, as its SPDX identifier (https://spdx.org/licenses/), not its name or URL; see _data/facets.yml. Use `other` if the terms have no SPDX identifier, and `none` if you looked and the database states no terms (a bare copyright notice counts as none); omit only if you have not looked
 license_note: "Free for academic use" # REQUIRED when license is `other`: the terms, in a sentence. Otherwise OPTIONAL: what the license does not cover
 num_objects: 123456 # OPTIONAL, number of objects in the dataset
 num_datasets: 4 # OPTIONAL, number of collections of different objects; omit if equal to 1

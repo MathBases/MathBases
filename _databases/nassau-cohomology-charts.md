@@ -4,6 +4,10 @@ location: "http://www.nullhomotopie.de/charts/index.html"
 title: "Nassau's cohomology charts"
 area:
   - algebraic topology
+msc:
+  - "55T15"
+  - "55S10"
+  - "55Q45"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,6 +16,7 @@ format:
   - PostScript
   - PDF
   - images
+license: "none"
 end_date: 2000
 accessible: false
 mirrors:
@@ -21,6 +26,14 @@ short_description: "Charts of Ext over the Steenrod algebra for the sphere, the 
 authors:
   - name: Christian Nassau
     homepage: "http://www.nullhomotopie.de/"
+    orcid: "https://orcid.org/0000-0003-3663-0402"
+tags:
+  - "Steenrod algebra"
+  - "Ext"
+  - "minimal resolution"
+  - "Adams spectral sequence"
+  - "topological modular forms"
+  - "Moore space"
 badges:
   - downloadable
 ---

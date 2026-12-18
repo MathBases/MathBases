@@ -5,6 +5,9 @@ title: "Nilpotent orbits in the Lie algebras of maximal subgroups of exceptional
 area:
   - representation theory
   - group theory
+msc:
+  - "20G41"
+  - "17B08"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,13 +16,21 @@ software:
   - Magma
 format:
   - plain text
+license: "none"
 code_location: "https://github.com/adamthomas22/nilpotent-fusion"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma programs and output tables giving, for each reductive maximal connected subgroup M of an exceptional algebraic group G and each prime p, the orbit of G containing each nilpotent orbit and unipotent class of M."
 authors:
   - name: Adam R. Thomas
+    homepage: "https://warwick.ac.uk/fac/sci/maths/people/staff/thomas/"
+    orcid: "https://orcid.org/0000-0002-0620-5731"
 companion_papers:
   - "2612.02156"
+tags:
+  - "unipotent classes"
+  - "reductive subgroups"
+  - "bad primes"
+  - "E8"
 badges:
   - downloadable2
   - has_code

@@ -5,6 +5,9 @@ title: "The Multiplicity-Free Permutation Characters of the Sporadic Simple Grou
 area:
   - group theory
   - representation theory
+msc:
+  - "20C34"
+  - "20D08"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,6 +16,7 @@ software:
   - GAP
 format:
   - GAP
+license: "GPL-3.0-or-later"
 related:
   - id: ctbllib-gap-character-table-library
     relation: part of
@@ -20,14 +24,17 @@ authors:
   - name: Thomas Breuer
     homepage: "https://www.math.rwth-aachen.de/~Thomas.Breuer/"
   - name: Klaus Lux
+    homepage: "https://math.arizona.edu/people/klux"
 companion_papers:
   - "10.1080/00927879608825701"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All faithful multiplicity-free permutation characters of the sporadic simple groups and their
   automorphism groups, as classified by Breuer and Lux (1996), with the errata listed on the page
   applied.
 short_description: "The classification of the faithful multiplicity-free permutation characters of the sporadic simple groups and their automorphism groups, as GAP data."
+tags:
+  - "Gelfand pairs"
 badges:
   - downloadable2
   - cas_connection2

@@ -6,20 +6,32 @@ ascii_name: "Neron-Severi ranks of reductions of K3 surfaces: data"
 area:
   - algebraic geometry
   - number theory
+msc:
+  - "14J28"
+  - "14C22"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - CSV
+license: "none"
 num_datasets: 5
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Geometric Picard numbers of the reductions modulo primes of five quartic K3 surfaces over Q."
 authors:
   - name: Edgar Costa
+    homepage: "https://edgarcosta.org/"
+    orcid: "https://orcid.org/0000-0003-1367-7785"
   - name: Yuri Tschinkel
+    homepage: "https://courant.nyu.edu/~tschinke/"
+    orcid: "https://orcid.org/0000-0002-8310-7107"
 companion_papers:
   - "1405.2265"
+tags:
+  - "Picard rank"
+  - "Picard number"
+  - "quartic surfaces"
 badges:
   - downloadable2
   - schema

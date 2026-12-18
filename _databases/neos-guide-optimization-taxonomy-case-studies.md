@@ -4,6 +4,10 @@ location: "https://neos-guide.org/"
 title: "NEOS Guide"
 area:
   - optimization and control
+msc:
+  - "90C"
+  - "65K05"
+  - "90-01"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -13,11 +17,21 @@ format:
   - HTML
 license: other
 license_note: "Morgridge Institute for Research terms of use: content may be used for non-commercial, personal or internal educational purposes only."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Companion site to the NEOS Server with a taxonomy of optimization problem types, algorithm pages, and case studies grouped by application area."
+contact_email: "support@neos-server.org"
+companion_papers:
+  - "10.1137/S0036144598334874"
 references:
   - url: "https://neos-server.org/neos/"
-  - paper: "J. Czyzyk, T. Wisniewski and S. J. Wright. Optimization Case Studies in the NEOS Guide. SIAM Review 41(1) (1999), 148-163."
+  - doi: 10.1109/99.714603
+tags:
+  - "case studies"
+  - "problem types"
+  - "linear programming"
+  - "integer programming"
+  - "nonlinear programming"
+  - "NEOS Server"
 badges:
   - has_license
   - content_documentation

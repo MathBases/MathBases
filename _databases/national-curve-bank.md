@@ -5,16 +5,33 @@ title: "National Curve Bank"
 area:
   - differential geometry
   - mathematics education
+msc:
+  - "53A04"
+  - "97G40"
 kind: gallery
 compiled_by: curated
 audience:
   - education
+license: "none"
+start_date: 2001-07-04
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20161225090716/http://curvebank.calstatela.edu/"
   - "https://web.archive.org/web/20161015040318/http://curvebank.calstatela.edu:80/index/index.htm"
 last_checked: 2026-12-17
 short_description: "Archive of animated and annotated classical plane curves, surfaces and constructions for teaching, formerly hosted by California State University, Los Angeles."
+authors:
+  - name: "Shirley B. Gray"
+  - name: "Jonathan Sahagun"
+tags:
+  - "plane curves"
+  - "surfaces"
+  - "animations"
+  - "cycloid"
+  - "conic sections"
+  - "spirals"
+  - "fractals"
+  - "Möbius strip"
 ---
 
 The National Curve Bank, subtitled "A Math Archive", was a collection of pages on classical plane

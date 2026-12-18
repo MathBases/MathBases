@@ -4,6 +4,10 @@ location: "https://stdkmd.net/nrr/"
 title: "Factorization of near-repdigit-related numbers"
 area:
   - number theory
+msc:
+  - "11Y05"
+  - "11A63"
+  - "11A41"
 kind: collection
 compiled_by:
   - computed
@@ -16,19 +20,29 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 start_date: 1999
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Each factor table states its range of factorization and lists the terms not yet factored; each table of
   primes states its range of search.
 short_description: "Makoto Kamada's factor tables and prime lists for repunits, near-repdigits, plateau-and-depression numbers, quasi-repdigits and near-repdigit palindromes, extended by contributed factorizations."
 authors:
   - name: Makoto Kamada
+    homepage: "https://stdkmd.net/"
 references:
   - url: "https://stdkmd.net/nrr/howto.htm"
 related:
   - id: cunningham
     relation: overlaps
+tags:
+  - "repunits"
+  - "probable primes"
+  - "cyclotomic numbers"
+  - "palindromes"
+  - "plateau and depression numbers"
+  - "quasi-repdigits"
+  - "primality certificates"
 badges:
   - downloadable
   - content_documentation2

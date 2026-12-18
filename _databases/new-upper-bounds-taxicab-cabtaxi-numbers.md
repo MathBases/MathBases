@@ -4,6 +4,9 @@ location: "http://www.christianboyer.com/taxicab/"
 title: "New Upper Bounds for Taxicab and Cabtaxi Numbers"
 area:
   - number theory
+msc:
+  - "11D25"
+  - "11Y50"
 kind: record table
 compiled_by: curated
 audience:
@@ -14,13 +17,20 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
+start_date: 2006
 end_date: 2011
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Christian Boyer's tables of the known values and best known upper bounds for Taxicab(n) and Cabtaxi(n), with discoverers, decompositions and lists of solutions."
 authors:
   - name: Christian Boyer
+    homepage: "http://www.christianboyer.com/"
 references:
   - paper: "Christian Boyer. New upper bounds for Taxicab and Cabtaxi numbers. Journal of Integer Sequences 11 (2008), article 08.1.6."
+tags:
+  - "sums of two cubes"
+  - "Hardy-Ramanujan number"
+  - "1729"
 badges:
   - downloadable
   - content_documentation

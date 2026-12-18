@@ -4,6 +4,9 @@ location: "https://github.com/kengokishimoto-math/new-link-table"
 title: "A New Table of Prime Non-Split Links (up to 14 crossings)"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K32"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,7 +23,7 @@ code_location: "https://github.com/kengokishimoto-math/new-link-table/releases"
 start_date: 2026
 mirrors:
   - "https://arxiv.org/src/2612.16549v1/anc"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 115,702 prime non-split links with at least two components and crossing number at most 14,
   up to ambient isotopy, mirror image, component orientation and component order (Theorem 1 of
@@ -33,6 +36,18 @@ companion_papers:
 related:
   - id: linkinfo-table-link-invariants
     relation: overlaps
+version: "1.0.0"
+version_date: 2026-12-10
+changelog: "https://github.com/kengokishimoto-math/new-link-table/releases"
+tags:
+  - "hyperbolic links"
+  - "Seifert fibered"
+  - "JSJ"
+  - "PD codes"
+  - "DT codes"
+  - "Hoste-Thistlethwaite"
+  - "crossing number"
+  - "knot table"
 badges:
   - citable
   - versioned

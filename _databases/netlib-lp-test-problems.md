@@ -4,18 +4,30 @@ location: "https://www.netlib.org/lp/data/"
 title: "Netlib LP test problems"
 area:
   - optimization and control
+msc:
+  - "90C05"
+  - "90-11"
 kind: dataset
 compiled_by: curated
 access:
   - download
+license: "none"
 num_objects: 114
 related:
   - id: netlib
     relation: part of
-last_checked: 2026-12-17
+changelog: "https://www.netlib.org/lp/data/readme"
+last_checked: 2026-12-18
 short_description: "The classic Netlib collection of linear programming test problems in compressed MPS format, with optimal values, plus the Kennington problems."
 authors:
   - name: David M. Gay
+tags:
+  - "linear programming"
+  - "Kennington problems"
+  - "benchmark instances"
+  - "optimal values"
+  - "infeasible problems"
+  - "MPS"
 badges:
   - has_labels
   - downloadable2

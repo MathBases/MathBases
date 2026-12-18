@@ -4,6 +4,9 @@ location: "https://networkrepository.com/"
 title: "Network Repository"
 area:
   - combinatorics
+msc:
+  - "05C82"
+  - "05-11"
 kind: collection
 compiled_by:
   - curated
@@ -14,17 +17,31 @@ access:
 searchable: true
 format:
   - Matrix Market
+license: "other"
+license_note: "All data are licensed under a Creative Commons Attribution-ShareAlike licence; no version is stated."
 num_objects: 6659
 num_datasets: 37
 contact_email: help@networkrepository.com
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An interactive repository of thousands of real-world and benchmark graphs and networks, with per-graph statistics, visualisation and downloads."
 authors:
   - name: Ryan A. Rossi
+    homepage: "http://ryanrossi.com/"
+    orcid: "https://orcid.org/0000-0001-9758-0635"
   - name: Nesreen K. Ahmed
+    homepage: "https://nesreenahmed.com/"
+    orcid: "https://orcid.org/0000-0002-7913-4962"
 companion_papers:
   - "10.1609/aaai.v29i1.9277"
   - "10.1145/2897350.2897355"
+tags:
+  - "graphs"
+  - "complex networks"
+  - "social networks"
+  - "temporal networks"
+  - "DIMACS"
+  - "benchmark graphs"
+  - "graph visualization"
 badges:
   - citable
   - downloadable

@@ -4,6 +4,10 @@ location: "https://github.com/AndrewVSutherland/MurmurationsByHeight"
 title: "Murmurations for elliptic curves ordered by height: data"
 area:
   - number theory
+msc:
+  - "11G05"
+  - "11F30"
+  - "11G40"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,15 +20,21 @@ related:
   - id: murmurations-elliptic-curves-ordered-height
     relation: overlaps
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Averaged Frobenius traces of elliptic curves over Q ordered by naive height, and the predicted murmuration densities, behind the figures of the Sawin-Sutherland paper."
 authors:
   - name: Will Sawin
     homepage: "https://williamsawin.com/"
+    orcid: "https://orcid.org/0000-0003-0344-5438"
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "2504.12295"
+tags:
+  - "root number"
+  - "L-functions"
+  - "naive height"
 badges:
   - downloadable2
   - has_license2

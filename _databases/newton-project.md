@@ -4,6 +4,9 @@ location: "https://www.newtonproject.ox.ac.uk/"
 title: "The Newton Project"
 area:
   - history and overview
+msc:
+  - "01A45"
+  - "01A50"
 kind: collection
 compiled_by: curated
 audience:
@@ -15,13 +18,23 @@ access:
 format:
   - HTML
   - XML
+license: "none"
+start_date: 1998
 contact_email: newtonproject@history.ox.ac.uk
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An online edition of Isaac Newton's writings, printed or not, including his mathematical papers, notebooks and correspondence, transcribed from the manuscripts."
 authors:
   - name: The Newton Project
     type: organization
     homepage: "https://www.newtonproject.ox.ac.uk/about-us/staff-and-editorial-board"
+tags:
+  - "Isaac Newton"
+  - "manuscripts"
+  - "correspondence"
+  - "notebooks"
+  - "alchemy"
+  - "transcriptions"
+  - "TEI"
 badges:
   - content_documentation
   - schema

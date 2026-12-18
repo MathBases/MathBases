@@ -4,19 +4,32 @@ location: "https://www.netlib.org/"
 title: "Netlib"
 area:
   - numerical analysis
+msc:
+  - "65-04"
 kind: collection
 compiled_by: community
 searchable: true
 access:
   - search
   - download
+license: "other"
+license_note: "Terms vary by package: the FAQ says most Netlib packages have no restrictions on use but recommends checking with their authors."
 contact_email: netlib_maintainers@netlib.org
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A long-running repository of freely available mathematical software, documents and databases, maintained at the University of Tennessee and Oak Ridge National Laboratory."
 authors:
   - name: The Netlib editors
     type: organization
     homepage: "https://www.netlib.org/editors.html"
+companion_papers:
+  - "10.1145/22899.22904"
+tags:
+  - "mathematical software"
+  - "numerical software"
+  - "LAPACK"
+  - "BLAS"
+  - "ACM TOMS"
+  - "NA Digest"
 badges:
   - downloadable
   - collaborative

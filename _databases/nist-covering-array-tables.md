@@ -4,23 +4,43 @@ location: "https://math.nist.gov/coveringarrays/"
 title: "NIST Covering Array Tables"
 area:
   - combinatorics
+msc:
+  - "05B40"
+  - "68N30"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 21964
 end_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "About 22,000 covering arrays CA(N; t, k, v) of strengths 2 to 6 on 2 to 6 symbols, produced by the IPOG-F algorithm, each downloadable as a text file."
 contact_email: coveringarrays@nist.gov
 authors:
   - name: Michael Forbes
   - name: Jim Lawrence
+    homepage: "https://math.gmu.edu/~lawrence/"
   - name: Yu Lei
+    orcid: "https://orcid.org/0000-0002-1069-5980"
   - name: Raghu N. Kacker
+    homepage: "https://www.nist.gov/people/raghu-n-kacker"
+    orcid: "https://orcid.org/0000-0002-7666-3391"
   - name: D. Richard Kuhn
+    homepage: "https://www.nist.gov/people/d-richard-kuhn"
+    orcid: "https://orcid.org/0000-0003-0050-1596"
+companion_papers:
+  - "10.6028/jres.113.022"
+references:
+  - doi: 10.1109/ECBS.2007.47
+tags:
+  - "combinatorial testing"
+  - "software testing"
+  - "IPOG"
+  - "IPOG-F"
+  - "ACTS"
 badges:
   - has_labels
   - downloadable2

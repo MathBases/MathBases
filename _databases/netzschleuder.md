@@ -4,6 +4,9 @@ location: "https://networks.skewed.de/"
 title: "Netzschleuder"
 area:
   - combinatorics
+msc:
+  - "05C82"
+  - "91D30"
 kind: collection
 compiled_by:
   - curated
@@ -20,13 +23,19 @@ format:
 num_objects: 261531
 num_datasets: 885
 code_location: "https://git.skewed.de/count0/netzschleuder"
+doi: 10.5281/zenodo.7839980
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A catalogue and repository of network datasets, processed from their upstream sources and offered in graph-tool, GraphML, GML and CSV formats with a JSON API."
 authors:
   - name: Tiago P. Peixoto
-references:
-  - doi: 10.5281/zenodo.7839981
+    orcid: "https://orcid.org/0000-0002-4505-0517"
+tags:
+  - "networks"
+  - "graphs"
+  - "complex networks"
+  - "social networks"
+  - "network datasets"
 badges:
   - citable
   - downloadable2

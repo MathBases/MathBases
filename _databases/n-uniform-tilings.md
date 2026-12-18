@@ -5,19 +5,30 @@ title: "n-Uniform Tilings"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C20"
+  - "05B45"
 kind: dataset
 compiled_by: computed
 format:
   - images
+license: "none"
 num_objects: 1248
 start_date: 2002
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All n-uniform edge-to-edge tilings by regular polygons for n <= 6, and all n-Archimedean
   n-uniform (Krotenheerdt) tilings for n <= 7.
 short_description: "Pictures of all n-uniform edge-to-edge tilings by regular polygons for n up to 6, with counts of m-Archimedean n-uniform tilings."
 authors:
   - name: Brian Galebach
+tags:
+  - "regular polygons"
+  - "k-uniform tilings"
+  - "Krotenheerdt tilings"
+  - "Archimedean tilings"
+  - "vertex types"
+  - "tessellations"
 badges:
   - content_documentation2
   - completeness_guarantee2

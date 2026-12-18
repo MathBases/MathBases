@@ -5,12 +5,15 @@ title: "Records set by y-cruncher"
 area:
   - number theory
   - numerical analysis
+msc:
+  - "11Y60"
 kind: record table
 compiled_by:
   - curated
   - community
+license: "none"
 start_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Only computations made with y-cruncher are listed. The record table covers the 14 tracked
   constants, and a separate list of other large computations covers further constants;
@@ -19,6 +22,15 @@ short_description: "The list of verified record digit computations of pi and 13 
 authors:
   - name: Alexander J. Yee
     homepage: "https://www.numberworld.org/y-cruncher/"
+tags:
+  - "pi"
+  - "mathematical constants"
+  - "digits"
+  - "world records"
+  - "Euler-Mascheroni constant"
+  - "Catalan's constant"
+  - "Apéry's constant"
+  - "golden ratio"
 badges:
   - content_documentation
   - completeness_guarantee

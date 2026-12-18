@@ -5,6 +5,8 @@ title: "zbMATH Open"
 area:
   - general mathematics
   - history and overview
+msc:
+  - "00A15"
 kind: knowledge base
 compiled_by: curated
 access:
@@ -19,6 +21,13 @@ companion_papers:
 references:
   - url: "https://api.zbmath.org/"
   - url: "https://oai.zbmath.org/"
+tags:
+  - "Zentralblatt MATH"
+  - "reviews"
+  - "bibliographic metadata"
+  - "abstracts"
+  - "MSC"
+  - "OAI-PMH"
 badges:
   - has_api
   - has_license2

@@ -4,6 +4,9 @@ location: "https://www.vinc17.net/research/testlibm/"
 title: "Test of Mathematical Functions of the Standard C Library"
 area:
   - numerical analysis
+msc:
+  - "65G50"
+  - "65D20"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,10 +14,11 @@ access:
 format:
   - plain text
   - HTML
+license: "none"
 size: 775000
 is_compressed: true
 code_location: "https://www.vinc17.net/software/hrtests.tar.xz"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The tests use a fixed base of double-precision worst cases for correct rounding of the listed functions; some listed
   cases are not true worst cases (see the note on the page). The additional hard-to-round cases are not all the cases
@@ -24,8 +28,19 @@ contact_email: webmaster@vinc17.org
 authors:
   - name: Vincent Lefèvre
     homepage: "https://www.vinc17.net/"
+    orcid: "https://orcid.org/0000-0002-4045-8273"
 companion_papers:
   - "10.1109/ARITH.2001.930110"
+references:
+  - doi: 10.1109/12.736435
+tags:
+  - "correct rounding"
+  - "worst cases"
+  - "hard-to-round cases"
+  - "elementary functions"
+  - "floating-point"
+  - "double precision"
+  - "libm"
 badges:
   - downloadable
   - has_code

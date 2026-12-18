@@ -5,14 +5,27 @@ title: "yoyo@home"
 area:
   - number theory
   - combinatorics
+msc:
+  - "11Y05"
+  - "05C78"
 kind: collection
 compiled_by: community
+license: "none"
 start_date: 2007
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A BOINC volunteer computing project run by Rechenkraft.net with number-theory and combinatorics subprojects (ECM factoring, CRUS sieving, perfect cuboids, odd weird numbers, Collatz records, harmonious trees, Golomb rulers), and lists of their results."
 authors:
   - name: Rechenkraft.net
     type: organization
+tags:
+  - "BOINC"
+  - "volunteer computing"
+  - "ECM"
+  - "perfect cuboid"
+  - "Collatz"
+  - "odd weird numbers"
+  - "Golomb rulers"
+  - "harmonious trees"
 badges:
   - content_documentation
   - provenance

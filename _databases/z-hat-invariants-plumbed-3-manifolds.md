@@ -6,6 +6,10 @@ area:
   - geometric topology
   - quantum algebra
   - mathematical physics
+msc:
+  - "57K31"
+  - "57K16"
+  - "68T07"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +19,11 @@ format:
 license: CC-BY-4.0
 num_datasets: 3
 size: 501100000
+doi: 10.5281/zenodo.18734902
+version: "1.0"
+version_date: 2026-08-19
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Datasets of Z-hat (homological block) q-series invariants of plumbed 3-manifolds with topological labels, with a C++ Z-hat calculator and machine-learning notebooks."
 authors:
   - name: Brandon Robinson
@@ -35,6 +42,13 @@ companion_papers:
   - "2608.18570"
 references:
   - url: "https://github.com/peterkj1/plum"
+tags:
+  - "homological blocks"
+  - "plumbed 3-manifolds"
+  - "q-series"
+  - "machine learning"
+  - "Seifert fibered manifolds"
+  - "3-manifold invariants"
 badges:
   - citable2
   - versioned

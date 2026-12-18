@@ -4,6 +4,8 @@ location: "https://mathworld.wolfram.com/"
 title: "Wolfram MathWorld"
 area:
   - general mathematics
+msc:
+  - "00A20"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -25,7 +27,12 @@ authors:
     homepage: "https://mathworld.wolfram.com/about/author.html"
 references:
   - url: "https://www.wolfram.com/legal/terms/mathworld.html"
-last_checked: 2026-12-17
+  - isbn: 9781420072211
+last_checked: 2026-12-18
+tags:
+  - "encyclopedia"
+  - "definitions"
+  - "formulas"
 badges:
   - citable
   - has_license

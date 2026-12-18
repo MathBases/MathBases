@@ -5,6 +5,9 @@ title: "YangBaxter: Combinatorial Solutions for the Yang-Baxter equation"
 area:
   - rings and algebras
   - quantum algebra
+msc:
+  - "16T25"
+  - "81R50"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,16 +23,33 @@ mirrors:
 related:
   - id: set-theoretic-solutions-yang-baxter-equation
     relation: overlaps
-last_checked: 2026-12-17
+doi: 10.5281/zenodo.2573572
+version: "0.10.7"
+version_date: 2025-07-14
+changelog: "https://github.com/gap-packages/YangBaxter/blob/master/CHANGES.md"
+last_checked: 2026-12-18
 completeness: >
   Classical and skew braces of size up to 150, with some exceptions, and all cycle sets
   of size less than 9 (README).
 short_description: "GAP package for set-theoretic solutions of the Yang-Baxter equation, with a database of classical and skew braces of small size and of small cycle sets."
 authors:
   - name: Leandro Vendramin
-    homepage: "https://vendramin.github.io/"
+    homepage: "https://leandrovendramin.org/"
+    orcid: "https://orcid.org/0000-0003-0954-7785"
   - name: Olexandr Konovalov
     homepage: "https://olexandr-konovalov.github.io/"
+    orcid: "https://orcid.org/0000-0001-5299-3292"
+companion_papers:
+  - "1511.03171"
+tags:
+  - "braces"
+  - "skew braces"
+  - "cycle sets"
+  - "set-theoretic solutions"
+  - "QYBE"
+  - "racks"
+  - "quandles"
+  - "radical rings"
 badges:
   - citable2
   - versioned2

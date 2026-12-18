@@ -4,6 +4,9 @@ location: "https://sweet.ua.pt/tos/zeta.html"
 title: "Zeros of Dirichlet L-functions (Oliveira e Silva)"
 area:
   - number theory
+msc:
+  - "11M26"
+  - "11Y35"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,12 +15,24 @@ format:
   - plain text
 software:
   - PARI/GP
+license: "none"
 completeness: "The first 10,000 zeros with positive imaginary part on the critical line for 65 primitive characters of modulus up to 120, and the first 10 zeros for 103 non-primitive characters."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The first 10,000 zeros on the critical line of the L-functions of 65 primitive Dirichlet characters of modulus up to 120, to 20 decimal places."
+contact_email: "tos@ua.pt"
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"
+    orcid: "https://orcid.org/0000-0002-8878-3219"
+references:
+  - arxiv: "1112.0346"
+tags:
+  - "Riemann zeta function"
+  - "critical line"
+  - "Dirichlet characters"
+  - "Riemann hypothesis"
+  - "Gram points"
+  - "Pérez-Marco phenomenon"
 badges:
   - downloadable2
   - content_documentation

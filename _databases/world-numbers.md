@@ -4,6 +4,10 @@ location: "https://www.worldofnumbers.com/won.htm"
 title: "World!Of Numbers"
 area:
   - number theory
+msc:
+  - "11A63"
+  - "11A41"
+  - "00A08"
 kind: collection
 compiled_by: curated
 audience:
@@ -13,13 +17,22 @@ access:
 format:
   - HTML
   - plain text
-license: other
-license_note: "The site states: All rights reserved."
+license: "none"
 start_date: 1996
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Patrick De Geest's long-running site of tables on palindromic and other digit-pattern numbers, primes and related curiosities."
+contact_email: "pdg@worldofnumbers.com"
 authors:
   - name: Patrick De Geest
+tags:
+  - "palindromes"
+  - "palindromic primes"
+  - "palindromic squares"
+  - "polygonal numbers"
+  - "circular primes"
+  - "repunits"
+  - "home primes"
+  - "truncatable primes"
 ---
 
 A recreational number theory site by Patrick De Geest, running since 1996 and still updated (last modified

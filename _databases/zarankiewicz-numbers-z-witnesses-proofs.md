@@ -4,6 +4,9 @@ location: "https://github.com/jasondavies/zarankiewicz-numbers"
 title: "Zarankiewicz numbers z(m,n;3,3) with witnesses and proofs"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C55"
 kind: record table
 compiled_by: computed
 access:
@@ -17,7 +20,7 @@ license: Apache-2.0
 num_objects: 18
 code_location: "https://github.com/jasondavies/zarankiewicz-numbers"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Exact values of z(m,n;3,3) for the squares 17 x 17 to 24 x 24, the
   rectangles n x (n+1) for 16 <= n <= 23, and 16 x 18 and 19 x 21, each with
@@ -27,9 +30,18 @@ short_description: "Exact K_{3,3} Zarankiewicz numbers z(m,n;3,3) from 16 x 17 t
 authors:
   - name: Jason Davies
     orcid: "https://orcid.org/0009-0009-2264-445X"
+    homepage: "https://www.jasondavies.com/"
 references:
   - url: "https://hexagonmath.org/2611.01224v1"
   - url: "https://www.cs.rit.edu/~spr/PUBL/crwr16.pdf"
+  - arxiv: "2108.03572"
+tags:
+  - "K_{3,3}"
+  - "bipartite Ramsey numbers"
+  - "binary matrices"
+  - "extremal matrices"
+  - "forbidden submatrix"
+  - "computer-assisted proof"
 badges:
   - downloadable2
   - has_license2

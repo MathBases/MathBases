@@ -5,6 +5,9 @@ title: 'Zeros of the Selberg zeta function for PSL(2,Z)\H'
 area:
   - number theory
   - spectral theory
+msc:
+  - "11M36"
+  - "11F72"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,10 +15,11 @@ access:
 format:
   - plain text
 verification: proven
+license: "none"
 num_objects: 2184
 size: 52018
 is_compressed: false
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All zeros of the Selberg zeta function for PSL(2,Z)\H with imaginary part below 175.75; the file header
   states that no zeros are missing and that each is simple.
@@ -23,6 +27,17 @@ short_description: "The first 2184 zeros of the Selberg zeta function for the mo
 authors:
   - name: David J. Platt
     homepage: "https://people.maths.bris.ac.uk/~madjp/"
+    orcid: "https://orcid.org/0000-0003-1926-1465"
+  - name: "Andrew R. Booker"
+    homepage: "https://people.maths.bris.ac.uk/~maarb/"
+    orcid: "https://orcid.org/0000-0002-8393-5877"
+companion_papers:
+  - "1710.00603"
+tags:
+  - "modular surface"
+  - "Maass cusp forms"
+  - "Laplace eigenvalues"
+  - "Turing's method"
 badges:
   - downloadable3
   - content_documentation

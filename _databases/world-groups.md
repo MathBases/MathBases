@@ -4,22 +4,37 @@ location: "https://shpilrain.ccny.cuny.edu/gworld/gworld.html"
 title: "World of Groups"
 area:
   - group theory
+msc:
+  - "00A27"
+  - "20F"
+  - "20E05"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
+license: "none"
 start_date: 1997
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Part of the World Wide Algebra project: a list of over 200 open problems in combinatorial and geometric group theory with background and solution status, plus lists of researchers, conferences and links."
 contact_email: wwalgebra@yahoo.com
 authors:
   - name: Gilbert Baumslag
   - name: Alexei Myasnikov
     homepage: "https://web.stevens.edu/algebraic/alexeim/"
+    orcid: "https://orcid.org/0009-0006-7271-0011"
   - name: Vladimir Shpilrain
     homepage: "http://shpilrain.ccny.cuny.edu/"
+    orcid: "https://orcid.org/0000-0003-2239-7996"
 references:
   - url: "https://shpilrain.ccny.cuny.edu/gworld/problems/oproblems.html"
+tags:
+  - "open problems"
+  - "combinatorial group theory"
+  - "free groups"
+  - "one-relator groups"
+  - "hyperbolic groups"
+  - "algorithmic problems"
+  - "mapping class groups"
 badges:
   - has_labels
   - content_documentation

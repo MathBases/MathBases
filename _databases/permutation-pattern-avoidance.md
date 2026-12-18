@@ -13,6 +13,7 @@ compiled_by: curated
 title: Database of Permutation Pattern Avoidance
 msc:
 - "05A05"
+license: "none"
 searchable: true
 date_added: 2023-12-06
 last_checked: 2026-12-18

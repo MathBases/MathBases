@@ -35,6 +35,7 @@ tags:
 title: The House of Graphs
 msc:
 - "05C"
+license: "none"
 contact_email: info@houseofgraphs.org
 companion_papers:
 - "2210.17253"

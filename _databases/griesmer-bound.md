@@ -14,6 +14,7 @@ kind: record table
 compiled_by: curated
 format:
 - HTML
+license: "none"
 tags:
 - coding theory
 - "minimum length"

@@ -10,6 +10,7 @@ msc:
 compiled_by: computed
 format:
   - HTML
+license: "none"
 related:
   - id: lmfdb
     relation: superseded by

@@ -6,9 +6,10 @@
 # shows on the authors line.
 #
 # Metadata comes from doi.org as CSL JSON; arXiv ids go through their DataCite
-# DOIs (10.48550/arXiv.<id>). Run by `make` and the deploy workflow before
-# `jekyll build`. The committed file is a cache: only papers missing from it are
-# fetched, and a label corrected there by hand survives (--refresh refetches all).
+# DOIs (10.48550/arXiv.<id>). Only papers missing from the file are fetched, and
+# a label corrected there by hand survives (--refresh refetches all). After a
+# merge into main, .github/workflows/ref-labels.yml runs this and opens a PR with
+# the new labels; `make` and the deploy also run it, in case that PR is pending.
 # It never fails the build: a paper it cannot fetch shows as "arXiv" or "DOI".
 
 require 'yaml'

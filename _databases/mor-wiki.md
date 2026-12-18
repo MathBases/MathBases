@@ -6,6 +6,10 @@ area:
   - numerical analysis
   - optimization and control
   - dynamical systems
+msc:
+  - "93B11"
+  - "93A15"
+  - "93C05"
 kind: collection
 compiled_by: community
 access:
@@ -14,9 +18,21 @@ software:
   - MATLAB
 last_checked: 2026-12-17
 short_description: "A wiki of model order reduction benchmarks (including the Oberwolfach and SLICOT collections), methods and software."
+authors:
+  - name: "The MORwiki Community"
+    type: "organization"
 references:
   - url: "https://zenodo.org/communities/morwiki/"
   - url: "https://modelreduction.org/morwiki/Category:Benchmark"
+tags:
+  - "MORwiki"
+  - "benchmarks"
+  - "Oberwolfach benchmark collection"
+  - "SLICOT"
+  - "parametric model reduction"
+  - "balanced truncation"
+  - "Krylov subspace methods"
+  - "LTI systems"
 badges:
   - citable
   - downloadable

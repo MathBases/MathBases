@@ -5,19 +5,34 @@ title: "Modular Cohomology Rings of some Finite Groups"
 area:
   - group theory
   - K-theory and homology
+msc:
+  - "20J06"
+  - "13P10"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
 verification: proven
+license: "none"
 num_objects: 145
 end_date: 2010
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Mod-p cohomology rings of 145 pairs of a finite group that is not of prime-power order and a prime, including sporadic, Mathieu, alternating, symmetric and small Lie-type groups."
 authors:
   - name: Simon A. King
+    homepage: "https://users.fmi.uni-jena.de/~king/"
+companion_papers:
+  - "1004.0736"
 references:
   - url: "https://users.fmi.uni-jena.de/cohomology/"
+  - arxiv: "1001.2577"
+tags:
+  - "group cohomology"
+  - "Poincaré series"
+  - "sporadic groups"
+  - "Mathieu groups"
+  - "Conway group"
+  - "Higman-Sims group"
 badges:
   - content_documentation
   - provenance

@@ -4,12 +4,17 @@ location: "https://math.mit.edu/~drew/SmallModPolys.html"
 title: "Modular polynomials for the classpoly package"
 area:
   - number theory
+msc:
+  - "11F03"
+  - "11G16"
+  - "11Y16"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 45
 size: 1106063536
 is_compressed: false
@@ -18,7 +23,7 @@ related:
     relation: overlaps
   - id: weber-modular-polynomials
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   For each of 45 modular functions g, the modular polynomials Phi_l(X,Y) relating g(z) and g(z/l)
   for primes l < 200 that do not divide the level of g.
@@ -26,8 +31,16 @@ short_description: "Modular polynomials relating g(z) and g(z/l) for 45 modular 
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1001.3394"
+tags:
+  - "j-invariant"
+  - "Weber functions"
+  - "eta quotients"
+  - "Atkin functions"
+  - "class invariants"
+  - "isogenies"
 badges:
   - downloadable2
   - content_documentation2

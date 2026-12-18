@@ -4,6 +4,10 @@ location: "https://plato.asu.edu/bench.html"
 title: "Benchmarks for Optimization Software"
 area:
   - optimization and control
+msc:
+  - "90C05"
+  - "90C11"
+  - "65K05"
 kind: record table
 compiled_by: computed
 access:
@@ -11,10 +15,25 @@ access:
 format:
   - HTML
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Regularly updated benchmark comparisons of LP, MILP, SDP, SOCP, QP, NLP, MINLP, MPEC and combinatorial optimization solvers on public test sets, with log files."
+contact_email: "mittelmann@asu.edu"
 authors:
   - name: Hans D. Mittelmann
+    homepage: "https://plato.asu.edu/"
+    orcid: "https://orcid.org/0000-0003-1961-657X"
+companion_papers:
+  - "10.1007/s43069-020-0002-0"
+tags:
+  - "linear programming"
+  - "mixed integer programming"
+  - "semidefinite programming"
+  - "MIPLIB"
+  - "QPLIB"
+  - "TSP"
+  - "MINLP"
+  - "solvers"
 badges:
   - downloadable
   - content_documentation

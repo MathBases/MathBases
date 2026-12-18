@@ -4,18 +4,24 @@ location: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS14"
 title: "Moore Graphs and Beyond: A Survey of the Degree/Diameter Problem"
 area:
   - combinatorics
+msc:
+  - "05C35"
+  - "05C12"
+  - "05C25"
 kind: record table
 compiled_by: curated
 access:
   - PDF
 format:
   - PDF
+license: "none"
 start_date: 2005
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Survey of the degree/diameter problem with tables of the largest known graphs, Cayley graphs, bipartite graphs and digraphs of given degree and diameter."
 authors:
   - name: Mirka Miller
   - name: Jozef Širáň
+    orcid: "https://orcid.org/0000-0002-5901-7646"
 companion_papers:
   - "10.37236/35"
 related:
@@ -23,6 +29,16 @@ related:
     relation: part of
   - id: degree-diameter-table-graphs
     relation: overlaps
+version: "2"
+version_date: 2013-05-16
+changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS14/versions"
+tags:
+  - "Moore bound"
+  - "Cayley graphs"
+  - "digraphs"
+  - "vertex-transitive graphs"
+  - "largest known graphs"
+  - "dynamic survey"
 badges:
   - citable
   - versioned

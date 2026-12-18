@@ -5,6 +5,10 @@ title: "The Modular Forms Database (William Stein's mathematical data)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11F11"
+  - "11G05"
+  - "11G10"
 kind: collection
 compiled_by: computed
 access:
@@ -16,9 +20,10 @@ format:
 software:
   - PARI/GP
   - Magma
+license: "none"
 num_datasets: 36
 size: 2800000000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 date_added: 2026-12-17
 short_description: "William Stein's archive of static tables and bulk downloads on modular forms, elliptic curves and modular abelian varieties, assembled over several decades."
 authors:
@@ -27,6 +32,15 @@ authors:
 related:
   - id: cremona-ecdata
     relation: overlaps
+tags:
+  - "Hecke eigenvalues"
+  - "elliptic curves"
+  - "modular abelian varieties"
+  - "J0(N)"
+  - "newforms"
+  - "Birch and Swinnerton-Dyer conjecture"
+  - "Hilbert modular forms"
+  - "isogeny"
 badges:
   - citable
   - downloadable

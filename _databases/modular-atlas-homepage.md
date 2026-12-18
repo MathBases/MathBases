@@ -5,6 +5,10 @@ title: "The Modular Atlas Homepage"
 area:
   - group theory
   - representation theory
+msc:
+  - "20C20"
+  - "20C34"
+  - "20D08"
 kind: collection
 compiled_by: curated
 access:
@@ -13,25 +17,40 @@ format:
   - PDF
   - PostScript
   - HTML
+license: "none"
 related:
   - id: ctbllib-gap-character-table-library
     relation: overlaps
 authors:
   - name: Robert Wilson
+    homepage: "https://webspace.maths.qmul.ac.uk/r.a.wilson/"
   - name: Jon Thackray
   - name: Richard Parker
   - name: Felix Noeske
+    homepage: "http://www.math.rwth-aachen.de/homes/Felix.Noeske/"
   - name: Jürgen Müller
+    homepage: "http://www.math.rwth-aachen.de/homes/Juergen.Mueller/"
   - name: Klaus Lux
   - name: Frank Lübeck
+    homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
+    orcid: "https://orcid.org/0009-0001-5424-9237"
   - name: Christoph Jansen
   - name: Gerhard Hiss
+    homepage: "https://www.math.rwth-aachen.de/homes/Gerhard.Hiss/"
   - name: Thomas Breuer
-last_checked: 2026-12-17
+    homepage: "http://www.math.rwth-aachen.de/homes/Thomas.Breuer/"
+last_checked: 2026-12-18
 short_description: "Home of the Modular Atlas project, with decomposition matrices of bicyclic extensions of the ATLAS simple groups, minimal faithful degrees and errata to the Atlas of Brauer Characters."
 references:
-  - paper: "C. Jansen, K. Lux, R. Parker and R. Wilson. An Atlas of Brauer Characters. Oxford University Press, 1995."
   - doi: "10.1112/S1461157000000930"
+  - isbn: 9780198514817
+tags:
+  - "Brauer characters"
+  - "decomposition matrices"
+  - "sporadic groups"
+  - "character tables"
+  - "modular representations"
+  - "minimal degrees"
 badges:
   - content_documentation
   - provenance

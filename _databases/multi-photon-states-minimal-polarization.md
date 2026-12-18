@@ -5,6 +5,10 @@ title: "Multi-Photon States with Minimal Polarization"
 area:
   - mathematical physics
   - combinatorics
+msc:
+  - "81V80"
+  - "05B30"
+  - "81P15"
 kind: record table
 compiled_by: computed
 access:
@@ -12,15 +16,26 @@ access:
 format:
   - plain text
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "A table of the largest known degree of unpolarization of pure N-photon (spin N/2) states, with explicit extremal states for many N."
 authors:
   - name: Markus Grassl
     homepage: "http://www.markus-grassl.de/index.html"
+    orcid: "https://orcid.org/0000-0002-3720-5195"
 companion_papers:
   - "1503.03446"
   - "1612.06804"
   - "10.1088/0031-8949/90/10/108008"
+tags:
+  - "Majorana constellations"
+  - "spherical designs"
+  - "unpolarized states"
+  - "Stokes parameters"
+  - "multipoles"
+  - "Poincaré sphere"
+  - "extremal quantum states"
+  - "spin"
 badges:
   - downloadable
   - content_documentation

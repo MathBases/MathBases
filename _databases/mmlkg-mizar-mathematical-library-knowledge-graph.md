@@ -5,6 +5,9 @@ title: "MMLKG: Mizar Mathematical Library Knowledge Graph"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V35"
+  - "68T30"
 kind: dataset
 compiled_by: computed
 access:
@@ -22,16 +25,30 @@ contact_email: mmlkg@uwb.edu.pl
 short_description: "A property-graph knowledge graph of the definitions, statements and proofs of the Mizar Mathematical Library, queryable in a public Neo4j browser and downloadable from figshare."
 authors:
   - name: Dominik Tomaszuk
+    homepage: "https://domel.github.io/"
+    orcid: "https://orcid.org/0000-0003-1806-067X"
   - name: Łukasz Szeremeta
+    orcid: "https://orcid.org/0000-0002-6635-0623"
   - name: Artur Korniłowicz
+    homepage: "http://math.uwb.edu.pl/~arturk/"
+    orcid: "https://orcid.org/0000-0002-4565-9082"
 mirrors:
   - "https://doi.org/10.6084/m9.figshare.23528316.v1"
 related:
   - id: mizar-mathematical-library
     relation: derived from
+doi: 10.6084/m9.figshare.23528316
+version: "1"
+version_date: 2023-06-16
 companion_papers:
   - "10.1038/s41597-023-02681-3"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+tags:
+  - "MML"
+  - "property graph"
+  - "formalized mathematics"
+  - "linked data"
+  - "theorem references"
 badges:
   - citable3
   - versioned

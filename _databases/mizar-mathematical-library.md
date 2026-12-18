@@ -5,6 +5,10 @@ title: "Mizar Mathematical Library"
 area:
   - logic
   - general mathematics
+msc:
+  - "68V20"
+  - "68V35"
+  - "03B35"
 kind: knowledge base
 compiled_by: community
 access:
@@ -14,9 +18,14 @@ format:
   - XML
   - HTML
 verification: formally verified
+license: "other"
+license_note: "Each article may be distributed under GPL 3.0 or later or CC BY-SA 3.0 or later, subject to the binding interpretation in COPYING.interpretation."
 num_objects: 1522
 start_date: 1989
 code_location: "https://github.com/MizarProject/system"
+version: "5.106.1517"
+version_date: 2026-11-07
+changelog: "https://mizar.uwb.edu.pl/version/"
 contact_email: mml@mizar.uwb.edu.pl
 short_description: "The library of Mizar articles, about 1,500 texts of mathematics formalized in the Mizar language and checked by the Mizar verifier against Tarski-Grothendieck set theory."
 authors:
@@ -26,8 +35,15 @@ authors:
 references:
   - url: "https://mizar.uwb.edu.pl/version/current/html/"
   - url: "https://mizar.uwb.edu.pl/fm/"
-  - doi: 10.1007/s10817-017-9440-6
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+companion_papers:
+  - "10.1007/s10817-017-9440-6"
+tags:
+  - "MML"
+  - "formalized mathematics"
+  - "proof assistant"
+  - "Tarski-Grothendieck set theory"
+  - "formal proofs"
 badges:
   - versioned2
   - has_labels

@@ -5,6 +5,10 @@ title: "ModCrvToEC: rational points on modular curves via maps to rank-zero elli
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G05"
+  - "11G05"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,7 +24,7 @@ related:
   - id: lmfdb
     relation: derived from
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Determines X_G(Q) for all but 11 of the modular curves X_G of level at most
   70 with surjective determinant that contain -I and admit a map over Q to a
@@ -29,9 +33,18 @@ completeness: >
 short_description: "Magma code computing maps from modular curves to rank-zero elliptic curves, with the j-invariants of the rational points on 797,581 modular curves."
 authors:
   - name: Jacob Mayle
+    homepage: "https://www.udel.edu/academics/colleges/cas/units/departments/mathematical-sciences/our-people/jacob-mayle/"
+    orcid: "https://orcid.org/0000-0002-9312-6774"
   - name: Jeremy Rouse
+    homepage: "https://users.wfu.edu/rouseja/"
+    orcid: "https://orcid.org/0009-0001-0452-7411"
 companion_papers:
   - "2601.17202"
+tags:
+  - "j-invariants"
+  - "Jacobian decomposition"
+  - "LMFDB labels"
+  - "GL(2) subgroups"
 badges:
   - downloadable2
   - cas_connection

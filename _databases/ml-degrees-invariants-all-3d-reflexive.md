@@ -6,6 +6,10 @@ area:
   - statistics
   - algebraic geometry
   - combinatorics
+msc:
+  - "62R01"
+  - "14M25"
+  - "52B20"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,21 +24,30 @@ verification: heuristic
 license: CC-BY-4.0
 num_objects: 4319
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All 4319 three-dimensional reflexive polytopes of the Kreuzer-Skarke list, numbered 0 to 4318."
 short_description: "ML degree, toric degree, f-vector, lattice point count and number of toric ideal generators for each of the 4319 three-dimensional reflexive polytopes."
 authors:
   - name: Carlos Améndola
+    homepage: "https://luke-amendola.appspot.com/"
+    orcid: "https://orcid.org/0000-0003-1945-8874"
   - name: Janike Oldekop
+    homepage: "https://oldekop.github.io/"
 companion_papers:
   - "2311.13572"
-references:
-  - doi: 10.2140/astat.2024.15.113
 related:
   - id: mathrepo
     relation: part of
   - id: calabi-yau-data
     relation: derived from
+tags:
+  - "maximum likelihood degree"
+  - "toric models"
+  - "Kreuzer-Skarke"
+  - "algebraic statistics"
+  - "lattice polytopes"
+  - "toric varieties"
+  - "score equations"
 badges:
   - has_labels
   - downloadable2

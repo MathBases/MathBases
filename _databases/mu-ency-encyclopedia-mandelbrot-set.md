@@ -5,6 +5,9 @@ title: "Mu-Ency: The Encyclopedia of the Mandelbrot Set"
 area:
   - dynamical systems
   - complex variables
+msc:
+  - "37F46"
+  - "37F10"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -14,11 +17,20 @@ format:
   - HTML
 license: CC-BY-NC-4.0
 start_date: 1988
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A hypertext encyclopedia of the Mandelbrot set: named features, the R2 naming system for its components, algorithms, area estimates and history."
 authors:
   - name: Robert P. Munafo
     homepage: "https://mrob.com/"
+tags:
+  - "fractals"
+  - "Julia sets"
+  - "hyperbolic components"
+  - "mu-atoms"
+  - "R2 naming system"
+  - "Seahorse Valley"
+  - "complex dynamics"
+  - "area of the Mandelbrot set"
 badges:
   - has_license
   - content_documentation

@@ -5,6 +5,10 @@ title: "Modular curves of prime-power level with infinitely many rational points
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "14G35"
+  - "11F80"
+  - "11G05"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,14 +17,26 @@ software:
   - Magma
 format:
   - Magma
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Magma files listing the open subgroups of GL2 of prime-power level whose modular curves have genus 0 or 1 and infinitely many rational points, with code verifying the paper's computations."
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
   - name: David Zywina
+    homepage: "https://davidzywina.github.io/"
+    orcid: "https://orcid.org/0000-0001-9420-1425"
 companion_papers:
   - "1605.03988"
+tags:
+  - "Galois images"
+  - "Hauptmoduln"
+  - "Siegel functions"
+  - "GL(2) subgroups"
+  - "elliptic curves"
+  - "genus 0"
+  - "genus 1"
 badges:
   - downloadable2
   - cas_connection

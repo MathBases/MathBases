@@ -5,6 +5,9 @@ title: "ModularCurvesData: models of modular curves"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "14G35"
+  - "11F11"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,14 +17,24 @@ software:
 format:
   - Magma
   - plain text
+license: "none"
 related:
   - id: cummins-pauli
     relation: derived from
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma files with cusp form bases and explicit models of modular curves of genus 1 to 21, with a copy of the Cummins-Pauli congruence subgroup lists and nonsplit Cartan data."
 authors:
   - name: Eran Assaf
+    homepage: "https://math.mit.edu/~eranasaf/"
+    orcid: "https://orcid.org/0000-0003-3591-6687"
+tags:
+  - "cusp forms"
+  - "congruence subgroups"
+  - "canonical models"
+  - "Cummins-Pauli"
+  - "nonsplit Cartan"
+  - "genus"
 badges:
   - downloadable2
   - cas_connection

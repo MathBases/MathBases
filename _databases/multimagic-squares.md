@@ -5,6 +5,9 @@ title: "Multimagic squares"
 area:
   - number theory
   - combinatorics
+msc:
+  - "05B15"
+  - "00A08"
 kind: record table
 compiled_by: curated
 audience:
@@ -12,11 +15,21 @@ audience:
   - recreational
 format:
   - HTML
+license: "none"
 start_date: 2002
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Christian Boyer's site of records for multimagic squares, cubes and hypercubes, smallest known constructions, magic squares of squares and higher powers, and a list of open problems with prizes."
 authors:
   - name: Christian Boyer
+tags:
+  - "bimagic"
+  - "trimagic"
+  - "pentamagic"
+  - "magic cubes"
+  - "magic squares of squares"
+  - "magic hypercubes"
+  - "open problems"
+  - "records"
 badges:
   - content_documentation
   - provenance

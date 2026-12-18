@@ -5,23 +5,37 @@ title: The Multiple Zeta Value Data Mine
 area:
   - number theory
   - mathematical physics
+msc:
+  - "11M32"
+  - "11Y35"
 compiled_by: computed
 access:
   - download
 format:
   - plain text
   - binary
+license: "none"
 start_date: 2009
 completeness: "Complete reductions over the rationals of all multiple zeta values of weight up to 22 and of all Euler sums of weight up to 12; modular reductions (mod 2147479273, without products of lower weight) of all MZVs up to weight 24, and up to restricted depths for weights 23 to 30. Sums obtained by duality and divergent sums are not tabulated."
 contact_email: form@nikhef.nl
 short_description: "Tables in FORM notation expressing multiple zeta values up to weight 22 (30 at limited depth) and Euler sums up to weight 12 in terms of a basis, with FORM programs to use them."
 authors:
   - name: J. Blümlein
+    orcid: "https://orcid.org/0000-0002-0565-4906"
   - name: D. Broadhurst
+    orcid: "https://orcid.org/0009-0009-4632-1997"
   - name: J. A. M. Vermaseren
+    homepage: "https://www.nikhef.nl/~t68/"
+    orcid: "https://orcid.org/0000-0003-0338-8584"
 companion_papers:
   - "0907.2557"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
+tags:
+  - "MZV"
+  - "Euler sums"
+  - "alternating sums"
+  - "Lyndon words"
+  - "zeta values"
 badges:
   - citable
   - downloadable2

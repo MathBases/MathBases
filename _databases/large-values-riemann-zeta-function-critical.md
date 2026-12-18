@@ -4,19 +4,34 @@ location: "http://jbober.org/data/zeta/"
 title: "Computations of the Riemann zeta function at large heights"
 area:
   - number theory
+msc:
+  - "11M06"
+  - "11Y35"
 kind: gallery
 compiled_by: computed
 format:
   - HTML
   - images
-last_checked: 2026-12-17
+license: "none"
+code_location: "https://github.com/jwbober/zetacalc"
+last_checked: 2026-12-18
 short_description: "Plots and values of Z(t) and S(t) in windows around very large heights t (up to about 10^35), each with the largest value of Z(t) found there."
 authors:
   - name: Jonathan Bober
+    homepage: "http://jbober.org/"
   - name: Ghaith Hiary
+    homepage: "https://people.math.osu.edu/hiary.1/"
+    orcid: "https://orcid.org/0000-0002-4517-3541"
 references:
-  - url: "http://annals.math.princeton.edu/2011/174-2/p03"
   - url: "https://people.math.osu.edu/hiary.1/fastmethods.html"
+  - arxiv: "0711.5002"
+  - arxiv: "0711.5005"
+tags:
+  - "Z function"
+  - "S(t)"
+  - "critical line"
+  - "large values"
+  - "Hardy Z-function"
 badges:
   - content_documentation
   - provenance

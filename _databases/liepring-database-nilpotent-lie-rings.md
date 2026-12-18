@@ -5,6 +5,9 @@ title: "LiePRing: Database and algorithms for Lie p-rings"
 area:
   - rings and algebras
   - group theory
+msc:
+  - "17B30"
+  - "20D15"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,7 +21,10 @@ related:
   - id: sglppow-database-groups-prime-power-order
     relation: feeds
 code_location: "https://github.com/gap-packages/liepring"
-last_checked: 2026-12-17
+version: "2.9.3"
+version_date: 2026-08-18
+changelog: "https://github.com/gap-packages/liepring/blob/master/CHANGES.md"
+last_checked: 2026-12-18
 completeness: >
   For each n from 1 to 7, a complete and irredundant list of isomorphism type representatives of the Lie
   p-rings of order p^n for primes p at least 5, given by generic presentations with parameters; for p = 3
@@ -27,8 +33,18 @@ short_description: "GAP package with the database of nilpotent Lie rings of orde
 authors:
   - name: Bettina Eick
     homepage: "http://www.iaa.tu-bs.de/beick"
+    orcid: "https://orcid.org/0000-0003-2884-6545"
   - name: Michael Vaughan-Lee
     homepage: "http://users.ox.ac.uk/~vlee"
+companion_papers:
+  - "10.1016/j.jalgebra.2003.11.012"
+  - "10.1016/j.jalgebra.2005.01.019"
+references:
+  - doi: 10.1016/j.jalgebra.2011.11.031
+tags:
+  - "p-groups"
+  - "Lazard correspondence"
+  - "groups of order p^7"
 badges:
   - citable
   - versioned2

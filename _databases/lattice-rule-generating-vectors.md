@@ -4,14 +4,19 @@ location: "https://web.maths.unsw.edu.au/~fkuo/lattice/"
 title: "Lattice rule generating vectors"
 area:
   - numerical analysis
+msc:
+  - "65D32"
+  - "65C05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 216
-last_checked: 2026-12-17
+end_date: 2007-12-20
+last_checked: 2026-12-18
 completeness: >
   Generating vectors for 18 choices of weights (order-2, order-3 and product weights), each as fixed
   rank-1 lattice rules with n = 2^10 to 2^20 points and as one extensible rule for n between 2^10 and
@@ -20,8 +25,18 @@ short_description: "Generating vectors for rank-1 lattice rules, fixed and exten
 authors:
   - name: Frances Y. Kuo
     homepage: "https://web.maths.unsw.edu.au/~fkuo/"
+    orcid: "https://orcid.org/0000-0003-2123-6971"
 companion_papers:
   - "10.1137/06065074X"
+tags:
+  - "quasi-Monte Carlo"
+  - "QMC"
+  - "component-by-component"
+  - "CBC construction"
+  - "rank-1"
+  - "extensible lattice rules"
+  - "embedded lattice rules"
+  - "weighted Sobolev spaces"
 badges:
   - downloadable2
   - content_documentation2

@@ -4,17 +4,32 @@ location: "http://wwwmathlabo.univ-poitiers.fr/~maavl/LiE/"
 title: "LiE"
 area:
   - representation theory
+msc:
+  - "22E46"
+  - "17B10"
+  - "68W30"
 kind: tool
 access:
   - download
+version: "2.2.2"
 authors:
   - name: Marc van Leeuwen
+    homepage: "http://wwwmathlabo.univ-poitiers.fr/~maavl/"
   - name: Arjeh Cohen
   - name: Bert Lisser
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A computer algebra package for computations with reductive Lie groups and their representations, with an online form interface."
 references:
   - paper: "M. A. A. van Leeuwen, A. M. Cohen and B. Lisser. LiE, A Package for Lie Group Computations. Computer Algebra Nederland, Amsterdam, 1992. ISBN 90-74116-02-7."
+tags:
+  - "root systems"
+  - "Weyl groups"
+  - "weight multiplicities"
+  - "tensor products"
+  - "branching rules"
+  - "Dynkin diagrams"
+  - "characters"
+  - "computer algebra"
 badges:
   - citable
   - versioned

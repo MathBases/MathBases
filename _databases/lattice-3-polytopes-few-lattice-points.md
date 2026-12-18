@@ -5,26 +5,36 @@ title: "Enumeration of lattice 3-polytopes with few lattice points"
 area:
   - combinatorics
   - algebraic geometry
+msc:
+  - "52B20"
+  - "52B10"
 compiled_by: computed
 access:
   - download
 format:
   - plain text
 verification: proven
+license: "none"
 num_objects: 216453
 num_datasets: 7
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "All lattice 3-polytopes of width larger than one with 5 to 11 lattice points: 9, 76, 496, 2675, 11698, 45035 and 156464 polytopes of sizes 5 to 11."
 short_description: "Complete lists of the 216,453 lattice 3-polytopes of width larger than one with at most 11 lattice points, each given by its lattice points and a list of properties."
 authors:
   - name: Mónica Blanco
   - name: Francisco Santos
     homepage: "https://personales.unican.es/santosf/"
+    orcid: "https://orcid.org/0000-0003-2120-9068"
 related:
   - id: polydb
     relation: superseded by
 companion_papers:
   - "1601.02577"
+references:
+  - url: "https://personales.unican.es/santosf/3polytopes/MonicaBlanco_PhDThesis.pdf"
+tags:
+  - "lattice polytopes"
+  - "lattice width"
 badges:
   - downloadable2
   - has_code

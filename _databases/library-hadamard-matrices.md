@@ -5,13 +5,16 @@ title: "A Library of Hadamard Matrices"
 area:
   - combinatorics
   - linear algebra
+msc:
+  - "05B20"
 kind: dataset
 compiled_by: curated
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   All inequivalent Hadamard matrices of orders up to 28 (1, 1, 1, 1, 5, 3, 60 and 487 of orders
   0, 4, ..., 28, each set verified to be inequivalent), and at least one matrix of every order up to 256,
@@ -27,7 +30,13 @@ related:
     relation: overlaps
 references:
   - paper: "J. Seberry and M. Yamada. Hadamard matrices, sequences, and block designs. In Contemporary Design Theory, 1992."
-  - paper: "A. S. Hedayat, N. J. A. Sloane and J. Stufken. Orthogonal Arrays, chapter 7."
+  - doi: 10.1007/978-1-4612-1478-6_7
+tags:
+  - "Paley construction"
+  - "Sylvester construction"
+  - "Williamson matrices"
+  - "Turyn"
+  - "orthogonal designs"
 badges:
   - has_labels
   - downloadable

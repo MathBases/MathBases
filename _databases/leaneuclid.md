@@ -5,6 +5,9 @@ title: "LeanEuclid"
 area:
   - logic
   - metric geometry
+msc:
+  - "68V20"
+  - "51M04"
 kind: dataset
 compiled_by: curated
 access:
@@ -21,14 +24,26 @@ authors:
   - name: Logan Murphy
   - name: Kaiyu Yang
     homepage: "https://yangky11.github.io/"
+    orcid: "https://orcid.org/0000-0002-2777-612X"
   - name: Jialiang Sun
   - name: Zhaoyu Li
   - name: Anima Anandkumar
+    homepage: "https://tensorlab.cms.caltech.edu/users/anima/"
   - name: Xujie Si
+    homepage: "https://www.cs.toronto.edu/~six/"
+    orcid: "https://orcid.org/0000-0002-3739-2269"
 companion_papers:
   - "2405.17216"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "173 Euclidean geometry problems formalized in Lean 4 in the formal system E: Book I of Euclid's Elements and 125 problems adapted from UniGeo."
+tags:
+  - "Euclid's Elements"
+  - "system E"
+  - "UniGeo"
+  - "autoformalization"
+  - "Lean 4"
+  - "SMT solvers"
+  - "Euclidean geometry"
 badges:
   - citable
   - downloadable2

@@ -4,6 +4,9 @@ location: "https://leansearch.net/"
 title: "LeanSearch"
 area:
   - logic
+msc:
+  - "68V20"
+  - "68T50"
 kind: tool
 compiled_by: computed
 searchable: true
@@ -11,13 +14,21 @@ access:
   - search
 software:
   - Lean
+license: "none"
 authors:
   - name: "AI4M Team, BICMR, Peking University"
     type: organization
 companion_papers:
   - "2403.13310"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A semantic search engine that finds Mathlib4 theorems and definitions from natural-language queries."
+tags:
+  - "Mathlib"
+  - "Lean 4"
+  - "semantic search"
+  - "natural language"
+  - "query augmentation"
+  - "theorem search"
 badges:
   - fm_connection
   - collaborative

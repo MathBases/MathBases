@@ -5,6 +5,10 @@ title: "Lattice Animals (Mertens)"
 area:
   - combinatorics
   - mathematical physics
+msc:
+  - "05B50"
+  - "82B41"
+  - "05A15"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,14 +22,24 @@ last_checked: 2026-12-17
 short_description: "Counts of site and bond lattice animals (polycubes) on hypercubic lattices in dimensions 3 to 10, with perimeter polynomials and the enumeration code."
 authors:
   - name: Stephan Mertens
+    orcid: "https://orcid.org/0000-0001-9620-0995"
   - name: Sebastian Luther
 companion_papers:
   - "1106.1078"
   - "1705.03688"
   - "1805.02701"
 references:
-  - paper: "S. Mertens and M. E. Lautenbacher. Counting lattice animals: a parallel attack. Journal of Statistical Physics 66 (1992) 669-678."
-  - paper: "S. Mertens. Lattice animals: a fast enumeration algorithm and new perimeter polynomials. Journal of Statistical Physics 58 (1990) 1095-1108."
+  - doi: 10.1007/BF01060088
+  - doi: 10.1007/BF01026565
+tags:
+  - "polycubes"
+  - "site animals"
+  - "bond animals"
+  - "perimeter polynomials"
+  - "cluster numbers"
+  - "hypercubic lattice"
+  - "percolation"
+  - "Redelmeier's algorithm"
 badges:
   - downloadable
   - content_documentation

@@ -4,21 +4,29 @@ location: "https://users.monash.edu.au/~iwanless/data/transversals/"
 title: "Data on transversals in Latin squares"
 area:
   - combinatorics
+msc:
+  - "05B15"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Latin squares with no transversals, bachelor squares, and squares with the fewest or most transversals or with unusual transversal structure, for small orders."
 authors:
   - name: Ian Wanless
     homepage: "https://users.monash.edu.au/~iwanless/"
+    orcid: "https://orcid.org/0000-0001-8085-0387"
   - name: Brendan McKay
+    homepage: "https://users.cecs.anu.edu.au/~bdm/"
+    orcid: "https://orcid.org/0000-0002-3553-0496"
   - name: Jeanette McLeod
+    homepage: "https://profiles.canterbury.ac.nz/Jeanette-McLeod"
   - name: Judith Egan
   - name: Afsane Ghafari
+    orcid: "https://orcid.org/0009-0007-0164-3509"
 related:
   - id: combinatorial-data-iw
     relation: part of
@@ -26,6 +34,12 @@ companion_papers:
   - "10.1007/s10623-006-0012-8"
   - "10.1002/jcd.20297"
   - "2607.17547"
+tags:
+  - "bachelor squares"
+  - "orthogonal mates"
+  - "1-partitions"
+  - "disjoint transversals"
+  - "turn-squares"
 badges:
   - downloadable2
   - content_documentation

@@ -4,6 +4,10 @@ location: "https://zenodo.org/records/13991983"
 title: "Log del Pezzo surfaces with torus action - a searchable database"
 area:
   - algebraic geometry
+msc:
+  - "14J26"
+  - "14L30"
+  - "14M25"
 kind: dataset
 compiled_by: computed
 access:
@@ -17,8 +21,11 @@ num_objects: 692125
 size: 237700000
 is_compressed: false
 code_location: "https://github.com/justus-springer/CStarSurfaces.jl"
+doi: 10.5281/zenodo.13991982
+version: "1.0.0"
+version_date: 2024-10-25
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Complete classifications of: log del Pezzo surfaces with torus action of Picard number 1 and
   Gorenstein index at most 200 (271,203); 1/3-log canonical ones (129,904); toric ones of Picard number 1
@@ -30,10 +37,12 @@ short_description: "Redundancy-free SQLite database of 692,125 complex log del P
 authors:
   - name: Justus Springer
     orcid: "https://orcid.org/0009-0002-8457-1160"
+    homepage: "https://justusspringer.de"
   - name: Daniel Hättig
   - name: Jürgen Hausen
   - name: Katharina Király
   - name: Hendrik Süß
+    orcid: "https://orcid.org/0000-0001-6511-2845"
 companion_papers:
   - "2207.14790"
   - "2302.03095"
@@ -42,6 +51,15 @@ companion_papers:
   - "2306.03796"
 references:
   - url: "https://www.math.uni-tuebingen.de/forschung/algebra/ldp-database/"
+tags:
+  - "C*-surfaces"
+  - "toric surfaces"
+  - "Gorenstein index"
+  - "Picard number"
+  - "Picard index"
+  - "Kähler-Einstein metrics"
+  - "Fano surfaces"
+  - "LDP"
 badges:
   - citable2
   - versioned

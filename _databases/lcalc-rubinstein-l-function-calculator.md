@@ -4,16 +4,29 @@ location: "https://gitlab.com/sagemath/lcalc"
 title: "lcalc: Rubinstein's L-function calculator"
 area:
   - number theory
+msc:
+  - "11Y35"
+  - "11M26"
 kind: tool
 compiled_by: computed
 access:
   - download
 license: GPL-2.0-or-later
+version: "2.2.2"
+version_date: 2026-09-30
+changelog: "https://gitlab.com/sagemath/lcalc/-/releases"
 start_date: 2001
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "C++ library and command-line program, by Michael Rubinstein, that computes values and zeros of L-functions, by default the Riemann zeta function."
 authors:
   - name: Michael Rubinstein
+    homepage: "https://www.math.uwaterloo.ca/~mrubinst/"
+tags:
+  - "Riemann zeta function"
+  - "zeros"
+  - "analytic rank"
+  - "elliptic curves"
+  - "SageMath"
 badges:
   - versioned2
   - has_license2

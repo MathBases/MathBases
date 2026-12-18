@@ -4,6 +4,8 @@ location: "https://www.leanexplore.com/"
 title: "LeanExplore"
 area:
   - logic
+msc:
+  - "68V20"
 kind: tool
 compiled_by: computed
 searchable: true
@@ -17,13 +19,24 @@ software:
 format:
   - SQLite
 code_location: "https://github.com/justincasher/lean-explore"
+version: "20260714_172516"
+version_date: 2026-07-14
+changelog: "https://pub-48b75babc4664808b15520033423c765.r2.dev/manifest.json"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A search engine for declarations in Lean 4 packages such as Mathlib, combining semantic and lexical ranking, with a Python API and MCP server."
 authors:
   - name: Justin Asher
+    homepage: "https://justinasher.me"
 companion_papers:
   - "2506.11085"
+tags:
+  - "Mathlib"
+  - "Lean 4"
+  - "semantic search"
+  - "declarations"
+  - "MCP server"
+  - "premise retrieval"
 badges:
   - citable
   - versioned

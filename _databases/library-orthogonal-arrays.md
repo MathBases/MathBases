@@ -5,13 +5,17 @@ title: "A Library of Orthogonal Arrays"
 area:
   - combinatorics
   - statistics
+msc:
+  - "05B15"
+  - "62K15"
 kind: dataset
 compiled_by: curated
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Explicit orthogonal arrays (over 200), fixed-level and mixed-level, as text files named by runs, factors, levels and strength, with sources cited for many of the arrays with up to 100 runs."
 authors:
   - name: N. J. A. Sloane
@@ -22,8 +26,13 @@ related:
   - id: library-hadamard-matrices
     relation: overlaps
 references:
-  - paper: "A. S. Hedayat, N. J. A. Sloane and John Stufken. Orthogonal Arrays: Theory and Applications (1999)."
   - url: "http://NeilSloane.com/doc/OA.html"
+  - doi: 10.1007/978-1-4612-1478-6
+tags:
+  - "mixed-level arrays"
+  - "strength"
+  - "fractional factorial designs"
+  - "design of experiments"
 badges:
   - has_labels
   - downloadable

@@ -4,18 +4,30 @@ location: "https://sweet.ua.pt/tos/p_roots.html"
 title: "Least primitive roots of primes (Oliveira e Silva)"
 area:
   - number theory
+msc:
+  - "11A07"
+  - "11Y11"
+  - "11Y16"
 kind: record table
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 completeness: "All primes up to 10^14 were tested and double-checked. Preliminary data on least positive or negative (prime) primitive roots extend to 10^16."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "First occurrences and counts of least primitive roots, least prime primitive roots and least primality-proving bases, for all primes up to 10^14."
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"
+    orcid: "https://orcid.org/0000-0002-8878-3219"
+tags:
+  - "Artin's constant"
+  - "Artin's conjecture"
+  - "prime primitive roots"
+  - "primality proving"
+  - "Lucas test"
 badges:
   - downloadable
   - content_documentation2

@@ -4,6 +4,9 @@ location: "https://leandojo.org/leandojo.html"
 title: "LeanDojo"
 area:
   - logic
+msc:
+  - "68V20"
+  - "68T07"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,23 +19,39 @@ num_objects: 122517
 num_datasets: 2
 start_date: 2023
 code_location: "https://github.com/lean-dojo/LeanDojo"
+doi: 10.5281/zenodo.8040109
+version: "v10"
+version_date: 2024-07-14
 authors:
   - name: Kaiyu Yang
+    homepage: "https://yangky11.github.io/"
+    orcid: "https://orcid.org/0000-0002-2777-612X"
   - name: Aidan Swope
   - name: Alex Gu
   - name: Rahul Chalamala
   - name: Peiyang Song
+    homepage: "https://peiyang-song.github.io/"
   - name: Shixing Yu
   - name: Saad Godil
   - name: Ryan Prenger
   - name: Anima Anandkumar
+    homepage: "https://tensorlab.cms.caltech.edu/users/anima/"
 mirrors:
   - "https://doi.org/10.5281/zenodo.8040109"
   - "https://doi.org/10.5281/zenodo.8016385"
 companion_papers:
   - "2306.15626"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Theorems, proofs, tactics and premises extracted from mathlib (Lean 3) and mathlib4 for training and evaluating machine-learning theorem provers, with a toolkit to extract more."
+tags:
+  - "Lean 4"
+  - "Mathlib"
+  - "premise selection"
+  - "ReProver"
+  - "theorem proving"
+  - "tactics"
+  - "proof states"
+  - "machine learning"
 badges:
   - citable2
   - versioned

@@ -5,6 +5,9 @@ title: "LieART"
 area:
   - representation theory
   - mathematical physics
+msc:
+  - "17B10"
+  - "17B81"
 kind: tool
 compiled_by: computed
 access:
@@ -12,15 +15,29 @@ access:
 software:
   - Mathematica
 code_location: "https://github.com/rfeger/LieART"
+version: "2.1.1"
+version_date: 2025-02-06
+changelog: "https://github.com/rfeger/LieART/blob/main/CHANGELOG.md"
 start_date: 2012
 short_description: "A Mathematica application for Lie algebras and representation theory, with tables of properties, tensor products and branching rules of irreducible representations."
 authors:
   - name: Robert Feger
+    orcid: "https://orcid.org/0000-0003-3277-7052"
   - name: Thomas W. Kephart
   - name: Robert J. Saskowski
+    orcid: "https://orcid.org/0000-0002-9828-6814"
 companion_papers:
   - "1206.6379"
   - "1912.10969"
+tags:
+  - "branching rules"
+  - "tensor products"
+  - "irreducible representations"
+  - "Dynkin labels"
+  - "weight systems"
+  - "root systems"
+  - "Weyl group"
+  - "exceptional Lie algebras"
 badges:
   - versioned2
   - has_code2

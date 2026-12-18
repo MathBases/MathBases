@@ -6,6 +6,10 @@ ascii_name: "Isolated and sporadic points on X1(m,n)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G05"
+  - "11G05"
 kind: dataset
 compiled_by:
   - computed
@@ -17,10 +21,11 @@ software:
 format:
   - JSON
 verification: proven
+license: "none"
 num_objects: 2648
 code_location: "https://github.com/x1mn-sporadic/x1mn-sporadic.github.io"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   A census, not a complete list: it records submitted points on the curves X1(m,n) that are proven
   sporadic or isolated, or whose status is undecided. Cusps and points on genus 0
@@ -28,8 +33,19 @@ completeness: >
 short_description: "Census of sporadic and isolated points on the modular curves X1(m,n), each re-verified in Magma, with genus, gonality and Jacobian rank of every curve."
 authors:
   - name: Filip Najman
+    homepage: "https://web.math.pmf.unizg.hr/~fnajman/"
+companion_papers:
+  - "1202.4355"
 references:
-  - arxiv: "1202.4355"
+  - arxiv: "1808.04520"
+  - arxiv: "1211.2188"
+tags:
+  - "modular curves"
+  - "elliptic curves"
+  - "torsion subgroups"
+  - "gonality"
+  - "number fields"
+  - "low degree points"
 badges:
   - has_labels
   - downloadable2

@@ -5,6 +5,9 @@ title: "Kalva olympiad problems archive"
 area:
   - mathematics education
   - general mathematics
+msc:
+  - "97U40"
+  - "00A07"
 kind: knowledge base
 compiled_by: curated
 audience:
@@ -12,13 +15,23 @@ audience:
   - recreational
 format:
   - HTML
+license: "none"
 authors:
   - name: John Scholes
 end_date: 2007
 mirrors:
   - "http://web.archive.org/web/20071111115649/http://www.kalva.demon.co.uk:80/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "John Scholes' archive of olympiad and Putnam problems with solutions, preserved as a copy of the former kalva.demon.co.uk site."
+tags:
+  - "IMO"
+  - "International Mathematical Olympiad"
+  - "Putnam"
+  - "AIME"
+  - "IMO shortlist"
+  - "USAMO"
+  - "APMO"
+  - "competition problems"
 badges:
   - content_documentation
   - provenance2

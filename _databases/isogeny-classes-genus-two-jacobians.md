@@ -5,6 +5,10 @@ title: "Isogeny classes of genus 2 Jacobians over Q (genus2isogenies)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G10"
+  - "14K02"
+  - "11Y16"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,16 +16,32 @@ access:
 format:
   - plain text
   - images
+license: "MIT"
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Isogeny classes of typical principally polarized abelian surfaces over Q, computed from a database of genus 2 curves with conductor up to 2^20, with the Sage code that computes them."
 authors:
   - name: Raymond van Bommel
+    homepage: "https://raymondvanbommel.nl/"
+    orcid: "https://orcid.org/0000-0003-3767-1740"
   - name: Shiva Chidambaram
+    homepage: "https://people.math.wisc.edu/~chidambaram3/"
+    orcid: "https://orcid.org/0000-0001-7325-6363"
   - name: Edgar Costa
+    homepage: "https://edgarcosta.org/"
+    orcid: "https://orcid.org/0000-0003-1367-7785"
   - name: Jean Kieffer
+    homepage: "https://members.loria.fr/JKieffer/"
+    orcid: "https://orcid.org/0000-0002-9953-0137"
 companion_papers:
   - "2301.10118"
+tags:
+  - "abelian surfaces"
+  - "genus 2 curves"
+  - "isogeny graphs"
+  - "principally polarized"
+  - "conductor"
+  - "LMFDB"
 badges:
   - downloadable2
   - has_code2

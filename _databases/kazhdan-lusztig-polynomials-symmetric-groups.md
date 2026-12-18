@@ -5,6 +5,10 @@ title: "Kazhdan-Lusztig polynomials of symmetric groups (kldata)"
 area:
   - representation theory
   - combinatorics
+msc:
+  - "20C08"
+  - "05E10"
+  - "20F55"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,15 +19,28 @@ code_location: "https://github.com/dtubbenhauer/kldata"
 start_date: 2024
 mirrors:
   - "https://www.dropbox.com/scl/fo/uwh9nr9fg9sv2egmrph2z/h?rlkey=bmvxgpymlbd3g7p8x2jsm4b2p&e=1&dl=0"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Kazhdan-Lusztig polynomials P_{1,w} of the symmetric groups S_2 to S_11 (39,916,800 polynomials for S_11), with all polynomials of S_7, used for a big-data study of their distributions."
+contact_email: "dtubbenhauer@gmail.com"
 authors:
   - name: Abel Lacabanne
+    homepage: "http://www.normalesup.org/~lacabanne/"
+    orcid: "https://orcid.org/0000-0001-8691-3270"
   - name: Daniel Tubbenhauer
     homepage: "https://www.dtubbenhauer.com/"
+    orcid: "https://orcid.org/0000-0001-7265-5047"
   - name: Pedro Vaz
+    homepage: "https://perso.uclouvain.be/pedro.vaz/"
+    orcid: "https://orcid.org/0000-0001-9422-4707"
 companion_papers:
   - "2412.01283"
+tags:
+  - "Hecke algebras"
+  - "Coxeter groups"
+  - "permutations"
+  - "machine learning"
+  - "big data"
+  - "KL polynomials"
 badges:
   - downloadable2
   - has_code

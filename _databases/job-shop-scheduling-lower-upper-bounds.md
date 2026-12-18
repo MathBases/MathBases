@@ -4,20 +4,34 @@ location: "https://www.optimizizer.com/jobshop.php"
 title: "Job shop scheduling: best known lower and upper bounds"
 area:
   - optimization and control
+msc:
+  - "90B35"
+  - "90C27"
 kind: record table
 compiled_by:
   - curated
   - community
 access:
   - download
+license: "none"
 num_objects: 182
 related:
   - id: jsplib-job-shop-scheduling-benchmark-instances
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Tables of the best known lower and upper bounds on the makespan for Taillard's, Demirkol's and other standard job shop benchmark instances, with sources and solutions."
 authors:
   - name: Oleg Shylo
+    homepage: "https://www.optimizizer.com/"
+references:
+  - doi: 10.1016/0377-2217(93)90182-M
+  - doi: 10.1016/S0377-2217(97)00019-2
+tags:
+  - "makespan"
+  - "benchmark instances"
+  - "Taillard instances"
+  - "Demirkol instances"
+  - "operations research"
 badges:
   - downloadable
   - provenance2

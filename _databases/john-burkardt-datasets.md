@@ -5,6 +5,10 @@ title: "John Burkardt's datasets"
 area:
   - numerical analysis
   - statistics
+msc:
+  - "65D32"
+  - "11K45"
+  - "65N50"
 kind: collection
 compiled_by: curated
 audience:
@@ -15,10 +19,21 @@ access:
 format:
   - plain text
 num_datasets: 158
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "An index of 158 small dataset directories for testing numerical software: quadrature rules, sparse grids, quasi-random sequences, meshes, optimization test problems and assorted data."
 authors:
   - name: John Burkardt
+    homepage: "https://people.math.sc.edu/Burkardt/"
+    orcid: "https://orcid.org/0000-0003-0273-2769"
+tags:
+  - "quadrature rules"
+  - "sparse grids"
+  - "quasi-random sequences"
+  - "Sobol sequence"
+  - "Halton sequence"
+  - "Lebedev rules"
+  - "test problems"
+  - "meshes"
 badges:
   - downloadable
   - content_documentation

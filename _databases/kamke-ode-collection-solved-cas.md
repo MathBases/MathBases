@@ -4,6 +4,10 @@ location: "https://www.12000.org/my_notes/kamek/kamke_differential_equations.htm
 title: "Kamke differential equations solved in Maple and Mathematica"
 area:
   - classical analysis and ODEs
+msc:
+  - "34A05"
+  - "68W30"
+  - "34-04"
 kind: dataset
 compiled_by:
   - curated
@@ -18,16 +22,27 @@ format:
   - HTML
   - plain text
   - PDF
+license: "none"
 num_objects: 1940
 start_date: 2014
 end_date: 2024
 related:
   - id: cas-ode-test-collection
     relation: superseded by
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The 1,940 ordinary differential equations of Kamke's Differentialgleichungen in Maple and Mathematica syntax, with reports of how each system solves them"
 authors:
   - name: Nasser M. Abbasi
+    homepage: "https://www.12000.org/"
+    orcid: "https://orcid.org/0000-0003-1333-1549"
+references:
+  - paper: "E. Kamke, Differentialgleichungen: Lösungsmethoden und Lösungen, 3rd edition."
+tags:
+  - "ODE"
+  - "ordinary differential equations"
+  - "computer algebra"
+  - "symbolic solvers"
+  - "Differentialgleichungen"
 badges:
   - versioned
   - downloadable

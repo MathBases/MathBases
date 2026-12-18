@@ -4,6 +4,9 @@ location: "https://people.maths.bris.ac.uk/~maarb/papers/klsum/"
 title: "Kloosterman sum calculations"
 area:
   - number theory
+msc:
+  - "11L05"
+  - "11F30"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,16 +14,22 @@ access:
 format:
   - binary
 verification: heuristic
+license: "none"
 size: 20000008
 is_compressed: false
 code_location: "https://people.maths.bris.ac.uk/~maarb/papers/klsum/klsum.c"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Normalised Kloosterman sums S(1,1;p)/sqrt(p) over primes p, as a binary file of IEEE doubles, with the C and NASM code that computed them."
 authors:
   - name: Andrew R. Booker
-    homepage: "http://www.maths.bris.ac.uk/~maarb/"
+    homepage: "https://people.maths.bris.ac.uk/~maarb/"
+    orcid: "https://orcid.org/0000-0002-8393-5877"
 companion_papers:
   - "10.1080/10586458.2000.10504660"
+tags:
+  - "automorphic forms"
+  - "Fourier coefficients"
+  - "exponential sums"
 badges:
   - downloadable
   - has_code

@@ -4,16 +4,33 @@ location: "https://www.klo-software.net"
 title: KLO (Knot-Like Objects)
 area:
   - geometric topology
+msc:
+  - "57K40"
+  - "57K10"
+  - "57-04"
 kind: tool
 compiled_by: computed
 access:
   - download
+license: "none"
+version: "0.979 alpha"
+changelog: "https://klo-software.blogspot.com/"
 mirrors:
   - "https://community.middlebury.edu/~mathanimations/klo/"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Desktop program for drawing Kirby, surgery, knot and knotted-surface diagrams and manipulating them by Reidemeister moves, blow-ups, blow-downs and handle slides."
 authors:
   - name: Frank Swenton
+    homepage: "https://www.middlebury.edu/college/people/frank-swenton"
+tags:
+  - "Kirby calculus"
+  - "Kirby diagrams"
+  - "Reidemeister moves"
+  - "handle slides"
+  - "surgery diagrams"
+  - "4-manifolds"
+  - "HOMFLY polynomial"
+  - "braids"
 ---
 
 KLO is a program for Windows and Mac OS X (version 0.979 alpha at the time of checking) for working with Kirby

@@ -5,6 +5,9 @@ title: "Jos Leys: Kleinian group limit set galleries"
 area:
   - complex variables
   - geometric topology
+msc:
+  - "30F40"
+  - "00A66"
 kind: gallery
 compiled_by: curated
 audience:
@@ -12,13 +15,22 @@ audience:
   - recreational
 format:
   - images
+license: "none"
 num_datasets: 15
 start_date: 2003
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Fifteen galleries of computer renderings and animations of limit sets of Kleinian groups, inspired by the book Indra's Pearls."
 authors:
   - name: Jos Leys
     homepage: "https://www.josleys.com/"
+references:
+  - doi: 10.1017/CBO9781107050051
+tags:
+  - "Indra's Pearls"
+  - "Möbius transformations"
+  - "fractals"
+  - "quaternions"
+  - "mathematical art"
 badges:
   - content_documentation
 ---

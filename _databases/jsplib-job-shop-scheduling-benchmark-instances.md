@@ -5,6 +5,8 @@ title: "JSPLIB: job-shop scheduling benchmark instances"
 area:
   - optimization and control
   - combinatorics
+msc:
+  - "90B35"
 kind: collection
 compiled_by: curated
 access:
@@ -14,11 +16,22 @@ software:
 format:
   - plain text
   - JSON
+license: "none"
 num_objects: 162
 start_date: 2014
 end_date: 2014
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The classical job-shop scheduling benchmark instances (minimizing makespan) with a JSON file of optima or bounds."
+companion_papers:
+  - "10.1287/mnsc.34.3.391"
+  - "10.1287/ijoc.3.2.149"
+  - "10.1287/mnsc.38.10.1495"
+  - "10.1016/0377-2217(93)90182-M"
+tags:
+  - "makespan"
+  - "Taillard instances"
+  - "Lawrence instances"
+  - "Fisher and Thompson instances"
 badges:
   - has_labels
   - downloadable2

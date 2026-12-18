@@ -4,6 +4,9 @@ location: "http://www.polytope.net/hedrondude/polychora.htm"
 title: "Uniform Polychora and Other Four Dimensional Shapes (Jonathan Bowers)"
 area:
   - metric geometry
+msc:
+  - "52B11"
+  - "51M20"
 kind: collection
 compiled_by: curated
 audience:
@@ -15,12 +18,22 @@ format:
   - HTML
   - images
   - Excel
+license: "none"
 num_objects: 2191
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Jonathan Bowers' catalogue of the uniform polychora, grouped into numbered categories and regiments with short names, pictures and cell lists, alongside scaliform polychora, compounds and pages on higher-dimensional uniform polytopes."
 authors:
   - name: Jonathan Bowers
     homepage: "http://www.polytope.net/hedrondude/home.htm"
+tags:
+  - "uniform polytopes"
+  - "4-polytopes"
+  - "scaliform polytopes"
+  - "polytera"
+  - "polypeta"
+  - "regiments"
+  - "Hedrondude"
+  - "star polytopes"
 badges:
   - downloadable
   - content_documentation

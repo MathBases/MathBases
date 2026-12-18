@@ -4,6 +4,9 @@ location: "https://github.com/AShumakovitch/KhoHo"
 title: KhoHo
 area:
   - geometric topology
+msc:
+  - "57K18"
+  - "57K10"
 kind: tool
 compiled_by: computed
 access:
@@ -12,10 +15,21 @@ software:
   - PARI/GP
 format:
   - PARI/GP
-last_checked: 2026-12-17
+license: "GPL-2.0-or-later"
+license_note: "The GPL covers the program files; the knot and link tables state no terms."
+last_checked: 2026-12-18
 short_description: "PARI/GP program for computing and studying Khovanov homology of knots and links, shipped with knot and link tables in its input format."
 authors:
   - name: Alexander Shumakovitch
+    homepage: "https://mathematics.jhu.edu/directory/alexander-shumakovitch/"
+tags:
+  - "Khovanov homology"
+  - "odd Khovanov homology"
+  - "Khovanov polynomial"
+  - "knot tables"
+  - "Rolfsen table"
+  - "knots"
+  - "torsion"
 badges:
   - downloadable
   - cas_connection

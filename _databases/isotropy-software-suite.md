@@ -5,6 +5,10 @@ title: "ISOTROPY Software Suite"
 area:
   - group theory
   - mathematical physics
+msc:
+  - "20H15"
+  - "20C35"
+  - "82D25"
 kind: tool
 compiled_by: computed
 access:
@@ -13,20 +17,37 @@ format:
   - plain text
   - PDF
   - Excel
+license: "none"
 related:
   - id: bilbao-crystal
     relation: overlaps
   - id: magnetic-group-tables
     relation: derived from
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Programs applying group theory to phase transitions in crystalline solids, with downloadable tables of magnetic space groups, superspace groups and irreducible representations of space groups."
+contact_email: "branton_campbell@byu.edu"
 authors:
   - name: Harold T. Stokes
+    homepage: "https://stokes.byu.edu/"
+    orcid: "https://orcid.org/0000-0002-3352-8472"
   - name: Dorian M. Hatch
   - name: Branton J. Campbell
+    homepage: "https://physics.byu.edu/faculty/campbell/home"
+    orcid: "https://orcid.org/0000-0002-7109-0854"
+companion_papers:
+  - "10.1107/S0108767310042297"
+  - "10.1107/S0108767313007538"
 references:
-  - paper: "H. T. Stokes, B. J. Campbell and S. van Smaalen. Generation of (3+d)-dimensional superspace groups for describing the symmetry of modulated crystalline structures. Acta Cryst. A 67 (2011) 45-55."
-  - paper: "H. T. Stokes, B. J. Campbell and R. Cordes. Tabulation of irreducible representations of the crystallographic space groups and their superspace extensions. Acta Cryst. A 69 (2013) 388-395."
+  - doi: 10.1107/S0108767312041657
+tags:
+  - "magnetic space groups"
+  - "superspace groups"
+  - "space groups"
+  - "irreducible representations"
+  - "phase transitions"
+  - "crystallography"
+  - "ISODISTORT"
+  - "FINDSYM"
 badges:
   - citable
   - versioned2

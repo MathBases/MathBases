@@ -5,6 +5,10 @@ title: "Isolated quadratic points on X0(N)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G05"
+  - "11G05"
 kind: dataset
 compiled_by:
   - curated
@@ -16,13 +20,14 @@ software:
   - Magma
 format:
   - JSON
+license: "none"
 num_objects: 1410
 code_location: "https://github.com/quadraticx0/quadraticx0.github.io"
 start_date: 2026
 mirrors:
   - "https://github.com/quadraticx0/quadraticx0.github.io"
 searchable: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All isolated quadratic points (non-cuspidal, up to Galois conjugation) on X0(N) for every level N from 1 to
   400; for other levels the site makes no claim. Completeness at each level is the theorem of its source and
@@ -30,8 +35,32 @@ completeness: >
 short_description: "The isolated quadratic points on the modular curves X0(N) for every level N from 1 to 400, each with its j-invariant, field, CM discriminant, source and a Magma recheck."
 authors:
   - name: Filip Najman
+    homepage: "https://web.math.pmf.unizg.hr/~fnajman/"
+companion_papers:
+  - "1406.0655"
+  - "1806.08192"
+  - "1906.05206"
+  - "2112.03226"
+  - "2111.11399"
+  - "2203.10672"
+  - "2206.08891"
+  - "2303.12566"
+  - "2508.14480"
+  - "2310.10432"
 references:
-  - arxiv: "2310.10432"
+  - arxiv: "1808.04520"
+  - doi: 10.2307/2048726
+  - doi: 10.1080/10586458.1999.10504621
+  - doi: 10.5802/jtnb.354
+tags:
+  - "modular curves"
+  - "elliptic curves"
+  - "j-invariant"
+  - "quadratic fields"
+  - "complex multiplication"
+  - "cyclic isogenies"
+  - "bielliptic curves"
+  - "hyperelliptic curves"
 badges:
   - has_labels2
   - downloadable2

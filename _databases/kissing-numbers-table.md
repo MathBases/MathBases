@@ -5,6 +5,10 @@ title: "Kissing numbers"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C17"
+  - "05B40"
+  - "11H31"
 kind: record table
 compiled_by: curated
 access:
@@ -12,14 +16,27 @@ access:
 format:
   - plain text
   - PDF
+license: "none"
+related:
+  - id: "lattices"
+    relation: "derived from"
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153312"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Best known lower and upper bounds for the kissing number in each dimension from 1 to 48."
 short_description: "Table of the best known lower and upper bounds on kissing numbers in dimensions 1 through 48, with references."
 authors:
   - name: Henry Cohn
     homepage: "https://cohn.mit.edu/"
+    orcid: "https://orcid.org/0000-0001-9261-4656"
+references:
+  - doi: 10.1007/978-1-4757-6568-7
+  - arxiv: "2411.04916"
+tags:
+  - "sphere packing"
+  - "spherical codes"
+  - "Leech lattice"
+  - "semidefinite programming"
 badges:
   - citable2
   - downloadable2

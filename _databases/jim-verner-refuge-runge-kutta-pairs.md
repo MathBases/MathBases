@@ -5,6 +5,9 @@ title: "Jim Verner's Refuge for Runge-Kutta Pairs"
 area:
   - numerical analysis
   - classical analysis and ODEs
+msc:
+  - "65L06"
+  - "65L05"
 kind: dataset
 compiled_by: computed
 access:
@@ -24,6 +27,12 @@ authors:
 companion_papers:
   - "10.1007/s11075-009-9290-3"
   - "10.1007/s11075-023-01731-6"
+tags:
+  - "explicit Runge-Kutta methods"
+  - "interpolants"
+  - "stability regions"
+  - "initial value problems"
+  - "two-step Runge-Kutta"
 badges:
   - versioned
   - downloadable

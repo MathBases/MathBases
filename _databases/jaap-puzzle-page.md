@@ -5,18 +5,31 @@ title: "Jaap's Puzzle Page"
 area:
   - combinatorics
   - group theory
+msc:
+  - "00A08"
 kind: knowledge base
 compiled_by: curated
 audience:
   - recreational
 format:
   - HTML
+license: "none"
 start_date: 1999
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Pages on several hundred mechanical puzzles, with solutions, position counts and God's-algorithm tables, by Jaap Scherphuis."
 contact_email: puzzles@jaapsch.net
 authors:
   - name: Jaap Scherphuis
+    homepage: "https://www.jaapsch.net/"
+tags:
+  - "Rubik's Cube"
+  - "twisty puzzles"
+  - "permutation puzzles"
+  - "sliding puzzles"
+  - "peg solitaire"
+  - "Lights Out"
+  - "Towers of Hanoi"
+  - "God's algorithm"
 badges:
   - content_documentation
   - collaborative

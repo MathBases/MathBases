@@ -43,6 +43,19 @@ badges:
 - provenance3
 - archived3
 - collaborative
+badge_evidence:
+  citable: "Zenodo concept DOI with a version DOI for each release v1.0 to v2.1; the repository has a CITATION.cff. https://doi.org/10.5281/zenodo.10775927"
+  versioned: "Tagged releases v1.0 to v2.1 with release notes; the site records corrections; every version is on Zenodo. https://github.com/dmgordo/circulant-weighing-matrices/releases"
+  has_labels: "Records are keyed CW(n,s) for CW(n,s^2), as the docstring of the reading code explains. https://github.com/dmgordo/circulant-weighing-matrices/blob/master/cwm_code.py"
+  downloadable: "The whole dataset is a single JSON file in the public repository. https://github.com/dmgordo/circulant-weighing-matrices/blob/master/cwm.json"
+  has_license: "CC-BY-4.0 in the LICENSE file, CITATION.cff and Zenodo metadata that accompany the data. https://github.com/dmgordo/circulant-weighing-matrices/blob/master/LICENSE"
+  has_code: "Public Python code reads the JSON data and verifies matrices (is_cwm). https://github.com/dmgordo/circulant-weighing-matrices/blob/master/cwm_code.py"
+  content_documentation: "Defines CW(n,k), the first-row sets P and N, k=s^2 and properness, and cites the methods papers. https://dmgordon.org/circulant-weighing-matrices/"
+  schema: "The reading code identifies the record fields status, comment and sets ([P,N] supports). https://github.com/dmgordo/circulant-weighing-matrices/blob/master/cwm_code.py"
+  completeness_guarantee: "Scope stated: proper CW(n,k) with n<1000, k<=19^2, n>=k, extending Strassler's table; lists known results only. https://dmgordon.org/circulant-weighing-matrices/"
+  provenance: "Each record's comment names its source (e.g. Eades and Hain); the site tabulates the source of each family. https://github.com/dmgordo/circulant-weighing-matrices/blob/master/cwm.json"
+  archived: "Every release is deposited on Zenodo with a version DOI and checksummed files. https://doi.org/10.5281/zenodo.10775927"
+  collaborative: "The README asks users to report problems to the maintainer's email. https://github.com/dmgordo/circulant-weighing-matrices"
 ---
 
 A database of circulant weighing matrices CW(n,k) — n x n matrices with entries in {-1,0,+1} satisfying W W^T = kI whose rows are cyclic shifts of the first row — bringing together all known existence and nonexistence results for the cases in Strassler's 1997 table (n <= 200, s <= 10) and extending it further. Searchable by ranges of n and s and by status (exists / all known / does not exist / open).

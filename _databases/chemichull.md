@@ -35,6 +35,12 @@ badges:
 - content_documentation
 - completeness_guarantee2
 - provenance
+badge_evidence:
+  downloadable: "Each (n,m) polytope can be downloaded from the app as an .lp or .vrep file. https://phoeg.umons.ac.be/chemichull/"
+  has_api: "FastAPI JSON API with an OpenAPI description: /polytopes?order=&size= and /extremal_vertices, with documented error responses. https://phoeg.umons.ac.be/chemichull/api/docs"
+  content_documentation: "Explains that it lists the polytopes for chemical graphs of max degree 3 and links the two papers. https://phoeg.umons.ac.be/chemichull/"
+  completeness_guarantee: "Companion paper gives a complete polyhedral description of chemical graphs of maximum degree at most 3 for every order n and size m. https://arxiv.org/abs/2506.19768"
+  provenance: "The polytopes are derived from the characterisation in arXiv:2506.19768 and 2511.20249. https://phoeg.umons.ac.be/chemichull/"
 ---
 
 The database contains the list of polytopes corresponding to any chemical graph of maximum degree at most 3. The search tool allows to navigate the database with specified number of edges and vertices, and also to find maximizing or minimizing graphs according to a given topological index.

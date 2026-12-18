@@ -30,8 +30,12 @@ companion_papers:
 - "2603.27242"
 badges:
 - has_api
-- content_documentation2
-- schema2
+- content_documentation
+- schema
+badge_evidence:
+  has_api: "An OpenAPI specification (docs at /phoeg/api/docs) describes the /graphs and /invariants endpoints. https://phoeg.umons.ac.be/phoeg/api/openapi.json"
+  content_documentation: "The app explains its purpose, and each invariant has a name, symbol and short description. https://phoeg.umons.ac.be/phoeg/api/invariants"
+  schema: "The invariant list gives each field's table name and datatype (integer, double, boolean). https://phoeg.umons.ac.be/phoeg/api/invariants"
 ---
 
 Plots pairs of graph invariants (chosen from 47 options) against each other, possibly with constraints on other invariants.  Invariants are computed and shown among graphs with a specified number of vertices.

@@ -24,12 +24,18 @@ cite:
   - text: "D. Frettlöh, F. Gähler, E. Harriss: Tilings encyclopedia, https://tilings.math.uni-bielefeld.de/"
 badges:
 - citable
-- downloadable
 - has_license
 - content_documentation2
 - schema
 - provenance3
 - collaborative
+badge_evidence:
+  citable: "The home page gives a recommended citation with authors and URL. https://tilings.math.uni-bielefeld.de/"
+  has_license: "The footer licenses content under CC BY-NC-SA 2.0. https://tilings.math.uni-bielefeld.de/"
+  content_documentation: "A glossary defines the terms used in records (inflation factor, model set, aperiodic and others). https://tilings.math.uni-bielefeld.de/glossary/"
+  schema: "Record pages identify their fields: discoverer, prototiles, inflation factor, references. https://tilings.math.uni-bielefeld.de/substitution/needle-deltoid/"
+  provenance: "Each tiling record names its discoverer and gives references. https://tilings.math.uni-bielefeld.de/substitution/needle-deltoid/"
+  collaborative: "The contact page gives an email address for comments, suggestions and contributions. https://tilings.math.uni-bielefeld.de/contact/"
 ---
 
 Examples of nonperiodic substitution tilings together with a glossary and list of people who have discovered tilings.

@@ -58,7 +58,7 @@ badges:
     group: access
     description: "The data can be taken away rather than only viewed."
     levels:
-      - "Some or all of the data can be downloaded; a complete-file download satisfies this criterion."
+      - "Some or all of the data can be downloaded as data files; a complete-file download satisfies this criterion. HTML pages, PDFs and images do not count."
       - "All data within the stated scope can be obtained in bulk."
       - "The complete export uses a documented, non-proprietary, machine-readable format."
   - key: has_api

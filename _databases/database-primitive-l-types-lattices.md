@@ -5,6 +5,9 @@ title: Geometry database of primitive L-types
 area:
   - metric geometry
   - number theory
+msc:
+  - "11H55"
+  - "52C07"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,14 +16,20 @@ software:
   - GAP
 format:
   - GAP
+license: "none"
 num_objects: 227
 size: 1308455
 is_compressed: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Primitive L-types (Delaunay triangulation types of positive definite quadratic forms) in dimensions 2 to 5, as GAP records."
 authors:
   - name: Mathieu Dutour Sikirić
     homepage: "https://mathieudutsik.github.io/"
+    orcid: "https://orcid.org/0000-0001-7641-4785"
+tags:
+  - "Delaunay triangulations"
+  - "Delaunay simplices"
+  - "positive definite quadratic forms"
 badges:
   - downloadable
   - collaborative

@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.14618076"
 title: "Dataset for Exhaustive generation of edge-girth-regular graphs"
 area:
   - combinatorics
+msc:
+  - "05C85"
+  - "05C38"
+  - "05C30"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,18 +19,25 @@ license: CC-BY-4.0
 size: 1700000
 is_compressed: true
 code_location: "https://github.com/JorikJooken/edgeGirthRegularGraphs"
+doi: 10.5281/zenodo.14618075
 start_date: 2025
 mirrors:
   - "https://github.com/JorikJooken/edgeGirthRegularGraphs"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Edge-girth-regular graphs found in the paper Exhaustive generation of edge-girth-regular graphs, in graph6 format with their parameters, together with the generation code."
 authors:
   - name: Jan Goedgebeur
     orcid: "https://orcid.org/0000-0001-8984-2463"
+    homepage: "https://people.cs.kuleuven.be/~jan.goedgebeur/"
   - name: Jorik Jooken
     orcid: "https://orcid.org/0000-0002-5256-1921"
+    homepage: "https://people.cs.kuleuven.be/~jorik.jooken/"
 companion_papers:
   - "2401.08271"
+tags:
+  - "egr graphs"
+  - "extremal graphs"
+  - "cycles"
 badges:
   - citable2
   - versioned

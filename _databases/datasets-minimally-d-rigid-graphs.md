@@ -5,6 +5,9 @@ title: "Dataset of minimally d-rigid graphs"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C25"
+  - "05C62"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,8 +17,9 @@ format:
 license: CC-BY-4.0
 size: 809400000
 is_compressed: true
+doi: 10.5281/zenodo.18548603
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Minimally d-rigid graphs for d = 1 to 25, for a small range of vertex counts per dimension
   as given in the file names (1-13 for d = 1, 2-12 for d = 2, 3-11 for d = 3, 4-11 for d = 4,
@@ -27,6 +31,10 @@ authors:
     orcid: "https://orcid.org/0000-0001-7421-8115"
 references:
   - doi: 10.5281/zenodo.18570095
+tags:
+  - "rigidity"
+  - "bar-and-joint frameworks"
+  - "Laman graphs"
 badges:
   - citable2
   - versioned

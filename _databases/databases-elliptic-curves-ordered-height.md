@@ -5,6 +5,8 @@ title: "Databases of elliptic curves ordered by height (BHKSSW)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G05"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,19 +18,34 @@ completeness: "All elliptic curves y^2 = x^3 + Ax + B over Q with naive height u
 related:
   - id: lmfdb
     relation: part of
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "All 238,764,310 elliptic curves over Q of naive height up to 2.7·10^10, with conductor, torsion, Tamagawa product, 2-Selmer rank, root number and rank."
 authors:
   - name: Jennifer S. Balakrishnan
+    homepage: "https://math.bu.edu/people/jbala/"
+    orcid: "https://orcid.org/0000-0002-1145-8215"
   - name: Wei Ho
   - name: Nathan Kaplan
+    homepage: "https://webapps.math.uci.edu/~nckaplan/"
+    orcid: "https://orcid.org/0000-0001-5305-983X"
   - name: Simon Spicer
   - name: William Stein
+    homepage: "https://wstein.org/"
+    orcid: "https://orcid.org/0000-0002-6544-584X"
   - name: James Weigandt
 companion_papers:
   - "1602.01894"
 references:
   - url: "https://wstein.org/papers/2016-height/"
+tags:
+  - "naive height"
+  - "Selmer groups"
+  - "2-Selmer rank"
+  - "rank distribution"
+  - "conductor"
+  - "root number"
+  - "Tamagawa product"
+  - "torsion"
 badges:
   - downloadable2
   - content_documentation2

@@ -5,6 +5,10 @@ title: "Database of modular data for pointed fusion categories"
 area:
   - quantum algebra
   - representation theory
+msc:
+  - "18M15"
+  - "16T99"
+  - "81R50"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,9 +17,10 @@ software:
   - GAP
 format:
   - GAP
+license: "none"
 start_date: 2017
 end_date: 2019
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The companion paper's abstract states that the database contains the modular data of the
   Drinfeld center of every Morita equivalence class of pointed fusion categories of dimension less
@@ -26,12 +31,23 @@ completeness: >
 short_description: "S and T matrices (modular data) of the Drinfeld centers Z(Vec_G^ω) of pointed fusion categories of small dimension, as GAP files."
 authors:
   - name: Angus Gruen
+    orcid: "https://orcid.org/0000-0003-0284-009X"
   - name: Scott Morrison
     homepage: "https://tqft.net/"
+    orcid: "https://orcid.org/0000-0003-4918-4552"
 companion_papers:
   - "1808.05060"
 references:
   - url: "https://tqft.net/web/research/students/AngusGruen/thesis.pdf"
+tags:
+  - "Drinfeld center"
+  - "Drinfeld double"
+  - "modular tensor categories"
+  - "S and T matrices"
+  - "twisted quantum double"
+  - "Morita equivalence"
+  - "3-cocycles"
+  - "quasi-Hopf algebra"
 badges:
   - downloadable
   - content_documentation2

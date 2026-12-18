@@ -5,6 +5,10 @@ title: "Database of known classes of quadratic APN functions (n = 8, 10)"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94D10"
+  - "94A60"
+  - "11T71"
 kind: dataset
 compiled_by:
   - curated
@@ -13,6 +17,7 @@ access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 5813677
 num_datasets: 2
 code_location: "https://github.com/peacker/quadratic-apn-classes-n8-n10/tree/main/tools"
@@ -20,9 +25,20 @@ start_date: 2026
 related:
   - id: millions-inequivalent-quadratic-apn-functions-eight
     relation: derived from
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "The classes of quadratic APN functions found in the listed sources: 5,813,648 for n = 8 and 29 for n = 10. It is not a claim that these are all classes."
 short_description: "The known CCZ classes of quadratic APN functions on F_2^8 (5,813,648) and F_2^10 (29), with a CCZ-invariant key, the invariant M, a test for equivalence to a permutation, and the sources of each class."
+references:
+  - url: "https://eprint.iacr.org/2026/3106"
+  - url: "https://eprint.iacr.org/2026/2800"
+tags:
+  - "almost perfect nonlinear"
+  - "CCZ-equivalence"
+  - "EA-equivalence"
+  - "big APN problem"
+  - "vectorial Boolean functions"
+  - "Walsh spectrum"
+  - "ortho-derivative"
 badges:
   - has_labels
   - downloadable3

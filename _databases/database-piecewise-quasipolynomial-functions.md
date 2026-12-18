@@ -5,6 +5,10 @@ title: "Database of piecewise quasipolynomial functions"
 area:
   - representation theory
   - combinatorics
+msc:
+  - "05E10"
+  - "20C30"
+  - "05E05"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,14 +19,25 @@ software:
   - SageMath
 license: CC-BY-4.0
 num_datasets: 10
+doi: 10.5281/zenodo.15375088
+version: "0.3.0"
+version_date: 2025-06-04
+changelog: "https://zenodo.org/search?q=parent.id:15375088&f=allversions:true"
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Fans and quasipolynomials on maximal cells describing small Kronecker, Littlewood-Richardson and plethysm coefficient functions."
 authors:
   - name: Emmanuel Briand
     orcid: "https://orcid.org/0000-0003-4602-1213"
+    homepage: "http://emmanuel.jean.briand.free.fr/"
 companion_papers:
   - "10.46298/dmtcs.2735"
+tags:
+  - "Kronecker coefficients"
+  - "Littlewood-Richardson coefficients"
+  - "plethysm coefficients"
+  - "symmetric functions"
+  - "fans"
 badges:
   - citable2
   - versioned

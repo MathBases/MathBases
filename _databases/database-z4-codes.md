@@ -5,20 +5,35 @@ title: "Database of Z4 Codes"
 area:
   - information theory
   - combinatorics
+msc:
+  - "94B05"
+  - "94B15"
 kind: record table
 compiled_by: curated
 access:
   - search
+license: "none"
 searchable: true
 start_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Best known linear codes over Z4 by length and type, searchable by n, k1 and k2."
+contact_email: "aydinn@kenyon.edu"
 authors:
   - name: Nuh Aydin
+    homepage: "https://www2.kenyon.edu/Depts/Math/Aydin/"
+    orcid: "https://orcid.org/0000-0002-5618-2427"
   - name: Tsvetan Asamov
+    orcid: "https://orcid.org/0000-0002-7556-1350"
 companion_papers:
   - "1505.03406"
   - "2208.06832"
+tags:
+  - "quaternary codes"
+  - "linear codes"
+  - "best known codes"
+  - "cyclic codes"
+  - "quasi-cyclic codes"
+  - "quasi-twisted codes"
 badges:
   - content_documentation
   - provenance

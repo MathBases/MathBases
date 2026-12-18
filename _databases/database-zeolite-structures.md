@@ -5,6 +5,9 @@ title: Database of Zeolite Structures
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "74E15"
+  - "52C22"
 compiled_by: curated
 access:
   - search
@@ -13,15 +16,29 @@ license: other
 license_note: "Data are copyright protected but free for private and research use; they may not be sold or included in a commercially distributed package without written consent."
 num_objects: 272
 start_date: 1996
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "All zeolite framework types approved by the Structure Commission of the International Zeolite Association, with framework topology, drawings, crystallographic data and searches by rings, vertex symbols and building units."
+contact_email: "chbaerlo@retired.ethz.ch"
 authors:
   - name: Christian Baerlocher
+    orcid: "https://orcid.org/0000-0002-2427-0692"
   - name: Darren Brouwer
+    homepage: "https://www.redeemer.ca/our-faculty/dr-darren-brouwer/"
   - name: Bernd Marler
+    orcid: "https://orcid.org/0000-0003-3769-3595"
   - name: Lynne B. McCusker
+    orcid: "https://orcid.org/0000-0003-0074-1733"
 references:
   - url: "https://www.iza-structure.org/DatabaseHistory.php"
+tags:
+  - "framework types"
+  - "IZA"
+  - "vertex symbols"
+  - "composite building units"
+  - "natural tilings"
+  - "4-connected nets"
+  - "powder diffraction"
+  - "crystal structures"
 badges:
   - citable
   - has_labels

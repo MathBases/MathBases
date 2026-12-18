@@ -4,12 +4,18 @@ location: "http://ddmf.msr-inria.inria.fr/"
 title: "DDMF: Dynamic Dictionary of Mathematical Functions"
 area:
   - classical analysis and ODEs
+msc:
+  - "33F05"
+  - "68W30"
+  - "33E30"
 kind: tool
 compiled_by: computed
 software:
   - Maple
 format:
   - HTML
+version: "1.9.1"
+version_date: 2013-05
 start_date: 2008
 end_date: 2013
 accessible: false
@@ -20,14 +26,32 @@ short_description: "Web site of computer-generated pages on elementary and speci
 authors:
   - name: Alexandre Benoit
   - name: Frédéric Chyzak
+    homepage: "https://mathexp.eu/chyzak/"
+    orcid: "https://orcid.org/0000-0003-3114-1191"
   - name: Alexis Darrasse
   - name: Stefan Gerhold
+    homepage: "https://fam.tuwien.ac.at/~sgerhold/"
+    orcid: "https://orcid.org/0000-0002-4172-3956"
   - name: Thomas Grégoire
   - name: Christoph Koutschan
+    homepage: "http://www.koutschan.de/"
+    orcid: "https://orcid.org/0000-0003-1135-3082"
   - name: Marc Mezzarobba
+    homepage: "https://marc.mezzarobba.net/"
   - name: Bruno Salvy
+    homepage: "https://perso.ens-lyon.fr/bruno.salvy/"
+    orcid: "https://orcid.org/0000-0002-4313-0679"
 companion_papers:
   - "10.1007/978-3-642-15582-6_7"
+tags:
+  - "special functions"
+  - "linear differential equations"
+  - "D-finite functions"
+  - "asymptotic expansions"
+  - "Chebyshev expansions"
+  - "Bessel functions"
+  - "Airy functions"
+  - "elliptic integrals"
 badges:
   - versioned2
   - has_code

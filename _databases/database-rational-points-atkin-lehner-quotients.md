@@ -5,6 +5,9 @@ title: "ShimDB: rational points on Atkin-Lehner quotients of Shimura curves"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G05"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,19 +16,28 @@ software:
   - Magma
 format:
   - Magma
+license: "none"
 num_objects: 424
+version: "2"
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Atkin-Lehner quotients of the Shimura curves X_0(D,N) that are geometrically hyperelliptic, with their
   rational points when finite.
 short_description: "Magma files with defining equations of the geometrically hyperelliptic Atkin-Lehner quotients of Shimura curves X_0(D,N), their maps from the top curve, and their rational points when finite."
 authors:
   - name: Oana Padurariu
+    homepage: "https://sites.google.com/view/oanapadurariu/home"
+    orcid: "https://orcid.org/0000-0003-2616-4639"
   - name: Ciaran Schembri
     homepage: "https://ciaran-schembri.github.io/"
 companion_papers:
   - "2212.04553"
+tags:
+  - "hyperelliptic curves"
+  - "quaternion algebras"
+  - "Hasse principle"
+  - "X_0(D,N)"
 badges:
   - versioned
   - has_labels

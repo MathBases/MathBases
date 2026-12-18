@@ -4,21 +4,37 @@ location: "http://www.algorithm.uni-bayreuth.de/en/research/discreta/disc_databa
 title: "DISCRETA database of t-designs"
 area:
   - combinatorics
+msc:
+  - "05B05"
+  - "05E18"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_objects: 12802
 end_date: 2009
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Parameter sets of simple t-designs with t from 3 to 9 constructed with prescribed automorphism groups by the DISCRETA project, with a table of parameters of large sets of t-designs."
 authors:
   - name: Anton Betten
+    orcid: "https://orcid.org/0000-0003-0194-0777"
   - name: Evi Haberberger
+    homepage: "http://www.mathe2.uni-bayreuth.de/evi/"
   - name: Reinhard Laue
+    homepage: "http://www.mathe2.uni-bayreuth.de/people/laue.html"
   - name: Alfred Wassermann
+    homepage: "https://btmdx1.mat.uni-bayreuth.de/~alfred/home/"
+    orcid: "https://orcid.org/0000-0001-5946-668X"
 references:
   - url: "http://www.algorithm.uni-bayreuth.de/en/research/discreta/genealogy.pdf"
+  - doi: "10.1002/1520-6610(2001)9:1<40::AID-JCD4>3.0.CO;2-0"
+tags:
+  - "block designs"
+  - "large sets"
+  - "prescribed automorphism group"
+  - "Kramer-Mesner"
+  - "design parameters"
 badges:
   - provenance
 ---

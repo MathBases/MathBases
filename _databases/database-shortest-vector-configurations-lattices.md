@@ -5,6 +5,9 @@ title: Database of shortest vectors of lattices
 area:
   - number theory
   - metric geometry
+msc:
+  - "11H55"
+  - "11H06"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,11 +16,16 @@ software:
   - GAP
 format:
   - GAP
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "GAP files of configurations of shortest vectors of lattices, indexed by dimension (2 to 11) and rank."
 authors:
   - name: Mathieu Dutour Sikirić
     homepage: "https://mathieudutsik.github.io/"
+    orcid: "https://orcid.org/0000-0001-7641-4785"
+tags:
+  - "minimal vectors"
+  - "shortest vector configurations"
 badges:
   - downloadable
   - collaborative

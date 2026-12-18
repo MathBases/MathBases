@@ -5,14 +5,20 @@ title: "Dataset of small lattice polytopes"
 area:
   - combinatorics
   - algebraic geometry
+msc:
+  - "52B20"
+  - "52B11"
+  - "14M25"
 compiled_by: computed
 access:
   - download
 license: CC-BY-4.0
 size: 207100000
 is_compressed: true
+version: "1.0.0"
+version_date: 2020-03-09
 start_date: 2020
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Lattice polytopes up to unimodular equivalence of dimension 2 to 6 up to volume 50, 36, 24, 20 and 16 respectively; smooth polytopes with the same bounds; simplices up to volume 1000 in dimensions 2 and 3 and to 24, 20, 16 in dimensions 4 to 6."
 short_description: "Complete lists of lattice polytopes, lattice simplices and smooth lattice polytopes of dimension 2 to 6 up to bounded volume, from Balletti's enumeration of lattice polytopes by volume."
 authors:
@@ -20,6 +26,12 @@ authors:
     orcid: "https://orcid.org/0000-0002-0536-0027"
 companion_papers:
   - "1811.03357"
+tags:
+  - "lattice simplices"
+  - "smooth polytopes"
+  - "unimodular equivalence"
+  - "volume"
+  - "toric varieties"
 badges:
   - citable
   - versioned

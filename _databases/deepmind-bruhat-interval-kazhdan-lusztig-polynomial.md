@@ -5,6 +5,10 @@ title: "DeepMind Bruhat interval and Kazhdan-Lusztig polynomial data for S_9"
 area:
   - representation theory
   - combinatorics
+msc:
+  - "20F55"
+  - "20C08"
+  - "05E10"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,19 +23,30 @@ size: 1542975251
 start_date: 2021
 end_date: 2021
 code_location: "https://github.com/google-deepmind/mathematics_conjectures"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Bruhat intervals in the symmetric group S_9 as graphs, with their Kazhdan-Lusztig polynomials, released with DeepMind's work on the combinatorial invariance conjecture."
 authors:
   - name: Charles Blundell
+    homepage: "https://www.gatsby.ucl.ac.uk/~ucgtcbl/"
   - name: Lars Buesing
+    orcid: "https://orcid.org/0000-0002-3258-3728"
   - name: Alex Davies
   - name: Petar Veličković
+    homepage: "https://petar-v.com/"
+    orcid: "https://orcid.org/0000-0002-2820-4692"
   - name: Geordie Williamson
+    orcid: "https://orcid.org/0000-0003-3672-5284"
 companion_papers:
   - "2111.15161"
   - "10.1038/s41586-021-04086-x"
-references:
-  - doi: 10.1090/ert/624
+tags:
+  - "combinatorial invariance conjecture"
+  - "symmetric group"
+  - "Bruhat graphs"
+  - "Coxeter groups"
+  - "Hecke algebras"
+  - "machine learning"
+  - "graph neural networks"
 badges:
   - downloadable2
   - has_license2

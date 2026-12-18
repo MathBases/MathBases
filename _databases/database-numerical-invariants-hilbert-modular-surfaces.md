@@ -5,43 +5,67 @@ title: "A database of basic numerical invariants of Hilbert modular surfaces"
 area:
   - algebraic geometry
   - number theory
+msc:
+  - "11F41"
+  - "14G35"
+  - "11-04"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 9034
 num_datasets: 4
 code_location: "https://github.com/edgarcosta/hilbertmodularforms"
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Hodge numbers, K^2, holomorphic Euler characteristic, possible Kodaira dimensions, cusp resolutions and Hilbert series of Hilbert modular surfaces for real quadratic fields and congruence subgroups Gamma_0(N)."
 authors:
   - name: Eran Assaf
-    homepage: "https://math.dartmouth.edu/~eassaf/"
+    homepage: "https://math.mit.edu/~eranasaf/"
+    orcid: "https://orcid.org/0000-0003-3591-6687"
   - name: Angelica Babei
-    homepage: "https://angelicababei.com/"
+    homepage: "https://profiles.howard.edu/angelica-babei"
+    orcid: "https://orcid.org/0000-0002-7259-1677"
   - name: Ben Breen
     homepage: "http://www.benbreenmath.com/"
   - name: Edgar Costa
     homepage: "https://edgarcosta.org"
+    orcid: "https://orcid.org/0000-0003-1367-7785"
   - name: Juanita Duque-Rosero
-    homepage: "https://math.dartmouth.edu/~jduque/"
+    homepage: "https://juanitaduquer.github.io/"
+    orcid: "https://orcid.org/0000-0002-2564-5767"
   - name: Aleksander Horawa
     homepage: "https://people.maths.ox.ac.uk/horawa/"
+    orcid: "https://orcid.org/0000-0002-1289-1336"
   - name: Jean Kieffer
     homepage: "https://scholar.harvard.edu/kieffer"
+    orcid: "https://orcid.org/0000-0002-9953-0137"
   - name: Avinash Kulkarni
     homepage: "https://math.dartmouth.edu/~akulkarn/"
+    orcid: "https://orcid.org/0000-0002-4567-0396"
   - name: Grant Molnar
     homepage: "https://www.grantmolnar.com/"
+    orcid: "https://orcid.org/0000-0001-9152-2477"
   - name: Sam Schiavone
-    homepage: "https://math.mit.edu/~sschiavo/"
+    homepage: "https://samschiavone.github.io/"
+    orcid: "https://orcid.org/0000-0003-2307-4291"
   - name: John Voight
-    homepage: "http://www.math.dartmouth.edu/~jvoight/"
+    homepage: "https://jvoight.github.io/"
+    orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
   - "2301.10302"
+tags:
+  - "Hodge numbers"
+  - "Kodaira dimension"
+  - "Hilbert series"
+  - "cusp resolution"
+  - "Hirzebruch-Jung continued fraction"
+  - "real quadratic fields"
+  - "arithmetic genus"
+  - "Hilbert modular forms"
 badges:
   - has_labels
   - downloadable2

@@ -5,6 +5,9 @@ title: Database on periodic triangulations
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C22"
+  - "52C07"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,14 +16,25 @@ software:
   - GAP
 format:
   - GAP
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "GAP data files on periodic triangulations of lattices in dimensions 4 and 5: triangulations, flips, C-types, centrally symmetric Delaunay polytopes and symmetry groups."
 authors:
   - name: Mathieu Dutour Sikirić
     homepage: "https://mathieudutsik.github.io/"
+    orcid: "https://orcid.org/0000-0001-7641-4785"
+companion_papers:
+  - "1810.10911"
 references:
   - url: "https://mathieudutsik.github.io/PeriodicTriangulation/index.html"
-  - arxiv: "1810.10911"
+tags:
+  - "Delaunay triangulations"
+  - "bistellar flips"
+  - "C-types"
+  - "Delaunay polytopes"
+  - "hypermetric inequalities"
+  - "non-regular triangulations"
+  - "tilings"
 badges:
   - downloadable
   - collaborative

@@ -28,6 +28,11 @@ badges:
 - content_documentation
 - schema
 - completeness_guarantee2
+badge_evidence:
+  cas_connection: "Each record gives the rotation group as ready-to-paste GAP and Magma finitely presented group code. https://www.abstract-polytopes.com/chiral/1800/664/1.html"
+  content_documentation: "States what the atlas contains: chiral polytopes by rank and by order of the regular cover's automorphism group. https://www.abstract-polytopes.com/chiral/"
+  schema: "Record pages identify the fields: regular cover, rank, Schlafli type, rotation group, face counts, facet, vertex figure. https://www.abstract-polytopes.com/chiral/1800/664/1.html"
+  completeness_guarantee: "Claims all chiral polytopes whose regular covers have automorphism group order at most 2000, excluding orders 1024 and 1536. https://www.abstract-polytopes.com/chiral/"
 ---
 
 Chiral polytopes whose regular covers have automorphism groups of order less than 2001, excluding 1024 and 1536

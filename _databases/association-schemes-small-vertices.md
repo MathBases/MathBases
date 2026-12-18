@@ -26,5 +26,14 @@ badges:
 - content_documentation
 - completeness_guarantee2
 - provenance2
+badge_evidence:
+  versioned: "Each list file carries its date (e.g. noncommutative list 2001 Aug 16, order-34 classification 2003 Oct 15). http://web.archive.org/web/20261107141909/http://math.shinshu-u.ac.jp/~hanaki/as/"
+  has_labels: "Schemes are numbered 'No. k' within each order file asNN. http://web.archive.org/web/2025id_/http://math.shinshu-u.ac.jp/~hanaki/as/data/as05"
+  downloadable: "One plain-text data file per order (5-34 and 38; a zip for order 31), all linked from the index page. http://math.shinshu-u.ac.jp/~hanaki/as/"
+  cas_connection: "Files are GAP-readable lists; site links GAP functions for association schemes with a how-to, and the AssociationSchemes GAP package. http://web.archive.org/web/20261107141909/http://math.shinshu-u.ac.jp/~hanaki/as/"
+  has_code: "Source of the classification program (cas140701.tgz) is linked from the page. http://web.archive.org/web/20261107141909/http://math.shinshu-u.ac.jp/~hanaki/as/"
+  content_documentation: "States the schemes are homogeneous coherent configurations and that thin schemes are omitted. http://web.archive.org/web/20261107141909/http://math.shinshu-u.ac.jp/~hanaki/as/"
+  completeness_guarantee: "Table states the classification for every order up to 34 and order 38, marks 35-37, 39, 40 unknown, excludes thin schemes, and lists the papers. http://web.archive.org/web/20261107141909/http://math.shinshu-u.ac.jp/~hanaki/as/"
+  provenance: "Methods stated per order: GAP plus a C program, with SRG, skew Hadamard and design classifications for orders 29, 31, 34 and 38. http://web.archive.org/web/20261107141909/http://math.shinshu-u.ac.jp/~hanaki/as/"
 ---
 

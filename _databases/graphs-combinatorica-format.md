@@ -29,6 +29,11 @@ badges:
 - content_documentation
 - completeness_guarantee
 - provenance
+badge_evidence:
+  downloadable: "Full collection as graphs.tar.gz plus individual Combinatorica .m files; the format is not documented on the page. https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/"
+  content_documentation: "The page describes each graph family offered and its vertex bounds. https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/"
+  completeness_guarantee: "The page states each family's vertex bounds and calls the files complete sets of unlabelled graphs. https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/"
+  provenance: "The page says the files were converted from Gordon Royle's graph data with software by King Larry Mak. https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/"
 ---
 
  * Biparite graphs on up to 10 vertices

@@ -24,5 +24,11 @@ badges:
 - schema
 - completeness_guarantee
 - provenance2
+badge_evidence:
+  downloadable: "Each topic page links its data files as plain text. https://users.monash.edu.au/~iwanless/data/MOLS/"
+  content_documentation: "Topic pages explain the objects (e.g. maximal MOLS, species representatives) and link the papers. https://users.monash.edu.au/~iwanless/data/MOLS/"
+  schema: "A shared latin squares format page is referenced, and the P1F page describes its line format. https://users.monash.edu.au/~iwanless/data/LSformat.html"
+  completeness_guarantee: "Scope is given per catalogue, e.g. exhaustive k-MOLS(n) for 1<k<n<=9 except n=9, k<=2, with limitations noted. https://users.monash.edu.au/~iwanless/data/MOLS/"
+  provenance: "Each topic page names the papers its data comes from. https://users.monash.edu.au/~iwanless/data/transversals/"
 ---
 

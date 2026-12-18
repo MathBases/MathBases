@@ -60,6 +60,16 @@ badges:
 - completeness_guarantee
 - provenance
 - collaborative
+badge_evidence:
+  citable: "About page gives a recommended reference with six named authors, the URL and ISSN 2335-2825. https://atlas.gregas.eu/about"
+  has_labels: "About page explains the Universal Graph Identifier (UGI), a string that uniquely identifies a graph and opens its page. https://atlas.gregas.eu/about"
+  downloadable: "Selected graphs can be exported as a ZIP of sparse6 files or a CSV table of their properties. https://atlas.gregas.eu/collections/1"
+  has_license: "Terms of use: text, graph data and properties are CC BY-NC-SA 3.0. https://atlas.gregas.eu/about"
+  content_documentation: "Each collection describes its graphs and its purpose. https://atlas.gregas.eu/collections/1"
+  schema: "The properties per collection (order, girth, diameter, ...) are named. https://atlas.gregas.eu/collections/1"
+  completeness_guarantee: "Collections state their scope, e.g. cubic symmetric graphs up to 2048 vertices. https://atlas.gregas.eu/collections"
+  provenance: "Collections such as the Foster census cite their sources. https://atlas.gregas.eu/collections/1"
+  collaborative: "About page invites new collections, says what data and format to send, and gives a contact address for contributions. https://atlas.gregas.eu/about"
 ---
 
 Encyclopedia of Graphs is an online encyclopedia of graph collections aiming to help researchers find and use data about different families of graphs.

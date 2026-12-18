@@ -35,5 +35,13 @@ badges:
 - content_documentation
 - provenance
 - collaborative
+badge_evidence:
+  citable: "Disclaimer page gives a recommended citation: page title, 'Geometric Explorations in Mathematics, by Chris van Tienhoven' and site URL. https://www.chrisvantienhoven.nl/footer/disclaimer/"
+  has_labels: "Entries have codes (QA-P1, QL-Tf1, ...) explained by a 'Naming Convention Overview'. https://www.chrisvantienhoven.nl/epg/n-geometry/quadri-figures/"
+  downloadable: "Mathematica notebooks of QA/QL/QG point functions and Cabri II macro zips by geometry type; the encyclopedia sections are PDF only. https://www.chrisvantienhoven.nl/epg/explore-epg/downloads/"
+  has_license: "Usage terms stated: non-commercial reuse with attribution; no redistribution of full articles or downloads without consent. https://www.chrisvantienhoven.nl/footer/disclaimer/"
+  content_documentation: "Explains the encyclopedia's objects (points, lines, curves, transformations of n-point/n-line figures) and its organisation. https://www.chrisvantienhoven.nl/epg/"
+  provenance: "Results come from QFG/QPG forum work with algebraic proofs and credited contributions; unattributed entries are the author's. https://www.chrisvantienhoven.nl/epg/"
+  collaborative: "Public QPG forum (groups.io list) and a contact page. https://www.chrisvantienhoven.nl/header/qpg-forum/"
 ---
 

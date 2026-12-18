@@ -34,4 +34,12 @@ badges:
 - provenance3
 - data_validation
 - collaborative
+badge_evidence:
+  has_labels: "IDs follow the Educational Times numbering with documented .5/.7 disambiguation and resolve to /problem?problem_id=N. https://woollymathematics.com/faq"
+  content_documentation: "About explains the collection of Educational Times problems (1848-1915) and the project's purpose. https://woollymathematics.com/about"
+  schema: "Records show number, author, issue, tags, solver and scans. https://woollymathematics.com/problem?problem_id=3127"
+  completeness_guarantee: "Scope (Educational Times 1848-1915 and MQ-only problems 18140-18769) is stated. https://woollymathematics.com/faq"
+  provenance: "Each record gives its journal volume and date with scans of the original page; indexing sources are described in the FAQ. https://woollymathematics.com/problem?problem_id=3127"
+  data_validation: "States all problem statements were checked and that checking of solutions and author data is ongoing. https://woollymathematics.com/faq"
+  collaborative: "About invites feedback and discoveries by email. https://woollymathematics.com/about"
 ---

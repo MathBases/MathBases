@@ -36,6 +36,13 @@ badges:
 - provenance
 - collaborative2
 
+badge_evidence:
+  citable: "The About page gives a BibTeX citation with authors (H.N. de Ridder et al.), title and URL. https://www.graphclasses.org/about.html"
+  downloadable: "The XML database is downloadable as a ZIP archive (the file Sage's update_db fetches), though the site does not link it. https://www.graphclasses.org/data.zip"
+  cas_connection: "SageMath's sage.graphs.isgci module returns GraphClass objects with inclusion tests and recognition from the ISGCI data. https://doc.sagemath.org/html/en/reference/graphs/sage/graphs/isgci.html"
+  content_documentation: "Each class page gives a precise definition with literature references; problems and parameters have their own pages. https://www.graphclasses.org/classes/gc_194.html"
+  provenance: "Results are drawn from the literature, and class pages cite references for inclusions and complexities. https://www.graphclasses.org/classes/gc_194.html"
+  collaborative: "The FAQ asks for errors and new results by email and states the criteria (refereed, or verifiable by the maintainers) for inclusion. https://www.graphclasses.org/faq.html"
 ---
 
 ISGCI is an encyclopaedia of graph classes with an accompanying java application that helps you to research what's known about particular graph classes. You can:

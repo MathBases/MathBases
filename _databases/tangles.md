@@ -33,6 +33,9 @@ tags:
 badges:
 - has_code2
 - provenance
+badge_evidence:
+  has_code: "Classification code (classify(N)) is public on GitHub under GPL-3.0, linked from the companion paper. https://github.com/baaagr/Classification_of_algebraic_tangles"
+  provenance: "The companion paper describes the classification that produced the data. https://arxiv.org/abs/2504.06901"
 ---
 
 This database contains algebraic tangles and their symmetry groups with up to 14 crossings. 

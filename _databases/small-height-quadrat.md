@@ -34,6 +34,13 @@ badges:
 - completeness_guarantee
 - provenance
 - data_validation
+badge_evidence:
+  downloadable: "RAW_DATA (2.9 MB plain text) is the union of all files, with per-period files and the Small file alongside. https://rlbenedetto.people.amherst.edu/quadratdata/RAW_DATA"
+  content_documentation: "Explains the pairs (x,f), their normalisation to triples (x3,x4,x5), the height bound and what 'small' canonical height means. https://rlbenedetto.people.amherst.edu/quadratdata/"
+  schema: "'Reading the data files' explains each line of an entry (map, orbit, hhat, h(phi), ratio) with sample entries. https://rlbenedetto.people.amherst.edu/quadratdata/"
+  completeness_guarantee: "Scope: triples of height below log(100) with preperiodic orbit length >=6 or height ratio <=0.002; period 2 length 6 omitted. https://rlbenedetto.people.amherst.edu/quadratdata/"
+  provenance: "Data comes from a 2011 REU search with further computations in Spring 2013; heights are PARI output. https://rlbenedetto.people.amherst.edu/quadratdata/"
+  data_validation: "States that hhat(inf) and the height ratio are reliable only to four or five decimal places. https://rlbenedetto.people.amherst.edu/quadratdata/"
 ---
 
 The database contains pairs (x,f) where f is a quadratic rational function and x is preperiodic point in P^1(Q) under the iteration of f with a forward orbit of length at least 6, or non-preperiodic but of particularly small canonical height with respect to f.

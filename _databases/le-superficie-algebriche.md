@@ -40,6 +40,15 @@ badges:
 - collaborative2
 area:
 - algebraic geometry
+badge_evidence:
+  citable: "CITATION.cff (type dataset) names Belmans and Commelin, title, URL and version 1.0.0. https://github.com/superficie/superficie-algebriche/blob/master/CITATION.cff"
+  versioned: "CITATION.cff gives version 1.0.0, released 2026-07-10, with immutable git revisions. https://github.com/superficie/superficie-algebriche"
+  downloadable: "All surface data is in one JavaScript source file in the public repository; the format is not documented. https://raw.githubusercontent.com/superficie/superficie-algebriche/master/static/js/surfaces.js"
+  has_license: "CITATION.cff describes the dataset (type: dataset) under CC-BY-4.0; the repository's Unlicense covers its software. https://github.com/superficie/superficie-algebriche/blob/master/CITATION.cff"
+  has_code: "static/js/surfaces.js derives Hodge, Chern and Betti numbers, Euler characteristic, arithmetic genus and signature from the invariants; Unlicense. https://github.com/superficie/superficie-algebriche/blob/master/static/js/surfaces.js"
+  content_documentation: "Each invariant is defined with formulas (Hodge diamond, Betti numbers, chi, tau, chi(T_S), ...). https://superficie.info"
+  provenance: "Surface records carry MR references to the literature. https://raw.githubusercontent.com/superficie/superficie-algebriche/master/static/js/surfaces.js"
+  collaborative: "Site takes bug reports via GitHub issues and invites surface data contributions through GitHub. https://superficie.info"
 ---
 
 This database visualizes the classification of minimal smooth compact complex algebraic surfaces.

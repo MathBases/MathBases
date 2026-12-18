@@ -39,6 +39,15 @@ badges:
 - completeness_guarantee2
 - provenance2
 - data_validation
+badge_evidence:
+  citable: "Each census names its authors and the papers to cite. https://graphsym.net/"
+  downloadable: "Bulk zip and tar archives per census in sparse6, graph6, CSV and Magma formats. https://graphsym.net/"
+  cas_connection: "The GraphSym GAP package (GPL, GAP >= 4.12.2) provides the graphs inside GAP; Magma loader files are given for several censuses. https://rhysje00.github.io/graphsym"
+  content_documentation: "Each census is defined by symmetry type and valence, with a precise journal reference. https://graphsym.net/"
+  schema: "READMEs give the column meanings of the census CSV files. https://users.fmf.uni-lj.si/potocnik/RotaryMaps/Census-RotaryMaps-README.txt"
+  completeness_guarantee: "States the exact complete range per census with exceptions, e.g. 2-arc-transitive tetravalent complete up to 727 vertices, LAT{3,4} up to 350. https://graphsym.net/"
+  provenance: "Each census names its authors, source papers and software, in places with versions (GAP 4.16.1, nauty 2.9.3). https://graphsym.net/"
+  data_validation: "The edge-transitive graphs were computed independently with GAP and nauty and agree with the Conder-Verret census; Hamiltonicity checked by nauty. https://graphsym.net/"
 ---
 
  * Census of cubic vertex-transitive graphs on up to 1280 vertices

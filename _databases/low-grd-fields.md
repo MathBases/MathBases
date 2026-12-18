@@ -33,6 +33,11 @@ badges:
 - content_documentation
 - completeness_guarantee2
 - provenance2
+badge_evidence:
+  downloadable: "Per-group PARI/GP polynomial files are downloadable; no bulk archive. https://hobbes.la.asu.edu/courses/low-grd/src/2/c2.pols"
+  content_documentation: "Explains that the tables list number fields with small Galois root discriminant, sorted by Galois group, with the source paper linked. https://hobbes.la.asu.edu/lowgrd/"
+  completeness_guarantee: "Each table is flagged C (complete), L (likely complete) or <B (complete below GRD B); e.g. the degree-7 T5 and T6 tables are complete below GRD 39.52. https://hobbes.la.asu.edu/lowgrd/"
+  provenance: "Credits name the source of each group of tables: Jones-Roberts paper, Wallington's certified and added tables, Bosman's SL2(16) field. https://hobbes.la.asu.edu/lowgrd/"
 ---
 
 Tables of number fields with small Galois root discriminant, organized by Galois group, giving defining polynomials and discriminant data. Not all of these fields appear in the LMFDB.

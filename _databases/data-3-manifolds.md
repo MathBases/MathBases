@@ -38,12 +38,19 @@ tags:
   - hyperbolic geometry
 completeness: "Complete list of closed orientable irreducible 3-manifolds of Matveev complexity at most 9, and of orientable hyperbolic 3-manifolds with non-empty compact totally geodesic boundary of complexity 3 or 4; in the latter census duplicates were removed numerically, so its distinctness is experimental."
 badges:
-- downloadable2
+- downloadable
 - has_code
 - content_documentation2
 - schema
 - completeness_guarantee2
 - provenance2
+badge_evidence:
+  downloadable: "Chain-link fillings as a text file and the hyperbolic-with-boundary census as SnapPea .snp files; the closed census is PostScript only. https://people.dm.unipi.it/petronio/files/3D/Geo_Bd/geo_bd_census.html"
+  has_code: "The program that generated the census is public as a tar archive linked from the census page. https://people.dm.unipi.it/petronio/files/3D/c9/list_manifolds.tar"
+  content_documentation: "Table conventions (Seifert notation, fibre parameters, gluing matrices, bricks) are defined, with precise references to the papers. https://people.dm.unipi.it/petronio/files/3D/c9/c9_census.html"
+  schema: "Census pages list the invariants recorded, and a format page describes the .snp files. https://people.dm.unipi.it/petronio/files/3D/Geo_Bd/geo_bd_census.html"
+  completeness_guarantee: "States the exact classes covered (closed orientable irreducible, complexity <= 9; hyperbolic with geodesic boundary, complexity 3-4) and cites the papers. https://people.dm.unipi.it/petronio/data.html"
+  provenance: "Each census is tied to its own paper and generating program. https://people.dm.unipi.it/petronio/data.html"
 ---
 
 Two downloadable censuses: the Martelli-Petronio classification of closed, orientable, irreducible 3-manifolds of Matveev complexity at most 9, with a description of the geometry of each manifold and the computer program generating the list, and the Frigerio-Martelli-Petronio classification of orientable finite-volume hyperbolic 3-manifolds with non-empty compact totally geodesic boundary triangulated by 3 or 4 but no fewer tetrahedra, given in SnapPea format with geometric invariants.

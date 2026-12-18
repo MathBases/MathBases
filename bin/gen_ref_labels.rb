@@ -29,8 +29,13 @@ def ref_keys(fm)
   end
 end
 
+# A problem with one paper's record (4xx, unreadable metadata), as opposed to
+# doi.org being unreachable or failing.
+class RecordError < StandardError; end
+
 def csl(key)
-  doi = key.start_with?('arxiv:') ? "10.48550/arXiv.#{key.delete_prefix('arxiv:')}" : key.delete_prefix('doi:')
+  # arXiv mints one DOI per article, shared by all its versions.
+  doi = key.start_with?('arxiv:') ? "10.48550/arXiv.#{key.delete_prefix('arxiv:').sub(/v\d+\z/, '')}" : key.delete_prefix('doi:')
   uri = URI("https://doi.org/#{doi}")
   5.times do
     res = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 10, read_timeout: 20) do |http|
@@ -39,7 +44,14 @@ def csl(key)
       req['User-Agent'] = 'MathBases-ref-labels (https://mathbases.org)'
       http.request(req)
     end
-    return JSON.parse(res.body) if res.is_a?(Net::HTTPSuccess)
+    if res.is_a?(Net::HTTPSuccess)
+      begin
+        return JSON.parse(res.body)
+      rescue JSON::ParserError => e
+        raise RecordError, "unreadable metadata: #{e.message}"
+      end
+    end
+    raise RecordError, "HTTP #{res.code}" if res.is_a?(Net::HTTPClientError)
     raise "HTTP #{res.code}" unless res.is_a?(Net::HTTPRedirection)
 
     uri = URI.join(uri.to_s, res['location'])
@@ -95,7 +107,8 @@ end.uniq
 failed = []
 streak = 0
 (wanted - labels.keys).each do |key|
-  # Three failures in a row means doi.org is unreachable; don't wait out every timeout.
+  # Three network or server failures in a row means doi.org is unreachable;
+  # don't wait out every timeout. A bad record doesn't count towards this.
   if streak >= 3
     failed << key
     next
@@ -105,6 +118,9 @@ streak = 0
   yr = year(c)
   labels[key] = { 'label' => alpha(Array(c['author']), yr), 'cite' => citation(c, yr) }
   streak = 0
+rescue RecordError => e
+  failed << key
+  warn "gen_ref_labels: #{key}: #{e.message}"
 rescue StandardError => e
   failed << key
   streak += 1

@@ -100,8 +100,17 @@ h1, h2 {
    masthead's 1280px content box once the window is wide enough for both. */
 .index-page #main { max-width: none; margin-top: 0; padding: 0; }
 .index-page .page__footer { margin-top: 0; }
+.index-page { --panel-width: 250px; }
+/* The logo sits just right of the panel at every width, at the list's narrowest
+   offset; the nav's right end keeps the 1280px content box. */
+@media (min-width: 901px) {
+  .index-page .masthead__inner-wrap {
+    max-width: none;
+    padding-left: calc(var(--panel-width) + 2em);
+    padding-right: max(1em, calc(50% - 640px + 1em));
+  }
+}
 .facet-layout {
-  --panel-width: 250px;
   display: grid;
   grid-template-columns:
     var(--panel-width)

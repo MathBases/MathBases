@@ -119,7 +119,7 @@
 
     // Evidence notes are plain text; make the URLs in them links.
     document.querySelectorAll('.ds-badge-evidence').forEach(function (note) {
-        var parts = note.textContent.split(/(https?:\/\/[^\s<>"]+[^\s<>".,;:)])/);
+        var parts = window.mbSplitUrls(note.textContent);
         if (parts.length < 2) { return; }
         note.textContent = '';
         parts.forEach(function (part, i) {

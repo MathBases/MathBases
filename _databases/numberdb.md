@@ -49,7 +49,7 @@ badge_evidence:
   has_license: "Data CC BY-SA 4.0. https://numberdb.org/help"
   has_code: "Website/database builder public on GitHub under GPL-3.0. https://github.com/numberdb/numberdb-website"
   content_documentation: "Each table carries a Definition and Parameters section in its YAML. https://numberdb.org/help"
-  schema: "YAML table format documented, values as text, '?' uncertainty convention, unknown keys refused. https://numberdb.org/help"
+  schema: "YAML table format documented, values as text, '?' uncertainty convention, unknown entry fields preserved, likely misspellings of known keys rejected. https://numberdb.org/help"
   provenance: "Sources (e.g. Wikipedia links) and upload provenance headers recorded; not shown per table here. https://numberdb.org/help"
   data_validation: "Per-table rigour labels, verify() and /api/table/<tid>/audit checks; ~18 tables independently recomputed. https://numberdb.org/help"
   collaborative: "Drafts reviewed by a board before publishing; every edit attributed; contributors list. https://numberdb.org/help"

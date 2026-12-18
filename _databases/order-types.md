@@ -39,7 +39,7 @@ badges:
 - completeness_guarantee2
 - provenance
 badge_evidence:
-  has_labels: "Sets are stored in a documented canonical order (sorted by minimal lambda-matrix), so the index in the file identifies each order type."
+  has_labels: "Sets are stored in a documented canonical order (by minimal lambda-matrix), so the index in the file identifies each order type. http://web.archive.org/web/2026id_/http://www.ist.tugraz.at/staff/aichholzer/research/rp/triangulations/ordertypes/readme.txt"
   downloadable: "Files for n<=10 downloadable; n=11 (96 GB) only on request. http://web.archive.org/web/20261005043727/http://www.ist.tugraz.at/staff/aichholzer/research/rp/triangulations/ordertypes/"
   has_license: "Free for non-commercial, non-governmental and non-military purposes. http://web.archive.org/web/20261005043727/http://www.ist.tugraz.at/staff/aichholzer/research/rp/triangulations/ordertypes/"
   content_documentation: "readme defines order types, general position, one representative per reflection pair; properties in applications.txt and papers. http://web.archive.org/web/2026id_/http://www.ist.tugraz.at/staff/aichholzer/research/rp/triangulations/ordertypes/readme.txt"

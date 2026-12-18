@@ -4,6 +4,10 @@ location: "https://doi.org/10.5281/zenodo.23546913"
 title: "Programs and data for \"Imaginary quadratic fields of class number at most 3000\""
 area:
   - number theory
+msc:
+  - "11R29"
+  - "11R11"
+  - "11Y40"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,7 +18,7 @@ num_objects: 36993853
 size: 319400000
 is_compressed: true
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 36,993,853 fundamental discriminants -1.98*10^10 < D < 0 with class number h(D) <= 3000. Assuming
   Kimura's bound (K) for real zeros of Dirichlet L-functions, these are all the imaginary quadratic fields
@@ -22,12 +26,22 @@ completeness: >
 related:
   - id: imaginary-quadratic-fields-class-number-most-2
     relation: overlaps
+doi: 10.5281/zenodo.23251366
+version: "v3"
+version_date: 2026-10-21
+changelog: "https://zenodo.org/records/23546913"
 short_description: "The 36,993,853 pairs (D, h(D)) of fundamental discriminants -1.98*10^10 < D < 0 with class number at most 3000, complete under a stated hypothesis on real zeros of Dirichlet L-functions, with the programs that produce and check them."
 authors:
   - name: Manvir Jaswal
     orcid: "https://orcid.org/0009-0001-2880-9528"
 companion_papers:
   - "10.5281/zenodo.23547020"
+tags:
+  - "class number problem"
+  - "Siegel zeros"
+  - "binary quadratic forms"
+  - "fundamental discriminants"
+  - "zero-free regions"
 badges:
   - citable2
   - versioned2

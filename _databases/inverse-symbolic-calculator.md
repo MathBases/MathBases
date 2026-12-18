@@ -5,6 +5,8 @@ title: "Inverse Symbolic Calculator"
 area:
   - number theory
   - general mathematics
+msc:
+  - "11Y60"
 kind: tool
 compiled_by: computed
 accessible: false
@@ -12,6 +14,17 @@ mirrors:
   - "https://web.archive.org/web/20250819021911/https://wayback.cecm.sfu.ca/projects/ISC/ISCmain.html"
 last_checked: 2026-12-17
 short_description: "CECM's web service for identifying a real constant from its decimal digits, by table lookup and integer-relation algorithms."
+authors:
+  - name: "Simon Plouffe"
+    homepage: "http://www.plouffe.fr/"
+  - name: "Adam Van Tuyl"
+  - name: "Paul Irvine"
+tags:
+  - "constant recognition"
+  - "integer relation algorithms"
+  - "mathematical constants"
+  - "real numbers"
+  - "ISC"
 badges:
   - content_documentation
 ---

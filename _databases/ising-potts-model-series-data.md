@@ -5,18 +5,31 @@ title: Ising and Potts model series data (Jensen)
 area:
   - mathematical physics
   - combinatorics
+msc:
+  - "82B20"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 56
 start_date: 2022
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Series expansions of the partition function, magnetization, specific heat and susceptibility for spin-S Ising models and q-state Potts models."
 authors:
   - name: Iwan Jensen
+    orcid: "https://orcid.org/0000-0001-6618-8470"
+tags:
+  - "susceptibility"
+  - "magnetization"
+  - "specific heat"
+  - "partition function"
+  - "kagome lattice"
+  - "triangular lattice"
+  - "square lattice"
+  - "hexagonal lattice"
 badges:
   - downloadable2
   - collaborative

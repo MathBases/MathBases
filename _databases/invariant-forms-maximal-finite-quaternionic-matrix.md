@@ -6,6 +6,10 @@ area:
   - number theory
   - group theory
   - rings and algebras
+msc:
+  - "20H25"
+  - "11R52"
+  - "11E39"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,14 +18,22 @@ format:
   - Magma
 software:
   - Magma
+license: "none"
 related:
   - id: magma-database-finite-quaternionic-matrix-groups
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma-readable invariant Hermitian forms of the absolutely irreducible maximal finite subgroups of GL(n,D) for definite quaternion algebras D, one file per degree and algebra."
 authors:
   - name: Gabriele Nebe
     homepage: "https://www.math.rwth-aachen.de/~Gabriele.Nebe/"
+    orcid: "https://orcid.org/0000-0002-5297-5542"
+companion_papers:
+  - "10.1090/S1088-4165-98-00011-9"
+tags:
+  - "quaternion algebras"
+  - "Hermitian lattices"
+  - "Hermitian forms"
 badges:
   - downloadable2
   - cas_connection

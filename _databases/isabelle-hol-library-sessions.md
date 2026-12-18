@@ -5,6 +5,10 @@ title: "Isabelle/HOL library sessions"
 area:
   - logic
   - general mathematics
+msc:
+  - "03B35"
+  - "68V20"
+  - "68V15"
 kind: collection
 compiled_by: curated
 access:
@@ -17,10 +21,18 @@ verification: formally verified
 license: other
 license_note: "The Isabelle distribution is released under a conglomerate of open-source licenses; the main code base is under BSD-style terms."
 num_datasets: 86
+version: "Isabelle2026"
+version_date: 2026-10
+changelog: "https://isabelle.in.tum.de/dist/Isabelle2026/doc/NEWS.html"
 mirrors:
   - "https://www.cl.cam.ac.uk/research/hvg/Isabelle/dist/library/HOL/index.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Browsable HTML presentation of the 86 Isabelle/HOL sessions shipped with the Isabelle distribution, from analysis and algebra to examples."
+tags:
+  - "proof assistant"
+  - "higher-order logic"
+  - "formal proofs"
+  - "interactive theorem proving"
 badges:
   - versioned
   - downloadable

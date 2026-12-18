@@ -4,15 +4,23 @@ location: "https://web.math.pmf.unizg.hr/~duje/tors/generic.html"
 title: "Infinite families of elliptic curves with high rank and prescribed torsion (Dujella)"
 area:
   - number theory
+msc:
+  - "11G05"
 kind: record table
 compiled_by: curated
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Best known lower bounds, for each torsion group allowed over Q, for the generic rank of elliptic curves over Q(t) and for the limsup of ranks over Q."
 authors:
   - name: Andrej Dujella
     homepage: "https://web.math.pmf.unizg.hr/~duje/"
+    orcid: "https://orcid.org/0000-0001-6867-5811"
+tags:
+  - "generic rank"
+  - "torsion group"
+  - "rank records"
 badges:
   - content_documentation2
   - provenance2

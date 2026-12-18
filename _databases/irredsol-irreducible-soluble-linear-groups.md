@@ -4,6 +4,10 @@ location: "https://github.com/bh11/irredsol"
 title: "IRREDSOL: Irreducible soluble linear groups"
 area:
   - group theory
+msc:
+  - "20H30"
+  - "20B15"
+  - "20D10"
 kind: dataset
 compiled_by: computed
 access:
@@ -19,16 +23,26 @@ start_date: 2003
 related:
   - id: primgrp-library-primitive-permutation-groups
     relation: overlaps
-last_checked: 2026-12-17
+version: "1.4.7"
+version_date: 2026-12-12
+changelog: "https://github.com/bh11/irredsol/releases"
+last_checked: 2026-12-18
 completeness: >
   All irreducible soluble subgroups of GL(n, q), up to conjugacy, for n > 1 and prime
   powers q with q^n at most 2^24 - 1 = 16,777,215; equivalently all primitive soluble
   permutation groups of degree at most 2^24 - 1.
 short_description: "GAP library of all irreducible soluble subgroups of GL(n,q) up to conjugacy with q^n < 2^24, and of the corresponding primitive soluble permutation groups."
+contact_email: "b.hoefling@tu-bs.de"
 authors:
   - name: Burkhard Höfling
-references:
-  - paper: "Bettina Eick and Burkhard Höfling. The solvable primitive permutation groups of degree at most 6560. LMS J. Comput. Math. 6 (2003) 29-39."
+    orcid: "https://orcid.org/0009-0009-6177-2155"
+companion_papers:
+  - "10.1112/S146115700000036X"
+tags:
+  - "solvable groups"
+  - "primitive permutation groups"
+  - "matrix groups"
+  - "GL(n,q)"
 badges:
   - versioned2
   - has_labels

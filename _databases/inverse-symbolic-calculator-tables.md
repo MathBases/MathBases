@@ -5,8 +5,11 @@ title: "Inverse Symbolic Calculator tables (CECM)"
 area:
   - number theory
   - general mathematics
+msc:
+  - "11Y60"
 kind: dataset
 compiled_by: computed
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20250808125642/http://wayback.cecm.sfu.ca/projects/ISC/rindex.html"
@@ -15,6 +18,10 @@ related:
     relation: part of
 last_checked: 2026-12-17
 short_description: "Index of the tables of real constants, numbered R0000 to R0405, behind CECM's Inverse Symbolic Calculator."
+tags:
+  - "mathematical constants"
+  - "real numbers"
+  - "special functions"
 badges:
   - content_documentation
 ---

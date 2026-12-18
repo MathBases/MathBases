@@ -5,6 +5,10 @@ title: "GAP library of irreducible maximal finite integral matrix groups"
 area:
   - group theory
   - number theory
+msc:
+  - "20H15"
+  - "11H56"
+  - "20C10"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,7 +19,7 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-system/gap/tree/master/grp"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Q-class representatives of all irreducible maximal finite integral matrix groups of dimension at most
   31, and Z-class representatives for dimension at most 11 and for dimensions 13, 17, 19 and 23.
@@ -25,6 +29,22 @@ authors:
   - name: Michael Pohst
   - name: Bernd Souvignier
   - name: Gabriele Nebe
+    homepage: "https://www.math.rwth-aachen.de/~Gabriele.Nebe/"
+    orcid: "https://orcid.org/0000-0002-5297-5542"
+companion_papers:
+  - "10.1090/S0025-5718-1977-0444789-X"
+  - "10.1090/S0025-5718-1977-0444790-6"
+  - "10.1090/S0025-5718-1980-0551303-7"
+  - "10.1090/S0025-5718-1994-1213836-X"
+  - "10.1016/0021-8693(85)90086-9"
+  - "10.1090/memo/0556"
+  - "10.1080/00927879608825704"
+tags:
+  - "Bravais groups"
+  - "lattices"
+  - "quadratic forms"
+  - "GL_n(Z)"
+  - "Z-classes"
 badges:
   - has_labels
   - downloadable2

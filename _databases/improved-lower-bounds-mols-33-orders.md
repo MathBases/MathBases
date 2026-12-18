@@ -4,6 +4,8 @@ location: "https://github.com/Constructive-Codes/MOLS"
 title: "Data and code for \"Improved Lower Bounds for Mutually Orthogonal Latin Squares (MOLS) at 33 Orders\""
 area:
   - combinatorics
+msc:
+  - "05B15"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,12 +17,16 @@ license: MIT
 num_objects: 33
 code_location: "https://github.com/Constructive-Codes/MOLS"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Explicit sets of mutually orthogonal Latin squares that improve the lower bound on N(n) at 33 orders between 22 and 494, with a verification script."
 authors:
   - name: Christopher D. Rosin
+    homepage: "https://chrisrosin.com/"
 companion_papers:
   - "2611.16299"
+tags:
+  - "strongly regular graph"
+  - "combinatorial designs"
 badges:
   - citable
   - downloadable3

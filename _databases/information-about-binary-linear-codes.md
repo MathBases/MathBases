@@ -5,6 +5,9 @@ title: "Information about binary linear codes"
 area:
   - combinatorics
   - information theory
+msc:
+  - "94B05"
+  - "94B65"
 kind: record table
 compiled_by: computed
 accessible: false
@@ -14,6 +17,10 @@ last_checked: 2026-12-17
 short_description: "David Jaffe's query form for bounds and constructions of binary linear [n,k] codes, offline; only the form survives in the Internet Archive."
 authors:
   - name: David B. Jaffe
+    homepage: "https://davidbjaffe.github.io/"
+    orcid: "https://orcid.org/0000-0001-8739-568X"
+tags:
+  - "minimum distance"
 ---
 
 A web form, run at the University of Nebraska-Lincoln, that returned information about binary linear

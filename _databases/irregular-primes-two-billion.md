@@ -4,26 +4,39 @@ location: "https://web.maths.unsw.edu.au/~davidharvey/research/twobillion.tar.bz
 title: "Irregular primes to two billion (data)"
 area:
   - number theory
+msc:
+  - "11R18"
+  - "11Y40"
+  - "11B68"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 size: 583699318
 is_compressed: true
 completeness: "All odd primes p < 2^31 = 2147483648, each with all of its irregular indices."
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The irregular indices of every odd prime below 2^31, that is, all even k with 2 <= k <= p-3 for which p divides the numerator of the Bernoulli number B_k, from Hart, Harvey and Ong's computation."
 authors:
   - name: William Hart
   - name: David Harvey
     homepage: "https://web.maths.unsw.edu.au/~davidharvey/"
+    orcid: "https://orcid.org/0000-0002-4933-658X"
   - name: Wilson Ong
 companion_papers:
   - "1605.02398"
 references:
   - url: "https://web.maths.unsw.edu.au/~davidharvey/index.php?page=research"
+  - arxiv: "0912.2121"
+tags:
+  - "Bernoulli numbers"
+  - "Kummer-Vandiver conjecture"
+  - "irregular index"
+  - "regular primes"
+  - "cyclotomic fields"
 badges:
   - downloadable3
   - content_documentation2

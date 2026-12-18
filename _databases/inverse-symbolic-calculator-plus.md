@@ -4,6 +4,8 @@ location: "https://isc.carma.newcastle.edu.au/"
 title: "Inverse Symbolic Calculator Plus"
 area:
   - number theory
+msc:
+  - "11Y60"
 kind: tool
 compiled_by: computed
 audience:
@@ -26,6 +28,11 @@ authors:
   - name: Jon Borwein
 last_checked: 2026-12-17
 short_description: "CARMA's successor to the CECM Inverse Symbolic Calculator, which matched a decimal expansion to closed forms by table lookup and integer relation algorithms."
+tags:
+  - "constant recognition"
+  - "integer relation algorithms"
+  - "closed forms"
+  - "mathematical constants"
 badges:
   - content_documentation
   - provenance

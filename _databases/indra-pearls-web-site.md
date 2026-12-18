@@ -6,6 +6,10 @@ area:
   - complex variables
   - geometric topology
   - dynamical systems
+msc:
+  - "30F40"
+  - "37F32"
+  - "20H10"
 kind: gallery
 compiled_by: curated
 audience:
@@ -15,11 +19,23 @@ format:
   - images
   - PDF
   - PostScript
+license: "none"
 end_date: 2015
 authors:
   - name: David Wright
-last_checked: 2026-12-17
+    homepage: "http://klein.math.okstate.edu/~wrightd/"
+    orcid: "https://orcid.org/0009-0004-2310-3675"
+last_checked: 2026-12-18
 short_description: "Companion site to the book Indra's Pearls by Mumford, Series and Wright, with galleries of Kleinian group limit sets, movies, posters, programs and errata."
+contact_email: "wrightd@math.okstate.edu"
+references:
+  - doi: 10.1017/CBO9781107050051
+tags:
+  - "Kleinian groups"
+  - "limit sets"
+  - "double cusp group"
+  - "Doyle packings"
+  - "circle packings"
 badges:
   - content_documentation
 ---

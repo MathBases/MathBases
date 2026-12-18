@@ -5,6 +5,10 @@ title: "The Hadamard maximal determinant problem (Brent, Osborn, Orrick, Zimmerm
 area:
   - combinatorics
   - linear algebra
+msc:
+  - "15B34"
+  - "05B20"
+  - "62K05"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,7 +17,8 @@ access:
 format:
   - plain text
   - PDF
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 completeness: >
   For order 19 the three Hadamard classes of maximal-determinant matrices are
   stated to be all of them; for order 37 the maximal determinant is proved but
@@ -25,9 +30,12 @@ short_description: "Maximal-determinant {+1,-1} matrices, Gram matrices and cand
 authors:
   - name: Richard P. Brent
     homepage: "https://maths-people.anu.edu.au/~brent/"
+    orcid: "https://orcid.org/0000-0002-8495-7437"
   - name: Judy-anne Osborn
   - name: W. P. Orrick
+    orcid: "https://orcid.org/0009-0005-0540-0630"
   - name: Paul Zimmermann
+    orcid: "https://orcid.org/0000-0003-0718-4458"
 related:
   - id: hadamard-maximal-determinant-problem-2
     relation: overlaps
@@ -35,6 +43,13 @@ companion_papers:
   - "1112.4160"
   - "1112.4671"
   - "1208.3819"
+tags:
+  - "D-optimal designs"
+  - "Gram matrices"
+  - "minors"
+  - "±1 matrices"
+  - "Barba bound"
+  - "Ehlich-Wojtas bound"
 badges:
   - downloadable
   - has_code

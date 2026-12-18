@@ -5,6 +5,10 @@ title: "Henry Cohn's data tables"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C17"
+  - "05B40"
+  - "11H31"
 kind: collection
 compiled_by: curated
 access:
@@ -12,8 +16,9 @@ access:
 format:
   - HTML
   - plain text
+license: "none"
 num_datasets: 9
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Each table states its range: sphere packing densities, kissing numbers and stealth radii in
   dimensions 1 to 48; harmonic energy for 3 <= n <= 32 and n+1 <= N <= 64 plus some larger cases;
@@ -23,6 +28,7 @@ short_description: "Record tables of best known bounds for sphere packing, kissi
 authors:
   - name: Henry Cohn
     homepage: "https://cohn.mit.edu/"
+    orcid: "https://orcid.org/0000-0001-9261-4656"
 related:
   - id: sphere-packing-density-table
     relation: overlaps
@@ -36,6 +42,15 @@ references:
   - url: "https://dspace.mit.edu/handle/1721.1/153311"
   - url: "https://dspace.mit.edu/handle/1721.1/153312"
   - url: "https://dspace.mit.edu/handle/1721.1/178306"
+tags:
+  - "sphere packing"
+  - "kissing numbers"
+  - "spherical codes"
+  - "Grassmannian packings"
+  - "harmonic energy"
+  - "Thomson problem"
+  - "stealth radii"
+  - "modular bootstrap"
 badges:
   - citable
   - downloadable

@@ -4,27 +4,39 @@ location: "https://www.maths.gla.ac.uk/~es/hadamard/hadamard.php"
 title: "Hadamard matrices of orders 16 to 36 (Spence)"
 area:
   - combinatorics
+msc:
+  - "05B20"
+  - "05B05"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 759
 related:
   - id: library-hadamard-matrices
     relation: overlaps
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All inequivalent Hadamard matrices of orders 16 (5), 20 (3), 24 (60) and 28 (487);
   for order 36 only the 180 matrices arising from regular two-graphs on 36 vertices
   and 24 of Goethals-Seidel type.
 short_description: "Files of the inequivalent Hadamard matrices of orders 16, 20, 24 and 28, and of 204 Hadamard matrices of order 36, with the 1106 Hadamard 2-(23,11,5) designs."
+contact_email: "ted@maths.gla.ac.uk"
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
   - "10.1016/0012-365X(93)E0169-5"
+  - "10.1016/0024-3795(95)00158-N"
+tags:
+  - "Hadamard designs"
+  - "2-(23,11,5) designs"
+  - "regular two-graphs"
+  - "Goethals-Seidel"
+  - "symmetric designs"
 badges:
   - downloadable2
   - content_documentation

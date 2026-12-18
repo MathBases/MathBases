@@ -4,26 +4,41 @@ location: "http://www.jaist.ac.jp/~uehara/graphs/"
 title: "Graph and Puzzle Catalogs"
 area:
   - combinatorics
+msc:
+  - "05C30"
+  - "05C75"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 7
 start_date: 2017
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All nonisomorphic graphs of each class with n vertices: connected chain graphs and caterpillars for
   n up to 24, distance-hereditary graphs for n up to 14, Ptolemaic graphs for n up to 15, interval and
   connected interval graphs for n up to 12, permutation and connected permutation graphs for n up to 8,
   connected proper interval graphs for n up to 23.
 short_description: "Complete lists of the nonisomorphic graphs with n vertices in seven graph classes (chain, caterpillar, distance-hereditary, Ptolemaic, interval, permutation, proper interval)."
+contact_email: "uehara@jaist.ac.jp"
 authors:
   - name: Ryuhei Uehara
     homepage: "http://www.jaist.ac.jp/~uehara/"
+    orcid: "https://orcid.org/0000-0003-0895-3765"
 references:
   - url: "https://leeono8.github.io/polyabolo-viewer/"
+tags:
+  - "chain graphs"
+  - "caterpillars"
+  - "distance-hereditary graphs"
+  - "Ptolemaic graphs"
+  - "interval graphs"
+  - "permutation graphs"
+  - "proper interval graphs"
+  - "Tangram"
 badges:
   - downloadable2
   - schema

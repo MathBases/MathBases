@@ -4,6 +4,10 @@ location: "https://aeb.win.tue.nl/graphs/recta/02graphs.html"
 title: "(0,2)-graphs of valency at most 8"
 area:
   - combinatorics
+msc:
+  - "05C75"
+  - "05C30"
+  - "05B05"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,8 +16,12 @@ format:
   - plain text
   - HTML
 verification: proven
+license: "none"
 num_objects: 438
-last_checked: 2026-12-17
+related:
+  - id: "graph-descriptions"
+    relation: "part of"
+last_checked: 2026-12-18
 completeness: >
   All (0,2)-graphs of valency at most 8: 438 graphs, of which 167 are bipartite (semibiplanes) and the rest are
   nonbipartite, by the classifications in the two companion papers.
@@ -22,9 +30,19 @@ authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
   - name: Patric Östergård
+    homepage: "https://users.aalto.fi/~pat/"
+    orcid: "https://orcid.org/0000-0003-0426-9771"
 companion_papers:
   - "10.1016/j.jcta.2006.03.023"
   - "10.1016/j.disc.2008.07.037"
+tags:
+  - "semibiplanes"
+  - "rectagraphs"
+  - "biplanes"
+  - "flag-transitive graphs"
+  - "spectrum"
+  - "2-rank"
+  - "automorphism group"
 badges:
   - downloadable
   - content_documentation2

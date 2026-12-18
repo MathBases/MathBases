@@ -4,6 +4,8 @@ location: "https://math.ipm.ac.ir/~tayfeh-r/Hadamard32.htm"
 title: "Hadamard matrices of order 32"
 area:
   - combinatorics
+msc:
+  - "05B20"
 kind: dataset
 compiled_by: computed
 access:
@@ -11,8 +13,9 @@ access:
 format:
   - plain text
 verification: proven
+license: "none"
 num_objects: 13710027
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 13,710,027 equivalence classes of Hadamard matrices of order 32, by the classification of
   Kharaghani and Tayfeh-Rezaie.
@@ -22,7 +25,9 @@ related:
 short_description: "Representatives of all 13,710,027 inequivalent Hadamard matrices of order 32, grouped by type, in hexadecimal encoding."
 authors:
   - name: Hadi Kharaghani
+    homepage: "https://www.cs.uleth.ca/~hadi/"
   - name: Behruz Tayfeh-Rezaie
+    homepage: "https://math.ipm.ac.ir/~tayfeh-r/"
 companion_papers:
   - "10.1002/jcd.20245"
   - "10.1002/jcd.21323"

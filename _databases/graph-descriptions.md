@@ -4,15 +4,31 @@ location: "https://aeb.win.tue.nl/graphs/index.html"
 title: "Graph descriptions (Brouwer)"
 area:
   - combinatorics
+msc:
+  - "05E30"
+  - "05C50"
 kind: knowledge base
 compiled_by: curated
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+related:
+  - id: "graphdata"
+    relation: "feeds"
+last_checked: 2026-12-18
 short_description: "Andries Brouwer's pages describing named graphs (Petersen, Clebsch, Schläfli, Hoffman-Singleton, Higman-Sims, McLaughlin, Suzuki and others) and families of graphs, with constructions, parameters, spectra, groups and subgraphs."
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
+tags:
+  - "strongly regular graphs"
+  - "distance-regular graphs"
+  - "Petersen graph"
+  - "Hoffman-Singleton graph"
+  - "spectrum"
+  - "automorphism group"
+  - "Steiner systems"
+  - "two-graphs"
 badges:
   - content_documentation2
 ---

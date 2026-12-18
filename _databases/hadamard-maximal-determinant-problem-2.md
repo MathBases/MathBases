@@ -5,6 +5,9 @@ title: "The Hadamard Maximal Determinant Problem"
 area:
   - combinatorics
   - linear algebra
+msc:
+  - "15B34"
+  - "05B20"
 kind: record table
 compiled_by: curated
 format:
@@ -21,10 +24,20 @@ completeness: >
 short_description: "Table of the largest known determinants of {-1,+1} matrices of each order up to 119, with record matrices, references and bounds."
 authors:
   - name: Will Orrick
+    orcid: "https://orcid.org/0009-0005-0540-0630"
   - name: Bruce Solomon
+    orcid: "https://orcid.org/0000-0001-7173-5838"
 related:
   - id: hadamard-maximal-determinant-problem
     relation: overlaps
+companion_papers:
+  - "math/0304410"
+tags:
+  - "D-optimal designs"
+  - "±1 matrices"
+  - "Gram matrix"
+  - "determinant spectrum"
+  - "record determinants"
 badges:
   - content_documentation
   - completeness_guarantee

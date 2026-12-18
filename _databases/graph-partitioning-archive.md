@@ -5,16 +5,26 @@ title: "The Graph Partitioning Archive"
 area:
   - combinatorics
   - optimization and control
+msc:
+  - "68R10"
+  - "90C27"
 kind: record table
 compiled_by: community
+license: "none"
 start_date: 2000
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Best partitions found to date for 34 benchmark graphs, into 2 to 64 parts at 0%, 1%, 3% and 5% imbalance, with the method that produced each."
 authors:
   - name: Chris Walshaw
     homepage: "https://chriswalshaw.co.uk/"
-references:
-  - paper: "A. J. Soper, C. Walshaw and M. Cross. A Combined Evolutionary Search and Multilevel Optimisation Approach to Graph Partitioning. J. Global Optimization 29(2), 2004, pp. 225-241."
+    orcid: "https://orcid.org/0000-0003-0253-7779"
+companion_papers:
+  - "10.1023/B:JOGO.0000042115.44455.f3"
+tags:
+  - "cut-weight"
+  - "balanced partitioning"
+  - "graph colouring"
+  - "benchmark instances"
 badges:
   - citable
   - content_documentation2

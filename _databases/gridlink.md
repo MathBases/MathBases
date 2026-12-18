@@ -4,16 +4,33 @@ location: "https://www.math.uic.edu/~culler/gridlink/"
 title: Gridlink
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "57K18"
+  - "57-04"
 kind: tool
 compiled_by: computed
 access:
   - download
 software:
   - Python
+license: "GPL-2.0-or-later"
 last_checked: 2026-12-17
 short_description: "A Python program for manipulating rectangular (grid) diagrams of knots and links, with Dynnikov's elementary moves and computation of knot Floer homology."
 authors:
   - name: Marc Culler
+    homepage: "https://homepages.math.uic.edu/~culler/"
+references:
+  - arxiv: "math/0208153"
+  - arxiv: "math/0607691"
+tags:
+  - "grid diagrams"
+  - "arc presentations"
+  - "knot Floer homology"
+  - "Heegaard Floer homology"
+  - "Thurston-Bennequin number"
+  - "unknot recognition"
+  - "braids"
 badges:
   - has_code
 ---

@@ -4,6 +4,8 @@ location: "https://reference.wolfram.com/language/ref/GraphData.html"
 title: "GraphData (Wolfram Language)"
 area:
   - combinatorics
+msc:
+  - "05C"
 kind: dataset
 compiled_by: curated
 access:
@@ -13,11 +15,20 @@ software:
 format:
   - Mathematica
 start_date: 2007
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Curated data on named and small graphs, with a large set of computed properties, built into the Wolfram Language."
 authors:
   - name: Wolfram Research
     type: organization
+references:
+  - url: "https://reference.wolfram.com/language/note/GraphDataSourceInformation.html"
+tags:
+  - "named graphs"
+  - "graph invariants"
+  - "chromatic number"
+  - "graph polynomials"
+  - "graph classes"
+  - "Petersen graph"
 badges:
   - citable
   - has_labels

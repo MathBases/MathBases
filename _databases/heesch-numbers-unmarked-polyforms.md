@@ -5,6 +5,9 @@ title: "Heesch Numbers of Unmarked Polyforms"
 area:
   - combinatorics
   - metric geometry
+msc:
+  - "52C20"
+  - "05B50"
 kind: dataset
 compiled_by: computed
 audience:
@@ -15,23 +18,32 @@ access:
 format:
   - plain text
   - PDF
+license: "none"
 num_objects: 10684
 num_datasets: 3
 size: 24236336
 is_compressed: true
 start_date: 2021
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   From an exhaustive computation over non-tiling polyominoes up to 19 cells, polyhexes up to 17 and
   polyiamonds up to 24. Small sizes include all non-tilers (polyominoes n <= 10, polyhexes n <= 8,
   polyiamonds n <= 12); larger sizes include only shapes with Heesch number at least 2 (or at least 3
   for polyhexes with n >= 11).
 short_description: "Non-tiling polyominoes, polyhexes and polyiamonds with non-trivial Heesch numbers, with corona drawings, from an exhaustive SAT-based computation."
+contact_email: "csk@uwaterloo.ca"
 authors:
   - name: Craig S. Kaplan
     homepage: "https://cs.uwaterloo.ca/~csk/"
+    orcid: "https://orcid.org/0000-0002-3168-6805"
 companion_papers:
   - "2105.09438"
+tags:
+  - "polyominoes"
+  - "polyhexes"
+  - "polyiamonds"
+  - "tilings"
+  - "coronas"
 badges:
   - downloadable2
   - content_documentation2

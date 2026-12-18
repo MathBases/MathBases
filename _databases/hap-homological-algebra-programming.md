@@ -5,6 +5,9 @@ title: "HAP: Homological Algebra Programming"
 area:
   - algebraic topology
   - group theory
+msc:
+  - "20J06"
+  - "55-04"
 kind: tool
 compiled_by: computed
 access:
@@ -15,10 +18,22 @@ format:
   - GAP
 license: GPL-2.0-or-later
 code_location: "https://github.com/gap-packages/hap"
-last_checked: 2026-12-17
+version: "1.79"
+version_date: 2026-09-01
+changelog: "https://github.com/gap-packages/hap/blob/master/CHANGES.md"
+last_checked: 2026-12-18
 short_description: "GAP package for group cohomology and computations in algebraic topology, with data files for knots, quandles and cell complexes of arithmetic groups."
 authors:
   - name: Graham Ellis
+tags:
+  - "group cohomology"
+  - "homology"
+  - "resolutions"
+  - "CW complexes"
+  - "knots"
+  - "quandles"
+  - "persistent homology"
+  - "Bredon homology"
 badges:
   - citable
   - versioned

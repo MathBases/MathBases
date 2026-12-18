@@ -4,6 +4,10 @@ location: "http://www.emba.uvm.edu/~jdinitz/hcd.html"
 title: "Handbook of Combinatorial Designs: New Results and Errata"
 area:
   - combinatorics
+msc:
+  - "05B05"
+  - "05B15"
+  - "05B20"
 kind: record table
 compiled_by: community
 accessible: false
@@ -13,9 +17,16 @@ last_checked: 2026-12-17
 short_description: "Companion pages to the Handbook of Combinatorial Designs (2nd ed., 2006) listing reported results that improve its tables and theorems, and an errata list."
 authors:
   - name: Charles J. Colbourn
+    homepage: "https://scai.engineering.asu.edu/faculty/computer-science-and-engineering/charles-colbourn/"
   - name: Jeffrey H. Dinitz
+    homepage: "https://www.uvm.edu/cems/mathstat/profile/jeffrey-dinitz"
 references:
-  - paper: "C. J. Colbourn and J. H. Dinitz (eds.), Handbook of Combinatorial Designs, Second Edition, Chapman & Hall/CRC, 2006. ISBN 1-58488-506-8."
+  - doi: 10.1201/9781420010541
+tags:
+  - "block designs"
+  - "Latin squares"
+  - "pairwise balanced designs"
+  - "Hadamard matrices"
 badges:
   - content_documentation
   - provenance2

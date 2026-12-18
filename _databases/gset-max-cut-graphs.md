@@ -5,15 +5,24 @@ title: "Gset Max-Cut graphs"
 area:
   - optimization and control
   - combinatorics
+msc:
+  - "90C27"
+  - "90C22"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 71
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The G-set: 71 graphs with 800 to 20000 vertices produced by the rudy generator, used as benchmark instances for Max-Cut and semidefinite programming"
+tags:
+  - "G-set"
+  - "maximum cut"
+  - "semidefinite programming"
+  - "benchmark instances"
 badges:
   - downloadable2
   - has_code

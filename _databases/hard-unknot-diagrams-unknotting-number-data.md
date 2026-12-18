@@ -4,6 +4,10 @@ location: "https://storage.googleapis.com/storage/v1/b/gdm-unknotting/o"
 title: "Hard unknot diagrams and unknotting number data (Google DeepMind)"
 area:
   - geometric topology
+msc:
+  - "57K10"
+  - "68T07"
+  - "68T20"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,19 +18,35 @@ license: CC-BY-4.0
 num_datasets: 5
 size: 1021550038
 start_date: 2024
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "About 2.6 million hard unknot diagrams, 385 very hard ones, unknotting numbers with minimal unknotting trajectories for about 57,000 knots, and 20 counterexamples, from a reinforcement learning study."
 authors:
   - name: Taylor Applebaum
+    orcid: "https://orcid.org/0000-0002-6716-8006"
   - name: Sam Blackwell
+    orcid: "https://orcid.org/0000-0001-8730-3036"
   - name: Alex Davies
   - name: Thomas Edlich
+    orcid: "https://orcid.org/0009-0004-0473-3727"
   - name: András Juhász
+    homepage: "https://www.maths.ox.ac.uk/people/andras.juhasz"
+    orcid: "https://orcid.org/0000-0003-3705-2288"
   - name: Marc Lackenby
+    homepage: "https://people.maths.ox.ac.uk/lackenby/"
+    orcid: "https://orcid.org/0000-0001-8264-8086"
   - name: Nenad Tomašev
+    orcid: "https://orcid.org/0000-0003-1624-0220"
   - name: Daniel Zheng
+    orcid: "https://orcid.org/0009-0005-4026-8997"
 companion_papers:
   - "2409.09032"
+tags:
+  - "reinforcement learning"
+  - "crossing changes"
+  - "connected sums"
+  - "knot diagrams"
+  - "quasipositive knots"
+  - "hyperbolic knots"
 badges:
   - downloadable2
   - has_license2

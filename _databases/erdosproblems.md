@@ -25,8 +25,6 @@ references:
   - url: "https://terrytao.wordpress.com/2025/08/31/a-crowdsourced-project-to-link-up-erdosproblems-com-to-the-oeis/"
 format:
   - YAML
-cite:
-  - text: "Erdős problems database contributors, Erdős problems database, version 0.1.0, 2025, https://github.com/teorth/erdosproblems"
 badges:
 - citable
 - has_labels

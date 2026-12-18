@@ -218,16 +218,6 @@ arxiv:2109.13117: |-
     doi           = {https://doi.org/10.11582/2021.00077},
     url           = {https://arxiv.org/abs/2109.13117}
   }
-arxiv:2201.07178: |-
-  @misc{brown2026kawamataboundednessfanothreefolds,
-    title         = {Kawamata boundedness for Fano threefolds and the Graded Ring Database},
-    author        = {Gavin Brown and Alexander Kasprzyk and Miles Reid},
-    year          = {2026},
-    eprint        = {2201.07178},
-    archiveprefix = {arXiv},
-    primaryclass  = {math.AG},
-    url           = {https://arxiv.org/abs/2201.07178}
-  }
 arxiv:2210.17253: |-
   @misc{coolsaet2022housegraphs20database,
     title         = {House of Graphs 2.0: a database of interesting graphs and more},

@@ -25,7 +25,7 @@ title: Graded Ring Database
 
 completeness: "Covers several classifications of graded rings, including Fano 3-folds searchable by codimension, index and basket; the lists for Fano index above 2 are under construction and provisional. Not claimed to be complete."
 cite:
-  - arxiv: "2201.07178"
+  - text: "G. Brown and A. Kasprzyk, The Graded Ring Database, https://www.grdb.co.uk"
 badges:
 - citable
 - downloadable
@@ -38,3 +38,5 @@ badges:
 ---
 
 A database of graded rings in algebraic geometry, including classifications of toric varieties, polarised K3 surfaces, and Fano 3-folds and 4-folds.
+
+The papers to cite depend on the collection used: each collection's search page lists them, and the site asks that the database itself be referenced as well.

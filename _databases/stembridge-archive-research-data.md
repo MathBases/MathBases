@@ -1,6 +1,6 @@
 ---
 id: stembridge-archive-research-data
-location: "https://websites.umich.edu/jrs/archive.html"
+location: "https://websites.umich.edu/~jrs/archive.html"
 title: "Archive of Research Data And Other Useful Stuff (John Stembridge)"
 area:
   - combinatorics

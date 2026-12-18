@@ -314,6 +314,21 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "badge 'citable' is listed more than once", 'sample.md' => entry(extra: 'badges: [citable, citable2]')
   end
 
+  def test_badge_evidence
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable2, schema]\nbadge_evidence:\n  citable: \"DOI on https://example.org/cite\""))
+    assert ok, out
+    assert_rejected "'badge_evidence' must map badge keys to text",
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence: [citable]")
+    assert_rejected "badge_evidence for 'schema', which is not among the entry's badges",
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence:\n  schema: text")
+    assert_rejected "badge_evidence for 'citable2', which is not among the entry's badges",
+                    'sample.md' => entry(extra: "badges: [citable2]\nbadge_evidence:\n  citable2: text")
+    assert_rejected "badge_evidence for 'citable' must be text",
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence:\n  citable: 3")
+    assert_rejected 'is 256 characters; the limit is 255',
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence:\n  citable: \"#{'x' * 256}\"")
+  end
+
   def test_badge_definitions
     data = YAML.load_file(BADGES_FILE)
     groups = data['groups'].map { |g| g['key'] }

@@ -34,6 +34,12 @@ badges:
 - cas_connection
 - content_documentation
 - completeness_guarantee
+badge_evidence:
+  has_labels: "Polytopes are identified by their group and their index in that group's invols sequence, as the index page explains. https://www.math.auckland.ac.nz/~dleemans/polytopes/"
+  downloadable: "Each group page links a Magma text file (INVOLUTIONS/<group>.invols) generating its polytopes; the index lists all groups. https://www.math.auckland.ac.nz/~dleemans/polytopes/Alt5.html"
+  cas_connection: "Index page explains loading a group's Magma file and taking entry n of the invols sequence to rebuild a polytope. https://www.math.auckland.ac.nz/~dleemans/polytopes/"
+  content_documentation: "Index page states the atlas holds all regular polytopes for small almost simple groups and how involutions generate them. https://www.math.auckland.ac.nz/~dleemans/polytopes/"
+  completeness_guarantee: "Index page states the scope (almost simple groups with socle of order below 10^6) and gives per-group polytope counts. https://www.math.auckland.ac.nz/~dleemans/polytopes/"
 ---
 
 For each almost simple group G such that S <= G <= Aut(S) and S is a simple group of order less than 1,000,000 this dataset gives the collection of abstract regular polytopes on which G acts regularly.

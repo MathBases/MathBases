@@ -50,6 +50,18 @@ badges:
 - data_validation
 - archived
 - collaborative
+badge_evidence:
+  versioned: "Data release v1.0 (2026-09-27) is tagged on GitHub, with the large files attached to it. https://github.com/mo271/polytope-data/releases"
+  has_labels: "Records are numbered following the stated enumerations of Frank Lutz (simplicial 3-spheres) and Hiroyuki Miyata (neighborly polytopes). https://firsching.ch/polys/inscribe/"
+  downloadable: "All data files are in a public GitHub repository as plain text, with the large files xz-compressed in the v1.0 release. https://github.com/mo271/polytope-data"
+  has_license: "The data repository is released under the Apache License 2.0, stated in its README and LICENSE file. https://github.com/mo271/polytope-data/blob/main/LICENSE"
+  content_documentation: "Describes the combinatorial 3-spheres and polytopes, the flag f-vector header and the three kinds of non-realizability certificate. https://firsching.ch/polys/inscribe/"
+  schema: "Line format given: flag f-vector, then polytope or nonrealizable, certificate type, then coordinates or certificate data. https://firsching.ch/polys/inscribe/"
+  completeness_guarantee: "Claims all combinatorial 3-spheres and 4-polytopes with up to 9 vertices, with counts for each n. https://firsching.ch/polys/inscribe/"
+  provenance: "Each data set names its source enumeration (Lutz, Miyata); the README says which neighborly files were regenerated in 2026 and how. https://github.com/mo271/polytope-data#readme"
+  data_validation: "README documents regenerated files and two files whose order differs from Miyata's; 9-vertex data ships a realization or certificate per sphere. https://github.com/mo271/polytope-data#readme"
+  archived: "The complete data is held in a GitHub repository with release assets, separate from firsching.ch. https://github.com/mo271/polytope-data"
+  collaborative: "The data repository has a public GitHub issue tracker. https://github.com/mo271/polytope-data/issues"
 ---
 
 Complete enumerations of the combinatorial 3-spheres (316,014 with 9 vertices) and 4-polytopes (274,148 with 9 vertices), where every 9-vertex sphere comes with either rational polytope coordinates or a non-realizability certificate. The site also provides rational inscriptions in the unit sphere of simplicial 3-spheres with up to 10 vertices, realizations of neighborly polytopes following Miyata's enumeration, and inscriptions of small-valence simplicial 3-spheres.

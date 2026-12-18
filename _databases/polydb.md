@@ -40,6 +40,13 @@ badges:
 - schema2
 - provenance
 - collaborative2
+badge_evidence:
+  has_api: "OpenAPI/Redoc docs with example queries, limit/skip pagination and documented 400/404/500 errors. https://polydb.org/rest/api/0.2/"
+  cas_connection: "Accessible from polymake and OSCAR as mathematical objects; Python and Julia wrappers on GitHub. https://polydb.org/"
+  content_documentation: "Explains the purpose and the collections, with per-collection info pages. https://polydb.org/"
+  schema: "API serves a JSON schema per collection; submissions must provide a documented JSON schema. https://polydb.org/rest/api/0.2/"
+  provenance: "Each collection must cite its mathematical background and generating code; maintainers listed per collection. https://polydb.org/submit"
+  collaborative: "Submit page explains how to contribute a collection and its requirements. https://polydb.org/submit"
 ---
 
 A database for objects in discrete geometry and related areas, accessible from polymake.  Includes lattice polytopes, combinatorial polytopes, geometric polytopes, tropical oriented matroids, quartic curves, Schlaefli Fan, polytropes, self-dual matroids, small matroids, and combinatorial manifolds.

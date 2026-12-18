@@ -26,5 +26,11 @@ badges:
 - content_documentation
 - schema2
 - completeness_guarantee
+badge_evidence:
+  has_labels: "Solids numbered 0-141 with the numbering ranges (regular, Archimedean, prisms, duals, Johnson J1-J92, weird) explained. https://netlib.org/polyhedra/"
+  downloadable: "All 142 solids as individual plain-text files whose field format is documented in poly.man. https://netlib.org/polyhedra/poly.man"
+  content_documentation: "Index page says which classes of polyhedra are covered. https://netlib.org/polyhedra/"
+  schema: "POLY(5) man page documents each field (:number, :name, :symbol, :dual, :vertices, :net, :hinges, :solid, :dihedral) with layout and value syntax. https://netlib.org/polyhedra/poly.man"
+  completeness_guarantee: "Scope given by class: regular, Archimedean, prisms/antiprisms, Archimedean duals, all 92 Johnson solids, a few others. https://netlib.org/polyhedra/"
 ---
 

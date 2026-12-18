@@ -25,6 +25,14 @@ badges:
 - schema
 - completeness_guarantee
 - provenance2
+badge_evidence:
+  citable: "Requests citation of Meringer, J. Graph Theory 30 (1999) 137-146. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
+  downloadable: "Adjacency-list or shortcode files are linked for selected (n,k,g) cases, those whose count in the table is a link. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
+  has_code: "The GENREG generator source is public on SourceForge, and the original source package is on ResearchGate. https://sourceforge.net/projects/genreg/"
+  content_documentation: "Explains the tables of connected k-regular graphs on n vertices by girth, and the bipartite and planar cases. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
+  schema: "The shortcode file format is documented in the GENREG manual. http://www.mathe2.uni-bayreuth.de/markus/manual/genreg.html"
+  completeness_guarantee: "Each table gives its ranges of n and k, and empty cells are stated to be numbers not yet known. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
+  provenance: "Identifies which counts came from GENREG, Brinkmann's cubic-graph program, Kimberley's 2009 runs and Grüner. http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html"
 ---
 
 Numbers of simple connected k-regular graphs on n vertices and girth at least g with given parameters n,k,g. If a number in the table is a link, then you can get further information about the graphs including adjacency lists or shortcode files.

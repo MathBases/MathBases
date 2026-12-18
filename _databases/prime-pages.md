@@ -27,6 +27,15 @@ badges:
 - provenance3
 - data_validation2
 - collaborative2
+badge_evidence:
+  versioned: "The downloadable list is a dated snapshot: all.txt carries its generation timestamp in the header, and the download page gives its modification time. https://t5k.org/primes/download.php"
+  downloadable: "Complete top-5000 list as plain text (all.txt) or zip (all.zip). https://t5k.org/primes/download.php"
+  has_code: "The site's source, including the verification client pool run by cron, is on GitHub under GPL-3.0. https://github.com/t5kowner/t5k.org"
+  content_documentation: "Glossary, FAQ and 'Proving Primality' pages define the prime forms and proof methods. https://t5k.org/glossary/"
+  completeness_guarantee: "Scope stated: the 5000 largest proven primes plus archivable forms, with explicit size thresholds; only proven primes accepted. https://t5k.org/primes/status.php"
+  provenance: "Each record shows prover code (programs/projects), proof method, verification command and submission date. https://t5k.org/primes/page.php?id=137460"
+  data_validation: "Each prime is verified by a public cron-driven client pool before listing, and its verification status is shown per prime. https://t5k.org/primes/status.php"
+  collaborative: "Documented submission route via prover accounts and proof-codes; provers credited per prime. https://t5k.org/bios/submission.php"
 ---
 
 The central database acts as a “Guinness book” of prime number records.   This list includes the 5000 largest known primes and smaller ones of selected forms updated hourly.  Also includes:

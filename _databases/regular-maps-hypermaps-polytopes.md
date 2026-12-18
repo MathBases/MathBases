@@ -27,5 +27,12 @@ badges:
 - schema
 - completeness_guarantee2
 - provenance
+badge_evidence:
+  has_labels: "Files explain the notation, e.g. 'Rg.n' is the nth orientable regular map of genus g. https://www.math.auckland.ac.nz/~conder/RegularOrientableMaps101.txt"
+  downloadable: "Every list is a complete plain-text file (some gzipped), linked from the home page. https://www.math.auckland.ac.nz/~conder/"
+  content_documentation: "Each list states its objects and equivalence, citing Conder-Dobcsányi (JCTB 2001) for background. https://www.math.auckland.ac.nz/~conder/RegularOrientableMaps101.txt"
+  schema: "Record fields (Type, Order, mV, mF, Self-dual, defining relations) are labelled. https://www.math.auckland.ac.nz/~conder/RegularOrientableMaps101.txt"
+  completeness_guarantee: "States exact complete ranges, e.g. all regular orientable maps of genus 2 to 101 up to isomorphism and duality. https://www.math.auckland.ac.nz/~conder/"
+  provenance: "Computed with Magma's LowIndexNormalSubgroups, from August 2006 onwards. https://www.math.auckland.ac.nz/~conder/RegularOrientableMaps101.txt"
 ---
 

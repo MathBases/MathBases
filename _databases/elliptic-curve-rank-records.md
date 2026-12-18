@@ -26,6 +26,10 @@ badges:
 - content_documentation
 - completeness_guarantee
 - provenance3
+badge_evidence:
+  content_documentation: "Defines B(T) as the supremum of ranks for each admissible torsion group T, with references for further definitions. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
+  completeness_guarantee: "Scope is the 15 Mazur torsion groups, with each entry stated as a lower bound. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
+  provenance: "Each record is credited to named finders and a year, with a numbered reference list of about 90 sources. https://web.math.pmf.unizg.hr/~duje/tors/tors.html"
 ---
 
 For each of the 15 torsion groups admissible over Q by Mazur's theorem, the table gives the best known lower bound for the maximal Mordell-Weil rank of an elliptic curve over Q with that torsion, linking to the record curves with their torsion points and independent points of infinite order. Companion pages on the same site cover infinite families of high generic rank, the history of rank records, and records over quadratic fields.

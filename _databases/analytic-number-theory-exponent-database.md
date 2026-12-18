@@ -41,6 +41,16 @@ badges:
 - provenance3
 - data_validation
 - collaborative2
+badge_evidence:
+  has_labels: "Results carry blueprint labels (e.g. beta-def), and CONTRIBUTING says to cite these labels rather than theorem numbers. https://github.com/teorth/expdb/blob/main/CONTRIBUTING.md"
+  downloadable: "Whole database as source files in the public repository: LaTeX blueprint, references.bib and Python encodings of the exponent hypotheses. https://github.com/teorth/expdb"
+  fm_connection: "Formalized results are tagged with \\lean{} links to Lean declarations, which CI checks. https://github.com/teorth/expdb/blob/main/CONTRIBUTING.md"
+  has_license: "The repository holding the data is Apache-2.0. https://github.com/teorth/expdb"
+  has_code: "Apache-2.0 repo; the Python README documents entry points, and about 30 test modules run in a python-tests CI workflow. https://github.com/teorth/expdb/tree/main/blueprint/src/python"
+  content_documentation: "Blueprint defines each exponent and has chapters on basic and asymptotic notation. https://teorth.github.io/expdb/blueprint/intro-chapter.html"
+  provenance: "Each Hypothesis records its literature reference or the dependency tree of its derivation. https://github.com/teorth/expdb/tree/main/blueprint/src/python"
+  data_validation: "CONTRIBUTING states which chapters are Lean-formalized and that CI checks the Lean declaration names. https://github.com/teorth/expdb/blob/main/CONTRIBUTING.md"
+  collaborative: "Contributing guide explains how to submit results by email, pull request or issue. https://github.com/teorth/expdb/blob/main/CONTRIBUTING.md"
 ---
 
 An ongoing project to systematically record known theorems for various exponents appearing in analytic number theory, as well as the relationships between them.

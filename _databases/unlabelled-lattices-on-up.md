@@ -33,5 +33,10 @@ badges:
 - has_license
 - content_documentation
 - schema2
+badge_evidence:
+  citable: "The Research Data Australia record offers a dataset citation with creators Gebhardt and Tawn, publisher Western Sydney University and repository URL. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
+  has_license: "The record states the data licence: CC BY-NC-SA 3.0 AU. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
+  content_documentation: "The record describes the catalogue of isomorphism-class representatives of unlabelled lattices up to 16 elements and links the paper. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
+  schema: "The record specifies file naming and line encoding: levellised labelling, covering-relation incidence matrix in column-major order, sorted lines. https://researchdata.edu.au/catalogue-unlabelled-lattices-16-elements/2368332"
 ---
 

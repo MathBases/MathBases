@@ -93,6 +93,9 @@ badges: # OPTIONAL, good practices the project follows; see _data/badges.yml for
   - has_code
   - completeness_guarantee
   - collaborative
+badge_evidence: # OPTIONAL, for any of the badges above, where the evidence is and what it shows; keyed by badge without the level, at most 255 characters each; not shown on the site
+  citable: "Recommended citation at https://my-favorite-database.org/cite"
+  downloadable: "All tables as CSV at https://my-favorite-database.org/download"
 ---
 
 This database contains the best work of Noether and Euler, in one corpus.

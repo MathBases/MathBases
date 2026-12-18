@@ -41,5 +41,12 @@ badges:
 - content_documentation
 - completeness_guarantee3
 - provenance
+badge_evidence:
+  citable: "Asks users of the data to cite Kaski, Östergård, Pottonen, Kiviluoto, 'A Catalogue of the Steiner Triple Systems of Order 19' (2009). http://pottonen.kapsi.fi/sts19/"
+  downloadable: "All 11,084,874,829 STS(19) in 89 compressed binary files (~39 GB), plus STS(v<=15) as ASCII text. http://pottonen.kapsi.fi/sts19/"
+  has_code: "Compression and decompression software (stsc-1.1, with 1.0 kept) is published with documentation. http://pottonen.kapsi.fi/sts19/"
+  content_documentation: "Explains what STS(19) are, the classification and the compression, with references. http://pottonen.kapsi.fi/sts19/"
+  completeness_guarantee: "Claims all 11,084,874,829 isomorphism classes of STS(19), citing the classification in Math. Comp. 73 (2004). http://pottonen.kapsi.fi/sts19/"
+  provenance: "Data comes from the Kaski-Östergård classification, stored with the compression method described. http://pottonen.kapsi.fi/sts19/"
 ---
 

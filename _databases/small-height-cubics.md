@@ -36,6 +36,11 @@ badges:
 - content_documentation
 - completeness_guarantee
 - provenance
+badge_evidence:
+  downloadable: "Master files all300AB1.txt.gz and all300AB0.txt.gz contain all listed functions, also split into per-category text files. https://rlbenedetto.people.amherst.edu/cubicdata/"
+  content_documentation: "Describes the families az^3+bz+1 and az^3+bz, the categories (preperiodic chains, periodic cycles, small-height points) and the 0.03 height threshold, citing the paper. https://rlbenedetto.people.amherst.edu/cubicdata/"
+  completeness_guarantee: "States the search region (numerators and denominators of a, b below 300), the 0.03 normalized canonical height threshold, and that polynomials without such points are not listed. https://rlbenedetto.people.amherst.edu/cubicdata/"
+  provenance: "Identifies the 2007 REU computation and the accompanying paper. https://rlbenedetto.people.amherst.edu/cubicdata/"
 ---
 
 Computes the set of small height points for several billion cubic polynomials.

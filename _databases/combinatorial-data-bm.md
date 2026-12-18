@@ -28,5 +28,13 @@ badges:
 - schema2
 - completeness_guarantee2
 - provenance
+badge_evidence:
+  downloadable: "Every collection downloadable as files in graph6/sparse6/digraph6 or other formats documented per page. https://users.cecs.anu.edu.au/~bdm/data/formats.txt"
+  has_license: "Data page releases McKay's data files (not those compiled by others, nor the html) under CC BY 4.0. https://users.cecs.anu.edu.au/~bdm/data/"
+  has_code: "The graphs page notes the simple-graph files can be regenerated with nauty's public geng generator. https://users.cecs.anu.edu.au/~bdm/data/graphs.html"
+  content_documentation: "Pages define the objects and equivalences, e.g. reduced, isotopy and main classes of Latin squares, and Hadamard equivalence. https://users.cecs.anu.edu.au/~bdm/data/latin.html"
+  schema: "formats.txt gives a byte-level specification of graph6, sparse6 and digraph6; line formats of the other files are described on their pages. https://users.cecs.anu.edu.au/~bdm/data/formats.txt"
+  completeness_guarantee: "Files are labelled all or connected with exact counts per order, e.g. all graphs up to 11 vertices. https://users.cecs.anu.edu.au/~bdm/data/graphs.html"
+  provenance: "Data page credits McKay except where data was compiled by others, who are named, e.g. order-32 Hadamard matrices by Kharaghani and Tayfeh-Rezaie. https://users.cecs.anu.edu.au/~bdm/data/hadamard.html"
 ---
 

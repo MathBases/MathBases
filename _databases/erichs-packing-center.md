@@ -24,6 +24,11 @@ badges:
 - completeness_guarantee
 - provenance3
 - collaborative2
+badge_evidence:
+  content_documentation: "Index introduces each packing and covering problem family, and each page states what is packed into what. https://erich-friedman.github.io/packing/index.html"
+  completeness_guarantee: "Each page gives the range of n shown, marks proven optima ('Proved by') apart from best known ones ('Found by'), and points to Packomania for more. https://erich-friedman.github.io/packing/cirincir/"
+  provenance: "Each non-trivial packing names its finder and, where proved, its prover with a year (e.g. 'Proved by Graham in 1968'). https://erich-friedman.github.io/packing/cirincir/"
+  collaborative: "Contributor guidelines say how to e-mail improved packings (picture, radius, method) and ask for the submitter's full name for attribution. https://erich-friedman.github.io/packing/submit.html"
 ---
 
 Contains records on

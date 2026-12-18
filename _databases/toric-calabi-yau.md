@@ -51,6 +51,14 @@ badges:
 - schema
 - provenance
 - collaborative
+badge_evidence:
+  citable: "'Please cite us' with the three arXiv papers listed. https://www.rossealtman.com/toriccy"
+  has_labels: "Records use POLYID and parent-scoped GEOMN, TRIANGN and INVOLN indices; the query builder's hover text explains each identifier. https://www.rossealtman.com/toriccy"
+  downloadable: "Query results export as TSV files; a link to download the full database is also offered. https://www.rossealtman.com/toriccy"
+  has_code: "Computation and DB scripts public on the maintainer's GitHub (linked from site footer); no license. https://github.com/knowbodynos/toric_cy3_orientifolds"
+  schema: "Fields of each table (POLY, GEOM, TRIANG, INVOL, SWISSCHEESE) identified in the query builder. https://www.rossealtman.com/toriccy"
+  provenance: "Based on the cited papers and derived from the Kreuzer-Skarke list. https://www.rossealtman.com/toriccy"
+  collaborative: "The database page gives the maintainer's email and invites questions; the computation repository has a public issue tracker. https://github.com/knowbodynos/toric_cy3_orientifolds/issues"
 ---
 
 Threefolds Constructed from the Kreuzer-Skarke List

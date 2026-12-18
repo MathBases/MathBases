@@ -60,6 +60,15 @@ badges:
 - schema2
 - completeness_guarantee3
 - provenance2
+badge_evidence:
+  citable: "Asks users to acknowledge the data by citing arXiv:1303.1832 and 1405.2073. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  downloadable: "Complete CICY four-fold list as zipped plain text and Mathematica (cicy4folds.txt.zip, .m.zip), plus Hodge/Chern list and fibration zips. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  cas_connection: "Mathematica-format lists; Appendix B of arXiv:1405.2073 says the data can be loaded in Mathematica using ReadList. https://arxiv.org/abs/1405.2073"
+  has_code: "C++ and Mathematica source code archive is linked from the data page. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  content_documentation: "Objects and invariants are defined by precise reference to arXiv:1303.1832 and 1405.2073. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  completeness_guarantee: "Complete list of 921,497 CICY four-folds from the exhaustive constructive classification in arXiv:1303.1832. https://arxiv.org/abs/1303.1832"
+  provenance: "Each data set is attributed to its computation: configurations and Euler numbers to arXiv:1303.1832, Hodge numbers and fibrations to arXiv:1405.2073. http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/Cicy4folds/"
+  schema: "Appendix B of arXiv:1405.2073 defines each entry {Id, m, K, q, chi, IsProduct, h11..., Favour} and the fibration lists, with empty-list conventions and an example. https://arxiv.org/abs/1405.2073"
 ---
 
 The basic classification of complete intersection Calabi-Yau four-folds, together with a computation of Euler numbers. Further data includes all Hodge numbers, Chern classes and elliptic fibrations.

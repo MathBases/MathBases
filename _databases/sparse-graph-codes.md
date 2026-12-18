@@ -24,6 +24,12 @@ badges:
 - content_documentation
 - schema2
 - provenance2
+badge_evidence:
+  downloadable: "Parity-check matrices in alist format and ASCII performance files for most listed codes. https://www.inference.org.uk/mackay/codes/data.html"
+  has_license: "The archive page states the terms: free use provided the code authors and the archive are acknowledged, with no liability for inaccuracies. https://www.inference.org.uk/mackay/codes/data.html"
+  content_documentation: "The archive page explains it records sparse graph codes with parity-check matrices, rates, minimum distances and Gaussian-channel performance. https://www.inference.org.uk/mackay/codes/data.html"
+  schema: "The alist page specifies the parity-check matrix format with a C reader and writer; the key file defines each column of the performance files. https://www.inference.org.uk/mackay/codes/alist.html"
+  provenance: "Each code's page names its author and often the generating command and seed. https://www.inference.org.uk/mackay/codes/data.html"
 ---
 
 This is a database of sparse graph codes. Properties recorded include the codes' parity check matrices, their rates and minimum distances, their empirical performance on the binary input Gaussian noise channel, and histograms of decoding times.

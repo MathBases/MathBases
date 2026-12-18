@@ -16,7 +16,10 @@ compiled_by: curated
 tags:
 - quadri-figure
 title: An Encyclopedia of Quadri-Figures
+short_description: "Points, lines, conics, cubics and other objects attached to four points, four lines or a quadrigon, each with a systematic label."
 
+cite:
+  - text: "Encyclopedia of Quadri-Figures, Geometric Explorations in Mathematics, by Chris van Tienhoven. Available at: www.chrisvantienhoven.nl."
 badges:
 - citable
 - has_labels

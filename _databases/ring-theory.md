@@ -15,6 +15,8 @@ area:
 compiled_by: community
 searchable: true
 license: CC-BY-4.0
+cite:
+  - doi: "10.5281/zenodo.7745128"
 badges:
 - citable2
 - versioned

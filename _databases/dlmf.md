@@ -19,6 +19,8 @@ title: NIST Digital Library of Mathematical Functions
 start_date: 1964
 searchable: true
 short_description: Special functions from both pure and applied math
+cite:
+  - text: "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/, Release 1.2.9 of 2026-12-15, F. W. J. Olver, A. B. Olde Daalhuis, D. W. Lozier, B. I. Schneider, R. F. Boisvert, C. W. Clark, B. R. Miller, B. V. Saunders, H. S. Cohl and M. A. McClain, eds."
 badges:
 - citable
 - versioned2

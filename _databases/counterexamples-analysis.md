@@ -9,6 +9,8 @@ short_description: "Counterexamples, arranged according to difficulty, mostly re
 authors:
   - name: Bernard R. Gelbaum
   - name: John M. H. Olmsted
+cite:
+  - text: "B. R. Gelbaum and J. M. H. Olmsted, Counterexamples in Analysis, Dover Publications, 2003, ISBN 978-0-486-42875-8"
 badges:
   - citable
 references:

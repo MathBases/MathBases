@@ -3,6 +3,14 @@
 Changes to the front-matter fields of `_databases` entries (`template.md`,
 `validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
 
+## 2026-12-18
+
+- Added `cite`, what the maintainers ask users to cite: DOIs and arXiv identifiers, whose
+  BibTeX is fetched by `bin/gen_citations.rb` and cached in `_data/bibtex.yml`, and `text`,
+  the citation the site recommends, with `{year}` and `{accessed}` filled in for the reader.
+- Added `license: none`, for a database that states no terms. A missing `license` now
+  means only that nobody has checked. An entry with `none` cannot claim `has_license`.
+
 ## 2026-12-17
 
 - Added `badge_evidence`, a note of at most 255 characters per badge on where its evidence is. It is for reviewers and is not shown on the site.

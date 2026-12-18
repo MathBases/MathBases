@@ -28,6 +28,7 @@ tags:
 - Steiner triple system
 - block design
 title: Steiner Triple Systems of order 19
+short_description: "All 11,084,874,829 Steiner triple systems of order 19 up to isomorphism, in about 39 GB of compressed files, plus those of orders 3 to 15."
 completeness: "All 11,084,874,829 isomorphism classes of Steiner triple systems of order 19, plus all STS of orders 3 to 15; classification by Kaski and Ostergard (2004)."
 badges:
 - citable

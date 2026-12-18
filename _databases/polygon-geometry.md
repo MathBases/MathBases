@@ -15,7 +15,10 @@ compiled_by: curated
 tags:
 - polygon geometry
 title: Encyclopedia of Poly Geometry
+short_description: "A collaborative archive of points, lines, curves and transformations determined by n arbitrary points or lines, together with conics, cubics and curves of higher degree."
 
+cite:
+  - text: "Encyclopedia of Poly Geometry, Geometric Explorations in Mathematics, by Chris van Tienhoven. Available at: www.chrisvantienhoven.nl."
 badges:
 - citable
 - has_labels

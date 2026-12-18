@@ -28,6 +28,8 @@ references:
   - url: "https://terrytao.wordpress.com/2026/01/22/a-crowdsourced-repository-for-optimization-constants/"
 format:
   - Markdown
+cite:
+  - text: "Damek Davis, Paata Ivanisvili, Terence Tao and contributors, Optimization Constants in Mathematics, GitHub repository, 2026, https://github.com/teorth/optimizationproblems"
 badges:
 - citable
 - versioned2

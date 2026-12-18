@@ -23,7 +23,7 @@ start_date: 2017
 tags:
 - graph theory
 title: DistanceRegular.org
-short_description: an online repository of distance-regular graphs
+short_description: "An online repository of distance-regular graphs, browsable by family, number of vertices, valency and diameter, with downloads in several formats."
 
 badges:
 - downloadable

@@ -15,6 +15,8 @@ area:
 - combinatorics
 tags:
 - symmetric functions
+cite:
+  - text: "Per Alexandersson, The symmetric functions catalog, https://www.symmetricfunctions.com"
 badges:
 - citable
 - versioned

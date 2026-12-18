@@ -28,9 +28,8 @@ classes: index-page
             <th data-hide-column="true">Sort Key</th>
             <th>Name</th>
             <th data-dt-order="disable" data-orderable="false">Badges</th>
-            <th>References</th>
-            <th>Area</th>
-            <th>Tags</th>
+            <th class="col-wide">Area</th>
+            <th class="col-wide">Tags</th>
             <th data-hide-column="true">Description</th>
         </tr>
     </thead>
@@ -54,14 +53,19 @@ classes: index-page
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
             {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
-            <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-n="{{ p.num_objects }}">
+            <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-badges="{{ p.badges | join: ' ' }}" data-n="{{ p.num_objects }}">
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}
-                <td data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
+                {%- if p.short_description -%}
+                    {%- assign desc = p.short_description -%}
+                {%- else -%}
+                    {%- assign desc = p.content | split: "</p>" | first | strip_html | normalize_whitespace | strip | truncatewords: 35, "…" -%}
+                {%- endif -%}
+                <td class="name-td" data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
                     {%- if p.accessible != null and p.accessible == false -%}
-                    <span class="entry-title">{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
+                    <span class="entry-title"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a class="entry-title" href="{{ p.location }}" target="_blank">
+                    <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
                         <i class="fas fa-external-link-alt"></i>
                     </a>
@@ -78,61 +82,31 @@ classes: index-page
                         </ul>
                     {%- endif -%}
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
+                    {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
+                    {%- for c in p.companion_papers -%}
+                        {%- assign head = c | slice: 0, 3 -%}
+                        {%- if head == "10." -%}
+                            {%- assign key = "doi:" | append: c | downcase -%}{%- assign href = "https://doi.org/" | append: c -%}{%- assign fallback = "DOI" -%}
+                        {%- else -%}
+                            {%- assign key = "arxiv:" | append: c -%}{%- assign href = "https://arxiv.org/abs/" | append: c -%}{%- assign fallback = "arXiv" -%}
+                        {%- endif -%}
+                        {%- assign ref = site.data.ref_labels[key] -%}
+                        {%- unless forloop.first %}, {% endunless -%}
+                        <a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}</a>
+                    {%- endfor -%}
+                    ]</span>
+                    {%- endif %}
                     </div>
+                    {%- if desc != "" -%}
+                    <span class="desc-text" id="desc-{{ p.slug }}" hidden>{{ desc }}</span>
+                    {%- endif -%}
                 </td>
                 <td class="badge-cell" data-search="{{ p.badges | join: ' ' }}">
                     {%- if p.badges.size > 0 -%}
                     <button type="button" class="bfp" data-badges="{{ p.badges | join: ' ' }}" aria-label="Badges of {{ p.title | escape }}" aria-expanded="false">{% include badge-grid.html badges=p.badges mode="mini" %}</button>
                     {%- endif -%}
                 </td>
-                <td>
-                    {%- if p.references or p.companion_papers or p.doi -%}
-                        <ul class="reference-list">
-                        {%- if p.doi -%}
-                            <li><a href="https://doi.org/{{ p.doi }}" target="_blank">DOI</a></li>
-                        {%- endif -%}
-                        {%- for c in p.companion_papers -%}
-                            {%- assign head = c | slice: 0, 3 -%}
-                            <li>
-                            {%- if head == "10." -%}
-                                <a href="https://doi.org/{{ c }}" target="_blank">DOI</a>
-                            {%- else -%}
-                                <a href="https://arxiv.org/abs/{{ c }}" target="_blank">arXiv</a>
-                            {%- endif -%}
-                            </li>
-                        {%- endfor -%}
-                        {%- for ref_hash in p.references -%}
-                            {%- for r in ref_hash -%}
-                                {%- assign ref_type = r[0] -%}
-                                <li>
-                                {%- case ref_type -%}
-                                {%- when "arxiv" -%}
-                                    <a href="https://arxiv.org/abs/{{ r[1] }}" target="_blank">arXiv</a>
-                                {%- when "doi" -%}
-                                    <a href="https://doi.org/{{ r[1] }}" target="_blank">DOI</a>
-                                {%- when "eprint" -%}
-                                    <a href="https://eprint.iacr.org/{{ r[1] }}" target="_blank">ePrint</a>
-                                {%- when "rg" -%}
-                                    <a href="https://www.researchgate.net/publication/{{ r[1] }}" target="_blank">RG</a>
-                                {%- when "isbn" -%}
-                                    <a href="https://www.google.com/search?tbm=bks&q=isbn:{{ r[1] }}" target="_blank">ISBN</a>
-                                {%- when "issn" -%}
-                                    <a href="https://portal.issn.org/resource/ISSN/{{ r[1] }}" target="_blank">ISSN</a>
-                                {%- else -%}
-                                    {%- assign scheme = r[1] | slice: 0, 4 -%}
-                                    {%- if scheme == "http" -%}
-                                    <a href="{{ r[1] }}">{{ r[0] }}</a>
-                                    {%- else -%}
-                                    <span title="{{ r[1] | escape }}">{{ r[0] }}</span>
-                                    {%- endif -%}
-                                {%- endcase -%}
-                                </li>
-                            {%- endfor -%}
-                        {%- endfor -%}
-                        </ul>
-                    {%- endif -%}
-                </td>
-                <td data-search="{%- if p.area -%}|{{ p.area | join: '|' }}|{%- endif -%}">
+                <td class="col-wide" data-search="{%- if p.area -%}|{{ p.area | join: '|' }}|{%- endif -%}">
                     {%- if p.area -%}
                        <ul class="area-list">
                        {%- for a in p.area -%}
@@ -141,7 +115,7 @@ classes: index-page
                        </ul>
                     {%- endif -%}
                 </td>
-                <td>
+                <td class="col-wide">
                     {%- if p.tags -%}
                         <ul class="tag-list">
                         {%- for t in p.tags -%}
@@ -151,9 +125,7 @@ classes: index-page
                     {%- endif %}
                 </td>
                 <td>
-                  {%- if p.short_description -%}
-                    {{ p.short_description }}
-                  {%- endif -%}
+                  {{ desc }}
                 </td>
             </tr>
         {%- endfor -%}
@@ -162,6 +134,7 @@ classes: index-page
 </div>
 
 <script src="/assets/js/index-facets.js"></script>
+<script src="/assets/js/index-desc.js"></script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "DataCatalog", "name": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}, "url": {{ site.url | jsonify }}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
 </script>

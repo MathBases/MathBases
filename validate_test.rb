@@ -120,6 +120,10 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "invalid license 'CC BY 4.0' (use an SPDX identifier", 'sample.md' => entry(extra: 'license: CC BY 4.0')
     assert_rejected "license 'Zlib' is not listed in _data/facets.yml", 'sample.md' => entry(extra: 'license: Zlib')
     assert_rejected "license 'other' needs a 'license_note'", 'sample.md' => entry(extra: 'license: other')
+    ok, out = validate('sample.md' => entry(extra: 'license: none'))
+    assert ok, out
+    assert_rejected "license 'none' contradicts the has_license badge",
+                    'sample.md' => entry(extra: "license: none\nbadges: [has_license]")
   end
 
   def test_license_vocabulary_is_spdx
@@ -205,6 +209,22 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected 'must be a quoted arXiv identifier or DOI',
                     'sample.md' => entry(extra: 'companion_papers: ["https://arxiv.org/abs/2403.16147"]')
     assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
+  end
+
+  def test_cite
+    ok, out = validate('sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n  - arxiv: \"math/0309285\""))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(extra: "cite:\n  - text: \"A. Author, Sample, {year}, accessed {accessed}\""))
+    assert ok, out
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - text: \"\"")
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - text: \"Sample, {month}\"")
+    ok, out = validate('sample.md' => entry(extra: "cite:\n  - text: 'Tables over $\\mathbb{F}_q$ and $p^{2}$, \\emph{online}, {year}'"))
+    assert ok, out
+    assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: 10.5281/zenodo.123')
+    assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: []')
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - arxiv: 2403.16147")
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - url: \"https://example.org\"")
+    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n    arxiv: \"2403.16147\"")
   end
 
   def test_author_type

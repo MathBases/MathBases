@@ -19,9 +19,13 @@ The keys are listed below; each name links to its criteria.
 {%- assign group_badges = site.data.badges.badges | where: "group", group.key -%}
 * {{ group.label }}: {% for badge in group_badges %}[{{ badge.name }}](badges#{{ badge.key }}) `{{ badge.key }}`{% unless forloop.last %}, {% endunless %}{% endfor %}
 {% endfor %}
+### Citations
+
+Each entry page has a Cite block with BibTeX.  If the database says how it wants to be cited, record that under `cite`: the papers or datasets it names as `doi` or `arxiv` items, and its own wording as a `text` item, copied as the site gives it, with `{year}` and `{accessed}` where it asks for the year or date of access.  Without a `doi` or `arxiv` item, the page cites the entry's `doi`, then its first companion paper, and failing both builds an `@misc` from the entry itself.  The BibTeX comes from doi.org and arXiv: run `make citations` to fetch any that is missing and commit the change to `_data/bibtex.yml`.  If you skip this, the site build fetches it, but it is not kept.
+
 ### Licenses
 
-Record the license of the data in the `license` field as its [SPDX identifier](https://spdx.org/licenses/), spelled exactly as in the Identifier column there: `CC-BY-4.0`, not "CC BY 4.0" or a link to the license text.  Identifiers carry the version, and for the GNU licenses an `-only` or `-or-later` suffix.  The identifiers in use so far are listed under `license` in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml); if the one you need is on the SPDX list but missing from that file, add a line for it in the same pull request.  For terms with no SPDX identifier (custom terms, "free for academic use"), set `license: other` and state the terms in `license_note`.  Leave `license` out when the database states no terms.
+Record the license of the data in the `license` field as its [SPDX identifier](https://spdx.org/licenses/), spelled exactly as in the Identifier column there: `CC-BY-4.0`, not "CC BY 4.0" or a link to the license text.  Identifiers carry the version, and for the GNU licenses an `-only` or `-or-later` suffix.  The identifiers in use so far are listed under `license` in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml); if the one you need is on the SPDX list but missing from that file, add a line for it in the same pull request.  For terms with no SPDX identifier (custom terms, "free for academic use"), set `license: other` and state the terms in `license_note`.  If you looked and the database states no terms anywhere, set `license: none`; leaving `license` out means nobody has checked yet.  The difference matters: data with no stated terms cannot be assumed free to reuse.
 
 ## Helping others create databases
 

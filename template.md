@@ -20,7 +20,7 @@ software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, Sag
 format: # OPTIONAL, file formats the data comes in (plain text, CSV, JSON, graph6, ...); see _data/facets.yml
   - CSV
 verification: proven # OPTIONAL, how far the data can be trusted: proven, formally verified, certified, conditional, heuristic or unverified (may be a list); see _data/facets.yml
-license: CC-BY-SA-4.0 # ENCOURAGED, the license under which the data may be used, as its SPDX identifier (https://spdx.org/licenses/), not its name or URL; see _data/facets.yml. Omit if you have not looked; use `other` if the terms have no SPDX identifier
+license: CC-BY-SA-4.0 # ENCOURAGED, the license under which the data may be used, as its SPDX identifier (https://spdx.org/licenses/), not its name or URL; see _data/facets.yml. Use `other` if the terms have no SPDX identifier, and `none` if you looked and the database states no terms; omit only if you have not looked
 license_note: "Free for academic use" # REQUIRED when license is `other`: the terms, in a sentence. Otherwise OPTIONAL: what the license does not cover
 num_objects: 123456 # OPTIONAL, number of objects in the dataset
 num_datasets: 4 # OPTIONAL, number of collections of different objects; omit if equal to 1
@@ -59,8 +59,13 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
   - name: The Favorite Database collaboration
     type: organization # OPTIONAL, for a collaboration, team or institution; individual people need no type
 companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv identifiers or DOIs
+  # The index labels them alpha-style, e.g. [Ked17]; the build looks up authors and year.
   - "9999.54321"
   - "10.0000/0000"
+cite: # OPTIONAL, what the maintainers ask users to cite: DOIs and quoted arXiv identifiers, for which the entry page shows BibTeX, and the citation the site itself recommends, as text. Without a doi or arxiv item, the BibTeX is for doi, else the first companion paper
+  - text: "E. Noether and L. Euler, My Favorite Database, https://my-favorite-database.org, {year}, accessed {accessed}" # as the site words it; {year} and {accessed} become the reader's year and date
+  - doi: 10.0000/0000
+  - arxiv: "9999.54321"
 references: # OPTIONAL, anything else worth citing; include as many as you like
   - url: "https://other_databaase.com"
   - doi: 10.0000/0000

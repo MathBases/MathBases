@@ -61,7 +61,7 @@ classes: index-page
                 {%- else -%}
                     {%- assign desc = p.content | split: "</p>" | first | strip_html | normalize_whitespace | strip | truncatewords: 35, "…" -%}
                 {%- endif -%}
-                <td class="name-td" data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
+                <td data-search="{{ p.title | escape }} {{ p.authors | map: 'name' | join: ' ' | escape }}{% if p.kind and p.kind != 'dataset' %} {{ p.kind }}{% endif %}">
                     {%- if p.accessible != null and p.accessible == false -%}
                     <span class="entry-title"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}

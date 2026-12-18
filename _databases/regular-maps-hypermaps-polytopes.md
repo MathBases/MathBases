@@ -8,6 +8,7 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 title: Lists of regular maps, hypermaps and polytopes, trivalent symmetric graphs,
   and surface actions
+short_description: "Lists of regular and chiral maps and hypermaps by genus, regular and chiral polytopes with up to 2000 flags, cubic symmetric graphs on up to 10,000 vertices, and large group actions on surfaces."
 area:
 - combinatorics
 kind: collection

@@ -19,6 +19,7 @@ mirrors:
 tags:
 - lattice (order)
 title: An Atlas of Subgroup Lattices of Finite Almost Simple Groups
+short_description: "Subgroup lattices, given as PDF tables, of the almost simple groups whose simple socle is in the ATLAS of Finite Groups and has order under one million."
 date_added: 2023-12-06
 completeness: "Contains the subgroup lattices of all almost simple groups G with S <= G <= Aut(S), where S is a simple group of order less than 1 million in the ATLAS of Finite Groups. Some larger groups are included, but not systematically."
 badges:

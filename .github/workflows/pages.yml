@@ -54,6 +54,8 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Generate sort keys
         run: ruby bin/gen_sort_keys.rb
+      - name: Label companion papers
+        run: ruby bin/gen_ref_labels.rb
       - name: Generate citations
         run: ruby bin/gen_citations.rb
       - name: Build with Jekyll

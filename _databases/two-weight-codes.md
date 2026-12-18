@@ -6,13 +6,23 @@ id: two-weight-codes
 location: http://www.tec.hkr.se/~chen/research/2-weight-codes/index.htm
 accessible: false
 date_added: 2025-05-09
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 title: Two-Weight Codes
 area:
 - combinatorics
+msc:
+- "94B05"
+- "05E30"
 compiled_by: computed
+license: "none"
+contact_email: "eric.chen@hkr.se"
+references:
+- doi: 10.1112/blms/18.2.97
 tags:
 - coding theory
+- "projective codes"
+- "strongly regular graphs"
+- "linear codes"
 
 badges:
 - content_documentation

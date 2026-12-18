@@ -12,11 +12,20 @@ compiled_by: curated
 format:
 - HTML
 tags:
-- triangle cubic
 - triangle center
+- "CTC"
+- "Neuberg cubic"
+- "isocubics"
+- "pivotal cubics"
+- "isogonal conjugate"
+- "barycentric coordinates"
 title: Catalogue of Triangle Cubics
+msc:
+- "51M04"
+- "14H50"
+license: "none"
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 badges:
 - has_labels
 - content_documentation2

@@ -5,25 +5,31 @@ title: Data and programs on congruence covers of twist-knot orbifolds
 area:
   - geometric topology
   - number theory
+msc:
+  - "57K32"
+  - "11F75"
 compiled_by: computed
 access:
   - download
+license: "none"
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: Magma code and data on congruence covers of twist-knot orbifolds and on pro-p completions of the closed SnapPea census manifolds.
 authors:
   - name: Frank Calegari
     homepage: "https://math.uchicago.edu/~fcale/"
+    orcid: "https://orcid.org/0000-0001-5542-6373"
   - name: Nathan Dunfield
     homepage: "https://nmd.web.illinois.edu/"
+    orcid: "https://orcid.org/0000-0002-9152-6598"
 companion_papers:
   - "math/0508271"
-references:
-  - paper: "F. Calegari and N. M. Dunfield, Automorphic forms and rational homology 3-spheres, Geometry & Topology 10 (2006), 295-329"
 tags:
   - 3-manifolds
-  - orbifolds
-  - congruence covers
+  - "rational homology 3-spheres"
+  - "automorphic forms"
+  - "pro-p completions"
+  - "SnapPea census"
 badges:
 - downloadable2
 - has_code

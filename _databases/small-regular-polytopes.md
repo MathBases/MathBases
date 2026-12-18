@@ -14,11 +14,20 @@ compiled_by: computed
 format:
 - HTML
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - abstract polytope
+- "Schläfli symbol"
+- "automorphism group"
+- "Petrial"
 title: An Atlas of Small Regular Polytopes
+msc:
+- "52B15"
+- "51M20"
+- "20F65"
+license: "none"
 completeness: "All regular abstract polytopes whose automorphism group has order at most 2000, except orders 1024 and 1536, which are not practical with current theory and computing; based on GAP's enumeration of groups of order up to 2000."
+contact_email: "mike40033@gmail.com"
 badges:
 - citable
 - versioned

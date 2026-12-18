@@ -30,6 +30,7 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 badges:
 - citable
+- has_labels
 - downloadable
 - has_code
 - schema
@@ -37,6 +38,7 @@ badges:
 - collaborative
 badge_evidence:
   citable: "'Please cite us' with the three arXiv papers listed. https://www.rossealtman.com/toriccy"
+  has_labels: "Records use POLYID and parent-scoped GEOMN, TRIANGN and INVOLN indices; the query builder's hover text explains each identifier. https://www.rossealtman.com/toriccy"
   downloadable: "Query results export as TSV files; a link to download the full database is also offered. https://www.rossealtman.com/toriccy"
   has_code: "Computation and DB scripts public on the maintainer's GitHub (linked from site footer); no license. https://github.com/knowbodynos/toric_cy3_orientifolds"
   schema: "Fields of each table (POLY, GEOM, TRIANG, INVOL, SWISSCHEESE) identified in the query builder. https://www.rossealtman.com/toriccy"

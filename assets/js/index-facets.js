@@ -285,6 +285,23 @@
         const search = wrapper && wrapper.querySelector('.dataTables_filter');
         if (search) { toolbar.appendChild(search); }
 
+        // On this page the masthead's Random button picks among the rows the
+        // filters and search box leave (with none left it keeps /random). The
+        // pick lives on the href, redrawn with the results and re-rolled on
+        // each press, so new-tab, middle and context-menu opens use it too.
+        const randomEl = document.getElementById('random-entry');
+        if (randomEl) {
+            const fallback = randomEl.getAttribute('href');
+            const pick = function () {
+                const links = table.rows({ search: 'applied' }).nodes().toArray()
+                    .map(tr => tr.querySelector('.entry-details')).filter(Boolean);
+                randomEl.href = links.length ? links[Math.floor(Math.random() * links.length)].href : fallback;
+            };
+            table.on('draw', pick);
+            randomEl.addEventListener('pointerdown', pick);
+            randomEl.addEventListener('keydown', function (e) { if (e.key === 'Enter') { pick(); } });
+        }
+
         table.on('draw', render);
         panel.hidden = false;
         toolbar.hidden = false;

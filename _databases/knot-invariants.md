@@ -31,8 +31,15 @@ tags:
 - knot theory
 title: 'KnotInfo: Table of Knot Invariants'
 searchable: true
-cite:
-  - text: "C. Livingston and A. H. Moore, KnotInfo: Table of Knot Invariants, knotinfo.org, {accessed}"
+citation:
+  - type: database
+    authors:
+      - family-names: Livingston
+        given-names: C.
+      - family-names: Moore
+        given-names: A. H.
+    title: "KnotInfo: Table of Knot Invariants"
+    url: https://knotinfo.org
 badges:
 - citable
 - versioned

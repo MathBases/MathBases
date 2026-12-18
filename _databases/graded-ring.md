@@ -24,8 +24,15 @@ tags:
 title: Graded Ring Database
 
 completeness: "Covers several classifications of graded rings, including Fano 3-folds searchable by codimension, index and basket; the lists for Fano index above 2 are under construction and provisional. Not claimed to be complete."
-cite:
-  - text: "G. Brown and A. Kasprzyk, The Graded Ring Database, https://www.grdb.co.uk"
+citation:
+  - type: database
+    authors:
+      - family-names: Brown
+        given-names: G.
+      - family-names: Kasprzyk
+        given-names: A.
+    title: "The Graded Ring Database"
+    url: https://www.grdb.co.uk
 badges:
 - citable
 - downloadable

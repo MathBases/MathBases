@@ -211,20 +211,65 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
   end
 
-  def test_cite
-    ok, out = validate('sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n  - arxiv: \"math/0309285\""))
+  ARTICLE = <<~YAML
+    citation:
+      - type: article
+        authors:
+          - family-names: Flor
+            given-names: Gemma
+            name-particle: de la
+          - name: The Sample collaboration
+        et-al: true
+        title: 'Tables over $\\mathbb{F}_q$ & more_data, 100% #1'
+        journal: J. Samples
+        volume: 4
+        issue: 2-3
+        start: 15
+        end: 27
+        year: 2006
+        doi: 10.1524/zkri.2006.221.1.15
+  YAML
+
+  def citation(extra = '', type: 'database', fields: "title: Sample\n    url: https://example.org")
+    "citation:\n  - type: #{type}\n    authors:\n      - family-names: Author\n    #{fields}#{extra}"
+  end
+
+  def test_citation
+    ok, out = validate('sample.md' => entry(extra: ARTICLE))
     assert ok, out
-    ok, out = validate('sample.md' => entry(extra: "cite:\n  - text: \"A. Author, Sample, {year}, accessed {accessed}\""))
+    ok, out = validate('sample.md' => entry(extra: citation))
     assert ok, out
-    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - text: \"\"")
-    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - text: \"Sample, {month}\"")
-    ok, out = validate('sample.md' => entry(extra: "cite:\n  - text: 'Tables over $\\mathbb{F}_q$ and $p^{2}$, \\emph{online}, {year}'"))
+    ok, out = validate('sample.md' => entry(extra: citation(type: 'article', fields: "title: Sample\n    year: 2024\n    arxiv: \"2403.16147\"")))
     assert ok, out
-    assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: 10.5281/zenodo.123')
-    assert_rejected 'must be a non-empty list', 'sample.md' => entry(extra: 'cite: []')
-    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - arxiv: 2403.16147")
-    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - url: \"https://example.org\"")
-    assert_rejected 'cite item 1 must be', 'sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123\n    arxiv: \"2403.16147\"")
+    ok, out = validate('sample.md' => entry(extra: "citation:\n  - type: database\n    editors:\n      - name: NIST\n    title: DLMF\n    doi: 10.1000/x"))
+    assert ok, out
+    assert_rejected "'cite' was replaced by 'citation'", 'sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123")
+    assert_rejected "'citation' must be a non-empty list", 'sample.md' => entry(extra: 'citation: []')
+    assert_rejected 'citation 1 needs a type', 'sample.md' => entry(extra: citation(type: 'blog'))
+    assert_rejected 'citation 1 needs authors or editors', 'sample.md' => entry(extra: "citation:\n  - type: website\n    title: S\n    url: https://example.org")
+    assert_rejected 'author 1 needs family-names', 'sample.md' => entry(extra: "citation:\n  - type: website\n    authors:\n      - given-names: A\n    title: S\n    url: https://example.org")
+    assert_rejected "author 1 is an organisation: give only 'name'", 'sample.md' => entry(extra: "citation:\n  - type: website\n    authors:\n      - name: S\n        family-names: A\n    title: S\n    url: https://example.org")
+    assert_rejected "has unknown field 'pages'", 'sample.md' => entry(extra: citation("\n    pages: 3"))
+    assert_rejected 'of type database needs a url or doi', 'sample.md' => entry(extra: citation(fields: 'title: Sample'))
+    assert_rejected 'of type article needs a year', 'sample.md' => entry(extra: citation(type: 'article', fields: "title: S\n    journal: J"))
+    assert_rejected 'of type article needs a journal', 'sample.md' => entry(extra: citation(type: 'article', fields: "title: S\n    year: 2000"))
+    assert_rejected 'of type book needs a publisher', 'sample.md' => entry(extra: citation(type: 'book', fields: "title: S\n    year: 2000"))
+    assert_rejected "'year' must be a four-digit year", 'sample.md' => entry(extra: citation("\n    year: \"2006\""))
+    assert_rejected "'arxiv' must be a quoted arXiv identifier", 'sample.md' => entry(extra: citation("\n    arxiv: 2403.16147"))
+    assert_rejected "'doi' must be a DOI", 'sample.md' => entry(extra: citation("\n    doi: doi:10.1/x"))
+    assert_rejected 'title has \\ { } outside $...$', 'sample.md' => entry(extra: citation(fields: "title: '\\emph{S}'\n    url: https://example.org"))
+    assert_rejected 'author 1 family-names has \\ { } outside $...$', 'sample.md' => entry(extra: "citation:\n  - type: website\n    authors:\n      - family-names: 'Mari{\\v c}'\n    title: S\n    url: https://example.org")
+    assert_rejected 'title has an unmatched $', 'sample.md' => entry(extra: citation(fields: "title: 'Costs $5'\n    url: https://example.org"))
+  end
+
+  def test_citable_badge_wants_a_citation
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable]"))
+    assert ok, out
+    assert_includes out, "claims the citable badge but has no 'citation'"
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable2]\n#{ARTICLE}"))
+    assert_includes out, 'claims citable2 but no citation of type data, database or software has a doi'
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable2]\n#{citation(fields: "title: S\n    doi: 10.5281/zenodo.1")}"))
+    refute_includes out, 'Warnings', out
   end
 
   def test_author_type

@@ -20,8 +20,17 @@ date_added: 2025-06-06
 last_checked: 2026-12-16
 short_description: Examples of nonperiodic substitution tilings
 license: CC-BY-NC-SA-2.0
-cite:
-  - text: "D. Frettlöh, F. Gähler, E. Harriss: Tilings encyclopedia, https://tilings.math.uni-bielefeld.de/"
+citation:
+  - type: database
+    authors:
+      - family-names: Frettlöh
+        given-names: D.
+      - family-names: Gähler
+        given-names: F.
+      - family-names: Harriss
+        given-names: E.
+    title: "Tilings encyclopedia"
+    url: https://tilings.math.uni-bielefeld.de/
 badges:
 - citable
 - downloadable

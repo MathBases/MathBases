@@ -15,8 +15,15 @@ area:
 compiled_by: community
 searchable: true
 license: CC-BY-4.0
-cite:
-  - doi: "10.5281/zenodo.7745128"
+citation:
+  - type: data
+    authors:
+      - family-names: Schwiebert
+        given-names: Ryan C.
+    title: "rschwiebert/dart_data"
+    publisher: "Zenodo"
+    year: 2023
+    doi: 10.5281/zenodo.7745128
 badges:
 - citable2
 - versioned

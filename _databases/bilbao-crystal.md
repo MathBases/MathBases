@@ -12,10 +12,77 @@ authors:
   homepage: https://www.cryst.ehu.es/wiki/index.php/About_the_Bilbao_Crystallographic_Server
 short_description: Applications of group theory to crystallography
 searchable: true
-cite:
-  - text: "M. I. Aroyo, J. M. Perez-Mato, D. Orobengoa, E. Tasci, G. de la Flor and A. Kirov, Crystallography online: Bilbao Crystallographic Server, Bulg. Chem. Commun. 43(2), 183-197 (2011)"
-  - doi: "10.1524/zkri.2006.221.1.15"
-  - doi: "10.1107/S0108767305040286"
+citation:
+  - type: article
+    authors:
+      - family-names: Aroyo
+        given-names: M. I.
+      - family-names: Perez-Mato
+        given-names: J. M.
+      - family-names: Orobengoa
+        given-names: D.
+      - family-names: Tasci
+        given-names: E.
+      - family-names: Flor
+        given-names: G.
+        name-particle: de la
+      - family-names: Kirov
+        given-names: A.
+    title: "Crystallography online: Bilbao Crystallographic Server"
+    journal: "Bulg. Chem. Commun."
+    volume: 43
+    issue: 2
+    start: 183
+    end: 197
+    year: 2011
+  - type: article
+    authors:
+      - family-names: Aroyo
+        given-names: Mois Ilia
+      - family-names: Perez-Mato
+        given-names: Juan Manuel
+      - family-names: Capillas
+        given-names: Cesar
+      - family-names: Kroumova
+        given-names: Eli
+      - family-names: Ivantchev
+        given-names: Svetoslav
+      - family-names: Madariaga
+        given-names: Gotzon
+      - family-names: Kirov
+        given-names: Asen
+      - family-names: Wondratschek
+        given-names: Hans
+    title: "Bilbao Crystallographic Server: I. Databases and crystallographic computing programs"
+    journal: "Zeitschrift für Kristallographie – Crystalline Materials"
+    volume: 221
+    issue: 1
+    start: 15
+    end: 27
+    year: 2006
+    month: 1
+    doi: 10.1524/zkri.2006.221.1.15
+  - type: article
+    authors:
+      - family-names: Aroyo
+        given-names: Mois I.
+      - family-names: Kirov
+        given-names: Asen
+      - family-names: Capillas
+        given-names: Cesar
+      - family-names: Perez-Mato
+        given-names: J. M.
+      - family-names: Wondratschek
+        given-names: Hans
+    title: "Bilbao Crystallographic Server. II. Representations of crystallographic point groups and space groups"
+    journal: "Acta Crystallographica Section A"
+    volume: 62
+    issue: 2
+    start: 115
+    end: 128
+    year: 2006
+    month: 3
+    doi: 10.1107/S0108767305040286
 badges:
 - citable
 - content_documentation

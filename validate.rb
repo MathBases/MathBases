@@ -20,7 +20,15 @@ class DatabaseEntryValidator
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   AUTHOR_TYPES = %w[person organization].freeze
-  CITE_PLACEHOLDERS = %w[accessed year].freeze
+  # `citation` items use CITATION.cff's names, plus arxiv and et-al, which CFF lacks.
+  CITATION_TYPES = %w[article book conference-paper data database report software thesis website].freeze
+  CITATION_KEYS = %w[type authors editors et-al title year month journal volume issue start end publisher
+                     collection-title isbn issn version doi arxiv url notes].freeze
+  CITATION_TEXT_KEYS = %w[title journal publisher collection-title version notes].freeze
+  CITATION_PERSON_KEYS = %w[family-names given-names name-particle name-suffix].freeze
+  # Types that cite a dated publication rather than a resource consulted online.
+  CITATION_DATED_TYPES = %w[article book conference-paper report thesis].freeze
+  CITATION_ONLINE_TYPES = %w[data database software website].freeze
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
   # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
   SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
@@ -31,7 +39,7 @@ class DatabaseEntryValidator
     license license_note num_objects num_datasets related num_contributors size is_compressed
     generation_time code_location doi version version_date changelog start_date end_date accessible
     mirrors date_added last_checked completeness searchable short_description contact_email authors
-    companion_papers cite references tags badges
+    companion_papers citation references tags badges
   ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',
@@ -133,7 +141,8 @@ class DatabaseEntryValidator
     check_doi(filename, fm)
     check_msc(filename, fm)
     check_companion_papers(filename, fm)
-    check_cite(filename, fm)
+    check_citation(filename, fm)
+    check_citable_badge(filename, fm)
     check_reference_arxiv_ids(filename, fm)
     check_related(filename, fm)
     check_id_matches_filename(filename, fm)
@@ -290,7 +299,7 @@ class DatabaseEntryValidator
   end
 
   def check_unknown_fields(filename, fm)
-    (fm.keys - KNOWN_FIELDS).each do |field|
+    (fm.keys - KNOWN_FIELDS - ['cite']).each do |field|
       @errors << "#{filename}: unknown field '#{field}' (see template.md)"
     end
   end
@@ -394,30 +403,123 @@ class DatabaseEntryValidator
     end
   end
 
-  def check_cite(filename, fm)
-    return unless fm.key?('cite')
+  def check_citation(filename, fm)
+    if fm.key?('cite')
+      @errors << "#{filename}: 'cite' was replaced by 'citation', which spells each reference out field by field (see template.md)"
+    end
+    return unless fm.key?('citation')
 
-    items = fm['cite']
+    items = fm['citation']
     unless items.is_a?(Array) && !items.empty?
-      @errors << "#{filename}: 'cite' must be a non-empty list"
+      @errors << "#{filename}: 'citation' must be a non-empty list"
       return
     end
 
     items.each_with_index do |item, i|
-      key, value = item.first if item.is_a?(Hash) && item.size == 1
-      next if key == 'doi' && value.is_a?(String) && value.match?(DOI_RE)
-      next if key == 'arxiv' && value.is_a?(String) && value.match?(ARXIV_RE)
-      next if key == 'text' && text?(value) && (cite_placeholders(value) - CITE_PLACEHOLDERS).empty?
-
-      @errors << "#{filename}: cite item #{i + 1} must be a single doi, quoted arxiv identifier, " \
-                 "or text (whose only placeholders are {accessed} and {year})"
+      where = "#{filename}: citation #{i + 1}"
+      unless item.is_a?(Hash)
+        @errors << "#{where} must be a mapping"
+        next
+      end
+      citation_item_errors(item).each { |e| @errors << "#{where} #{e}" }
     end
   end
 
-  # Lowercase {word}s in prose are placeholders; TeX groups (in math, or a command's argument) are not.
-  def cite_placeholders(text)
-    prose = text.gsub(/(?<!\\)\$.*?(?<!\\)\$/m, '')
-    prose.scan(/(\\[A-Za-z]+)?\{(\w+)\}/).filter_map { |command, word| word if command.nil? && word.match?(/\A[a-z]+\z/) }
+  def citation_item_errors(item)
+    errors = (item.keys - CITATION_KEYS).map { |k| "has unknown field '#{k}'" }
+    type = item['type']
+    errors << "needs a type: #{CITATION_TYPES.join(', ')}" unless CITATION_TYPES.include?(type)
+    errors << 'needs a title' unless text?(item['title'])
+    unless %w[authors editors].any? { |k| item.key?(k) }
+      errors << 'needs authors or editors'
+    end
+    %w[authors editors].each do |k|
+      errors.concat(citation_names_errors(k, item[k])) if item.key?(k)
+    end
+    errors << "'et-al' must be true or false" if item.key?('et-al') && ![true, false].include?(item['et-al'])
+    CITATION_TEXT_KEYS.each do |k|
+      next unless item.key?(k)
+
+      errors << (text?(item[k]) ? tex_safety_error(k, item[k]) : "'#{k}' must be text")
+    end
+    errors.concat(citation_number_errors(item))
+    errors.concat(citation_identifier_errors(item))
+    errors.concat(citation_type_errors(type, item))
+    errors.compact
+  end
+
+  def citation_names_errors(key, names)
+    return ["'#{key}' must be a non-empty list"] unless names.is_a?(Array) && !names.empty?
+
+    names.each_with_index.flat_map do |n, j|
+      where = "#{key.chomp('s')} #{j + 1}"
+      next ["#{where} must be a mapping"] unless n.is_a?(Hash)
+
+      if n.key?('name')
+        next ["#{where} is an organisation: give only 'name'"] unless n.keys == ['name']
+
+        [text?(n['name']) ? tex_safety_error(where, n['name']) : "#{where} 'name' must be text"]
+      else
+        errors = (n.keys - CITATION_PERSON_KEYS).map { |k| "#{where} has unknown field '#{k}'" }
+        errors << "#{where} needs family-names, or name for an organisation" unless text?(n['family-names'])
+        errors + n.slice(*CITATION_PERSON_KEYS).map { |k, v| text?(v) ? tex_safety_error("#{where} #{k}", v) : "#{where} '#{k}' must be text" }
+      end
+    end.compact
+  end
+
+  def citation_number_errors(item)
+    errors = []
+    if item.key?('year') && !(item['year'].is_a?(Integer) && item['year'].between?(1000, 2100))
+      errors << "'year' must be a four-digit year"
+    end
+    errors << "'month' must be 1 to 12" if item.key?('month') && !(item['month'].is_a?(Integer) && item['month'].between?(1, 12))
+    %w[volume issue start end isbn issn].each do |k|
+      next unless item.key?(k)
+
+      v = item[k]
+      errors << "'#{k}' must be a number or text" unless v.is_a?(Integer) || (text?(v) && v.match?(/\A[\w.:-]+( [\w.:-]+)*\z/))
+    end
+    errors
+  end
+
+  def citation_identifier_errors(item)
+    errors = []
+    errors << "'doi' must be a DOI such as 10.1000/xyz" if item.key?('doi') && !(item['doi'].is_a?(String) && item['doi'].match?(DOI_RE))
+    errors << "'arxiv' must be a quoted arXiv identifier" if item.key?('arxiv') && !(item['arxiv'].is_a?(String) && item['arxiv'].match?(ARXIV_RE))
+    errors << "'url' must be an http(s) URL" if item.key?('url') && !(item['url'].is_a?(String) && item['url'].match?(URL_RE))
+    errors
+  end
+
+  def citation_type_errors(type, item)
+    errors = []
+    errors << "of type #{type} needs a year" if CITATION_DATED_TYPES.include?(type) && !item.key?('year')
+    errors << 'of type article needs a journal, or an arxiv identifier for a preprint' if type == 'article' && !item.key?('journal') && !item.key?('arxiv')
+    errors << 'of type book needs a publisher' if type == 'book' && !item.key?('publisher')
+    errors << 'of type conference-paper needs a collection-title' if type == 'conference-paper' && !item.key?('collection-title')
+    errors << "of type #{type} needs a url or doi" if CITATION_ONLINE_TYPES.include?(type) && !item.key?('url') && !item.key?('doi')
+    errors
+  end
+
+  # Fields are plain text with math in $...$; the site escapes & % # _ for BibTeX, so TeX markup outside math is refused.
+  def tex_safety_error(what, value)
+    return "#{what} has an unmatched $" if value.count('$').odd?
+
+    prose = value.gsub(/\$[^$]*\$/, '')
+    bad = %w[\\ { } ~ ^].select { |c| prose.include?(c) }
+    "#{what} has #{bad.join(' ')} outside $...$: write accents as Unicode and math between dollars" unless bad.empty?
+  end
+
+  # Bronze promises a recommended citation; silver and gold an identifier for the data itself.
+  def check_citable_badge(filename, fm)
+    level = Array(fm['badges']).grep(String).filter_map { |b| b.match(/\Acitable([1-3])?\z/) { |m| (m[1] || 1).to_i } }.max
+    return unless level
+
+    items = fm['citation'].is_a?(Array) ? fm['citation'].grep(Hash) : []
+    if items.empty?
+      @warnings << "#{filename}: claims the citable badge but has no 'citation'"
+    elsif level >= 2 && items.none? { |c| CITATION_ONLINE_TYPES.include?(c['type']) && c.key?('doi') }
+      @warnings << "#{filename}: claims citable#{level} but no citation of type data, database or software has a doi"
+    end
   end
 
   # An unquoted identifier is read by YAML as a number, which drops zeros: 2011.05000 becomes 2011.05.

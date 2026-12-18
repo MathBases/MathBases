@@ -32,7 +32,7 @@ katexOpts = {
   {left: "\\(", right: "\\)", display: false}
   ],
   maxExpand: Infinity,
-  // A citation's TeX belongs to the reader's document: show and copy it as written.
+  // BibTeX belongs to the reader's document: show and copy its TeX as written.
   ignoredClasses: ["ds-cite-entry"]};
   document.addEventListener("DOMContentLoaded", function() {
   renderMathInElement(document.body, katexOpts);

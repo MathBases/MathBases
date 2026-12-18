@@ -5,17 +5,21 @@ title: "Small hyperelliptic curves over Q"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14H45"
 kind: dataset
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 39500000
 num_datasets: 4
 size: 480499975
 is_compressed: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Curves of genus 2 to 5 with reduced discriminant at most 100,000; the page does not claim that every
   such curve is included.
@@ -23,7 +27,14 @@ short_description: "About 40 million hyperelliptic curves over Q of genus 2 to 5
 authors:
   - name: Michael Harrison
   - name: Tim Dokchitser
-    homepage: "http://www.maths.bris.ac.uk/~matyd/"
+    homepage: "https://people.maths.bris.ac.uk/~matyd/"
+    orcid: "https://orcid.org/0000-0001-8902-6458"
+tags:
+  - "discriminant"
+  - "reduced discriminant"
+  - "bad reduction"
+  - "genus 2 curves"
+  - "genus 3 curves"
 badges:
   - downloadable2
   - content_documentation

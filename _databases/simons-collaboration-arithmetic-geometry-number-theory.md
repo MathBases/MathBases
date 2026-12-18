@@ -5,9 +5,14 @@ title: "Simons Collaboration on Arithmetic Geometry, Number Theory, and Computat
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G"
+  - "11F"
+  - "11Y"
 kind: link list
 compiled_by: curated
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Links to datasets produced by the Simons Collaboration on Arithmetic Geometry, Number Theory, and Computation, from paramodular forms and genus 2 isogeny classes to LMFDB group, elliptic curve and modular curve data."
 related:
   - id: quinary-orthogonal-modular-forms-paramodular-forms
@@ -22,6 +27,20 @@ related:
     relation: overlaps
   - id: genus-3-curves-over-q
     relation: overlaps
+end_date: 2025-08-31
+authors:
+  - name: "Simons Collaboration on Arithmetic Geometry, Number Theory, and Computation"
+    type: "organization"
+    homepage: "https://agntc.org/"
+tags:
+  - "LMFDB"
+  - "paramodular forms"
+  - "Hilbert modular surfaces"
+  - "genus 2 curves"
+  - "genus 3 curves"
+  - "modular curves"
+  - "S-unit equations"
+  - "Galois representations"
 badges:
   - content_documentation
 ---

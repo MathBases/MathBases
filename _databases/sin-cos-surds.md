@@ -5,6 +5,9 @@ title: "Sin and Cos in Surds"
 area:
   - classical analysis and ODEs
   - mathematics education
+msc:
+  - "33B10"
+  - "26A09"
 kind: dataset
 compiled_by: computed
 audience:
@@ -17,11 +20,17 @@ license: other
 license_note: "Copyright Julian D. A. Wiseman, all rights reserved; quoting a modest portion is permitted with acknowledgement and a link to the source page."
 num_objects: 45
 start_date: 2008
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Exact expressions in nested square roots for sin and cos of every multiple of 3 degrees and of 5 5/8 degrees between 0 and 90 degrees."
 authors:
   - name: Julian D. A. Wiseman
     homepage: "http://www.jdawiseman.com/author.html"
+tags:
+  - "trigonometric functions"
+  - "trigonometry"
+  - "nested radicals"
+  - "square roots"
+  - "exact values"
 badges:
   - has_license
   - content_documentation

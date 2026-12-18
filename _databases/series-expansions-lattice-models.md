@@ -5,12 +5,17 @@ title: "Series expansions for lattice models (Jensen)"
 area:
   - combinatorics
   - mathematical physics
+msc:
+  - "82B20"
+  - "05A15"
+  - "82B41"
 kind: collection
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20160216160738/http://www.ms.unimelb.edu.au:80/~iwan/"
@@ -29,6 +34,17 @@ last_checked: 2026-12-17
 short_description: "Iwan Jensen's former Melbourne pages of exact series expansions and enumerations for lattice animals, Ising and Potts models, self-avoiding walks and polygons, meanders and percolation."
 authors:
   - name: Iwan Jensen
+    homepage: "https://github.com/IwanJensen"
+    orcid: "https://orcid.org/0000-0001-6618-8470"
+tags:
+  - "lattice animals"
+  - "polyominoes"
+  - "self-avoiding walks"
+  - "self-avoiding polygons"
+  - "Ising model"
+  - "Potts model"
+  - "percolation"
+  - "meanders"
 ---
 
 Iwan Jensen's series pages at the University of Melbourne gave the coefficients of long series expansions computed

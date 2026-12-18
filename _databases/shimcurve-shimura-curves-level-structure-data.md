@@ -5,6 +5,10 @@ title: "ShimCurve: Shimura curves with level structure"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "14G35"
+  - "11G10"
 kind: dataset
 compiled_by: computed
 access:
@@ -14,11 +18,19 @@ software:
 format:
   - Magma
   - plain text
+license: "none"
 start_date: 2023
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Magma package and tables of genera and other invariants of the Shimura curves X_H attached to a quaternion order with a polarized element and level N."
 references:
   - arxiv: "2308.15193"
+tags:
+  - "quaternion algebras"
+  - "QM abelian surfaces"
+  - "PQM surfaces"
+  - "genus"
+  - "gonality"
+  - "Atkin-Lehner involutions"
 badges:
   - downloadable
   - cas_connection2

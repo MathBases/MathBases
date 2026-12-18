@@ -5,22 +5,33 @@ title: "Small integral trees"
 area:
   - combinatorics
   - spectral theory
+msc:
+  - "05C05"
+  - "05C50"
 kind: dataset
 compiled_by: computed
 format:
   - HTML
 verification: proven
+license: "none"
 num_objects: 28
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All integral trees on at most 50 vertices (28 trees). A second list of integral trees on at most 100 vertices is
   explicitly not claimed to be complete.
 short_description: "All 28 integral trees (trees whose adjacency eigenvalues are all integers) on at most 50 vertices, and further examples up to 100 vertices, as level sequences with spectra."
+contact_email: "aeb@cwi.nl"
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 companion_papers:
   - "10.37236/876"
+tags:
+  - "integral graphs"
+  - "adjacency spectrum"
+  - "eigenvalues"
+  - "diameter"
+  - "level sequence"
 badges:
   - has_labels
   - content_documentation2

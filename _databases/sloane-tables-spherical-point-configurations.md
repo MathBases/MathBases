@@ -5,16 +5,20 @@ title: "Sloane's tables of point configurations on spheres"
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52C17"
+  - "05B30"
 kind: record table
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_datasets: 7
 mirrors:
   - "https://hdl.handle.net/1721.1/147004"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Putatively optimal configurations on the 2-sphere: coverings for N = 4 to 130, spherical t-designs for
   N up to 100, maximal-volume arrangements, and packings, coverings and maximal-volume arrangements with
@@ -24,10 +28,13 @@ completeness: >
 short_description: "Coordinates of putatively optimal coverings, spherical designs, maximal-volume arrangements and icosahedral configurations of points on the sphere, and of minimal-energy hard-sphere clusters in Euclidean space, from N. J. A. Sloane's tables, now maintained by Henry Cohn."
 authors:
   - name: N. J. A. Sloane
+    homepage: "http://neilsloane.com"
+    orcid: "https://orcid.org/0000-0001-7386-5222"
   - name: R. H. Hardin
   - name: W. D. Smith
   - name: Henry Cohn
     homepage: "https://cohn.mit.edu/"
+    orcid: "https://orcid.org/0000-0001-9261-4656"
 related:
   - id: henry-cohn-data-tables
     relation: part of
@@ -36,6 +43,15 @@ related:
 companion_papers:
   - "math/0207211"
   - "10.1007/BF02570704"
+tags:
+  - "spherical codes"
+  - "spherical designs"
+  - "t-designs"
+  - "coverings"
+  - "packings"
+  - "icosahedral symmetry"
+  - "hard spheres"
+  - "clusters"
 badges:
   - has_labels
   - downloadable2

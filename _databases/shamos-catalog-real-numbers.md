@@ -5,6 +5,9 @@ title: "A Catalog of the Real Numbers"
 area:
   - number theory
   - classical analysis and ODEs
+msc:
+  - "11Y60"
+  - "11-00"
 kind: dataset
 compiled_by: curated
 audience:
@@ -14,14 +17,21 @@ access:
   - PDF
 format:
   - PDF
-license: other
-license_note: "Copyright 2007 Michael Ian Shamos, all rights reserved."
+license: "none"
 size: 5324795
 end_date: 2009
 authors:
   - name: Michael Ian Shamos
-last_checked: 2026-12-17
+    homepage: "https://euro.ecom.cmu.edu/shamos.html"
+    orcid: "https://orcid.org/0009-0001-0776-3006"
+last_checked: 2026-12-18
 short_description: "A 663-page book listing more than 10,000 real numbers in lexicographic order of their decimal expansions, each with expressions that share its initial digits."
+tags:
+  - "decimal expansions"
+  - "constants"
+  - "series"
+  - "definite integrals"
+  - "Riemann zeta function"
 badges:
   - content_documentation
 ---

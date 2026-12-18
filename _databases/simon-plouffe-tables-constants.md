@@ -4,16 +4,29 @@ location: "http://www.plouffe.fr/simon/constants/"
 title: "Simon Plouffe's tables of constants"
 area:
   - number theory
+msc:
+  - "11Y60"
+  - "11Y65"
 kind: collection
 compiled_by: computed
 access:
   - download
 format:
   - plain text
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "A directory of about 260 plain text files of high-precision expansions of mathematical constants, long continued fractions, factorisations and zeta zeros."
 authors:
   - name: Simon Plouffe
+tags:
+  - "decimal expansions"
+  - "continued fractions"
+  - "zeta zeros"
+  - "Bernoulli numbers"
+  - "pi"
+  - "Euler's constant"
+  - "zeta values"
+  - "high precision"
 badges:
   - downloadable
 ---

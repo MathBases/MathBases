@@ -4,6 +4,9 @@ location: "https://github.com/p-e-w/sequencer"
 title: "Sequencer"
 area:
   - combinatorics
+msc:
+  - "11Y55"
+  - "68W30"
 kind: tool
 compiled_by: computed
 audience:
@@ -12,12 +15,22 @@ audience:
 access:
   - download
 code_location: "https://github.com/p-e-w/sequencer"
+version: "1.5.0"
+version_date: 2015-03-07
+changelog: "https://github.com/p-e-w/sequencer/releases"
 start_date: 2015
 end_date: 2015
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Program that identifies number sequences by generating all formulas up to a given size and checking them against the input"
 authors:
   - name: Philipp Emanuel Weidmann
+    homepage: "https://worldwidemann.com"
+tags:
+  - "integer sequences"
+  - "sequence identification"
+  - "recurrence relations"
+  - "closed form"
+  - "SequenceBoss"
 badges:
   - versioned
   - has_code

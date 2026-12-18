@@ -4,6 +4,9 @@ location: "https://github.com/rokicki/last11group"
 title: "Short presentations of finite groups"
 area:
   - group theory
+msc:
+  - "20F05"
+  - "20-08"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,18 +15,29 @@ format:
   - plain text
   - Lean
 verification: proven
+license_note: "Dual-licensed: may also be used under GPL-3.0-or-later, at the user's choice."
 num_objects: 12109
 code_location: "https://github.com/rokicki/last11group"
+version: "arxiv-v1"
+version_date: 2026-12-15
+changelog: "https://github.com/rokicki/last11group/tags"
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: "Every presentation of total relator length n ≤ 11, up to reordering, rotating or inverting relators and renaming generators, excluding the documented classes of presentations that are infinite or have a shorter equivalent; each is decided finite (with its order) or infinite."
 short_description: "Every group presentation of total relator length at most 11, up to obvious equivalences, each decided finite with its order or infinite, giving the largest finite order f(n) (OEIS A403614)."
 authors:
   - name: Tomas Rokicki
+    homepage: "https://tomas.rokicki.com/"
+    orcid: "https://orcid.org/0009-0005-5815-7507"
 companion_papers:
   - "2612.24883"
 references:
   - url: "https://oeis.org/A403614"
+tags:
+  - "relators"
+  - "coset enumeration"
+  - "Gilbert-Howie groups"
+  - "infinite groups"
 badges:
   - versioned
   - downloadable2

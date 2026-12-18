@@ -5,6 +5,10 @@ title: "Shortest Addition Chains"
 area:
   - number theory
   - combinatorics
+msc:
+  - "11Y55"
+  - "11B83"
+  - "11Y16"
 kind: record table
 compiled_by: computed
 access:
@@ -14,10 +18,11 @@ format:
   - binary
   - plain text
 verification: proven
+license: "none"
 searchable: true
 size: 51662000000
 is_compressed: true
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The length l(n) of a shortest addition chain for every n <= 2^39; the smallest number c(r) with
   l = r for r <= 47 and the count d(r) for r <= 45; all 1-, 2- and 3-small-step numbers.
@@ -26,11 +31,19 @@ authors:
   - name: Achim Flammenkamp
     homepage: "https://wwwhomes.uni-bielefeld.de/cgi-bin/cgiwrap/achim/index.cgi"
   - name: Neill Clift
+    orcid: "https://orcid.org/0000-0003-3709-7574"
 related:
   - id: addition-chains
     relation: overlaps
+contact_email: "achim@uni-bielefeld.de"
 references:
   - paper: "Donald E. Knuth. The Art of Computer Programming, Vol. 2: Seminumerical Algorithms, Section 4.6.3."
+tags:
+  - "Scholz-Brauer conjecture"
+  - "star chains"
+  - "small steps"
+  - "exponentiation"
+  - "evaluation of powers"
 badges:
   - versioned
   - downloadable2

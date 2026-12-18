@@ -4,6 +4,9 @@ location: "https://stertooy.github.io/SmallClassNr/"
 title: "SmallClassNr: library of finite groups with small class number"
 area:
   - group theory
+msc:
+  - "20E45"
+  - "20D60"
 kind: dataset
 compiled_by: curated
 access:
@@ -15,17 +18,24 @@ format:
 license: GPL-2.0-or-later
 start_date: 2022
 code_location: "https://github.com/stertooy/SmallClassNr"
+doi: 10.5281/zenodo.14283157
+version: "1.8.0"
+version_date: 2026-12-13
+changelog: "https://github.com/stertooy/SmallClassNr/blob/main/CHANGELOG.md"
 mirrors:
   - "https://doi.org/10.5281/zenodo.14283157"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All finite groups with at most 20 conjugacy classes. The classification for class numbers 15 to 20 has not
   been refereed and is disabled by default; class numbers up to 14 rest on published classifications.
 short_description: "GAP package giving all finite groups with at most 20 conjugacy classes, with identifiers and conversions to other group libraries."
+contact_email: "sam.tertooy@kuleuven.be"
 authors:
   - name: Sam Tertooy
     homepage: "https://stertooy.github.io/"
     orcid: "https://orcid.org/0000-0002-5750-9153"
+tags:
+  - "conjugacy classes"
 badges:
   - citable3
   - versioned3

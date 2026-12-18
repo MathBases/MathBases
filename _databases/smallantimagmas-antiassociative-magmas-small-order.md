@@ -4,6 +4,8 @@ location: "https://gap-packages.github.io/smallantimagmas/"
 title: "smallantimagmas: A library of antiassociative magmas of small order"
 area:
   - rings and algebras
+msc:
+  - "20N02"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,17 +17,29 @@ format:
 license: GPL-3.0-or-later
 num_objects: 233710165
 code_location: "https://github.com/gap-packages/smallantimagmas"
+doi: 10.5281/zenodo.17165677
+changelog: "https://github.com/gap-packages/smallantimagmas/releases"
 mirrors:
   - "https://github.com/gap-packages/smallantimagmas"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Antiassociative magmas up to isomorphism and anti-isomorphism of orders 2 to 5: 1, 5,
   8891 and 233,701,268 respectively, according to the count files in the repository.
 short_description: "GAP package listing the finite antiassociative magmas of small order up to isomorphism and anti-isomorphism."
+contact_email: "kamil@zabielscy.com"
 authors:
   - name: Kamil Zabielski
     homepage: "https://limakzi.me"
+    orcid: "https://orcid.org/0009-0009-4335-7425"
   - name: Ryszard Mazurek
+    orcid: "https://orcid.org/0000-0002-1093-7177"
+references:
+  - doi: 10.1007/s10231-024-01512-5
+tags:
+  - "groupoids"
+  - "binary operations"
+  - "multiplication tables"
+  - "anti-isomorphism"
 badges:
   - citable
   - versioned

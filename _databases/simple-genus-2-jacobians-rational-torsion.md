@@ -5,17 +5,27 @@ title: "Simple genus-2 Jacobians with rational points of high order (Elkies)"
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G30"
+  - "14H40"
+  - "11G10"
 kind: gallery
 compiled_by: computed
 format:
   - HTML
-last_checked: 2026-12-17
+license: "none"
+last_checked: 2026-12-18
 short_description: "Explicit genus 2 curves over Q whose absolutely simple Jacobians have rational torsion points of order 32, 34, 39 and 40, with background and further examples."
 authors:
   - name: Noam D. Elkies
     homepage: "https://people.math.harvard.edu/~elkies/"
 references:
   - url: "https://people.math.harvard.edu/~elkies/compnt.html"
+tags:
+  - "torsion points"
+  - "abelian surfaces"
+  - "hyperelliptic curves"
+  - "Frobenius"
 badges:
   - content_documentation2
   - provenance

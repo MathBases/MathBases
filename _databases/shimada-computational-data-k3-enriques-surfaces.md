@@ -6,6 +6,10 @@ area:
   - algebraic geometry
   - number theory
   - group theory
+msc:
+  - "14J28"
+  - "14J27"
+  - "11H56"
 kind: collection
 compiled_by: computed
 access:
@@ -18,8 +22,9 @@ format:
   - GAP
   - Maple
   - PDF
+license: "none"
 num_datasets: 29
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 related:
   - id: automorphism-groups-certain-enriques-surfaces
     relation: overlaps
@@ -31,6 +36,15 @@ authors:
     homepage: "https://home.hiroshima-u.ac.jp/ichiro-shimada/index.html"
 companion_papers:
   - "math/0505140"
+tags:
+  - "automorphism groups"
+  - "elliptic fibrations"
+  - "supersingular K3 surfaces"
+  - "Mordell-Weil group"
+  - "Borcherds method"
+  - "Zariski pairs"
+  - "Leech lattice"
+  - "Hoffman-Singleton graph"
 badges:
   - downloadable
   - content_documentation2

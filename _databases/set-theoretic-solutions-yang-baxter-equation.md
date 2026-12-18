@@ -6,6 +6,9 @@ area:
   - rings and algebras
   - quantum algebra
   - combinatorics
+msc:
+  - "16T25"
+  - "81R50"
 kind: dataset
 compiled_by: computed
 access:
@@ -16,10 +19,14 @@ format:
   - GAP
 verification: proven
 num_datasets: 6
+doi: 10.5281/zenodo.5180744
+version: "v1.0.0"
+version_date: 2021-08-11
+changelog: "https://github.com/vendramin/enumeration/releases"
 start_date: 2020
 mirrors:
   - "https://doi.org/10.5281/zenodo.5180745"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Involutive non-degenerate solutions up to isomorphism of size at most 10 (321,931 of size 9 and
   4,895,272 of size 10, per the paper); non-involutive solutions up to size 8 (422,449,480 of size 8, the
@@ -28,10 +35,19 @@ completeness: >
 short_description: "GAP-readable databases of non-degenerate set-theoretic solutions to the Yang-Baxter equation (involutive ones up to size 10, non-involutive ones up to size 8), with biquandles, racks and related structures, enumerated by constraint satisfaction."
 authors:
   - name: Ö. Akgün
+    orcid: "https://orcid.org/0000-0001-9519-938X"
   - name: M. Mereb
   - name: Leandro Vendramin
+    homepage: "https://leandrovendramin.org"
+    orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
   - "2008.04483"
+tags:
+  - "involutive solutions"
+  - "non-degenerate solutions"
+  - "biquandles"
+  - "racks"
+  - "YBE"
 badges:
   - citable2
   - versioned

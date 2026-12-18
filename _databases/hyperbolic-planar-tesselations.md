@@ -4,6 +4,10 @@ location: "https://www.plunk.org/~hatch/HyperbolicTesselations/"
 title: "Hyperbolic Planar Tesselations"
 area:
   - metric geometry
+msc:
+  - "52C20"
+  - "51M10"
+  - "05B45"
 kind: gallery
 compiled_by: computed
 audience:
@@ -12,12 +16,22 @@ audience:
 format:
   - images
   - HTML
+license: "none"
 end_date: 2002
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Pictures of regular tilings {p,q} of the hyperbolic plane at nine stages of truncation with their duals, plus omnitruncated, runcinated and snub tilings, and notes on enumerating uniform tilings."
 authors:
   - name: Don Hatch
     homepage: "http://www.plunk.org/~hatch/"
+tags:
+  - "tilings"
+  - "tessellations"
+  - "uniform tilings"
+  - "Schwarz triangles"
+  - "Wythoff construction"
+  - "Schläfli symbol"
+  - "snub"
+  - "vertex configuration"
 badges:
   - content_documentation
 ---

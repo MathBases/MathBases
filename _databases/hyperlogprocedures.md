@@ -4,6 +4,10 @@ location: "https://www.physik.uni-hamburg.de/en/th2/ag-moch/personen/schnetz-oli
 title: "HyperlogProcedures (phi^4 and phi^3 renormalization data)"
 area:
   - mathematical physics
+msc:
+  - "81T15"
+  - "81T18"
+  - "33B30"
 kind: dataset
 compiled_by: computed
 access:
@@ -12,11 +16,26 @@ software:
   - Maple
 format:
   - Maple
-last_checked: 2026-12-17
+license: "none"
+version: "0.8"
+version_date: 2025-04-02
+last_checked: 2026-12-18
 short_description: "Maple package for single-valued hyperlogarithms that ships the seven- and eight-loop results for O(n)-symmetric phi^4 theory and the six-loop results for phi^3 theory in six dimensions."
 authors:
   - name: Oliver Schnetz
     homepage: "https://www.physik.uni-hamburg.de/en/th2/ag-moch/personen/schnetz-oliver.html"
+    orcid: "https://orcid.org/0000-0003-2557-0643"
+companion_papers:
+  - "2212.03663"
+  - "2505.15485"
+tags:
+  - "single-valued hyperlogarithms"
+  - "quantum field theory"
+  - "graphical functions"
+  - "beta function"
+  - "anomalous dimension"
+  - "minimal subtraction"
+  - "Yukawa theory"
 badges:
   - versioned
   - downloadable

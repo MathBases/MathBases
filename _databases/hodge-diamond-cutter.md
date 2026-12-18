@@ -4,19 +4,36 @@ location: "https://cutter.ncag.info/"
 title: "Hodge diamond cutter"
 area:
   - algebraic geometry
+msc:
+  - "14C30"
+  - "14-04"
 kind: tool
 compiled_by: computed
 software:
   - SageMath
 code_location: "https://github.com/pbelmans/hodge-diamond-cutter"
+doi: 10.5281/zenodo.3893509
+version: "1.2"
+version_date: 2024-03-22
+changelog: "https://github.com/pbelmans/hodge-diamond-cutter/releases"
 start_date: 2019
 mirrors:
   - "https://doi.org/10.5281/zenodo.3893509"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A SageMath package computing Hodge diamonds and Hochschild homology of many families of smooth projective varieties and of constructions such as blowups, bundles and products."
 authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
+tags:
+  - "Hodge numbers"
+  - "Hochschild homology"
+  - "Fano threefolds"
+  - "Hilbert schemes"
+  - "moduli of vector bundles"
+  - "Grassmannians"
+  - "K3 surfaces"
+  - "hyperkähler varieties"
 badges:
   - citable3
   - versioned

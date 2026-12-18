@@ -5,6 +5,9 @@ title: "Hodge Numbers for All CICY Quotients"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "83E30"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,26 +16,37 @@ software:
   - Mathematica
 format:
   - Mathematica
+license: "none"
 num_objects: 195
 size: 2212046
 is_compressed: false
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 195 CICY threefolds that admit freely-acting symmetries in Braun's classification, with the Hodge
   numbers of all their quotients.
 short_description: "The 195 complete intersection Calabi-Yau threefolds with freely-acting symmetries, with generators of each symmetry and the Hodge numbers of all resulting quotients, as a Mathematica list."
 authors:
   - name: Andrei Constantin
+    homepage: "https://www.physics.ox.ac.uk/our-people/constantin"
+    orcid: "https://orcid.org/0000-0002-0861-5363"
   - name: James Gray
   - name: Andre Lukas
+    homepage: "https://www.physics.ox.ac.uk/our-people/lukas"
+    orcid: "https://orcid.org/0000-0003-4969-0447"
 companion_papers:
   - "1607.01830"
 references:
   - arxiv: "1003.3235"
-  - paper: "P. Candelas, A. M. Dale, C. A. Lütken and R. Schimmrigk, Nucl. Phys. B298 (1988) 493 and Nucl. Phys. B306 (1988) 113"
+  - doi: 10.1016/0550-3213(88)90352-5
+  - doi: 10.1016/0550-3213(88)90173-3
 related:
   - id: list-complete-intersection-calabi-yau-three
     relation: derived from
+tags:
+  - "complete intersection"
+  - "freely acting symmetries"
+  - "configuration matrix"
+  - "string compactification"
 badges:
   - downloadable2
   - cas_connection

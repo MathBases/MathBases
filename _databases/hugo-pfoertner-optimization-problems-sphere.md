@@ -5,6 +5,9 @@ title: "Hugo Pfoertner's optimization problems on the sphere"
 area:
   - metric geometry
   - optimization and control
+msc:
+  - "52C17"
+  - "52A40"
 kind: record table
 compiled_by: computed
 access:
@@ -13,8 +16,12 @@ format:
   - plain text
   - PDF
   - images
+license: "none"
 num_datasets: 3
-last_checked: 2026-12-17
+related:
+  - id: "sloane-tables-spherical-point-configurations"
+    relation: "derived from"
+last_checked: 2026-12-18
 short_description: "Best known point configurations on the sphere for maximal convex-hull volume, covering by n equal caps (n = 4 to 50) and uniform illumination by N light sources (N up to 20), with coordinates, symmetry data and pictures."
 authors:
   - name: Hugo Pfoertner
@@ -24,6 +31,13 @@ references:
   - url: "https://www.randomwalk.de/sphere/caps/"
   - url: "http://www.enginemonitoring.org/illum/illum.html"
   - url: "https://oeis.org/A081314"
+tags:
+  - "sphere covering"
+  - "spherical caps"
+  - "covering radius"
+  - "convex hull volume"
+  - "illumination"
+  - "point configurations"
 badges:
   - downloadable
   - content_documentation

@@ -5,6 +5,8 @@ title: "IMAGINARY galleries"
 area:
   - algebraic geometry
   - mathematics education
+msc:
+  - "00A66"
 kind: gallery
 compiled_by: community
 audience:
@@ -17,12 +19,21 @@ format:
   - images
 license: other
 license_note: "Each contribution carries an open licence chosen by its contributor and stated next to the item (for example CC BY-NC-SA 3.0)"
-last_checked: 2026-12-17
+start_date: 2013
+last_checked: 2026-12-18
 searchable: true
 short_description: "User-contributed galleries of mathematical images, with descriptions, formulas and high-resolution files"
+contact_email: "info@imaginary.org"
 authors:
   - name: IMAGINARY gGmbH
     homepage: "https://imaginary.org/"
+    type: "organization"
+tags:
+  - "mathematical art"
+  - "visualization"
+  - "algebraic surfaces"
+  - "fractals"
+  - "exhibitions"
 badges:
   - has_license
   - content_documentation

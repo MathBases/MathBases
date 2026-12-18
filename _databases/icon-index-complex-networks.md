@@ -4,15 +4,35 @@ location: "https://icon.colorado.edu/"
 title: "ICON: Colorado Index of Complex Networks"
 area:
   - combinatorics
+msc:
+  - "05C82"
+  - "91D30"
 kind: link list
 compiled_by: curated
 access:
   - search
+license: "none"
 searchable: true
 num_objects: 699
 start_date: 2016
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A searchable index of research-quality network data sets from many disciplines, each entry linking to the source that hosts the data."
+authors:
+  - name: "Aaron Clauset"
+    homepage: "https://aaronclauset.github.io/"
+    orcid: "https://orcid.org/0000-0002-3529-8746"
+  - name: "Ellen Tucker"
+  - name: "Matthias Sainz"
+references:
+  - paper: "Aaron Clauset, Ellen Tucker and Matthias Sainz, \"The Colorado Index of Complex Networks.\" https://icon.colorado.edu (2016)."
+tags:
+  - "graphs"
+  - "social networks"
+  - "food webs"
+  - "protein interactions"
+  - "citation networks"
+  - "temporal networks"
+  - "bipartite graphs"
 badges:
   - content_documentation
   - provenance2

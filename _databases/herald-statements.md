@@ -4,6 +4,9 @@ location: "https://huggingface.co/datasets/FrenzyMath/Herald_statements"
 title: "Herald statements"
 area:
   - logic
+msc:
+  - "68V20"
+  - "03B35"
 kind: dataset
 compiled_by: computed
 access:
@@ -20,18 +23,28 @@ related:
   - id: mathlib-documentation
     relation: derived from
 start_date: 2025
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "About 580,000 pairs of Lean 4 statements and natural-language translations obtained from Mathlib4"
 authors:
   - name: Guoxiong Gao
+    orcid: "https://orcid.org/0009-0001-3403-7982"
   - name: Yutong Wang
   - name: Jiedong Jiang
+    orcid: "https://orcid.org/0009-0000-4468-0499"
   - name: Qi Gao
   - name: Zihan Qin
   - name: Tianyi Xu
   - name: Bin Dong
+    homepage: "https://bicmr.pku.edu.cn/~dongbin/"
+    orcid: "https://orcid.org/0000-0003-1295-3362"
 companion_papers:
   - "2410.10878"
+tags:
+  - "autoformalization"
+  - "Mathlib"
+  - "natural language"
+  - "informal statements"
+  - "formal statements"
 badges:
   - citable
   - downloadable2

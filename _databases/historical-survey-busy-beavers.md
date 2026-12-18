@@ -4,6 +4,9 @@ location: "https://bbchallenge.org/~pascal.michel/ha"
 title: "Historical survey of Busy Beavers"
 area:
   - logic
+msc:
+  - "03D10"
+  - "68Q04"
 kind: record table
 compiled_by: curated
 audience:
@@ -11,16 +14,24 @@ audience:
   - recreational
 format:
   - HTML
+license: "none"
 start_date: 2004
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Chronology of busy beaver champions and proven values for Turing machines of many state and symbol counts, with discoverers, dates and references."
 authors:
   - name: Pascal Michel
+    homepage: "https://bbchallenge.org/~pascal.michel/"
 companion_papers:
   - "0906.3749"
 related:
   - id: busy-beaver-challenge
     relation: overlaps
+references:
+  - arxiv: "1311.1029"
+tags:
+  - "Turing machines"
+  - "Sigma function"
+  - "beeping busy beavers"
 badges:
   - content_documentation
   - provenance

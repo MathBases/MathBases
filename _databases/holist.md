@@ -4,26 +4,44 @@ location: "https://sites.google.com/view/holist/home"
 title: "HOList"
 area:
   - logic
+msc:
+  - "68V15"
+  - "68T05"
+  - "68V20"
 kind: dataset
 compiled_by: computed
 access:
   - download
 verification: formally verified
+license: "none"
+related:
+  - id: "hol-light"
+    relation: "derived from"
 end_date: 2020
 code_location: "https://github.com/tensorflow/deepmath/tree/master/deepmath/deephol"
+version: "1.1"
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20201028180559/https://storage.googleapis.com/deepmath/deephol/theorem_database_v1.0.textpb"
 companion_papers:
   - "1904.03241"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A benchmark of HOL Light theorems (core, complex and Flyspeck corpora) with an environment for machine learning of theorem proving, human and synthetic proof logs and the DeepHOL prover."
 authors:
   - name: Kshitij Bansal
   - name: Sarah M. Loos
   - name: Markus N. Rabe
+    orcid: "https://orcid.org/0000-0003-4795-7259"
   - name: Christian Szegedy
   - name: Stewart Wilcox
+tags:
+  - "machine learning"
+  - "HOL Light"
+  - "higher-order logic"
+  - "Flyspeck"
+  - "proof logs"
+  - "reinforcement learning"
+  - "benchmark"
 badges:
   - versioned
   - has_code2

@@ -5,6 +5,9 @@ title: "Heterotic Line Bundle Models on Elliptically Fibered Calabi-Yau Three-fo
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "83E30"
 kind: dataset
 compiled_by: computed
 access:
@@ -13,17 +16,28 @@ software:
   - Mathematica
 format:
   - Mathematica
+license: "none"
 num_objects: 442
 size: 233787
 is_compressed: false
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "The 442 physically promising heterotic line bundle sums found over 6 base spaces of elliptically fibered Calabi-Yau threefolds with two sections, as a Mathematica list."
 authors:
   - name: Andreas P. Braun
+    homepage: "https://www.durham.ac.uk/staff/andreas-braun/"
   - name: Callum R. Brodie
+    orcid: "https://orcid.org/0000-0001-5557-5918"
   - name: Andre Lukas
+    homepage: "https://www.physics.ox.ac.uk/our-people/lukas"
+    orcid: "https://orcid.org/0000-0003-4969-0447"
 companion_papers:
   - "1706.07688"
+tags:
+  - "heterotic string"
+  - "elliptic fibrations"
+  - "line bundle sums"
+  - "standard model"
+  - "string phenomenology"
 badges:
   - downloadable2
   - cas_connection

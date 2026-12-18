@@ -5,6 +5,10 @@ title: "Heterotic Models on Toric Calabi-Yau Hypersurfaces"
 area:
   - algebraic geometry
   - mathematical physics
+msc:
+  - "14J32"
+  - "14M25"
+  - "81T30"
 kind: dataset
 compiled_by: computed
 access:
@@ -15,8 +19,9 @@ format:
   - Mathematica
   - plain text
   - PDF
+license: "none"
 num_datasets: 2
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All positive monad bundles on Calabi-Yau hypersurfaces in toric varieties of Picard number 1, 2 and 3
   that give consistent heterotic vacua with index -3 times the order of potentially available freely acting
@@ -26,9 +31,15 @@ completeness: >
 short_description: "Positive monad bundles on toric Calabi-Yau hypersurfaces of Picard number 1 to 3, and line bundle GUT models on 16 special toric Calabi-Yau hypersurfaces, as Mathematica lists."
 authors:
   - name: Yang-Hui He
+    homepage: "https://lims.ac.uk/yang-hui-he/"
+    orcid: "https://orcid.org/0000-0002-0787-8380"
   - name: Maximilian Kreuzer
+    homepage: "https://hep.itp.tuwien.ac.at/~kreuzer/"
   - name: Seung-Joo Lee
+    orcid: "https://orcid.org/0000-0002-9485-3121"
   - name: Andre Lukas
+    homepage: "https://www.physics.ox.ac.uk/our-people/lukas"
+    orcid: "https://orcid.org/0000-0003-4969-0447"
   - name: Chuang Sun
 companion_papers:
   - "1108.1031"
@@ -36,6 +47,17 @@ companion_papers:
 related:
   - id: calabi-yau-data
     relation: derived from
+references:
+  - arxiv: "hep-th/0002240"
+tags:
+  - "heterotic string"
+  - "monad bundles"
+  - "line bundle sums"
+  - "reflexive polytopes"
+  - "Kreuzer-Skarke"
+  - "Picard number"
+  - "SU(5) GUT"
+  - "SO(10) GUT"
 badges:
   - citable
   - downloadable2

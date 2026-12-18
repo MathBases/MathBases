@@ -4,6 +4,10 @@ location: "https://github.com/iwaokimura/cln-imq-2k"
 title: "Imaginary quadratic fields of class number at most 2000"
 area:
   - number theory
+msc:
+  - "11R11"
+  - "11R29"
+  - "11Y40"
 kind: dataset
 compiled_by: computed
 access:
@@ -18,7 +22,7 @@ num_datasets: 2
 size: 57042404
 is_compressed: true
 start_date: 2026
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All 16,453,493 imaginary quadratic fields with class number h <= 2000 (largest |d| = 1,062,350,083) and
   all 4,115,897 with h <= 1000 (largest |d| = 227,932,027), proved without assuming any Riemann
@@ -31,11 +35,22 @@ related:
     relation: overlaps
   - id: lmfdb
     relation: derived from
+version: "1.4"
+version_date: 2026-10-22
+changelog: "https://github.com/iwaokimura/cln-imq-2k/tags"
 short_description: "Unconditionally complete lists of the 16,453,493 imaginary quadratic fields of class number at most 2000, with per-h counts, the sieve and scripts, and a Lean proof of the class number bounds."
 authors:
   - name: Iwao Kimura
+    homepage: "https://researchmap.jp/iwaokimura"
+    orcid: "https://orcid.org/0000-0003-3380-6433"
 companion_papers:
   - "2610.21511"
+tags:
+  - "class number problem"
+  - "fundamental discriminants"
+  - "class groups"
+  - "sieve"
+  - "formal verification"
 badges:
   - downloadable3
   - fm_connection

@@ -4,6 +4,9 @@ location: "https://klaus-schittkowski.de/tp_coll1.htm"
 title: "Hock-Schittkowski test problem collection"
 area:
   - optimization and control
+msc:
+  - "90C30"
+  - "65K05"
 kind: collection
 compiled_by: curated
 access:
@@ -11,6 +14,7 @@ access:
 format:
   - plain text
   - PDF
+license: "none"
 num_objects: 306
 num_datasets: 2
 size: 360506
@@ -18,11 +22,17 @@ is_compressed: true
 authors:
   - name: W. Hock
   - name: Klaus Schittkowski
-last_checked: 2026-12-17
+    homepage: "https://klaus-schittkowski.de/"
+last_checked: 2026-12-18
 short_description: "Fortran codes, optimal solutions and reference results for the 306 nonlinear programming test problems of the Hock-Schittkowski collection and Schittkowski's sequel."
-references:
-  - paper: "W. Hock, K. Schittkowski. Test Examples for Nonlinear Programming Codes. Lecture Notes in Economics and Mathematical Systems 187, Springer, 1981."
-  - paper: "K. Schittkowski. More Test Examples for Nonlinear Programming Codes. Lecture Notes in Economics and Mathematical Systems 282, Springer, 1987."
+contact_email: "klaus@schittkowski.de"
+companion_papers:
+  - "10.1007/978-3-642-48320-2"
+  - "10.1007/978-3-642-61582-5"
+tags:
+  - "nonlinear programming"
+  - "constrained optimization"
+  - "benchmark"
 badges:
   - downloadable2
   - has_code

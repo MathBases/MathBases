@@ -4,6 +4,9 @@ location: "https://hyperelliptic.ncag.info/"
 title: "hyperelliptic(.ncag).info"
 area:
   - algebraic geometry
+msc:
+  - "14J50"
+  - "14J30"
 compiled_by: computed
 access:
   - search
@@ -18,15 +21,28 @@ num_datasets: 3
 code_location: "https://github.com/pbelmans/hyperelliptic.info"
 mirrors:
   - "https://github.com/pbelmans/hyperelliptic.info"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 searchable: true
 completeness: "All hyperelliptic varieties in dimensions 2, 3 and 4 by the published classifications: the 7 Bagnera-De Franchis types of surfaces, 17 holonomy groups in dimension 3 and 79 in dimension 4. The tangent representations are enumerated from necessary conditions, so the dimension-4 list contains every hyperelliptic fourfold but may contain representations that are not realised."
 short_description: "The classification of hyperelliptic varieties (free quotients of complex tori) in dimensions 2, 3 and 4, with Hodge numbers, order of the canonical bundle, moduli and other invariants computed from the tangent representation."
 authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
 references:
   - arxiv: "2211.07998"
+  - doi: 10.4171/ggd/587
+  - doi: 10.1007/s10231-022-01287-7
+  - doi: 10.1016/j.indag.2025.10.004
+tags:
+  - "bielliptic surfaces"
+  - "Bagnera-De Franchis"
+  - "complex tori"
+  - "holonomy groups"
+  - "Hodge numbers"
+  - "Hochschild cohomology"
+  - "tangent representation"
+  - "canonical bundle"
 badges:
   - citable
   - downloadable2

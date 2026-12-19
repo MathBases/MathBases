@@ -10,6 +10,12 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-18
 
+- Added license values for terms that SPDX does not pin down: `GPL-2.0`, `GPL-3.0`, `LGPL-2.1` and
+  `LGPL-3.0`, `GFDL-1.2` and `GFDL-1.3` for a GNU license stated without "only" or "or later",
+  `GPL`, `LGPL` and `GFDL` when no version is stated, and `CC-BY-NC-SA-3.0-AU`. A license value in `_data/facets.yml` may carry a `url`, which the entry
+  page and JSON-LD link instead of spdx.org.
+- A license value marked `unqualified` in `_data/facets.yml` (a GNU license missing the version or
+  variant SPDX requires) supports the `has_license` badge at bronze only; `validate.rb` rejects silver or gold.
 - Replaced `cite` with `citation`, which spells out each reference with CITATION.cff's field
   names; the entry page builds its BibTeX from them. `bin/gen_citations.rb` and
   `_data/bibtex.yml` are gone. An entry with the `citable` badge needs a `citation` (a

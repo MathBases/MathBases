@@ -53,6 +53,7 @@ class DatabaseEntryValidator
     %w[verification format].each { |field| @facet_values[field] = vocabulary(facets, field) }
     @relations = vocabulary(facets, 'relation')
     @licenses = vocabulary(facets, 'license')
+    @unqualified_licenses = facets['vocabularies']['license'].select { |v| v['unqualified'] }.map { |v| v['name'] }
     badges = YAML.load_file(badges_file)
     @badge_levels = badges['badges'].to_h { |b| [b['key'], (b['tiers'] || badges['levels']).size] }
     @related = {}
@@ -260,6 +261,11 @@ class DatabaseEntryValidator
     end
     if license == 'none' && Array(fm['badges']).any? { |b| b.is_a?(String) && b.start_with?('has_license') }
       @errors << "#{filename}: license 'none' contradicts the has_license badge, which needs stated terms"
+    end
+    license_level = Array(fm['badges']).grep(String).filter_map { |b| b.match(/\Ahas_license([1-3])?\z/) { |m| (m[1] || 1).to_i } }.max
+    if @unqualified_licenses.include?(license) && license_level.to_i > 1
+      @errors << "#{filename}: license '#{license}' lacks the version or variant SPDX requires, " \
+                 "so it supports the has_license badge at bronze only"
     end
   end
 

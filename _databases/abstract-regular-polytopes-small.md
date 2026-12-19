@@ -5,7 +5,7 @@ authors:
   name: Dimitri Leemans
   orcid: "https://orcid.org/0000-0002-4439-502X"
 id: abstract-regular-polytopes-small
-location: https://www.math.auckland.ac.nz/~dleemans/polytopes/
+location: "https://leemans.dimitri.web.ulb.be/polytopes/index.html"
 num_objects: 5354
 companion_papers:
 - "10.1007/s00010-006-2843-9"
@@ -20,7 +20,7 @@ software:
 format:
 - Magma
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - abstract polytopes
 - "Schläfli type"

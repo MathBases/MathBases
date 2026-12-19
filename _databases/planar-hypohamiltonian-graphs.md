@@ -26,7 +26,6 @@ msc:
 - "05C45"
 - "05C10"
 license: "none"
-accessible: false
 mirrors:
 - "http://web.archive.org/web/20210228054937/http://jooyandeh.com/Combinatorics/Data/PlanarHypohamiltonian.aspx"
 date_added: 2023-12-06

@@ -105,8 +105,10 @@ third of the problems come from combinatorics, qualifies.
   data*, *Sutherland's genus 2 curves*, *OpenImage*).
 - **Physical collections** that historically served as a reference of examples and are
   still maintained are in (*Göttingen model collection*).
-- **Unavailable data is in**, with `accessible: false` and an archived copy under
-  `mirrors` when one exists (*amicable pairs*). A recent unclear resource is in when its
+- **Unavailable data is in**, both when an entry's source goes offline and when a resource
+  is proposed after it went offline, with `accessible: false` and an archived copy under
+  `mirrors` when one exists (*amicable pairs*); the policy on public availability says the
+  same. Look for a mirror before settling for no copy. A recent unclear resource is in when its
   author can be asked (*covering arrays*).
 - **Popular or recreational subjects are in** when the resource catalogues objects or
   methods for a concrete mathematical class (*SudokuWiki*'s solving strategies, *LifeWiki*'s
@@ -114,16 +116,20 @@ third of the problems come from combinatorics, qualifies.
 
 ## Decision procedure
 
-1. Name one item. If it is text, a question, a classification code or a competitor, stop:
-   **out** (A), unless it is an open-problem entry about a concrete object class.
-2. If the item is software, ask whether it targets a specific class of concrete objects:
+1. Decide the unit (G): the whole site, or each of its independent datasets. For a mixed
+   resource, find the part that could qualify: the pieces of one author's site that
+   catalogue objects (*Durango Bill*), or the mathematical share of an instance library,
+   which must be substantial (E, *CSPLib*). If no part could qualify, **out**. Judge only
+   that part in the steps below, and let it decide for the whole unit.
+2. Name a typical item of that part. If it is text, a question, a classification code or
+   a competitor, **out** (A), unless it is an open case about a concrete object class.
+3. If the item is software, ask whether it targets a specific class of concrete objects:
    **in** if so, **out** if it is general-purpose (C).
-3. Ask whether items differ in mathematically meaningful ways and whether mathematicians
+4. Ask whether items differ in mathematically meaningful ways and whether mathematicians
    would care about them (B). Synthetic items count if they model real objects (D).
-4. Ask whether the resource is a collection one can look things up in (F). Do not count
+5. Ask whether the part is a collection one can look things up in (F). Do not count
    format against it.
-5. Decide granularity, then record overlap, history and availability in the entry rather
-   than excluding (G).
+6. Record overlap, history and availability in the entry rather than excluding (G).
 
 When two answers are weak (say, thin mathematics and five items), lean out; when only one
 is, lean in and say why in the entry.

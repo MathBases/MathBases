@@ -58,15 +58,32 @@ module CompanionPapers
     work(item['arxiv']) if item['arxiv'].is_a?(String)
   end
 
+  # Older DOIs can hold characters like <>;() that a URL path must escape.
+  def doi_path(doi)
+    doi.split('/', -1).map { |seg| ERB::Util.url_encode(seg) }.join('/')
+  end
+
   def csl(id)
     # arXiv mints one DOI per article, shared by all its versions.
     doi = id.start_with?('10.') ? id : "10.48550/arXiv.#{id.sub(/v\d+\z/, '')}"
-    # Older DOIs can hold characters like <>;() that a URL path must escape.
-    uri = URI("https://doi.org/#{doi.split('/', -1).map { |seg| ERB::Util.url_encode(seg) }.join('/')}")
+    fetch_json(URI("https://doi.org/#{doi_path(doi)}"), 'application/vnd.citationstyles.csl+json')
+  end
+
+  # doi.org's CSL gives a Crossref chapter only its series ("Lecture Notes in Computer
+  # Science"); Crossref's own record lists the series and then the book.
+  def with_book_title(id, c)
+    return c unless c.is_a?(Hash) && c['source'] == 'Crossref' && TYPES[c['type'].to_s] == 'conference-paper'
+
+    titles = Array(fetch_json(URI("https://api.crossref.org/works/#{doi_path(id)}"), 'application/json')
+                     .dig('message', 'container-title'))
+    titles.empty? ? c : c.merge('container-title' => titles.last)
+  end
+
+  def fetch_json(uri, accept)
     5.times do
       res = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 10, read_timeout: 20) do |http|
         req = Net::HTTP::Get.new(uri)
-        req['Accept'] = 'application/vnd.citationstyles.csl+json'
+        req['Accept'] = accept
         req['User-Agent'] = 'MathBases-companion-papers (https://mathbases.org)'
         http.request(req)
       end
@@ -91,10 +108,10 @@ module CompanionPapers
     s = text.to_s
     raise RecordError, 'MathML in the metadata; spell it out by hand' if s.include?('<mml:')
 
-    s = CGI.unescapeHTML(s.gsub(%r{</?[a-zA-Z][^>]*>}, '')).gsub(/\s+/, ' ').strip
     s.split(/(\$[^$]*\$)/).map do |part|
-      next part if part.start_with?('$') && part.end_with?('$') && part.size > 1
+      next CGI.unescapeHTML(part) if part.start_with?('$') && part.end_with?('$') && part.size > 1
 
+      part = CGI.unescapeHTML(part.gsub(%r{</?[a-zA-Z][^>]*>}, ''))
       part = part.gsub(/\{?\\([a-zA-Z]{1,2}|[^a-zA-Z\s])(?:\{\s*\\?([a-zA-Z])\s*\}|\s*\\?([a-zA-Z]))?\}?/) do |m|
         cmd, arg = Regexp.last_match(1), Regexp.last_match(2) || Regexp.last_match(3)
         if ACCENTS.key?(cmd) && arg
@@ -191,6 +208,11 @@ module CompanionPapers
     r
   end
 
+  # A record spelled out elsewhere for the same work, keeping the arXiv version `id` asks for.
+  def reuse(record, id)
+    record['arxiv'] && !id.start_with?('10.') ? record.merge('arxiv' => id) : record
+  end
+
   def ascii(s)
     s.to_s.unicode_normalize(:nfkd).gsub(/\p{Mn}/, '').tr('øØłŁıßæÆœŒ', 'oOlLisaAoO').downcase.gsub(/[^a-z0-9]/, '')
   end
@@ -224,7 +246,7 @@ module CompanionPapers
           nk = PERSON_ORDER.select { |f| n.key?(f) } + (n.keys - PERSON_ORDER)
           nk.each_with_index { |f, j| lines << "#{j.zero? ? '  - ' : '    '}#{f}: #{scalar(n[f])}" }
         end
-      elsif %w[title journal collection-title publisher doi arxiv isbn].include?(k)
+      elsif v.is_a?(String) && %w[title journal collection-title publisher doi arxiv isbn].include?(k)
         lines << "#{k}: #{v.to_s.to_json}"
       else
         lines << "#{k}: #{scalar(v)}"
@@ -237,8 +259,9 @@ module CompanionPapers
   def block_range(lines)
     start = lines.index { |l| l.match?(/\Acompanion_papers:/) } or return nil
     stop = start + 1
-    stop += 1 while stop < lines.size && (lines[stop].match?(/\A[ \t-]/) || lines[stop].strip.empty?)
-    stop -= 1 while stop > start + 1 && lines[stop - 1].strip.empty?
+    # A comment at column 0 does not end a YAML list.
+    stop += 1 while stop < lines.size && (lines[stop].match?(/\A[ \t#-]/) || lines[stop].strip.empty?)
+    stop -= 1 while stop > start + 1 && (lines[stop - 1].strip.empty? || lines[stop - 1].start_with?('#'))
     [start, stop]
   end
 
@@ -322,7 +345,7 @@ module CompanionPapers
       pending.each do |id|
         w = work(id)
         if known[w]
-          filled[id] = known[w]
+          filled[id] = reuse(known[w], id)
           next
         end
         # Three network or server failures in a row means doi.org is unreachable.
@@ -331,7 +354,7 @@ module CompanionPapers
           next
         end
         begin
-          r = record(id, csl(id))
+          r = record(id, with_book_title(id, csl(id)))
           streak = 0
           errors = validator.send(:citation_item_errors, r.merge('key' => 'placeholder')).compact
           raise RecordError, errors.join('; ') unless errors.empty?

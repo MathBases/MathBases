@@ -155,10 +155,16 @@ layout: single
 {%- if page.companion_papers.size > 0 -%}
   <section class="ds-section">
     <h2 class="ds-h">Companion papers</h2>
-    {%- comment -%} cite_item.html reads lb, rb and months; cite.html's script makes its copy buttons work. {%- endcomment -%}
+    {%- comment -%}
+      cite_item.html reads lb, rb and months; cite.html's script makes the copy buttons
+      work and sets the reader's date in the spans that replace @ACCESSED@ and @YEAR@.
+    {%- endcomment -%}
     {%- assign lb = "{" -%}
     {%- assign rb = "}" -%}
     {%- assign months = "jan,feb,mar,apr,may,jun,jul,aug,sep,oct,nov,dec" | split: "," -%}
+    {%- capture today -%}<span class="ds-cite-date">{{ site.time | date: "%Y-%m-%d" }}</span>{%- endcapture -%}
+    {%- capture this_year -%}<span class="ds-cite-year">{{ site.time | date: "%Y" }}</span>{%- endcapture -%}
+    {%- capture companions -%}
     {%- for c in page.companion_papers -%}
       {%- if c.title -%}
         {% include cite_item.html c=c %}
@@ -167,6 +173,8 @@ layout: single
         <p class="ds-cite-ref">{% if head == "10." %}<a href="https://doi.org/{{ c }}">doi:{{ c }}</a>{% else %}<a href="https://arxiv.org/abs/{{ c }}">arXiv:{{ c }}</a>{% endif %}</p>
       {%- endif -%}
     {%- endfor -%}
+    {%- endcapture -%}
+    {{ companions | replace: "@ACCESSED@", today | replace: "@YEAR@", this_year }}
   </section>
 {%- endif -%}
 

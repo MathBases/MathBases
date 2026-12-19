@@ -49,7 +49,7 @@ companion_papers:
         given-names: John
     title: "The Elliptic Curve Database for Conductors to 130000"
     year: 2006
-    collection-title: "Lecture Notes in Computer Science"
+    collection-title: "Algorithmic Number Theory"
     start: 11
     end: 29
     doi: "10.1007/11792086_2"

@@ -19,6 +19,7 @@ class FillCompanionPapersTest < Minitest::Test
     assert_equal 'Points on X0: Poincaré meets $\\mathbb{Q}$', CP.clean(ARTICLE['title'])
     assert_equal 'Gödel and Erdős – on sets', CP.clean('G{\\"o}del and Erd\\H{o}s -- on {sets}')
     assert_raises(CP::RecordError) { CP.clean('A <mml:math>x</mml:math> title') }
+    assert_equal 'Bounds for $x<y$ and $z>w$', CP.clean('Bounds for $x<y$ and <i>$z>w$</i>')
   end
 
   def test_record_from_crossref
@@ -54,6 +55,39 @@ class FillCompanionPapersTest < Minitest::Test
     assert_includes out, "  - key: kept2000\n    type: article # by hand\n  - \"2401.00001\"\narea: [algebra]\n"
     assert_equal [filled['10.1/a'], { 'key' => 'kept2000', 'type' => 'article' }, '2401.00001'],
                  YAML.safe_load(out)['companion_papers']
+  end
+
+  def test_rewrite_continues_past_column_zero_comments
+    fm = %(companion_papers:\n  - "0807.0468"\n# Another paper\n  - "1405.2695"\n# Next\narea: [algebra]\n)
+    filled = { '0807.0468' => { 'key' => 'a2008', 'arxiv' => '0807.0468' }, '1405.2695' => { 'key' => 'b2014', 'arxiv' => '1405.2695' } }
+    out = CP.rewrite(fm, filled)
+    assert_equal filled.values, YAML.safe_load(out)['companion_papers']
+    assert_includes out, "# Next\narea: [algebra]\n"
+  end
+
+  def test_rewrite_keeps_numeric_isbn
+    book = { 'key' => 'b2000', 'type' => 'book', 'title' => 'B', 'isbn' => 9_780_821_850_787, 'doi' => '10.1/b' }
+    assert_equal [book], YAML.safe_load(CP.rewrite(%(companion_papers: ["10.1/b"]\n), '10.1/b' => book))['companion_papers']
+  end
+
+  def test_reuse_keeps_requested_arxiv_version
+    known = { 'key' => 'a2008', 'arxiv' => '0807.0468' }
+    assert_equal '0807.0468v2', CP.reuse(known, '0807.0468v2')['arxiv']
+    assert_equal '0807.0468', known['arxiv']
+    by_doi = { 'key' => 'd', 'doi' => '10.1/a', 'arxiv' => '0807.0468' }
+    assert_same by_doi, CP.reuse(by_doi, '10.1/A')
+  end
+
+  def test_book_title_from_crossref
+    chapter = { 'source' => 'Crossref', 'type' => 'book-chapter', 'container-title' => 'Lecture Notes in Computer Science' }
+    reply = { 'message' => { 'container-title' => ['Lecture Notes in Computer Science', 'Algorithmic Number Theory'] } }
+    CP.singleton_class.alias_method(:real_fetch_json, :fetch_json)
+    CP.define_singleton_method(:fetch_json) { |*| reply }
+    assert_equal 'Algorithmic Number Theory', CP.with_book_title('10.1007/11792086_2', chapter)['container-title']
+    article = chapter.merge('type' => 'journal-article')
+    assert_same article, CP.with_book_title('10.1/x', article)
+  ensure
+    CP.singleton_class.alias_method(:fetch_json, :real_fetch_json)
   end
 
   def test_rewrite_flow_list

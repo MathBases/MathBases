@@ -60,7 +60,7 @@ companion_papers:
         given-names: Mario
     title: "Introducing VF3: A New Algorithm for Subgraph Isomorphism"
     year: 2017
-    collection-title: "Lecture Notes in Computer Science"
+    collection-title: "Graph-Based Representations in Pattern Recognition"
     start: 128
     end: 139
     doi: "10.1007/978-3-319-58961-9_12"

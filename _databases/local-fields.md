@@ -47,7 +47,7 @@ companion_papers:
         given-names: David P.
     title: "Nonic 3-adic Fields"
     year: 2004
-    collection-title: "Lecture Notes in Computer Science"
+    collection-title: "Algorithmic Number Theory"
     start: 293
     end: 308
     doi: "10.1007/978-3-540-24847-7_22"

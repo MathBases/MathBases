@@ -15,7 +15,7 @@ companion_papers:
         given-names: Markus
     title: "Searching for linear codes with large minimum distance"
     year: 2007
-    collection-title: "Algorithms and Computation in Mathematics"
+    collection-title: "Discovering Mathematics with Magma"
     start: 287
     end: 313
     doi: "10.1007/978-3-540-37634-7_13"

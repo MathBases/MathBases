@@ -43,6 +43,16 @@ tags:
 - "posets"
 - "vertically indecomposable"
 - "order theory"
+citation:
+  - key: kohonen2018lattices
+    type: data
+    authors:
+      - family-names: Kohonen
+        given-names: Jukka
+    title: Lists of finite lattices (modular, semimodular, graded and geometric)
+    publisher: EUDAT B2SHARE
+    year: 2018
+    doi: 10.23728/b2share.dbb096da4e364b5e9e37b982431f41de
 badges:
 - citable2
 - versioned

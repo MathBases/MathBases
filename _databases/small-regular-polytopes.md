@@ -40,6 +40,20 @@ msc:
 license: "none"
 completeness: "All regular abstract polytopes whose automorphism group has order at most 2000, except orders 1024 and 1536, which are not practical with current theory and computing; based on GAP's enumeration of groups of order up to 2000."
 contact_email: "mike40033@gmail.com"
+citation:
+  - key: hartley2006atlas
+    type: article
+    authors:
+      - family-names: Hartley
+        given-names: Michael I.
+    title: An Atlas of Small Regular Abstract Polytopes
+    journal: Periodica Mathematica Hungarica
+    volume: 53
+    issue: "1-2"
+    start: 149
+    end: 156
+    year: 2006
+    doi: 10.1007/s10998-006-0028-x
 badges:
 - citable
 - versioned

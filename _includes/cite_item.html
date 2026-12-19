@@ -53,11 +53,13 @@
 {%- assign publisher_field = "publisher" -%}
 {%- if entry == "techreport" -%}{%- assign publisher_field = "institution" -%}{%- elsif entry == "phdthesis" -%}{%- assign publisher_field = "school" -%}{%- endif -%}
 {%- comment -%}
-  plainnat ignores eprint, so a preprint without a url links to arXiv. plain.bst prints no url field:
-  @misc carries its link in howpublished and an online resource made @book (editors only) in note.
+  plainnat ignores eprint, so a preprint without a url links to arXiv. plain.bst prints no url or doi
+  field: @misc carries its link in howpublished, falling back to the DOI, and an online resource made
+  @book (editors only) in note.
 {%- endcomment -%}
 {%- assign link = c.url -%}
 {%- if link == nil and c.arxiv and c.doi == nil -%}{%- assign link = "https://arxiv.org/abs/" | append: c.arxiv -%}{%- endif -%}
+{%- if link == nil and c.doi and entry == "misc" -%}{%- assign link = "https://doi.org/" | append: c.doi -%}{%- endif -%}
 {%- capture note -%}{% if online and entry != "misc" and link %}\url{{ lb }}{{ link }}{{ rb }}{% if c.version or c.notes or accessed %}. {% endif %}{% endif %}{% if c.version %}Version {% include cite_tex.html s=c.version %}{% endif %}{% if c.notes %}{% if c.version %}. {% endif %}{% include cite_tex.html s=c.notes %}{% endif %}{% if accessed %}{% if c.version or c.notes %}. {% endif %}Accessed @ACCESSED@{% endif %}{%- endcapture -%}
 
 {%- capture fields -%}

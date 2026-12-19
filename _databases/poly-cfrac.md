@@ -35,7 +35,7 @@ authors:
   homepage: https://www.math.u-bordeaux.fr/~hecohen/
   orcid: "https://orcid.org/0000-0003-0000-6296"
 companion_papers:
-  - key: cohen2024database
+  - key: cohen2024continued
     type: article
     authors:
       - family-names: Cohen
@@ -44,6 +44,15 @@ companion_papers:
     year: 2024
     arxiv: "2409.06086"
 start_date: 2024
+citation:
+  - key: cohen2024continued
+    type: article
+    authors:
+      - family-names: Cohen
+        given-names: Henri
+    title: A Database of Continued Fractions of Polynomial Type
+    year: 2024
+    arxiv: "2409.06086"
 badges:
 - citable
 - versioned2

@@ -38,7 +38,7 @@ version: "v2026.10"
 version_date: 2026-10-06
 changelog: "https://github.com/DefElement/DefElement/releases"
 companion_papers:
-  - key: scroggs2025defelement
+  - key: scroggs2026defelement
     type: article
     authors:
       - family-names: Scroggs
@@ -52,7 +52,11 @@ companion_papers:
       - family-names: Marsden
         given-names: India
     title: "DefElement: an encyclopedia of finite element definitions"
-    year: 2025
+    year: 2026
+    journal: "Computational Science and Engineering"
+    volume: 3
+    issue: 1
+    doi: "10.1007/s44207-026-00011-0"
     arxiv: "2506.20188"
 tags:
   - "Lagrange"
@@ -63,6 +67,46 @@ tags:
   - "basis functions"
   - "de Rham complex"
   - "degrees of freedom"
+citation:
+  - key: defelement
+    type: database
+    authors:
+      - family-names: Scroggs
+        given-names: Matthew W.
+      - family-names: Brubeck
+        given-names: Pablo D.
+      - family-names: Dean
+        given-names: Joseph P.
+      - family-names: Dokken
+        given-names: Jørgen S.
+      - family-names: Marsden
+        given-names: India
+      - family-names: Nobre
+        given-names: Nuno
+    et-al: true
+    title: "DefElement: an encyclopedia of finite element definitions"
+    doi: 10.5281/zenodo.17904468
+    url: "https://defelement.org"
+  - key: scroggs2026defelement
+    type: article
+    authors:
+      - family-names: Scroggs
+        given-names: Matthew W.
+      - family-names: Brubeck
+        given-names: Pablo D.
+      - family-names: Dean
+        given-names: Joseph P.
+      - family-names: Dokken
+        given-names: Jørgen S.
+      - family-names: Marsden
+        given-names: India
+    title: "DefElement: an encyclopedia of finite element definitions"
+    journal: Computational Science and Engineering
+    volume: 3
+    issue: 1
+    year: 2026
+    doi: 10.1007/s44207-026-00011-0
+    arxiv: "2506.20188"
 badges:
 - citable3
 - versioned

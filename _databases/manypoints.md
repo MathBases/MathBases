@@ -52,6 +52,22 @@ companion_papers:
     start: 797
     end: 810
     doi: "10.1090/s0025-5718-99-01143-6"
+citation:
+  - key: manypoints
+    type: database
+    authors:
+      - family-names: Geer
+        given-names: Gerard
+        name-particle: van der
+      - family-names: Howe
+        given-names: Everett W.
+      - family-names: Lauter
+        given-names: Kristin E.
+      - family-names: Ritzenthaler
+        given-names: Christophe
+    title: Tables of Curves with Many Points
+    year: 2009
+    url: "http://www.manypoints.org"
 badges:
 - citable
 - downloadable2

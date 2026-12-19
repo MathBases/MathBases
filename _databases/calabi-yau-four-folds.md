@@ -52,7 +52,7 @@ tags:
   - "elliptic fibrations"
   - "configuration matrices"
 companion_papers:
-  - key: gray2013all
+  - key: gray2013cicy
     type: article
     authors:
       - family-names: Gray
@@ -74,6 +74,31 @@ companion_papers:
       - family-names: Lukas
         given-names: Andre
     title: "Topological Invariants and Fibration Structure of Complete Intersection Calabi-Yau Four-Folds"
+    year: 2014
+    arxiv: "1405.2073"
+citation:
+  - key: gray2013cicy
+    type: article
+    authors:
+      - family-names: Gray
+        given-names: James
+      - family-names: Haupt
+        given-names: Alexander S.
+      - family-names: Lukas
+        given-names: Andre
+    title: All Complete Intersection Calabi-Yau Four-Folds
+    year: 2013
+    arxiv: "1303.1832"
+  - key: gray2014topological
+    type: article
+    authors:
+      - family-names: Gray
+        given-names: James
+      - family-names: Haupt
+        given-names: Alexander S.
+      - family-names: Lukas
+        given-names: Andre
+    title: Topological Invariants and Fibration Structure of Complete Intersection Calabi-Yau Four-Folds
     year: 2014
     arxiv: "1405.2073"
 badges:

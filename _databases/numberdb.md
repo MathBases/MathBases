@@ -37,7 +37,6 @@ format:
   - YAML
 contact_email: "info@numberdb.org"
 badges:
-- citable
 - versioned2
 - has_labels2
 - downloadable
@@ -51,7 +50,6 @@ badges:
 - data_validation
 - collaborative3
 badge_evidence:
-  citable: "Help says to credit NumberDB by T-number URL or a revision link; no author names in the recommended form. https://numberdb.org/help"
   versioned: "Every save records a revision with a required edit message, viewable in each table's history; revision links cite a particular version. https://numberdb.org/help"
   has_labels: "Tables get permanent T-numbers; renamed URLs redirect; entries keyed by fixed parameters. https://numberdb.org/help"
   downloadable: "Each table downloads whole as a YAML file; raw table data is also in the numberdb-data repository. https://numberdb.org/help"

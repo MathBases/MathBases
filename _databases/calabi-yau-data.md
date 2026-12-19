@@ -21,6 +21,12 @@ companion_papers:
         given-names: Harald
     title: "Complete classification of reflexive polyhedra in four dimensions"
     year: 2000
+    journal: "Advances in Theoretical and Mathematical Physics"
+    volume: 4
+    issue: 6
+    start: 1209
+    end: 1230
+    doi: "10.4310/ATMP.2000.v4.n6.a2"
     arxiv: "hep-th/0002240"
   - key: kreuzer1998classification
     type: article
@@ -76,6 +82,23 @@ license_note: "The PALP source code is released under the GNU GPL version 3; thi
 code_location: "https://hep.itp.tuwien.ac.at/~kreuzer/CY/CYpalp.html"
 completeness: "The list of 473,800,776 reflexive polytopes in dimension 4 is complete, by the classification of Kreuzer and Skarke (2000, hep-th/0002240 and math.AG/0001106). The weight-system, CWS, Hodge-number and fibration files are not described as complete, and some fibration counts are unknown."
 contact_email: "skarke@hep.itp.tuwien.ac.at"
+citation:
+  - key: kreuzer2000complete
+    type: article
+    authors:
+      - family-names: Kreuzer
+        given-names: Maximilian
+      - family-names: Skarke
+        given-names: Harald
+    title: Complete classification of reflexive polyhedra in four dimensions
+    journal: Advances in Theoretical and Mathematical Physics
+    volume: 4
+    issue: 6
+    start: 1209
+    end: 1230
+    year: 2000
+    doi: 10.4310/ATMP.2000.v4.n6.a2
+    arxiv: hep-th/0002240
 badges:
 - citable
 - downloadable2

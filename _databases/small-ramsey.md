@@ -15,19 +15,16 @@ authors:
   homepage: https://www.cs.rit.edu/~spr/
   orcid: "https://orcid.org/0000-0002-1470-5517"
 companion_papers:
-  - key: radziszowski2026small
+  - key: radziszowski1994small
     type: article
     authors:
       - family-names: Radziszowski
         given-names: Stanisław
     title: "Small Ramsey Numbers"
-    year: 2026
-    month: 4
+    year: 1994
     journal: "The Electronic Journal of Combinatorics"
-    issue: DS1
-    version: "18"
-    notes: "Dynamic survey, first published 1994"
     doi: "10.37236/21"
+    notes: "Dynamic Survey DS1, revision of 24 April 2026"
 area:
 - combinatorics
 msc:
@@ -46,6 +43,17 @@ tags:
 - "hypergraph Ramsey numbers"
 - "extremal graph theory"
 completeness: "To the best of the author's knowledge, includes all known nontrivial values and bounds for specific graph, multicolor and hypergraph Ramsey numbers (revision 18, April 2026). Asymptotics and variants such as anti-Ramsey, bipartite and Gallai-Ramsey numbers are excluded, as listed in Section 9.1."
+citation:
+  - key: radziszowski1994small
+    type: article
+    authors:
+      - family-names: Radziszowski
+        given-names: Stanisław
+    title: Small Ramsey Numbers
+    journal: The Electronic Journal of Combinatorics
+    year: 1994
+    doi: "10.37236/21"
+    notes: Dynamic Survey DS1, revision of 24 April 2026
 badges:
 - citable
 - versioned

@@ -49,6 +49,17 @@ version_date: 2016-08-16
 changelog: "https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
 short_description: "All known edge-transitive graphs of valence 4 on up to 512 vertices, with their parameters, known constructions and relations to the other graphs in the census."
 completeness: "Up to 512 vertices the census is complete for dart-transitive and half-arc-transitive tetravalent graphs, inherited from the Potocnik-Spiga-Verret censuses; semisymmetric graphs are not known to be complete and the authors suspect they are not."
+citation:
+  - key: wilson2016recipes
+    type: article
+    authors:
+      - family-names: Wilson
+        given-names: Steve
+      - family-names: Potočnik
+        given-names: Primož
+    title: Recipes for Edge-Transitive Tetravalent Graphs
+    year: 2016
+    arxiv: "1608.04158"
 badges:
 - citable
 - versioned2

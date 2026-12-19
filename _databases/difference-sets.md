@@ -35,6 +35,16 @@ tags:
   - "Bruck-Ryser-Chowla"
   - "Paley difference sets"
 completeness: "Lists every parameter set (v,k,lambda) for abelian groups with v < 100000 passing the counting, Schutzenberger and Bruck-Ryser-Chowla tests, with existence status; known difference sets are included as far as known, except Paley sets for v > 1000."
+citation:
+  - key: lajolladifferencesets
+    type: data
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+    title: La Jolla Difference Sets Repository
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.10775931
 badges:
 - citable3
 - versioned3

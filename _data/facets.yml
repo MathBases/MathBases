@@ -19,7 +19,7 @@ facets:
       - name: record table
         description: "Best known values, bounds, or open cases, updated as records fall"
       - name: knowledge base
-        description: "Entries are concepts, results, classes, or problems rather than objects"
+        description: "Entries are facts catalogued for a class of objects, such as formulas, solutions or methods, rather than the objects themselves"
       - name: gallery
         description: "Hand-picked examples, usually with pictures or models"
       - name: tool
@@ -170,7 +170,12 @@ vocabularies:
   # SPDX identifiers, spelled exactly as in the Identifier column of
   # https://spdx.org/licenses/. Add a line here when an entry needs one that is
   # missing; use `other` plus `license_note` for terms with no SPDX identifier,
-  # and `none` when the database states no terms at all.
+  # and `none` when the database states no terms at all. A GPL, LGPL or GFDL
+  # stated without "only" or "or later" uses the bare version (GPL-3.0), or
+  # GPL/LGPL/GFDL when no version is stated. Entries with `url` are linked there instead of
+  # to spdx.org: those ids are deprecated on SPDX or not listed there.
+  # `unqualified` marks a value missing the version or variant SPDX requires;
+  # it supports the has_license badge at bronze only.
   # validate.rb checks the spelling's form but not that the identifier exists.
   license:
     - name: CC0-1.0
@@ -187,6 +192,9 @@ vocabularies:
     - name: CC-BY-NC-SA-2.0
     - name: CC-BY-NC-SA-2.5
     - name: CC-BY-NC-SA-3.0
+    - name: CC-BY-NC-SA-3.0-AU
+      description: "Creative Commons BY-NC-SA 3.0 Australia (not on the SPDX list)"
+      url: "https://creativecommons.org/licenses/by-nc-sa/3.0/au/"
     - name: CC-BY-NC-SA-4.0
     - name: CC-BY-NC-ND-3.0
     - name: CC-BY-NC-ND-4.0
@@ -199,17 +207,53 @@ vocabularies:
     - name: BSD-3-Clause
     - name: GPL-2.0-only
     - name: GPL-2.0-or-later
+    - name: GPL-2.0
+      unqualified: true
+      description: "GNU GPL version 2, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
     - name: GPL-3.0-only
     - name: GPL-3.0-or-later
+    - name: GPL-3.0
+      unqualified: true
+      description: "GNU GPL version 3, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/gpl-3.0.html"
+    - name: GPL
+      unqualified: true
+      description: "GNU GPL, no version stated (not an SPDX identifier)"
+      url: "https://www.gnu.org/licenses/licenses.html#GPL"
     - name: LGPL-2.1-only
     - name: LGPL-2.1-or-later
+    - name: LGPL-2.1
+      unqualified: true
+      description: "GNU LGPL version 2.1, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
     - name: LGPL-3.0-only
     - name: LGPL-3.0-or-later
+    - name: LGPL-3.0
+      unqualified: true
+      description: "GNU LGPL version 3, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/lgpl-3.0.html"
+    - name: LGPL
+      unqualified: true
+      description: "GNU LGPL, no version stated (not an SPDX identifier)"
+      url: "https://www.gnu.org/licenses/licenses.html#LGPL"
     - name: AGPL-3.0-or-later
     - name: MPL-2.0
+    - name: GFDL-1.2
+      unqualified: true
+      description: "GNU FDL version 1.2, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
     - name: GFDL-1.2-or-later
     - name: GFDL-1.3-only
     - name: GFDL-1.3-or-later
+    - name: GFDL-1.3
+      unqualified: true
+      description: "GNU FDL version 1.3, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/fdl-1.3.html"
+    - name: GFDL
+      unqualified: true
+      description: "GNU FDL, no version stated (not an SPDX identifier)"
+      url: "https://www.gnu.org/licenses/licenses.html#FDL"
     - name: CECILL-B
     - name: ISC
     - name: Artistic-2.0

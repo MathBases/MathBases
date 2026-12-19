@@ -93,6 +93,7 @@ companion_papers:
     start: 1323
     end: 1336
     doi: "10.1016/j.ejc.2008.10.001"
+    notes: For the census of 2-arc-transitive tetravalent graphs
   - key: conder2025edge
     type: article
     authors:
@@ -103,6 +104,73 @@ companion_papers:
     title: "Edge-transitive cubic graphs: Cataloguing and Enumeration"
     year: 2025
     arxiv: "2502.02250"
+citation:
+  - key: potocnik2015bounding
+    type: article
+    authors:
+      - family-names: Potočnik
+        given-names: Primož
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+    title: Bounding the order of the vertex-stabiliser in 3-valent vertex-transitive and 4-valent arc-transitive graphs
+    journal: Journal of Combinatorial Theory, Series B
+    volume: 111
+    start: 148
+    end: 180
+    year: 2015
+    doi: 10.1016/j.jctb.2014.10.002
+    notes: For the census of arc-transitive tetravalent graphs on up to 640 vertices
+  - key: potocnik2013cubic
+    type: article
+    authors:
+      - family-names: Potočnik
+        given-names: Primož
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+    title: Cubic vertex-transitive graphs on up to 1280 vertices
+    journal: Journal of Symbolic Computation
+    volume: 50
+    start: 465
+    end: 477
+    year: 2013
+    doi: 10.1016/j.jsc.2012.09.002
+    notes: For the census of arc-transitive tetravalent graphs on up to 640 vertices
+  - key: potocnik2009list
+    type: article
+    authors:
+      - family-names: Potočnik
+        given-names: Primož
+    title: A list of 4-valent 2-arc-transitive graphs and finite faithful amalgams of index (4, 2)
+    journal: European Journal of Combinatorics
+    volume: 30
+    issue: 5
+    start: 1323
+    end: 1336
+    year: 2009
+    doi: 10.1016/j.ejc.2008.10.001
+    notes: For the census of 2-arc-transitive tetravalent graphs
+  - key: potocnik2015census
+    type: article
+    authors:
+      - family-names: Potočnik
+        given-names: Primož
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+    title: A census of 4-valent half-arc-transitive graphs and arc-transitive digraphs of valence two
+    journal: Ars Mathematica Contemporanea
+    volume: 8
+    issue: 1
+    start: 133
+    end: 148
+    year: 2015
+    doi: 10.26493/1855-3974.559.c6c
+    notes: For the census of 2-valent arc-transitive digraphs
 badges:
 - citable
 - downloadable2

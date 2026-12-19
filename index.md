@@ -99,7 +99,8 @@ classes: index-page
                                 {%- for n in people limit: shown -%}{% unless forloop.first %}, {% endunless %}{% if n.name %}{{ n.name }}{% else %}{{ n['given-names'] }} {{ n['name-particle'] }} {{ n['family-names'] }}{% endif %}{%- endfor -%}
                                 {%- if shown < people.size or c['et-al'] %} et al{% endif %}. {{ c.title }}{% if c.year %}. {{ c.year }}{% endif -%}
                             {%- endcapture -%}
-                            <a href="{{ href }}" target="_blank" title="{{ tip | normalize_whitespace | escape }}">{% include ref_label.html c=c %}</a>
+                            {%- if c.doi -%}{%- assign key = "doi:" | append: c.doi | downcase -%}{%- elsif c.arxiv -%}{%- assign key = "arxiv:" | append: c.arxiv -%}{%- else -%}{%- assign key = "url:" | append: c.url -%}{%- endif -%}
+                            <a href="{{ href }}" target="_blank" title="{{ tip | normalize_whitespace | escape }}">{{ site.data.ref_labels[key] | default: "ref" }}</a>
                         {%- else -%}
                             {%- assign head = c | slice: 0, 3 -%}
                             <a href="{{ href }}" target="_blank">{% if head == "10." %}DOI{% else %}arXiv{% endif %}</a>

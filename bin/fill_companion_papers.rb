@@ -325,15 +325,24 @@ module CompanionPapers
     entries = all.filter_map do |path|
       m = front_matter(path) or next
       data = load(m[2])
-      (Array(data['citation']) + Array(data['companion_papers'])).grep(Hash).each do |item|
-        w = item_work(item)
-        known[w] ||= item if w
-        keys[item['key'].downcase] ||= w if item['key'].is_a?(String)
-      end
       [path, m, data]
     rescue StandardError => e
       warn "fill_companion_papers: skipping #{File.basename(path)}: #{e.message}"
       nil
+    end
+
+    # A work's `citation` item, curated with the entry, wins over another entry's companion record.
+    %w[citation companion_papers].each do |field|
+      entries.each do |_, _, data|
+        Array(data[field]).grep(Hash).each do |item|
+          # An item with both a DOI and an arXiv id is found by either; a database
+          # item that shares its paper's arXiv id is not a paper.
+          if DatabaseEntryValidator::CITATION_DATED_TYPES.include?(item['type'])
+            %w[doi arxiv].each { |k| known[work(item[k])] ||= item if item[k].is_a?(String) }
+          end
+          keys[item['key'].downcase] ||= item_work(item) if item['key'].is_a?(String)
+        end
+      end
     end
 
     filled_count = 0

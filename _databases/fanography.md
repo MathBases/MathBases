@@ -80,6 +80,16 @@ tags:
 - "Mori-Mukai classification"
 - "del Pezzo surfaces"
 - "Picard number"
+citation:
+  - key: fanography
+    type: database
+    authors:
+      - family-names: Belmans
+        given-names: Pieter
+    title: Fanography
+    year: 2026
+    doi: 10.5281/zenodo.21296718
+    url: "https://fanography.info"
 badges:
 - citable3
 - versioned

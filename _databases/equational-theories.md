@@ -125,6 +125,82 @@ tags:
   - "equational laws"
   - "formalization"
   - "Equational Theories Project"
+citation:
+  - key: equationaltheories
+    type: software
+    authors:
+      - family-names: Bolan
+        given-names: Matthew
+      - family-names: Breitner
+        given-names: Joachim
+      - family-names: Brox
+        given-names: Jose
+      - family-names: Carlini
+        given-names: Nicholas
+      - family-names: Carneiro
+        given-names: Mario
+      - family-names: van Doorn
+        given-names: Floris
+      - family-names: Dvorak
+        given-names: Martin
+      - family-names: Goens
+        given-names: Andres
+      - family-names: Hill
+        given-names: Aaron
+      - family-names: Husum
+        given-names: Harald
+      - family-names: Ibarra Mejia
+        given-names: Hernán
+      - family-names: Kocsis
+        given-names: Zoltan A.
+      - family-names: Le Floch
+        given-names: Bruno
+      - family-names: Livne Bar-on
+        given-names: Amir
+      - family-names: Luccioli
+        given-names: Lorenzo
+      - family-names: McNeil
+        given-names: Douglas
+      - family-names: Meiburg
+        given-names: Alex
+      - family-names: Monticone
+        given-names: Pietro
+      - family-names: Nielsen
+        given-names: Pace
+      - family-names: Osazuwa
+        given-names: Emmanuel Osalotioman
+      - family-names: Paolini
+        given-names: Giovanni
+      - family-names: Petracci
+        given-names: Marco
+      - family-names: Reinke
+        given-names: Bernhard
+      - family-names: Renshaw
+        given-names: David
+      - family-names: Rossel
+        given-names: Marcus
+      - family-names: Roux
+        given-names: Cody
+      - family-names: Scanvic
+        given-names: Jérémy
+      - family-names: Srinivas
+        given-names: Shreyas
+      - family-names: Tadipatri
+        given-names: Anand Rao
+      - family-names: Tao
+        given-names: Terence
+      - family-names: Tsyrklevich
+        given-names: Vlad
+      - family-names: Vaquerizo-Villar
+        given-names: Fernando
+      - family-names: Weber
+        given-names: Daniel
+      - family-names: Zheng
+        given-names: Fan
+    title: The Equational Theories Project
+    version: "0.2.0"
+    year: 2025
+    url: "https://github.com/teorth/equational_theories"
 badges:
 - citable
 - versioned

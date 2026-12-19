@@ -19,5 +19,7 @@ jobs:
         run: ruby bin/check_seal_test.rb
       - name: Test the companion paper filler
         run: ruby bin/fill_companion_papers_test.rb
+      - name: Test the companion paper labels
+        run: ruby bin/gen_ref_labels_test.rb
       - name: Validate database entries
         run: ruby validate.rb

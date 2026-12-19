@@ -8,11 +8,19 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 - `companion_papers` items are records with the fields of a `citation` item, from which the
   index computes its alpha labels and the entry page its BibTeX. A bare arXiv identifier or
   DOI is still accepted; `bin/fill_companion_papers.rb`, run by a workflow after each merge,
-  turns it into a record in a pull request. `bin/gen_ref_labels.rb` and
-  `_data/ref_labels.yml` are gone.
+  turns it into a record in a pull request. `_data/ref_labels.yml` is now generated at
+  build time from the records, offline, with the a, b suffixes for clashing labels.
+- An entry with the `citable` badge must have a `citation`, and one with `citable2` or
+  `citable3` a `data`, `database` or `software` citation with a `doi`; these were warnings.
 
 ## 2026-12-18
 
+- Added license values for terms that SPDX does not pin down: `GPL-2.0`, `GPL-3.0`, `LGPL-2.1` and
+  `LGPL-3.0`, `GFDL-1.2` and `GFDL-1.3` for a GNU license stated without "only" or "or later",
+  `GPL`, `LGPL` and `GFDL` when no version is stated, and `CC-BY-NC-SA-3.0-AU`. A license value in `_data/facets.yml` may carry a `url`, which the entry
+  page and JSON-LD link instead of spdx.org.
+- A license value marked `unqualified` in `_data/facets.yml` (a GNU license missing the version or
+  variant SPDX requires) supports the `has_license` badge at bronze only; `validate.rb` rejects silver or gold.
 - Replaced `cite` with `citation`, which spells out each reference with CITATION.cff's field
   names; the entry page builds its BibTeX from them. `bin/gen_citations.rb` and
   `_data/bibtex.yml` are gone. An entry with the `citable` badge needs a `citation` (a

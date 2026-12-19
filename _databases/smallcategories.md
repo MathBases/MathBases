@@ -22,8 +22,14 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 completeness: "All isomorphism classes of finite categories with at most 8 morphisms"
 short_description: "A searchable database of isomorphism classes of small finite categories, with their multiplication tables and properties."
-cite:
-  - text: "Ben Spitz, SmallCategories, https://github.com/diracdeltafunk/SmallCategories"
+citation:
+  - key: smallcategories
+    type: database
+    authors:
+      - family-names: Spitz
+        given-names: Ben
+    title: "SmallCategories"
+    url: https://github.com/diracdeltafunk/SmallCategories
 badges:
 - citable
 - versioned

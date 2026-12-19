@@ -16,8 +16,28 @@ tags:
 - graph theory
 title: ARG Database
 
-cite:
-  - doi: "10.1016/S0167-8655(02)00253-2"
+citation:
+  - key: desanto2003large
+    type: article
+    authors:
+      - family-names: Santo
+        given-names: M.
+        name-particle: De
+      - family-names: Foggia
+        given-names: P.
+      - family-names: Sansone
+        given-names: C.
+      - family-names: Vento
+        given-names: M.
+    title: "A large database of graphs and its use for benchmarking graph isomorphism algorithms"
+    journal: "Pattern Recognition Letters"
+    volume: 24
+    issue: 8
+    start: 1067
+    end: 1079
+    year: 2003
+    month: 5
+    doi: 10.1016/S0167-8655(02)00253-2
 badges:
 - citable
 - content_documentation

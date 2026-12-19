@@ -5,8 +5,8 @@ authors:
   name: Dimitri Leemans
   orcid: "https://orcid.org/0000-0002-4439-502X"
 id: abstract-regular-polytopes-small
-location: https://www.math.auckland.ac.nz/~dleemans/polytopes/
-num_objects: 5354
+location: "https://leemans.dimitri.web.ulb.be/polytopes/index.html"
+num_objects: 70255
 companion_papers:
 - "10.1007/s00010-006-2843-9"
 - "10.1142/S0218196714500052"
@@ -20,7 +20,7 @@ software:
 format:
 - Magma
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - abstract polytopes
 - "Schläfli type"
@@ -35,7 +35,7 @@ msc:
 license: "none"
 mirrors:
 - "https://www.math.auckland.ac.nz/~dleemans/polytopes/"
-completeness: "Covers the abstract regular polytopes of almost simple groups G with S <= G <= Aut(S), S a simple ATLAS group of order less than 1,000,000; the counts for O'N are shown as unknown ('???') without explanation, and no completeness argument is given."
+completeness: "Covers the abstract regular polytopes of almost simple groups G with S <= G <= Aut(S), S a simple ATLAS group of order less than 1,000,000, extended to the sporadic groups M23, HS, J3, M24, McL, He, Ru, Suz, O'N and Co3 and to Sym(10) through Sym(13). Every group in the tables has a count (O'N: 6,552 = 6,536 + 16); no completeness argument is given."
 badges:
 - has_labels
 - downloadable2

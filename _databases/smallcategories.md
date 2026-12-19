@@ -44,6 +44,7 @@ badges:
 - data_validation
 - archived
 - collaborative
+- seal
 badge_evidence:
   citable: "README asks users to cite the author, Ben Spitz, and link the repository that holds the data. https://github.com/diracdeltafunk/SmallCategories#using"
   versioned: "The data is kept in git, so each commit is an immutable, identifiable revision of the database. https://github.com/diracdeltafunk/SmallCategories/commits"

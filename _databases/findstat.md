@@ -36,6 +36,7 @@ badges:
 - content_documentation2
 - provenance2
 - collaborative2
+- seal
 badge_evidence:
   citable: "Recommended citation (Rubey, Stump, et al., URL, access date) with BibTeX. https://www.findstat.org/Citations"
   has_labels: "St/Mp identifiers resolve to record URLs (www.findstat.org/St000123), which the citation page recommends for citing individual statistics. https://www.findstat.org/Citations"

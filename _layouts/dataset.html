@@ -115,7 +115,9 @@ layout: single
         {%- if owned contains k3 -%}{%- assign level = 3 -%}{%- endif -%}
         {%- if level > 0 -%}
           {%- assign i = level | minus: 1 -%}
-          <li><a href="/badges#{{ b.key }}">{{ b.name }}</a> <span class="ds-badge-tier ds-badge-tier--{{ site.data.badges.levels[i] }}">{{ site.data.badges.levels[i] }}</span></li>
+          {%- assign tiers = b.tiers | default: site.data.badges.levels -%}
+          {%- assign labels = b.tier_labels | default: tiers -%}
+          <li><a href="/badges#{{ b.key }}">{{ b.name }}</a> <span class="ds-badge-tier ds-badge-tier--{{ tiers[i] }}">{{ labels[i] }}</span></li>
         {%- endif -%}
       {%- endfor -%}
       </ul>

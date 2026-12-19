@@ -25,6 +25,7 @@ clean:
 
 test:
 	ruby validate_test.rb
+	ruby bin/check_seal_test.rb
 	ruby validate.rb
 
 print-%:

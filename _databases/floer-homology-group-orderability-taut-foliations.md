@@ -62,6 +62,6 @@ badges:
   - archived2
 ---
 
-Complete code and data for Dunfield's study of the conjectured equivalence, for rational homology 3-spheres, of having left-orderable fundamental group, non-minimal Heegaard Floer homology, and a co-orientable taut foliation. The census studied consists of 307,301 hyperbolic rational homology 3-spheres, each a Dehn filling of a one-cusped hyperbolic 3-manifold triangulated with at most 9 ideal tetrahedra.
+Complete code and data for Dunfield's study of the conjectured equivalence, for irreducible rational homology 3-spheres, of having left-orderable fundamental group, non-minimal Heegaard Floer homology, and a co-orientable taut foliation. The census studied consists of 307,301 hyperbolic rational homology 3-spheres, each a Dehn filling of a one-cusped hyperbolic 3-manifold triangulated with at most 9 ideal tetrahedra.
 
 The 213 MB archive holds the code and data for the computer-assisted proof of the paper's main theorem. The paper reports that the L-space, non-orderability, foliation and PSL(2,R)-representation computations were run as independent programs on the whole census without contradictory results.

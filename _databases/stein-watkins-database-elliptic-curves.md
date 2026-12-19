@@ -19,7 +19,7 @@ format:
   - plain text
 license: "CC-BY-SA-4.0"
 num_objects: 148303431
-completeness: "136,924,520 curves of conductor up to 10^8 and 11,378,911 curves of prime conductor up to 10^10. Only curves meeting further bounds on the discriminant and coefficients are included, so these ranges are not complete."
+completeness: "136,924,520 curves of conductor up to 10^8 and 11,378,911 curves of prime conductor up to 10^10. The initial search was limited by bounds on the discriminant (|Delta| up to 10^12) and coefficients; twists and isogenous curves added afterwards can exceed them, and the conductor ranges are not complete."
 related:
   - id: lmfdb
     relation: part of
@@ -52,8 +52,10 @@ badges:
 ---
 
 The Stein-Watkins database, described in the ANTS V paper "A database of elliptic curves - first
-report", extends Brumer and McGuinness's prime-discriminant tables to curves with |Delta| up to 10^12
-that have conductor below 10^8 or prime conductor below 10^10. The LMFDB page reports 136,924,520
+report", extends Brumer and McGuinness's prime-discriminant tables. Its initial search took curves with |Delta|
+up to 10^12 and conductor below 10^8 or prime conductor below 10^10; twists and isogenous curves were then
+added, and these can exceed the discriminant bound (the conductor-75 curve [1,0,1,-2751,-104477] has
+discriminant -3,363,025,078,125). The LMFDB page reports 136,924,520
 curves of conductor up to 10^8 in 115,821,258 isogeny classes, and 11,378,911 curves of prime
 conductor up to 10^10 in 11,372,286 isogeny classes. Because of the extra bounds on discriminant and
 coefficients, the database does not list every curve of a given conductor.

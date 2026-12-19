@@ -52,7 +52,8 @@ badges:
 
 Data files accompanying papers on F-theory compactifications and Calabi-Yau threefolds and fourfolds:
 
-- all 61,539 toric bases for 6D F-theory models (Morrison-Taylor, arXiv:1204.0283);
+- the 61,539 smooth toric surfaces for 6D F-theory bases (Morrison-Taylor, arXiv:1204.0283), 34,868 of
+  them strictly toric bases and the rest bases after non-toric blowups;
 - 6511 general base surfaces supporting generic elliptic Calabi-Yau threefolds with h21 at least 150,
   and 468 general bases with h11 less than 8 (Taylor-Wang, arXiv:1504.07689);
 - all reflexive 4D polytopes from the Kreuzer-Skarke database lacking reflexive 2D subpolytopes,

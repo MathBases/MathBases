@@ -37,6 +37,15 @@ authors:
 companion_papers:
 - "2409.06086"
 start_date: 2024
+citation:
+  - key: cohen2024continued
+    type: article
+    authors:
+      - family-names: Cohen
+        given-names: Henri
+    title: A Database of Continued Fractions of Polynomial Type
+    year: 2024
+    arxiv: "2409.06086"
 badges:
 - citable
 - versioned2

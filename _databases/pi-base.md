@@ -38,6 +38,19 @@ tags:
   - "topological spaces"
   - "topological properties"
   - "Counterexamples in Topology"
+citation:
+  - key: pibase
+    type: data
+    authors:
+      - name: The pi-Base Community
+      - family-names: Clontz
+        given-names: Steven
+      - family-names: Dabbs
+        given-names: James
+    title: pi-Base/data
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15850332
 badges:
 - citable2
 - versioned

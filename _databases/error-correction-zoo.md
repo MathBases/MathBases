@@ -37,6 +37,20 @@ tags:
   - "fault tolerance"
 companion_papers:
   - "2606.11484"
+citation:
+  - key: errorcorrectionzoo
+    type: database
+    editors:
+      - family-names: Albert
+        given-names: Victor V.
+      - family-names: Faist
+        given-names: Philippe
+    title: The Error Correction Zoo
+    publisher: arXiv
+    year: 2026
+    doi: 10.48550/arXiv.2606.11484
+    arxiv: "2606.11484"
+    url: "https://errorcorrectionzoo.org/"
 badges:
 - citable
 - has_labels

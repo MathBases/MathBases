@@ -17,6 +17,21 @@ msc:
 - "20D60"
 compiled_by: computed
 completeness: "A complete and irredundant list of groups up to isomorphism for orders up to 2000 except 1024, cubefree orders up to 50,000, orders p^n for n <= 6, p^7 for p = 3, 5, 7, 11, q^n p with q^n dividing 2^8, 3^6, 5^5 or 7^4, squarefree orders, and orders with at most 3 prime factors."
+citation:
+  - key: smallgrp
+    type: software
+    authors:
+      - family-names: Besche
+        given-names: Hans Ulrich
+      - family-names: Eick
+        given-names: Bettina
+      - family-names: "O'Brien"
+        given-names: Eamonn
+    title: SmallGrp, The GAP Small Groups Library
+    version: "1.7.0"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/smallgrp/"
 badges:
 - citable
 - versioned2

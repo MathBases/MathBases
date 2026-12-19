@@ -45,7 +45,6 @@ tags:
   - "Sidon sets"
   - "Ramsey theory"
 badges:
-- citable
 - has_labels
 - downloadable3
 - fm_connection
@@ -58,7 +57,6 @@ badges:
 - data_validation
 - collaborative2
 badge_evidence:
-  citable: "CITATION.cff gives a citation with collective authorship and the maintainers. https://github.com/teorth/erdosproblems/blob/main/CITATIONS.cff"
   has_labels: "Problems are keyed by their erdosproblems.com number, as the field notes explain. https://github.com/teorth/erdosproblems/blob/main/CONTRIBUTING.md"
   downloadable: "The complete data/problems.yaml is in the public repo, with a JSON schema documenting the fields. https://github.com/teorth/erdosproblems/blob/main/schema/problems.schema.json"
   fm_connection: "The formalized and formal_status.url fields link problems to Lean statements in formal-conjectures and to Lean proofs. https://github.com/teorth/erdosproblems/blob/main/CONTRIBUTING.md"

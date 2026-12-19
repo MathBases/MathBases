@@ -40,6 +40,25 @@ tags:
 - "uniform boundedness"
 - "rational maps"
 - "periodic cycles"
+citation:
+  - key: hutz2026dynabase
+    type: article
+    authors:
+      - family-names: Hutz
+        given-names: Benjamin
+    title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
+    year: 2026
+    arxiv: "2611.26727"
+  - key: dynabase
+    type: data
+    authors:
+      - family-names: Hutz
+        given-names: Benjamin
+    title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
+    version: 1.0.0
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24377332
 badges:
 - citable3
 - versioned

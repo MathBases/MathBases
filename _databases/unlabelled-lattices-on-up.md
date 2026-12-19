@@ -32,6 +32,32 @@ license: CC-BY-NC-SA-3.0
 start_date: 2018
 companion_papers:
 - "1609.08255"
+citation:
+  - key: gebhardt2018catalogue
+    type: data
+    authors:
+      - family-names: Gebhardt
+        given-names: Volker
+      - family-names: Tawn
+        given-names: Stephen
+    title: Catalogue of unlabelled lattices on up to 16 elements
+    publisher: Western Sydney University
+    year: 2018
+    url: "https://research-data.westernsydney.edu.au/published/ff5d9c10519311ecb15399911543e199"
+  - key: gebhardt2020constructing
+    type: article
+    authors:
+      - family-names: Gebhardt
+        given-names: Volker
+      - family-names: Tawn
+        given-names: Stephen
+    title: Constructing unlabelled lattices
+    journal: Journal of Algebra
+    volume: 545
+    start: 213
+    end: 236
+    year: 2020
+    doi: 10.1016/j.jalgebra.2018.10.017
 badges:
 - citable
 - has_license

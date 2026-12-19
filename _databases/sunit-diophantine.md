@@ -42,6 +42,18 @@ tags:
 - "good reduction"
 - "S-integral points"
 - "Shimura–Taniyama conjecture"
+citation:
+  - key: vonkanel2016solving
+    type: article
+    authors:
+      - family-names: Känel
+        given-names: Rafael
+        name-particle: von
+      - family-names: Matschke
+        given-names: Benjamin
+    title: Solving S-unit, Mordell, Thue, Thue–Mahler and generalized Ramanujan–Nagell equations via Shimura–Taniyama conjecture
+    year: 2016
+    arxiv: "1605.06079"
 badges:
 - citable
 - versioned

@@ -34,6 +34,18 @@ tags:
   - "Chow ring"
   - "stable curves"
   - "point counts"
+citation:
+  - key: mgnbar
+    type: database
+    authors:
+      - family-names: Barros
+        given-names: Ignacio
+      - family-names: Belmans
+        given-names: Pieter
+    title: "Mgnbar.info: the geometry of the moduli space of curves"
+    year: 2026
+    doi: 10.5281/zenodo.21296960
+    url: "https://mgnbar.info"
 badges:
 - citable3
 - versioned

@@ -34,6 +34,17 @@ tags:
 - "groups of Lie type"
 - "conjugacy classes of subgroups"
 - "ATLAS of Finite Groups"
+citation:
+  - key: connor2013atlas
+    type: article
+    authors:
+      - family-names: Connor
+        given-names: Thomas
+      - family-names: Leemans
+        given-names: Dimitri
+    title: An atlas of subgroup lattices of finite almost simple groups
+    year: 2013
+    arxiv: "1306.4820"
 badges:
 - citable
 - has_license

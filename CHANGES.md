@@ -3,6 +3,11 @@
 Changes to the front-matter fields of `_databases` entries (`template.md`,
 `validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
 
+## 2026-12-19
+
+- An entry with the `citable` badge must have a `citation`, and one with `citable2` or
+  `citable3` a `data`, `database` or `software` citation with a `doi`; these were warnings.
+
 ## 2026-12-18
 
 - Replaced `cite` with `citation`, which spells out each reference with CITATION.cff's field

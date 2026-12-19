@@ -45,6 +45,16 @@ companion_papers:
   - "10.1007/11792086_2"
 references:
   - isbn: 0521598206
+citation:
+  - key: cremona2026ecdata
+    type: data
+    authors:
+      - family-names: Cremona
+        given-names: John
+    title: ecdata
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.593611
 badges:
 - citable2
 - versioned2
@@ -60,7 +70,7 @@ badges:
 - archived2
 - collaborative
 badge_evidence:
-  citable: "A Zenodo concept DOI, with per-release DOIs made via GitHub integration, identifies the data. https://doi.org/10.5281/zenodo.593611"
+  citable: "Cremona's homepage gives a Cite as line and a BibTeX entry for ecdata with its Zenodo concept DOI. https://johncremona.github.io/index.html"
   versioned: "Dated tags (2015 to 2026-04-22) and release notes describing additions, corrections and relabellings. https://github.com/JohnCremona/ecdata/blob/master/docs/release_notes.md"
   has_labels: "The Cremona label scheme (conductor, class code, curve number) and its 2005 change are explained. https://johncremona.github.io/ecdata/"
   downloadable: "All tables as plain-text files split by conductor range, with the field format documented in docs/file-format.txt. https://github.com/JohnCremona/ecdata/blob/master/docs/file-format.txt"

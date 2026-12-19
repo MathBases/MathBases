@@ -34,6 +34,16 @@ tags:
   - "OG10"
   - "generalised Kummer varieties"
   - "Hilbert schemes of points"
+citation:
+  - key: hyperkaehlerinfo
+    type: database
+    authors:
+      - family-names: Belmans
+        given-names: Pieter
+    title: hyperkaehler.info — the geography of compact irreducible holomorphic symplectic (or hyperkähler) varieties
+    year: 2026
+    doi: 10.5281/zenodo.21296892
+    url: "https://hyperkaehler.info"
 badges:
 - citable3
 - versioned

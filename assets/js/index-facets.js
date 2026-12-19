@@ -132,7 +132,12 @@
             }
             try {
                 const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY));
-                if (saved) { return stateFrom(saved); }
+                if (saved) {
+                    const savedState = stateFrom(saved);
+                    const preset = config.presets.find(p => saved.preset !== undefined ? p.label === saved.preset
+                        : (p.formerly || []).some(f => sameState(savedState, stateFrom(f))));
+                    return preset ? stateFrom(preset.filters) : savedState;
+                }
             } catch (e) {}
             return stateFrom(defaultPreset.filters);
         }
@@ -144,7 +149,9 @@
         let explicit = window.location.search.length > 1;
 
         function persist() {
-            try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+            const preset = config.presets.find(p => sameState(state, stateFrom(p.filters)));
+            const saved = Object.assign({ preset: preset ? preset.label : null }, state);
+            try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
             if (!explicit) { return; }
             const params = new URLSearchParams();
             if (isEmpty(state) && !badges.length) { params.set('show', 'all'); }

@@ -220,6 +220,8 @@ vocabularies:
 
 # Quick selections above the table. The one marked `default` is what a visitor
 # with no saved selection sees. An empty `filters` shows everything.
+# A visitor's saved selection follows its preset when `filters` changes; list
+# the old `filters` under `formerly` so selections saved before that also follow.
 presets:
   - label: Core datasets
     default: true
@@ -227,10 +229,18 @@ presets:
       kind: [dataset, collection, record table]
       audience: [research]
       status: [active, static, print]
+    formerly:
+      - kind: [dataset, collection, record table]
+        audience: [research]
+        status: [active, static]
   - label: Plus reference works
     filters:
       kind: [dataset, collection, record table, knowledge base, gallery]
       audience: [research, education]
       status: [active, static, print]
+    formerly:
+      - kind: [dataset, collection, record table, knowledge base, gallery]
+        audience: [research, education]
+        status: [active, static]
   - label: Everything
     filters: {}

@@ -84,9 +84,9 @@ layout: single
         {%- if page.is_compressed %} (compressed){% endif -%}
       </dd>
     {%- endif -%}
-    {%- if page.access contains "book" and page.end_date and page.start_date == nil -%}
+    {%- if page.access contains "book" and page.start_date or page.access contains "book" and page.end_date -%}
       <dt>Published</dt>
-      <dd>{% include isodate.html d=page.end_date %}</dd>
+      <dd>{% if page.start_date %}{% include isodate.html d=page.start_date %}{% if page.end_date %}&ndash;{% endif %}{% endif %}{% if page.end_date %}{% include isodate.html d=page.end_date %}{% endif %}</dd>
     {%- elsif page.start_date or page.end_date -%}
       <dt>Active</dt>
       <dd>{% if page.start_date %}{% include isodate.html d=page.start_date %}{% else %}?{% endif %}{% if page.end_date %}&ndash;{% include isodate.html d=page.end_date %}{% elsif page.start_date %}&ndash;present{% endif %}</dd>

@@ -19,7 +19,7 @@ start_date: 2017
 last_checked: 2026-12-18
 completeness: >
   All nonisomorphic graphs of each class with n vertices: connected chain graphs and caterpillars for
-  n up to 24, distance-hereditary graphs for n up to 14, Ptolemaic graphs for n up to 15, interval and
+  n up to 24, connected distance-hereditary graphs for n up to 14, connected Ptolemaic graphs for n up to 15, interval and
   connected interval graphs for n up to 12, permutation and connected permutation graphs for n up to 8,
   connected proper interval graphs for n up to 23.
 short_description: "Complete lists of the nonisomorphic graphs with n vertices in seven graph classes (chain, caterpillar, distance-hereditary, Ptolemaic, interval, permutation, proper interval)."
@@ -50,8 +50,8 @@ Text files listing every nonisomorphic graph with n vertices in a given class, o
 table of counts linked to the corresponding OEIS sequences:
 
 - connected chain graphs and caterpillars, n up to 24 (degree sequences);
-- distance-hereditary graphs, n up to 14 (43,096,792 graphs for n = 14; edge lists);
-- Ptolemaic graphs, n up to 15 (edge lists);
+- connected distance-hereditary graphs, n up to 14 (43,096,792 graphs for n = 14; edge lists);
+- connected Ptolemaic graphs, n up to 15 (edge lists);
 - interval and connected interval graphs, n up to 12 (interval endpoint sequences);
 - permutation and connected permutation graphs, n up to 8 (permutations);
 - connected proper interval graphs, n up to 23 (bracket strings; 45,741,634,536 graphs for n = 23 in a

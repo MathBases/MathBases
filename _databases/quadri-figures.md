@@ -29,8 +29,16 @@ tags:
 - "tangential quadrilateral"
 - "Miquel point"
 - "Euclidean geometry"
-cite:
-  - text: "Encyclopedia of Quadri-Figures, Geometric Explorations in Mathematics, by Chris van Tienhoven. Available at: www.chrisvantienhoven.nl."
+citation:
+  - key: quadrifigures
+    type: database
+    authors:
+      - family-names: Tienhoven
+        given-names: Chris
+        name-particle: van
+    title: "Encyclopedia of Quadri-Figures"
+    notes: "Geometric Explorations in Mathematics"
+    url: https://www.chrisvantienhoven.nl/epg/n-geometry/quadri-figures/
 badges:
 - citable
 - has_labels

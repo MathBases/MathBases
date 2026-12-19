@@ -42,8 +42,16 @@ tags:
 - "Hilbert series"
 - "weighted projective space"
 - "quantum periods"
-cite:
-  - text: "G. Brown and A. Kasprzyk, The Graded Ring Database, https://www.grdb.co.uk"
+citation:
+  - key: grdb
+    type: database
+    authors:
+      - family-names: Brown
+        given-names: G.
+      - family-names: Kasprzyk
+        given-names: A.
+    title: "The Graded Ring Database"
+    url: https://www.grdb.co.uk
 badges:
 - citable
 - downloadable
@@ -53,6 +61,7 @@ badges:
 - completeness_guarantee
 - provenance2
 - collaborative
+- seal
 badge_evidence:
   citable: "Each database page lists the data's authors and the papers to cite, and About asks users to also reference the GRDB. https://www.grdb.co.uk/search/fano3"
   downloadable: "Several sub-databases are downloadable as text or Magma files; others are only searchable. https://www.grdb.co.uk/Downloads"

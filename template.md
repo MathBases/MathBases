@@ -62,10 +62,34 @@ companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv 
   # The index labels them alpha-style, e.g. [Ked17]; the build looks up authors and year.
   - "9999.54321"
   - "10.0000/0000"
-cite: # OPTIONAL, what the maintainers ask users to cite: DOIs and quoted arXiv identifiers, for which the entry page shows BibTeX, and the citation the site itself recommends, as text. Without a doi or arxiv item, the BibTeX is for doi, else the first companion paper
-  - text: "E. Noether and L. Euler, My Favorite Database, https://my-favorite-database.org, {year}, accessed {accessed}" # as the site words it; {year} and {accessed} become the reader's year and date
-  - doi: 10.0000/0000
-  - arxiv: "9999.54321"
+citation: # REQUIRED with the citable badge: what the maintainers ask users to cite, field by field, using CITATION.cff's names. The entry page shows each item and its BibTeX
+  - key: favoritedb # the BibTeX key: letters, digits and : _ -, naming this one work across MathBases
+    type: database # article, book, conference-paper, data, database, report, software, thesis or website
+    authors: # or editors, with a publisher; a person needs family-names, an organisation only name
+      - family-names: Noether
+        given-names: Emmy
+      - family-names: Euler
+        given-names: Leonhard
+      - name: The Favorite Database collaboration
+    et-al: true # OPTIONAL, when the site lists only the first authors
+    title: My Favorite Database # plain text: accents as Unicode, math between dollars, no other TeX
+    version: "1.0" # OPTIONAL
+    url: https://my-favorite-database.org # a database, website, data or software item needs a url or doi; without a year, the reader's year is used, and database and website items add the date accessed
+  - key: flor1879best
+    type: article # needs authors, a year and a journal; a preprint gives arxiv instead of journal
+    authors:
+      - family-names: Flor
+        given-names: Gemma
+        name-particle: de la # OPTIONAL, also name-suffix
+    title: "The best paper: $p$-adic tables"
+    journal: Annals of Mathematics
+    volume: 1
+    issue: 2
+    start: 1
+    end: 16
+    year: 1879
+    month: 3 # OPTIONAL
+    doi: 10.0000/0000 # OPTIONAL, also arxiv ("9999.54321", quoted), url, publisher, isbn, issn, notes; a book, report or thesis needs publisher, a conference-paper collection-title
 references: # OPTIONAL, anything else worth citing; include as many as you like
   - url: "https://other_databaase.com"
   - doi: 10.0000/0000

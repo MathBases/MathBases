@@ -49,6 +49,7 @@ badges:
 - has_api
 - content_documentation
 - schema
+- seal
 badge_evidence:
   has_api: "An OpenAPI specification (docs at /phoeg/api/docs) describes the /graphs and /invariants endpoints. https://phoeg.umons.ac.be/phoeg/api/openapi.json"
   content_documentation: "The app explains its purpose, and each invariant has a name, symbol and short description. https://phoeg.umons.ac.be/phoeg/api/invariants"

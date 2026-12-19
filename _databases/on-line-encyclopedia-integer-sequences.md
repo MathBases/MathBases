@@ -25,8 +25,13 @@ msc:
 - "11B83"
 - "11Y55"
 - "05-11"
-cite:
-  - text: "OEIS Foundation Inc. ({year}), The On-Line Encyclopedia of Integer Sequences, Published electronically at https://oeis.org"
+citation:
+  - key: oeis
+    type: database
+    authors:
+      - name: OEIS Foundation Inc.
+    title: "The On-Line Encyclopedia of Integer Sequences"
+    url: https://oeis.org
 badges:
 - citable
 - versioned
@@ -40,6 +45,7 @@ badges:
 - provenance3
 - archived
 - collaborative3
+- seal
 license: CC-BY-SA-4.0
 start_date: 1964
 date_added: 2023-12-06

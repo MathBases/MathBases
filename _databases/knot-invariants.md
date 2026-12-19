@@ -43,8 +43,16 @@ msc:
 - "57K18"
 license: "MIT"
 searchable: true
-cite:
-  - text: "C. Livingston and A. H. Moore, KnotInfo: Table of Knot Invariants, knotinfo.org, {accessed}"
+citation:
+  - key: knotinfo
+    type: database
+    authors:
+      - family-names: Livingston
+        given-names: C.
+      - family-names: Moore
+        given-names: A. H.
+    title: "KnotInfo: Table of Knot Invariants"
+    url: https://knotinfo.org
 badges:
 - citable
 - versioned
@@ -57,6 +65,7 @@ badges:
 - data_validation
 - archived
 - collaborative
+- seal
 badge_evidence:
   citable: "Recommended citation and BibTeX with authors Livingston and Moore and the site URL. https://knotinfo.org/homelinks/cite_info.html"
   versioned: "The database_knotinfo data snapshot is released with date versions (e.g. 2021.9.1). https://github.com/soehms/database_knotinfo"

@@ -38,8 +38,34 @@ tags:
 - "orthogonal polynomials"
 - "gamma function"
 - "elliptic integrals"
-cite:
-  - text: "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/, Release 1.2.9 of 2026-12-15, F. W. J. Olver, A. B. Olde Daalhuis, D. W. Lozier, B. I. Schneider, R. F. Boisvert, C. W. Clark, B. R. Miller, B. V. Saunders, H. S. Cohl and M. A. McClain, eds."
+citation:
+  - key: dlmf
+    type: database
+    editors:
+      - family-names: Olver
+        given-names: F. W. J.
+      - family-names: Olde Daalhuis
+        given-names: A. B.
+      - family-names: Lozier
+        given-names: D. W.
+      - family-names: Schneider
+        given-names: B. I.
+      - family-names: Boisvert
+        given-names: R. F.
+      - family-names: Clark
+        given-names: C. W.
+      - family-names: Miller
+        given-names: B. R.
+      - family-names: Saunders
+        given-names: B. V.
+      - family-names: Cohl
+        given-names: H. S.
+      - family-names: McClain
+        given-names: M. A.
+    title: "NIST Digital Library of Mathematical Functions"
+    publisher: "National Institute of Standards and Technology"
+    version: "1.2.9 of 2026-12-15"
+    url: https://dlmf.nist.gov/
 badges:
 - citable
 - versioned2

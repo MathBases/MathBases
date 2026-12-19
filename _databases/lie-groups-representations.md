@@ -38,6 +38,7 @@ badges:
 - provenance
 - data_validation
 - collaborative
+- seal
 badge_evidence:
   downloadable: "Several tables are offered as plain-text files, e.g. unipotent representations of exceptional groups (G2_c.txt, .at files) and galois.txt. https://www.liegroups.org/tables/unipotentExceptional/G2/"
   has_code: "atlas software on GitHub (jeffreyadams/atlasofliegroups) under GPL v3. https://www.liegroups.org/software.html"

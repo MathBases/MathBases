@@ -49,6 +49,7 @@ badges:
 - schema2
 - provenance
 - collaborative2
+- seal
 badge_evidence:
   has_api: "OpenAPI/Redoc docs with example queries, limit/skip pagination and documented 400/404/500 errors. https://polydb.org/rest/api/0.2/"
   cas_connection: "Accessible from polymake and OSCAR as mathematical objects; Python and Julia wrappers on GitHub. https://polydb.org/"

@@ -57,12 +57,48 @@ tags:
   - "Ramsey numbers"
   - "Rado numbers"
   - "combinatorial lines"
-cite:
-  - doi: "10.5281/zenodo.24861932"
-  - arxiv: "2612.00469"
-  - arxiv: "2611.22205"
-  - arxiv: "2607.02226"
-  - arxiv: "2606.22155"
+citation:
+  - key: mouhib2026explorer
+    type: software
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "The Hales–Jewett Explorer: Interactive Polymath-Style Studio & Certification Platform"
+    publisher: "Zenodo"
+    year: 2026
+    doi: 10.5281/zenodo.24861932
+  - key: mouhib2026upper
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: 'Upper bounds and bracket ceilings for Hales–Jewett numbers: $\mathrm{HJ}(4,2)\le 134$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 48$, and $\mathrm{HJ}(3,r)<r^{2^r}$'
+    year: 2026
+    arxiv: "2612.00469"
+  - key: mouhib2026more
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "More lower bounds for Hales–Jewett and van der Waerden numbers"
+    year: 2026
+    arxiv: "2611.22205"
+  - key: mouhib2026oneweight
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "One-Weight Colorings, the Symmetric Class, and Lower Bounds for Hales–Jewett Numbers"
+    year: 2026
+    arxiv: "2607.02226"
+  - key: mouhib2026lower
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "Lower Bounds for the Hales–Jewett Numbers via Symmetric and One-Weight Colorings"
+    year: 2026
+    arxiv: "2606.22155"
 badges:
   - has_license
   - downloadable

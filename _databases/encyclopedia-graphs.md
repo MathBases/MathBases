@@ -42,8 +42,25 @@ references:
 - issn: "2335-2825"
 
 completeness: "Each collection states its own scope, e.g. cubic symmetric graphs up to 2048 vertices, edge-transitive tetravalent graphs up to 150 vertices (known to be incomplete) and all vertex-transitive graphs up to 31 vertices. The encyclopedia as a whole is not claimed to be complete."
-cite:
-  - text: "T. Pisanski, D. Marušič, P. Potočnik, A. Orbanić, B. Horvat and P. Lukšič, The Encyclopedia of Graphs, http://atlas.gregas.eu, ISSN 2335-2825"
+citation:
+  - key: encyclopediagraphs
+    type: database
+    authors:
+      - family-names: Pisanski
+        given-names: T.
+      - family-names: Marušič
+        given-names: D.
+      - family-names: Potočnik
+        given-names: P.
+      - family-names: Orbanić
+        given-names: A.
+      - family-names: Horvat
+        given-names: B.
+      - family-names: Lukšič
+        given-names: P.
+    title: "The Encyclopedia of Graphs"
+    issn: 2335-2825
+    url: http://atlas.gregas.eu
 badges:
 - citable
 - has_labels

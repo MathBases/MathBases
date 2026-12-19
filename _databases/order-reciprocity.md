@@ -37,8 +37,17 @@ tags:
 - "pairing-friendly curves"
 - "cycles of elliptic curves"
 - "cryptography"
-cite:
-  - text: "Craig Costello and Gaurish Korpal, On pairs of primes with small order reciprocity, dataset, 2025, https://github.com/gkorpal/order-reciprocity"
+citation:
+  - key: costello2025orderreciprocity
+    type: data
+    authors:
+      - family-names: Costello
+        given-names: Craig
+      - family-names: Korpal
+        given-names: Gaurish
+    title: "On pairs of primes with small order reciprocity"
+    year: 2025
+    url: https://github.com/gkorpal/order-reciprocity
 badges:
 - citable
 - versioned

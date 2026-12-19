@@ -1,4 +1,4 @@
-serve: sortkeys reflabels citations
+serve: sortkeys reflabels
 	bundle exec jekyll serve --trace $(extra) --config _config.yml,_config.local.yml
 
 bootstrap:
@@ -13,13 +13,9 @@ sortkeys:
 reflabels:
 	ruby bin/gen_ref_labels.rb
 
-# Fetch BibTeX missing from _data/bibtex.yml and write _data/citations.yml.
-citations:
-	ruby bin/gen_citations.rb
-
 all: _site
 
-_site: sortkeys reflabels citations
+_site: sortkeys reflabels
 	bundle exec jekyll build --trace $(extra) --config _config.yml,_config.local.yml
 
 build: _site
@@ -29,12 +25,12 @@ clean:
 
 test:
 	ruby validate_test.rb
-	ruby bin/gen_citations_test.rb
+	ruby bin/check_seal_test.rb
 	ruby validate.rb
 
 print-%:
 	@echo '$*=$($*)'
 
-.PHONY: all serve bootstrap build clean sortkeys reflabels citations test
+.PHONY: all serve bootstrap build clean sortkeys reflabels test
 
 

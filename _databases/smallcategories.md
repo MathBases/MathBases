@@ -32,8 +32,14 @@ tags:
 - "monoid"
 - "groupoid"
 - "preorder"
-cite:
-  - text: "Ben Spitz, SmallCategories, https://github.com/diracdeltafunk/SmallCategories"
+citation:
+  - key: smallcategories
+    type: database
+    authors:
+      - family-names: Spitz
+        given-names: Ben
+    title: "SmallCategories"
+    url: https://github.com/diracdeltafunk/SmallCategories
 badges:
 - citable
 - versioned
@@ -48,6 +54,7 @@ badges:
 - data_validation
 - archived
 - collaborative
+- seal
 badge_evidence:
   citable: "README asks users to cite the author, Ben Spitz, and link the repository that holds the data. https://github.com/diracdeltafunk/SmallCategories#using"
   versioned: "The data is kept in git, so each commit is an immutable, identifiable revision of the database. https://github.com/diracdeltafunk/SmallCategories/commits"

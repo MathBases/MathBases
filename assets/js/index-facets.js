@@ -4,7 +4,8 @@
 //
 // "?badge=citable3" additionally keeps only the entries holding that badge at
 // exactly that level (comma-separated for several). It has a chip but no place
-// in the panel, and is not remembered between visits.
+// in the panel, and is not remembered between visits. The Seal button before
+// the presets is "?badge=seal" over every entry.
 //
 // NB: the minimal-mistakes theme bundles its own jQuery which replaces the one
 // loaded in head/custom.html, so DataTables is only reachable via the global
@@ -68,8 +69,8 @@
         }
         function badgesFrom(text) {
             const levels = badgeLevels(text);
-            return badgeDefs.badges.filter(b => levels[b.key] <= badgeDefs.levels.length)
-                .map(b => ({ key: b.key, name: b.name, level: levels[b.key] }));
+            return badgeDefs.badges.filter(b => levels[b.key] <= (b.tiers || badgeDefs.levels).length)
+                .map(b => ({ key: b.key, name: b.name, level: levels[b.key], tiers: b.tiers || badgeDefs.levels }));
         }
 
         const facets = config.facets.map(f =>
@@ -149,7 +150,7 @@
             if (isEmpty(state) && !badges.length) { params.set('show', 'all'); }
             else {
                 facets.forEach(f => { if (state[f.key].length) { params.set(f.key, state[f.key].join(',')); } });
-                if (badges.length) { params.set('badge', badges.map(b => b.key + b.level).join(',')); }
+                if (badges.length) { params.set('badge', badges.map(b => b.key + (b.tiers.length === 1 ? '' : b.level)).join(',')); }
             }
             const query = params.toString().replace(/%2C/g, ',');
             window.history.replaceState(null, '', window.location.pathname + (query ? '?' + query : '') + window.location.hash);
@@ -215,6 +216,11 @@
             panel.appendChild(group);
         });
 
+        const sealBtn = el('button', { type: 'button', class: 'facet-preset facet-preset--seal',
+            title: 'Entries with the MathBases seal of approval' }, 'Seal of approval');
+        sealBtn.addEventListener('click', function () { explicit = true; state = emptyState(); badges = badgesFrom('seal'); table.draw(); });
+        if (badgeDefs.badges.some(b => b.key === 'seal')) { presetsEl.appendChild(sealBtn); }
+
         const presetButtons = config.presets.map(p => {
             const btn = el('button', { type: 'button', class: 'facet-preset' }, p.label);
             btn.addEventListener('click', function () { explicit = true; state = stateFrom(p.filters); badges = []; table.draw(); });
@@ -244,6 +250,10 @@
                 p.btn.setAttribute('aria-pressed', String(on));
             });
 
+            const sealOn = isEmpty(state) && badges.length === 1 && badges[0].key === 'seal';
+            sealBtn.classList.toggle('is-active', sealOn);
+            sealBtn.setAttribute('aria-pressed', String(sealOn));
+
             chipsEl.textContent = '';
             facets.forEach(f => {
                 state[f.key].forEach(name => {
@@ -261,7 +271,7 @@
             });
             badges.forEach(b => {
                 const chip = el('button', { type: 'button', class: 'facet-chip', title: 'Remove badge filter' },
-                    b.name + ' badge: ' + badgeDefs.levels[b.level - 1]);
+                    b.tiers.length === 1 ? b.name : b.name + ' badge: ' + b.tiers[b.level - 1]);
                 chip.appendChild(el('span', { class: 'facet-chip-x', 'aria-hidden': 'true' }, '×'));
                 chip.addEventListener('click', function () {
                     explicit = true;

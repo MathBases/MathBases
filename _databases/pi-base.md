@@ -50,6 +50,7 @@ badges:
 - provenance3
 - archived2
 - collaborative2
+- seal
 badge_evidence:
   citable: "Repository has a CITATION.cff, and the data release has its own Zenodo DOI 10.5281/zenodo.15850332. https://doi.org/10.5281/zenodo.15850332"
   versioned: "Data releases are tagged (e.g. v0.20250709.1), and every change is an immutable git revision. https://github.com/pi-base/data/releases"

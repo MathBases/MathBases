@@ -27,8 +27,16 @@ short_description: "A collaborative archive of points, lines, curves and transfo
 msc:
 - "51M04"
 - "51N20"
-cite:
-  - text: "Encyclopedia of Poly Geometry, Geometric Explorations in Mathematics, by Chris van Tienhoven. Available at: www.chrisvantienhoven.nl."
+citation:
+  - key: epg
+    type: database
+    authors:
+      - family-names: Tienhoven
+        given-names: Chris
+        name-particle: van
+    title: "Encyclopedia of Poly Geometry"
+    notes: "Geometric Explorations in Mathematics"
+    url: https://www.chrisvantienhoven.nl/epg/
 badges:
 - citable
 - has_labels

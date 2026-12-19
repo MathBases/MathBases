@@ -5,6 +5,10 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-18
 
+- Replaced `cite` with `citation`, which spells out each reference with CITATION.cff's field
+  names; the entry page builds its BibTeX from them. `bin/gen_citations.rb` and
+  `_data/bibtex.yml` are gone. An entry with the `citable` badge needs a `citation` (a
+  warning for now).
 - Added `cite`, what the maintainers ask users to cite: DOIs and arXiv identifiers, whose
   BibTeX is fetched by `bin/gen_citations.rb` and cached in `_data/bibtex.yml`, and `text`,
   the citation the site recommends, with `{year}` and `{accessed}` filled in for the reader.

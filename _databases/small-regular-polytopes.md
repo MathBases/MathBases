@@ -39,6 +39,7 @@ badges:
 - completeness_guarantee2
 - provenance
 - collaborative2
+- seal
 badge_evidence:
   citable: "The FAQ answers 'How do I cite the Atlas' with Hartley, 'An Atlas of Small Regular Polytopes', Periodica Math. Hungarica. https://www.abstract-polytopes.com/atlas-FAQ.html"
   versioned: "The pre-2026-06-23 version is kept and identified by date (atlas-old). https://www.abstract-polytopes.com/"

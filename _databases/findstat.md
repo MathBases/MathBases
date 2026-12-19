@@ -31,8 +31,17 @@ tags:
 - "bijections"
 - "posets"
 - "Young tableaux"
-cite:
-  - text: "M. Rubey, C. Stump, et al., FindStat - The combinatorial statistics database, http://www.FindStat.org (accessed {accessed})"
+citation:
+  - key: findstat
+    type: database
+    authors:
+      - family-names: Rubey
+        given-names: M.
+      - family-names: Stump
+        given-names: C.
+    et-al: true
+    title: "FindStat – The combinatorial statistics database"
+    url: http://www.FindStat.org
 badges:
 - citable
 - has_labels2
@@ -42,6 +51,7 @@ badges:
 - content_documentation2
 - provenance2
 - collaborative2
+- seal
 badge_evidence:
   citable: "Recommended citation (Rubey, Stump, et al., URL, access date) with BibTeX. https://www.findstat.org/Citations"
   has_labels: "St/Mp identifiers resolve to record URLs (www.findstat.org/St000123), which the citation page recommends for citing individual statistics. https://www.findstat.org/Citations"

@@ -43,6 +43,7 @@ badges:
 - schema2
 - provenance
 - collaborative2
+- seal
 badge_evidence:
   citable: "The info page gives a preferred BibTeX citation naming the four authors and the site URL. https://manypoints.org/info"
   downloadable: "The download link returns the whole table as plain text, one [q, g, Nmin, Nmax] list per entry; references are not included. https://api.manypoints.oomens.it/download"

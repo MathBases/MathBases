@@ -50,6 +50,7 @@ badges:
 - provenance
 - data_validation
 - collaborative2
+- seal
 
 badge_evidence:
   citable: "The homepage and the help page's 'How should I cite House of Graphs?' section give a recommended citation for House of Graphs. https://houseofgraphs.org/"

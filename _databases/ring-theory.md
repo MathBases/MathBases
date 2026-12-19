@@ -32,8 +32,16 @@ tags:
 - "commutative rings"
 - "modules"
 - "ring properties"
-cite:
-  - doi: "10.5281/zenodo.7745128"
+citation:
+  - key: dartdata
+    type: data
+    authors:
+      - family-names: Schwiebert
+        given-names: Ryan C.
+    title: "rschwiebert/dart_data"
+    publisher: "Zenodo"
+    year: 2023
+    doi: 10.5281/zenodo.7745128
 badges:
 - citable2
 - versioned
@@ -48,6 +56,7 @@ badges:
 - data_validation
 - archived2
 - collaborative3
+- seal
 
 badge_evidence:
   citable: "The /cite/ page points to the dataset's CITATION.cff, which carries the dataset DOI 10.5281/zenodo.7745128. https://github.com/rschwiebert/dart_data/blob/master/CITATION.cff"

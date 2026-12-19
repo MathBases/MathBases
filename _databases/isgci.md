@@ -30,8 +30,16 @@ start_date: 1999
 searchable: true
 date_added: 2025-05-09
 last_checked: 2026-12-18
-cite:
-  - text: "H.N. de Ridder et al., Information System on Graph Classes and their Inclusions (ISGCI), https://www.graphclasses.org"
+citation:
+  - key: isgci
+    type: database
+    authors:
+      - family-names: Ridder
+        given-names: H. N.
+        name-particle: de
+    et-al: true
+    title: "Information System on Graph Classes and their Inclusions (ISGCI)"
+    url: https://www.graphclasses.org
 badges:
 - citable
 - downloadable
@@ -39,6 +47,7 @@ badges:
 - content_documentation2
 - provenance
 - collaborative2
+- seal
 
 badge_evidence:
   citable: "The About page gives a BibTeX citation with authors (H.N. de Ridder et al.), title and URL. https://www.graphclasses.org/about.html"

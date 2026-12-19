@@ -31,6 +31,7 @@ badges:
 - data_validation
 - archived
 - collaborative
+- seal
 license: Artistic-2.0
 software:
   - GAP

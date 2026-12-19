@@ -35,8 +35,18 @@ tags:
 - "self-similar"
 - "cut and project"
 - "quasicrystal"
-cite:
-  - text: "D. Frettlöh, F. Gähler, E. Harriss: Tilings encyclopedia, https://tilings.math.uni-bielefeld.de/"
+citation:
+  - key: tilingsencyclopedia
+    type: database
+    authors:
+      - family-names: Frettlöh
+        given-names: D.
+      - family-names: Gähler
+        given-names: F.
+      - family-names: Harriss
+        given-names: E.
+    title: "Tilings encyclopedia"
+    url: https://tilings.math.uni-bielefeld.de/
 badges:
 - citable
 - has_license

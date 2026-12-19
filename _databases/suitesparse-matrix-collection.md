@@ -50,6 +50,7 @@ badges:
 - schema
 - provenance3
 - collaborative2
+- seal
 format:
   - Matrix Market
 contact_email: "davis@tamu.edu"

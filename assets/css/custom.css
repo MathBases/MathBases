@@ -234,6 +234,7 @@ h1, h2 {
 }
 .facet-preset:hover { background: #FBE6C5; }
 .facet-preset.is-active { background: #ffca76; }
+.facet-preset--seal.is-active { background: #0a1045; color: #fffcf7; }
 .facet-panel-toggle { display: none; background: #FBE6C5; }
 .facet-toolbar .dataTables_filter { float: none; margin: 0; }
 .facet-toolbar .dataTables_filter input { height: 34px; box-sizing: border-box; margin: 0; }
@@ -382,8 +383,12 @@ h1, h2 {
 /* Badge grid (_includes/badge-grid.html, assets/js/badge-grid.js). Rows of
    pointy-top hexagons interlock: each row is pulled up by a quarter of the
    hexagon height, and the short row sits half a slot in from the long ones. */
-.bgrid { display: inline-flex; flex-direction: column; align-items: center; line-height: 0; }
+.bgrid { display: inline-flex; flex-direction: column; align-items: center; line-height: 0; --bpitch: 15px; }
 .bgrid-row { display: flex; }
+/* Rows hold the same number of cells, so the middle one sits half a cell to
+   the left of its neighbours to interlock as a honeycomb. */
+.bgrid-row { padding-left: calc(var(--bpitch) / 2); }
+.bgrid-row:nth-child(2n) { padding-left: 0; padding-right: calc(var(--bpitch) / 2); }
 
 .bgrid--mini .bgrid-row { gap: 2px; }
 .bgrid--mini .bgrid-row + .bgrid-row { margin-top: -2px; }
@@ -399,6 +404,9 @@ h1, h2 {
 .bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #E6DCC9 40%); }
 .bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #E6DCC9 70%); }
 .bhex--gold { background: #E0A53E; }
+.bhex--approved { background: #0A1045; }
+/* Keeps the slot so the other cells stay in place. */
+.bslot--hidden { visibility: hidden; }
 
 .bfp {
   padding: 3px;
@@ -411,7 +419,7 @@ h1, h2 {
 .bfp:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
 td.badge-cell { vertical-align: middle; }
 
-.bgrid--full { --bmedal: 44px; }
+.bgrid--full { --bmedal: 44px; --bpitch: calc(var(--bmedal) * 0.92); }
 /* The drawing leaves a margin at each side of its box, so boxes overlap a
    little across and by about a quarter of the hexagon down. */
 .bgrid--full .bmedal + .bmedal { margin-left: calc(var(--bmedal) * -0.08); }
@@ -448,7 +456,8 @@ td.badge-cell { vertical-align: middle; }
 }
 .mb-badge[data-state="bronze"],
 .mb-badge[data-state="silver"],
-.mb-badge[data-state="gold"] {
+.mb-badge[data-state="gold"],
+.mb-badge[data-state="approved"] {
   --badge-ink: #0A1045;
   --badge-earned-display: inline;
   --badge-unrecorded-display: none;
@@ -461,6 +470,11 @@ td.badge-cell { vertical-align: middle; }
 }
 .mb-badge[data-state="gold"] {
   --badge-rim: #E0A53E;
+  --badge-middle-display: inline;
+  --badge-top-display: inline;
+}
+.mb-badge[data-state="approved"] {
+  --badge-rim: #0A1045;
   --badge-middle-display: inline;
   --badge-top-display: inline;
 }
@@ -503,6 +517,7 @@ td.badge-cell { vertical-align: middle; }
 .bcap-tier--bronze { background: #E8CFC0; }
 .bcap-tier--silver { background: #DCE6EF; }
 .bcap-tier--gold { background: #FBE6C5; }
+.bcap-tier--approved { background: #0A1045; color: #FFFCF7; }
 .bcap-list { margin: 0; padding-left: 1.2em; }
 .bcap-list li { margin: 0 0 2px 0; }
 
@@ -531,7 +546,9 @@ td.badge-cell { vertical-align: middle; }
   .bgrid-host--legend { flex-direction: column; align-items: center; gap: 10px; }
   .bgrid-host--legend .bcap { flex: none; width: 100%; max-width: none; padding: 8px 0 0; border-left: 0; border-top: 1px solid #e6dcc9; }
 }
-.bgrid-host--legend .bgrid--full { --bmedal: 56px; }
+.bgrid-host--legend { container-type: inline-size; }
+/* A staggered row of six spans about 6.06 medal widths. */
+.bgrid-host--legend .bgrid--full { --bmedal: min(56px, 100cqi / 6.1); }
 
 .badge-table {
   display: table;
@@ -564,6 +581,8 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 }
 .badge-table code { font-size: 0.85em; }
 .badge-table tr:target { background: #f4efe6; }
+.badge-seal { position: relative; min-height: 64px; padding-left: 66px; }
+.badge-seal .badge-table-img { top: 0; }
 
 .ds-completeness {
   padding: 9px 13px;
@@ -586,10 +605,8 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
   margin: 0; padding: 10px 12px; font-size: 0.7em; line-height: 1.45; overflow-x: auto;
   background: #F4EFE6; border-radius: 4px;
 }
-.ds-cite-entry--text p {
-  margin: 0; padding: 10px 44px 10px 12px; font-size: 0.85em; line-height: 1.5;
-  background: #F4EFE6; border-radius: 4px; overflow-wrap: anywhere;
-}
+.ds-cite-item { margin: 0 0 14px; }
+.ds-cite-ref { margin: 0 0 4px; font-size: 0.9em; line-height: 1.5; overflow-wrap: anywhere; }
 .ds-cite-copy {
   position: absolute; top: 6px; right: 6px;
   font-size: 0.8em; padding: 3px 6px; line-height: 1; cursor: pointer;

@@ -27,8 +27,15 @@ tags:
 - "Young tableaux"
 - "plethysm"
 - "RSK"
-cite:
-  - text: "Per Alexandersson, The symmetric functions catalog, https://www.symmetricfunctions.com"
+- symmetric functions
+citation:
+  - key: symmetricfunctions
+    type: database
+    authors:
+      - family-names: Alexandersson
+        given-names: Per
+    title: "The symmetric functions catalog"
+    url: https://www.symmetricfunctions.com
 badges:
 - citable
 - versioned

@@ -27,13 +27,14 @@ version_date: 2024-10-25
 start_date: 2023
 last_checked: 2026-12-19
 completeness: >
-  Complete classifications of: log del Pezzo surfaces with torus action of Picard number 1 and
+  Complete classifications, counted in families (a row can be a positive-dimensional family of
+  non-isomorphic surfaces), of: log del Pezzo surfaces with torus action of Picard number 1 and
   Gorenstein index at most 200 (271,203); 1/3-log canonical ones (129,904); toric ones of Picard number 1
   and Picard index at most 10,000 (68,053); non-toric ones of Picard number 1 and Picard index at most
   2,500 (106,355); full intrinsic quadrics of Picard number at most 2 and Gorenstein index at most 200
   (72,081), and of Picard number 3 and Gorenstein index at most 40 (106,591). Entries are pairwise
-  non-isomorphic; 692,125 surfaces in total.
-short_description: "Redundancy-free SQLite database of 692,125 complex log del Pezzo surfaces with a non-trivial torus action, toric and non-toric, with their main invariants."
+  non-isomorphic; 692,125 families in total.
+short_description: "Redundancy-free SQLite database of 692,125 families of complex log del Pezzo surfaces with a non-trivial torus action, toric and non-toric, with their main invariants."
 authors:
   - name: Justus Springer
     orcid: "https://orcid.org/0009-0002-8457-1160"
@@ -89,9 +90,10 @@ badge_evidence:
 
 The ldp-database holds complex log del Pezzo surfaces that admit a non-trivial action of an algebraic torus:
 toric surfaces and non-toric rational C\*-surfaces. It is redundancy free, so distinct entries are
-non-isomorphic, and it contains 692,125 surfaces from several complete classifications:
+non-isomorphic, and it contains 692,125 families of surfaces from several complete classifications. A row fixes
+the combinatorial data, and some rows are positive-dimensional families of non-isomorphic surfaces:
 
-- Picard number 1 and Gorenstein index at most 200 (271,203 surfaces)
+- Picard number 1 and Gorenstein index at most 200 (271,203 families)
 - 1/3-log canonical surfaces (129,904)
 - toric, Picard number 1, Picard index at most 10,000 (68,053)
 - non-toric, Picard number 1, Picard index at most 2,500 (106,355)

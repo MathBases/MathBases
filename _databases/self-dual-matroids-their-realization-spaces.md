@@ -22,14 +22,15 @@ license: MIT
 start_date: 2022
 last_checked: 2026-12-19
 completeness: >
-  All non-uniform self-dual matroids of rank 4 on 8 elements and the 1041 non-uniform self-dual matroids
-  of rank 5 on 10 elements. Groebner bases of realization spaces are given for all but 9 of the rank 5
+  All simple, identically self-dual (M = M*, so bases are closed under complements) non-uniform matroids
+  of rank 4 on 8 elements, and the 1041 such matroids of rank 5 on 10 elements (13 and 1042 isomorphism
+  classes with the uniform matroid). Groebner bases of realization spaces are given for all but 9 of the rank 5
   matroids (heuristic hyperplane-section data for those 9); self-dual realization data is given for 754 of
   the 1041, and the 287 without a known self-dual realization space are listed in `status`.
 related:
   - id: polydb
     relation: overlaps
-short_description: "The self-dual matroids of rank 4 on 8 and rank 5 on 10 elements with Groebner bases of their realization and self-dual realization spaces, explicit self-dual point configurations over Q and number fields, genus 6 curves through them, and a census of matroids from graph curves of genus 4 to 7."
+short_description: "The simple, identically self-dual matroids (M = M*) of rank 4 on 8 and rank 5 on 10 elements with Groebner bases of their realization and self-dual realization spaces, explicit self-dual point configurations over Q and number fields, genus 6 curves through them, and a census of matroids from graph curves of genus 4 to 7."
 authors:
   - name: Alheydis Geiger
     orcid: "https://orcid.org/0009-0001-5843-3453"
@@ -68,10 +69,10 @@ Auxiliary files to "Self-dual matroids from canonical curves" (Experimental Math
 self-dual matroids themselves up to rank 5 are in the polyDB collection `Matroids: Self-Dual Matroids`;
 this repository adds the algebraic data:
 
-- rank 4: the non-uniform self-dual matroids on 8 elements by nonbases, and for each its bases, Groebner
+- rank 4: the simple, identically self-dual (M = M\*) non-uniform matroids on 8 elements by nonbases, and for each its bases, Groebner
   bases of the closures of the realization and self-dual realization spaces, their dimensions and a
   template for the self-dual realizations (`rk4.out`, colon-separated; `prettyprint.py` reads it)
-- rank 5: the 1041 non-uniform self-dual matroids on 10 elements, realization-space Groebner bases,
+- rank 5: the 1041 such matroids on 10 elements, realization-space Groebner bases,
   self-dual realization data, and example self-dual point configurations over Q (`rationalspec`) and over
   number fields
 - genus 6 canonical curves through the rational configurations, computed in Macaulay2

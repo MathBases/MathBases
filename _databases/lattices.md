@@ -2,8 +2,10 @@
 authors:
 - homepage: http://neilsloane.com/
   name: Neil Sloane
+  orcid: "https://orcid.org/0000-0001-7386-5222"
 - homepage: http://www.math.rwth-aachen.de/~Gabriele.Nebe/
   name: Gabriele Nebe
+  orcid: "https://orcid.org/0000-0002-5297-5542"
 id: lattices
 location: http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/
 num_objects: 160000
@@ -15,10 +17,24 @@ access:
 format:
 - plain text
 date_added: 2023-12-06
-last_checked: 2026-12-16
-tags:
-- lattice (group)
+last_checked: 2026-12-18
 title: A Catalogue of Lattices
+msc:
+- "11H06"
+- "11H55"
+- "52C17"
+license: "none"
+references:
+- doi: 10.1007/978-1-4757-6568-7
+tags:
+- "quadratic forms"
+- "sphere packings"
+- "kissing numbers"
+- "unimodular lattices"
+- "Leech lattice"
+- "root lattices"
+- "theta series"
+- "perfect lattices"
 badges:
 - has_labels
 - downloadable

@@ -4,7 +4,7 @@ location: https://atlas.gregas.eu/
 authors:
 - name: Abelium d.o.o., Research & Development
   type: organization
-  homepage: http://www.abelium.eu/
+  homepage: "https://abelium.com/en/"
 area:
 - combinatorics
 kind: collection
@@ -21,11 +21,22 @@ related:
 - id: edge-transitive-tetravalent-graphs
   relation: overlaps
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - graph theory
+- "GReGAS"
+- "snarks"
+- "cubic graphs"
+- "vertex-transitive graphs"
+- "arc-transitive graphs"
+- "strongly regular graphs"
+- "hypohamiltonian graphs"
 title: Encyclopedia of Graphs
+msc:
+- "05C"
+- "05-11"
 license: CC-BY-NC-SA-3.0
+changelog: "https://atlas.gregas.eu/news_items"
 contact_email: atlas@gregas.eu
 references:
 - issn: "2335-2825"

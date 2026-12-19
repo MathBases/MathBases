@@ -9,10 +9,11 @@ access:
 format:
 - CSV
 date_added: 2025-05-09
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 authors:
 - name: Rob Benedetto
   homepage: https://rlbenedetto.people.amherst.edu/
+  orcid: "https://orcid.org/0000-0003-0766-7927"
 - name: Ruqian Chen
 - name: Trevor Hyde
 - name: Yordanka Kovacheva
@@ -22,10 +23,17 @@ companion_papers:
 area:
 - dynamical systems
 - number theory
+msc:
+- "37P30"
+- "37P35"
+- "11G50"
 compiled_by: computed
+license: "none"
 tags:
 - arithmetic dynamics
 - canonical height
+- "dynamical height"
+- "preperiodic points"
 completeness: "Pairs (c,z) for z^2 - c with -10 < c < -3/4, c of denominator n^2 for 1 < n < 60061, z non-preperiodic of denominator n, with canonical height ratio below about 0.037."
 badges:
 - downloadable2

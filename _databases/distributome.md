@@ -2,14 +2,17 @@
 authors:
 - homepage: http://www.socr.umich.edu/people/dinov/
   name: Ivo Dinov
-- homepage: http://www.stat.osu.edu/~dkp/
+  orcid: "https://orcid.org/0000-0003-3825-4375"
+- homepage: "https://science.psu.edu/stat/people/dkp13"
   name: Dennis Pearl
-- homepage: http://www.math.uah.edu/~siegrist/
+  orcid: "https://orcid.org/0000-0003-1981-1826"
+- homepage: "https://randomservices.org/Siegrist.html"
   name: Kyle Siegrist
+  orcid: "https://orcid.org/0000-0002-8273-6438"
 id: distributome
 location: https://distributome.org/
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 searchable: true
 companion_papers:
 - "10.1007/s00180-015-0594-6"
@@ -22,8 +25,19 @@ audience:
   - education
 tags:
 - probability distributions
+- "density functions"
+- "quantile functions"
+- "moment generating functions"
+- "SOCR"
 title: Distributome
 
+msc:
+- "60E05"
+- "62-08"
+license: "CC-BY-3.0"
+num_objects: 93
+code_location: "https://github.com/Distributome/distributome"
+start_date: 2008
 badges:
 - downloadable2
 - has_code

@@ -14,6 +14,12 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
   the citation the site recommends, with `{year}` and `{accessed}` filled in for the reader.
 - Added `license: none`, for a database that states no terms. A missing `license` now
   means only that nobody has checked. An entry with `none` cannot claim `has_license`.
+- Fourteen SPDX identifiers added to the `license` vocabulary: CC-BY-ND-4.0, CC-BY-SA-2.0,
+  CC-BY-SA-2.5, CC-BY-NC-SA-2.5, CC-BY-NC-ND-3.0, LGPL-2.1-only, LGPL-2.1-or-later,
+  LGPL-3.0-only, MPL-2.0, GFDL-1.2-or-later, GFDL-1.3-only, GFDL-1.3-or-later, CECILL-B, ISC.
+- `tags` are free-form search keywords not already in the title or areas; `_data/tags.yml`, a
+  placeholder that was never used, is removed.
+- A bare copyright notice with no licence counts as `license: none`.
 
 ## 2026-12-17
 

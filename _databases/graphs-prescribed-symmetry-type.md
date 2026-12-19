@@ -2,6 +2,7 @@
 authors:
 - homepage: https://primoz.potocnik.xyz/
   name: "Primo\u017E Poto\u010Dnik"
+  orcid: "https://orcid.org/0000-0001-5028-3545"
 id: graphs-prescribed-symmetry-type
 location: https://graphsym.net/
 title: Datasets of Highly Symmetric Objects
@@ -9,6 +10,10 @@ short_description: Lists of graphs of a prescribed symmetry type and valence, an
 area:
 - combinatorics
 - group theory
+msc:
+- "05C25"
+- "05E18"
+- "20B25"
 kind: collection
 compiled_by: computed
 access:
@@ -20,16 +25,30 @@ format:
 - Magma
 - CSV
 - plain text
+license: "none"
 related:
 - id: edge-transitive-tetravalent-graphs
   relation: overlaps
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - graph theory
+- "vertex-transitive graphs"
+- "Cayley graphs"
+- "arc-transitive graphs"
+- "edge-transitive graphs"
+- "Foster census"
+- "half-arc-transitive graphs"
+- "rotary maps"
 searchable: false
 
 completeness: "Each census states its range: e.g. cubic Cayley graphs up to 5000 vertices and tetravalent arc-transitive graphs up to 640 are complete; the 2-arc-transitive tetravalent census is complete only up to 727 vertices and LAT{3,4} up to 350, and the edge-transitive tetravalent and pentavalent lists are incomplete."
+companion_papers:
+- "1201.5317"
+- "1010.2546"
+- "1310.6543"
+- "10.1016/j.ejc.2008.10.001"
+- "2502.02250"
 badges:
 - citable
 - downloadable2

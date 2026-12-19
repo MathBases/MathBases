@@ -1,7 +1,8 @@
 ---
 authors:
-- homepage: https://www.wisdom.weizmann.ac.il/~renang/
+- homepage: "https://renangross.github.io"
   name: Renan Gross
+  orcid: "https://orcid.org/0009-0007-5880-7033"
 id: boolean-zoo
 location: https://booleanzoo.weizmann.ac.il/index.php/Main_Page
 accessible: false
@@ -12,10 +13,21 @@ last_checked: 2026-12-16
 title: Boolean Zoo
 area:
 - functional analysis
+msc:
+- "06E30"
+- "94D10"
 kind: knowledge base
 compiled_by: community
+license: "none"
 tags:
 - boolean analysis
+- "Boolean functions"
+- "Fourier coefficients"
+- "noise sensitivity"
+- "query complexity"
+- "property testing"
+- "juntas"
+- "counterexamples"
 
 badges:
 - content_documentation

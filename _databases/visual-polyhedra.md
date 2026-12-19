@@ -5,6 +5,9 @@ title: Visual Polyhedra
 area:
   - metric geometry
   - combinatorics
+msc:
+  - "52B10"
+  - "51M20"
 kind: gallery
 compiled_by: curated
 audience:
@@ -14,14 +17,19 @@ format:
   - plain text
 num_objects: 872
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: Interactive 3D models of polyhedra with exact metric data, organized into more than thirty categories.
 authors:
   - name: David I. McCooey
 tags:
-  - polyhedra
   - solid geometry
   - visualization
+  - "Platonic solids"
+  - "Archimedean solids"
+  - "Johnson solids"
+  - "Catalan solids"
+  - "Kepler-Poinsot solids"
+  - "uniform polyhedra"
 badges:
 - downloadable
 - content_documentation

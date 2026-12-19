@@ -6,12 +6,13 @@ license: MIT
 code_location: "https://github.com/vaclavblazej/parameters-code"
 start_date: 2023
 date_added: 2025-01-01
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 searchable: false
 short_description: "Hierarchy of invariants in graph theory focused on parameterized complexity"
 authors:
   - name: Václav Blazej
     homepage: "https://vaclavblazej.github.io/"
+    orcid: "https://orcid.org/0000-0001-9165-6280"
 citation:
   - key: hops
     type: website
@@ -33,10 +34,19 @@ badges:
 - collaborative2
 area:
 - combinatorics
+msc:
+  - "05C75"
+  - "68Q27"
 kind: knowledge base
 compiled_by: curated
 tags:
 - graph theory
+- "parameterized complexity"
+- "graph parameters"
+- "treewidth"
+- "clique-width"
+- "graph classes"
+- "HOPS"
 badge_evidence:
   citable: "About page gives a BibTeX entry naming 'Václav Blažej and contributors' with the site URL. https://vaclavblazej.github.io/parameters/docs/about/"
   has_labels: "Each item has a 6-character alphanumeric ID, explained in the contributing guide and used in record URLs such as /html/NTgNzT/. https://github.com/vaclavblazej/parameters-code/blob/master/docs/contributing.md"

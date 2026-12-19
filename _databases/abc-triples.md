@@ -4,11 +4,15 @@ location: "https://pub.math.leidenuniv.nl/~smitbde/abc/"
 title: ABC-triples
 area:
   - number theory
+msc:
+  - "11D75"
+  - "11Y50"
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 23827716
 start_date: 2007
 end_date: 2019
@@ -21,12 +25,17 @@ short_description: "Complete list of all ABC triples with c < 10^18 from the ABC
 authors:
   - name: Bart de Smit
     homepage: "https://pub.math.leidenuniv.nl/~smitbde/"
-references:
-  - paper: O. Robert, C. Stewart, G. Tenenbaum, A refinement of the abc conjecture, Bull. Lond. Math. Soc. 46 (2014), no. 6, 1156-1166
+    orcid: "https://orcid.org/0000-0003-1241-3016"
 tags:
   - abc conjecture
   - distributed computing
+  - "ABC@home"
+  - "radical"
+  - "Reken mee met ABC"
 completeness: "All ABC triples with c < 10^18 (14,482,065) are believed complete, the algorithm and argument being in chapter 7 of Palenstijn's PhD thesis; the good triples (quality >= 1.4) are complete up to 20 digits. The 9,345,651 triples with 10^18 <= c < 2^63 and the curated tables beyond these bounds are not claimed complete."
+references:
+  - doi: 10.1112/blms/bdu069
+  - url: "https://hdl.handle.net/1887/25833"
 badges:
 - downloadable3
 - content_documentation2

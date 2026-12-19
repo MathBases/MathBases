@@ -5,7 +5,12 @@ title: Bilbao crystallographic server
 area:
 - group theory
 - representation theory
+msc:
+- "20H15"
+- "20C35"
+- "82D25"
 kind: collection
+license: "none"
 authors:
 - name: The Bilbao crystallographic collaboration
   type: organization
@@ -92,7 +97,22 @@ badges:
 - collaborative
 start_date: 1997
 date_added: 2025-06-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
+contact_email: "administrador.bcs@ehu.es"
+companion_papers:
+- "10.1524/zkri.2006.221.1.15"
+- "10.1107/S0108767305040286"
+references:
+- paper: "M. I. Aroyo, J. M. Perez-Mato, D. Orobengoa, E. Tasci, G. de la Flor, A. Kirov, Crystallography online: Bilbao Crystallographic Server, Bulg. Chem. Commun. 43(2) (2011) 183-197"
+tags:
+- "space groups"
+- "Wyckoff positions"
+- "magnetic space groups"
+- "point groups"
+- "irreducible representations"
+- "layer groups"
+- "Brillouin zones"
+- "MAGNDATA"
 badge_evidence:
   citable: "How-to-cite page asks users to cite the three Aroyo et al. articles describing the Bilbao Crystallographic Server, with DOIs. https://www.cryst.ehu.eus/wiki/index.php/How_to_cite_the_Bilbao_Crystallographic_Server"
   content_documentation: "Home page describes the server's databases and programs and their crystallographic purpose. https://www.cryst.ehu.eus/"

@@ -5,20 +5,31 @@ title: Periodic table of generalised Grassmannians
 area:
   - algebraic geometry
   - representation theory
+msc:
+  - "14M15"
+  - "14M17"
 compiled_by: curated
 license: CC-BY-4.0
 code_location: "https://github.com/pbelmans/grassmannian-info"
 doi: 10.5281/zenodo.21296785
+version: "1.0.0"
+version_date: 2026-07-10
+changelog: "https://github.com/pbelmans/grassmannian-info/releases"
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: Interactive periodic table of generalised Grassmannians (rational homogeneous varieties G/P for maximal parabolic P) tabulating their invariants.
 authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info/"
+    orcid: "https://orcid.org/0000-0002-0140-2824"
 tags:
-  - grassmannians
   - homogeneous varieties
   - fano varieties
+  - "G/P"
+  - "flag varieties"
+  - "quantum cohomology"
+  - "Dynkin types"
+  - "minuscule"
 badges:
 - citable3
 - versioned

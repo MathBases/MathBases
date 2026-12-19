@@ -27,11 +27,17 @@ references:
   - isbn: 9780486428758
 area:
 - classical analysis and ODEs
+msc:
+  - "26"
 kind: knowledge base
 compiled_by: curated
 audience:
   - research
   - education
+start_date: 1964
+tags:
+  - "calculus"
+  - "real functions"
 badge_evidence:
   citable: "Published book by Gelbaum and Olmsted (Dover) with ISBN 9780486428758. https://openlibrary.org/books/OL7639008M"
 ---

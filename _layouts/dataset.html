@@ -47,7 +47,7 @@ layout: single
   </div>
 
   <dl class="ds-facts">
-    {%- if page.kind -%}<dt>Kind</dt><dd>{{ page.kind }}</dd>{%- endif -%}
+    {%- if page.kind -%}<dt>Kind</dt><dd class="ds-chips"><span class="ds-chip ds-chip--kind">{{ page.kind }}</span></dd>{%- endif -%}
     {%- if page.area.size > 0 -%}
       <dt>{% if page.area.size == 1 %}Area{% else %}Areas{% endif %}</dt>
       <dd class="ds-chips">{% for a in page.area %}<span class="ds-chip">{{ a }}</span>{% endfor %}</dd>
@@ -115,7 +115,9 @@ layout: single
         {%- if owned contains k3 -%}{%- assign level = 3 -%}{%- endif -%}
         {%- if level > 0 -%}
           {%- assign i = level | minus: 1 -%}
-          <li><a href="/badges#{{ b.key }}">{{ b.name }}</a> <span class="ds-badge-tier ds-badge-tier--{{ site.data.badges.levels[i] }}">{{ site.data.badges.levels[i] }}</span></li>
+          {%- assign tiers = b.tiers | default: site.data.badges.levels -%}
+          {%- assign labels = b.tier_labels | default: tiers -%}
+          <li><a href="/badges#{{ b.key }}">{{ b.name }}</a> <span class="ds-badge-tier ds-badge-tier--{{ tiers[i] }}">{{ labels[i] }}</span></li>
         {%- endif -%}
       {%- endfor -%}
       </ul>
@@ -180,6 +182,8 @@ layout: single
     </ul>
   </section>
 {%- endif -%}
+
+{% include cite.html %}
 
 </div>{%- comment -%} /.ds-main {%- endcomment -%}
 

@@ -74,7 +74,6 @@ The following are outputs from frequently run commands. Reference them instead o
 - **_databases/**: Each `.md` file represents one mathematical database with YAML frontmatter containing metadata (id, title, location, area, tags, badges, etc.) and Markdown content describing the database.
 - **template.md**: Complete template showing all available fields for database entries.
 - **_data/areas.yml**: Valid mathematical areas for the `area` field.
-- **_data/tags.yml**: Valid tags for the `tags` field.
 - **_data/badges.yml**: Valid badges for the `badges` field.
 
 ### Environment Setup Commands
@@ -104,7 +103,7 @@ bundle install
 - **File vs ID mismatch**: Database filenames can differ from the `id` field in YAML frontmatter. URLs use the `id` field.
 - **Environment variables**: Jekyll commands will fail without proper PATH and GEM_HOME setup.
 - **YAML syntax**: Invalid YAML in frontmatter will cause build failures. Always validate syntax.
-- **Area/Tag validation**: Use only values from `_data/areas.yml` and `_data/tags.yml`.
+- **Area validation**: Use only values from `_data/areas.yml`. Tags are free-form.
 - **Bootstrap permissions**: The Makefile's `make bootstrap` command requires sudo. Use the manual gem install approach instead.
 
 ### Timing Expectations
@@ -126,7 +125,7 @@ Optional but recommended fields:
 - `license`: Data usage license
 - `short_description`: One sentence description
 - `authors`: List with name/email/homepage
-- `tags`: List of tags (must match `_data/tags.yml`)
+- `tags`: Free-form search keywords not already in the title or areas
 - `badges`: List of badges (must match `_data/badges.yml`)
 
 ### Testing / Validation

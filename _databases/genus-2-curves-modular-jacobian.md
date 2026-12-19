@@ -5,23 +5,28 @@ title: Genus 2 curves with modular jacobians
 area:
   - number theory
   - algebraic geometry
+msc:
+  - "11G18"
+  - "11G30"
+  - "11G10"
 compiled_by: computed
 format:
   - HTML
+license: "none"
 num_objects: 75
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: Table of genus-2 curves over Q whose Jacobians are modular abelian surfaces, with labels and equations.
 authors:
   - name: Enrique González-Jiménez
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
+    orcid: "https://orcid.org/0000-0002-0469-5431"
 companion_papers:
-  - "10.1007/3-540-45455-1_15"
-references:
-  - paper: E. González-Jiménez, J. González, J. Guàrdia, Computations on modular Jacobian surfaces, Algorithmic Number Theory (Sydney, 2002), Lecture Notes in Comput. Sci. 2369, Springer, Berlin, 2002, 189-197
+  - "2602.11766"
 tags:
-  - genus 2 curves
   - modular abelian surfaces
+  - "newforms"
+  - "abelian surfaces"
 ---
 
 A table of genus-2 curves over Q with modular Jacobian surfaces, giving a label and a defining equation for each curve. The table accompanies the ANTS-V paper 'Computations on Modular Jacobian Surfaces' by González-Jiménez, González and Guàrdia (2002).

@@ -3,9 +3,7 @@
 
 # Validates every entry in the _databases collection.
 #
-# Note: tags (_data/tags.yml) are intentionally NOT validated here. That file
-# is currently a placeholder stub with no real data, so there is no source of
-# truth to check entries against yet.
+# Tags are free-form search keywords and are not validated.
 
 require 'yaml'
 require 'set'
@@ -20,6 +18,18 @@ class DatabaseEntryValidator
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   AUTHOR_TYPES = %w[person organization].freeze
+  # `citation` items use CITATION.cff's names, plus arxiv and et-al, which CFF lacks.
+  CITATION_TYPES = %w[article book conference-paper data database report software thesis website].freeze
+  CITATION_KEYS = %w[key type authors editors et-al title year month journal volume issue start end publisher
+                     collection-title isbn issn version doi arxiv url notes].freeze
+  CITATION_TEXT_KEYS = %w[title journal publisher collection-title version notes].freeze
+  CITATION_PERSON_KEYS = %w[family-names given-names name-particle name-suffix].freeze
+  # Types that cite a dated publication rather than a resource consulted online.
+  CITATION_DATED_TYPES = %w[article book conference-paper report thesis].freeze
+  CITATION_ONLINE_TYPES = %w[data database software website].freeze
+  # BibTeX's @article, @inproceedings, @techreport and @phdthesis need an author; editors alone become @book.
+  CITATION_AUTHORED_TYPES = %w[article conference-paper report thesis].freeze
+  CITATION_KEY_RE = /\A[A-Za-z][A-Za-z0-9:_-]*\z/
   DOI_RE = %r{\A10\.\d{4,9}/\S+\z}
   # The idstring of the SPDX specification; `+` is the legacy or-later suffix.
   SPDX_RE = /\A[A-Za-z0-9][A-Za-z0-9.-]*\+?\z/
@@ -30,7 +40,7 @@ class DatabaseEntryValidator
     license license_note num_objects num_datasets related num_contributors size is_compressed
     generation_time code_location doi version version_date changelog start_date end_date accessible
     mirrors date_added last_checked completeness searchable short_description contact_email authors
-    companion_papers references tags badges
+    companion_papers citation references tags badges badge_evidence
   ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',
@@ -44,12 +54,12 @@ class DatabaseEntryValidator
     @relations = vocabulary(facets, 'relation')
     @licenses = vocabulary(facets, 'license')
     badges = YAML.load_file(badges_file)
-    @badge_keys = Set.new(badges['badges'].map { |b| b['key'] })
-    @badge_levels = badges['levels'].size
+    @badge_levels = badges['badges'].to_h { |b| [b['key'], (b['tiers'] || badges['levels']).size] }
     @related = {}
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
+    @citation_keys = Hash.new { |h, k| h[k] = [] }
     @files_checked = 0
   end
 
@@ -63,6 +73,7 @@ class DatabaseEntryValidator
 
     check_license_vocabulary
     check_duplicate_ids
+    check_citation_keys
     check_related_ids
     report
   end
@@ -124,6 +135,7 @@ class DatabaseEntryValidator
     check_removed_fields(filename, fm)
     check_license(filename, fm)
     check_badges(filename, fm)
+    check_badge_evidence(filename, fm)
     check_mirrors(filename, fm)
     check_unknown_fields(filename, fm)
     check_record_dates(filename, fm)
@@ -132,6 +144,8 @@ class DatabaseEntryValidator
     check_doi(filename, fm)
     check_msc(filename, fm)
     check_companion_papers(filename, fm)
+    check_citation(filename, fm)
+    check_citable_badge(filename, fm)
     check_reference_arxiv_ids(filename, fm)
     check_related(filename, fm)
     check_id_matches_filename(filename, fm)
@@ -268,14 +282,37 @@ class DatabaseEntryValidator
     end
   end
 
+  BADGE_EVIDENCE_MAX = 255
+
+  def check_badge_evidence(filename, fm)
+    return unless fm.key?('badge_evidence')
+
+    evidence = fm['badge_evidence']
+    unless evidence.is_a?(Hash)
+      @errors << "#{filename}: 'badge_evidence' must map badge keys to text"
+      return
+    end
+
+    held = fm['badges'].is_a?(Array) ? fm['badges'].map { |b| badge_key(b) }.compact : []
+    evidence.each do |key, text|
+      if !held.include?(key)
+        @errors << "#{filename}: badge_evidence for '#{key}', which is not among the entry's badges (use the key without a level)"
+      elsif !text.is_a?(String) || text.strip.empty?
+        @errors << "#{filename}: badge_evidence for '#{key}' must be text"
+      elsif text.length > BADGE_EVIDENCE_MAX
+        @errors << "#{filename}: badge_evidence for '#{key}' is #{text.length} characters; the limit is #{BADGE_EVIDENCE_MAX}"
+      end
+    end
+  end
+
   # A badge is a key from badges.yml, optionally followed by a level digit.
   def badge_key(badge)
     return nil unless badge.is_a?(String)
-    return badge if @badge_keys.include?(badge)
+    return badge if @badge_levels.key?(badge)
 
     key = badge[0...-1]
     level = badge[-1].to_i
-    key if @badge_keys.include?(key) && level.between?(1, @badge_levels)
+    key if @badge_levels.key?(key) && level.between?(1, @badge_levels[key])
   end
 
   def check_mirrors(filename, fm)
@@ -288,7 +325,7 @@ class DatabaseEntryValidator
   end
 
   def check_unknown_fields(filename, fm)
-    (fm.keys - KNOWN_FIELDS).each do |field|
+    (fm.keys - KNOWN_FIELDS - ['cite']).each do |field|
       @errors << "#{filename}: unknown field '#{field}' (see template.md)"
     end
   end
@@ -389,6 +426,156 @@ class DatabaseEntryValidator
       next if paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE))
 
       @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI"
+    end
+  end
+
+  def check_citation(filename, fm)
+    if fm.key?('cite')
+      @errors << "#{filename}: 'cite' was replaced by 'citation', which spells each reference out field by field (see template.md)"
+    end
+    unless fm.key?('citation')
+      # The page's fallback @misc is keyed by its file name.
+      @citation_keys[File.basename(filename, '.md').delete('-').downcase] << [filename, nil]
+      return
+    end
+
+    items = fm['citation']
+    unless items.is_a?(Array) && !items.empty?
+      @errors << "#{filename}: 'citation' must be a non-empty list"
+      return
+    end
+
+    items.each_with_index do |item, i|
+      where = "#{filename}: citation #{i + 1}"
+      unless item.is_a?(Hash)
+        @errors << "#{where} must be a mapping"
+        next
+      end
+      citation_item_errors(item).each { |e| @errors << "#{where} #{e}" }
+      # BibTeX compares keys ignoring case.
+      @citation_keys[item['key'].downcase] << [filename, citation_work(item)] if item['key'].is_a?(String)
+    end
+  end
+
+  def citation_work(item)
+    return "doi:#{item['doi'].downcase}" if item['doi'].is_a?(String)
+
+    "arxiv:#{item['arxiv']}" if item['arxiv'].is_a?(String)
+  end
+
+  # Readers copy BibTeX from several pages into one file, so a key names one work across MathBases.
+  def check_citation_keys
+    @citation_keys.each do |key, uses|
+      next if uses.size < 2
+      next if uses.map(&:last).uniq.size == 1 && uses.first.last
+
+      @errors << "citation key '#{key}' is used by #{uses.map(&:first).uniq.join(', ')} for different works; " \
+                 'a key must name one work across MathBases'
+    end
+  end
+
+  def citation_item_errors(item)
+    errors = (item.keys - CITATION_KEYS).map { |k| "has unknown field '#{k}'" }
+    type = item['type']
+    errors << "needs a key, such as aroyo2006bilbao" unless item['key'].is_a?(String) && item['key'].match?(CITATION_KEY_RE)
+    errors << "needs a type: #{CITATION_TYPES.join(', ')}" unless CITATION_TYPES.include?(type)
+    errors << 'needs a title' unless text?(item['title'])
+    unless %w[authors editors].any? { |k| item.key?(k) }
+      errors << 'needs authors or editors'
+    end
+    %w[authors editors].each do |k|
+      errors.concat(citation_names_errors(k, item[k])) if item.key?(k)
+    end
+    errors << "'et-al' must be true or false" if item.key?('et-al') && ![true, false].include?(item['et-al'])
+    CITATION_TEXT_KEYS.each do |k|
+      next unless item.key?(k)
+
+      errors << (text?(item[k]) ? tex_safety_error(k, item[k]) : "'#{k}' must be text")
+    end
+    errors.concat(citation_number_errors(item))
+    errors.concat(citation_identifier_errors(item))
+    errors.concat(citation_type_errors(type, item))
+    errors.compact
+  end
+
+  def citation_names_errors(key, names)
+    return ["'#{key}' must be a non-empty list"] unless names.is_a?(Array) && !names.empty?
+
+    names.each_with_index.flat_map do |n, j|
+      where = "#{key.chomp('s')} #{j + 1}"
+      next ["#{where} must be a mapping"] unless n.is_a?(Hash)
+
+      if n.key?('name')
+        next ["#{where} is an organisation: give only 'name'"] unless n.keys == ['name']
+
+        [text?(n['name']) ? tex_safety_error(where, n['name']) : "#{where} 'name' must be text"]
+      else
+        errors = (n.keys - CITATION_PERSON_KEYS).map { |k| "#{where} has unknown field '#{k}'" }
+        errors << "#{where} needs family-names, or name for an organisation" unless text?(n['family-names'])
+        errors + n.slice(*CITATION_PERSON_KEYS).map { |k, v| text?(v) ? tex_safety_error("#{where} #{k}", v) : "#{where} '#{k}' must be text" }
+      end
+    end.compact
+  end
+
+  def citation_number_errors(item)
+    errors = []
+    if item.key?('year') && !(item['year'].is_a?(Integer) && item['year'].between?(1000, 2100))
+      errors << "'year' must be a four-digit year"
+    end
+    errors << "'month' must be 1 to 12" if item.key?('month') && !(item['month'].is_a?(Integer) && item['month'].between?(1, 12))
+    %w[volume issue start end isbn issn].each do |k|
+      next unless item.key?(k)
+
+      v = item[k]
+      errors << "'#{k}' must be a number or text" unless v.is_a?(Integer) || (text?(v) && v.match?(/\A[\w.:-]+( [\w.:-]+)*\z/))
+    end
+    errors
+  end
+
+  def citation_identifier_errors(item)
+    errors = []
+    errors << "'doi' must be a DOI such as 10.1000/xyz" if item.key?('doi') && !(item['doi'].is_a?(String) && item['doi'].match?(DOI_RE))
+    errors << "'arxiv' must be a quoted arXiv identifier" if item.key?('arxiv') && !(item['arxiv'].is_a?(String) && item['arxiv'].match?(ARXIV_RE))
+    errors << "'url' must be an http(s) URL" if item.key?('url') && !(item['url'].is_a?(String) && item['url'].match?(URL_RE))
+    errors
+  end
+
+  def citation_type_errors(type, item)
+    errors = []
+    errors << "of type #{type} needs a year" if CITATION_DATED_TYPES.include?(type) && !item.key?('year')
+    errors << 'of type article needs a journal, or an arxiv identifier for a preprint' if type == 'article' && !item.key?('journal') && !item.key?('arxiv')
+    errors << "of type #{type} needs authors" if CITATION_AUTHORED_TYPES.include?(type) && !item.key?('authors')
+    if !item.key?('publisher')
+      if %w[book report thesis].include?(type)
+        errors << "of type #{type} needs a publisher#{{ 'report' => ' (the institution)', 'thesis' => ' (the university)' }[type]}"
+      elsif !item.key?('authors') && item.key?('editors')
+        errors << 'with editors and no authors needs a publisher'
+      end
+    end
+    errors << 'of type conference-paper needs a collection-title' if type == 'conference-paper' && !item.key?('collection-title')
+    errors << "of type #{type} needs a url or doi" if CITATION_ONLINE_TYPES.include?(type) && !item.key?('url') && !item.key?('doi')
+    errors
+  end
+
+  # Fields are plain text with math in $...$; the site escapes & % # _ for BibTeX, so TeX markup outside math is refused.
+  def tex_safety_error(what, value)
+    return "#{what} has an unmatched $" if value.count('$').odd?
+
+    prose = value.gsub(/\$[^$]*\$/, '')
+    bad = %w[\\ { } ~ ^].select { |c| prose.include?(c) }
+    "#{what} has #{bad.join(' ')} outside $...$: write accents as Unicode and math between dollars" unless bad.empty?
+  end
+
+  # Bronze promises a recommended citation; silver and gold an identifier for the data itself.
+  def check_citable_badge(filename, fm)
+    level = Array(fm['badges']).grep(String).filter_map { |b| b.match(/\Acitable([1-3])?\z/) { |m| (m[1] || 1).to_i } }.max
+    return unless level
+
+    items = fm['citation'].is_a?(Array) ? fm['citation'].grep(Hash) : []
+    if items.empty?
+      @warnings << "#{filename}: claims the citable badge but has no 'citation'"
+    elsif level >= 2 && items.none? { |c| CITATION_ONLINE_TYPES.include?(c['type']) && c.key?('doi') }
+      @warnings << "#{filename}: claims citable#{level} but no citation of type data, database or software has a doi"
     end
   end
 

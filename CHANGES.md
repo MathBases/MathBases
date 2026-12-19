@@ -5,11 +5,25 @@ Changes to the front-matter fields of `_databases` entries (`template.md`,
 
 ## 2026-12-18
 
+- Replaced `cite` with `citation`, which spells out each reference with CITATION.cff's field
+  names; the entry page builds its BibTeX from them. `bin/gen_citations.rb` and
+  `_data/bibtex.yml` are gone. An entry with the `citable` badge needs a `citation` (a
+  warning for now).
+- Added `cite`, what the maintainers ask users to cite: DOIs and arXiv identifiers, whose
+  BibTeX is fetched by `bin/gen_citations.rb` and cached in `_data/bibtex.yml`, and `text`,
+  the citation the site recommends, with `{year}` and `{accessed}` filled in for the reader.
 - Added `license: none`, for a database that states no terms. A missing `license` now
   means only that nobody has checked. An entry with `none` cannot claim `has_license`.
+- Fourteen SPDX identifiers added to the `license` vocabulary: CC-BY-ND-4.0, CC-BY-SA-2.0,
+  CC-BY-SA-2.5, CC-BY-NC-SA-2.5, CC-BY-NC-ND-3.0, LGPL-2.1-only, LGPL-2.1-or-later,
+  LGPL-3.0-only, MPL-2.0, GFDL-1.2-or-later, GFDL-1.3-only, GFDL-1.3-or-later, CECILL-B, ISC.
+- `tags` are free-form search keywords not already in the title or areas; `_data/tags.yml`, a
+  placeholder that was never used, is removed.
+- A bare copyright notice with no licence counts as `license: none`.
 
 ## 2026-12-17
 
+- Added `badge_evidence`, a note of at most 255 characters per badge on where its evidence is. It is for reviewers and is not shown on the site.
 - Added `doi`, the dataset's own DOI. DOIs previously listed under `mirrors` moved here.
 - Added `version`, `version_date` and `changelog` for the database's current release.
 - Added `date_added`, backfilled from the repository history.

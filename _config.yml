@@ -35,11 +35,9 @@ url: "https://mathbases.org"
 # sets it automatically via PAGES_REPO_NWO, but our Actions build must state it.
 repository: "MathBases/MathBases"
 exclude:
-  - "DATA.md"
   - "COLORS.md"
   - "template.md"
   - "CHANGES.md"
-  - "split_data.py"
   - "validate.rb"
   - "validate_test.rb"
   # Jekyll's default excludes (a custom `exclude:` replaces the defaults rather

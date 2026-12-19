@@ -15,12 +15,11 @@ Files in the root directory:
 * website icons: `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`,
 * configuration files: `Gemfile` (Gem dependencies), `Makefile`, `CNAME`, `.gitignore`, `_config.local.yml`, `_config.yml`,
 * content: `board.md`, `create.md`, `index.md`, `info.md`, `policies.md`,
-* database entry template: `template.md`, and the history of its fields: `CHANGES.md`,
-* deprecated: `DATA.md` (MathDB data in Markdown) and `split_data.py` (a script converting old data to YAML).
+* database entry template: `template.md`, and the history of its fields: `CHANGES.md`.
 
 ### Directories
 
-* `_data`: YAML files for navigation, areas, index filters (`facets.yml`), badges and tags.
+* `_data`: YAML files for navigation, areas, index filters (`facets.yml`) and badges.
 * `_databases`: the contents of the MathBases database, one file for each entry.
 * `_includes` and `_layouts`: page templates.
 * `_topics`: short expository articles about data in various areas of mathematics (currently just for algebraic geometry).

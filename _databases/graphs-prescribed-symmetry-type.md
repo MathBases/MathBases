@@ -2,6 +2,7 @@
 authors:
 - homepage: https://primoz.potocnik.xyz/
   name: "Primo\u017E Poto\u010Dnik"
+  orcid: "https://orcid.org/0000-0001-5028-3545"
 id: graphs-prescribed-symmetry-type
 location: https://graphsym.net/
 title: Datasets of Highly Symmetric Objects
@@ -9,6 +10,10 @@ short_description: Lists of graphs of a prescribed symmetry type and valence, an
 area:
 - combinatorics
 - group theory
+msc:
+- "05C25"
+- "05E18"
+- "20B25"
 kind: collection
 compiled_by: computed
 access:
@@ -20,16 +25,30 @@ format:
 - Magma
 - CSV
 - plain text
+license: "none"
 related:
 - id: edge-transitive-tetravalent-graphs
   relation: overlaps
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - graph theory
+- "vertex-transitive graphs"
+- "Cayley graphs"
+- "arc-transitive graphs"
+- "edge-transitive graphs"
+- "Foster census"
+- "half-arc-transitive graphs"
+- "rotary maps"
 searchable: false
 
 completeness: "Each census states its range: e.g. cubic Cayley graphs up to 5000 vertices and tetravalent arc-transitive graphs up to 640 are complete; the 2-arc-transitive tetravalent census is complete only up to 727 vertices and LAT{3,4} up to 350, and the edge-transitive tetravalent and pentavalent lists are incomplete."
+companion_papers:
+- "1201.5317"
+- "1010.2546"
+- "1310.6543"
+- "10.1016/j.ejc.2008.10.001"
+- "2502.02250"
 badges:
 - citable
 - downloadable2
@@ -39,6 +58,15 @@ badges:
 - completeness_guarantee2
 - provenance2
 - data_validation
+badge_evidence:
+  citable: "Each census names its authors and the papers to cite. https://graphsym.net/"
+  downloadable: "Bulk zip and tar archives per census in sparse6, graph6, CSV and Magma formats. https://graphsym.net/"
+  cas_connection: "The GraphSym GAP package (GPL, GAP >= 4.12.2) provides the graphs inside GAP; Magma loader files are given for several censuses. https://rhysje00.github.io/graphsym"
+  content_documentation: "Each census is defined by symmetry type and valence, with a precise journal reference. https://graphsym.net/"
+  schema: "READMEs give the column meanings of the census CSV files. https://users.fmf.uni-lj.si/potocnik/RotaryMaps/Census-RotaryMaps-README.txt"
+  completeness_guarantee: "States the exact complete range per census with exceptions, e.g. 2-arc-transitive tetravalent complete up to 727 vertices, LAT{3,4} up to 350. https://graphsym.net/"
+  provenance: "Each census names its authors, source papers and software, in places with versions (GAP 4.16.1, nauty 2.9.3). https://graphsym.net/"
+  data_validation: "The edge-transitive graphs were computed independently with GAP and nauty and agree with the Conder-Verret census; Hamiltonicity checked by nauty. https://graphsym.net/"
 ---
 
  * Census of cubic vertex-transitive graphs on up to 1280 vertices

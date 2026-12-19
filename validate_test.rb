@@ -211,6 +211,86 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
   end
 
+  ARTICLE = <<~YAML
+    citation:
+      - key: flor2006tables
+        type: article
+        authors:
+          - family-names: Flor
+            given-names: Gemma
+            name-particle: de la
+          - name: The Sample collaboration
+        et-al: true
+        title: 'Tables over $\\mathbb{F}_q$ & more_data, 100% #1'
+        journal: J. Samples
+        volume: 4
+        issue: 2-3
+        start: 15
+        end: 27
+        year: 2006
+        doi: 10.1524/zkri.2006.221.1.15
+  YAML
+
+  def citation(extra = '', type: 'database', fields: "title: Sample\n    url: https://example.org")
+    "citation:\n  - key: author\n    type: #{type}\n    authors:\n      - family-names: Author\n    #{fields}#{extra}"
+  end
+
+  def test_citation
+    ok, out = validate('sample.md' => entry(extra: ARTICLE))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(extra: citation))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(extra: citation(type: 'article', fields: "title: Sample\n    year: 2024\n    arxiv: \"2403.16147\"")))
+    assert ok, out
+    ok, out = validate('sample.md' => entry(extra: "citation:\n  - key: dlmf\n    type: database\n    editors:\n      - name: NIST\n    title: DLMF\n    publisher: NIST\n    doi: 10.1000/x"))
+    assert ok, out
+    assert_rejected "'cite' was replaced by 'citation'", 'sample.md' => entry(extra: "cite:\n  - doi: 10.5281/zenodo.123")
+    assert_rejected "'citation' must be a non-empty list", 'sample.md' => entry(extra: 'citation: []')
+    assert_rejected 'citation 1 needs a type', 'sample.md' => entry(extra: citation(type: 'blog'))
+    assert_rejected 'citation 1 needs authors or editors', 'sample.md' => entry(extra: "citation:\n  - key: s\n    type: website\n    title: S\n    url: https://example.org")
+    assert_rejected 'author 1 needs family-names', 'sample.md' => entry(extra: "citation:\n  - key: s\n    type: website\n    authors:\n      - given-names: A\n    title: S\n    url: https://example.org")
+    assert_rejected "author 1 is an organisation: give only 'name'", 'sample.md' => entry(extra: "citation:\n  - key: s\n    type: website\n    authors:\n      - name: S\n        family-names: A\n    title: S\n    url: https://example.org")
+    assert_rejected "has unknown field 'pages'", 'sample.md' => entry(extra: citation("\n    pages: 3"))
+    assert_rejected 'of type database needs a url or doi', 'sample.md' => entry(extra: citation(fields: 'title: Sample'))
+    assert_rejected 'of type article needs a year', 'sample.md' => entry(extra: citation(type: 'article', fields: "title: S\n    journal: J"))
+    assert_rejected 'of type article needs a journal', 'sample.md' => entry(extra: citation(type: 'article', fields: "title: S\n    year: 2000"))
+    assert_rejected 'of type book needs a publisher', 'sample.md' => entry(extra: citation(type: 'book', fields: "title: S\n    year: 2000"))
+    assert_rejected "'year' must be a four-digit year", 'sample.md' => entry(extra: citation("\n    year: \"2006\""))
+    assert_rejected "'arxiv' must be a quoted arXiv identifier", 'sample.md' => entry(extra: citation("\n    arxiv: 2403.16147"))
+    assert_rejected "'doi' must be a DOI", 'sample.md' => entry(extra: citation("\n    doi: doi:10.1/x"))
+    assert_rejected 'title has \\ { } outside $...$', 'sample.md' => entry(extra: citation(fields: "title: '\\emph{S}'\n    url: https://example.org"))
+    assert_rejected 'author 1 family-names has \\ { } outside $...$', 'sample.md' => entry(extra: "citation:\n  - key: s\n    type: website\n    authors:\n      - family-names: 'Mari{\\v c}'\n    title: S\n    url: https://example.org")
+    assert_rejected 'citation 1 needs a key', 'sample.md' => entry(extra: ARTICLE.sub("  - key: flor2006tables\n    ", '  - '))
+    assert_rejected 'citation 1 needs a key', 'sample.md' => entry(extra: ARTICLE.sub('flor2006tables', '2006 flor'))
+    assert_rejected 'of type report needs authors', 'sample.md' => entry(extra: "citation:\n  - key: r\n    type: report\n    editors:\n      - name: NIST\n    title: R\n    publisher: NIST\n    year: 2000")
+    assert_rejected 'of type report needs a publisher (the institution)', 'sample.md' => entry(extra: citation(type: 'report', fields: "title: R\n    year: 2000"))
+    assert_rejected 'of type thesis needs a publisher (the university)', 'sample.md' => entry(extra: citation(type: 'thesis', fields: "title: R\n    year: 2000"))
+    assert_rejected 'with editors and no authors needs a publisher', 'sample.md' => entry(extra: "citation:\n  - key: dlmf\n    type: database\n    editors:\n      - name: NIST\n    title: DLMF\n    doi: 10.1000/x")
+    assert_rejected 'title has an unmatched $', 'sample.md' => entry(extra: citation(fields: "title: 'Costs $5'\n    url: https://example.org"))
+  end
+
+  def test_citation_keys_name_one_work_across_entries
+    same_paper = ARTICLE
+    ok, out = validate('sample.md' => entry(extra: same_paper), 'other.md' => entry(id: 'other', extra: same_paper))
+    assert ok, out
+    assert_rejected "citation key 'author' is used by other.md, sample.md for different works",
+                    'sample.md' => entry(extra: citation), 'other.md' => entry(id: 'other', extra: citation)
+    assert_rejected "citation key 'author' is used by other.md, sample.md for different works",
+                    'sample.md' => entry(extra: citation), 'other.md' => entry(id: 'other', extra: citation.sub('key: author', 'key: Author'))
+    assert_rejected "citation key 'other' is used by other.md, sample.md",
+                    'sample.md' => entry(extra: citation.sub('key: author', 'key: other')), 'other.md' => entry(id: 'other')
+  end
+
+  def test_citable_badge_wants_a_citation
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable]"))
+    assert ok, out
+    assert_includes out, "claims the citable badge but has no 'citation'"
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable2]\n#{ARTICLE}"))
+    assert_includes out, 'claims citable2 but no citation of type data, database or software has a doi'
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable2]\n#{citation(fields: "title: S\n    doi: 10.5281/zenodo.1")}"))
+    refute_includes out, 'Warnings', out
+  end
+
   def test_author_type
     ok, out = validate('sample.md' => entry(extra: "authors:\n  - name: The Sample collaboration\n    type: organization\n  - name: A Person\n    type: person"))
     assert ok, out
@@ -224,7 +304,25 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "invalid badge 'shiny'", 'sample.md' => entry(extra: 'badges: [shiny]')
     assert_rejected "invalid badge 'citable4'", 'sample.md' => entry(extra: 'badges: [citable4]')
     assert_rejected "invalid badge 'citable0'", 'sample.md' => entry(extra: 'badges: [citable0]')
+    ok, out = validate('sample.md' => entry(extra: 'badges: [seal]'))
+    assert ok, out
+    assert_rejected "invalid badge 'seal2'", 'sample.md' => entry(extra: 'badges: [seal2]')
     assert_rejected "badge 'citable' is listed more than once", 'sample.md' => entry(extra: 'badges: [citable, citable2]')
+  end
+
+  def test_badge_evidence
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable2, schema]\nbadge_evidence:\n  citable: \"DOI on https://example.org/cite\""))
+    assert ok, out
+    assert_rejected "'badge_evidence' must map badge keys to text",
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence: [citable]")
+    assert_rejected "badge_evidence for 'schema', which is not among the entry's badges",
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence:\n  schema: text")
+    assert_rejected "badge_evidence for 'citable2', which is not among the entry's badges",
+                    'sample.md' => entry(extra: "badges: [citable2]\nbadge_evidence:\n  citable2: text")
+    assert_rejected "badge_evidence for 'citable' must be text",
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence:\n  citable: 3")
+    assert_rejected 'is 256 characters; the limit is 255',
+                    'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence:\n  citable: \"#{'x' * 256}\"")
   end
 
   def test_badge_definitions
@@ -233,7 +331,8 @@ class DatabaseEntryValidatorTest < Minitest::Test
     keys = data['badges'].map { |b| b['key'] }
     assert_equal keys.uniq, keys
     data['badges'].each do |badge|
-      assert_equal data['levels'].size, badge['levels'].size, badge['key']
+      assert_equal (badge['tiers'] || data['levels']).size, badge['levels'].size, badge['key']
+      assert_equal badge['tiers'].size, badge['tier_labels'].size, badge['key'] if badge['tier_labels']
       assert_includes groups, badge['group'], badge['key']
       refute_match(/\d\z/, badge['key'])
     end

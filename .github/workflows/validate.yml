@@ -15,5 +15,7 @@ jobs:
           ruby-version: '3.3'
       - name: Test the validator
         run: ruby validate_test.rb
+      - name: Test the seal check
+        run: ruby bin/check_seal_test.rb
       - name: Validate database entries
         run: ruby validate.rb

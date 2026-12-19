@@ -7,6 +7,7 @@ location: https://zbmath.org/?q=an%3A1080.05001
 num_objects: 10000
 references:
 - isbn: 0198526504
+- doi: 10.1093/oso/9780198532897.001.0001
 area:
 - combinatorics
 compiled_by: computed
@@ -14,8 +15,16 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 tags:
 - graph theory
+- "graphs of small order"
+- "tables of graphs"
+- "digraphs"
+- "regular graphs"
+- "planar graphs"
+- "signed graphs"
 title: An Atlas of Graphs
 
+msc:
+- "05C"
 ---
 
 A book aiming to present pictures of, and information about, graphs and digraphs.

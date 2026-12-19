@@ -10,12 +10,38 @@ area:
 - combinatorics
 compiled_by: community
 date_added: 2023-12-06
-last_checked: 2026-12-16
-tags:
-- combinatorial statistic
+last_checked: 2026-12-18
 title: FindStat (The Combinatorial Statistic Finder)
+msc:
+- "05-11"
+- "05A"
+license: "CC-BY-SA-4.0"
+start_date: 2011
 contact_email: info@findstat.org
 searchable: true
+companion_papers:
+- "1401.3690"
+references:
+- url: "https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2019/103.pdf"
+tags:
+- "permutations"
+- "Dyck paths"
+- "integer partitions"
+- "combinatorial maps"
+- "bijections"
+- "posets"
+- "Young tableaux"
+citation:
+  - key: findstat
+    type: database
+    authors:
+      - family-names: Rubey
+        given-names: M.
+      - family-names: Stump
+        given-names: C.
+    et-al: true
+    title: "FindStat – The combinatorial statistics database"
+    url: http://www.FindStat.org
 badges:
 - citable
 - has_labels2
@@ -24,7 +50,17 @@ badges:
 - has_code
 - content_documentation2
 - provenance2
-- collaborative3
+- collaborative2
+- seal
+badge_evidence:
+  citable: "Recommended citation (Rubey, Stump, et al., URL, access date) with BibTeX. https://www.findstat.org/Citations"
+  has_labels: "St/Mp identifiers resolve to record URLs (www.findstat.org/St000123), which the citation page recommends for citing individual statistics. https://www.findstat.org/Citations"
+  downloadable: "Each statistic's values download as text or JSON from its page; no bulk download. https://www.findstat.org/StatisticsDatabase/St000058"
+  cas_connection: "SageMath findstat interface returns FindStatStatistic and FindStatMap objects with sage_code() and first_terms(). https://doc.sagemath.org/html/en/reference/databases/sage/databases/findstat.html"
+  has_code: "Each statistic page shows the code that computes its values. https://www.findstat.org/StatisticsDatabase/St000058"
+  content_documentation: "Each statistic has a definition, references and a generating function. https://www.findstat.org/StatisticsDatabase/St000058"
+  provenance: "Each record lists its contributor, creation and update dates, references and the generating code. https://www.findstat.org/StatisticsDatabase/St000058"
+  collaborative: "Contribute Statistic/Map forms take values, description, references and code from named authors; the Contributors page credits 113 people. https://www.findstat.org/Contributors"
 ---
 
 This collaborative project is

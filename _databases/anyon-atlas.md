@@ -21,7 +21,7 @@ num_datasets: 2
 start_date: 2026
 last_checked: 2026-12-19
 completeness: "169,011 modular data of ranks 1 to 42 and 6,974 supermodular data of ranks 2 to 26; the site estimates that it contains over 80% of modular data below rank 43."
-short_description: "Searchable database of modular and supermodular data of 2+1-dimensional topological field theories, with invariants, known realizations, possible condensations and some full F- and R-symbols."
+short_description: "Searchable database of admissible modular and supermodular data, candidates for 2+1-dimensional topological field theories (categorifiability not known for all), with invariants, known realizations, possible condensations and some full F- and R-symbols."
 authors:
   - name: Jonah Berean-Dutcher
     orcid: "https://orcid.org/0009-0003-0351-8358"
@@ -84,8 +84,10 @@ badge_evidence:
   citable: "Front page of https://anyonatlas.org/ asks users to cite the two papers, with BibTeX, and the record ID"
 ---
 
-The Anyon Atlas collects modular data (S and T matrices) of modular tensor categories and supermodular
-data of supermodular categories, constructed from congruence representations of SL(2,Z). The current
+The Anyon Atlas collects admissible modular data (S and T matrices) and supermodular data, constructed
+from congruence representations of SL(2,Z). These pass the tested necessary conditions but need not all
+arise from modular or supermodular categories: categorifiability is unknown for some records, and the
+site has a separate "Known Categorifiable" filter. The current
 coverage is 175,985 records: 169,011 modular data of ranks 1 to 42 and 6,974 supermodular data of
 ranks 2 to 26. Each record has an identifier such as B09-00052 and a page with quantum dimensions,
 global dimension, twists, Frobenius-Schur indicators, fusion rules, central charges, subcategories,

@@ -17,17 +17,18 @@ software:
   - Magma
 format:
   - plain text
-verification: proven
+verification: heuristic
 license: MIT
 num_objects: 561077
 num_datasets: 3
 start_date: 2025
 last_checked: 2026-12-19
 completeness: >
-  All open subgroups H of GL(2, Zhat) with surjective determinant containing -I of level less than 240
-  for which the Jacobian J_H is completely decomposable (561,077 groups); the 84 curves of Table 1 of
-  the paper are listed with their elliptic curve factors.
-short_description: "The 561,077 open subgroups H of GL(2, Zhat) of level less than 240 whose modular Jacobian J_H is isogenous to a product of elliptic curves, with the 84 curves of Paulhus-Sutherland's Table 1 and Magma code to search and verify."
+  561,077 candidate open subgroups H of GL(2, Zhat) with surjective determinant containing -I, of level
+  less than 240 and positive genus, that pass a finite-prime test for complete decomposability of J_H;
+  the search finds every genuine case in that range, but the test admits false positives. The 84 curves
+  of Table 1 of the paper are rigorously verified and listed with their elliptic curve factors.
+short_description: "561,077 candidate open subgroups H of GL(2, Zhat) of level less than 240 whose modular Jacobian J_H passes a test for being isogenous to a product of elliptic curves, with the 84 rigorously verified curves of Paulhus-Sutherland's Table 1 and Magma code to search and verify."
 authors:
   - name: Jennifer Paulhus
     homepage: "https://www.jenpaulhus.com/"
@@ -67,9 +68,10 @@ curves over Q.
 - `examples.txt`: the 84 modular curves of Table 1 of the paper, each with level, index, genus,
   generators of H, LMFDB label (when known) and the LMFDB labels of the elliptic curve isogeny classes
   in the decomposition of J_H.
-- `grpdata.txt`: the 561,077 open subgroups H of GL(2, Zhat) with surjective determinant containing -I
-  of level less than 240 for which J_H is completely decomposable, in the same format without the
-  isogeny classes.
+- `grpdata.txt`: the 561,077 positive-genus candidate subgroups H of GL(2, Zhat) with surjective
+  determinant containing -I of level less than 240 that pass the finite-prime test for complete
+  decomposability of J_H (which admits false positives; only the Table 1 examples are rigorously
+  verified), in the same format without the isogeny classes.
 - `cmfdata_N.txt`: traceforms of weight 2 newforms for the levels N needed to verify the decompositions
   rigorously.
 

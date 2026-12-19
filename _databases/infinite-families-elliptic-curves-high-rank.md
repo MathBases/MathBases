@@ -27,8 +27,8 @@ badges:
 ---
 
 For each of the 15 torsion groups T possible for an elliptic curve over Q, the page gives two record
-lower bounds. G(T) is the largest known rank of an elliptic curve over Q(t) with non-constant
-j-invariant and torsion group T. C(T) is the lim sup of the ranks of elliptic curves over Q with
+lower bounds. G(T) is the supremum of the ranks of elliptic curves over Q(t) with non-constant
+j-invariant and torsion group T, and the table gives the best known lower bound. C(T) is the lim sup of the ranks of elliptic curves over Q with
 torsion group T. Each entry credits the authors and years of the families attaining it. A long
 reference list follows, and for some recent constructions verification scripts are linked.
 

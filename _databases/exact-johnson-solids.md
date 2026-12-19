@@ -84,7 +84,7 @@ badges:
 ---
 
 Vertex, facet and incidence data for each of the 92 Johnson solids (convex polyhedra with regular faces, excluding the
-Platonic and Archimedean solids), one file per solid (j1 to j92). Coordinates are given exactly, as rationals or as
+Platonic and Archimedean solids and the regular prisms and antiprisms), one file per solid (j1 to j92). Coordinates are given exactly, as rationals or as
 elements of an embedded number field, together with floating-point approximations and a description of the field
 extension used.
 

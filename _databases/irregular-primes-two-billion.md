@@ -46,8 +46,7 @@ badges:
 
 A single bzip2-compressed tar archive (about 584 MB) with a readme and the file indices.txt. Each line of
 that file gives an odd prime p < 2^31 followed by the irregular indices of p: the even k with 2 <= k <= p-3 for which
-p divides the numerator of the Bernoulli number B_k. From 1009 on, regular primes appear on a line by themselves;
-below 1000 the file lists only the irregular primes. The readme explains the format with an example
+p divides the numerator of the Bernoulli number B_k. Regular primes appear on a line by themselves. The readme explains the format with an example
 and gives an MD5 checksum of the file.
 
 The data accompany Hart, Harvey and Ong, "Irregular primes to two billion" (Math. Comp. 86 (2017)),

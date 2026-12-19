@@ -21,9 +21,10 @@ license: GPL-2.0-or-later
 num_objects: 525
 last_checked: 2026-12-19
 completeness: >
-  Q-class representatives of all irreducible maximal finite integral matrix groups of dimension at most
-  31, and Z-class representatives for dimension at most 11 and for dimensions 13, 17, 19 and 23.
-short_description: "Library in the GAP core system of the irreducible maximal finite subgroups of GL_n(Z) for n at most 31, by Plesken, Pohst, Souvignier and Nebe"
+  Q-class representatives of the rationally maximal irreducible finite integral matrix groups of
+  dimension at most 31; in dimension at most 11 and in dimensions 13, 17, 19 and 23 also the integral-maximal
+  groups that are not rationally maximal, and Z-class representatives.
+short_description: "Library in the GAP core system of the irreducible maximal finite subgroups of GL_n(Z) (rationally maximal ones for n at most 31, all for n <= 11 and n = 13, 17, 19, 23), by Plesken, Pohst, Souvignier and Nebe"
 authors:
   - name: Wilhelm Plesken
   - name: Michael Pohst
@@ -58,8 +59,9 @@ badges:
 ---
 
 A library in the GAP core system (section 50.7 of the reference manual) of irreducible maximal finite
-(i.m.f.) integral matrix groups. It contains Q-class representatives of all such groups of dimension at
-most 31, and Z-class representatives for those of dimension at most 11 or of dimension 13, 17, 19 or 23.
+(i.m.f.) integral matrix groups. It contains Q-class representatives of the rationally maximal groups of
+dimension at most 31. Groups that are integral-maximal but not rationally maximal, and Z-class
+representatives, are included only in dimension at most 11 and in dimensions 13, 17, 19 and 23.
 Each group is given as the automorphism group of a positive definite integral quadratic form on a lattice.
 
 The manual records the source of each range: Plesken and Pohst's 1979 computations for dimensions 2 to

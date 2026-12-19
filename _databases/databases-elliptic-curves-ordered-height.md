@@ -20,7 +20,7 @@ related:
   - id: lmfdb
     relation: part of
 last_checked: 2026-12-19
-short_description: "All 238,764,310 elliptic curves over Q of naive height up to 2.7·10^10, with conductor, torsion, Tamagawa product, 2-Selmer rank, root number and rank (for about 19% of curves the rank assumes GRH, BSD or the parity conjecture)."
+short_description: "All 238,764,310 elliptic curves over Q of naive height up to 2.7·10^10, with conductor, torsion, Tamagawa product, 2-Selmer rank, root number and rank (some ranks assume GRH, BSD or the parity conjecture; at least 80.77% are unconditional)."
 authors:
   - name: Jennifer S. Balakrishnan
     homepage: "https://math.bu.edu/people/jbala/"

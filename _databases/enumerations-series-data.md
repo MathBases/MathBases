@@ -40,7 +40,7 @@ physics not covered by Jensen's other repositories. The `main` branch is empty; 
 `Gerrymander` branch, uploaded in July and November 2022:
 
 - `gerrymander.ser`: 11 terms of the gerrymander sequence (OEIS A348456);
-- `gerrymander_general.ser`: 50 terms of a related series;
+- `gerrymander_general.ser`: 49 terms of a related series;
 - `gerrymander_poly_2.data` to `gerrymander_poly_22.data`: coefficient tables of gerrymander
   polynomials for sizes 2 to 22;
 - `square_two_component.ser`: 47 terms of a further square-lattice series.

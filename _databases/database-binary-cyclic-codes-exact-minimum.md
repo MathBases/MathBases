@@ -30,7 +30,7 @@ version: "v2.102"
 version_date: 2026-12-03
 start_date: 2026
 last_checked: 2026-12-19
-short_description: "39,010 binary cyclic codes of odd length up to 255 with exactly proven minimum distances, and 666 binary linear codes built from them that beat the lower bounds in Grassl's tables."
+short_description: "39,010 binary cyclic codes, all but four of odd length up to 255 (the others of length 257 and 263), with exactly proven minimum distances, and 666 binary linear codes built from them that beat the lower bounds in Grassl's tables."
 authors:
   - name: Scott Duplichan
 companion_papers:
@@ -67,7 +67,7 @@ badges:
 
 A Zenodo deposit (release cyclicSearch 102run1, version v2.102) with two parts:
 
-- a database of 39,010 binary cyclic codes of odd length up to 255, each with its minimum distance proven exactly, collected as components for constructions of good binary linear codes;
+- a database of 39,010 binary cyclic codes, 39,006 of odd length up to 255 and four of length 257 or 263, each with its minimum distance proven exactly, collected as components for constructions of good binary linear codes;
 - 666 binary linear codes of lengths 108 to 256, built from those cyclic codes by Construction X, XX and Y1 and standard modifications, whose minimum distance exceeds the lower bound in Markus Grassl's tables at codetables.de as of 2026-11-29, by up to 4. A snapshot of that table is included.
 
 The deposit includes the code database as a text file, GAP and Magma scripts for the constructions with a log, the search program archive, and PDF notes on the minimum-distance algorithm, the program's theory of operation and a user guide.

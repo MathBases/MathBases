@@ -30,7 +30,7 @@ completeness: >
   A census, not a complete list: it records submitted points on the curves X1(m,n) that are proven
   sporadic or isolated, or whose status is undecided. Cusps and points on genus 0
   curves are excluded, and points are recorded once per elliptic curve over the residue field.
-short_description: "Census of sporadic and isolated points on the modular curves X1(m,n), each re-verified in Magma, with genus, gonality and Jacobian rank of every curve."
+short_description: "Census of sporadic and isolated points on the modular curves X1(m,n), each re-verified in Magma, with genus and gonality of every curve and Jacobian rank where known."
 authors:
   - name: Filip Najman
     homepage: "https://web.math.pmf.unizg.hr/~fnajman/"
@@ -60,7 +60,7 @@ badges:
 
 A census of points of unexpectedly small degree on the modular curves X₁(m,n), that is, elliptic curves over
 number fields with torsion containing Z/m x Z/n. For each curve it gives the genus, gonality (or bounds), the
-rank of J₁(m,n), and the degrees in which the curve is known to have finitely or infinitely many points, each
+rank of J₁(m,n) where known (algebraic and analytic rank separately; 58 of 165 curves lack an algebraic rank), and the degrees in which the curve is known to have finitely or infinitely many points, each
 fact credited to its source; for each point it records whether it is sporadic, isolated, and whether the curve
 has infinitely many points of that degree (yes, no or maybe). The build of 23 November 2026 covers 165 curves
 and lists 2648 points on 76 of them, 2381 certified (424 sporadic) and 267 undecided.

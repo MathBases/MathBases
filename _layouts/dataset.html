@@ -19,7 +19,11 @@ layout: single
       {%- if page.location -%}<p class="ds-access-note">was <a href="{{ page.location }}" rel="nofollow">{{ page.location }}</a></p>{%- endif -%}
       {%- if page.mirrors.size > 0 -%}<a class="ds-visit" href="{{ page.mirrors.first }}">Visit a copy <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{%- endif -%}
     {%- elsif page.location -%}
+      {%- if page.access contains "book" -%}
+      <a class="ds-visit" href="{{ page.location }}">Find the book <i class="fas fa-book-open" aria-hidden="true"></i></a>
+      {%- else -%}
       <a class="ds-visit" href="{{ page.location }}">Visit database <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+      {%- endif -%}
       {%- if page.searchable -%}<p class="ds-access-note"><i class="fas fa-fw fa-magnifying-glass" aria-hidden="true"></i> searchable online</p>{%- endif -%}
     {%- endif -%}
     {%- for m in page.mirrors -%}
@@ -80,7 +84,10 @@ layout: single
         {%- if page.is_compressed %} (compressed){% endif -%}
       </dd>
     {%- endif -%}
-    {%- if page.start_date or page.end_date -%}
+    {%- if page.access contains "book" and page.start_date or page.access contains "book" and page.end_date -%}
+      <dt>Published</dt>
+      <dd>{% if page.start_date %}{% include isodate.html d=page.start_date %}{% if page.end_date %}&ndash;{% endif %}{% endif %}{% if page.end_date %}{% include isodate.html d=page.end_date %}{% endif %}</dd>
+    {%- elsif page.start_date or page.end_date -%}
       <dt>Active</dt>
       <dd>{% if page.start_date %}{% include isodate.html d=page.start_date %}{% else %}?{% endif %}{% if page.end_date %}&ndash;{% include isodate.html d=page.end_date %}{% elsif page.start_date %}&ndash;present{% endif %}</dd>
     {%- endif -%}

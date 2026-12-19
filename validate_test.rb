@@ -281,6 +281,13 @@ class DatabaseEntryValidatorTest < Minitest::Test
                     'sample.md' => entry(extra: citation.sub('key: author', 'key: other')), 'other.md' => entry(id: 'other')
   end
 
+  def test_book_wants_a_book_citation
+    assert_rejected "'access: book' needs a citation of type book", 'sample.md' => entry(extra: "access: [book]")
+    assert_rejected "'access: book' needs a citation of type book", 'sample.md' => entry(extra: "access: [book]\n#{ARTICLE}")
+    ok, out = validate('sample.md' => entry(extra: "access: [book]\n#{citation(type: 'book', fields: "title: S\n    publisher: P\n    year: 2000")}"))
+    assert ok, out
+  end
+
   def test_citable_badge_wants_a_citation
     assert_rejected "claims the citable badge but has no 'citation'", 'sample.md' => entry(extra: "badges: [citable]")
     assert_rejected 'claims citable2 but no citation of type data, database or software has a doi',

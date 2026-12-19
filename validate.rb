@@ -146,6 +146,7 @@ class DatabaseEntryValidator
     check_companion_papers(filename, fm)
     check_citation(filename, fm)
     check_citable_badge(filename, fm)
+    check_book_citation(filename, fm)
     check_reference_arxiv_ids(filename, fm)
     check_related(filename, fm)
     check_id_matches_filename(filename, fm)
@@ -577,6 +578,14 @@ class DatabaseEntryValidator
     elsif level >= 2 && items.none? { |c| CITATION_ONLINE_TYPES.include?(c['type']) && c.key?('doi') }
       @errors << "#{filename}: claims citable#{level} but no citation of type data, database or software has a doi"
     end
+  end
+
+  # Without a citation, the page cites the entry's location as a website, which for a book is a catalogue record.
+  def check_book_citation(filename, fm)
+    return unless Array(fm['access']).include?('book')
+    return if fm['citation'].is_a?(Array) && fm['citation'].grep(Hash).any? { |c| c['type'] == 'book' }
+
+    @errors << "#{filename}: 'access: book' needs a citation of type book"
   end
 
   # An unquoted identifier is read by YAML as a number, which drops zeros: 2011.05000 becomes 2011.05.

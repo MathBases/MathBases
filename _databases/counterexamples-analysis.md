@@ -30,6 +30,8 @@ area:
 msc:
   - "26"
 kind: knowledge base
+access:
+  - book
 compiled_by: curated
 audience:
   - research

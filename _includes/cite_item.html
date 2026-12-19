@@ -1,0 +1,148 @@
+{%- comment -%}
+  One item of page.citation (include.c): a readable reference and its BibTeX.
+  cite.html sets lb, rb and months. @YEAR@ and @ACCESSED@ become the reader's year and date.
+{%- endcomment -%}
+{%- assign c = include.c -%}
+{%- assign online = false -%}
+{%- if c.type == "data" or c.type == "database" or c.type == "software" or c.type == "website" -%}{%- assign online = true -%}{%- endif -%}
+{%- assign accessed = false -%}
+{%- if c.type == "database" or c.type == "website" -%}{%- assign accessed = true -%}
+{%- elsif online and c.doi == nil and c.version == nil -%}{%- assign accessed = true -%}{%- endif -%}
+{%- assign year = c.year | default: "" | append: "" -%}
+{%- if year == "" and online -%}{%- assign year = "@YEAR@" -%}{%- endif -%}
+
+{%- comment -%}
+  Names: BibTeX takes "von Last, Jr, First" for people and a braced name for organisations.
+{%- endcomment -%}
+{%- assign people = c.authors | default: c.editors -%}
+{%- assign bib_names = "" -%}
+{%- assign text_names = "" -%}
+{%- for n in people -%}
+  {%- if n.name -%}
+    {%- capture b -%}{{ lb }}{% include cite_tex.html s=n.name %}{{ rb }}{%- endcapture -%}
+    {%- assign t = n.name -%}
+  {%- else -%}
+    {%- capture raw -%}{% if n['name-particle'] %}{{ n['name-particle'] }} {% endif %}{{ n['family-names'] }}{% if n['name-suffix'] %}, {{ n['name-suffix'] }}{% endif %}{% if n['given-names'] %}, {{ n['given-names'] }}{% endif %}{%- endcapture -%}
+    {%- capture b -%}{% include cite_tex.html s=raw %}{%- endcapture -%}
+    {%- capture t -%}{% if n['given-names'] %}{{ n['given-names'] }} {% endif %}{% if n['name-particle'] %}{{ n['name-particle'] }} {% endif %}{{ n['family-names'] }}{% if n['name-suffix'] %} {{ n['name-suffix'] }}{% endif %}{%- endcapture -%}
+  {%- endif -%}
+  {%- unless forloop.first -%}{%- assign bib_names = bib_names | append: " and " -%}{%- endunless -%}
+  {%- assign bib_names = bib_names | append: b -%}
+  {%- if forloop.first -%}
+  {%- elsif forloop.last and c['et-al'] != true -%}{%- assign text_names = text_names | append: " and " -%}
+  {%- else -%}{%- assign text_names = text_names | append: ", " -%}{%- endif -%}
+  {%- assign text_names = text_names | append: t -%}
+{%- endfor -%}
+{%- if c['et-al'] -%}
+  {%- assign bib_names = bib_names | append: " and others" -%}
+  {%- assign text_names = text_names | append: " et al." -%}
+{%- endif -%}
+{%- if c.authors == nil -%}{%- assign text_names = text_names | append: " (eds.)" -%}{%- endif -%}
+
+{%- case c.type -%}
+  {%- when "article" -%}{%- if c.journal -%}{%- assign entry = "article" -%}{%- else -%}{%- assign entry = "misc" -%}{%- endif -%}
+  {%- when "book" -%}{%- assign entry = "book" -%}
+  {%- when "conference-paper" -%}{%- assign entry = "inproceedings" -%}
+  {%- when "report" -%}{%- assign entry = "techreport" -%}
+  {%- when "thesis" -%}{%- assign entry = "phdthesis" -%}
+  {%- else -%}{%- assign entry = "misc" -%}
+{%- endcase -%}
+{%- comment -%} Standard styles print editors only on @book; validate.rb requires those items to have a publisher. {%- endcomment -%}
+{%- if c.authors == nil -%}{%- assign entry = "book" -%}{%- endif -%}
+{%- comment -%} Where BibTeX names the publisher of a report or thesis differently. {%- endcomment -%}
+{%- assign publisher_field = "publisher" -%}
+{%- if entry == "techreport" -%}{%- assign publisher_field = "institution" -%}{%- elsif entry == "phdthesis" -%}{%- assign publisher_field = "school" -%}{%- endif -%}
+{%- comment -%}
+  plainnat ignores eprint, so a preprint without a url links to arXiv. plain.bst prints no url field:
+  @misc carries its link in howpublished and an online resource made @book (editors only) in note.
+{%- endcomment -%}
+{%- assign link = c.url -%}
+{%- if link == nil and c.arxiv and c.doi == nil -%}{%- assign link = "https://arxiv.org/abs/" | append: c.arxiv -%}{%- endif -%}
+{%- capture note -%}{% if online and entry != "misc" and link %}\url{{ lb }}{{ link }}{{ rb }}{% if c.version or c.notes or accessed %}. {% endif %}{% endif %}{% if c.version %}Version {% include cite_tex.html s=c.version %}{% endif %}{% if c.notes %}{% if c.version %}. {% endif %}{% include cite_tex.html s=c.notes %}{% endif %}{% if accessed %}{% if c.version or c.notes %}. {% endif %}Accessed @ACCESSED@{% endif %}{%- endcapture -%}
+
+{%- capture fields -%}
+{%- if c.authors %}
+  author    = {{ lb }}{{ bib_names }}{{ rb }},
+{%- else %}
+  editor    = {{ lb }}{{ bib_names }}{{ rb }},
+{%- endif %}
+  title     = {{ lb }}{{ lb }}{% include cite_tex.html s=c.title %}{{ rb }}{{ rb }},
+{%- if c.journal %}
+  journal   = {{ lb }}{% include cite_tex.html s=c.journal %}{{ rb }},
+{%- endif -%}
+{%- if c['collection-title'] %}
+  {%- assign booktitle = c['collection-title'] %}
+  booktitle = {{ lb }}{% include cite_tex.html s=booktitle %}{{ rb }},
+{%- endif -%}
+{%- if c.volume %}
+  volume    = {{ lb }}{{ c.volume }}{{ rb }},
+{%- endif -%}
+{%- if c.issue %}
+  number    = {{ lb }}{{ c.issue }}{{ rb }},
+{%- endif -%}
+{%- if c.start %}
+  pages     = {{ lb }}{{ c.start }}{% if c.end %}--{{ c.end }}{% endif %}{{ rb }},
+{%- endif -%}
+{%- if c.publisher %}
+  {% if publisher_field == "school" %}school   {% else %}{{ publisher_field }}{% endif %} = {{ lb }}{% include cite_tex.html s=c.publisher %}{{ rb }},
+{%- endif -%}
+{%- if year != "" %}
+  year      = {{ lb }}{{ year }}{{ rb }},
+{%- endif -%}
+{%- if c.month %}{% assign mi = c.month | minus: 1 %}
+  month     = {{ months[mi] }},
+{%- endif -%}
+{%- if c.isbn %}
+  isbn      = {{ lb }}{{ c.isbn }}{{ rb }},
+{%- endif -%}
+{%- if c.issn %}
+  issn      = {{ lb }}{{ c.issn }}{{ rb }},
+{%- endif -%}
+{%- if c.doi %}
+  doi       = {{ lb }}{{ c.doi }}{{ rb }},
+{%- endif -%}
+{%- if c.arxiv %}
+  eprint    = {{ lb }}{{ c.arxiv }}{{ rb }},
+  archiveprefix = {{ lb }}arXiv{{ rb }},
+{%- endif -%}
+{%- if link and entry == "misc" %}
+  howpublished = {{ lb }}\url{{ lb }}{{ link }}{{ rb }}{{ rb }},
+{%- elsif link and online == false %}
+  url       = {{ lb }}{{ link }}{{ rb }},
+{%- endif -%}
+{%- if note != "" %}
+  note      = {{ lb }}{{ note }}{{ rb }},
+{%- endif -%}
+{%- endcapture -%}
+{%- assign fields_size = fields | size | minus: 1 -%}
+{%- capture bibtex -%}@{{ entry }}{{ lb }}{{ c.key }},{{ fields | slice: 0, fields_size }}
+{{ rb }}{%- endcapture -%}
+
+{%- comment -%} Readable form: names. title. container. publisher, year. links. {%- endcomment -%}
+{%- capture container -%}
+  {%- if c.journal -%}{{ c.journal | escape }}{% if c.volume %} {{ c.volume }}{% endif %}{% if c.issue %}({{ c.issue }}){% endif %}{% if c.start %}, {{ c.start }}{% if c.end %}–{{ c.end }}{% endif %}{% endif %}
+  {%- elsif c['collection-title'] -%}In {{ c['collection-title'] | escape }}{% if c.start %}, {{ c.start }}{% if c.end %}–{{ c.end }}{% endif %}{% endif %}
+  {%- endif -%}
+  {%- if c.version -%}{% if c.journal or c['collection-title'] %}. {% endif %}Version {{ c.version | escape }}{%- endif -%}
+{%- endcapture -%}
+{%- capture published -%}{{ c.publisher | escape }}{% if c.publisher and year != "" %}, {% endif %}{{ year }}{%- endcapture -%}
+{%- capture links -%}
+  {%- if c.doi -%}<a href="https://doi.org/{{ c.doi | uri_escape }}">https://doi.org/{{ c.doi | escape }}</a>{%- endif -%}
+  {%- if c.arxiv -%}{% if c.doi %}, {% endif %}<a href="https://arxiv.org/abs/{{ c.arxiv }}">arXiv:{{ c.arxiv }}</a>{%- endif -%}
+  {%- if c.url and c.doi == nil -%}{% if c.arxiv %}, {% endif %}<a href="{{ c.url }}">{{ c.url | escape }}</a>{%- endif -%}
+{%- endcapture -%}
+{%- assign title_end = c.title | slice: -1 -%}
+{%- assign names_end = text_names | slice: -1 -%}
+<div class="ds-cite-item">
+  <p class="ds-cite-ref">{{ text_names | escape }}{% unless names_end == "." %}.{% endunless %} {{ c.title | escape }}{% unless title_end == "." or title_end == "?" or title_end == "!" %}.{% endunless %}
+    {%- if container != "" %} {{ container }}.{% endif -%}
+    {%- if published != "" %} {{ published }}.{% endif -%}
+    {%- if c.notes %} {{ c.notes | escape }}.{% endif -%}
+    {%- if links != "" %} {{ links }}.{% endif -%}
+    {%- if accessed %} Accessed @ACCESSED@.{% endif -%}
+  </p>
+  <div class="ds-cite-entry">
+    <button type="button" class="ds-cite-copy" title="Copy BibTeX" aria-label="Copy BibTeX"><i class="far fa-copy" aria-hidden="true"></i></button>
+    <pre><code>{{ bibtex | escape }}</code></pre>
+  </div>
+</div>

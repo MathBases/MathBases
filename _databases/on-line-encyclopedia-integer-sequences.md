@@ -23,8 +23,13 @@ format:
 tags:
 - integer sequences
 title: The On-Line Encyclopedia of Integer Sequences
-cite:
-  - text: "OEIS Foundation Inc. ({year}), The On-Line Encyclopedia of Integer Sequences, Published electronically at https://oeis.org"
+citation:
+  - key: oeis
+    type: database
+    authors:
+      - name: OEIS Foundation Inc.
+    title: "The On-Line Encyclopedia of Integer Sequences"
+    url: https://oeis.org
 badges:
 - citable
 - versioned

@@ -17,8 +17,18 @@ authors:
     orcid: "https://orcid.org/0000-0002-0140-2824"
   - name: Johan Commelin
     homepage: https://math.commelin.net
-cite:
-  - text: "Pieter Belmans and Johan Commelin, le superficie algebriche, version 1.0.0, 2026, https://superficie.info"
+citation:
+  - key: superficie
+    type: database
+    authors:
+      - family-names: Belmans
+        given-names: Pieter
+      - family-names: Commelin
+        given-names: Johan
+    title: "le superficie algebriche"
+    version: "1.0.0"
+    year: 2026
+    url: https://superficie.info
 badges:
 - citable
 - versioned

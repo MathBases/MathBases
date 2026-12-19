@@ -26,8 +26,16 @@ tags:
 - knot invariant
 - knot theory
 searchable: true
-cite:
-  - text: "C. Livingston and A. H. Moore, LinkInfo: Table of Link Invariants, knotinfo.org, {accessed}"
+citation:
+  - key: linkinfo
+    type: database
+    authors:
+      - family-names: Livingston
+        given-names: C.
+      - family-names: Moore
+        given-names: A. H.
+    title: "LinkInfo: Table of Link Invariants"
+    url: https://knotinfo.org/linkinfo/
 badges:
 - citable
 - versioned

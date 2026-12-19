@@ -16,9 +16,6 @@ format:
   - CSV
   - images
 license: MIT
-related:
-  - id: murmurations-elliptic-curves-ordered-height
-    relation: overlaps
 start_date: 2026
 last_checked: 2026-12-18
 short_description: "Averaged Frobenius traces of elliptic curves over Q ordered by naive height, and the predicted murmuration densities, behind the figures of the Sawin-Sutherland paper."

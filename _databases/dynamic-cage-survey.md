@@ -26,8 +26,6 @@ authors:
 companion_papers:
   - "10.37236/37"
 related:
-  - id: electronic-journal-combinatorics-dynamic-surveys
-    relation: part of
   - id: cages
     relation: overlaps
 version: "3"

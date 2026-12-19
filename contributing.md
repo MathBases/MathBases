@@ -41,7 +41,7 @@ You are also welcome to suggest changes to an existing article; if your changes 
 
 ## Adding an idea
 
-You may have an idea for a database but lack the time or mathematical expertise to make it happen.  If so, you can add to the list of [ideas](ideas) by adding a new file to the [_ideas folder](https://github.com/MathBases/MathBases/tree/main/_ideas).
+You may have an idea for a database but lack the time or mathematical expertise to make it happen.  If so, you can add to the list of [ideas](ideas) by adding a new file to the [_ideas folder](https://github.com/MathBases/MathBases/tree/main/_ideas).  An idea is easiest to take up when it says what one record is, gives a search the database should answer, proposes a bounded first collection, names the existing resources to build on, and states what the new database would add.
 
 ## Announcing a conference
 

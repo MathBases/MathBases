@@ -17,5 +17,7 @@ jobs:
         run: ruby validate_test.rb
       - name: Test the citation generator
         run: ruby bin/gen_citations_test.rb
+      - name: Test the seal check
+        run: ruby bin/check_seal_test.rb
       - name: Validate database entries
         run: ruby validate.rb

@@ -20,7 +20,7 @@ layout: single
       {%- if page.mirrors.size > 0 -%}<a class="ds-visit" href="{{ page.mirrors.first }}">Visit a copy <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{%- endif -%}
     {%- elsif page.location -%}
       {%- if page.access contains "book" -%}
-      <a class="ds-visit" href="{{ page.location }}">Find the book <i class="fas fa-book" aria-hidden="true"></i></a>
+      <a class="ds-visit" href="{{ page.location }}">Find the book <i class="fas fa-book-open" aria-hidden="true"></i></a>
       {%- else -%}
       <a class="ds-visit" href="{{ page.location }}">Visit database <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
       {%- endif -%}

@@ -69,7 +69,7 @@ classes: index-page
                     <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
                         {%- if p.access contains "book" %}
-                        <i class="fas fa-book" title="Printed book: links to a catalogue record" aria-hidden="true"></i><span class="sr-only"> (printed book)</span>
+                        <i class="fas fa-book-open" title="Printed book: links to a catalogue record" aria-hidden="true"></i><span class="sr-only"> (printed book)</span>
                         {%- else %}
                         <i class="fas fa-external-link-alt"></i>
                         {%- endif %}

@@ -16,11 +16,16 @@ access:
   - API
   - download
 title: LMFDB, the L-functions and modular forms database
+msc:
+- "11F"
+- "11G"
+- "11M"
+license: "CC-BY-SA-4.0"
 num_objects: 2904196308
 size: 2068983000000
 code_location: https://github.com/LMFDB/lmfdb
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 contact_email: lmfdb-support@googlegroups.com
 completeness: "Completeness is stated per section; e.g. elliptic curves over Q include all curves of conductor < 500,000, all curves of 7-smooth conductor, and all curves of prime conductor <= 300,000,000. Other sections state their own ranges or none."
 citation:
@@ -49,6 +54,17 @@ is_compressed: false
 start_date: 2007
 searchable: true
 num_contributors: 117
+companion_papers:
+- "1511.04289"
+tags:
+- "elliptic curves"
+- "number fields"
+- "Maass forms"
+- "genus 2 curves"
+- "Dirichlet characters"
+- "Artin representations"
+- "Galois groups"
+- "Langlands program"
 badge_evidence:
   citable: "Recommended citation and BibTeX for the LMFDB, plus per-object citation guidance. https://www.lmfdb.org/citation"
   has_labels: "Label conventions are documented per section and labels resolve to record URLs. https://www.lmfdb.org/EllipticCurve/Q/Labels"

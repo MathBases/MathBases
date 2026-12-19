@@ -2,10 +2,13 @@
 authors:
 - homepage: http://faculty.cse.tamu.edu/davis
   name: Tim Davis
+  orcid: "https://orcid.org/0000-0001-7614-6899"
 - homepage: http://yifanhu.net/
   name: Yifan Hu
+  orcid: "https://orcid.org/0000-0003-2017-924X"
 - homepage: http://www.scottkolo.com/
   name: Scott Kolodziej
+  orcid: "https://orcid.org/0000-0001-8340-0824"
 id: suitesparse-matrix-collection
 location: https://sparse.tamu.edu/
 num_objects: 2904
@@ -14,9 +17,10 @@ area:
 compiled_by:
 - curated
 - community
-tags:
-- matrix
 title: SuiteSparse Matrix Collection
+msc:
+- "65F50"
+- "65-11"
 searchable: true
 access:
 - search
@@ -29,11 +33,12 @@ software:
 - MATLAB
 license: CC-BY-4.0
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 companion_papers:
 - "10.1145/2049662.2049663"
 references:
 - doi: 10.21105/joss.01244
+- doi: 10.1145/62038.62043
 badges:
 - citable
 - has_labels
@@ -48,6 +53,13 @@ badges:
 - seal
 format:
   - Matrix Market
+contact_email: "davis@tamu.edu"
+tags:
+- "University of Florida Sparse Matrix Collection"
+- "Harwell-Boeing"
+- "numerical linear algebra"
+- "benchmark"
+- "graphs"
 badge_evidence:
   citable: "How to Cite asks users of the Collection as a data set to cite Davis and Hu, 'The University of Florida Sparse Matrix Collection', ACM TOMS 2011. https://sparse.tamu.edu/about"
   has_labels: "Matrices have numeric IDs and Group/Name, described in the site README, with record URLs such as /HB/1138_bus. https://sparse.tamu.edu/HB/1138_bus"

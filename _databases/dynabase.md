@@ -1,6 +1,7 @@
 ---
 authors:
 - name: "Benjamin Hutz"
+  homepage: "https://www.slu.edu/arts-and-sciences/mathematics-statistics/faculty/benjamin-hutz.php"
 id: dynabase
 location: https://dynabase.org
 license: CC-BY-4.0
@@ -14,18 +15,31 @@ format:
 - SageMath
 doi: 10.5281/zenodo.24377331
 date_added: 2026-11-19
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 companion_papers:
 - "2611.26727"
-tags:
-- arithmetic dynamics
 title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
 short_description: "Examples of arithmetic dynamics on the projective line over number fields, with data on preperiodic graphs, postcritically finite maps, small canonical height ratios, and automorphism groups."
 area:
 - dynamical systems
 - number theory
+msc:
+- "37P05"
+- "37P35"
+- "37P30"
 compiled_by: computed
+version: "1.0.0"
+version_date: 2026-11-19
+changelog: "https://dynabase.org/changelog.html"
 completeness: "Each subproblem (by number field, degree and map type) carries a status: proven, conjectural, experimental, uncomputed or open, with citations. Lists are complete only for subproblems marked proven, e.g. postcritically finite polynomials over Q of degree 2 to 4; other lists are not claimed complete."
+tags:
+- "preperiodic points"
+- "postcritically finite"
+- "canonical height"
+- "Morton-Silverman conjecture"
+- "uniform boundedness"
+- "rational maps"
+- "periodic cycles"
 badges:
 - citable3
 - versioned

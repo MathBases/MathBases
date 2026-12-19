@@ -5,10 +5,16 @@ authors:
 - name: Gauvain Devillez
 - name: Pierre Hauweele
 - name: Hadrien Mélot
+  homepage: "https://web.umons.ac.be/algo/en/hadrien-melot/"
+  orcid: "https://orcid.org/0000-0003-4805-1352"
 - name: Laurence Floriani
   homepage: https://laurencefloriani.github.io/
 - name: Thomas Lavend'Homme
-  homepage: https://lavendthomas.github.io/
+  homepage: "https://github.com/lavendthomas"
+- name: "Sébastien Bonte"
+  orcid: "https://orcid.org/0000-0001-9713-087X"
+- name: "Valentin Dusollier"
+  orcid: "https://orcid.org/0009-0008-1122-2510"
 area:
   - combinatorics
 kind: dataset
@@ -21,13 +27,24 @@ access:
   - API
 tags:
 - graph theory
+- "graph invariants"
+- "conjectures"
+- "GraPHedron"
+- "chemical graph theory"
 title: PHOEG Helps to Obtain Extremal Graphs
+msc:
+- "05C35"
+- "05C90"
+license: "none"
 date_added: 2025-06-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: A conjecture discovery system for extremal graphs
+contact_email: "hadrien.melot@umons.ac.be"
 companion_papers:
 - "1712.07861"
 - "2603.27242"
+references:
+- doi: 10.1016/j.dam.2007.09.005
 badges:
 - has_api
 - content_documentation

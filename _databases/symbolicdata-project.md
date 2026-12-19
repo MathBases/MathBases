@@ -15,17 +15,35 @@ area:
 - commutative algebra
 - group theory
 - number theory
+msc:
+- "68W30"
+- "13P10"
 kind: collection
 access:
 - download
 format:
 - XML
+version: "3.1"
+version_date: 2016-03-01
+changelog: "https://symbolicdata.github.io/New.html"
 mirrors:
 - "https://github.com/symbolicdata/data"
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
+companion_papers:
+- "10.1145/3313880.3313881"
+references:
+- doi: 10.1007/978-3-319-42432-3_51
+- doi: 10.1145/2768577.2768578
 tags:
-- abstract polytope
+- "polynomial systems"
+- "computer algebra"
+- "benchmarking"
+- "Gröbner bases"
+- "geometry theorem proving"
+- "Fano polytopes"
+- "transitive groups"
+- "G-algebras"
 badges:
 - versioned
 - has_labels

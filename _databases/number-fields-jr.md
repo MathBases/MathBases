@@ -14,13 +14,24 @@ compiled_by: computed
 related:
 - id: lmfdb
   relation: superseded by
-tags:
-- number fields
 title: Database of Number Fields
+msc:
+- "11R32"
+- "11R21"
+license: "none"
 searchable: true
 accessible: false
+mirrors:
+- "http://web.archive.org/web/20191119062806/https://hobbes.la.asu.edu/NFDB/"
 date_added: 2023-12-06
 last_checked: 2026-12-16
+tags:
+- "Galois groups"
+- "root discriminant"
+- "Galois root discriminant"
+- "discriminant"
+- "signature"
+- "transitive groups"
 badges:
 - downloadable
 - cas_connection

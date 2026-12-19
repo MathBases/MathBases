@@ -2,7 +2,7 @@
 id: cunningham
 location: https://homes.cerias.purdue.edu/~ssw/cun/
 date_added: 2025-06-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 title: The Cunningham Project
 authors:
 - name: Sam Wagstaff
@@ -11,17 +11,33 @@ authors:
 - name: Herbert J. Woodall
 area:
 - number theory
+msc:
+- "11A51"
+- "11Y05"
 compiled_by: computed
 access:
 - download
 format:
 - plain text
+license: "none"
+version: "2026-11-29"
+version_date: 2026-11-29
+changelog: "https://homes.cerias.purdue.edu/~ssw/cun/oldp/index.html"
 tags:
 - integer factorization
+- "Aurifeuillian factorization"
+- "Mersenne numbers"
+- "Fermat numbers"
+- "prime factors"
 short_description: Factors of $b^n \pm 1$ for $b \le 12$
 start_date: 1925
 searchable: false
 completeness: "Factorizations of b^n-1 and b^n+1 for b = 2,3,5,6,7,10,11,12 up to per-table bounds (e.g. 2^n-1, n odd, n<1500; 12^n+1, n<=400), plus Aurifeuillian L,M parts; some numbers in range remain unfactored (listed as holes)."
+contact_email: "ssw@cerias.purdue.edu"
+companion_papers:
+- "10.1090/conm/022"
+references:
+- doi: 10.1090/stml/068
 badges:
 - versioned
 - has_labels

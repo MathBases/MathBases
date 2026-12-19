@@ -7,17 +7,29 @@ authors:
   homepage: https://www.graphclasses.org/about.html
 area:
 - combinatorics
+msc:
+- "05C75"
+- "05C85"
+- "68Q17"
 kind: knowledge base
 compiled_by: curated
 software:
   - SageMath
+license: "none"
 tags:
 - graph theory
+- "ISGCI"
+- "perfect graphs"
+- "chordal graphs"
+- "treewidth"
+- "cliquewidth"
+- "forbidden subgraphs"
+- "intersection graphs"
 num_objects: 326846
 start_date: 1999
 searchable: true
 date_added: 2025-05-09
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 citation:
   - key: isgci
     type: database

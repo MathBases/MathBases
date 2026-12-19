@@ -3,9 +3,7 @@
 
 # Validates every entry in the _databases collection.
 #
-# Note: tags (_data/tags.yml) are intentionally NOT validated here. That file
-# is currently a placeholder stub with no real data, so there is no source of
-# truth to check entries against yet.
+# Tags are free-form search keywords and are not validated.
 
 require 'yaml'
 require 'set'

@@ -4,22 +4,27 @@ location: "https://math.mit.edu/~drew/WeberModPolys.html"
 title: Weber modular polynomials
 area:
   - number theory
+msc:
+  - "11F03"
 compiled_by: computed
 access:
   - download
 format:
   - plain text
+license: "none"
 num_objects: 667
 date_added: 2026-07-14
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 short_description: "Modular polynomials for Weber's f-function for all primes 5 <= l < 5000."
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"
+    orcid: "https://orcid.org/0000-0001-7739-2792"
 tags:
-  - modular polynomials
   - class invariants
   - elliptic curves
+  - "j-function"
+  - "modular functions"
 completeness: "Weber modular polynomials for all 667 primes 5 <= l < 5000; l = 2 and 3 are omitted because they divide the level of f."
 badges:
 - downloadable3

@@ -2,8 +2,10 @@
 authors:
 - name: Sriram Pemmaraju
   homepage: https://homepage.divms.uiowa.edu/~sriram/
+  orcid: "https://orcid.org/0000-0002-0834-3476"
 - name: Steven Skiena
   homepage: https://www3.cs.stonybrook.edu/~skiena/
+  orcid: "https://orcid.org/0000-0003-0397-7514"
 id: graphs-combinatorica-format
 location: https://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
 area:
@@ -18,12 +20,27 @@ format:
 - Mathematica
 num_datasets: 9
 date_added: 2023-12-06
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 tags:
 - graph theory
+- "trees"
+- "bipartite graphs"
+- "cubic graphs"
+- "snarks"
+- "vertex-transitive graphs"
+- "critical graphs"
+- "Vizing's theorem"
 title: A Database of Graphs in Combinatorica Format
 
+msc:
+- "05C30"
+license: "none"
+related:
+- id: "combinatorial-catalogues"
+  relation: "derived from"
 completeness: "Sets of unlabelled graphs converted from Gordon Royle's files: bipartite graphs up to 10 vertices, trees up to 14, vertex-critical up to 10, edge-critical up to 11, type-2 up to 9, cubic up to 18, snarks up to 26, transitive up to 19, cubic transitive up to 258. Completeness is not stated per family."
+references:
+- doi: 10.1017/CBO9781139164849
 badges:
 - downloadable2
 - content_documentation

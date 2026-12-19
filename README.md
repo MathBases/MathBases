@@ -19,7 +19,7 @@ Files in the root directory:
 
 ### Directories
 
-* `_data`: YAML files for navigation, areas, index filters (`facets.yml`), badges and tags.
+* `_data`: YAML files for navigation, areas, index filters (`facets.yml`) and badges.
 * `_databases`: the contents of the MathBases database, one file for each entry.
 * `_includes` and `_layouts`: page templates.
 * `_topics`: short expository articles about data in various areas of mathematics (currently just for algebraic geometry).

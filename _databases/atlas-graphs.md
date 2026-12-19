@@ -19,6 +19,7 @@ citation:
     isbn: 978-0-19-852650-6
 references:
 - isbn: 0198526504
+- doi: 10.1093/oso/9780198532897.001.0001
 area:
 - combinatorics
 compiled_by: computed
@@ -26,7 +27,15 @@ date_added: 2023-12-06
 last_checked: 2026-12-16
 tags:
 - graph theory
+- "graphs of small order"
+- "tables of graphs"
+- "digraphs"
+- "regular graphs"
+- "planar graphs"
+- "signed graphs"
 title: An Atlas of Graphs
+msc:
+- "05C"
 access:
   - book
 ---

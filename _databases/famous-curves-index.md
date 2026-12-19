@@ -23,9 +23,6 @@ authors:
   - name: John O'Connor
     orcid: "https://orcid.org/0009-0000-9335-9458"
   - name: Edmund Robertson
-related:
-  - id: mactutor-history-mathematics
-    relation: part of
 tags:
   - "plane curves"
   - "conics"

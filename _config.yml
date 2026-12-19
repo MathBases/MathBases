@@ -36,6 +36,7 @@ url: "https://mathbases.org"
 repository: "MathBases/MathBases"
 exclude:
   - "COLORS.md"
+  - "SCOPE.md"
   - "template.md"
   - "CHANGES.md"
   - "validate.rb"

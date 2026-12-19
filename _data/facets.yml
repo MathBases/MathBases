@@ -19,7 +19,7 @@ facets:
       - name: record table
         description: "Best known values, bounds, or open cases, updated as records fall"
       - name: knowledge base
-        description: "Entries are concepts, results, classes, or problems rather than objects"
+        description: "Entries are facts catalogued for a class of objects, such as formulas, solutions or methods, rather than the objects themselves"
       - name: gallery
         description: "Hand-picked examples, usually with pictures or models"
       - name: tool

@@ -46,6 +46,8 @@ facets:
         description: "Online but no longer updated (has an `end_date`)"
       - name: superseded
         description: "Contained in a newer resource (has a `superseded by` relation)"
+      - name: print
+        description: "A printed book (has `access: book`)"
       - name: offline
         description: "No longer reachable (`accessible: false`)"
   - key: access
@@ -60,6 +62,8 @@ facets:
         description: "Programmatic access"
       - name: PDF
         description: "Tables inside a paper or other document"
+      - name: book
+        description: "A printed book; the link goes to a catalogue record"
   - key: compiled_by
     field: compiled_by
     label: Compiled by
@@ -208,11 +212,11 @@ presets:
     filters:
       kind: [dataset, collection, record table]
       audience: [research]
-      status: [active, static]
+      status: [active, static, print]
   - label: Plus reference works
     filters:
       kind: [dataset, collection, record table, knowledge base, gallery]
       audience: [research, education]
-      status: [active, static]
+      status: [active, static, print]
   - label: Everything
     filters: {}

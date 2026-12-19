@@ -19,7 +19,11 @@ layout: single
       {%- if page.location -%}<p class="ds-access-note">was <a href="{{ page.location }}" rel="nofollow">{{ page.location }}</a></p>{%- endif -%}
       {%- if page.mirrors.size > 0 -%}<a class="ds-visit" href="{{ page.mirrors.first }}">Visit a copy <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{%- endif -%}
     {%- elsif page.location -%}
+      {%- if page.access contains "book" -%}
+      <a class="ds-visit" href="{{ page.location }}">Find the book <i class="fas fa-book" aria-hidden="true"></i></a>
+      {%- else -%}
       <a class="ds-visit" href="{{ page.location }}">Visit database <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+      {%- endif -%}
       {%- if page.searchable -%}<p class="ds-access-note"><i class="fas fa-fw fa-magnifying-glass" aria-hidden="true"></i> searchable online</p>{%- endif -%}
     {%- endif -%}
     {%- for m in page.mirrors -%}

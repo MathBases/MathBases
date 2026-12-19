@@ -17,6 +17,8 @@ area:
 compiled_by: computed
 tags:
 - polyhedra
+access:
+  - book
 ---
 
 The atlas covers methods for generating and enumerating fullerene polyhedra and contains a catalog of fullerene isomers

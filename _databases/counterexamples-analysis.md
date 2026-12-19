@@ -28,6 +28,8 @@ references:
 area:
 - classical analysis and ODEs
 kind: knowledge base
+access:
+  - book
 compiled_by: curated
 audience:
   - research

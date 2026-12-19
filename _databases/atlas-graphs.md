@@ -15,7 +15,8 @@ last_checked: 2026-12-16
 tags:
 - graph theory
 title: An Atlas of Graphs
-
+access:
+  - book
 ---
 
 A book aiming to present pictures of, and information about, graphs and digraphs.

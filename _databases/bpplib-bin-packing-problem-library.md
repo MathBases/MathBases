@@ -16,7 +16,7 @@ format:
   - plain text
   - Excel
 license: CC-BY-NC-ND-4.0
-num_objects: 6195
+num_objects: 6345
 last_checked: 2026-12-19
 short_description: "Codes, benchmark instances and best known bounds for one-dimensional bin packing and cutting stock problems."
 contact_email: "m.delorme@tilburguniversity.edu"
@@ -80,6 +80,6 @@ demands). The instance sets are:
 - randomly generated instances and the difficult ANI/AI instances of Delorme, Iori and Martello (2016);
 - GI instances of Gschwind and Irnich, and SSTriples of da Silva and Schouery.
 
-For the 6,195 instances a spreadsheet gives the best lower and upper bounds obtained by exact
+For the 6,345 instances a spreadsheet gives the best lower and upper bounds obtained by exact
 algorithms and whether each instance is solved or open, together with the solutions found by
 VPSolver, Belov's algorithm and SSBCP. The README describes each set and cites its source.

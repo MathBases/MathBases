@@ -52,7 +52,7 @@ counts for some symmetry classes and marks where one or some configurations are 
 version of the table from January 1997 is kept beside the current one.
 
 The accompanying page explains the problem, the branch-and-bound search and its history, the coding of
-configurations (one character per row, led by a symmetry-class character), and lists solutions found since 2001
+configurations (a symmetry-class character, then two column-position characters per grid row), and lists solutions found since 2001
 with their discoverers (Chaffin, Collier, Prellberg, Riley, Heule and others). The download directory holds all known
 solutions, solutions by symmetry class, and C programs to decode, check and search. A form lets readers submit a
 configuration, which is decoded and checked.

@@ -64,6 +64,29 @@ tags:
   - "research problems"
   - "computational tasks"
   - "quantities"
+citation:
+  - key: shehu2026mathmoddb
+    type: software
+    authors:
+      - family-names: Shehu
+        given-names: Aurela
+      - family-names: Schembera
+        given-names: Björn
+      - family-names: Schmidt
+        given-names: Burkhard
+      - family-names: Biedinger
+        given-names: Christine
+      - family-names: Fiedler
+        given-names: Jochen
+      - family-names: Reidelbach
+        given-names: Marco
+      - family-names: Koprucki
+        given-names: Thomas
+    title: MathModDB - An Ontology and Knowledge Graph for Mathematical Models
+    version: v2.0.0
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.22010129
 badges:
   - citable3
   - versioned

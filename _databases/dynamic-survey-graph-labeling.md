@@ -36,6 +36,17 @@ tags:
   - "prime labeling"
   - "edge-graceful labeling"
   - "sum graphs"
+citation:
+  - key: gallian1998graph
+    type: article
+    authors:
+      - family-names: Gallian
+        given-names: Joseph A.
+    title: Graph Labeling
+    journal: The Electronic Journal of Combinatorics
+    year: 1998
+    doi: 10.37236/27
+    notes: Dynamic Survey DS6, version of 6 November 2026
 badges:
   - citable
   - versioned

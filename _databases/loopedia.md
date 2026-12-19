@@ -45,6 +45,39 @@ tags:
   - "Feynman graphs"
   - "multi-loop"
   - "Nickel index"
+citation:
+  - key: bogner2018loopedia
+    type: article
+    authors:
+      - family-names: Bogner
+        given-names: C.
+      - family-names: Borowka
+        given-names: S.
+      - family-names: Hahn
+        given-names: T.
+      - family-names: Heinrich
+        given-names: G.
+      - family-names: Jones
+        given-names: S. P.
+      - family-names: Kerner
+        given-names: M.
+      - family-names: Manteuffel
+        given-names: A.
+        name-particle: von
+      - family-names: Michel
+        given-names: M.
+      - family-names: Panzer
+        given-names: E.
+      - family-names: Papara
+        given-names: V.
+    title: Loopedia, a database for loop integrals
+    journal: Computer Physics Communications
+    volume: 225
+    start: 1
+    end: 9
+    year: 2018
+    doi: 10.1016/j.cpc.2017.12.017
+    arxiv: "1709.01266"
 badges:
   - citable
   - content_documentation

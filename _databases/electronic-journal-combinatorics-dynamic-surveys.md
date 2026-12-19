@@ -29,7 +29,6 @@ tags:
   - "crossing number"
   - "E-JC"
 badges:
-  - citable
   - versioned
 ---
 

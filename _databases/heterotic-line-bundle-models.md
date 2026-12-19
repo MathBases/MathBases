@@ -57,6 +57,66 @@ tags:
   - "standard model"
   - "freely acting symmetries"
   - "string phenomenology"
+citation:
+  - key: anderson2011twohundred
+    type: article
+    authors:
+      - family-names: Anderson
+        given-names: Lara B.
+      - family-names: Gray
+        given-names: James
+      - family-names: Lukas
+        given-names: Andre
+      - family-names: Palti
+        given-names: Eran
+    title: Two Hundred Heterotic Standard Models on Smooth Calabi-Yau Threefolds
+    journal: Physical Review D
+    volume: 84
+    issue: 10
+    start: 106005
+    year: 2011
+    doi: 10.1103/PhysRevD.84.106005
+    arxiv: "1106.4804"
+  - key: anderson2012linebundle
+    type: article
+    authors:
+      - family-names: Anderson
+        given-names: Lara B.
+      - family-names: Gray
+        given-names: James
+      - family-names: Lukas
+        given-names: Andre
+      - family-names: Palti
+        given-names: Eran
+    title: Heterotic Line Bundle Standard Models
+    journal: Journal of High Energy Physics
+    volume: 2012
+    issue: 6
+    start: 113
+    year: 2012
+    doi: 10.1007/JHEP06(2012)113
+    arxiv: "1202.1757"
+  - key: anderson2014su5scan
+    type: article
+    authors:
+      - family-names: Anderson
+        given-names: Lara B.
+      - family-names: Constantin
+        given-names: Andrei
+      - family-names: Gray
+        given-names: James
+      - family-names: Lukas
+        given-names: Andre
+      - family-names: Palti
+        given-names: Eran
+    title: A Comprehensive Scan for Heterotic SU(5) GUT models
+    journal: Journal of High Energy Physics
+    volume: 2014
+    issue: 1
+    start: 47
+    year: 2014
+    doi: 10.1007/JHEP01(2014)047
+    arxiv: "1307.4787"
 badges:
   - citable
   - downloadable2

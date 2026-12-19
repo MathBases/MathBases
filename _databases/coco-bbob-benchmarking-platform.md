@@ -48,6 +48,31 @@ tags:
   - "GECCO"
   - "multiobjective"
   - "mixed-integer"
+citation:
+  - key: hansen2021coco
+    type: article
+    authors:
+      - family-names: Hansen
+        given-names: Nikolaus
+      - family-names: Auger
+        given-names: Anne
+      - family-names: Ros
+        given-names: Raymond
+      - family-names: Mersmann
+        given-names: Olaf
+      - family-names: Tušar
+        given-names: Tea
+      - family-names: Brockhoff
+        given-names: Dimo
+    title: "COCO: A Platform for Comparing Continuous Optimizers in a Black-Box Setting"
+    journal: Optimization Methods and Software
+    volume: 36
+    issue: 1
+    start: 114
+    end: 144
+    year: 2021
+    doi: 10.1080/10556788.2020.1808977
+    arxiv: "1603.08785"
 badges:
   - citable
   - downloadable

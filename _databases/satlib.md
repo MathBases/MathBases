@@ -41,6 +41,28 @@ tags:
   - "random 3-SAT"
   - "graph colouring"
   - "benchmarks"
+citation:
+  - key: hoos2000satlib
+    type: conference-paper
+    authors:
+      - family-names: Hoos
+        given-names: Holger H.
+      - family-names: Stützle
+        given-names: Thomas
+    editors:
+      - family-names: Gent
+        given-names: I. P.
+      - family-names: Maaren
+        given-names: H.
+        name-particle: van
+      - family-names: Walsh
+        given-names: T.
+    title: "SATLIB: An Online Resource for Research on SAT"
+    collection-title: SAT 2000
+    start: 283
+    end: 292
+    publisher: IOS Press
+    year: 2000
 badges:
   - citable
   - versioned

@@ -37,6 +37,37 @@ tags:
   - "QSAT"
   - "QBFEVAL"
   - "PSPACE"
+citation:
+  - key: narizzano2006qbfeval
+    type: conference-paper
+    authors:
+      - family-names: Narizzano
+        given-names: Massimo
+      - family-names: Pulina
+        given-names: Luca
+      - family-names: Tacchella
+        given-names: Armando
+    title: The QBFEVAL Web Portal
+    collection-title: Logics in Artificial Intelligence
+    start: 494
+    end: 497
+    publisher: Springer Berlin Heidelberg
+    year: 2006
+    doi: 10.1007/11853886_45
+  - key: qbflib
+    type: database
+    authors:
+      - family-names: Giunchiglia
+        given-names: E.
+      - family-names: Narizzano
+        given-names: M.
+      - family-names: Pulina
+        given-names: L.
+      - family-names: Tacchella
+        given-names: A.
+    title: Quantified Boolean Formulas satisfiability library (QBFLIB)
+    year: 2005
+    url: https://www.qbflib.org
 badges:
   - citable
   - downloadable3

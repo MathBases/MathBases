@@ -39,6 +39,20 @@ tags:
   - "4-connected nets"
   - "powder diffraction"
   - "crystal structures"
+citation:
+  - key: izazeolitedb
+    type: database
+    authors:
+      - family-names: Baerlocher
+        given-names: Christian
+      - family-names: Brouwer
+        given-names: Darren
+      - family-names: Marler
+        given-names: Bernd
+      - family-names: McCusker
+        given-names: Lynne B.
+    title: Database of Zeolite Structures
+    url: https://www.iza-structure.org/databases/
 badges:
   - citable
   - has_labels

@@ -34,6 +34,18 @@ tags:
   - "PCP theorem"
   - "Unique Games Conjecture"
   - "inapproximability"
+citation:
+  - key: grune2025reductions
+    type: article
+    authors:
+      - family-names: Grüne
+        given-names: Christoph
+      - family-names: Pfaue
+        given-names: Femke
+    title: "A Compendium of Reductions: reductions.network"
+    year: 2025
+    arxiv: "2511.04308"
+    notes: https://reductions.network
 badges:
   - citable
   - content_documentation

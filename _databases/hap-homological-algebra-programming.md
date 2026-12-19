@@ -34,6 +34,17 @@ tags:
   - "quandles"
   - "persistent homology"
   - "Bredon homology"
+citation:
+  - key: ellis2026hap
+    type: software
+    authors:
+      - family-names: Ellis
+        given-names: Graham
+    title: HAP, Homological Algebra Programming
+    version: "1.79"
+    year: 2026
+    url: https://gap-packages.github.io/hap
+    notes: GAP package
 badges:
   - citable
   - versioned

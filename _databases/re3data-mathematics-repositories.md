@@ -22,6 +22,13 @@ references:
 tags:
   - "research data repositories"
   - "registry"
+citation:
+  - key: re3data
+    type: database
+    authors:
+      - name: re3data.org
+    title: re3data.org - Registry of Research Data Repositories
+    doi: 10.17616/R3D
 badges:
   - citable2
   - has_labels2

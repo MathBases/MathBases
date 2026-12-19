@@ -50,7 +50,6 @@ tags:
   - "SMT-COMP"
   - "StarExec"
 badges:
-  - citable3
   - versioned
   - downloadable3
   - has_license

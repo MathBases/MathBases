@@ -31,6 +31,24 @@ tags:
   - "dependence"
   - "multivariate distributions"
   - "parametric families"
+citation:
+  - key: nadarajah2017compendium
+    type: article
+    authors:
+      - family-names: Nadarajah
+        given-names: Saralees
+      - family-names: Afuecheta
+        given-names: Emmanuel
+      - family-names: Chan
+        given-names: Stephen
+    title: A Compendium of Copulas
+    journal: Statistica
+    volume: 77
+    issue: 4
+    start: 279
+    end: 328
+    year: 2017
+    doi: 10.6092/issn.1973-2201/7202
 badges:
   - citable
   - has_license2

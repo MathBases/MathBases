@@ -33,6 +33,13 @@ tags:
   - "balanced truncation"
   - "Krylov subspace methods"
   - "LTI systems"
+citation:
+  - key: morwiki
+    type: website
+    authors:
+      - name: The MORwiki Community
+    title: MORwiki - Model Order Reduction Wiki
+    url: https://modelreduction.org
 badges:
   - citable
   - downloadable

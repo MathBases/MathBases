@@ -40,6 +40,26 @@ tags:
   - "metal-organic frameworks"
   - "ToposPro"
   - "crystallography"
+citation:
+  - key: shevchenko2022topcryst
+    type: article
+    authors:
+      - family-names: Shevchenko
+        given-names: Alexander P.
+      - family-names: Shabalin
+        given-names: Aleksandr A.
+      - family-names: Karpukhin
+        given-names: Igor Yu.
+      - family-names: Blatov
+        given-names: Vladislav A.
+    title: "Topological representations of crystal structures: generation, analysis and implementation in the TopCryst system"
+    journal: "Science and Technology of Advanced Materials: Methods"
+    volume: 2
+    issue: 1
+    start: 250
+    end: 265
+    year: 2022
+    doi: 10.1080/27660400.2022.2088041
 badges:
   - citable
   - has_api

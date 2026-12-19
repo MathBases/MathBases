@@ -45,6 +45,23 @@ tags:
   - "CNF"
   - "SAT competition"
   - "instance features"
+citation:
+  - key: iser2024gbd
+    type: conference-paper
+    authors:
+      - family-names: Iser
+        given-names: Ashlin
+      - family-names: Jabs
+        given-names: Christoph
+    title: Global Benchmark Database
+    collection-title: 27th International Conference on Theory and Applications of Satisfiability Testing (SAT 2024)
+    volume: 305
+    start: "18:1"
+    end: "18:10"
+    publisher: Schloss Dagstuhl – Leibniz-Zentrum für Informatik
+    year: 2024
+    doi: 10.4230/LIPIcs.SAT.2024.18
+    notes: Leibniz International Proceedings in Informatics
 badges:
   - citable
   - has_labels2

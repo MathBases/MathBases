@@ -44,6 +44,20 @@ tags:
   - "benchmarks"
   - "SZS"
   - "CASC"
+citation:
+  - key: sutcliffe2017tptp
+    type: article
+    authors:
+      - family-names: Sutcliffe
+        given-names: Geoff
+    title: The TPTP Problem Library and Associated Infrastructure. From CNF to TH0, TPTP v6.4.0
+    journal: Journal of Automated Reasoning
+    volume: 59
+    issue: 4
+    start: 483
+    end: 502
+    year: 2017
+    doi: 10.1007/s10817-017-9407-7
 badges:
   - citable
   - versioned3

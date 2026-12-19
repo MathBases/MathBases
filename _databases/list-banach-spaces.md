@@ -28,6 +28,14 @@ tags:
   - "Sobolev spaces"
   - "Hardy spaces"
   - "Tsirelson space"
+citation:
+  - key: wikilistbanachspaces
+    type: website
+    authors:
+      - name: Wikipedia contributors
+    title: List of Banach spaces
+    publisher: Wikipedia, The Free Encyclopedia
+    url: https://en.wikipedia.org/wiki/List_of_Banach_spaces
 badges:
   - citable
   - versioned

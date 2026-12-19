@@ -41,6 +41,18 @@ tags:
   - "DIMACS"
   - "benchmark graphs"
   - "graph visualization"
+citation:
+  - key: rossi2015networkrepository
+    type: conference-paper
+    authors:
+      - family-names: Rossi
+        given-names: Ryan A.
+      - family-names: Ahmed
+        given-names: Nesreen K.
+    title: The Network Data Repository with Interactive Graph Analytics and Visualization
+    collection-title: Proceedings of the Twenty-Ninth AAAI Conference on Artificial Intelligence
+    year: 2015
+    url: http://networkrepository.com
 badges:
   - citable
   - downloadable

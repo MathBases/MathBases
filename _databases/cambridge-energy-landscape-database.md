@@ -48,6 +48,28 @@ tags:
   - "Morse clusters"
   - "sticky hard spheres"
   - "potential energy minima"
+citation:
+  - key: cambridgeclusterdb
+    type: database
+    authors:
+      - family-names: Wales
+        given-names: D. J.
+      - family-names: Doye
+        given-names: J. P. K.
+      - family-names: Dullweber
+        given-names: A.
+      - family-names: Hodges
+        given-names: M. P.
+      - family-names: Naumkin
+        given-names: F. Y.
+      - family-names: Calvo
+        given-names: F.
+      - family-names: Hernández-Rojas
+        given-names: J.
+      - family-names: Middleton
+        given-names: T. F.
+    title: The Cambridge Cluster Database
+    url: http://www-wales.ch.cam.ac.uk/CCD.html
 badges:
   - citable
   - downloadable

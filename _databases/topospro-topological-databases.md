@@ -42,6 +42,24 @@ tags:
   - "zeolites"
   - "natural tiles"
   - "TTD"
+citation:
+  - key: blatov2014topospro
+    type: article
+    authors:
+      - family-names: Blatov
+        given-names: Vladislav A.
+      - family-names: Shevchenko
+        given-names: Alexander P.
+      - family-names: Proserpio
+        given-names: Davide M.
+    title: Applied Topological Analysis of Crystal Structures with the Program Package ToposPro
+    journal: Crystal Growth & Design
+    volume: 14
+    issue: 7
+    start: 3576
+    end: 3586
+    year: 2014
+    doi: 10.1021/cg500498k
 badges:
   - citable
   - has_license

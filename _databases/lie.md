@@ -31,6 +31,21 @@ tags:
   - "Dynkin diagrams"
   - "characters"
   - "computer algebra"
+citation:
+  - key: vanleeuwen1992lie
+    type: book
+    authors:
+      - family-names: Leeuwen
+        given-names: M. A. A.
+        name-particle: van
+      - family-names: Cohen
+        given-names: A. M.
+      - family-names: Lisser
+        given-names: B.
+    title: LiE, A Package for Lie Group Computations
+    publisher: Computer Algebra Nederland, Amsterdam
+    year: 1992
+    isbn: 90-74116-02-7
 badges:
   - citable
   - versioned

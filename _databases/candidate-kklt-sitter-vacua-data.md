@@ -49,6 +49,33 @@ tags:
   - "Gopakumar-Vafa invariants"
   - "anti-D3-brane"
   - "supergravity"
+citation:
+  - key: mcallister2024candidate
+    type: article
+    authors:
+      - family-names: McAllister
+        given-names: Liam
+      - family-names: Moritz
+        given-names: Jakob
+      - family-names: Nally
+        given-names: Richard
+      - family-names: Schachner
+        given-names: Andreas
+    title: Candidate de Sitter Vacua
+    year: 2024
+    month: 6
+    arxiv: "2406.13751"
+    notes: CERN-TH-2024-090
+  - key: schachner2025kkltdata
+    type: data
+    authors:
+      - family-names: Schachner
+        given-names: Andreas
+    title: "AndreasSchachner/kklt_de_sitter_vacua: First batch of candidate de Sitter vacua"
+    version: v1.0.0
+    year: 2025
+    publisher: Zenodo
+    doi: 10.5281/zenodo.15005040
 badges:
   - citable2
   - versioned

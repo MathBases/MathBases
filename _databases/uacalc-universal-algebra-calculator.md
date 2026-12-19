@@ -35,6 +35,19 @@ tags:
   - "free algebras"
   - "finite algebras"
   - "varieties"
+citation:
+  - key: uacalc
+    type: software
+    authors:
+      - family-names: Freese
+        given-names: Ralph
+      - family-names: Kiss
+        given-names: Emil
+      - family-names: Valeriote
+        given-names: Matthew
+    title: Universal Algebra Calculator
+    year: 2011
+    url: https://www.uacalc.org
 badges:
   - citable
   - versioned

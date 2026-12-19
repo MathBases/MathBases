@@ -36,6 +36,15 @@ tags:
   - "substructural logics"
   - "amalgamation"
   - "congruence properties"
+citation:
+  - key: caldb
+    type: database
+    authors:
+      - family-names: Jipsen
+        given-names: Peter
+      - name: CAL-db contributors
+    title: "CAL-db: Categories, Algebras and Logics"
+    url: https://github.com/jipsen/CAL-db
 badges:
   - citable
   - versioned

@@ -58,6 +58,45 @@ tags:
   - "Picard number"
   - "SU(5) GUT"
   - "SO(10) GUT"
+citation:
+  - key: he2011heterotic
+    type: article
+    authors:
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Kreuzer
+        given-names: Maximilian
+      - family-names: Lee
+        given-names: Seung-Joo
+      - family-names: Lukas
+        given-names: Andre
+    title: Heterotic Bundles on Calabi-Yau Manifolds with Small Picard Number
+    journal: Journal of High Energy Physics
+    volume: 2011
+    issue: 12
+    start: 39
+    year: 2011
+    doi: 10.1007/JHEP12(2011)039
+    arxiv: "1108.1031"
+  - key: he2014sixteen
+    type: article
+    authors:
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Lee
+        given-names: Seung-Joo
+      - family-names: Lukas
+        given-names: Andre
+      - family-names: Sun
+        given-names: Chuang
+    title: "Heterotic Model Building: 16 Special Manifolds"
+    journal: Journal of High Energy Physics
+    volume: 2014
+    issue: 6
+    start: 77
+    year: 2014
+    doi: 10.1007/JHEP06(2014)077
+    arxiv: "1309.0223"
 badges:
   - citable
   - downloadable2

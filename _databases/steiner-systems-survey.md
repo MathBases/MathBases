@@ -29,6 +29,19 @@ tags:
   - "block designs"
   - "2-(v,4,1) designs"
   - "dynamic survey"
+citation:
+  - key: reid2010steiner
+    type: article
+    authors:
+      - family-names: Reid
+        given-names: Colin
+      - family-names: Rosa
+        given-names: Alex
+    title: Steiner systems $S(2,4,v)$, a survey
+    journal: The Electronic Journal of Combinatorics
+    year: 2010
+    doi: 10.37236/39
+    notes: Dynamic Survey DS18
 badges:
   - citable
   - versioned

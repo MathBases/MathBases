@@ -39,6 +39,23 @@ tags:
   - "hypergraphs"
   - "extremal graph theory"
   - "dynamic survey"
+citation:
+  - key: currie2011saturated
+    type: article
+    authors:
+      - family-names: Currie
+        given-names: Bryan L.
+      - family-names: Faudree
+        given-names: Jill R.
+      - family-names: Faudree
+        given-names: Ralph J.
+      - family-names: Schmitt
+        given-names: John R.
+    title: A Survey of Minimum Saturated Graphs
+    journal: The Electronic Journal of Combinatorics
+    year: 2011
+    doi: 10.37236/41
+    notes: Dynamic Survey DS19, version of 11 October 2021
 badges:
   - citable
   - versioned

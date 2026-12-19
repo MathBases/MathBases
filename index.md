@@ -97,7 +97,7 @@ classes: index-page
                         {%- endif -%}
                         {%- assign ref = site.data.ref_labels[key] -%}
                         {%- unless forloop.first %}, {% endunless -%}
-                        <a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}</a>
+                        <a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}{% if ref %}{{ site.data.ref_suffixes[key] }}{% endif %}</a>
                     {%- endfor -%}
                     ]</span>
                     {%- endif %}

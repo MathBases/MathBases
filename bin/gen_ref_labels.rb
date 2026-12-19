@@ -11,6 +11,11 @@
 # merge into main, .github/workflows/ref-labels.yml runs this and opens a PR with
 # the new labels; `make` and the deploy also run it, in case that PR is pending.
 # It never fails the build: a paper it cannot fetch shows as "arXiv" or "DOI".
+#
+# Papers cited anywhere on the site that share a label get a, b, ... in the
+# order of their citations, as BibTeX does: [KS00a], [KS00b]. The suffixes go
+# to _data/ref_suffixes.yml, rewritten on every run and not committed, so they
+# also apply to labels corrected by hand.
 
 require 'yaml'
 require 'json'
@@ -21,6 +26,7 @@ require 'erb'
 ROOT   = File.expand_path('..', __dir__)
 DB_DIR = File.join(ROOT, '_databases')
 OUT    = File.join(ROOT, '_data', 'ref_labels.yml')
+SUFFIX_OUT = File.join(ROOT, '_data', 'ref_suffixes.yml')
 
 # The key the index looks up: "arxiv:<id>" or "doi:<lowercased doi>".
 def ref_keys(fm)
@@ -137,4 +143,12 @@ rescue StandardError => e
 end
 
 File.write(OUT, labels.sort.to_h.to_yaml)
+
+suffixes = {}
+wanted.select { |k| labels[k] }.group_by { |k| labels[k]['label'] }.each_value do |keys|
+  next if keys.size < 2
+
+  keys.sort_by { |k| [labels[k]['cite'].to_s, k] }.each_with_index { |k, i| suffixes[k] = ('a'.ord + i).chr }
+end
+File.write(SUFFIX_OUT, suffixes.sort.to_h.to_yaml)
 warn "gen_ref_labels: #{labels.size} labels in #{OUT.sub("#{ROOT}/", '')}; #{failed.size} failed"

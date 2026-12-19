@@ -12,6 +12,7 @@ kind: knowledge base
 compiled_by: community
 format:
   - HTML
+license: "GFDL"
 start_date: 2006
 last_checked: 2026-12-17
 short_description: "A wiki of unsolved problems in mathematics, strongest in graph theory and algebra, with problem statements, references, comments and importance ratings."

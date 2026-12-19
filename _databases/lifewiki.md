@@ -13,6 +13,7 @@ compiled_by: community
 audience:
   - research
   - recreational
+license: "GFDL-1.2"
 short_description: "Community wiki about Conway's Game of Life and other cellular automata, with articles on individual patterns."
 tags:
   - "Game of Life"

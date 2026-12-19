@@ -22,7 +22,9 @@
   {%- assign tiers = b.tiers | default: site.data.badges.levels -%}
   {%- assign tier = tiers[i] -%}
   {%- assign labels = b.tier_labels | default: tiers -%}
-  {%- if include.mode == "mini" -%}
+  {%- if level == 0 and b.hide_when_absent -%}
+    <span class="{% if include.mode == "mini" %}bhex{% else %}bmedal{% endif %} bslot--hidden" aria-hidden="true"></span>
+  {%- elsif include.mode == "mini" -%}
     <span class="bhex{% if level > 0 %} bhex--{{ tier }}{% endif %}"></span>
   {%- else -%}
     {%- if level > 0 -%}{%- assign state = tier -%}{%- assign state_label = labels[i] -%}

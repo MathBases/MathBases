@@ -12,10 +12,6 @@ A missing badge means the practice has not been assessed, and a level is the hig
 
 <div class="bgrid-host bgrid-host--legend">{% capture all %}{% for b in site.data.badges.badges %}{{ b.key }}{{ b.tiers.size | default: site.data.badges.levels.size }} {% endfor %}{% endcapture %}{% assign all = all | split: " " %}{% include badge-grid.html badges=all mode="full" master="large" %}</div>
 
-{% assign seal = site.data.badges.badges | where: "key", "seal" | first %}
-<h2 id="seal">{{ seal.name }}</h2>
-<p class="badge-seal"><a class="badge-table-img" href="/?badge=seal" title="Entries with the {{ seal.name | downcase }}" aria-label="Entries with the {{ seal.name | downcase }}">{% include badge-icon.html key="seal" state="approved" master="large" %}</a>{{ seal.levels[0] }}</p>
-
 {% for group in site.data.badges.groups %}{% if group.key == "seal" %}{% continue %}{% endif %}
 <h2 id="{{ group.key }}">{{ group.label }}</h2>
 <table class="badge-table">
@@ -34,4 +30,8 @@ A missing badge means the practice has not been assessed, and a level is the hig
 </tbody>
 </table>
 {% endfor %}
+{% assign seal = site.data.badges.badges | where: "key", "seal" | first %}
+<h2 id="seal">{{ seal.name }}</h2>
+<p class="badge-seal"><a class="badge-table-img" href="/?badge=seal" title="Entries with the {{ seal.name | downcase }}" aria-label="Entries with the {{ seal.name | downcase }}">{% include badge-icon.html key="seal" state="approved" master="large" %}</a>{{ seal.levels[0] }}</p>
+
 {% include badge-defs.html %}

@@ -39,6 +39,12 @@
             var row = el('span', 'bgrid-row');
             defs.badges.slice(start, start + n).forEach(function (b) {
                 var level = levels[b.key] || 0;
+                if (!level && b.hide_when_absent) {
+                    var slot = el('span', 'bmedal bslot--hidden');
+                    slot.setAttribute('aria-hidden', 'true');
+                    row.appendChild(slot);
+                    return;
+                }
                 var a = el('a', 'bmedal' + (level ? '' : ' bmedal--none'));
                 a.href = '/badges#' + b.key;
                 a.dataset.key = b.key;
@@ -101,7 +107,7 @@
         function measure() {
             var tallest = 0;
             caption.style.minHeight = '';
-            host.querySelectorAll('.bmedal').forEach(function (medal) {
+            host.querySelectorAll('a.bmedal').forEach(function (medal) {
                 describe(caption, medal);
                 tallest = Math.max(tallest, caption.offsetHeight);
             });
@@ -135,7 +141,7 @@
     }
 
     function medals() {
-        return panel ? Array.prototype.slice.call(panel.querySelectorAll('.bmedal')) : [];
+        return panel ? Array.prototype.slice.call(panel.querySelectorAll('a.bmedal')) : [];
     }
 
     // The panel sits at the end of <body>, so Tab past either end of the
@@ -214,7 +220,7 @@
         open(button, true);
         // detail is 0 for a click made with Enter or Space.
         if (e.detail === 0) {
-            var held = panel.querySelector('.bmedal:not(.bmedal--none)') || panel.querySelector('.bmedal');
+            var held = panel.querySelector('a.bmedal:not(.bmedal--none)') || panel.querySelector('a.bmedal');
             held.focus({ preventScroll: true });
         }
     });

@@ -405,6 +405,8 @@ h1, h2 {
 .bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #E6DCC9 70%); }
 .bhex--gold { background: #E0A53E; }
 .bhex--approved { background: #0A1045; }
+/* Keeps the slot so the other cells stay in place. */
+.bslot--hidden { visibility: hidden; }
 
 .bfp {
   padding: 3px;

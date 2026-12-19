@@ -40,6 +40,16 @@ tags:
   - "relative difference sets"
   - "autocorrelation"
 completeness: "Collects known existence and nonexistence results for CW(n,k) in Strassler's 1997 range (n <= 200, s <= 10) and beyond, to n < 1000 and k <= 19^2; it summarizes known results, is not claimed to be complete, and some cases (e.g. CW(182,144)) are still open."
+citation:
+  - key: lajollacwm
+    type: data
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+    title: La Jolla Circulant Weighing Matrices Repository
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.10775927
 badges:
 - citable3
 - versioned3

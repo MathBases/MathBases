@@ -38,6 +38,16 @@ tags:
   - "group rings"
 completeness: "Existence results for cyclic (m,n,k,lambda)-relative difference sets with k <= 256, gathering all results known to the author; not claimed to be complete."
 contact_email: "dmgordo@gmail.com"
+citation:
+  - key: lajollarelativedifferencesets
+    type: data
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+    title: La Jolla Relative Difference Sets Repository
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.14735633
 badges:
 - citable3
 - versioned

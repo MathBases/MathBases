@@ -40,6 +40,18 @@ tags:
   - "coherence"
   - "equiangular tight frames"
   - "complex projective space"
+citation:
+  - key: gameofsloanes
+    type: database
+    authors:
+      - family-names: Jasper
+        given-names: John
+      - family-names: King
+        given-names: Emily J.
+      - family-names: Mixon
+        given-names: Dustin G.
+    title: Game of Sloanes
+    url: "https://github.com/gnikylime/GameofSloanes"
 badges:
 - citable
 - has_labels

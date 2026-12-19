@@ -44,7 +44,6 @@ references:
   - arxiv: "math/0403374"
   - url: "https://web.math.pmf.unizg.hr/~duje/tors/rankhist.html"
 badges:
-- citable
 - has_labels2
 - downloadable3
 - has_api2
@@ -56,7 +55,6 @@ badges:
 - data_validation2
 - collaborative3
 badge_evidence:
-  citable: "The acknowledge page and database.json metadata give the acknowledgement text naming the maintainer (ICARM) and the resource URL. https://elliptic-rank.icarm.cloud/acknowledge"
   has_labels: "Curves have numeric ids that resolve to /curve/:id.json, plus a canonical curve_key; curves on the board are never removed. https://elliptic-rank.icarm.cloud/api"
   downloadable: "The full database is one JSON file, with every field documented on the API page. https://elliptic-rank.icarm.cloud/database.json"
   has_api: "API page documents GET and POST endpoints with curl examples, response fields, error codes and 413/429 limits. https://elliptic-rank.icarm.cloud/api"

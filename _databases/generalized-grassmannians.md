@@ -30,6 +30,16 @@ tags:
   - "quantum cohomology"
   - "Dynkin types"
   - "minuscule"
+citation:
+  - key: grassmannianinfo
+    type: database
+    authors:
+      - family-names: Belmans
+        given-names: Pieter
+    title: Grassmannian.info — A periodic table of (generalised) Grassmannians
+    year: 2026
+    doi: 10.5281/zenodo.21296785
+    url: "https://grassmannian.info"
 badges:
 - citable3
 - versioned

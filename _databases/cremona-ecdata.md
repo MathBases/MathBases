@@ -46,7 +46,6 @@ companion_papers:
 references:
   - isbn: 0521598206
 badges:
-- citable2
 - versioned2
 - has_labels
 - downloadable3
@@ -60,7 +59,6 @@ badges:
 - archived2
 - collaborative
 badge_evidence:
-  citable: "A Zenodo concept DOI, with per-release DOIs made via GitHub integration, identifies the data. https://doi.org/10.5281/zenodo.593611"
   versioned: "Dated tags (2015 to 2026-04-22) and release notes describing additions, corrections and relabellings. https://github.com/JohnCremona/ecdata/blob/master/docs/release_notes.md"
   has_labels: "The Cremona label scheme (conductor, class code, curve number) and its 2005 change are explained. https://johncremona.github.io/ecdata/"
   downloadable: "All tables as plain-text files split by conductor range, with the field format documented in docs/file-format.txt. https://github.com/JohnCremona/ecdata/blob/master/docs/file-format.txt"

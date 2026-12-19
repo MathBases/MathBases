@@ -50,7 +50,6 @@ companion_papers:
 - "10.1016/j.ejc.2008.10.001"
 - "2502.02250"
 badges:
-- citable
 - downloadable2
 - cas_connection2
 - content_documentation2
@@ -59,7 +58,6 @@ badges:
 - provenance2
 - data_validation
 badge_evidence:
-  citable: "Each census names its authors and the papers to cite. https://graphsym.net/"
   downloadable: "Bulk zip and tar archives per census in sparse6, graph6, CSV and Magma formats. https://graphsym.net/"
   cas_connection: "The GraphSym GAP package (GPL, GAP >= 4.12.2) provides the graphs inside GAP; Magma loader files are given for several censuses. https://rhysje00.github.io/graphsym"
   content_documentation: "Each census is defined by symmetry type and valence, with a precise journal reference. https://graphsym.net/"

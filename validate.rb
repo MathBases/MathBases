@@ -573,9 +573,9 @@ class DatabaseEntryValidator
 
     items = fm['citation'].is_a?(Array) ? fm['citation'].grep(Hash) : []
     if items.empty?
-      @warnings << "#{filename}: claims the citable badge but has no 'citation'"
+      @errors << "#{filename}: claims the citable badge but has no 'citation'"
     elsif level >= 2 && items.none? { |c| CITATION_ONLINE_TYPES.include?(c['type']) && c.key?('doi') }
-      @warnings << "#{filename}: claims citable#{level} but no citation of type data, database or software has a doi"
+      @errors << "#{filename}: claims citable#{level} but no citation of type data, database or software has a doi"
     end
   end
 

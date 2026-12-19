@@ -38,6 +38,16 @@ tags:
   - "circulant weighing matrices"
   - "group rings"
   - "La Jolla Combinatorics Repository"
+citation:
+  - key: lajollacombinatorics
+    type: data
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+    title: La Jolla Combinatorics Repository
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.7473882
 badges:
 - citable2
 - versioned3

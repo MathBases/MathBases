@@ -32,7 +32,7 @@ completeness: >
 related:
   - id: mathrepo
     relation: part of
-short_description: "For every simplicial complex on up to six vertices, the toric ideal of its binary marginal independence model (dimension, codimension, degree, generator degrees) and its Euclidean distance and maximum likelihood degrees."
+short_description: "For every simplicial complex on up to six vertices, the toric ideal of its binary marginal independence model (dimension, codimension, degree, generator degrees) and its Euclidean distance and maximum likelihood degrees where computed."
 contact_email: "tobias.boege@mis.mpg.de"
 authors:
   - name: Tobias Boege

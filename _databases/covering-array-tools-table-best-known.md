@@ -21,6 +21,7 @@ verification:
   - proven
   - certified
 license: CC-BY-4.0
+license_note: "Covers the compiled table and the arrays built by the project; the 85 arrays copied from Aaron Dwyer's CA_Database remain under GPL-3.0."
 num_objects: 18997
 code_location: "https://github.com/chrispbsmolen/ca-tools"
 start_date: 2026

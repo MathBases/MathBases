@@ -1,6 +1,6 @@
 ---
 id: z-hat-invariants-plumbed-3-manifolds
-location: "https://doi.org/10.5281/zenodo.18734903"
+location: "https://doi.org/10.5281/zenodo.18734902"
 title: "Learning Topological Features of Z-hat Invariants: Supplementary Material"
 area:
   - geometric topology

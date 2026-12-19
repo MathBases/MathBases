@@ -1,6 +1,6 @@
 ---
 id: regularized-quantum-periods-fano-manifolds
-location: "https://doi.org/10.5281/zenodo.5708307"
+location: "https://doi.org/10.5281/zenodo.5708306"
 title: "Regularized quantum periods for Fano manifolds (dimensions 1-4)"
 area:
   - algebraic geometry

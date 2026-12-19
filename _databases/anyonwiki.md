@@ -1,6 +1,6 @@
 ---
 id: anyonwiki
-location: "https://anyonwiki.github.io/"
+location: "https://anyonwiki.org/"
 title: "AnyonWiki"
 area:
   - quantum algebra
@@ -28,7 +28,7 @@ mirrors:
   - "https://doi.org/10.5281/zenodo.15863113"
   - "https://github.com/anyonwiki/anyonwiki.github.io"
   - "https://github.com/anyonwiki/AnyonWikiDatabase"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   All multiplicity-free fusion rings of rank at most 9, and numeric solutions of the pentagon and hexagon
   equations for all multiplicity-free fusion categories of rank at most 7. The site states that it does

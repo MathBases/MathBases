@@ -1,6 +1,6 @@
 ---
 id: weighing-matrices-over-non-cyclic-abelian
-location: "https://doi.org/10.5281/zenodo.24994166"
+location: "https://doi.org/10.5281/zenodo.24913080"
 title: "Weighing matrices developed over non-cyclic abelian groups of order at most 200: a table with evidence tiers and prior-art classes"
 area:
   - combinatorics

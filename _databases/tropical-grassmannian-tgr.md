@@ -1,6 +1,6 @@
 ---
 id: tropical-grassmannian-tgr
-location: "https://www.mathematik.uni-kl.de/~boehm/singulargpispace/tropical/TGR38.htm"
+location: "https://agag-jboehm.math.rptu.de/~boehm/singulargpispace/tropical/TGR38.htm"
 title: "Tropical Grassmannian TGr(3,8) data (Singular/GPI-Space)"
 area:
   - algebraic geometry
@@ -11,9 +11,8 @@ msc:
   - "68W10"
 compiled_by: computed
 license: "none"
-accessible: false
-last_checked: 2026-12-17
-short_description: "Former data page for the tropical Grassmannian TGr(3,8) computed with the massively parallel Singular/GPI-Space framework; no copy found."
+last_checked: 2026-12-18
+short_description: "The tropical Grassmannian TGr(3,8), its 14763 Gröbner cone representatives up to S8-symmetry and its positive part, computed with the massively parallel Singular/GPI-Space framework."
 authors:
   - name: Janko Böhm
     homepage: "https://agag-jboehm.math.rptu.de/~boehm/"
@@ -35,5 +34,9 @@ computation of tropicalizations with finite symmetries. The associated paper (Be
 arXiv:2003.13752) computes TGr_0(3,8), compares it with the 15-dimensional skeleton of the Dressian Dr(3,8), and
 determines the maximal cones of the positive tropical Grassmannian TGr^+(3,8).
 
-The page returns 404, and no copy was found in the Wayback Machine, which holds only the project's
-index and start pages.
+The page gives the raw Singular output (about 100 MB compressed, 7 GB uncompressed), one file for each of the
+14763 Gröbner cone representatives under the S8-symmetry, each with a standard basis of the initial ideal and
+the inequalities and equations of its cone; human-readable text versions of the ideals and cones; polymake
+files for the symmetry group, rays and cones in both the Gröbner and Plücker structures and for the positive
+part; and the Singular and polymake scripts that assemble and compare them. The page moved with the
+department from uni-kl.de to rptu.de; the old address returns 404.

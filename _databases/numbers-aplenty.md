@@ -45,5 +45,5 @@ integer of up to 15 digits and see which of its properties hold, and has a page 
 integers, from abundant, Achilles and amicable numbers through Harshad, Kaprekar, Smith and vampire numbers
 to Zuckerman, Zumkeller and zygodrome numbers.
 
-The host did not answer on 2026-12-17 (nor at the 2026-12-16 check); the Wayback Machine holds a copy of the
-front page from 25 October 2026.
+On 2026-12-18 the site answered automated requests with a bot-verification page (403), so its content could
+not be checked; the Wayback Machine holds a copy of the front page from 25 October 2026.

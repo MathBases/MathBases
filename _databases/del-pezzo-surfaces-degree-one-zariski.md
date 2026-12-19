@@ -1,6 +1,6 @@
 ---
 id: del-pezzo-surfaces-degree-one-zariski
-location: "https://doi.org/10.5281/zenodo.16148577"
+location: "https://doi.org/10.5281/zenodo.16148576"
 title: "Del Pezzo surfaces of degree one and examples of Zariski multiples: computational data"
 area:
   - algebraic geometry

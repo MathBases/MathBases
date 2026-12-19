@@ -1,6 +1,6 @@
 ---
 id: dysts-database-chaotic-dynamical-systems
-location: "https://github.com/williamgilpin/dysts"
+location: "https://github.com/GilpinLab/dysts"
 title: "dysts: a database of chaotic dynamical systems"
 area:
   - dynamical systems
@@ -39,7 +39,7 @@ authors:
 companion_papers:
   - "2110.05266"
   - "2303.08011"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "Python implementations and JSON metadata for 222 named continuous-time chaotic systems and a set of discrete maps, with precomputed trajectories."
 tags:
   - "strange attractors"

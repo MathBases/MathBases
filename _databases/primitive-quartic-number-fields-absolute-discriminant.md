@@ -1,6 +1,6 @@
 ---
 id: primitive-quartic-number-fields-absolute-discriminant
-location: "https://doi.org/10.5281/zenodo.7254826"
+location: "https://doi.org/10.5281/zenodo.7254825"
 title: "Primitive quartic number fields of absolute discriminant at most 10^9"
 area:
   - number theory

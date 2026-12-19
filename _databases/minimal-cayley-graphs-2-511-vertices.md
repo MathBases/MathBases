@@ -1,6 +1,6 @@
 ---
 id: minimal-cayley-graphs-2-511-vertices
-location: "https://doi.org/10.5281/zenodo.15704803"
+location: "https://doi.org/10.5281/zenodo.15704802"
 title: "Minimal Cayley graphs on 2 to 511 vertices"
 area:
   - combinatorics

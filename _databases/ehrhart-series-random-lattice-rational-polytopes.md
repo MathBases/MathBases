@@ -1,6 +1,6 @@
 ---
 id: ehrhart-series-random-lattice-rational-polytopes
-location: "https://doi.org/10.5281/zenodo.6614821"
+location: "https://doi.org/10.5281/zenodo.6614820"
 title: "Ehrhart series coefficients for random lattice and rational polytopes"
 area:
   - combinatorics

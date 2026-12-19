@@ -1,6 +1,6 @@
 ---
 id: smooth-numbers-large-prime-gaps
-location: "https://doi.org/10.5281/zenodo.5914768"
+location: "https://doi.org/10.5281/zenodo.5914767"
 title: "Smooth numbers in large prime gaps"
 area:
   - number theory

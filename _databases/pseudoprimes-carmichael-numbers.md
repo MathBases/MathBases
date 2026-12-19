@@ -1,6 +1,6 @@
 ---
 id: pseudoprimes-carmichael-numbers
-location: "http://www.chalcedon.demon.co.uk/rgep/carpsp.html"
+location: "http://www.chalcedon.co.uk/rgep/carpsp.html"
 title: "Pseudoprimes and Carmichael numbers (Richard Pinch)"
 area:
   - number theory
@@ -17,7 +17,6 @@ format:
   - PostScript
   - PDF
 license: "none"
-accessible: false
 mirrors:
   - "http://web.archive.org/web/20200219204240/http://www.chalcedon.demon.co.uk:80/rgep/carpsp.html"
   - "http://web.archive.org/web/20200214112714/http://www.chalcedon.demon.co.uk:80/rgep/cartable.html"
@@ -26,10 +25,11 @@ related:
   - id: carmichael-numbers-up-1021
     relation: overlaps
 end_date: 2024-09-12
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   The computations cover all Carmichael numbers up to 10^21 and all base-2 Fermat pseudoprimes up to
-  10^13; the downloadable lists cover Carmichael numbers up to 10^18 and pseudoprimes up to 10^13.
+  10^13. The page's own files list Carmichael numbers up to 10^18 and pseudoprimes up to 10^13; the
+  full list of Carmichael numbers up to 10^21 is on Zenodo.
 short_description: "Richard Pinch's page of counts, statistics and lists of Carmichael numbers up to 10^21 and base-2 pseudoprimes up to 10^13, with the papers describing the computations."
 authors:
   - name: Richard G. E. Pinch
@@ -49,14 +49,15 @@ badges:
 ---
 
 Richard Pinch's page on his computations of Carmichael numbers and Fermat pseudoprimes, last updated in
-March 2008. It reports 105,212 Carmichael numbers up to 10^15, 246,683 up to 10^16, 585,355 up to
+September 2024. It reports 105,212 Carmichael numbers up to 10^15, 246,683 up to 10^16, 585,355 up to
 10^17, 1,401,644 up to 10^18, 3,381,806 up to 10^19 and 20,138,200 up to 10^21, and 38,975, 101,629 and
 264,239 base-2 pseudoprimes up to 10^11, 10^12 and 10^13. Each extension is accompanied by a paper or
 poster describing the back-tracking search and the checks used.
 
-Gzipped data files listed all Carmichael numbers up to 10^16 and between successive powers of 10 up to
+Gzipped data files list all Carmichael numbers up to 10^16 and between successive powers of 10 up to
 10^18, those with three prime factors up to 10^18, the pseudoprimes up to 10^13, the 58,892 strong
-pseudoprimes up to 10^13 and the 155 even pseudoprimes up to 10^12. A tables page gave counts by powers of
+pseudoprimes up to 10^13 and the 155 even pseudoprimes up to 10^12. A tables page gives counts by powers of
 10 and number of prime factors and other statistics.
 
-The original site is gone; archived copies are listed under mirrors.
+The page has moved from chalcedon.demon.co.uk to chalcedon.co.uk, and now also links the complete list of
+Carmichael numbers up to 10^21 on Zenodo; archived copies of the old address are listed under mirrors.

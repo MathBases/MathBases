@@ -9,8 +9,6 @@ msc:
   - "57K10"
 kind: tool
 compiled_by: computed
-software:
-  - Python
 license: "none"
 code_location: "https://web.math.princeton.edu/~szabo/ComputeHFKv3.zip"
 last_checked: 2026-12-18

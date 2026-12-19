@@ -1,6 +1,6 @@
 ---
 id: sas-orthogonal-arrays-kuhfeld
-location: "https://support.sas.com/techsup/technote/ts723.html"
+location: "https://support.sas.com/techsup/technote/ts723b.pdf"
 title: "Orthogonal Arrays (SAS technical paper TS-723)"
 area:
   - combinatorics

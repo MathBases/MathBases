@@ -1,6 +1,6 @@
 ---
 id: gorenstein-fano-threefolds-picard-number-one
-location: "https://doi.org/10.5281/zenodo.7298788"
+location: "https://doi.org/10.5281/zenodo.7298787"
 title: "On Gorenstein Fano threefolds with an action of a two-dimensional torus (database)"
 area:
   - algebraic geometry

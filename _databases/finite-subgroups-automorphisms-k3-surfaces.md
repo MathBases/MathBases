@@ -1,6 +1,6 @@
 ---
 id: finite-subgroups-automorphisms-k3-surfaces
-location: "https://doi.org/10.5281/zenodo.6544475"
+location: "https://doi.org/10.5281/zenodo.5781335"
 title: "Finite subgroups of automorphisms of K3 surfaces"
 area:
   - algebraic geometry

@@ -39,7 +39,7 @@ badges:
 Test instances for the travelling salesman problem, all in TSPLIB format, offered as a complement to
 TSPLIB:
 
-- National TSPs: 25 instances drawn from the World TSP, from 29 cities (Western Sahara) to 71,009
+- National TSPs: 27 instances drawn from the World TSP, from 29 cities (Western Sahara) to 71,009
   (China), each with the point set, the best tour and its gap to optimality, and a computation log;
 - VLSI TSPs: 102 instances from 131 to 744,710 cities, provided by Andre Rohe from VLSI data of the
   Bonn institute for discrete mathematics, also downloadable as one archive, with a solution summary;

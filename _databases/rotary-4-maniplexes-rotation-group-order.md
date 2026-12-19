@@ -1,6 +1,6 @@
 ---
 id: rotary-4-maniplexes-rotation-group-order
-location: "https://doi.org/10.5281/zenodo.21109763"
+location: "https://doi.org/10.5281/zenodo.19323532"
 title: "Rotary 4-maniplexes with rotation group of order at most 5000"
 area:
   - combinatorics

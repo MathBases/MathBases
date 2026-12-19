@@ -1,6 +1,6 @@
 ---
 id: imaginary-quadratic-fields-class-number-most
-location: "https://doi.org/10.5281/zenodo.23546913"
+location: "https://doi.org/10.5281/zenodo.23251366"
 title: "Programs and data for \"Imaginary quadratic fields of class number at most 3000\""
 area:
   - number theory

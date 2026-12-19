@@ -1,6 +1,6 @@
 ---
 id: automorphism-groups-certain-enriques-surfaces
-location: "https://doi.org/10.5281/zenodo.4327019"
+location: "https://doi.org/10.5281/zenodo.4327018"
 title: "Automorphism groups of certain Enriques surfaces: computational data"
 area:
   - algebraic geometry

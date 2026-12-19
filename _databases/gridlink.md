@@ -1,6 +1,6 @@
 ---
 id: gridlink
-location: "https://www.math.uic.edu/~culler/gridlink/"
+location: "https://homepages.math.uic.edu/~culler/gridlink/"
 title: Gridlink
 area:
   - geometric topology
@@ -15,7 +15,7 @@ access:
 software:
   - Python
 license: "GPL-2.0-or-later"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 short_description: "A Python program for manipulating rectangular (grid) diagrams of knots and links, with Dynnikov's elementary moves and computation of knot Floer homology."
 authors:
   - name: Marc Culler

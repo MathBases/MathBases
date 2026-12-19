@@ -1,6 +1,6 @@
 ---
 id: laman-numbers-all-laman-graphs-most
-location: "https://doi.org/10.5281/zenodo.1245517"
+location: "https://doi.org/10.5281/zenodo.1245516"
 title: "The number of realizations of all Laman graphs with at most 12 vertices"
 area:
   - combinatorics

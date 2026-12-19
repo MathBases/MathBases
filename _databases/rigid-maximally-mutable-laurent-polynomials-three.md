@@ -1,6 +1,6 @@
 ---
 id: rigid-maximally-mutable-laurent-polynomials-three
-location: "https://doi.org/10.5281/zenodo.6636221"
+location: "https://doi.org/10.5281/zenodo.6636220"
 title: "Certain rigid maximally mutable Laurent polynomials in three variables"
 area:
   - algebraic geometry

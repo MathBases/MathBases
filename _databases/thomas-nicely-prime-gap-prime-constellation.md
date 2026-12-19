@@ -1,6 +1,6 @@
 ---
 id: thomas-nicely-prime-gap-prime-constellation
-location: "http://www.trnicely.net/"
+location: "https://web.archive.org/web/20191126213342/http://www.trnicely.net:80/index.html"
 title: "Thomas R. Nicely's tables of prime gaps, prime constellations and Brun's constants"
 area:
   - number theory
@@ -57,5 +57,6 @@ Thomas R. Nicely's site of results in computational number theory, last updated 
   complete list `allgaps.dat` (9 MB) of known first and first known occurrence gaps, one per line
 - pseudoprimes of the GNU GMP primality test, code for the Baillie-PSW test and for computing pi(x)
 
-The computations used GNU C code distributed over personal computers. Wayback Machine captures from 2025
-no longer show the original site; the capture of November 2019 holds it.
+The computations used GNU C code distributed over personal computers. The domain trnicely.net now serves
+unrelated commercial content, so the location points at the Wayback Machine capture of November 2019, the
+last to hold the original site.

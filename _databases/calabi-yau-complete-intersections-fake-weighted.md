@@ -1,6 +1,6 @@
 ---
 id: calabi-yau-complete-intersections-fake-weighted
-location: "https://doi.org/10.5281/zenodo.18496874"
+location: "https://doi.org/10.5281/zenodo.18496873"
 title: "Calabi-Yau Complete Intersections in fake weighted projective spaces"
 area:
   - algebraic geometry

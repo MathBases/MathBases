@@ -1,6 +1,6 @@
 ---
 id: quiver-flag-zero-loci-fano-fourfolds
-location: "https://doi.org/10.5281/zenodo.17742467"
+location: "https://doi.org/10.5281/zenodo.17742466"
 title: "On the geometry of some quiver zero loci Fano fourfolds: ancillary files"
 area:
   - algebraic geometry

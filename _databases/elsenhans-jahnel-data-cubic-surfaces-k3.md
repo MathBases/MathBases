@@ -1,6 +1,6 @@
 ---
 id: elsenhans-jahnel-data-cubic-surfaces-k3
-location: "http://www.uni-math.gwdg.de/jahnel/linkstopapers.html"
+location: "https://wwwuser.gwdguser.de/~jjahnel/linkstopapers.html"
 title: "Elsenhans-Jahnel data on cubic surfaces, K3 surfaces and sums of three cubes"
 area:
   - algebraic geometry
@@ -17,10 +17,9 @@ format:
   - plain text
   - Magma
 license: "none"
-accessible: false
 mirrors:
   - "http://web.archive.org/web/20221006043506/http://www.uni-math.gwdg.de/jahnel/linkstopapers.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-18
 completeness: >
   Sums of three cubes: the 14288 essentially different integer vectors (a,b,c) found in 2006/07 with
   0 < a^3+b^3+c^3 < 1000, excluding values that are a cube or twice a cube; 14 values below 1000
@@ -52,8 +51,8 @@ badges:
 ---
 
 The research page (in German) of Jörg Jahnel at Göttingen, which offered data files and Magma code alongside
-the papers of Andreas-Stephan Elsenhans and Jahnel. The Göttingen server no longer answers; the page and most
-of the linked files survive in the Internet Archive.
+the papers of Andreas-Stephan Elsenhans and Jahnel. The page has moved from the old Göttingen mathematics
+server to the GWDG user server; an archived copy of the old address is listed under mirrors.
 
 - Cubic surfaces: explicit cubic surfaces over Q realising each of the 350 conjugacy classes of subgroups of
   W(E6) as the Galois group acting on the 27 lines, split into lists by what the subgroup stabilises (a six, a

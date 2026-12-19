@@ -32,12 +32,9 @@ format:
 version: "0.1.0"
 version_date: 2025-09-01
 authors:
-  - name: "Thomas Bloom"
-    homepage: "http://www.thomasbloom.org"
-    orcid: "https://orcid.org/0000-0002-2454-4008"
-  - name: "Terence Tao"
-    homepage: "https://www.math.ucla.edu/~tao/"
-    orcid: "https://orcid.org/0000-0002-0140-7641"
+  - name: "Erdős problems database contributors"
+    type: organization
+    homepage: "https://github.com/teorth/erdosproblems"
 tags:
   - "open problems"
   - "conjectures"

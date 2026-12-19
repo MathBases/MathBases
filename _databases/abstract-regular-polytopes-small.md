@@ -6,7 +6,7 @@ authors:
   orcid: "https://orcid.org/0000-0002-4439-502X"
 id: abstract-regular-polytopes-small
 location: "https://leemans.dimitri.web.ulb.be/polytopes/index.html"
-num_objects: 70295
+num_objects: 70255
 companion_papers:
 - "10.1007/s00010-006-2843-9"
 - "10.1142/S0218196714500052"

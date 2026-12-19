@@ -120,7 +120,7 @@
 
 {%- comment -%} Readable form: names. title. container. publisher, year. links. {%- endcomment -%}
 {%- capture container -%}
-  {%- if c.journal -%}{{ c.journal | escape }}{% if c.volume %} {{ c.volume }}{% endif %}{% if c.issue %}({{ c.issue }}){% endif %}{% if c.start %}, {{ c.start }}{% if c.end %}–{{ c.end }}{% endif %}{% endif %}
+  {%- if c.journal -%}{{ c.journal | escape }}{% if c.volume %} {{ c.volume }}{% endif %}{% if c.issue %}{% if c.volume %}({{ c.issue }}){% else %} ({{ c.issue }}){% endif %}{% endif %}{% if c.start %}, {{ c.start }}{% if c.end %}–{{ c.end }}{% endif %}{% endif %}
   {%- elsif c['collection-title'] -%}In {{ c['collection-title'] | escape }}{% if c.start %}, {{ c.start }}{% if c.end %}–{{ c.end }}{% endif %}{% endif %}
   {%- endif -%}
   {%- if c.version -%}{% if c.journal or c['collection-title'] %}. {% endif %}Version {{ c.version | escape }}{%- endif -%}

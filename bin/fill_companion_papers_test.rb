@@ -20,6 +20,7 @@ class FillCompanionPapersTest < Minitest::Test
     assert_equal 'Gödel and Erdős – on sets', CP.clean('G{\\"o}del and Erd\\H{o}s -- on {sets}')
     assert_raises(CP::RecordError) { CP.clean('A <mml:math>x</mml:math> title') }
     assert_equal 'Bounds for $x<y$ and $z>w$', CP.clean('Bounds for $x<y$ and <i>$z>w$</i>')
+    assert_equal 'John Wiley & Sons, A&B, 5% off', CP.clean('John Wiley \\& Sons, A\\&B, 5\\% off')
   end
 
   def test_record_from_crossref
@@ -88,6 +89,13 @@ class FillCompanionPapersTest < Minitest::Test
     assert_same article, CP.with_book_title('10.1/x', article)
   ensure
     CP.singleton_class.alias_method(:fetch_json, :real_fetch_json)
+  end
+
+  def test_rewrite_multiline_flow_list
+    fm = %(companion_papers: [\n  "0807.0468",\n  "1405.2695"\n]\narea: [algebra]\n)
+    out = CP.rewrite(fm, '1405.2695' => { 'key' => 'b2014', 'arxiv' => '1405.2695' })
+    assert_equal ['0807.0468', { 'key' => 'b2014', 'arxiv' => '1405.2695' }], YAML.safe_load(out)['companion_papers']
+    assert_equal ['algebra'], YAML.safe_load(out)['area']
   end
 
   def test_rewrite_flow_list

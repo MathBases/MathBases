@@ -111,15 +111,14 @@ module CompanionPapers
     s.split(/(\$[^$]*\$)/).map do |part|
       next CGI.unescapeHTML(part) if part.start_with?('$') && part.end_with?('$') && part.size > 1
 
-      part = CGI.unescapeHTML(part.gsub(%r{</?[a-zA-Z][^>]*>}, ''))
+      # Escaped specials take no argument, unlike the accents below.
+      part = CGI.unescapeHTML(part.gsub(%r{</?[a-zA-Z][^>]*>}, '')).gsub(/\\([&%#_])/, '\\1')
       part = part.gsub(/\{?\\([a-zA-Z]{1,2}|[^a-zA-Z\s])(?:\{\s*\\?([a-zA-Z])\s*\}|\s*\\?([a-zA-Z]))?\}?/) do |m|
         cmd, arg = Regexp.last_match(1), Regexp.last_match(2) || Regexp.last_match(3)
         if ACCENTS.key?(cmd) && arg
           (arg + ACCENTS[cmd]).unicode_normalize(:nfc)
         elsif LETTERS.key?(cmd) && m.match?(/\A\{?\\[a-zA-Z]+\s*\}?\z/)
           LETTERS[cmd]
-        elsif cmd == '&'
-          '&'
         else
           m
         end
@@ -258,6 +257,11 @@ module CompanionPapers
   # The lines of the companion_papers block in the front matter `fm`, as [start, stop).
   def block_range(lines)
     start = lines.index { |l| l.match?(/\Acompanion_papers:/) } or return nil
+    # A flow list runs to its closing bracket, which may be on a later line.
+    if lines[start].sub(/\Acompanion_papers:/, '').strip.start_with?('[')
+      close = (start...lines.size).find { |i| lines[i].sub(/\s#.*/, '').include?(']') }
+      return [start, close + 1] if close
+    end
     stop = start + 1
     # A comment at column 0 does not end a YAML list.
     stop += 1 while stop < lines.size && (lines[stop].match?(/\A[ \t#-]/) || lines[stop].strip.empty?)
@@ -294,7 +298,7 @@ module CompanionPapers
         end
       end
     else
-      YAML.safe_load("x: #{inline}")['x'].each do |id|
+      YAML.safe_load("x: #{lines[start...stop].join.delete_prefix('companion_papers:')}")['x'].each do |id|
         out << (filled.key?(id) ? emit(filled[id], 2) : "  - #{id.to_json}\n")
       end
     end

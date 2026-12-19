@@ -544,7 +544,9 @@ td.badge-cell { vertical-align: middle; }
   .bgrid-host--legend { flex-direction: column; align-items: center; gap: 10px; }
   .bgrid-host--legend .bcap { flex: none; width: 100%; max-width: none; padding: 8px 0 0; border-left: 0; border-top: 1px solid #e6dcc9; }
 }
-.bgrid-host--legend .bgrid--full { --bmedal: 56px; }
+.bgrid-host--legend { container-type: inline-size; }
+/* A staggered row of six spans about 6.06 medal widths. */
+.bgrid-host--legend .bgrid--full { --bmedal: min(56px, 100cqi / 6.1); }
 
 .badge-table {
   display: table;

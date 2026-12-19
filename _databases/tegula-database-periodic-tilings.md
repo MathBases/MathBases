@@ -11,6 +11,7 @@ kind: dataset
 compiled_by: computed
 access:
   - download
+license: "GPL-3.0"
 code_location: "https://github.com/odf/julia-dsymbols"
 version: "data-v1"
 version_date: 2026-09-26

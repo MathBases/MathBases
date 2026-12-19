@@ -10,6 +10,7 @@ msc:
   - "11A51"
 kind: tool
 compiled_by: computed
+license: "GPL-3.0"
 code_location: "https://github.com/ashallue/CarmichaelAlgorithms"
 start_date: 2024
 date_added: 2026-12-18

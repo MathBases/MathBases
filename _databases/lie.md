@@ -11,6 +11,7 @@ msc:
 kind: tool
 access:
   - download
+license: "LGPL"
 version: "2.2.2"
 authors:
   - name: Marc van Leeuwen

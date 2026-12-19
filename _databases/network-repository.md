@@ -17,8 +17,7 @@ access:
 searchable: true
 format:
   - Matrix Market
-license: "other"
-license_note: "All data are licensed under a Creative Commons Attribution-ShareAlike licence; no version is stated."
+license: "CC-BY-SA-4.0"
 num_objects: 6659
 num_datasets: 37
 contact_email: help@networkrepository.com

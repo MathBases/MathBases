@@ -16,6 +16,7 @@ format:
   - plain text
   - PDF
 verification: proven
+license: "GPL-3.0"
 start_date: 2019-04
 last_checked: 2026-12-18
 completeness: >

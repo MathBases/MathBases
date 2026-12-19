@@ -13,6 +13,7 @@ access:
   - download
 format:
   - plain text
+license: "CC-BY-SA-4.0"
 num_objects: 238764310
 completeness: "All elliptic curves y^2 = x^3 + Ax + B over Q with naive height up to 2.7·10^10."
 related:

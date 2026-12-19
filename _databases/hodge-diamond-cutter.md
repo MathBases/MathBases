@@ -11,6 +11,7 @@ kind: tool
 compiled_by: computed
 software:
   - SageMath
+license: "GPL-3.0"
 code_location: "https://github.com/pbelmans/hodge-diamond-cutter"
 doi: 10.5281/zenodo.3893509
 version: "1.2"

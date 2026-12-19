@@ -17,6 +17,7 @@ software:
   - SageMath
 format:
   - plain text
+license: "GPL-2.0"
 related:
   - id: lmfdb
     relation: feeds

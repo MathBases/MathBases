@@ -14,6 +14,7 @@ access:
   - download
 format:
   - plain text
+license: "GPL-2.0"
 code_location: "https://github.com/borkob/git_labs"
 start_date: 2016
 related:

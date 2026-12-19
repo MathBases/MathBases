@@ -16,6 +16,7 @@ software:
   - SageMath
 format:
   - CSV
+license: "GPL-3.0"
 num_objects: 22400
 num_datasets: 2
 size: 17560364

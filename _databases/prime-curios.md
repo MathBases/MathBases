@@ -16,6 +16,7 @@ access:
 searchable: true
 format:
   - HTML
+license: "GPL-3.0"
 num_objects: 27433
 related:
   - id: prime-pages

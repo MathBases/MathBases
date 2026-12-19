@@ -17,6 +17,7 @@ software:
   - GAP
 format:
   - GAP
+license: "GPL-3.0"
 code_location: "https://github.com/vendramin/L"
 doi: 10.5281/zenodo.6630228
 version: "v1.0.0"

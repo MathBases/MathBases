@@ -18,6 +18,7 @@ access:
   - download
 format:
   - plain text
+license: "LGPL"
 num_datasets: 158
 last_checked: 2026-12-18
 short_description: "An index of 158 small dataset directories for testing numerical software: quadrature rules, sparse grids, quasi-random sequences, meshes, optimization test problems and assorted data."

@@ -15,6 +15,7 @@ access:
   - download
 format:
   - plain text
+license: "GPL-3.0"
 num_objects: 66158
 related:
   - id: lmfdb

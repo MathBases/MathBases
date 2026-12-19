@@ -20,6 +20,7 @@ software:
 format:
   - JSON
   - PDF
+license: "LGPL-3.0"
 num_objects: 182
 code_location: "https://github.com/oscar-system/GenericDecMats.jl"
 version: "0.1.4"

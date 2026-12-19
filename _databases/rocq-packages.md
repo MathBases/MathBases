@@ -15,6 +15,7 @@ access:
 searchable: true
 software:
   - Rocq
+license: "LGPL-2.1"
 num_objects: 614
 code_location: "https://github.com/rocq-prover/opam"
 last_checked: 2026-12-18

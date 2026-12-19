@@ -18,6 +18,7 @@ software:
   - GAP
 format:
   - GAP
+license: "GPL-3.0"
 code_location: "https://github.com/vendramin/roots"
 doi: 10.5281/zenodo.15554003
 version: "1.0.0"

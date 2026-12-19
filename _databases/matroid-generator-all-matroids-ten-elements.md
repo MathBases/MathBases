@@ -9,6 +9,7 @@ msc:
   - "68R05"
 kind: tool
 compiled_by: computed
+license: "GPL-3.0"
 code_location: "https://github.com/gmou3/matroid-generator"
 start_date: 2025
 last_checked: 2026-12-18

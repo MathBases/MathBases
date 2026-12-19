@@ -16,6 +16,7 @@ software:
   - GAP
 format:
   - GAP
+license: "GPL-3.0"
 code_location: "https://github.com/gap-packages/YangBaxter"
 mirrors:
   - "https://doi.org/10.5281/zenodo.2573572"

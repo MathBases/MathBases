@@ -16,6 +16,7 @@ software:
   - PARI/GP
 format:
   - PARI/GP
+license: "GPL"
 version: "1.3.8"
 version_date: 2018-07
 start_date: 2001

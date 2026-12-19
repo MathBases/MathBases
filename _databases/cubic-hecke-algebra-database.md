@@ -19,6 +19,7 @@ software:
   - Python
 format:
   - Python
+license: "GPL-3.0"
 mirrors:
   - "https://github.com/soehms/database_cubic_hecke"
   - "https://pypi.org/project/database-cubic-hecke/"

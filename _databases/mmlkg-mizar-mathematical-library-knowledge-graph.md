@@ -17,6 +17,7 @@ format:
   - CSV
   - XML
   - RDF
+license: "CC-BY-4.0"
 size: 2273474625
 is_compressed: true
 start_date: 2023

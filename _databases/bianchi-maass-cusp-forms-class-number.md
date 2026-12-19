@@ -17,6 +17,7 @@ software:
 format:
   - plain text
 verification: heuristic
+license: "GPL-3.0"
 num_objects: 812
 num_datasets: 4
 start_date: 2024

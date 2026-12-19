@@ -14,6 +14,7 @@ audience:
   - recreational
 access:
   - download
+license: "GPL-3.0"
 code_location: "https://github.com/p-e-w/sequencer"
 version: "1.5.0"
 version_date: 2015-03-07

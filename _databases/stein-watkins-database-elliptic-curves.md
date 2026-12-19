@@ -17,6 +17,7 @@ software:
   - SageMath
 format:
   - plain text
+license: "CC-BY-SA-4.0"
 num_objects: 148303431
 completeness: "136,924,520 curves of conductor up to 10^8 and 11,378,911 curves of prime conductor up to 10^10. Only curves meeting further bounds on the discriminant and coefficients are included, so these ranges are not complete."
 related:

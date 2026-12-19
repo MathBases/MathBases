@@ -19,6 +19,7 @@ format:
   - plain text
   - JSON
   - SageMath
+license: "GPL-3.0"
 code_location: "https://github.com/assaferan/omf5"
 version: "1.0.2"
 version_date: 2023-07-02

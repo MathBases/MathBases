@@ -18,6 +18,7 @@ software:
 format:
   - GAP
 verification: proven
+license: "GPL-3.0"
 num_datasets: 6
 doi: 10.5281/zenodo.5180744
 version: "v1.0.0"

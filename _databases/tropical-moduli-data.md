@@ -16,6 +16,7 @@ software:
   - polymake
 format:
   - plain text
+license: "GPL-3.0"
 size: 52603904
 num_datasets: 3
 code_location: "https://github.com/micjoswig/TropicalModuliData"

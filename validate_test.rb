@@ -285,12 +285,17 @@ class DatabaseEntryValidatorTest < Minitest::Test
                     'sample.md' => entry(extra: citation.sub('key: author', 'key: other')), 'other.md' => entry(id: 'other')
   end
 
-  def test_citable_badge_wants_a_citation
-    ok, out = validate('sample.md' => entry(extra: "badges: [citable]"))
+  def test_book_wants_a_book_citation
+    assert_rejected "'access: book' needs a citation of type book", 'sample.md' => entry(extra: "access: [book]")
+    assert_rejected "'access: book' needs a citation of type book", 'sample.md' => entry(extra: "access: [book]\n#{ARTICLE}")
+    ok, out = validate('sample.md' => entry(extra: "access: [book]\n#{citation(type: 'book', fields: "title: S\n    publisher: P\n    year: 2000")}"))
     assert ok, out
-    assert_includes out, "claims the citable badge but has no 'citation'"
-    ok, out = validate('sample.md' => entry(extra: "badges: [citable2]\n#{ARTICLE}"))
-    assert_includes out, 'claims citable2 but no citation of type data, database or software has a doi'
+  end
+
+  def test_citable_badge_wants_a_citation
+    assert_rejected "claims the citable badge but has no 'citation'", 'sample.md' => entry(extra: "badges: [citable]")
+    assert_rejected 'claims citable2 but no citation of type data, database or software has a doi',
+                    'sample.md' => entry(extra: "badges: [citable2]\n#{ARTICLE}")
     ok, out = validate('sample.md' => entry(extra: "badges: [citable2]\n#{citation(fields: "title: S\n    doi: 10.5281/zenodo.1")}"))
     refute_includes out, 'Warnings', out
   end
@@ -302,7 +307,7 @@ class DatabaseEntryValidatorTest < Minitest::Test
   end
 
   def test_badges
-    ok, out = validate('sample.md' => entry(extra: 'badges: [citable, schema3, has_code1]'))
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable, schema3, has_code1]\n#{citation}"))
     assert ok, out
     assert_rejected "'badges' must be a list", 'sample.md' => entry(extra: 'badges: citable')
     assert_rejected "invalid badge 'shiny'", 'sample.md' => entry(extra: 'badges: [shiny]')
@@ -315,7 +320,8 @@ class DatabaseEntryValidatorTest < Minitest::Test
   end
 
   def test_badge_evidence
-    ok, out = validate('sample.md' => entry(extra: "badges: [citable2, schema]\nbadge_evidence:\n  citable: \"DOI on https://example.org/cite\""))
+    data_doi = citation(fields: "title: S\n    doi: 10.5281/zenodo.1")
+    ok, out = validate('sample.md' => entry(extra: "badges: [citable2, schema]\nbadge_evidence:\n  citable: \"DOI on https://example.org/cite\"\n#{data_doi}"))
     assert ok, out
     assert_rejected "'badge_evidence' must map badge keys to text",
                     'sample.md' => entry(extra: "badges: [citable]\nbadge_evidence: [citable]")

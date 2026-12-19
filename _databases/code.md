@@ -36,6 +36,15 @@ completeness: "Bounds on the minimum distance of linear [n,k,d] codes over GF(q)
 contact_email: "codes@codetables.de"
 references:
 - isbn: 0444814728
+citation:
+  - key: codetables
+    type: database
+    authors:
+      - family-names: Grassl
+        given-names: Markus
+    title: Bounds on the minimum distance of linear codes and quantum codes
+    year: 2007
+    url: "http://www.codetables.de"
 badges:
 - citable
 - has_labels2

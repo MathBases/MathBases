@@ -38,6 +38,16 @@ tags:
 - "LJCR"
 - "covering number"
 - "Turán systems"
+citation:
+  - key: lajollacoverings
+    type: data
+    authors:
+      - family-names: Gordon
+        given-names: Daniel
+    title: La Jolla Coverings Repository
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.10779736
 badges:
 - citable3
 - versioned2

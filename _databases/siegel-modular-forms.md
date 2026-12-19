@@ -50,6 +50,22 @@ completeness: "Level 1 degree 2 data covers weights k >= 3 with j + 2k <= 100: t
 references:
   - arxiv: "1310.2508"
   - arxiv: "2309.04388"
+citation:
+  - key: siegelmodularforms
+    type: database
+    authors:
+      - family-names: Bergström
+        given-names: Jonas
+      - family-names: Cléry
+        given-names: Fabien
+      - family-names: Faber
+        given-names: Carel
+      - family-names: Geer
+        given-names: Gerard
+        name-particle: van der
+    title: Siegel Modular Forms of Degree Two and Three
+    year: 2017
+    url: "http://smf.compositio.nl"
 badges:
 - citable
 - has_labels

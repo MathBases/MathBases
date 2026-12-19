@@ -19,6 +19,18 @@ license: CC-BY-4.0
 access:
 - download
 completeness: "A minimal resolution of the mod 2 Steenrod algebra in the range 0 <= s <= 128, 0 <= t <= 184, with chain maps for each cocycle in that range and for Sq^0. Nothing outside this range is covered."
+citation:
+  - key: bruner2021cohomology
+    type: data
+    authors:
+      - family-names: Bruner
+        given-names: Robert
+      - family-names: Rognes
+        given-names: John
+    title: The cohomology of the mod 2 Steenrod algebra
+    publisher: NIRD Research Data Archive
+    year: 2021
+    doi: "10.11582/2021.00077"
 badges:
 - citable2
 - versioned

@@ -49,6 +49,21 @@ companion_papers:
 - "1405.2695"
 - "10.1080/10586458.1994.10504296"
 completeness: "Complete for all prime knots up to 19 crossings, virtual knots up to 6 crossings, minimal triangulations of closed orientable prime manifolds up to 11 tetrahedra, closed non-orientable P2-irreducible up to 11, and cusped hyperbolic up to 9; the closed hyperbolic and knot/link complement censuses are not complete."
+citation:
+  - key: burton2020knots
+    type: conference-paper
+    authors:
+      - family-names: Burton
+        given-names: Benjamin A.
+    title: The Next 350 Million Knots
+    collection-title: 36th International Symposium on Computational Geometry (SoCG 2020)
+    volume: 164
+    start: "25:1"
+    end: "25:17"
+    publisher: Schloss Dagstuhl – Leibniz-Zentrum für Informatik
+    year: 2020
+    doi: 10.4230/LIPIcs.SoCG.2020.25
+    notes: Leibniz International Proceedings in Informatics
 badges:
 - citable
 - has_labels

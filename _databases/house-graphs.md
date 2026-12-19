@@ -42,6 +42,24 @@ companion_papers:
 - "1204.3549"
 references:
 - doi: 10.1007/978-3-032-38214-6_7
+citation:
+  - key: coolsaet2023house
+    type: article
+    authors:
+      - family-names: Coolsaet
+        given-names: Kris
+      - family-names: "D'hondt"
+        given-names: Sven
+      - family-names: Goedgebeur
+        given-names: Jan
+    title: "House of Graphs 2.0: A database of interesting graphs and more"
+    journal: Discrete Applied Mathematics
+    volume: 325
+    start: 97
+    end: 107
+    year: 2023
+    doi: 10.1016/j.dam.2022.10.013
+    arxiv: "2210.17253"
 badges:
 - citable
 - has_labels2

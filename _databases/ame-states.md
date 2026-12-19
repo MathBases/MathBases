@@ -27,6 +27,35 @@ tags:
 - "quantum codes"
 - "multipartite entanglement"
 - "qudits"
+citation:
+  - key: amestates
+    type: database
+    authors:
+      - family-names: Huber
+        given-names: Felix
+      - family-names: Wyderka
+        given-names: Nikolai
+    title: Table of AME states
+    url: "https://huberfe.github.io/ame"
+  - key: huber2018bounds
+    type: article
+    authors:
+      - family-names: Huber
+        given-names: Felix
+      - family-names: Eltschka
+        given-names: Christopher
+      - family-names: Siewert
+        given-names: Jens
+      - family-names: Gühne
+        given-names: Otfried
+    title: Bounds on absolutely maximally entangled states from shadow inequalities, and the quantum MacWilliams identity
+    journal: "Journal of Physics A: Mathematical and Theoretical"
+    volume: 51
+    issue: 17
+    start: 175301
+    year: 2018
+    doi: 10.1088/1751-8121/aaade5
+    arxiv: "1708.06298"
 badges:
 - citable
 - content_documentation

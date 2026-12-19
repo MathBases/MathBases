@@ -124,6 +124,10 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert ok, out
     assert_rejected "license 'none' contradicts the has_license badge",
                     'sample.md' => entry(extra: "license: none\nbadges: [has_license]")
+    ok, out = validate('sample.md' => entry(extra: "license: GPL-3.0\nbadges: [has_license]"))
+    assert ok, out
+    assert_rejected "license 'GPL-3.0' lacks the version or variant SPDX requires",
+                    'sample.md' => entry(extra: "license: GPL-3.0\nbadges: [has_license2]")
   end
 
   def test_license_vocabulary_is_spdx

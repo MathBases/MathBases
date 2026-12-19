@@ -46,7 +46,7 @@ badges:
   - versioned
   - downloadable2
   - cas_connection2
-  - has_license2
+  - has_license
   - provenance3
   - collaborative
 ---

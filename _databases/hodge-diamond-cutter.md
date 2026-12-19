@@ -39,7 +39,7 @@ badges:
   - citable3
   - versioned
   - cas_connection2
-  - has_license2
+  - has_license
   - has_code3
   - content_documentation2
   - archived2

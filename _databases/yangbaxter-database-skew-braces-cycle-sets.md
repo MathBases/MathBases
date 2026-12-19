@@ -57,7 +57,7 @@ badges:
   - has_labels
   - downloadable2
   - cas_connection3
-  - has_license2
+  - has_license
   - has_code2
   - content_documentation2
   - completeness_guarantee

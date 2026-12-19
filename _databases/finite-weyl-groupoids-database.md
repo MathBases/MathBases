@@ -48,7 +48,7 @@ badges:
   - versioned
   - downloadable2
   - cas_connection
-  - has_license2
+  - has_license
   - has_code2
   - content_documentation
   - archived2

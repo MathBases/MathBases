@@ -41,7 +41,7 @@ tags:
 badges:
   - citable2
   - downloadable2
-  - has_license2
+  - has_license
   - has_code2
   - completeness_guarantee
   - provenance

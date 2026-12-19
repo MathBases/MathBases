@@ -55,9 +55,10 @@ citation:
       - family-names: Hutz
         given-names: Benjamin
     title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
+    version: 1.0.0
     publisher: Zenodo
     year: 2026
-    doi: 10.5281/zenodo.24377331
+    doi: 10.5281/zenodo.24377332
 badges:
 - citable3
 - versioned

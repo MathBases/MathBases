@@ -31,7 +31,19 @@ mirrors:
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "10.1145/3313880.3313881"
+  - key: grabe201920
+    type: article
+    authors:
+      - family-names: Gräbe
+        given-names: Hans-Gert
+    title: "20 Years SymbolicData"
+    year: 2019
+    journal: "ACM Communications in Computer Algebra"
+    volume: 52
+    issue: 3
+    start: 45
+    end: 54
+    doi: "10.1145/3313880.3313881"
 references:
 - doi: 10.1007/978-3-319-42432-3_51
 - doi: 10.1145/2768577.2768578

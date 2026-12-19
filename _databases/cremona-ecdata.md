@@ -42,7 +42,17 @@ tags:
   - "Manin constant"
 completeness: "All elliptic curves over Q of conductor up to 500,000, with every curve in each isogeny class. Above conductor 400,000 optimality is not always determined (some cases rest on Stevens' conjecture) and torsion growth is not computed; integral points are only hoped complete."
 companion_papers:
-  - "10.1007/11792086_2"
+  - key: cremona2006elliptic
+    type: conference-paper
+    authors:
+      - family-names: Cremona
+        given-names: John
+    title: "The Elliptic Curve Database for Conductors to 130000"
+    year: 2006
+    collection-title: "Lecture Notes in Computer Science"
+    start: 11
+    end: 29
+    doi: "10.1007/11792086_2"
 references:
   - isbn: 0521598206
 badges:

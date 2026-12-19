@@ -30,7 +30,14 @@ authors:
     homepage: "https://www.dmgordon.org/"
     orcid: "https://orcid.org/0000-0003-4373-3637"
 companion_papers:
-  - "2212.10630"
+  - key: gordon2022signed
+    type: article
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+    title: "Signed Difference Sets"
+    year: 2022
+    arxiv: "2212.10630"
 references:
   - doi: 10.1007/s10623-024-01389-8
 tags:

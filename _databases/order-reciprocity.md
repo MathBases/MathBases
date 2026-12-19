@@ -30,7 +30,16 @@ msc:
 compiled_by: computed
 completeness: "Each a-b.csv file contains all (a,b)-prime pairs among the primes up to 2*10^8, with 2<=m<=n<=51, computed with the algorithm of Costello and Korpal (2025)."
 companion_papers:
-- "2608.03268"
+  - key: costello2026pairs
+    type: article
+    authors:
+      - family-names: Costello
+        given-names: Craig
+      - family-names: Korpal
+        given-names: Gaurish
+    title: "On pairs of primes with small order reciprocity"
+    year: 2026
+    arxiv: "2608.03268"
 tags:
 - "multiplicative order"
 - "primitive roots"

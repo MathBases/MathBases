@@ -100,8 +100,56 @@ date_added: 2025-06-06
 last_checked: 2026-12-18
 contact_email: "administrador.bcs@ehu.es"
 companion_papers:
-- "10.1524/zkri.2006.221.1.15"
-- "10.1107/S0108767305040286"
+  - key: aroyo2006bilbaoI
+    type: article
+    authors:
+      - family-names: Aroyo
+        given-names: Mois Ilia
+      - family-names: Perez-Mato
+        given-names: Juan Manuel
+      - family-names: Capillas
+        given-names: Cesar
+      - family-names: Kroumova
+        given-names: Eli
+      - family-names: Ivantchev
+        given-names: Svetoslav
+      - family-names: Madariaga
+        given-names: Gotzon
+      - family-names: Kirov
+        given-names: Asen
+      - family-names: Wondratschek
+        given-names: Hans
+    title: "Bilbao Crystallographic Server: I. Databases and crystallographic computing programs"
+    year: 2006
+    month: 1
+    journal: "Zeitschrift für Kristallographie – Crystalline Materials"
+    volume: 221
+    issue: 1
+    start: 15
+    end: 27
+    doi: "10.1524/zkri.2006.221.1.15"
+  - key: aroyo2006bilbaoII
+    type: article
+    authors:
+      - family-names: Aroyo
+        given-names: Mois I.
+      - family-names: Kirov
+        given-names: Asen
+      - family-names: Capillas
+        given-names: Cesar
+      - family-names: Perez-Mato
+        given-names: J. M.
+      - family-names: Wondratschek
+        given-names: Hans
+    title: "Bilbao Crystallographic Server. II. Representations of crystallographic point groups and space groups"
+    year: 2006
+    month: 3
+    journal: "Acta Crystallographica Section A"
+    volume: 62
+    issue: 2
+    start: 115
+    end: 128
+    doi: "10.1107/S0108767305040286"
 references:
 - paper: "M. I. Aroyo, J. M. Perez-Mato, D. Orobengoa, E. Tasci, G. de la Flor, A. Kirov, Crystallography online: Bilbao Crystallographic Server, Bulg. Chem. Commun. 43(2) (2011) 183-197"
 tags:

@@ -39,7 +39,19 @@ authors:
   - name: "Ivan Tiapin"
   - name: "Sergey Serebryakov"
 companion_papers:
-  - "10.1007/s00283-025-10467-1"
+  - key: despeaux2025educational
+    type: article
+    authors:
+      - family-names: Despeaux
+        given-names: Sloan Evans
+    title: "The Educational Times and woollymathematics.com: Gateways to a Dynamic Mathematical Problem-Solving Community from the Past"
+    year: 2025
+    journal: "The Mathematical Intelligencer"
+    volume: 47
+    issue: 4
+    start: 336
+    end: 341
+    doi: "10.1007/s00283-025-10467-1"
 tags:
   - "Educational Times"
   - "Mathematical Questions"

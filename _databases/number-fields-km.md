@@ -24,7 +24,16 @@ searchable: true
 short_description: "Defining polynomials of number fields of degree up to 23 for every transitive Galois group except M23, including fields of minimal discriminant up to degree 7."
 date_added: 2023-12-06
 companion_papers:
-- "math/0102232"
+  - key: klueners2001database
+    type: article
+    authors:
+      - family-names: Klueners
+        given-names: Juergen
+      - family-names: Malle
+        given-names: Gunter
+    title: "A database for field extensions of the rationals"
+    year: 2001
+    arxiv: "math/0102232"
 tags:
 - "Galois groups"
 - "inverse Galois problem"

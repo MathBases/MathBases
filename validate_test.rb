@@ -211,6 +211,19 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected 'must be a quoted arXiv identifier or DOI', 'sample.md' => entry(extra: 'companion_papers: ["2403.16147v0"]')
   end
 
+  def test_companion_paper_records
+    record = ARTICLE.sub('citation:', 'companion_papers:')
+    ok, out = validate('sample.md' => entry(extra: "#{record}  - \"2403.16147\"\n"))
+    assert ok, out
+    assert_rejected 'companion paper 1 of type article needs a year', 'sample.md' => entry(extra: record.sub(/^\s+year: 2006\n/, ''))
+    assert_rejected 'companion paper 1 needs a doi, arxiv or url',
+                    'sample.md' => entry(extra: record.sub(/^\s+doi: .*\n/, ''))
+    # A companion paper and a citation item share keys, as both give BibTeX.
+    other = ARTICLE.sub('doi: 10.1524/zkri.2006.221.1.15', 'doi: 10.1000/1')
+    assert_rejected "citation key 'flor2006tables' is used by sample.md for different works",
+                    'sample.md' => entry(extra: record + other)
+  end
+
   ARTICLE = <<~YAML
     citation:
       - key: flor2006tables

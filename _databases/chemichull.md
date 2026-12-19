@@ -25,8 +25,42 @@ authors:
     email: david.schindl@unifr.ch
     orcid: "https://orcid.org/0000-0002-7009-5530"
 companion_papers:
-  - "2506.19768"
-  - "2511.20249"
+  - key: dusollier2025complete
+    type: article
+    authors:
+      - family-names: Dusollier
+        given-names: Valentin
+      - family-names: Bonte
+        given-names: Sébastien
+      - family-names: Devillez
+        given-names: Gauvain
+      - family-names: Hertz
+        given-names: Alain
+      - family-names: Mélot
+        given-names: Hadrien
+      - family-names: Schindl
+        given-names: David
+    title: "Complete polyhedral description of chemical graphs of maximum degree at most 3"
+    year: 2025
+    arxiv: "2506.19768"
+  - key: bonte2025chemichull
+    type: article
+    authors:
+      - family-names: Bonte
+        given-names: Sébastien
+      - family-names: Devillez
+        given-names: Gauvain
+      - family-names: Dusollier
+        given-names: Valentin
+      - family-names: Hertz
+        given-names: Alain
+      - family-names: Mélot
+        given-names: Hadrien
+      - family-names: Schindl
+        given-names: David
+    title: "ChemicHull: an online tool for determining extremal chemical graphs of maximum degree at most 3 for any degree-based topological indices"
+    year: 2025
+    arxiv: "2511.20249"
 area:
   - combinatorics
 msc:

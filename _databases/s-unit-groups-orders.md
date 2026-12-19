@@ -37,8 +37,28 @@ format:
 - Magma
 license: "none"
 companion_papers:
-- "1407.6234"
-- "1710.01517"
+  - key: braun2014computing
+    type: article
+    authors:
+      - family-names: Braun
+        given-names: Oliver
+      - family-names: Coulangeon
+        given-names: Renaud
+      - family-names: Nebe
+        given-names: Gabriele
+      - family-names: Schoennenbeck
+        given-names: Sebastian
+    title: "Computing in arithmetic groups with Voronoi's algorithm"
+    year: 2014
+    arxiv: "1407.6234"
+  - key: schonnenbeck2017computing
+    type: article
+    authors:
+      - family-names: Schönnenbeck
+        given-names: Sebastian
+    title: "Computing $S$-unit groups of orders"
+    year: 2017
+    arxiv: "1710.01517"
 tags:
 - "quaternion algebras"
 - "division algebras"

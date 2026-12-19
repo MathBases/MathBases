@@ -55,7 +55,14 @@ start_date: 2007
 searchable: true
 num_contributors: 117
 companion_papers:
-- "1511.04289"
+  - key: cremona2015l
+    type: article
+    authors:
+      - family-names: Cremona
+        given-names: John
+    title: "The L-functions and modular forms database project"
+    year: 2015
+    arxiv: "1511.04289"
 tags:
 - "elliptic curves"
 - "number fields"

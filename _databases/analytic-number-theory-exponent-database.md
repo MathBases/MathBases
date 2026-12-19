@@ -17,7 +17,18 @@ authors:
   - name: Andrew Yang
     homepage: "https://www.unsw.edu.au/hdr/andrew-yang"
 companion_papers:
-  - "2501.16779"
+  - key: tao2025exponent
+    type: article
+    authors:
+      - family-names: Tao
+        given-names: Terence
+      - family-names: Trudgian
+        given-names: Tim
+      - family-names: Yang
+        given-names: Andrew
+    title: "New exponent pairs, zero density estimates, and zero additive energy estimates: a systematic approach"
+    year: 2025
+    arxiv: "2501.16779"
 area:
   - number theory
 msc:

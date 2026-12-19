@@ -28,7 +28,19 @@ license: "none"
 start_date: 2006-08
 completeness: "Lists state exact ranges, e.g. all regular orientable maps of genus 2 to 101 (extended to 301) up to isomorphism and duality, non-orientable ones of genus 2 to 202, cubic symmetric graphs up to 10,000 vertices, and regular polytopes up to 2000 flags; some summary lists give no range."
 companion_papers:
-- "10.1016/j.jctb.2008.09.003"
+  - key: conder2009regular
+    type: article
+    authors:
+      - family-names: Conder
+        given-names: Marston D.E.
+    title: "Regular maps and hypermaps of Euler characteristic −1 to −200"
+    year: 2009
+    journal: "Journal of Combinatorial Theory, Series B"
+    volume: 99
+    issue: 2
+    start: 455
+    end: 459
+    doi: "10.1016/j.jctb.2008.09.003"
 references:
 - doi: 10.1006/jctb.2000.2008
 tags:

@@ -20,7 +20,16 @@ authors:
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
     orcid: "https://orcid.org/0000-0002-0469-5431"
 companion_papers:
-  - "2602.17167"
+  - key: gonzalezjimenez2026non
+    type: article
+    authors:
+      - family-names: González-Jiménez
+        given-names: Enrique
+      - family-names: Oyono
+        given-names: Roger
+    title: "Non-hyperelliptic modular curves of genus 3"
+    year: 2026
+    arxiv: "2602.17167"
 tags:
   - modular curves
   - plane quartics

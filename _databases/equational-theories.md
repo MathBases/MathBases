@@ -34,7 +34,81 @@ authors:
     homepage: "https://github.com/Shreyas4991"
     orcid: "https://orcid.org/0000-0002-3993-1596"
 companion_papers:
-  - "2512.07087"
+  - key: bolan2025equational
+    type: article
+    authors:
+      - family-names: Bolan
+        given-names: Matthew
+      - family-names: Breitner
+        given-names: Joachim
+      - family-names: Brox
+        given-names: Jose
+      - family-names: Carlini
+        given-names: Nicholas
+      - family-names: Carneiro
+        given-names: Mario
+      - family-names: Doorn
+        given-names: Floris
+        name-particle: van
+      - family-names: Dvorak
+        given-names: Martin
+      - family-names: Goens
+        given-names: Andrés
+      - family-names: Hill
+        given-names: Aaron
+      - family-names: Husum
+        given-names: Harald
+      - family-names: Mejia
+        given-names: Hernán Ibarra
+      - family-names: Kocsis
+        given-names: Zoltan A.
+      - family-names: Floch
+        given-names: Bruno Le
+      - family-names: Bar-on
+        given-names: Amir Livne
+      - family-names: Luccioli
+        given-names: Lorenzo
+      - family-names: McNeil
+        given-names: Douglas
+      - family-names: Meiburg
+        given-names: Alex
+      - family-names: Monticone
+        given-names: Pietro
+      - family-names: Nielsen
+        given-names: Pace P.
+      - family-names: Osazuwa
+        given-names: Emmanuel Osalotioman
+      - family-names: Paolini
+        given-names: Giovanni
+      - family-names: Petracci
+        given-names: Marco
+      - family-names: Reinke
+        given-names: Bernhard
+      - family-names: Renshaw
+        given-names: David
+      - family-names: Rossel
+        given-names: Marcus
+      - family-names: Roux
+        given-names: Cody
+      - family-names: Scanvic
+        given-names: Jérémy
+      - family-names: Srinivas
+        given-names: Shreyas
+      - family-names: Tadipatri
+        given-names: Anand Rao
+      - family-names: Tao
+        given-names: Terence
+      - family-names: Tsyrklevich
+        given-names: Vlad
+      - family-names: Vaquerizo-Villar
+        given-names: Fernando
+      - family-names: Weber
+        given-names: Daniel
+      - family-names: Zheng
+        given-names: Fan
+    title: "The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale"
+    year: 2025
+    arxiv: "2512.07087"
 area:
   - group theory
 msc:

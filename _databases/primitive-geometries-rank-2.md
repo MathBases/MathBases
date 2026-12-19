@@ -32,7 +32,19 @@ references:
 
 completeness: "Covers the primitive rank-two geometries of the 12 smallest sporadic simple groups (M11 to Ru), computed with the algorithm of the companion paper, with counts per group (13,444 in all)."
 companion_papers:
-- "10.26493/2590-9770.1301.165"
+  - key: leemans2019primitive
+    type: article
+    authors:
+      - family-names: Leemans
+        given-names: Dimitri
+      - family-names: Rodrigues
+        given-names: Bernardo
+    title: "On primitive geometries of rank two"
+    year: 2019
+    journal: "The Art of Discrete and Applied Mathematics"
+    volume: 2
+    issue: 1
+    doi: "10.26493/2590-9770.1301.165"
 tags:
 - "coset geometries"
 - "Mathieu groups"

@@ -89,15 +89,21 @@ classes: index-page
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
                     {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
                     {%- for c in p.companion_papers -%}
-                        {%- assign head = c | slice: 0, 3 -%}
-                        {%- if head == "10." -%}
-                            {%- assign key = "doi:" | append: c | downcase -%}{%- assign href = "https://doi.org/" | append: c -%}{%- assign fallback = "DOI" -%}
-                        {%- else -%}
-                            {%- assign key = "arxiv:" | append: c -%}{%- assign href = "https://arxiv.org/abs/" | append: c -%}{%- assign fallback = "arXiv" -%}
-                        {%- endif -%}
-                        {%- assign ref = site.data.ref_labels[key] -%}
+                        {%- capture href -%}{% include ref_link.html c=c %}{%- endcapture -%}
                         {%- unless forloop.first %}, {% endunless -%}
-                        <a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}</a>
+                        {%- if c.title -%}
+                            {%- assign people = c.authors | default: c.editors -%}
+                            {%- assign shown = people.size -%}
+                            {%- if people.size > 4 or c['et-al'] -%}{%- assign shown = 3 -%}{%- endif -%}
+                            {%- capture tip -%}
+                                {%- for n in people limit: shown -%}{% unless forloop.first %}, {% endunless %}{% if n.name %}{{ n.name }}{% else %}{{ n['given-names'] }} {{ n['name-particle'] }} {{ n['family-names'] }}{% endif %}{%- endfor -%}
+                                {%- if shown < people.size or c['et-al'] %} et al{% endif %}. {{ c.title }}{% if c.year %}. {{ c.year }}{% endif -%}
+                            {%- endcapture -%}
+                            <a href="{{ href }}" target="_blank" title="{{ tip | normalize_whitespace | escape }}">{% include ref_label.html c=c %}</a>
+                        {%- else -%}
+                            {%- assign head = c | slice: 0, 3 -%}
+                            <a href="{{ href }}" target="_blank">{% if head == "10." %}DOI{% else %}arXiv{% endif %}</a>
+                        {%- endif -%}
                     {%- endfor -%}
                     ]</span>
                     {%- endif %}

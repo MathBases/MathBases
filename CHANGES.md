@@ -3,6 +3,14 @@
 Changes to the front-matter fields of `_databases` entries (`template.md`,
 `validate.rb`, `_data/facets.yml`), newest first. Dates are ISO 8601.
 
+## 2026-12-19
+
+- `companion_papers` items are records with the fields of a `citation` item, from which the
+  index computes its alpha labels and the entry page its BibTeX. A bare arXiv identifier or
+  DOI is still accepted; `bin/fill_companion_papers.rb`, run by a workflow after each merge,
+  turns it into a record in a pull request. `bin/gen_ref_labels.rb` and
+  `_data/ref_labels.yml` are gone.
+
 ## 2026-12-18
 
 - Replaced `cite` with `citation`, which spells out each reference with CITATION.cff's field

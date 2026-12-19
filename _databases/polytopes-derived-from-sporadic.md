@@ -40,7 +40,19 @@ related:
   relation: "overlaps"
 completeness: "Regular polytopes with automorphism group one of the twelve smallest sporadic simple groups, M11 to the Held group, with counts per group; the page does not state a completeness claim."
 companion_papers:
-- "10.55016/ojs/cdm.v5i2.61945"
+  - key: hartley2010polytopes
+    type: article
+    authors:
+      - family-names: Hartley
+        given-names: Michael Ian
+      - family-names: Hulpke
+        given-names: Alexander
+    title: "Polytopes derived from sporadic simple groups"
+    year: 2010
+    journal: "Contributions to Discrete Mathematics"
+    volume: 5
+    issue: 2
+    doi: "10.55016/ojs/cdm.v5i2.61945"
 badges:
 - downloadable2
 - cas_connection

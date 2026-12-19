@@ -24,7 +24,16 @@ authors:
     orcid: "https://orcid.org/0000-0002-8888-6218"
   - name: Amir Ghadermarzi
 companion_papers:
-  - "1311.7077"
+  - key: bennett2013mordell
+    type: article
+    authors:
+      - family-names: Bennett
+        given-names: Michael A.
+      - family-names: Ghadermarzi
+        given-names: Amir
+    title: "Mordell's equation : a classical approach"
+    year: 2013
+    arxiv: "1311.7077"
 tags:
   - integral points
   - elliptic curves

@@ -15,7 +15,16 @@ authors:
   homepage: https://www.cs.rit.edu/~spr/
   orcid: "https://orcid.org/0000-0002-1470-5517"
 companion_papers:
-- "10.37236/21"
+  - key: radziszowski2011small
+    type: article
+    authors:
+      - family-names: Radziszowski
+        given-names: Stanisław
+    title: "Small Ramsey Numbers"
+    year: 2011
+    journal: "The Electronic Journal of Combinatorics"
+    volume: 1000
+    doi: "10.37236/21"
 area:
 - combinatorics
 msc:

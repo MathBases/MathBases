@@ -26,7 +26,18 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "1301.5672"
+  - key: bruinier2013class
+    type: article
+    authors:
+      - family-names: Bruinier
+        given-names: Jan Hendrik
+      - family-names: Ono
+        given-names: Ken
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Class polynomials for nonholomorphic modular functions"
+    year: 2013
+    arxiv: "1301.5672"
 tags:
   - modular forms
   - "partition numbers"

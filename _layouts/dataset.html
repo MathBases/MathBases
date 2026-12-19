@@ -155,12 +155,18 @@ layout: single
 {%- if page.companion_papers.size > 0 -%}
   <section class="ds-section">
     <h2 class="ds-h">Companion papers</h2>
-    <ul class="ds-references">
-      {%- for c in page.companion_papers -%}
+    {%- comment -%} cite_item.html reads lb, rb and months; cite.html's script makes its copy buttons work. {%- endcomment -%}
+    {%- assign lb = "{" -%}
+    {%- assign rb = "}" -%}
+    {%- assign months = "jan,feb,mar,apr,may,jun,jul,aug,sep,oct,nov,dec" | split: "," -%}
+    {%- for c in page.companion_papers -%}
+      {%- if c.title -%}
+        {% include cite_item.html c=c %}
+      {%- else -%}
         {%- assign head = c | slice: 0, 3 -%}
-        <li>{% if head == "10." %}<a href="https://doi.org/{{ c }}">doi:{{ c }}</a>{% else %}<a href="https://arxiv.org/abs/{{ c }}">arXiv:{{ c }}</a>{% endif %}</li>
-      {%- endfor -%}
-    </ul>
+        <p class="ds-cite-ref">{% if head == "10." %}<a href="https://doi.org/{{ c }}">doi:{{ c }}</a>{% else %}<a href="https://arxiv.org/abs/{{ c }}">arXiv:{{ c }}</a>{% endif %}</p>
+      {%- endif -%}
+    {%- endfor -%}
   </section>
 {%- endif -%}
 

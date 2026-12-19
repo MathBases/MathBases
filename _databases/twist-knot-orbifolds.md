@@ -23,7 +23,16 @@ authors:
     homepage: "https://nmd.web.illinois.edu/"
     orcid: "https://orcid.org/0000-0002-9152-6598"
 companion_papers:
-  - "math/0508271"
+  - key: calegari2005automorphic
+    type: article
+    authors:
+      - family-names: Calegari
+        given-names: Frank
+      - family-names: Dunfield
+        given-names: Nathan M
+    title: "Automorphic forms and rational homology 3–spheres"
+    year: 2005
+    arxiv: "math/0508271"
 tags:
   - 3-manifolds
   - "rational homology 3-spheres"

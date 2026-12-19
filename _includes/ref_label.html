@@ -1,0 +1,16 @@
+{%- comment -%}
+  The alpha.bst label of a companion paper record (include.c): three letters of a sole
+  author's surname, the initials of two to four, three initials and "+" for more; then the year.
+{%- endcomment -%}
+{%- assign rl_people = include.c.authors | default: include.c.editors -%}
+{%- assign rl_n = rl_people.size -%}
+{%- if include.c['et-al'] and rl_n < 5 -%}{%- assign rl_n = 5 -%}{%- endif -%}
+{%- assign rl_yy = include.c.year | modulo: 100 -%}
+{%- for rl_p in rl_people -%}
+  {%- assign rl_surname = rl_p.name | default: rl_p['family-names'] -%}
+  {%- if rl_n == 1 -%}{{ rl_surname | slice: 0, 3 }}
+  {%- elsif rl_n < 5 or forloop.index < 4 -%}{{ rl_surname | slice: 0 }}
+  {%- endif -%}
+{%- endfor -%}
+{%- if rl_n > 4 -%}+{%- endif -%}
+{%- if include.c.year -%}{% if rl_yy < 10 %}0{% endif %}{{ rl_yy }}{%- endif -%}

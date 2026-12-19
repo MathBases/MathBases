@@ -19,7 +19,16 @@ format:
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "1608.04158"
+  - key: wilson2016recipes
+    type: article
+    authors:
+      - family-names: Wilson
+        given-names: Steve
+      - family-names: Potočnik
+        given-names: Primož
+    title: "Recipes for Edge-Transitive Tetravalent Graphs"
+    year: 2016
+    arxiv: "1608.04158"
 area:
 - combinatorics
 compiled_by: computed

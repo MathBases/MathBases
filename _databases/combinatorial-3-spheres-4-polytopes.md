@@ -30,8 +30,22 @@ authors:
   - name: Moritz Firsching
     homepage: "https://firsching.ch/"
 companion_papers:
-  - "1803.05205"
-  - "1508.02531"
+  - key: firsching2018complete
+    type: article
+    authors:
+      - family-names: Firsching
+        given-names: Moritz
+    title: "The complete enumeration of 4-polytopes and 3-spheres with nine vertices"
+    year: 2018
+    arxiv: "1803.05205"
+  - key: firsching2015realizability
+    type: article
+    authors:
+      - family-names: Firsching
+        given-names: Moritz
+    title: "Realizability and inscribability for simplicial polytopes via nonlinear optimization"
+    year: 2015
+    arxiv: "1508.02531"
 tags:
   - realizability
   - "inscribability"

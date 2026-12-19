@@ -19,7 +19,22 @@ authors:
 - name: Yordanka Kovacheva
 - name: Colin White
 companion_papers:
-- "1312.0491"
+  - key: benedetto2013small
+    type: article
+    authors:
+      - family-names: Benedetto
+        given-names: Robert L.
+      - family-names: Chen
+        given-names: Ruqian
+      - family-names: Hyde
+        given-names: Trevor
+      - family-names: Kovacheva
+        given-names: Yordanka
+      - family-names: White
+        given-names: Colin
+    title: "Small dynamical heights for quadratic polynomials and rational functions"
+    year: 2013
+    arxiv: "1312.0491"
 area:
 - dynamical systems
 - number theory

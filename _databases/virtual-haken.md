@@ -25,7 +25,16 @@ authors:
     orcid: "https://orcid.org/0000-0002-9152-6598"
   - name: Bill Thurston
 companion_papers:
-  - "math/0209214"
+  - key: dunfield2002virtual
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M
+      - family-names: Thurston
+        given-names: William P
+    title: "The virtual Haken conjecture: Experiments and examples"
+    year: 2002
+    arxiv: "math/0209214"
 tags:
   - 3-manifolds
   - covers

@@ -26,9 +26,47 @@ version_date: 2026-07-10
 changelog: "https://github.com/pbelmans/fanography/releases"
 completeness: "Covers the 105 deformation families of smooth Fano 3-folds over C from the classification of Iskovskikh (Picard rank 1) and Mori-Mukai (Picard rank at least 2); the site makes no completeness statement and warns that typos or mistakes may remain."
 companion_papers:
-- "10.1070/IM1977v011n03ABEH001733"
-- "10.1070/IM1978v012n03ABEH001994"
-- "10.1007/BF01170131"
+  - key: iskovskih1977fano
+    type: article
+    authors:
+      - family-names: Iskovskih
+        given-names: V. A.
+    title: "Fano 3-folds. I"
+    year: 1977
+    journal: "Mathematics of the USSR-Izvestiya"
+    volume: 11
+    issue: 3
+    start: 485
+    end: 527
+    doi: "10.1070/IM1977v011n03ABEH001733"
+  - key: iskovskih1978fano
+    type: article
+    authors:
+      - family-names: Iskovskih
+        given-names: V. A.
+    title: "Fano 3-folds. II"
+    year: 1978
+    journal: "Mathematics of the USSR-Izvestiya"
+    volume: 12
+    issue: 3
+    start: 469
+    end: 506
+    doi: "10.1070/IM1978v012n03ABEH001994"
+  - key: mori1981classification
+    type: article
+    authors:
+      - family-names: Mori
+        given-names: Shigefumi
+      - family-names: Mukai
+        given-names: Shigeru
+    title: "Classification of Fano 3-folds with $B_2 \\geq 2$"
+    year: 1981
+    journal: "Manuscripta Mathematica"
+    volume: 36
+    issue: 2
+    start: 147
+    end: 162
+    doi: "10.1007/BF01170131"
 references:
 - doi: 10.1007/s00229-002-0336-2
 - mr: 1668575

@@ -32,7 +32,18 @@ authors:
   - name: Dustin G. Mixon
     homepage: "https://people.math.osu.edu/mixon.23/"
 companion_papers:
-  - "1907.07848"
+  - key: jasper2019game
+    type: article
+    authors:
+      - family-names: Jasper
+        given-names: John
+      - family-names: King
+        given-names: Emily J.
+      - family-names: Mixon
+        given-names: Dustin G.
+    title: "Game of Sloanes: Best known packings in complex projective space"
+    year: 2019
+    arxiv: "1907.07848"
 completeness: "Best submitted packings of n lines in C^d for 2 <= d <= 7 and d+2 <= n <= 49, plus some sporadic cases; entries are marked provably or conjecturally optimal where known, and the table is not claimed to be optimal or complete."
 tags:
   - "Grassmannian frames"

@@ -22,7 +22,18 @@ authors:
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
     orcid: "https://orcid.org/0000-0002-0469-5431"
 companion_papers:
-  - "2602.11766"
+  - key: gonzalezjimenez2026computations
+    type: article
+    authors:
+      - family-names: González-Jiménez
+        given-names: Enrique
+      - family-names: González
+        given-names: Josep
+      - family-names: Guàrdia
+        given-names: Jordi
+    title: "Computations on Modular Jacobian Surfaces"
+    year: 2026
+    arxiv: "2602.11766"
 tags:
   - modular abelian surfaces
   - "newforms"

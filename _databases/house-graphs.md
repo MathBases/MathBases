@@ -38,8 +38,32 @@ msc:
 license: "none"
 contact_email: info@houseofgraphs.org
 companion_papers:
-- "2210.17253"
-- "1204.3549"
+  - key: coolsaet2022house
+    type: article
+    authors:
+      - family-names: Coolsaet
+        given-names: Kris
+      - family-names: D'hondt
+        given-names: Sven
+      - family-names: Goedgebeur
+        given-names: Jan
+    title: "House of Graphs 2.0: a database of interesting graphs and more"
+    year: 2022
+    arxiv: "2210.17253"
+  - key: brinkmann2012house
+    type: article
+    authors:
+      - family-names: Brinkmann
+        given-names: Gunnar
+      - family-names: Coolsaet
+        given-names: Kris
+      - family-names: Goedgebeur
+        given-names: Jan
+      - family-names: Melot
+        given-names: Hadrien
+    title: "House of Graphs: a database of interesting graphs"
+    year: 2012
+    arxiv: "1204.3549"
 references:
 - doi: 10.1007/978-3-032-38214-6_7
 badges:

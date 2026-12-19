@@ -37,7 +37,16 @@ last_checked: 2026-12-18
 searchable: false
 short_description: data on the mod 2 Steenrod algebra
 companion_papers:
-- "2109.13117"
+  - key: bruner2021cohomology
+    type: article
+    authors:
+      - family-names: Bruner
+        given-names: Robert R.
+      - family-names: Rognes
+        given-names: John
+    title: "The cohomology of the mod 2 Steenrod algebra"
+    year: 2021
+    arxiv: "2109.13117"
 tags:
 - "Ext"
 - "minimal resolution"

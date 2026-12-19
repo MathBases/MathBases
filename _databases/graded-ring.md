@@ -30,7 +30,18 @@ msc:
 changelog: "https://www.grdb.co.uk/Updates"
 completeness: "Covers several classifications of graded rings, including Fano 3-folds searchable by codimension, index and basket; the lists for Fano index above 2 are under construction and provisional. Not claimed to be complete."
 companion_papers:
-- "2201.07178"
+  - key: brown2022kawamata
+    type: article
+    authors:
+      - family-names: Brown
+        given-names: Gavin
+      - family-names: Kasprzyk
+        given-names: Alexander
+      - family-names: Reid
+        given-names: Miles
+    title: "Kawamata boundedness for Fano threefolds and the Graded Ring Database"
+    year: 2022
+    arxiv: "2201.07178"
 references:
 - doi: 10.5281/zenodo.5820338
 tags:

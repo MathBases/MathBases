@@ -32,7 +32,23 @@ date_added: 2023-12-06
 last_checked: 2026-12-18
 completeness: "Contains all chiral polytopes whose automorphism group G is almost simple with S <= G <= Aut(S), where S is a simple group of order less than 1 million in the ATLAS of Finite Groups. Groups outside the ATLAS or with larger socle are not covered."
 companion_papers:
-- "10.26493/1855-3974.204.f8b"
+  - key: hartley2012two
+    type: article
+    authors:
+      - family-names: Hartley
+        given-names: Michael Ian
+      - family-names: Hubard
+        given-names: Isabel
+      - family-names: Leemans
+        given-names: Dimitri
+    title: "Two atlases of abstract chiral polytopes for small groups"
+    year: 2012
+    journal: "Ars Mathematica Contemporanea"
+    volume: 5
+    issue: 2
+    start: 371
+    end: 382
+    doi: "10.26493/1855-3974.204.f8b"
 badges:
 - downloadable
 - content_documentation

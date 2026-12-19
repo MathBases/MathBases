@@ -17,7 +17,14 @@ doi: 10.5281/zenodo.24377331
 date_added: 2026-11-19
 last_checked: 2026-12-18
 companion_papers:
-- "2611.26727"
+  - key: hutz2026dynabase
+    type: article
+    authors:
+      - family-names: Hutz
+        given-names: Benjamin
+    title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
+    year: 2026
+    arxiv: "2611.26727"
 title: "Dynabase: A Database of Extreme Examples in Arithmetic Dynamics"
 short_description: "Examples of arithmetic dynamics on the projective line over number fields, with data on preperiodic graphs, postcritically finite maps, small canonical height ratios, and automorphism groups."
 area:

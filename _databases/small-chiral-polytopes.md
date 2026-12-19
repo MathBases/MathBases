@@ -20,7 +20,23 @@ format:
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "10.26493/1855-3974.204.f8b"
+  - key: hartley2012two
+    type: article
+    authors:
+      - family-names: Hartley
+        given-names: Michael Ian
+      - family-names: Hubard
+        given-names: Isabel
+      - family-names: Leemans
+        given-names: Dimitri
+    title: "Two atlases of abstract chiral polytopes for small groups"
+    year: 2012
+    journal: "Ars Mathematica Contemporanea"
+    volume: 5
+    issue: 2
+    start: 371
+    end: 382
+    doi: "10.26493/1855-3974.204.f8b"
 tags:
 - abstract polytope
 - "regular covers"

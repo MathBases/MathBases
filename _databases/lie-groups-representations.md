@@ -20,8 +20,31 @@ msc:
 license: "none"
 completeness: "Unitary duals are computed by the FPP algorithm for real reductive groups; the split E7 computation is finished (237,641 unitary representations), while for split E8 the 3,075,281 representations found are not yet confirmed to be all. Not claimed to be complete beyond this."
 companion_papers:
-- "0807.3093"
-- "1212.2192"
+  - key: adams2008algorithms
+    type: article
+    authors:
+      - family-names: Adams
+        given-names: Jeffrey
+      - family-names: Cloux
+        given-names: Fokko du
+    title: "Algorithms for Representation Theory of Real Reductive Groups"
+    year: 2008
+    arxiv: "0807.3093"
+  - key: adams2012unitary
+    type: article
+    authors:
+      - family-names: Adams
+        given-names: Jeffrey
+      - family-names: Leeuwen
+        given-names: Marc
+        name-particle: van
+      - family-names: Trapa
+        given-names: Peter
+      - family-names: Vogan
+        given-names: David A.
+    title: "Unitary representations of real reductive groups"
+    year: 2012
+    arxiv: "1212.2192"
 tags:
 - "unitary dual"
 - "real reductive groups"

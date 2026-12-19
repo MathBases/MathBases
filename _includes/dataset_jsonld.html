@@ -53,8 +53,7 @@
   {%- if page.companion_papers.size > 0 %},
   "citation": [
     {%- for c in page.companion_papers -%}
-      {%- assign head = c | slice: 0, 3 -%}
-      {%- if head == "10." %}{% assign link = "https://doi.org/" | append: c %}{% else %}{% assign link = "https://arxiv.org/abs/" | append: c %}{% endif -%}
+      {%- capture link -%}{% include ref_link.html c=c %}{%- endcapture -%}
       {{ link | jsonify }}{% unless forloop.last %}, {% endunless %}
     {%- endfor -%}
   ]{% endif %},

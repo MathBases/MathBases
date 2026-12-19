@@ -32,7 +32,16 @@ format:
 license: "none"
 completeness: "Contains all connected cubic vertex-transitive graphs on at most 1280 vertices, all connected cubic arc-transitive graphs on at most 2048 vertices and all vertex-transitive graphs on at most 31 vertices, as given by the source censuses of Potocnik-Spiga-Verret, Conder and Royle."
 companion_papers:
-- "1812.05921"
+  - key: bercic2018discretezoo
+    type: article
+    authors:
+      - family-names: Berčič
+        given-names: Katja
+      - family-names: Vidali
+        given-names: Janoš
+    title: "DiscreteZOO: a Fingerprint Database of Discrete Objects"
+    year: 2018
+    arxiv: "1812.05921"
 tags:
 - "vertex-transitive graphs"
 - "arc-transitive graphs"

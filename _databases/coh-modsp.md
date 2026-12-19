@@ -25,7 +25,16 @@ authors:
 start_date: 2024
 completeness: "Covers genus 0 n<=22, genus 1 n<=20, genus 2 n<=18, genus 3 n<=11 (unconditional), genus 4 n<=7, genus 5 n<=3 and genus 6 n<=1, each backed by cited theorems; singular cohomology only for genus 2 n<=13, genus 3 n<=11 and genus 4 n<=3."
 companion_papers:
-  - "2207.05130"
+  - key: bergstrom2022cohomology
+    type: article
+    authors:
+      - family-names: Bergström
+        given-names: Jonas
+      - family-names: Faber
+        given-names: Carel
+    title: "Cohomology of moduli spaces via a result of Chenevier and Lannes"
+    year: 2022
+    arxiv: "2207.05130"
 tags:
   - "Euler characteristics"
   - "stable curves"

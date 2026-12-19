@@ -58,9 +58,17 @@ authors: # OPTIONAL, can omit for large projects (in such case can include a sin
   - name: Nameless Undergrad
   - name: The Favorite Database collaboration
     type: organization # OPTIONAL, for a collaboration, team or institution; individual people need no type
-companion_papers: # OPTIONAL, papers the data was produced for, as quoted arXiv identifiers or DOIs
-  # The index labels them alpha-style, e.g. [Ked17]; the build looks up authors and year.
-  - "9999.54321"
+companion_papers: # OPTIONAL, papers the data was produced for, each with the fields of a citation item below and a doi, arxiv or url
+  # The index labels them alpha-style from authors and year, e.g. [Ked17]. A quoted arXiv identifier or DOI
+  # also works: after the merge a bot looks it up and opens a pull request that fills in the record.
+  - key: noether1879tables
+    type: article
+    authors:
+      - family-names: Noether
+        given-names: Emmy
+    title: Tables of everything
+    year: 1879
+    arxiv: "9999.54321"
   - "10.0000/0000"
 citation: # REQUIRED with the citable badge: what the maintainers ask users to cite, field by field, using CITATION.cff's names. The entry page shows each item and its BibTeX
   - key: favoritedb # the BibTeX key: letters, digits and : _ -, naming this one work across MathBases

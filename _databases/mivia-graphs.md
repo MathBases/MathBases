@@ -28,8 +28,42 @@ msc:
 license: "other"
 license_note: "Listed by the MIVIA site only as \"Creative Commons\", without naming the variant or version."
 companion_papers:
-- "10.1109/TPAMI.2017.2696940"
-- "10.1007/978-3-319-58961-9_12"
+  - key: carletti2018challenging
+    type: article
+    authors:
+      - family-names: Carletti
+        given-names: Vincenzo
+      - family-names: Foggia
+        given-names: Pasquale
+      - family-names: Saggese
+        given-names: Alessia
+      - family-names: Vento
+        given-names: Mario
+    title: "Challenging the Time Complexity of Exact Subgraph Isomorphism for Huge and Dense Graphs with VF3"
+    year: 2018
+    journal: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    volume: 40
+    issue: 4
+    start: 804
+    end: 818
+    doi: "10.1109/TPAMI.2017.2696940"
+  - key: carletti2017introducing
+    type: conference-paper
+    authors:
+      - family-names: Carletti
+        given-names: Vincenzo
+      - family-names: Foggia
+        given-names: Pasquale
+      - family-names: Saggese
+        given-names: Alessia
+      - family-names: Vento
+        given-names: Mario
+    title: "Introducing VF3: A New Algorithm for Subgraph Isomorphism"
+    year: 2017
+    collection-title: "Lecture Notes in Computer Science"
+    start: 128
+    end: 139
+    doi: "10.1007/978-3-319-58961-9_12"
 date_added: 2023-12-06
 ---
 

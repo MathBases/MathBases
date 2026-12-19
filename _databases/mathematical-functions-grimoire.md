@@ -23,7 +23,14 @@ short_description: An open source library of formulas for mathematical functions
 num_objects: 3130
 license: MIT
 companion_papers:
-- "2003.06181"
+  - key: johansson2020fungrim
+    type: article
+    authors:
+      - family-names: Johansson
+        given-names: Fredrik
+    title: "FunGrim: a symbolic library for special functions"
+    year: 2020
+    arxiv: "2003.06181"
 tags:
 - "special functions"
 - "formulas"

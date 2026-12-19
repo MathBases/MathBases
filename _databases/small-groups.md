@@ -47,7 +47,23 @@ mirrors:
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-  - "10.1142/S0218196702001115"
+  - key: besche2002millennium
+    type: article
+    authors:
+      - family-names: Besche
+        given-names: Hans Ulrich
+      - family-names: Eick
+        given-names: Bettina
+      - family-names: O'Brien
+        given-names: E. A.
+    title: "A millennium project: constructing small groups"
+    year: 2002
+    journal: "International Journal of Algebra and Computation"
+    volume: 12
+    issue: 5
+    start: 623
+    end: 644
+    doi: "10.1142/S0218196702001115"
 tags:
 - "finite groups"
 - "isomorphism types"

@@ -30,7 +30,18 @@ authors:
   - name: Boštjan Gabrovšek 
     orcid: "https://orcid.org/0000-0002-8272-5392"
 companion_papers:
-  - "2504.06901"
+  - key: gren2025classification
+    type: article
+    authors:
+      - family-names: Gren
+        given-names: Bartosz Ambrozy
+      - family-names: Sulkowska
+        given-names: Joanna Ida
+      - family-names: Gabrovšek
+        given-names: Boštjan
+    title: "Classification of algebraic tangles"
+    year: 2025
+    arxiv: "2504.06901"
 tags:
   - tangles
   - knot theory

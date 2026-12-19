@@ -28,7 +28,21 @@ software:
 verification: proven
 license: "none"
 companion_papers:
-- "10.1080/10586458.2003.10504495"
+  - key: cummins2003congruence
+    type: article
+    authors:
+      - family-names: Cummins
+        given-names: C. J.
+      - family-names: Pauli
+        given-names: S.
+    title: "Congruence Subgroups of PSL(2, Z) of Genus Less than or Equal to 24"
+    year: 2003
+    journal: "Experimental Mathematics"
+    volume: 12
+    issue: 2
+    start: 243
+    end: 255
+    doi: "10.1080/10586458.2003.10504495"
 tags:
 - modular curve
 - "modular group"

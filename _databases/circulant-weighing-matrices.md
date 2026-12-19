@@ -31,8 +31,26 @@ authors:
     homepage: "https://www.dmgordon.org/"
     orcid: "https://orcid.org/0000-0003-4373-3637"
 companion_papers:
-  - "1908.08447"
-  - "2501.14924"
+  - key: arasu2019nonexistence
+    type: article
+    authors:
+      - family-names: Arasu
+        given-names: K. T.
+      - family-names: Gordon
+        given-names: Daniel M.
+      - family-names: Zhang
+        given-names: Yiran
+    title: "New Nonexistence Results on Circulant Weighing Matrices"
+    year: 2019
+    arxiv: "1908.08447"
+  - key: gordon2025cyclic
+    type: article
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+    title: "Cyclic relative difference sets and circulant weighing matrices"
+    year: 2025
+    arxiv: "2501.14924"
 tags:
   - combinatorial designs
   - "Hadamard matrices"

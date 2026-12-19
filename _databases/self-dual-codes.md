@@ -38,7 +38,16 @@ format:
 license: "none"
 completeness: "The downloadable binary self-dual codes are complete for every length up to 36 (519,492 codes at length 36, citing the Harada-Munemasa classification). Length 38 gives only the 2744 codes of minimum weight 8, and length 40 only Type I codes of minimum weight 8 and Type II codes of minimum weight 4 and 8. Other alphabets were not checked."
 companion_papers:
-- "1012.5464"
+  - key: harada2010classification
+    type: article
+    authors:
+      - family-names: Harada
+        given-names: Masaaki
+      - family-names: Munemasa
+        given-names: Akihiro
+    title: "Classification of self-dual codes of length 36"
+    year: 2010
+    arxiv: "1012.5464"
 badges:
 - downloadable2
 - cas_connection

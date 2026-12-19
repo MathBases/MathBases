@@ -51,9 +51,30 @@ start_date: 1964
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "math/0312448"
-- "1805.10343"
-- "2105.05111"
+  - key: sloane2003line
+    type: article
+    authors:
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "The On-Line Encyclopedia of Integer Sequences"
+    year: 2003
+    arxiv: "math/0312448"
+  - key: sloane2018line
+    type: article
+    authors:
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "The On-Line Encyclopedia of Integer Sequences"
+    year: 2018
+    arxiv: "1805.10343"
+  - key: sloane2021oeis
+    type: article
+    authors:
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "The OEIS: A Fingerprint File for Mathematics"
+    year: 2021
+    arxiv: "2105.05111"
 references:
 - isbn: 9780126485509
 tags:

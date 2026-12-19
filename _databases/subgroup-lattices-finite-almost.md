@@ -7,7 +7,16 @@ authors:
 id: subgroup-lattices-finite-almost
 location: https://leemans.dimitri.web.ulb.be/atlaslat/
 companion_papers:
-- "1306.4820"
+  - key: connor2013atlas
+    type: article
+    authors:
+      - family-names: Connor
+        given-names: Thomas
+      - family-names: Leemans
+        given-names: Dimitri
+    title: "An atlas of subgroup lattices of finite almost simple groups"
+    year: 2013
+    arxiv: "1306.4820"
 area:
 - group theory
 compiled_by: computed

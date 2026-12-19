@@ -27,7 +27,21 @@ searchable: false
 date_added: 2025-05-09
 completeness: "Tables of E_q(n,d) for fixed-length binary, ternary and quaternary and variable-length binary and ternary codes; the binary table covers n<=12 and d<=12 with a few larger n, and values not known exactly are shown as upper and lower bounds. Not claimed to be complete."
 companion_papers:
-  - "10.1109/itw2.2006.323799"
+  - key: houghten2006construction
+    type: conference-paper
+    authors:
+      - family-names: Houghten
+        given-names: Sheridan K.
+      - family-names: Ashlock
+        given-names: Dan
+      - family-names: Lenarz
+        given-names: Jessie
+    title: "Construction of Optimal Edit Metric Codes"
+    year: 2006
+    collection-title: "2006 IEEE Information Theory Workshop - ITW '06 Chengdu"
+    start: 259
+    end: 263
+    doi: "10.1109/itw2.2006.323799"
 badges:
 - content_documentation
 - schema

@@ -41,8 +41,32 @@ last_checked: 2026-12-18
 short_description: A conjecture discovery system for extremal graphs
 contact_email: "hadrien.melot@umons.ac.be"
 companion_papers:
-- "1712.07861"
-- "2603.27242"
+  - key: devillez2017phoeg
+    type: article
+    authors:
+      - family-names: Devillez
+        given-names: Gauvain
+      - family-names: Hauweele
+        given-names: Pierre
+      - family-names: Mélot
+        given-names: Hadrien
+    title: "PHOEG Helps Obtaining Extremal Graphs"
+    year: 2017
+    arxiv: "1712.07861"
+  - key: bonte2026phoeg
+    type: article
+    authors:
+      - family-names: Bonte
+        given-names: Sébastien
+      - family-names: Devillez
+        given-names: Gauvain
+      - family-names: Dusollier
+        given-names: Valentin
+      - family-names: Mélot
+        given-names: Hadrien
+    title: "PHOEG: an online tool for discovery and education in extremal graph theory"
+    year: 2026
+    arxiv: "2603.27242"
 references:
 - doi: 10.1016/j.dam.2007.09.005
 badges:

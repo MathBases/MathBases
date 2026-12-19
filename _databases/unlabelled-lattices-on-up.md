@@ -31,7 +31,16 @@ short_description: "One representative of every isomorphism class of lattices on
 license: CC-BY-NC-SA-3.0-AU
 start_date: 2018
 companion_papers:
-- "1609.08255"
+  - key: gebhardt2016constructing
+    type: article
+    authors:
+      - family-names: Gebhardt
+        given-names: Volker
+      - family-names: Tawn
+        given-names: Stephen
+    title: "Constructing unlabelled lattices"
+    year: 2016
+    arxiv: "1609.08255"
 citation:
   - key: gebhardt2018catalogue
     type: data

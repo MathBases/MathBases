@@ -8,9 +8,47 @@ location: http://www.codetables.de/
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "10.1007/978-3-540-37634-7_13"
-- "2405.15057"
-- "quant-ph/9608006"
+  - key: grassl2007searching
+    type: conference-paper
+    authors:
+      - family-names: Grassl
+        given-names: Markus
+    title: "Searching for linear codes with large minimum distance"
+    year: 2007
+    collection-title: "Discovering Mathematics with Magma"
+    start: 287
+    end: 313
+    doi: "10.1007/978-3-540-37634-7_13"
+  - key: ezerman2024characterization
+    type: article
+    authors:
+      - family-names: Ezerman
+        given-names: Martianus Frederic
+      - family-names: Grassl
+        given-names: Markus
+      - family-names: Ling
+        given-names: San
+      - family-names: Özbudak
+        given-names: Ferruh
+      - family-names: Özkaya
+        given-names: Buket
+    title: "Characterization of Nearly Self-Orthogonal Quasi-Twisted Codes and Related Quantum Codes"
+    year: 2024
+    arxiv: "2405.15057"
+  - key: calderbank1996quantum
+    type: article
+    authors:
+      - family-names: Calderbank
+        given-names: A. R.
+      - family-names: Rains
+        given-names: E. M
+      - family-names: Shor
+        given-names: P. W.
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "Quantum Error Correction via Codes over GF(4)"
+    year: 1996
+    arxiv: "quant-ph/9608006"
 title: Code Tables
 area:
 - combinatorics

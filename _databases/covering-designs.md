@@ -32,7 +32,18 @@ version: "1.2.1"
 version_date: 2026-11-10
 completeness: "Covers (v,k,t)-coverings with v<=100, k<=25, t<=8, generally omitting coverings with more than 150,000 blocks; entries are good coverings giving upper bounds on C(v,k,t), not claimed optimal or complete."
 companion_papers:
-- "math/9502238"
+  - key: gordon1995constructions
+    type: article
+    authors:
+      - family-names: Gordon
+        given-names: Daniel
+      - family-names: Kuperberg
+        given-names: Greg
+      - family-names: Patashnik
+        given-names: Oren
+    title: "New constructions for covering designs"
+    year: 1995
+    arxiv: "math/9502238"
 tags:
 - "La Jolla Covering Repository"
 - "LJCR"

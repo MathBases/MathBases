@@ -27,7 +27,20 @@ authors:
   homepage: https://www.math.wustl.edu/~jayy/
   orcid: "https://orcid.org/0000-0001-8366-423X"
 companion_papers:
-- "1711.03513"
+  - key: bruce2017conjectures
+    type: article
+    authors:
+      - family-names: Bruce
+        given-names: Juliette
+      - family-names: Erman
+        given-names: Daniel
+      - family-names: Goldstein
+        given-names: Steve
+      - family-names: Yang
+        given-names: Jay
+    title: "Conjectures and computations about Veronese syzygies"
+    year: 2017
+    arxiv: "1711.03513"
 license: CC-BY-3.0
 start_date: 2017
 end_date: 2017

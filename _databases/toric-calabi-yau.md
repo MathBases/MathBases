@@ -14,9 +14,50 @@ authors:
 id: toric-calabi-yau
 location: https://www.rossealtman.com/toriccy
 companion_papers:
-- "1411.1418"
-- "1706.09070"
-- "2111.03078"
+  - key: altman2014database
+    type: article
+    authors:
+      - family-names: Altman
+        given-names: Ross
+      - family-names: Gray
+        given-names: James
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Jejjala
+        given-names: Vishnu
+      - family-names: Nelson
+        given-names: Brent D.
+    title: "A Calabi-Yau Database: Threefolds Constructed from the Kreuzer-Skarke List"
+    year: 2014
+    arxiv: "1411.1418"
+  - key: altman2017large
+    type: article
+    authors:
+      - family-names: Altman
+        given-names: Ross
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Jejjala
+        given-names: Vishnu
+      - family-names: Nelson
+        given-names: Brent D.
+    title: "New Large Volume Solutions"
+    year: 2017
+    arxiv: "1706.09070"
+  - key: altman2021orientifold
+    type: article
+    authors:
+      - family-names: Altman
+        given-names: Ross
+      - family-names: Carifio
+        given-names: Jonathan
+      - family-names: Gao
+        given-names: Xin
+      - family-names: Nelson
+        given-names: Brent
+    title: "Orientifold Calabi-Yau Threefolds with Divisor Involutions and String Landscape"
+    year: 2021
+    arxiv: "2111.03078"
 title: Toric Calabi-Yau Database
 area:
 - algebraic geometry

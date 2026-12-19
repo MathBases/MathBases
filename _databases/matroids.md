@@ -11,7 +11,25 @@ authors:
 id: matroids
 location: https://pypi.org/project/matroid-database/
 companion_papers:
-- "10.1007/s00454-011-9388-y"
+  - key: matsumoto2011matroid
+    type: article
+    authors:
+      - family-names: Matsumoto
+        given-names: Yoshitake
+      - family-names: Moriyama
+        given-names: Sonoko
+      - family-names: Imai
+        given-names: Hiroshi
+      - family-names: Bremner
+        given-names: David
+    title: "Matroid Enumeration for Incidence Geometry"
+    year: 2011
+    journal: "Discrete & Computational Geometry"
+    volume: 47
+    issue: 1
+    start: 17
+    end: 43
+    doi: "10.1007/s00454-011-9388-y"
 area:
 - combinatorics
 compiled_by: computed

@@ -23,9 +23,44 @@ end_date: 2011
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "10.1016/j.jnt.2007.12.014"
-- "10.1007/978-3-540-24847-7_22"
-- "math/0309309"
+  - key: jones2008octic
+    type: article
+    authors:
+      - family-names: Jones
+        given-names: John W.
+      - family-names: Roberts
+        given-names: David P.
+    title: "Octic 2-adic fields"
+    year: 2008
+    journal: "Journal of Number Theory"
+    volume: 128
+    issue: 6
+    start: 1410
+    end: 1429
+    doi: "10.1016/j.jnt.2007.12.014"
+  - key: jones2004nonic
+    type: conference-paper
+    authors:
+      - family-names: Jones
+        given-names: John W.
+      - family-names: Roberts
+        given-names: David P.
+    title: "Nonic 3-adic Fields"
+    year: 2004
+    collection-title: "Algorithmic Number Theory"
+    start: 293
+    end: 308
+    doi: "10.1007/978-3-540-24847-7_22"
+  - key: jones2003database
+    type: article
+    authors:
+      - family-names: Jones
+        given-names: John W.
+      - family-names: Roberts
+        given-names: David P.
+    title: "A Database of Local Fields"
+    year: 2003
+    arxiv: "math/0309309"
 area:
 - number theory
 msc:

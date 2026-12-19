@@ -9,9 +9,13 @@ bootstrap:
 sortkeys:
 	ruby bin/gen_sort_keys.rb
 
-# Fill _data/ref_labels.yml for companion papers not yet in it (needs network).
+# Label companion papers from the entries (no network).
 reflabels:
 	ruby bin/gen_ref_labels.rb
+
+# Spell out companion papers given only as an arXiv id or DOI, in the entries (needs network).
+companion-papers:
+	ruby bin/fill_companion_papers.rb
 
 all: _site
 
@@ -26,11 +30,13 @@ clean:
 test:
 	ruby validate_test.rb
 	ruby bin/check_seal_test.rb
+	ruby bin/fill_companion_papers_test.rb
+	ruby bin/gen_ref_labels_test.rb
 	ruby validate.rb
 
 print-%:
 	@echo '$*=$($*)'
 
-.PHONY: all serve bootstrap build clean sortkeys reflabels test
+.PHONY: all serve bootstrap build clean sortkeys reflabels companion-papers test
 
 

@@ -19,7 +19,17 @@ msc:
 - "11D25"
 compiled_by: computed
 companion_papers:
-- "1605.06079"
+  - key: vonkanel2016solving
+    type: article
+    authors:
+      - family-names: Känel
+        given-names: Rafael
+        name-particle: von
+      - family-names: Matschke
+        given-names: Benjamin
+    title: "Solving S-unit, Mordell, Thue, Thue–Mahler and generalized Ramanujan–Nagell equations via Shimura–Taniyama conjecture"
+    year: 2016
+    arxiv: "1605.06079"
 license: CC-BY-NC-3.0
 access:
 - download

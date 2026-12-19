@@ -32,11 +32,64 @@ authors:
     homepage: "https://van-der-geer.nl/"
     orcid: "https://orcid.org/0000-0002-5247-3251"
 companion_papers:
-  - "0909.1744"
-  - "1108.3731"
-  - "0803.0917"
-  - "math/0305094"
-  - "1606.07014"
+  - key: weissauer2009trace
+    type: article
+    authors:
+      - family-names: Weissauer
+        given-names: Rainer
+    title: "The trace of Hecke operators on the space of classical holomorphic Siegel modular forms of genus two"
+    year: 2009
+    arxiv: "0909.1744"
+  - key: bergstrom2011siegel
+    type: article
+    authors:
+      - family-names: Bergström
+        given-names: Jonas
+      - family-names: Faber
+        given-names: Carel
+      - family-names: Geer
+        given-names: Gerard
+        name-particle: van der
+    title: "Siegel modular forms of degree three and the cohomology of local systems"
+    year: 2011
+    arxiv: "1108.3731"
+  - key: bergstrom2008siegel
+    type: article
+    authors:
+      - family-names: Bergström
+        given-names: Jonas
+      - family-names: Faber
+        given-names: Carel
+      - family-names: Geer
+        given-names: Gerard
+        name-particle: van der
+    title: "Siegel modular forms of genus 2 and level 2: cohomological computations and conjectures"
+    year: 2008
+    arxiv: "0803.0917"
+  - key: faber2003sur
+    type: article
+    authors:
+      - family-names: Faber
+        given-names: Carel
+      - family-names: Geer
+        given-names: Gerard
+        name-particle: van der
+    title: "Sur la cohomologie des systèmes locaux sur les espaces des modules des courbes de genre 2 et des surfaces abéliennes"
+    year: 2003
+    arxiv: "math/0305094"
+  - key: clery2016covariants
+    type: article
+    authors:
+      - family-names: Cléry
+        given-names: Fabien
+      - family-names: Faber
+        given-names: Carel
+      - family-names: Geer
+        given-names: Gerard
+        name-particle: van der
+    title: "Covariants of binary sextics and vector-valued Siegel modular forms of genus two"
+    year: 2016
+    arxiv: "1606.07014"
 tags:
   - hecke eigenvalues
   - "Hecke operators"

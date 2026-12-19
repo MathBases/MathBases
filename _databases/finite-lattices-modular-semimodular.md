@@ -18,7 +18,14 @@ start_date: 2018
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "1708.03750"
+  - key: kohonen2017generating
+    type: article
+    authors:
+      - family-names: Kohonen
+        given-names: Jukka
+    title: "Generating modular lattices of up to 30 elements"
+    year: 2017
+    arxiv: "1708.03750"
 area:
 - combinatorics
 compiled_by: computed

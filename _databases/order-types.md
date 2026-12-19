@@ -25,7 +25,23 @@ authors:
     orcid: "https://orcid.org/0000-0002-2364-0583"
   - name: Hannes Krasser
 companion_papers:
-  - "10.1023/A:1021231927255"
+  - key: aichholzer2002enumerating
+    type: article
+    authors:
+      - family-names: Aichholzer
+        given-names: Oswin
+      - family-names: Aurenhammer
+        given-names: Franz
+      - family-names: Krasser
+        given-names: Hannes
+    title: "Enumerating Order Types for Small Point Sets with Applications"
+    year: 2002
+    journal: "Order"
+    volume: 19
+    issue: 3
+    start: 265
+    end: 281
+    doi: "10.1023/A:1021231927255"
 references:
   - paper: "O. Aichholzer, H. Krasser, The point set order type data base: a collection of applications and results, Proc. 13th Canadian Conference on Computational Geometry (CCCG 2001), 17-20"
   - doi: 10.1016/j.comgeo.2005.07.005

@@ -20,7 +20,22 @@ start_date: 2011
 contact_email: info@findstat.org
 searchable: true
 companion_papers:
-- "1401.3690"
+  - key: berg2014findstat
+    type: article
+    authors:
+      - family-names: Berg
+        given-names: Chris
+      - family-names: Pons
+        given-names: Viviane
+      - family-names: Scrimshaw
+        given-names: Travis
+      - family-names: Striker
+        given-names: Jessica
+      - family-names: Stump
+        given-names: Christian
+    title: "FindStat - the combinatorial statistics database"
+    year: 2014
+    arxiv: "1401.3690"
 references:
 - url: "https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2019/103.pdf"
 tags:

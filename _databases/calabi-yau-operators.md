@@ -22,7 +22,22 @@ authors:
     homepage: "https://www.agtz.mathematik.uni-mainz.de/algebraische-geometrie/van-straten/"
   - name: Pavel Metelitsyn
 companion_papers:
-  - "math/0507430"
+  - key: almkvist2005tables
+    type: article
+    authors:
+      - family-names: Almkvist
+        given-names: Gert
+      - family-names: Enckevort
+        given-names: Christian
+        name-particle: van
+      - family-names: Straten
+        given-names: Duco
+        name-particle: van
+      - family-names: Zudilin
+        given-names: Wadim
+    title: "Tables of Calabi–Yau equations"
+    year: 2005
+    arxiv: "math/0507430"
 references:
   - arxiv: "1704.00164"
 tags:

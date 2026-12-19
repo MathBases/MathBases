@@ -429,10 +429,16 @@ class DatabaseEntryValidator
       return
     end
 
-    papers.each do |paper|
-      next if paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE))
-
-      @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI"
+    papers.each_with_index do |paper, i|
+      if paper.is_a?(Hash)
+        where = "#{filename}: companion paper #{i + 1}"
+        citation_item_errors(paper).each { |e| @errors << "#{where} #{e}" }
+        @errors << "#{where} needs a doi, arxiv or url" unless %w[doi arxiv url].any? { |k| paper.key?(k) }
+        @citation_keys[paper['key'].downcase] << [filename, citation_work(paper)] if paper['key'].is_a?(String)
+      elsif !(paper.is_a?(String) && (paper.match?(ARXIV_RE) || paper.match?(DOI_RE)))
+        @errors << "#{filename}: companion paper '#{paper}' must be a quoted arXiv identifier or DOI, " \
+                   'or a record with the fields of a citation item'
+      end
     end
   end
 
@@ -467,7 +473,7 @@ class DatabaseEntryValidator
   def citation_work(item)
     return "doi:#{item['doi'].downcase}" if item['doi'].is_a?(String)
 
-    "arxiv:#{item['arxiv']}" if item['arxiv'].is_a?(String)
+    "arxiv:#{item['arxiv'].sub(/v\d+\z/, '')}" if item['arxiv'].is_a?(String)
   end
 
   # Readers copy BibTeX from several pages into one file, so a key names one work across MathBases.

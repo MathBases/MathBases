@@ -37,7 +37,21 @@ tags:
   - "defining polynomials"
 completeness: "Each Galois group table, in degrees up to about 12, is flagged C (proven complete by exhaustive computation), L (likely complete, not proven), <B (proven complete below the bound B) or blank (no information); only the C and <B regions are claimed complete."
 companion_papers:
-  - "10.1016/j.jnt.2006.05.001"
+  - key: jones2007galois
+    type: article
+    authors:
+      - family-names: Jones
+        given-names: John W.
+      - family-names: Roberts
+        given-names: David P.
+    title: "Galois number fields with small root discriminant"
+    year: 2007
+    journal: "Journal of Number Theory"
+    volume: 122
+    issue: 2
+    start: 379
+    end: 407
+    doi: "10.1016/j.jnt.2006.05.001"
 badges:
 - downloadable
 - content_documentation

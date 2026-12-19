@@ -35,7 +35,23 @@ authors:
 - name: Christophe Ritzenthaler
   homepage: https://ritzenth.pages.math.cnrs.fr/web/
 companion_papers:
-- "10.1090/s0025-5718-99-01143-6"
+  - key: vandergeer1999tables
+    type: article
+    authors:
+      - family-names: Geer
+        given-names: Gerard
+        name-particle: van der
+      - family-names: Vlugt
+        given-names: Marcel
+        name-particle: van der
+    title: "Tables of curves with many points"
+    year: 1999
+    journal: "Mathematics of Computation"
+    volume: 69
+    issue: 230
+    start: 797
+    end: 810
+    doi: "10.1090/s0025-5718-99-01143-6"
 citation:
   - key: manypoints
     type: database

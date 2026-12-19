@@ -8,8 +8,38 @@ id: abstract-regular-polytopes-small
 location: "https://leemans.dimitri.web.ulb.be/polytopes/index.html"
 num_objects: 70255
 companion_papers:
-- "10.1007/s00010-006-2843-9"
-- "10.1142/S0218196714500052"
+  - key: leemans2006atlas
+    type: article
+    authors:
+      - family-names: Leemans
+        given-names: Dimitri
+      - family-names: Vauthier
+        given-names: Laurence
+    title: "An atlas of abstract regular polytopes for small groups"
+    year: 2006
+    journal: "Aequationes mathematicae"
+    volume: 72
+    issue: 3
+    start: 313
+    end: 320
+    doi: "10.1007/s00010-006-2843-9"
+  - key: connor2014abstract
+    type: article
+    authors:
+      - family-names: Connor
+        given-names: Thomas
+      - family-names: Leemans
+        given-names: Dimitri
+      - family-names: Mixer
+        given-names: Mark
+    title: "Abstract regular polytopes for the O'Nan group"
+    year: 2014
+    journal: "International Journal of Algebra and Computation"
+    volume: 24
+    issue: 1
+    start: 59
+    end: 68
+    doi: "10.1142/S0218196714500052"
 area:
 - metric geometry
 compiled_by: computed

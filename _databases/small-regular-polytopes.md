@@ -6,7 +6,19 @@ id: small-regular-polytopes
 location: https://www.abstract-polytopes.com/atlas/index.html
 num_objects: 35974
 companion_papers:
-- "10.1007/s10998-006-0028-x"
+  - key: hartley2006atlas
+    type: article
+    authors:
+      - family-names: Hartley
+        given-names: Michael I.
+    title: "An Atlas of Small Regular Abstract Polytopes"
+    year: 2006
+    journal: "Periodica Mathematica Hungarica"
+    volume: 53
+    issue: "1-2"
+    start: 149
+    end: 156
+    doi: "10.1007/s10998-006-0028-x"
 area:
 - metric geometry
 - group theory

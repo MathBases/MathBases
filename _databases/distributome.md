@@ -15,7 +15,27 @@ date_added: 2023-12-06
 last_checked: 2026-12-18
 searchable: true
 companion_papers:
-- "10.1007/s00180-015-0594-6"
+  - key: dinov2015probability
+    type: article
+    authors:
+      - family-names: Dinov
+        given-names: Ivo D.
+      - family-names: Siegrist
+        given-names: Kyle
+      - family-names: Pearl
+        given-names: Dennis K.
+      - family-names: Kalinin
+        given-names: Alexandr
+      - family-names: Christou
+        given-names: Nicolas
+    title: "Probability Distributome: a web computational infrastructure for exploring the properties, interrelations, and applications of probability distributions"
+    year: 2015
+    journal: "Computational Statistics"
+    volume: 31
+    issue: 2
+    start: 559
+    end: 577
+    doi: "10.1007/s00180-015-0594-6"
 area:
 - probability
 kind: knowledge base

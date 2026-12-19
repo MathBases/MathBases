@@ -44,11 +44,66 @@ searchable: false
 
 completeness: "Each census states its range: e.g. cubic Cayley graphs up to 5000 vertices and tetravalent arc-transitive graphs up to 640 are complete; the 2-arc-transitive tetravalent census is complete only up to 727 vertices and LAT{3,4} up to 350, and the edge-transitive tetravalent and pentavalent lists are incomplete."
 companion_papers:
-- "1201.5317"
-- "1010.2546"
-- "1310.6543"
-- "10.1016/j.ejc.2008.10.001"
-- "2502.02250"
+  - key: potocnik2012cubic
+    type: article
+    authors:
+      - family-names: Potocnik
+        given-names: Primoz
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+    title: "Cubic vertex-transitive graphs on up to 1280 vertices"
+    year: 2012
+    arxiv: "1201.5317"
+  - key: potocnik2010bounding
+    type: article
+    authors:
+      - family-names: Potocnik
+        given-names: Primoz
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+    title: "Bounding the order of the vertex-stabiliser in 3-valent vertex-transitive and 4-valent arc-transitive graphs"
+    year: 2010
+    arxiv: "1010.2546"
+  - key: potocnik2013census
+    type: article
+    authors:
+      - family-names: Potocnik
+        given-names: Primoz
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+    title: "A census of 4-valent half-arc-transitive graphs and arc-transitive digraphs of valence two"
+    year: 2013
+    arxiv: "1310.6543"
+  - key: potocnik2009list
+    type: article
+    authors:
+      - family-names: Potočnik
+        given-names: Primož
+    title: "A list of 4-valent 2-arc-transitive graphs and finite faithful amalgams of index (4, 2)"
+    year: 2009
+    journal: "European Journal of Combinatorics"
+    volume: 30
+    issue: 5
+    start: 1323
+    end: 1336
+    doi: "10.1016/j.ejc.2008.10.001"
+    notes: For the census of 2-arc-transitive tetravalent graphs
+  - key: conder2025edge
+    type: article
+    authors:
+      - family-names: Conder
+        given-names: Marston
+      - family-names: Potočnik
+        given-names: Primož
+    title: "Edge-transitive cubic graphs: Cataloguing and Enumeration"
+    year: 2025
+    arxiv: "2502.02250"
 citation:
   - key: potocnik2015bounding
     type: article

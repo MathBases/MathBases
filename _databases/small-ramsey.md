@@ -15,7 +15,16 @@ authors:
   homepage: https://www.cs.rit.edu/~spr/
   orcid: "https://orcid.org/0000-0002-1470-5517"
 companion_papers:
-- "10.37236/21"
+  - key: radziszowski1994small
+    type: article
+    authors:
+      - family-names: Radziszowski
+        given-names: Stanisław
+    title: "Small Ramsey Numbers"
+    year: 1994
+    journal: "The Electronic Journal of Combinatorics"
+    doi: "10.37236/21"
+    notes: "Dynamic Survey DS1, revision of 24 April 2026"
 area:
 - combinatorics
 msc:

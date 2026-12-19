@@ -30,7 +30,21 @@ authors:
   - name: Oisin McGuinness
     homepage: "https://www.math.columbia.edu/~om/"
 companion_papers:
-  - "10.1090/S0273-0979-1990-15937-3"
+  - key: brumer1990behavior
+    type: article
+    authors:
+      - family-names: Brumer
+        given-names: Armand
+      - family-names: McGuinness
+        given-names: Oisín
+    title: "The behavior of the Mordell-Weil group of elliptic curves"
+    year: 1990
+    journal: "Bulletin of the American Mathematical Society"
+    volume: 23
+    issue: 2
+    start: 375
+    end: 382
+    doi: "10.1090/S0273-0979-1990-15937-3"
 completeness: "The 310,716 elliptic curves of prime conductor < 10^8 found by a search for curves of prime discriminant in nine families of minimal models; curves with |a6| > 2^31-1 were not included. Not claimed to be complete."
 tags:
   - "Mordell-Weil group"

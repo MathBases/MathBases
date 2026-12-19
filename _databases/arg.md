@@ -25,7 +25,27 @@ msc:
 - "05C60"
 - "68R10"
 companion_papers:
-- "10.1016/S0167-8655(02)00253-2"
+  - key: desanto2003large
+    type: article
+    authors:
+      - family-names: Santo
+        given-names: M.
+        name-particle: De
+      - family-names: Foggia
+        given-names: P.
+      - family-names: Sansone
+        given-names: C.
+      - family-names: Vento
+        given-names: M.
+    title: "A large database of graphs and its use for benchmarking graph isomorphism algorithms"
+    year: 2003
+    month: 5
+    journal: "Pattern Recognition Letters"
+    volume: 24
+    issue: 8
+    start: 1067
+    end: 1079
+    doi: "10.1016/S0167-8655(02)00253-2"
 references:
 - paper: "P. Foggia, C. Sansone, M. Vento, A database of graphs for isomorphism and sub-graph isomorphism benchmarking, Proc. 3rd IAPR TC-15 Workshop on Graph-based Representations (2001), 176-187"
 citation:

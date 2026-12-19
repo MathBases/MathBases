@@ -7,7 +7,16 @@ authors:
 id: number-fields-jr
 location: https://hobbes.la.asu.edu/NFDB/
 companion_papers:
-- "1404.0266"
+  - key: jones2014database
+    type: article
+    authors:
+      - family-names: Jones
+        given-names: John W.
+      - family-names: Roberts
+        given-names: David P.
+    title: "A database of number fields"
+    year: 2014
+    arxiv: "1404.0266"
 area:
 - number theory
 compiled_by: computed

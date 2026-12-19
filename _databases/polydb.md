@@ -41,7 +41,14 @@ msc:
 - "14T15"
 contact_email: paffenholz@opt.tu-darmstadt.de
 companion_papers:
-- "1711.02936"
+  - key: paffenholz2017polydb
+    type: article
+    authors:
+      - family-names: Paffenholz
+        given-names: Andreas
+    title: "polyDB: A Database for Polytopes and Related Objects"
+    year: 2017
+    arxiv: "1711.02936"
 badges:
 - has_api2
 - cas_connection2

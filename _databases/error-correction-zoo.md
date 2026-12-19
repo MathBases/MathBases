@@ -36,7 +36,16 @@ tags:
   - "error-correcting codes"
   - "fault tolerance"
 companion_papers:
-  - "2606.11484"
+  - key: albert2026handbook
+    type: article
+    authors:
+      - family-names: Albert
+        given-names: Victor V.
+      - family-names: Faist
+        given-names: Philippe
+    title: "Handbook of Error-Correcting Codes"
+    year: 2026
+    arxiv: "2606.11484"
 citation:
   - key: errorcorrectionzoo
     type: database

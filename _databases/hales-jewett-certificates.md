@@ -31,10 +31,38 @@ authors:
     homepage: "https://ysmouhib.github.io/"
     orcid: "https://orcid.org/0009-0009-4338-4933"
 companion_papers:
-  - "2606.22155"
-  - "2607.02226"
-  - "2611.22205"
-  - "2612.00469"
+  - key: mouhib2026lower
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "Lower Bounds for the Hales–Jewett Numbers via Symmetric and One-Weight Colorings"
+    year: 2026
+    arxiv: "2606.22155"
+  - key: mouhib2026oneweight
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "One-Weight Colorings, the Symmetric Class, and Lower Bounds for Hales–Jewett Numbers"
+    year: 2026
+    arxiv: "2607.02226"
+  - key: mouhib2026more
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "More lower bounds for Hales–Jewett and van der Waerden numbers"
+    year: 2026
+    arxiv: "2611.22205"
+  - key: mouhib2026upper
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "Upper bounds and bracket ceilings for Hales–Jewett numbers: $\\mathrm{HJ}(4,2)\\le 134$, $\\mathrm{HJ}_{\\mathrm{sym}}(4,2)\\le 48$, and $\\mathrm{HJ}(3,r)<r^{2^r}$"
+    year: 2026
+    arxiv: "2612.00469"
 references:
   - doi: 10.5281/zenodo.24297573
   - doi: 10.5281/zenodo.21537624

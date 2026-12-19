@@ -35,7 +35,21 @@ license: CC-BY-4.0
 date_added: 2023-12-06
 last_checked: 2026-12-18
 companion_papers:
-- "10.1145/2049662.2049663"
+  - key: davis2011florida
+    type: article
+    authors:
+      - family-names: Davis
+        given-names: Timothy A.
+      - family-names: Hu
+        given-names: Yifan
+    title: "The University of Florida Sparse Matrix Collection"
+    year: 2011
+    journal: "ACM Transactions on Mathematical Software"
+    volume: 38
+    issue: 1
+    start: 1
+    end: 25
+    doi: "10.1145/2049662.2049663"
 references:
 - doi: 10.21105/joss.01244
 - doi: 10.1145/62038.62043

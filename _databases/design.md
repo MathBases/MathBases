@@ -32,7 +32,27 @@ tags:
 
 completeness: "The block design files contain all binary connected block designs up to isomorphism with v, b, k >= 2 and v+b <= 16. The other collections in the entry (optimal designs, t-designs, partial linear spaces, etc.) fall outside this statement."
 companion_papers:
-- "10.1016/j.disc.2004.10.027"
+  - key: bailey2006designs
+    type: article
+    authors:
+      - family-names: Bailey
+        given-names: R.A.
+      - family-names: Cameron
+        given-names: Peter J.
+      - family-names: Dobcsányi
+        given-names: Peter
+      - family-names: Morgan
+        given-names: John P.
+      - family-names: Soicher
+        given-names: Leonard H.
+    title: "Designs on the web"
+    year: 2006
+    journal: "Discrete Mathematics"
+    volume: 306
+    issue: 23
+    start: 3014
+    end: 3027
+    doi: "10.1016/j.disc.2004.10.027"
 badges:
 - downloadable3
 - content_documentation2

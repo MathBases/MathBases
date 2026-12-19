@@ -19,8 +19,30 @@ last_checked: 2026-12-18
 short_description: "Catalogs of isomorphism classes of oriented matroids, point configurations and hyperplane arrangements of small size."
 completeness: "Counts of isomorphism classes of oriented matroids for rank and cardinality up to 10, with data files where available; the counts for rank 4 and 5 with 9 or 10 elements and rank 6 and 7 with 10 elements are unknown. The completeness of the files is not stated."
 companion_papers:
-- "10.3929/ethz-a-004255224"
-- "10.1007/s00454-001-0056-5"
+  - key: finschi2001graph
+    type: thesis
+    authors:
+      - family-names: Finschi
+        given-names: Lukas
+    title: "A graph theoretical approach for reconstruction and generation of oriented matroids"
+    year: 2001
+    publisher: "ETH Zurich"
+    doi: "10.3929/ethz-a-004255224"
+  - key: finschi2002generation
+    type: article
+    authors:
+      - family-names: Finschi
+        given-names: L.
+      - family-names: Fukuda
+        given-names: K.
+    title: "Generation of Oriented Matroids—A Graph Theoretical Approach"
+    year: 2002
+    journal: "Discrete & Computational Geometry"
+    volume: 27
+    issue: 1
+    start: 117
+    end: 136
+    doi: "10.1007/s00454-001-0056-5"
 tags:
 - "point configurations"
 - "hyperplane arrangements"

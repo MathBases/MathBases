@@ -20,7 +20,24 @@ authors:
 - name: Dan Rubin
 - name: Xinwen Zhou
 companion_papers:
-- "0807.0468"
+  - key: benedetto2008computing
+    type: article
+    authors:
+      - family-names: Benedetto
+        given-names: Robert L.
+      - family-names: Dickman
+        given-names: Benjamin
+      - family-names: Joseph
+        given-names: Sasha
+      - family-names: Krause
+        given-names: Benjamin
+      - family-names: Rubin
+        given-names: Daniel
+      - family-names: Zhou
+        given-names: Xinwen
+    title: "Computing points of small height for cubic polynomials"
+    year: 2008
+    arxiv: "0807.0468"
 area:
 - dynamical systems
 - number theory

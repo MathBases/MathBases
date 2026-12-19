@@ -38,7 +38,26 @@ version: "v2026.10"
 version_date: 2026-10-06
 changelog: "https://github.com/DefElement/DefElement/releases"
 companion_papers:
-  - "2506.20188"
+  - key: scroggs2026defelement
+    type: article
+    authors:
+      - family-names: Scroggs
+        given-names: Matthew W.
+      - family-names: Brubeck
+        given-names: Pablo D.
+      - family-names: Dean
+        given-names: Joseph P.
+      - family-names: Dokken
+        given-names: Jørgen S.
+      - family-names: Marsden
+        given-names: India
+    title: "DefElement: an encyclopedia of finite element definitions"
+    year: 2026
+    journal: "Computational Science and Engineering"
+    volume: 3
+    issue: 1
+    doi: "10.1007/s44207-026-00011-0"
+    arxiv: "2506.20188"
 tags:
   - "Lagrange"
   - "Raviart-Thomas"

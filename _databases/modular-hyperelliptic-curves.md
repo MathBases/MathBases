@@ -18,8 +18,30 @@ authors:
     homepage: "https://verso.mat.uam.es/~enrique.gonzalez.jimenez/"
     orcid: "https://orcid.org/0000-0002-0469-5431"
 companion_papers:
-  - "math/0105232"
-  - "math/0211394"
+  - key: gonzalezjimenez2001modular
+    type: article
+    authors:
+      - family-names: Gonzalez-Jimenez
+        given-names: Enrique
+      - family-names: Gonzalez
+        given-names: Josep
+    title: "Modular curves of genus 2"
+    year: 2001
+    arxiv: "math/0105232"
+  - key: baker2002finiteness
+    type: article
+    authors:
+      - family-names: Baker
+        given-names: Matthew
+      - family-names: Gonzalez-Jimenez
+        given-names: Enrique
+      - family-names: Gonzalez
+        given-names: Josep
+      - family-names: Poonen
+        given-names: Bjorn
+    title: "Finiteness results for modular curves of genus at least 2"
+    year: 2002
+    arxiv: "math/0211394"
 tags:
   - modular curves
   - "X_1(N)"

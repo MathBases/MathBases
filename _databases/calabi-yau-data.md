@@ -12,10 +12,52 @@ last_checked: 2026-12-18
 num_datasets: 6
 num_objects: 470000000
 companion_papers:
-- "hep-th/0002240"
-- "hep-th/9805190"
-- "math/0001106"
-- "math/0204356"
+  - key: kreuzer2000complete
+    type: article
+    authors:
+      - family-names: Kreuzer
+        given-names: Maximilian
+      - family-names: Skarke
+        given-names: Harald
+    title: "Complete classification of reflexive polyhedra in four dimensions"
+    year: 2000
+    journal: "Advances in Theoretical and Mathematical Physics"
+    volume: 4
+    issue: 6
+    start: 1209
+    end: 1230
+    doi: "10.4310/ATMP.2000.v4.n6.a2"
+    arxiv: "hep-th/0002240"
+  - key: kreuzer1998classification
+    type: article
+    authors:
+      - family-names: Kreuzer
+        given-names: M.
+      - family-names: Skarke
+        given-names: H.
+    title: "Classification of Reflexive Polyhedra in Three Dimensions"
+    year: 1998
+    arxiv: "hep-th/9805190"
+  - key: kreuzer2000reflexive
+    type: article
+    authors:
+      - family-names: Kreuzer
+        given-names: Maximilian
+      - family-names: Skarke
+        given-names: Harald
+    title: "Reflexive polyhedra, weights and toric Calabi-Yau fibrations"
+    year: 2000
+    arxiv: "math/0001106"
+  - key: kreuzer2002palp
+    type: article
+    authors:
+      - family-names: Kreuzer
+        given-names: Maximilian
+      - family-names: Skarke
+        given-names: Harald
+    title: "PALP: A Package for Analyzing Lattice Polytopes with Applications to Toric Geometry"
+    year: 2002
+    arxiv: "math/0204356"
 tags:
 - manifolds
 - "reflexive polytopes"

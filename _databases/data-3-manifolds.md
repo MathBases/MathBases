@@ -35,8 +35,28 @@ authors:
     homepage: "https://people.dm.unipi.it/frigerio/"
     orcid: "https://orcid.org/0000-0001-8242-4648"
 companion_papers:
-  - "math/0005104"
-  - "math/0211425"
+  - key: martelli20003
+    type: article
+    authors:
+      - family-names: Martelli
+        given-names: Bruno
+      - family-names: Petronio
+        given-names: Carlo
+    title: "3-Manifolds with complexity at most 9"
+    year: 2000
+    arxiv: "math/0005104"
+  - key: frigerio2002small
+    type: article
+    authors:
+      - family-names: Frigerio
+        given-names: Roberto
+      - family-names: Martelli
+        given-names: Bruno
+      - family-names: Petronio
+        given-names: Carlo
+    title: "Small hyperbolic 3-manifolds with geodesic boundary"
+    year: 2002
+    arxiv: "math/0211425"
 tags:
   - complexity
   - hyperbolic geometry

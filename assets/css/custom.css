@@ -17,13 +17,13 @@ a:hover {
     vertical-align: middle;
 }
 
-ul.area-list, ul.tag-list {
+ul.area-list {
   padding-left: 0;
   list-style-type: none;
   margin: 0;
   white-space: nowrap;
 }
-ul.area-list li, ul.tag-list li {
+ul.area-list li {
   margin: 0;
 }
 
@@ -143,8 +143,8 @@ h1, h2 {
 .facet-layout:has(> .facet-panel[hidden]) > * { grid-column: 2 / -2; }
 /* Other tables tuck their search box up beside the page title. */
 .facet-layout .dataTables_wrapper { margin-top: 0; }
-/* The panel takes a column, so let long tags and areas wrap. */
-.facet-layout ul.area-list, .facet-layout ul.tag-list { white-space: normal; }
+/* The panel takes a column, so let long areas wrap. */
+.facet-layout ul.area-list { white-space: normal; }
 
 .facet-panel {
   grid-column: 1;

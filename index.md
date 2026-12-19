@@ -29,7 +29,7 @@ classes: index-page
             <th>Name</th>
             <th data-dt-order="disable" data-orderable="false">Badges</th>
             <th class="col-wide">Area</th>
-            <th class="col-wide">Tags</th>
+            <th data-hide-column="true">Tags</th>
             <th data-hide-column="true">Description</th>
         </tr>
     </thead>
@@ -115,15 +115,7 @@ classes: index-page
                        </ul>
                     {%- endif -%}
                 </td>
-                <td class="col-wide">
-                    {%- if p.tags -%}
-                        <ul class="tag-list">
-                        {%- for t in p.tags -%}
-                            <li>{{ t }}</li>
-                        {%- endfor -%}
-                        </ul>
-                    {%- endif %}
-                </td>
+                <td>{{ p.tags | join: " | " | escape }}</td>
                 <td>
                   {{ desc }}
                 </td>

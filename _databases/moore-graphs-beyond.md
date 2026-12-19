@@ -25,6 +25,8 @@ authors:
 companion_papers:
   - "10.37236/35"
 related:
+  - id: electronic-journal-combinatorics-dynamic-surveys
+    relation: part of
   - id: degree-diameter-table-graphs
     relation: overlaps
 version: "2"

@@ -26,6 +26,9 @@ authors:
     homepage: "http://NeilSloane.com/"
     orcid: "https://orcid.org/0000-0001-7386-5222"
   - name: W. D. Smith
+related:
+  - id: cambridge-energy-landscape-database
+    relation: superseded by
 references:
   - paper: "R. H. Hardin, N. J. A. Sloane and W. D. Smith. Spherical Codes. Book in preparation."
 tags:

@@ -24,6 +24,9 @@ authors:
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
     orcid: "https://orcid.org/0000-0001-7386-5222"
+related:
+  - id: cambridge-energy-landscape-database
+    relation: superseded by
 references:
   - doi: "10.1007/BF02570704"
 tags:

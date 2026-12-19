@@ -28,6 +28,9 @@ authors:
   - name: Mark Weston
 companion_papers:
   - "10.37236/26"
+related:
+  - id: electronic-journal-combinatorics-dynamic-surveys
+    relation: part of
 version: "3"
 version_date: 2005-06-18
 changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS5/versions"

@@ -25,6 +25,8 @@ authors:
 companion_papers:
   - "10.37236/28"
 related:
+  - id: electronic-journal-combinatorics-dynamic-surveys
+    relation: part of
   - id: erichs-packing-center
     relation: overlaps
 version: "5"

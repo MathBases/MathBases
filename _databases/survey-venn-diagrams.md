@@ -39,6 +39,20 @@ tags:
   - "Euler diagrams"
   - "Edwards construction"
   - "dynamic survey"
+citation:
+  - key: ruskey1997venn
+    type: article
+    authors:
+      - family-names: Ruskey
+        given-names: Frank
+      - family-names: Weston
+        given-names: Mark
+    title: "Venn Diagrams"
+    journal: The Electronic Journal of Combinatorics
+    volume: Dynamic Surveys
+    year: 1997
+    notes: "#DS5: Jun 18, 2005"
+    doi: 10.37236/26
 badges:
   - citable
   - versioned

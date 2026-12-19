@@ -16,7 +16,7 @@ format:
   - plain text
 license: "none"
 code_location: "https://www.arthy.org/opn/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Proof trees, factor tables and lists of unfactored composites behind the Ochem-Rao lower bounds for odd perfect numbers."
 authors:
   - name: Pascal Ochem
@@ -51,4 +51,4 @@ roadblocks are circumvented and how the end-game argument works.
 Data on the page include a sample proof tree (26 MB, for N > 10^540), files of composites encountered
 when targeting bounds from 10^570 to 10^2300, a list of the hardest composites for the 10^2200 proof,
 and the table of known factors `checkfacts.txt` (2.5 GB; 660 MB compressed, December 2022) in the format
-of Brent's tables. Readers are invited to factor the listed composites and send the factors.
+of Brent's tables. Readers who want to help find factors are pointed to the OPN threads of the Mersenne forum.

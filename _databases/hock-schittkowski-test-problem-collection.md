@@ -23,7 +23,7 @@ authors:
   - name: W. Hock
   - name: Klaus Schittkowski
     homepage: "https://klaus-schittkowski.de/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Fortran codes, optimal solutions and reference results for the 306 nonlinear programming test problems of the Hock-Schittkowski collection and Schittkowski's sequel."
 contact_email: "klaus@schittkowski.de"
 companion_papers:

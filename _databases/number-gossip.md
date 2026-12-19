@@ -18,7 +18,7 @@ searchable: true
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Covers the integers from 1 to 9999.
 short_description: "Unique and common properties of each integer from 1 to 9999."

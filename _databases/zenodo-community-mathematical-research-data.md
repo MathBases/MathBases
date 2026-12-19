@@ -14,7 +14,7 @@ access:
   - API
 searchable: true
 num_datasets: 12
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Zenodo community that gathers open datasets from mathematical research, such as censuses of Cayley and edge-transitive graphs, rotary 4-maniplexes, pi-Base data and the semantified OEIS."
 related:
   - id: foster-census-cubic-edge-transitive-graphs

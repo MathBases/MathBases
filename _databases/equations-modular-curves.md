@@ -17,7 +17,7 @@ format:
   - PostScript
 license: "none"
 end_date: 1996
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Steven Galbraith's 1996 Oxford thesis giving explicit equations for modular curves X_0(N), X_0^+(N) and their quotients, with rational points, and a bibliography of related tables."
 authors:
   - name: Steven Galbraith

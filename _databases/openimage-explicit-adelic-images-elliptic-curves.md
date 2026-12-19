@@ -21,7 +21,7 @@ related:
   - id: modular-curves-prime-power-level-infinitely
     relation: derived from
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma code and precomputed modular curve data that compute the adelic Galois image of a non-CM elliptic curve over Q."
 authors:
   - name: David Zywina

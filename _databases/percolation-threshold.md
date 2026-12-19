@@ -13,11 +13,19 @@ compiled_by: community
 format:
   - HTML
 license: CC-BY-SA-4.0
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Wikipedia article with extensive tables of site and bond percolation thresholds for lattices and continuum models in two, three and higher dimensions, with references for the values."
 authors:
   - name: Wikipedia contributors
     type: organization
+citation:
+  - key: wikipedia-percolation-threshold
+    type: website
+    authors:
+      - name: Wikipedia contributors
+    title: Percolation threshold
+    publisher: Wikipedia, The Free Encyclopedia
+    url: https://en.wikipedia.org/wiki/Percolation_threshold
 tags:
   - "critical probability"
   - "site percolation"
@@ -32,6 +40,8 @@ badges:
   - content_documentation
   - provenance2
   - collaborative2
+badge_evidence:
+  citable: "Wikipedia's Special:CiteThisPage gives the recommended citation, with the revision id and date"
 ---
 
 A Wikipedia article whose bulk is tables of best known percolation thresholds, most values with a reference. Tables
@@ -42,6 +52,6 @@ cover, among others:
   random sequential adsorption of dimers, polymers and self-avoiding walks, continuum and random lattices;
 - three dimensions: lattices, distorted lattices, overlapping shapes, dimers, continuum and void percolation;
 - higher dimensions: hypercubic and other lattices and continuum models; one-dimensional long-range percolation;
-  hyperbolic, hierarchical and tree lattices; percolation on networks.
+  hyperbolic, hierarchical and tree lattices; directed percolation; percolation on networks.
 
 The article also gives approximate formulas for thresholds of Archimedean lattices.

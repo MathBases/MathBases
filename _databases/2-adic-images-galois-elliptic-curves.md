@@ -26,7 +26,7 @@ completeness: "All 1208 possible 2-adic images of non-CM elliptic curves over Q.
 related:
   - id: l-adic-images-galois-elliptic-curves
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Companion data to the classification of 2-adic Galois images of non-CM elliptic curves over Q: subgroups of GL2(Z_2), models of modular curves, covering maps and Magma scripts."
 authors:
   - name: Jeremy Rouse

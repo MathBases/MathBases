@@ -29,7 +29,7 @@ related:
 version: "2023-06-19"
 version_date: 2023-06-19
 changelog: "https://knotfol.io/versions.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A browser tool for drawing knot and link diagrams, or importing pictures of them, that computes invariants and identifies the knot against KnotInfo and LinkInfo."
 contact_email: "kymiller@ucsc.edu"
 tags:
@@ -41,11 +41,13 @@ tags:
   - "knot identification"
   - "KnotInfo"
 badges:
-  - versioned2
+  - versioned3
   - has_license2
   - has_code2
   - provenance
   - collaborative
+badge_evidence:
+  versioned: "https://knotfol.io/versions.html lists every dated release since 2019-09-15 with notes, each still served at knotfol.io/version-YYYY-MM-DD/"
 ---
 
 KnotFolio is a browser program for manipulating and identifying knots and links. Diagrams are drawn with

@@ -24,7 +24,7 @@ mirrors:
 related:
   - id: polynomial-test-suite
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark polynomial systems from applications, with root counts, references and numerical solutions, distributed with the homotopy continuation solver PHCpack."
 authors:
   - name: Jan Verschelde

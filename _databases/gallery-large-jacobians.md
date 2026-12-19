@@ -14,7 +14,7 @@ compiled_by: computed
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Zeta functions of genus 2 and genus 3 hyperelliptic curves over large prime fields whose Jacobians or trace zero varieties have near-prime order."
 contact_email: "drew@math.mit.edu"
 authors:

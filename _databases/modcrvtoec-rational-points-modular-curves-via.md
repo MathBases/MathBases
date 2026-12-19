@@ -24,7 +24,7 @@ related:
   - id: lmfdb
     relation: derived from
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Determines X_G(Q) for all but 11 of the modular curves X_G of level at most
   70 with surjective determinant that contain -I and admit a map over Q to a

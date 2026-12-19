@@ -14,7 +14,7 @@ format:
   - images
 license: "none"
 code_location: "https://github.com/jwbober/zetacalc"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Plots and values of Z(t) and S(t) in windows around very large heights t (up to about 10^35), each with the largest value of Z(t) found there."
 authors:
   - name: Jonathan Bober

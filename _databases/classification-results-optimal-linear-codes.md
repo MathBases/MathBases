@@ -15,7 +15,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Generator matrices of optimal linear codes over GF(2), GF(3), GF(4) and GF(5) constructed or classified in papers by Iliya Bouyukliev and coauthors from 1997 to 1998."
 authors:
   - name: Iliya Bouyukliev
@@ -48,5 +48,5 @@ dimension 5, all optimal codes of dimension 4 over GF(5), codes with a cyclotomi
 dimension 8 built from subgroups of the multiplicative group of GF(2^8).
 
 The page also links to the data for Bouyukliev, Grassl and Varbanov, "New bounds for n4(k,d) and classification of
-some optimal codes over GF(4)" (Discrete Math. 2004), hosted on a separate site. The same list appears on the
+some optimal codes over GF(4)" (Discrete Math. 2004), hosted on a separate site that did not respond in December 2026. The same list appears on the
 "Optimal codes" page of the CCC database.

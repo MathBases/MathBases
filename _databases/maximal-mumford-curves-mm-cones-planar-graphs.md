@@ -22,7 +22,7 @@ license_note: "Stated for the content of the project page; its code is MIT-licen
 num_objects: 23
 start_date: 2024
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All planar graphs among the trivalent 3-connected graphs of genus 3 to 7 (1, 1, 2, 5 and 14 graphs).
 related:

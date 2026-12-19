@@ -24,7 +24,7 @@ version: "0.3.0"
 version_date: 2025-06-04
 changelog: "https://zenodo.org/search?q=parent.id:15375088&f=allversions:true"
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Fans and quasipolynomials on maximal cells describing small Kronecker, Littlewood-Richardson and plethysm coefficient functions."
 authors:
   - name: Emmanuel Briand
@@ -38,6 +38,17 @@ tags:
   - "plethysm coefficients"
   - "symmetric functions"
   - "fans"
+citation:
+  - key: briand2025quasipolynomial
+    type: data
+    authors:
+      - family-names: Briand
+        given-names: Emmanuel
+    title: Database of Piecewise Quasipolynomial Functions
+    version: "0.3.0"
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15591322
 badges:
   - citable2
   - versioned

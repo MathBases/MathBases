@@ -20,7 +20,7 @@ start_date: 2018
 related:
   - id: oriented-matroids
     relation: derived from
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Stated to list all oriented matroids of rank 3 on 6 and on 7 elements."
 short_description: "Lists of all oriented matroids of rank 3 on 6 and on 7 elements, sorted by number of bases, with C code that generates all oriented matroids of a given rank and size."
 authors:

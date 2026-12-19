@@ -25,7 +25,7 @@ code_location: "https://github.com/RuleBasedIntegration/Rubi"
 start_date: 2008
 mirrors:
   - "https://github.com/RuleBasedIntegration/IntegrationRules"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The over 6,700 indefinite-integration rules of the Rubi rule-based integrator, each with its formula and application conditions, organised as a decision tree on the form of the integrand."
 authors:
   - name: Albert D. Rich
@@ -44,6 +44,24 @@ tags:
   - "indefinite integrals"
   - "computer algebra"
   - "Gradshteyn-Ryzhik"
+citation:
+  - key: rich2018rubi
+    type: article
+    authors:
+      - family-names: Rich
+        given-names: Albert
+      - family-names: Scheibe
+        given-names: Patrick
+      - family-names: Abbasi
+        given-names: Nasser
+    title: "Rule-based integration: An extensive system of symbolic integration rules"
+    journal: Journal of Open Source Software
+    volume: 3
+    issue: 32
+    start: 1073
+    year: 2018
+    month: 12
+    doi: 10.21105/joss.01073
 badges:
   - citable
   - versioned

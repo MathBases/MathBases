@@ -20,7 +20,7 @@ num_objects: 1567
 version: "v2026.12.1"
 version_date: 2026-12-01
 changelog: "https://github.com/ralna/SIF/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The Constrained and Unconstrained Testing Environment for optimization software, with its set of nonlinear optimization test problems in SIF."
 authors:
   - name: Nick Gould

@@ -19,7 +19,7 @@ format:
 license: "none"
 num_objects: 495
 code_location: "https://www.mathstat.dal.ca/~tkolokol/maxgraphs/code/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "d-regular graphs of diameter D that attain the upper bound on algebraic connectivity, in graph6 and edge-list form, with the C search code and the paper."
 authors:
   - name: Geoffrey Exoo

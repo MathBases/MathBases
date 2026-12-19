@@ -19,7 +19,7 @@ doi: 10.7910/DVN/NFJIII
 version: "1.0"
 version_date: 2025-08-14
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   One polygonal representative for every knot type through 13 crossings;
   separate tab-separated coordinate files only through 12 crossings.
@@ -39,6 +39,23 @@ authors:
     homepage: "https://shonkwiler.org/"
 companion_papers:
   - "2508.18263"
+citation:
+  - key: cantarella2025lowstick
+    type: data
+    authors:
+      - family-names: Cantarella
+        given-names: Jason
+      - family-names: Rechnitzer
+        given-names: Andrew
+      - family-names: Schumacher
+        given-names: Henrik
+      - family-names: Shonkwiler
+        given-names: Clayton
+    title: "Low stick number polygons representing all knot types through 13 crossings"
+    version: "V1"
+    year: 2025
+    publisher: Harvard Dataverse
+    doi: 10.7910/DVN/NFJIII
 tags:
   - "polygonal knots"
   - "stick knots"

@@ -13,7 +13,7 @@ format:
   - HTML
 license: "none"
 num_objects: 375
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All known prime factors of Fermat numbers F_m. As of December 2025: 375 prime factors known,
   330 Fermat numbers known to be composite; F_0 to F_4 prime, F_5 to F_11 completely factored,

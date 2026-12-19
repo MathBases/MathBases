@@ -16,12 +16,12 @@ software:
   - Julia
 format:
   - plain text
-license: CC-BY-4.0
+license: "none"
 num_objects: 114
 size: 515293
 is_compressed: true
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Components of the principal Landau determinant for 23 Feynman diagrams under several mass and kinematic specialisations, 114 cases in all, computed with PLD.jl."
 authors:
   - name: Claudia Fevola
@@ -50,7 +50,6 @@ tags:
   - "particle physics"
 badges:
   - downloadable2
-  - has_license2
   - has_code
   - content_documentation2
   - schema

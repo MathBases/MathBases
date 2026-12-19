@@ -28,7 +28,7 @@ doi: 10.5281/zenodo.2573572
 version: "0.10.7"
 version_date: 2025-07-14
 changelog: "https://github.com/gap-packages/YangBaxter/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Classical and skew braces of size up to 150, with some exceptions, and all cycle sets
   of size less than 9 (README).
@@ -51,6 +51,20 @@ tags:
   - "racks"
   - "quandles"
   - "radical rings"
+citation:
+  - key: vendramin2025yangbaxter
+    type: software
+    authors:
+      - family-names: Vendramin
+        given-names: Leandro
+      - family-names: Konovalov
+        given-names: Olexandr
+    title: "YangBaxter, Combinatorial Solutions for the Yang-Baxter equation"
+    version: "0.10.7"
+    year: 2025
+    notes: GAP package
+    url: "https://gap-packages.github.io/YangBaxter"
+    doi: 10.5281/zenodo.15878363
 badges:
   - citable2
   - versioned2

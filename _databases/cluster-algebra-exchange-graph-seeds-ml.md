@@ -17,7 +17,7 @@ software:
   - SageMath
 license: "none"
 code_location: "https://github.com/edhirst/ClusterAlgebrasML"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Sample datasets of cluster algebra seeds in tensor form, generated from Sage exchange graphs, used to machine-learn mutation type."
 authors:
   - name: Pierre-Philippe Dechant
@@ -38,6 +38,25 @@ tags:
   - "mutation type"
   - "network science"
   - "neural networks"
+citation:
+  - key: Dechant:2022ccf
+    type: article
+    authors:
+      - family-names: Dechant
+        given-names: Pierre-Philippe
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+    title: "Cluster Algebras: Network Science and Machine Learning"
+    journal: Journal of Computer Algebra
+    volume: 8
+    start: 100008
+    year: 2023
+    doi: 10.1016/j.jaca.2023.100008
+    arxiv: "2203.13847"
 badges:
   - citable
   - downloadable

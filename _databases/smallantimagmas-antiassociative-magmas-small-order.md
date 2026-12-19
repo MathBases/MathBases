@@ -21,7 +21,7 @@ doi: 10.5281/zenodo.17165677
 changelog: "https://github.com/gap-packages/smallantimagmas/releases"
 mirrors:
   - "https://github.com/gap-packages/smallantimagmas"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Antiassociative magmas up to isomorphism and anti-isomorphism of orders 2 to 5: 1, 5,
   8891 and 233,701,268 respectively, according to the count files in the repository.
@@ -35,6 +35,19 @@ authors:
     orcid: "https://orcid.org/0000-0002-1093-7177"
 references:
   - doi: 10.1007/s10231-024-01512-5
+citation:
+  - key: smallantimagmas
+    type: software
+    authors:
+      - family-names: Zabielski
+        given-names: Kamil
+      - family-names: Mazurek
+        given-names: Ryszard
+    title: "smallantimagmas, A library of antiassociative magmas of small order"
+    version: "0.6.0"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/smallantimagmas"
 tags:
   - "groupoids"
   - "binary operations"

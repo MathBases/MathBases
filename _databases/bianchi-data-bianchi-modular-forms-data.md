@@ -19,7 +19,7 @@ related:
   - id: lmfdb
     relation: feeds
 start_date: 2016
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Raw data files for Bianchi modular forms over imaginary quadratic fields: newforms with Hecke eigenvalues, dimension tables and integral homology of SL2 and GL2."
 authors:
   - name: John Cremona

@@ -17,7 +17,7 @@ version: "5.8"
 version_date: 2026-03-04
 changelog: "https://users.cecs.anu.edu.au/~bdm/plantri/plantri-guide.txt"
 start_date: 1996
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Programs that generate one representative of each isomorphism class of planar triangulations, quadrangulations, 3-connected planar graphs, planar cubic and quartic graphs, fullerenes and related classes."
 authors:
   - name: Gunnar Brinkmann

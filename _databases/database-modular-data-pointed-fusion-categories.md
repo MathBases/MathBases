@@ -20,7 +20,7 @@ format:
 license: "none"
 start_date: 2017
 end_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The companion paper's abstract states that the database contains the modular data of the
   Drinfeld center of every Morita equivalence class of pointed fusion categories of dimension less

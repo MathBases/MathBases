@@ -24,7 +24,7 @@ related:
   - id: lmfdb
     relation: derived from
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 17,283 complex cubic fields with class number one and absolute
   discriminant below 170,520: 17,225 are proved not norm-Euclidean by
@@ -42,12 +42,26 @@ authors:
   - name: Tim Trudgian
 companion_papers:
   - "2610.38073"
+citation:
+  - key: bagger2026normeuclidean
+    type: article
+    authors:
+      - family-names: Bagger
+        given-names: Gustav Kjærbye
+      - family-names: Booker
+        given-names: Andrew R.
+      - family-names: Trudgian
+        given-names: Tim
+    title: "Determining norm-Euclidean complex cubic fields"
+    year: 2026
+    arxiv: "2610.38073"
 tags:
   - "class number one"
   - "number fields"
   - "Euclidean algorithm"
   - "Cavallar-Lemmermeyer"
 badges:
+  - citable
   - downloadable3
   - has_license2
   - has_code3
@@ -58,6 +72,8 @@ badges:
   - provenance2
   - data_validation
   - collaborative
+badge_evidence:
+  citable: "README, License and attribution: 'Cite the accompanying paper when using these computations.'"
 ---
 
 Supplementary code and data for "Determining norm-Euclidean complex cubic fields". The field list

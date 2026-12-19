@@ -20,7 +20,7 @@ related:
     relation: "part of"
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153311"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Best known packing densities and upper bounds for congruent spheres in each dimension from 1 to 48."
 short_description: "Table of the best known packing densities of congruent spheres and the best upper bounds in dimensions 1 through 48, with references and archived explicit coordinates."
 authors:
@@ -29,6 +29,15 @@ authors:
     orcid: "https://orcid.org/0000-0001-9261-4656"
 references:
   - doi: 10.1007/978-1-4757-6568-7
+citation:
+  - key: cohn2026spherepackingtable
+    type: database
+    authors:
+      - family-names: Cohn
+        given-names: Henry
+    title: Table of sphere packing density bounds
+    publisher: DSpace@MIT
+    url: "https://hdl.handle.net/1721.1/153311"
 tags:
   - "packing density"
   - "upper bounds"
@@ -37,13 +46,15 @@ tags:
   - "Leech lattice"
   - "Kepler conjecture"
 badges:
-  - citable2
+  - citable
   - downloadable
   - content_documentation2
   - completeness_guarantee
   - provenance3
   - archived2
   - collaborative
+badge_evidence:
+  citable: "The page asks that citations use the DSpace handle https://dspace.mit.edu/handle/1721.1/153311."
 ---
 
 For each dimension n from 1 to 48 the table gives the center density and density of the best known packing

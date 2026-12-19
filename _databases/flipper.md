@@ -23,7 +23,7 @@ code_location: "https://github.com/MarkCBell/flipper"
 version: "0.15.6"
 version_date: 2025-01-10
 changelog: "https://github.com/MarkCBell/flipper/blob/master/HISTORY.rst"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Python program for the action of mapping classes on laminations on punctured surfaces, shipping small censuses of pseudo-Anosov monodromies."
 authors:
   - name: Mark Bell
@@ -37,6 +37,16 @@ tags:
   - "ideal triangulations"
   - "dilatation"
   - "mapping tori"
+citation:
+  - key: bell-flipper
+    type: software
+    authors:
+      - family-names: Bell
+        given-names: Mark
+    title: flipper (Computer Software)
+    version: "0.15.6"
+    url: https://pypi.org/project/flipper/
+    notes: 2013–2018
 badges:
   - citable
   - versioned

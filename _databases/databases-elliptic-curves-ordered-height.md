@@ -19,7 +19,7 @@ completeness: "All elliptic curves y^2 = x^3 + Ax + B over Q with naive height u
 related:
   - id: lmfdb
     relation: part of
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "All 238,764,310 elliptic curves over Q of naive height up to 2.7·10^10, with conductor, torsion, Tamagawa product, 2-Selmer rank, root number and rank."
 authors:
   - name: Jennifer S. Balakrishnan

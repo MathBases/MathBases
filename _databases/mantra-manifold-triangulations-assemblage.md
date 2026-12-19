@@ -23,7 +23,7 @@ version_date: 2026-03-18
 changelog: "https://github.com/aidos-lab/mantra/releases"
 mirrors:
   - "https://github.com/aidos-lab/mantra/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Combinatorial triangulations of 2- and 3-manifolds with up to 10 vertices, labelled with homeomorphism type, orientability and Betti numbers, packaged as a benchmark for topological deep learning."
 authors:
   - name: Bastian Rieck
@@ -47,6 +47,70 @@ authors:
 companion_papers:
   - "2410.02392"
   - "2605.06467"
+citation:
+  - key: schmidt2026notriangulation
+    type: conference-paper
+    authors:
+      - family-names: Schmidt
+        given-names: Johannes S.
+      - family-names: Carrasco
+        given-names: Martin
+      - family-names: Röell
+        given-names: Ernst
+      - family-names: Wolf
+        given-names: Guy
+      - family-names: Blaser
+        given-names: Nello
+      - family-names: Rieck
+        given-names: Bastian
+    title: "No Triangulation Without Representation: Generalization in Topological Deep Learning"
+    collection-title: "Advances in Neural Information Processing Systems 39"
+    year: 2026
+    arxiv: "2605.06467"
+  - key: ballester2025mantra
+    type: conference-paper
+    authors:
+      - family-names: Ballester
+        given-names: Rubén
+      - family-names: Röell
+        given-names: Ernst
+      - family-names: Schmid
+        given-names: Daniel Bīn
+      - family-names: Alain
+        given-names: Mathieu
+      - family-names: Escalera
+        given-names: Sergio
+      - family-names: Casacuberta
+        given-names: Carles
+      - family-names: Rieck
+        given-names: Bastian
+    title: "MANTRA: The Manifold Triangulations Assemblage"
+    collection-title: "International Conference on Learning Representations (ICLR 2025)"
+    year: 2025
+    url: https://openreview.net/forum?id=X6y5CC44HM
+    arxiv: "2410.02392"
+  - key: rieck2026mantradata
+    type: data
+    authors:
+      - family-names: Rieck
+        given-names: Bastian
+      - family-names: Röell
+        given-names: Ernst
+      - family-names: Schmid
+        given-names: Daniel Bīn
+      - family-names: Ballester
+        given-names: Rubén
+      - family-names: Blaser
+        given-names: Nello
+      - family-names: Schmidt
+        given-names: Johannes
+      - family-names: Carrasco
+        given-names: Martin
+    title: "MANTRA: The Manifold Triangulations Assemblage"
+    version: "v0.0.19"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.19093771
 tags:
   - "topological deep learning"
   - "simplicial complexes"

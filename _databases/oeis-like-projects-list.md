@@ -13,7 +13,7 @@ short_description: "An OEIS wiki page describing about two dozen mathematical da
 authors:
   - name: Charles R. Greathouse IV
     homepage: "https://oeis.org/wiki/User:Charles_R_Greathouse_IV"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 references:
   - arxiv: "1304.3866"
 tags:

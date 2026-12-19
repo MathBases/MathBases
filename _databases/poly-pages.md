@@ -14,7 +14,7 @@ audience:
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Andrew Clarke's pages on polyforms (polyominoes, polyiamonds, polyhexes, polycubes, polyaboloes and many rarer kinds), with counts, pictures, construction problems and their solutions."
 authors:
   - name: Andrew Clarke

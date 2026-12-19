@@ -17,10 +17,9 @@ license: MIT
 size: 7100000000
 is_compressed: true
 doi: 10.5281/zenodo.16631321
-version: "v1"
 version_date: 2025-08-08
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "CSV tables of Alexander, Jones, HOMFLYPT and Theta polynomials, knot Floer homology and Khovanov homology for tabulated knots up to 17 crossings (HOMFLYPT and Theta up to 15)."
 authors:
   - name: Davide Gurnari
@@ -49,6 +48,28 @@ tags:
   - "knot Floer homology"
   - "crossing number"
   - "signature"
+citation:
+  - key: gurnari2025knotinvariants
+    type: data
+    authors:
+      - family-names: Gurnari
+        given-names: Davide
+      - family-names: Dłotko
+        given-names: Paweł
+      - family-names: Sazdanovic
+        given-names: Radmila
+      - family-names: Schütz
+        given-names: Dirk
+      - family-names: Bar-Natan
+        given-names: Dror
+      - family-names: Veen
+        given-names: Roland
+        name-particle: van der
+    title: Knot Invariants Data
+    publisher: Zenodo
+    year: 2025
+    month: 8
+    doi: 10.5281/zenodo.16631322
 badges:
   - citable2
   - versioned
@@ -60,6 +81,8 @@ badges:
   - schema
   - provenance2
   - archived2
+badge_evidence:
+  citable: "No citation text on the record beyond Zenodo's own 'Cite as' for DOI 10.5281/zenodo.16631322 (creators, title, Zenodo, 2025)"
 ---
 
 A Zenodo deposit (August 2025) of CSV datasets of knot invariants, one directory per invariant: the Alexander, Jones,

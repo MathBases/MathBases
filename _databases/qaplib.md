@@ -22,7 +22,7 @@ license: "none"
 num_objects: 136
 start_date: 1991
 end_date: 2011
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Test instances of the quadratic assignment problem with best known solutions, optimality status and lower bounds."
 authors:
   - name: Rainer E. Burkard

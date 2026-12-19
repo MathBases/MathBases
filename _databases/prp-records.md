@@ -16,7 +16,7 @@ num_objects: 303576
 start_date: 2000-10-26
 verification: heuristic
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Henri and Renaud Lifchitz's database of the largest known probable primes, with form, number of digits, discoverer and date."
 authors:
   - name: Henri Lifchitz
@@ -33,7 +33,7 @@ badges:
 ---
 
 A database of probable primes (PRPs): numbers that pass probable-primality tests but whose primality has not
-been proved. It holds 303,567 PRPs; the main page ranks the top 10,000 in pages of 250, each with its form
+been proved. It holds 303,576 PRPs; the main page ranks the top 10,000 in pages of 250, each with its form
 (for example (10^8177207-1)/9), number of digits, discoverer and month of discovery. The page states the
 tests a number should pass to be accepted (no prime factor below 2^32, Euler-type tests to three
 square-free bases and a strong test to a further prime base).

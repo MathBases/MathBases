@@ -24,7 +24,7 @@ related:
   - id: "mod-2-steenrod"
     relation: "overlaps"
 code_location: "http://www.rrb.wayne.edu/papers/index.html#code"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Robert Bruner's charts of Ext over the mod 2 Steenrod algebra for the sphere and many finite and stunted projective spectra, computed with his ext programs."
 authors:
   - name: Robert R. Bruner

@@ -21,7 +21,7 @@ mirrors:
 related:
   - id: on-line-encyclopedia-integer-sequences
     relation: derived from
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Programs in the LODA assembly language, mostly found by automated mining, that compute integer sequences from the OEIS, one file per A-number."
 tags:
   - "OEIS"

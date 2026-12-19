@@ -18,10 +18,9 @@ license: CC-BY-4.0
 num_objects: 3775599
 size: 3400000000
 doi: 10.5281/zenodo.16752427
-version: "v1"
 version_date: 2025-08-07
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   New quadratic APN functions in dimension eight, pairwise EA-inequivalent;
   not a complete classification (the authors estimate about six million
@@ -45,6 +44,24 @@ authors:
     homepage: "https://informatik.rub.de/symcrypt/personen/rasoolzadeh/"
 companion_papers:
   - "2508.04644"
+citation:
+  - key: beierle2025apndata
+    type: data
+    authors:
+      - family-names: Beierle
+        given-names: Christof
+      - family-names: Langevin
+        given-names: Philippe
+      - family-names: Leander
+        given-names: Gregor
+      - family-names: Polujan
+        given-names: Alexandr
+      - family-names: Rasoolzadeh
+        given-names: Shahram
+    title: "Millions of inequivalent quadratic APN functions in eight variables"
+    year: 2025
+    publisher: Zenodo
+    doi: 10.5281/zenodo.16752428
 tags:
   - "almost perfect nonlinear"
   - "vectorial Boolean functions"

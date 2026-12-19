@@ -37,7 +37,7 @@ authors:
 companion_papers:
   - "10.1016/j.jalgebra.2019.05.004"
   - "1912.03065"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The Singer algebras A[q,n,z] for z from 1 to 10000; questions about the classification up to
   isomorphism that are still open are listed in opencases.json.

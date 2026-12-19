@@ -20,7 +20,7 @@ license: "none"
 num_datasets: 2
 size: 35308743
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "CSV data sets of triples of conics with their numbers of real tritangent circles, from random sampling and hill climbing, plus certification data for an instance with 136 real circles."
 authors:
   - name: Paul Breiding

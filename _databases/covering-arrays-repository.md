@@ -12,7 +12,7 @@ compiled_by: computed
 accessible: false
 mirrors:
   - "https://web.archive.org/web/20250123125225/https://www.tamps.cinvestav.mx/~oc/"
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 short_description: "Jose Torres-Jimenez's former CINVESTAV Tamaulipas pages of covering arrays, orthogonal arrays and sequence covering arrays; the arrays were not archived."
 authors:
   - name: Jose Torres-Jimenez

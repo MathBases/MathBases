@@ -22,7 +22,7 @@ num_datasets: 6
 related:
   - id: definite-quaternion-orders-small-type-number
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Each list is stated to contain all genera of its kind: binary rational forms with class number one or
   two (complete assuming GRH), quadratic lattices of rank 3 to 16 and hermitian lattices of rank 2 to 9

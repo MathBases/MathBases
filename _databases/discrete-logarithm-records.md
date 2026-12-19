@@ -12,9 +12,17 @@ compiled_by: community
 format:
   - HTML
 license: CC-BY-SA-4.0
-start_date: 2010
-last_checked: 2026-12-18
+start_date: 2010-12-30
+last_checked: 2026-12-19
 short_description: "Wikipedia list of record discrete logarithm computations modulo primes, in finite fields of small and moderate characteristic, and on elliptic curves, with dates, sizes and teams."
+citation:
+  - key: wikipedia-discrete-logarithm-records
+    type: website
+    authors:
+      - name: Wikipedia contributors
+    title: "Discrete logarithm records"
+    publisher: Wikipedia, The Free Encyclopedia
+    url: https://en.wikipedia.org/wiki/Discrete_logarithm_records
 tags:
   - "number field sieve"
   - "function field sieve"
@@ -30,6 +38,8 @@ badges:
   - has_license2
   - provenance
   - collaborative2
+badge_evidence:
+  citable: "Wikipedia's 'Cite this page' (Special:CiteThisPage) gives the recommended citation with a permanent revision link"
 ---
 
 A Wikipedia article listing the largest discrete logarithm computations announced so far, in three

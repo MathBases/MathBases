@@ -19,13 +19,13 @@ searchable: true
 num_objects: 175985
 num_datasets: 2
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "169,011 modular data of ranks 1 to 42 and 6,974 supermodular data of ranks 2 to 26; the site estimates that it contains over 80% of modular data below rank 43."
 short_description: "Searchable database of modular and supermodular data of 2+1-dimensional topological field theories, with invariants, known realizations, possible condensations and some full F- and R-symbols."
 authors:
   - name: Jonah Berean-Dutcher
     orcid: "https://orcid.org/0009-0003-0351-8358"
-  - name: Clay Cordova
+  - name: Clay Córdova
     orcid: "https://orcid.org/0000-0002-0579-3295"
   - name: Julio Parra-Martinez
     orcid: "https://orcid.org/0000-0003-0178-1569"
@@ -33,6 +33,37 @@ authors:
 companion_papers:
   - "2610.25439"
   - "2611.24752"
+citation:
+  - key: bereandutcher2026anyonatlas
+    type: article
+    authors:
+      - family-names: Berean-Dutcher
+        given-names: Jonah
+      - family-names: Córdova
+        given-names: Clay
+      - family-names: Parra-Martinez
+        given-names: Julio
+      - family-names: Tuddenham
+        given-names: Richard
+    title: "The Anyon Atlas"
+    year: 2026
+    arxiv: "2610.25439"
+  - key: bereandutcher2026learning
+    type: article
+    authors:
+      - family-names: Berean-Dutcher
+        given-names: Jonah
+      - family-names: Córdova
+        given-names: Clay
+      - family-names: Parra-Martinez
+        given-names: Julio
+      - family-names: Tuddenham
+        given-names: Richard
+      - family-names: Zhu
+        given-names: Zekai
+    title: "Learning the Anyon Atlas"
+    year: 2026
+    arxiv: "2611.24752"
 tags:
   - "modular tensor categories"
   - "modular data"
@@ -49,6 +80,8 @@ badges:
   - completeness_guarantee
   - provenance
   - collaborative
+badge_evidence:
+  citable: "Front page of https://anyonatlas.org/ asks users to cite the two papers, with BibTeX, and the record ID"
 ---
 
 The Anyon Atlas collects modular data (S and T matrices) of modular tensor categories and supermodular

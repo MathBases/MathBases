@@ -1,6 +1,6 @@
 ---
 id: parameters-orthogonal-arrays-up-100-runs
-location: "http://neilsloane.com/doc/cent4.html"
+location: "https://neilsloane.com/doc/cent4.html"
 title: "Table of orthogonal arrays of strength 2 with up to 100 runs"
 area:
   - combinatorics
@@ -14,7 +14,7 @@ format:
   - HTML
 license: "none"
 num_objects: 684
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Intended to contain the parameters of all orthogonal arrays of strength 2
   with at most 100 runs known to the maintainer, up to deleting factors or

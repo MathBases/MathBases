@@ -11,7 +11,7 @@ compiled_by: computed
 verification: proven
 license: "none"
 code_location: "https://github.com/dcti/dnetc-client-base"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Volunteer distributed computing project that proved the optimality of the known Golomb rulers with 24 to 28 marks by exhaustive search."
 authors:
   - name: distributed.net

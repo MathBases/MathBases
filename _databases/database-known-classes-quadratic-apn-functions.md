@@ -25,7 +25,7 @@ start_date: 2026
 related:
   - id: millions-inequivalent-quadratic-apn-functions-eight
     relation: derived from
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "The classes of quadratic APN functions found in the listed sources: 5,813,648 for n = 8 and 29 for n = 10. It is not a claim that these are all classes."
 short_description: "The known CCZ classes of quadratic APN functions on F_2^8 (5,813,648) and F_2^10 (29), with a CCZ-invariant key, the invariant M, a test for equivalence to a permutation, and the sources of each class."
 references:

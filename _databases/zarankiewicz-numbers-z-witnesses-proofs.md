@@ -20,7 +20,7 @@ license: Apache-2.0
 num_objects: 18
 code_location: "https://github.com/jasondavies/zarankiewicz-numbers"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Exact values of z(m,n;3,3) for the squares 17 x 17 to 24 x 24, the
   rectangles n x (n+1) for 16 <= n <= 23, and 16 x 18 and 19 x 21, each with

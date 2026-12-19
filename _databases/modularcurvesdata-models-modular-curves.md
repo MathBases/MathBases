@@ -22,7 +22,7 @@ related:
   - id: cummins-pauli
     relation: derived from
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma files with cusp form bases and explicit models of modular curves of genus 1 to 21, with a copy of the Cummins-Pauli congruence subgroup lists and nonsplit Cartan data."
 authors:
   - name: Eran Assaf

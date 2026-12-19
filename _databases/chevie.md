@@ -38,7 +38,7 @@ authors:
 companion_papers:
   - "10.1007/BF01190329"
   - "1310.7905"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A computer algebra project in GAP and Maple for generic character tables of groups of Lie type, finite Coxeter groups and Iwahori-Hecke algebras."
 tags:
   - "generic character tables"
@@ -49,6 +49,41 @@ tags:
   - "Green functions"
   - "unipotent characters"
   - "Kazhdan-Lusztig polynomials"
+citation:
+  - key: GH96
+    type: article
+    authors:
+      - family-names: Geck
+        given-names: Meinolf
+      - family-names: Hiss
+        given-names: Gerhard
+      - family-names: Lübeck
+        given-names: Frank
+      - family-names: Malle
+        given-names: Gunter
+      - family-names: Pfeiffer
+        given-names: Götz
+    title: "CHEVIE: A system for computing and processing generic character tables for finite groups of Lie type, Weyl groups and Hecke algebras"
+    journal: Applicable Algebra in Engineering, Communication and Computing
+    volume: 7
+    issue: 3
+    start: 175
+    end: 210
+    year: 1996
+    doi: 10.1007/BF01190329
+  - key: michel2015chevie
+    type: article
+    authors:
+      - family-names: Michel
+        given-names: Jean
+    title: The development version of the CHEVIE package of GAP3
+    journal: Journal of Algebra
+    volume: 435
+    start: 308
+    end: 336
+    year: 2015
+    doi: 10.1016/j.jalgebra.2015.03.031
+    arxiv: "1310.7905"
 badges:
   - citable
   - versioned

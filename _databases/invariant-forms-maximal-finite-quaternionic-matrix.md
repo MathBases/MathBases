@@ -22,7 +22,7 @@ license: "none"
 related:
   - id: magma-database-finite-quaternionic-matrix-groups
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma-readable invariant Hermitian forms of the absolutely irreducible maximal finite subgroups of GL(n,D) for definite quaternion algebras D, one file per degree and algebra."
 authors:
   - name: Gabriele Nebe

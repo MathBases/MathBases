@@ -20,7 +20,7 @@ code_location: "https://bitbucket.org/asbuch/lrcalc"
 version: "2.1"
 changelog: "https://sites.math.rutgers.edu/~asbuch/lrcalc/lrcalc-2.1/ChangeLog"
 start_date: 1999
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A C program and library computing Littlewood-Richardson coefficients, products of Schur functions, quantum cohomology products of Grassmannians and Schubert structure constants."
 authors:
   - name: Anders S. Buch

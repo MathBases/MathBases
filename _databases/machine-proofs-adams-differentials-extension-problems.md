@@ -22,7 +22,7 @@ code_location: "https://github.com/WayneLin92/SSeqCpp"
 doi: 10.5281/zenodo.14272279
 version: "v126.3.cw49"
 version_date: 2025-02-15
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Adams spectral sequence differentials and extensions for 49 CW spectra, with a database of machine proofs and the programs that check and display them, used in the resolution of the last Kervaire invariant problem."
 authors:
   - name: Weinan Lin
@@ -35,6 +35,21 @@ companion_papers:
   - "2412.10879"
 references:
   - url: "https://waynelin92.github.io/ss/kervaire-49.html"
+citation:
+  - key: lin2025machineproofs
+    type: data
+    authors:
+      - family-names: Lin
+        given-names: Weinan
+      - family-names: Wang
+        given-names: Guozhen
+      - family-names: Xu
+        given-names: Zhouli
+    title: "Machine Proofs for Adams Differentials and Extension Problems among CW Spectra"
+    version: "v126.3.cw49"
+    year: 2025
+    publisher: Zenodo
+    doi: 10.5281/zenodo.14875701
 tags:
   - "Kervaire invariant"
   - "stable homotopy groups of spheres"

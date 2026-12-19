@@ -18,7 +18,7 @@ format:
 verification: proven
 license: "GPL-3.0"
 start_date: 2019-04
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 2-neighborly 0/1-polytopes of dimension 6. For dimension 7 the
   enumeration is complete (13,959,358,918 0/1-equivalence classes), but only

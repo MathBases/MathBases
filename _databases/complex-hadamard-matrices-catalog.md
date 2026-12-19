@@ -19,6 +19,8 @@ format:
   - HTML
 license: "GPL-3.0"
 code_location: "https://github.com/matrix-toolbox/chm"
+version: "v.2026.11.28"
+version_date: 2026-11-28
 changelog: "https://matrix-toolbox.github.io/chm/news.html"
 start_date: 2006
 authors:
@@ -31,13 +33,25 @@ authors:
     orcid: "https://orcid.org/0000-0002-0653-3639"
 companion_papers:
   - "quant-ph/0512154"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A catalogue of known families and isolated complex Hadamard matrices of orders 2 to 16 and 21, with defects, Butson types and Octave/Matlab scripts."
 tags:
   - "Butson-type Hadamard matrices"
   - "defect"
   - "Fourier matrices"
   - "mutually unbiased bases"
+citation:
+  - key: chmcatalog
+    type: website
+    authors:
+      - family-names: Bruzda
+        given-names: Wojciech
+      - family-names: Tadej
+        given-names: Wojciech
+      - family-names: Życzkowski
+        given-names: Karol
+    title: Catalog of Complex Hadamard Matrices
+    url: https://matrix-toolbox.github.io/chm
 badges:
   - citable
   - versioned

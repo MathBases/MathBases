@@ -22,7 +22,7 @@ code_location: "https://github.com/gap-packages/LocalNR"
 version: "2.1.0"
 version_date: 2026-05-22
 changelog: "https://github.com/gap-packages/LocalNR/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Complete up to isomorphism for local nearrings of orders 4, 8, 9, 16, 25, 27, 49, 81, 121, 125, 169,
   289, 343, 361 and 1331; for orders 32, 64, 128, 243 and 625 only some classes of nearrings, determined
@@ -45,6 +45,22 @@ tags:
   - "near-rings"
   - "additive group"
   - "multiplicative group"
+citation:
+  - key: localnr
+    type: software
+    authors:
+      - family-names: Raievska
+        given-names: Iryna
+      - family-names: Raievska
+        given-names: Maryna
+      - family-names: Sysak
+        given-names: Yaroslav
+    title: LocalNR, Package of local nearrings
+    version: "2.1.0"
+    year: 2026
+    month: 5
+    notes: GAP package
+    url: "https://gap-packages.github.io/LocalNR"
 badges:
   - citable
   - versioned

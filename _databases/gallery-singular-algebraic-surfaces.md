@@ -17,7 +17,7 @@ format:
   - images
 license: "none"
 num_objects: 72
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Pictures of 72 named real algebraic surfaces, most of them singular, each with its defining equation."
 authors:
   - name: Herwig Hauser

@@ -19,7 +19,7 @@ license: "CC-BY-ND-4.0"
 version: "Second edition"
 version_date: 2022-12-15
 start_date: 2008
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Dynamic survey giving an expanded, annotated version of Slater's list of Rogers-Ramanujan type q-series identities, with earliest known references"
 authors:
   - name: James Mc Laughlin
@@ -38,6 +38,21 @@ tags:
   - "Ramanujan's lost notebook"
   - "partition identities"
   - "theta functions"
+citation:
+  - key: mclaughlin2008rogersramanujanslater
+    type: article
+    authors:
+      - family-names: Mc Laughlin
+        given-names: James
+      - family-names: Sills
+        given-names: Andrew V.
+      - family-names: Zimmer
+        given-names: Peter
+    title: "Rogers-Ramanujan-Slater Type Identities"
+    journal: The Electronic Journal of Combinatorics
+    year: 2008
+    doi: 10.37236/36
+    notes: "Dynamic Surveys, #DS15: Dec 15, 2022"
 badges:
   - citable
   - versioned

@@ -23,7 +23,7 @@ mirrors:
   - "https://github.com/RuleBasedIntegration/MapleSyntaxTestSuite"
   - "https://github.com/RuleBasedIntegration/MaximaSyntaxTestSuite"
   - "https://github.com/RuleBasedIntegration/AxiomSyntaxTestSuite"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Over 72,000 indefinite-integration problems with optimal antiderivatives, in Mathematica, Maple, Maxima and Axiom syntax."
 authors:
   - name: Albert D. Rich

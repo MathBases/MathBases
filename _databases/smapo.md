@@ -15,7 +15,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Status is given per polytope: complete descriptions of STSP(n) and GTSP(n) for small n, LOP(6) and LOP(7), CUT(5) to CUT(7) and BS(4) to BS(8); conjectured complete for LOP(8) and CUT(8); possibly complete for CUT(9). The general 0/1-polytopes are examples, not a classification."
 short_description: "Library of complete and conjectured facet descriptions of small 0/1-polytopes from combinatorial optimization."
 contact_email: comopt@informatik.uni-heidelberg.de

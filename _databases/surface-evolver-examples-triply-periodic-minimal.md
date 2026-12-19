@@ -18,7 +18,7 @@ format:
   - plain text
   - images
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Pictures and Surface Evolver datafiles for about 45 triply periodic minimal surfaces of Schwarz, Schoen, Neovius, Fischer-Koch and others, with notes on their symmetries and genus."
 authors:
   - name: Ken Brakke

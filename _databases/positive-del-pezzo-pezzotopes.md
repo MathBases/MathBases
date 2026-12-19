@@ -24,7 +24,7 @@ license: CC-BY-4.0
 license_note: "Stated for the content of the project page; its code is MIT-licensed."
 start_date: 2023
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 related:
   - id: mathrepo
     relation: part of

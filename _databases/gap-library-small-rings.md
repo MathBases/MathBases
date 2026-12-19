@@ -19,7 +19,7 @@ related:
   - id: sonata-nearrings-library
     relation: derived from
 code_location: "https://github.com/gap-system/gap/blob/master/lib/ringsc.gi"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Rings (not necessarily with identity) of order 1 to 15, up to isomorphism.
 short_description: "Library in the GAP core system of the 125 rings of order up to 15, up to isomorphism"

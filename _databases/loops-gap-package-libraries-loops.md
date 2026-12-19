@@ -24,7 +24,7 @@ code_location: "https://github.com/gap-packages/loops"
 version: "3.4.5"
 version_date: 2026-07-29
 changelog: "https://github.com/gap-packages/loops/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Up to isomorphism: all nonassociative left Bol loops of order less than 17 and of order pq; left Bruck
   loops of order 3, 9, 27, 81; nonassociative Moufang loops of order at most 64 and of order 81 and 243;
@@ -49,6 +49,20 @@ tags:
   - "automorphic loops"
   - "conjugacy closed loops"
   - "nilpotent loops"
+citation:
+  - key: loops-gap
+    type: software
+    authors:
+      - family-names: Nagy
+        given-names: Gábor Péter
+      - family-names: Vojtěchovský
+        given-names: Petr
+    title: loops, Computing with quasigroups and loops in GAP
+    version: "3.4.5"
+    year: 2026
+    month: 7
+    notes: GAP package
+    url: "https://gap-packages.github.io/loops/"
 badges:
   - citable
   - versioned

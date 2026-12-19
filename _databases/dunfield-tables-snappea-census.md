@@ -14,7 +14,7 @@ format:
   - plain text
 license: "none"
 num_datasets: 4
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Nathan Dunfield's tables on the cusped SnapPea census manifolds: which of the 4815 manifolds fiber over the circle, lists of cyclic and finite Dehn surgeries, and A-polynomials of some census manifolds."
 authors:
   - name: Nathan Dunfield

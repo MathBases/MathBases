@@ -17,7 +17,7 @@ related:
     relation: overlaps
   - id: elliptic-curve-rank-leaderboard
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Chronological table of record lower bounds for the rank of an elliptic curve over Q, from Billing's rank 3 in 1938 to rank 32 in 2026, with the record curves."
 authors:
   - name: Andrej Dujella

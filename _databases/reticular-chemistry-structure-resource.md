@@ -17,9 +17,10 @@ searchable: true
 format:
   - plain text
 license: "none"
+num_objects: 4156
 num_datasets: 4
 contact_email: support@rcsr.net
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A searchable database of periodic nets, layers, ribbons and polyhedra, with symbols, symmetry, coordinates and topological data, for the design and analysis of crystal structures."
 authors:
   - name: Michael O'Keeffe
@@ -54,7 +55,7 @@ reorganisation it has four sections: 3-periodic nets (embeddings of 3-periodic g
 resource), 2-periodic layers (plane tilings and their graphs), 1-periodic ribbons (cylinder tilings and
 braids) and 0-periodic polyhedra. Each section has a default set and a "weaving" set of interlocked or
 multi-component structures such as knots, polycatenanes and interpenetrating nets. The current data files
-hold 224 polyhedra, 40 ribbons and 247 layers.
+hold 3,645 nets, 247 layers, 40 ribbons and 224 polyhedra.
 
 Each structure is identified by a three-letter symbol, possibly with an extension (such as `tts` or
 `snc-d`), and has a page with names, keywords, symmetry group, cell parameters, vertex and edge

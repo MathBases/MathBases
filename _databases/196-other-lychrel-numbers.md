@@ -17,7 +17,7 @@ format:
 license: "none"
 start_date: 2001
 end_date: 2016-02
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Wade VanLandingham's site on the reverse-and-add problem for 196 and other Lychrel numbers, with iteration milestones, Lychrel records, counts of seed numbers by digit length and downloadable seed lists."
 authors:
   - name: Wade VanLandingham
@@ -32,8 +32,8 @@ badges:
 ---
 
 A site on numbers that appear never to reach a palindrome under reverse-and-add, starting with 196. It
-records the milestones of the 196 computation (the last listed, of 10^12 iterations and 413 million digits,
-by Romain Dolbeau on 2 October 2011), a table of records for other Lychrel seeds (12 seeds from 879 to
+records the milestones of the 196 computation (the last listed, of one billion iterations and 413 million
+digits, by Romain Dolbeau on 2 October 2011), a table of records for other Lychrel seeds (12 seeds from 879 to
 99,999,999, taken to between 25 and 210 million digits, reported 2003-2006), and per digit length the number
 of seed numbers (smallest members of each Lychrel thread) found in searches up to 18 digits, completed
 between 2002 and 2011.

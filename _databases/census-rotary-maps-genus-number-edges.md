@@ -21,7 +21,7 @@ format:
   - Magma
 license: "none"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All rotary maps (chiral and fully regular) with 2 to 6000 edges in the orientable case and 2 to 3000
   edges in the non-orientable case, and all rotary maps of orientable genus 2 to 1501 and non-orientable

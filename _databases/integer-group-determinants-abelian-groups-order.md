@@ -17,7 +17,7 @@ format:
 license: CC-BY-4.0
 num_datasets: 11
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All primes 1 mod 3 below 50000, partitioned into Type 1 and Type 2, and all
   Type 2 primes 1 mod 9 below 50000, partitioned into Type 3 and Type 4.

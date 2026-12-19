@@ -19,7 +19,7 @@ format:
 license: "none"
 mirrors:
   - "http://web.archive.org/web/20221006043506/http://www.uni-math.gwdg.de/jahnel/linkstopapers.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Sums of three cubes: the 14288 essentially different integer vectors (a,b,c) found in 2006/07 with
   0 < a^3+b^3+c^3 < 1000, excluding values that are a cube or twice a cube; 14 values below 1000

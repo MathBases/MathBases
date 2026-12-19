@@ -21,7 +21,7 @@ format:
 license: "none"
 start_date: 2019
 end_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Maximal cones of a fan structure on the tropical Grassmannian TGr(3,6), moneric classes, Khovanskii bases and toric ideals of the resulting toric degenerations of cubic surfaces, up to symmetry."
 authors:
   - name: Maria Donten-Bury

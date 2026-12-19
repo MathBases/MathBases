@@ -19,7 +19,7 @@ license: "none"
 num_objects: 2184
 size: 52018
 is_compressed: false
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All zeros of the Selberg zeta function for PSL(2,Z)\H with imaginary part below 175.75; the file header
   states that no zeros are missing and that each is simple.

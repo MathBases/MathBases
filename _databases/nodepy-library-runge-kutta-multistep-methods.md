@@ -18,7 +18,7 @@ doi: 10.5281/zenodo.4275157
 version: "1.2.0"
 version_date: 2026-11-29
 changelog: "https://nodepy.readthedocs.io/en/latest/changes.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Python package for analysing numerical ODE solvers that ships coefficients of many named Runge-Kutta and multistep methods."
 authors:
   - name: David I. Ketcheson
@@ -36,6 +36,36 @@ authors:
     orcid: "https://orcid.org/0000-0003-3517-8557"
 companion_papers:
   - "10.21105/joss.02515"
+citation:
+  - key: ketcheson-nodepy
+    type: software
+    authors:
+      - family-names: Ketcheson
+        given-names: David I.
+    title: "NodePy software"
+    notes: "CITING.md asks for the version number used"
+    url: "http://github.com/ketch/nodepy/"
+    doi: 10.5281/zenodo.4275157
+  - key: ketcheson2020nodepy
+    type: article
+    authors:
+      - family-names: Ketcheson
+        given-names: David I.
+      - family-names: Ranocha
+        given-names: Hendrik
+      - family-names: Parsani
+        given-names: Matteo
+      - family-names: bin Waheed
+        given-names: Umair
+      - family-names: Hadjimichael
+        given-names: Yiannis
+    title: "NodePy: A package for the analysis of numerical ODE solvers"
+    journal: Journal of Open Source Software
+    volume: 5
+    issue: 55
+    start: 2515
+    year: 2020
+    doi: 10.21105/joss.02515
 tags:
   - "Butcher tableau"
   - "order conditions"
@@ -54,6 +84,8 @@ badges:
   - provenance2
   - archived2
   - collaborative
+badge_evidence:
+  citable: "CITING.md in the repository asks users to cite the software (with version) and the JOSS paper; Zenodo concept DOI 10.5281/zenodo.4275157."
 ---
 
 NodePy (Numerical ODEs in Python) is a package for designing, analysing and testing numerical

@@ -20,7 +20,7 @@ format:
 license: "none"
 start_date: 2021
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 related:
   - id: mathrepo
     relation: part of

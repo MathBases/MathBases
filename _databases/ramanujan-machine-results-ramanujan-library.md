@@ -21,7 +21,7 @@ verification: heuristic
 license: "none"
 code_location: "https://github.com/RamanujanMachine/LIReC"
 start_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Algorithmically discovered conjectural formulas (mostly polynomial continued fractions) for fundamental constants, and the Ramanujan Library of constants and the integer relations between them, queryable with the LIReC Python package."
 authors:
   - name: Ido Kaminer

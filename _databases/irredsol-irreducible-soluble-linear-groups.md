@@ -26,7 +26,7 @@ related:
 version: "1.4.7"
 version_date: 2026-12-12
 changelog: "https://github.com/bh11/irredsol/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All irreducible soluble subgroups of GL(n, q), up to conjugacy, for n > 1 and prime
   powers q with q^n at most 2^24 - 1 = 16,777,215; equivalently all primitive soluble

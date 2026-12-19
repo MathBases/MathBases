@@ -18,7 +18,7 @@ format:
   - SageMath
 license: "GPL-2.0"
 start_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma and SageMath code for Picard curves, with a small database of Picard curves over Q having good reduction outside two primes in {2, 3, 5, 7}."
 authors:
   - name: Jeroen Sijsling

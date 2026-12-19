@@ -10,13 +10,15 @@ kind: record table
 compiled_by:
   - curated
   - community
+access:
+  - download
 format:
   - plain text
 license: "none"
 related:
   - id: ecm-records-top-50-largest-factors
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The ten largest factors found by the elliptic curve method subject to a size-ratio condition, with earlier record holders of at least 40 digits and a history of ECM record growth."
 contact_email: champs@rpbrent.com
 authors:
@@ -32,6 +34,7 @@ tags:
   - "prime factors"
   - "champions"
 badges:
+  - downloadable2
   - content_documentation
   - provenance
   - collaborative

@@ -14,7 +14,7 @@ format:
 license: "none"
 code_location: "http://www.algorithm.uni-bayreuth.de/en/research/qdiscreta/discretaq2003.tar"
 end_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "q-analogs of 2- and 3-designs over GF(2) constructed with Singer cycle and normaliser groups, with the DISCRETAQ program used to find them."
 authors:
   - name: Michael Braun

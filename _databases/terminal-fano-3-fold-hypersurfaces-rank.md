@@ -20,10 +20,9 @@ related:
     relation: "overlaps"
 size: 42846
 doi: 10.5281/zenodo.19817919
-version: "v1"
 version_date: 2026-04-29
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All pairs (F, O(d)) with F a simplicial, projective, torsion-free toric
   4-fold of rank 2 and X_d a general nef hypersurface, not a linear cone, such
@@ -34,6 +33,16 @@ authors:
     orcid: "https://orcid.org/0009-0002-1054-803X"
 references:
   - doi: 10.5281/zenodo.5820337
+citation:
+  - key: venkatachalam2026terminalfano3
+    type: data
+    authors:
+      - family-names: Venkatachalam
+        given-names: Thamarai Valli
+    title: Terminal Fano 3-fold hypersurfaces in rank 2 toric varieties database
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.19817920
 tags:
   - "toric 4-folds"
   - "terminal singularities"

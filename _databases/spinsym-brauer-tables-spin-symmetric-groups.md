@@ -21,13 +21,24 @@ code_location: "https://github.com/gap-packages/spinsym"
 version: "1.6.0"
 version_date: 2026-11-27
 changelog: "https://github.com/gap-packages/spinsym/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Complete Brauer tables of 2.Sym(n) and 2.Alt(n) up to n = 18 in characteristic 3, 5 and 7, and of
   Sym(n) and Alt(n) up to n = 19 in characteristic 2.
 short_description: "GAP package with Brauer tables of the double covers of symmetric and alternating groups, extending the GAP Character Table Library"
 authors:
   - name: Lukas Maas
+citation:
+  - key: spinsym
+    type: software
+    authors:
+      - family-names: Maas
+        given-names: Lukas
+    title: "SpinSym, Brauer tables of spin-symmetric groups"
+    version: "1.6.0"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/spinsym/"
 tags:
   - "modular characters"
   - "double covers"

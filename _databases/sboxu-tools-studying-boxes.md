@@ -25,7 +25,7 @@ version: "2.1"
 version_date: 2026-10-20
 changelog: "https://github.com/lpp-crypto/sboxU/releases"
 start_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "SageMath/C++ library for the black-box analysis of vectorial Boolean functions (S-boxes), bundled with lists of known APN functions."
 authors:
   - name: Léo Perrin
@@ -67,6 +67,33 @@ tags:
   - "Walsh spectrum"
   - "difference distribution table"
   - "almost perfect nonlinear"
+citation:
+  - key: sboxU
+    type: software
+    authors:
+      - family-names: Perrin
+        given-names: Léo
+      - family-names: Alich
+        given-names: Jens
+      - family-names: Baudrin
+        given-names: Jules
+      - family-names: Boeuf
+        given-names: Aurélien
+      - family-names: Bonnetain
+        given-names: Xavier
+      - family-names: Couvreur
+        given-names: Alain
+      - family-names: Fruchon
+        given-names: Merlin
+      - family-names: Joly
+        given-names: Mathias
+      - family-names: Galissant
+        given-names: Pierre
+      - family-names: Stennes
+        given-names: Lukas
+    title: "sboxU: black-box analysis of discrete functions"
+    year: 2026
+    url: "https://github.com/lpp-crypto/sboxU/"
 badges:
   - citable
   - downloadable

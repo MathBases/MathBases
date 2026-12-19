@@ -14,7 +14,7 @@ compiled_by: computed
 access:
   - download
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Computational results of the Bulgarian National Seminar on Coding Theory: classifications and examples of linear codes (optimal, self-orthogonal, self-dual, two-weight, divisible, covering), optical orthogonal codes, spreads and parallelisms, orthogonal arrays and S-boxes."
 contact_email: "iliyab@math.bas.bg"
 authors:

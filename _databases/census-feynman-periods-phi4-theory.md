@@ -21,7 +21,7 @@ license: CC-BY-4.0
 num_datasets: 2
 version: "v2"
 version_date: 2017-05-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Periods of primitive log-divergent phi^4 graphs up to 11 loops, complete up to 7 loops, and of
   primitive log-divergent non-phi^4 graphs up to 8 loops; only the periods the authors could compute

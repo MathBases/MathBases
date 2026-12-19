@@ -14,7 +14,7 @@ format:
   - plain text
 verification: proven
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Exhaustive lists of species representatives of sets of k MOLS of order n for 1 < k < n <= 9, split
   into maximal and non-maximal sets, except that for n = 9 only counts are given for single squares
@@ -42,6 +42,23 @@ tags:
   - "species"
   - "transversals"
   - "Graeco-Latin squares"
+citation:
+  - key: egan2016enumerationmols
+    type: article
+    authors:
+      - family-names: Egan
+        given-names: Judith
+      - family-names: Wanless
+        given-names: Ian M.
+    title: Enumeration of MOLS of small order
+    journal: Mathematics of Computation
+    volume: 85
+    issue: 298
+    start: 799
+    end: 824
+    year: 2016
+    doi: 10.1090/mcom/3010
+    arxiv: "1406.3681"
 badges:
   - citable
   - downloadable2

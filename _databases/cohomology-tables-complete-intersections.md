@@ -17,7 +17,7 @@ authors:
   - name: Pieter Belmans
     homepage: "https://pbelmans.ncag.info"
     orcid: "https://orcid.org/0000-0002-0140-2824"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 tags:
   - "Hodge numbers"
   - "Hodge diamond"

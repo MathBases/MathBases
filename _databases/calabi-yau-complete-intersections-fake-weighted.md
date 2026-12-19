@@ -20,10 +20,9 @@ license: CC-BY-4.0
 num_datasets: 14
 size: 122900000
 doi: 10.5281/zenodo.18496873
-version: "v1"
 version_date: 2026-02-13
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All Calabi-Yau complete intersections of dimension up to five arising from nef-partitions in
   fake weighted projective spaces, except the 5-dimensional hypersurfaces, which are omitted as
@@ -41,6 +40,16 @@ tags:
   - "Hodge numbers"
   - "Euler characteristic"
   - "toric varieties"
+citation:
+  - key: ghirlanda2026cyfakeweighteddata
+    type: data
+    authors:
+      - family-names: Ghirlanda
+        given-names: Marco
+    title: Calabi-Yau Complete Intersections in fake weighted projective spaces
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.18496873
 badges:
   - citable2
   - versioned

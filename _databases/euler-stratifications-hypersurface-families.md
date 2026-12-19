@@ -24,7 +24,7 @@ num_objects: 182
 num_datasets: 2
 code_location: "https://github.com/maximilianwiesmann/EulerStratifications.jl"
 start_date: 2024
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The complete Euler stratification of binary octics in C* (182 strata) and of the GKZ families of five
   toric Fano polytopes, as computed in the paper.

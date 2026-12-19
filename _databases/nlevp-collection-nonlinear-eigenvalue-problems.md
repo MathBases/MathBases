@@ -20,7 +20,7 @@ num_objects: 80
 code_location: "https://github.com/ftisseur/nlevp"
 version: "4.1"
 version_date: 2020-07-19
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "MATLAB toolbox providing a collection of 80 nonlinear eigenvalue problems, polynomial, rational and general nonlinear, drawn from applications and the literature."
 authors:
   - name: Timo Betcke
@@ -49,7 +49,6 @@ tags:
   - "rational eigenvalue problem"
   - "matrix polynomial"
 badges:
-  - citable
   - versioned
   - downloadable2
   - cas_connection2

@@ -18,11 +18,13 @@ format:
 license: CC-BY-4.0
 num_objects: 13301464
 num_datasets: 2
+size: 40959931150
+is_compressed: true
 doi: 10.5281/zenodo.15775469
 version: "0.1"
 version_date: 2025-07-01
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All connected cubic Cayley graphs on up to 5000 vertices (1,939,864 graphs) and all connected quartic
   Cayley graphs on up to 1025 vertices (11,361,600 graphs), up to isomorphism.
@@ -43,6 +45,28 @@ tags:
   - "4-valent"
   - "4-regular graphs"
   - "Cayley sets"
+citation:
+  - key: potocnik2025cubiccayley
+    type: data
+    authors:
+      - family-names: Potočnik
+        given-names: Primož
+    title: Cubic Cayley graphs on up to 5000 vertices
+    version: "0.1"
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15775470
+  - key: potocnik2025quarticcayley
+    type: data
+    authors:
+      - family-names: Potočnik
+        given-names: Primož
+      - family-names: Evans
+        given-names: Rhys John
+    title: Quartic Cayley graphs on up to 1025 vertices
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15775678
 badges:
   - citable2
   - versioned

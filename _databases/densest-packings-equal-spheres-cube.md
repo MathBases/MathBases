@@ -17,7 +17,7 @@ format:
   - HTML
 license: "none"
 num_objects: 72
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Best known packings of n equal spheres in a unit cube for n = 1 to 72; optimality is not proved for n > 10."
 short_description: "Largest known diameters, sphere coordinates, symmetry groups and pictures for packings of n equal spheres in a cube, n = 1 to 72."
 authors:
@@ -42,7 +42,7 @@ badges:
 Best known packings of n equal spheres in a cube of edge length 1 for n = 1 to 72, by Hugo Pfoertner (pages dated
 April 13, 2005). Nine gallery pages show a rendered picture of each configuration with its own page, and the data are
 given as a table of sphere locations and a table of largest diameters (spicbest.txt, last updated 2005-06-03), which
-names the originator of each record (for example J. Schaer for n = 3 to 8 and Pfoertner for the largest n).
+names the originator of each record (for example J. Schaer for n = 3 to 10 and Pfoertner for the largest n).
 
 A companion page has an interactive viewer for n up to 72 with links to the coordinates and symmetry groups; it states
 that there are no proofs of optimality for n > 10. The viewer was re-implemented in JavaScript in 2026 from Martin

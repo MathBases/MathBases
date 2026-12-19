@@ -19,7 +19,7 @@ format:
 license: "none"
 num_objects: 14592
 num_datasets: 2
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Single-mode RCPSP sets j30, j60, j90 (480 instances each) and j120 (600);
   multi-mode MRCPSP sets of 480 to 640 instances each. Per set, the number of

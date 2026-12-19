@@ -18,7 +18,7 @@ version_date: 2026-09-26
 changelog: "https://github.com/husonlab/tegula/releases"
 mirrors:
   - "https://github.com/husonlab/tegula/releases/tag/data-v1"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All periodic tilings of the sphere, the Euclidean plane and the hyperbolic plane with Dress complexity
   at most 18, and all Euclidean and spherical tilings with Dress complexity at most 24.
@@ -39,7 +39,6 @@ tags:
   - "spherical tilings"
   - "Euclidean tilings"
 badges:
-  - citable
   - versioned
   - downloadable2
   - has_code

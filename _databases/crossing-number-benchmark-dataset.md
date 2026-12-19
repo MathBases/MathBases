@@ -21,7 +21,7 @@ version: "1.0"
 version_date: 2026-03-06
 changelog: "https://github.com/Newcombe-math/crossing-number-benchmark/releases"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark graphs from many families whose crossing numbers are known exactly, as edge lists and GraphML."
 authors:
   - name: Alex Newcombe
@@ -39,6 +39,18 @@ tags:
   - "Cartesian products"
   - "join products"
   - "Sierpinski graphs"
+citation:
+  - key: newcombe2026crossingbenchmark
+    type: data
+    authors:
+      - family-names: Newcombe
+        given-names: Alex
+      - family-names: Haythorpe
+        given-names: Michael
+    title: Crossing Number Benchmark Dataset
+    version: "1.0"
+    year: 2026
+    url: https://github.com/Newcombe-math/crossing-number-benchmark
 badges:
   - citable
   - versioned

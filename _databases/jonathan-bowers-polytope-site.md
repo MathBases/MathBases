@@ -20,7 +20,7 @@ format:
   - Excel
 license: "none"
 num_objects: 2191
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Jonathan Bowers' catalogue of the uniform polychora, grouped into numbered categories and regiments with short names, pictures and cell lists, alongside scaliform polychora, compounds and pages on higher-dimensional uniform polytopes."
 authors:
   - name: Jonathan Bowers

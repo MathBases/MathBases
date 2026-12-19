@@ -24,7 +24,7 @@ format:
 license: "none"
 num_objects: 662
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 searchable: true
 short_description: "A repository of polynomial and rational ODE systems derived from curated BioModels SBML models and preprocessed as input for symbolic computation, such as steady-state and bifurcation analysis."
 contact_email: odebase@odebase.org
@@ -41,6 +41,24 @@ authors:
 companion_papers:
   - "10.1093/bioadv/vbac027"
   - "2201.08980"
+citation:
+  - key: lueders2022odebase
+    type: article
+    authors:
+      - family-names: Lüders
+        given-names: Christoph
+      - family-names: Sturm
+        given-names: Thomas
+      - family-names: Radulescu
+        given-names: Ovidiu
+    title: "ODEbase: A Repository of ODE Systems for Systems Biology"
+    journal: Bioinformatics Advances
+    volume: 2
+    issue: 1
+    start: vbac027
+    year: 2022
+    month: 4
+    doi: 10.1093/bioadv/vbac027
 tags:
   - "BioModels"
   - "SBML"
@@ -57,6 +75,8 @@ badges:
   - has_labels
   - content_documentation
   - provenance3
+badge_evidence:
+  citable: "Home page, 'Cite ODEbase', asks users to cite the Bioinformatics Advances paper and links citation.bib."
 ---
 
 ODEbase holds systems of ordinary differential equations derived from curated SBML models of the BioModels

@@ -16,7 +16,7 @@ related:
     relation: overlaps
   - id: primgrp-library-primitive-permutation-groups
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All irreducible subgroups of GL_k(p), p prime, k >= 1 and p^k < 2500, one representative per
   conjugacy class.

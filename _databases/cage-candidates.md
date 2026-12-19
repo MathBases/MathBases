@@ -15,7 +15,7 @@ format:
   - plain text
 license: "none"
 num_objects: 7
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Adjacency lists of graphs giving upper bounds on the orders of seven small cages."
 authors:
   - name: Geoffrey Exoo

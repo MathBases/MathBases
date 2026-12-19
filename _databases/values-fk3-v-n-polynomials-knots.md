@@ -25,7 +25,7 @@ doi: 10.7910/DVN/LUOFXC
 version: "1.0"
 version_date: 2026-09-02
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All knots with at most 16 crossings in the Hoste-Thistlethwaite table
   (mirrors not listed separately, since the polynomial is unchanged under
@@ -46,6 +46,19 @@ tags:
   - "Alexander polynomial"
   - "Hoste-Thistlethwaite table"
   - "PD code"
+citation:
+  - key: li2026fk3data
+    type: data
+    authors:
+      - family-names: Li
+        given-names: Shana Yunsheng
+      - family-names: Garoufalidis
+        given-names: Stavros
+    title: Values of the FK3-polynomial of knots
+    version: "V1"
+    publisher: Harvard Dataverse
+    year: 2026
+    doi: 10.7910/DVN/LUOFXC
 badges:
   - citable2
   - versioned

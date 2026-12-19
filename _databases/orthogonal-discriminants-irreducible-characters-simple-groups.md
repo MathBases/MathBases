@@ -24,7 +24,7 @@ size: 952644
 is_compressed: false
 code_location: "https://github.com/oscar-system/Oscar.jl/tree/master/experimental/OrthogonalDiscriminants"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Orthogonal discriminants of the even-degree orthogonal irreducible characters of simple groups in the ATLAS and of their automorphic extensions, in characteristic 0 and positive characteristic."
 authors:
   - name: Gabriele Nebe

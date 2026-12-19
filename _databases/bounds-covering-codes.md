@@ -22,7 +22,7 @@ accessible: false
 mirrors:
   - "https://web.archive.org/web/20261007140535/https://old.sztaki.hu/~keri/codes/"
   - "http://web.archive.org/web/20240615214342/http://old.sztaki.hu/~keri/codes/index.htm"
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 short_description: "Tables of the best known lower and upper bounds on the minimum size of q-ary and mixed covering codes, 2 <= q <= 21."
 authors:
   - name: Gerzson Kéri

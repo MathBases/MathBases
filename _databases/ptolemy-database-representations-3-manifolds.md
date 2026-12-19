@@ -26,7 +26,7 @@ searchable: true
 size: 7886337024
 is_compressed: true
 start_date: 2013
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "PGL(2,C): all OrientableCuspedCensus manifolds up to 9 simplices, all LinkExteriors up to 16 simplices, all HTLinkExteriors up to 13 simplices except L14n31302. PGL(3,C): OrientableCuspedCensus up to 3 simplices and selected ones with 4. PGL(4,C): m004. Only representations detected by the census triangulation are found, so the set of volumes need not be complete."
 short_description: "Primary decompositions of Ptolemy varieties, with volumes of the boundary-unipotent PGL(N,C)-representations, for SnapPy census manifolds and link exteriors, retrievable from SnapPy."
 authors:

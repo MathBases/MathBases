@@ -17,7 +17,7 @@ license: "none"
 license_note: "The MATLAB and R implementations are distributed under the GNU General Public License, 'version 2.0', per their headers."
 num_objects: 47
 start_date: 2013
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "47 standard test functions for optimization algorithms, each with its formula, input domain, references and MATLAB and R implementations, and most with the global minimum."
 contact_email: "dbingham@stat.sfu.ca"
 authors:

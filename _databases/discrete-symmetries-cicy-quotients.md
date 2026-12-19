@@ -22,7 +22,7 @@ license: "none"
 num_objects: 381
 size: 301353
 is_compressed: false
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Generic discrete symmetries were classified for all 1695 quotients of CICY threefolds by the
   freely-acting symmetries in Braun's classification; the file lists the 381 quotients with non-trivial

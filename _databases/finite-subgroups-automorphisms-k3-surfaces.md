@@ -26,7 +26,7 @@ version_date: 2023-12-20
 start_date: 2021
 mirrors:
   - "https://doi.org/10.5281/zenodo.10410278"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 4167 deformation classes of pairs (X, G) of a complex K3 surface X and a
   saturated, non-symplectic, finite subgroup G of Aut(X).
@@ -46,6 +46,19 @@ tags:
   - "transcendental lattice"
   - "automorphism groups"
   - "integral lattices"
+citation:
+  - key: brandhorst2023k3groups
+    type: data
+    authors:
+      - family-names: Brandhorst
+        given-names: Simon
+      - family-names: Hofmann
+        given-names: Tommy
+    title: Finite subgroups of automorphisms of K3 surfaces
+    version: "2.1"
+    publisher: Zenodo
+    year: 2023
+    doi: 10.5281/zenodo.5781335
 badges:
   - citable2
   - versioned

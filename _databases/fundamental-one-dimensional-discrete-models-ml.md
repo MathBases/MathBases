@@ -19,7 +19,7 @@ format:
 license: MIT
 code_location: "https://github.com/geniegeist/mathrepo-chipsplitting"
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Fundamental models in the simplex Delta_n of degree d for small n and d, as files named by (n, d) for
   n <= 8 (only d = 8, 9 for n = 8, and no file for n = 7, d = 8); candidate supports are given for the

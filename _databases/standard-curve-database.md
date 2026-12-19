@@ -26,7 +26,7 @@ start_date: 2020
 mirrors:
   - "https://github.com/J08nY/std-curves"
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Curves from the standards and families listed on the site; the site states that the database is not
   complete and that curves are still being added.

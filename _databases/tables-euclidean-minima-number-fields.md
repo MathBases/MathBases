@@ -15,7 +15,7 @@ format:
 license: "none"
 num_objects: 17560
 end_date: 2013
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A table of 17,560 number fields of degree 2 to 8 with their class number and norm-Euclidean status, and the Euclidean minimum and critical points for 3,727 of them."
 authors:
   - name: Pierre Lezowski

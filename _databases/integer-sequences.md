@@ -32,6 +32,15 @@ tags:
   - "unique-period primes"
   - "squarefree binomial coefficients"
   - "figurate numbers"
+citation:
+  - key: noe-integersequences
+    type: website
+    authors:
+      - family-names: Noe
+        given-names: Tony D.
+    title: Integer Sequences
+    url: http://www.integersequences.org/
+    notes: "The site asks for the page of the sequence used, in the form: T. D. Noe, Sequence S000687, Integer Sequences, (www.IntegerSequences.org/s000687.html)"
 badges:
   - citable
   - has_labels

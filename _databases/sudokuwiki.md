@@ -14,7 +14,7 @@ audience:
 license: "other"
 license_note: "Footer says all text is copyright and for personal use only, and may be reproduced only with the author's permission."
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Andrew Stuart's catalogue of Sudoku solving strategies, grouped into families with worked examples, together with step-by-step solvers for Sudoku and its variants and collections of test puzzles."
 authors:
   - name: Andrew Stuart

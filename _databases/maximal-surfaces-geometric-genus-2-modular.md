@@ -1,7 +1,7 @@
 ---
 id: maximal-surfaces-geometric-genus-2-modular
 location: "https://github.com/jvoight/H20"
-title: "H20: code and data for maximal surfaces of geometric genus 2 and modular forms"
+title: "H20: Code for maximal surfaces of genus 2 and their modular forms"
 area:
   - number theory
   - algebraic geometry
@@ -27,7 +27,7 @@ related:
   - id: lmfdb
     relation: derived from
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Enumerations of congruence and noncongruence subgroup classes of SL2(Z), their adelic lifts and related checks, accompanying a study of maximal surfaces of geometric genus 2."
 authors:
   - name: Asher Auel
@@ -38,6 +38,16 @@ authors:
   - name: John Voight
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
+citation:
+  - key: voight2026h20
+    type: software
+    authors:
+      - family-names: Voight
+        given-names: John
+    title: "H20: Code for maximal surfaces of genus 2 and their modular forms"
+    year: 2026
+    month: 11
+    url: https://github.com/jvoight/H20
 tags:
   - "congruence subgroups"
   - "noncongruence subgroups"

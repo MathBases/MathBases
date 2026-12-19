@@ -28,6 +28,31 @@ companion_papers:
   - "1303.0181"
   - "1312.7002"
   - "1705.03728"
+citation:
+  - key: suvakov2013threebodygallery
+    type: website
+    authors:
+      - family-names: Šuvakov
+        given-names: Milovan
+      - family-names: Dmitrašinović
+        given-names: V.
+    title: Three-Body Gallery
+    publisher: Institute of Physics Belgrade
+    url: https://web.archive.org/web/20251108223828/http://three-body.ipb.ac.rs/ref.php
+  - key: suvakov2013threeclasses
+    type: article
+    authors:
+      - family-names: Šuvakov
+        given-names: Milovan
+      - family-names: Dmitrašinović
+        given-names: V.
+    title: Three Classes of Newtonian Three-Body Planar Periodic Orbits
+    journal: Physical Review Letters
+    volume: 110
+    start: 114301
+    year: 2013
+    doi: 10.1103/PhysRevLett.110.114301
+    arxiv: "1303.0181"
 tags:
   - "periodic orbits"
   - "figure-eight orbit"
@@ -40,6 +65,8 @@ badges:
   - has_license
   - content_documentation
   - provenance2
+badge_evidence:
+  citable: "ref.php (archived) asks users to cite the gallery page and Suvakov and Dmitrasinovic, PRL 110 (2013) 114301."
 ---
 
 A gallery from the Institute of Physics Belgrade of periodic orbits of the planar Newtonian

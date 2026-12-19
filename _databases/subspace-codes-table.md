@@ -38,6 +38,21 @@ authors:
     orcid: "https://orcid.org/0000-0001-5946-668X"
 companion_papers:
   - "1601.02864"
+citation:
+  - key: heinlein2016tables
+    type: article
+    authors:
+      - family-names: Heinlein
+        given-names: Daniel
+      - family-names: Kiermaier
+        given-names: Michael
+      - family-names: Kurz
+        given-names: Sascha
+      - family-names: Wassermann
+        given-names: Alfred
+    title: "Tables of subspace codes"
+    year: 2016
+    arxiv: "1601.02864"
 tags:
   - "constant dimension codes"
   - "mixed dimension codes"

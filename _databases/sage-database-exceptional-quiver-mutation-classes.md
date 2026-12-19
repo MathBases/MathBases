@@ -21,7 +21,7 @@ size: 174280
 is_compressed: true
 code_location: "https://github.com/sagemath/sage/tree/develop/build/pkgs/database_mutation_class"
 version: "1.0"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "An optional SageMath package containing all quivers in each exceptional mutation class, used to determine quiver mutation types."
 authors:
   - name: Christian Stump

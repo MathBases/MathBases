@@ -12,7 +12,7 @@ kind: dataset
 compiled_by: computed
 software:
   - Magma
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Almost simple groups G with S <= G <= Aut(S) for the simple groups S of order less than 16000000,
   and for M24, HS, J3, McL, Sz(32) and L6(2).

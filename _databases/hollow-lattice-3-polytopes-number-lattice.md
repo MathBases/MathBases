@@ -19,7 +19,7 @@ license: "none"
 num_objects: 3992
 num_datasets: 21
 size: 679647
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All hollow lattice 3-polytopes of width at least 2 that are contained in a maximal one, with 4 to 23 lattice points, and all 12 maximal hollow lattice 3-polytopes of width at least 2."
 short_description: "Vertex lists of all hollow lattice 3-polytopes of width at least 2 contained in a maximal one, by number of lattice points (4 to 23), and of the maximal hollow 3-polytopes, in polymake format."
 authors:

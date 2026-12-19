@@ -20,7 +20,7 @@ format:
   - GAP
 license: "none"
 num_objects: 8595
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 8595 reflective Lorentzian lattices of rank 3, up to isometry and
   scaling, from Allcock's unabridged table.

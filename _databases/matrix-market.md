@@ -25,9 +25,7 @@ start_date: 1996
 related:
   - id: suitesparse-matrix-collection
     relation: overlaps
-mirrors:
-  - "http://phase.hpcc.jp/mirrors/MatrixMarket/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "NIST repository of test matrices for numerical linear algebra, with 482 matrices and 25 matrix generators from the Harwell-Boeing, SPARSKIT and NEP collections and other sources."
 contact_email: matrixmarket@nist.gov
 authors:

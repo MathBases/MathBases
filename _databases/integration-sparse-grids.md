@@ -21,7 +21,7 @@ size: 98483497
 is_compressed: true
 start_date: 2007
 end_date: 2007
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Nodes and weights for the four rules GQU, KPU, GQN and KPN in dimensions 1 to 20 and accuracy levels 1 to 25;
   higher dimensions are provided only for lower accuracy levels.

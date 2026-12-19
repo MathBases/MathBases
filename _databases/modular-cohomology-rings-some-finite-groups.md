@@ -16,7 +16,7 @@ verification: proven
 license: "none"
 num_objects: 145
 end_date: 2010
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Mod-p cohomology rings of 145 pairs of a finite group that is not of prime-power order and a prime, including sporadic, Mathieu, alternating, symmetric and small Lie-type groups."
 authors:
   - name: Simon A. King

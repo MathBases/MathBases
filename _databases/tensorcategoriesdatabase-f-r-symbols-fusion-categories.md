@@ -15,10 +15,11 @@ access:
 software:
   - Julia
 license: GPL-3.0-or-later
+license_note: "The README and LICENSE state GPL-3.0-or-later; the Zenodo record of v0.1.0 is labelled MIT."
 start_date: 2025
 mirrors:
   - "https://doi.org/10.5281/zenodo.20825406"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 related:
   - id: anyonwiki
     relation: derived from
@@ -39,6 +40,26 @@ companion_papers:
   - "2601.20012"
 references:
   - doi: 10.5281/zenodo.18760250
+citation:
+  - key: maeurer2026tensorcategoriesdatabase
+    type: data
+    authors:
+      - family-names: Mäurer
+        given-names: Fabian
+    title: TensorCategoriesDatabase
+    version: "0.1.0"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.20825407
+  - key: maeurer2026tensorcategoriesjl
+    type: software
+    authors:
+      - family-names: Mäurer
+        given-names: Fabian
+    title: TensorCategories.jl
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.18760250
 tags:
   - "F-symbols"
   - "Drinfeld center"
@@ -55,6 +76,8 @@ badges:
   - provenance2
   - archived2
   - collaborative
+badge_evidence:
+  citable: "CITATION.cff in the repository with the version DOI 10.5281/zenodo.20825407; README asks users to cite TensorCategories.jl (10.5281/zenodo.18760250)."
 ---
 
 Data for fusion categories in the form used by the Julia package TensorCategories.jl, which loads it as

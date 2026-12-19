@@ -23,7 +23,7 @@ num_datasets: 10
 code_location: "https://github.com/sebastienpalcoux/fusion-ring-census"
 version: "0.4.0"
 version_date: 2026-10-26
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All based fusion rings, up to based isomorphism, of rank r with all multiplicities at
   most M, for (r, M) = (3, 1000), (4, 128), (5, 20), (6, 9), (7, 5), (8, 3), (9, 2) and
@@ -43,6 +43,25 @@ tags:
   - "tensor categories"
   - "fusion tensors"
   - "fusion rules"
+citation:
+  - key: palcoux2026lowrankgrothendieck
+    type: article
+    authors:
+      - family-names: Palcoux
+        given-names: Sébastien
+    title: "Low-rank Grothendieck rings: an AI-assisted classification project, constructions, and open problems"
+    journal: Hexagon
+    year: 2026
+    url: https://hexagonmath.org/2610.00300
+  - key: palcoux2026fusionringcensus
+    type: software
+    authors:
+      - family-names: Palcoux
+        given-names: Sébastien
+    title: "Fusion Ring Census: exact whole-rank enumeration and verification"
+    version: "0.4.0"
+    year: 2026
+    url: https://github.com/sebastienpalcoux/fusion-ring-census
 badges:
   - citable
   - versioned

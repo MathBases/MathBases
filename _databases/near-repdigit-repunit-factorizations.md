@@ -22,7 +22,7 @@ format:
   - plain text
 license: "none"
 start_date: 1999
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Each factor table states its range of factorization and lists the terms not yet factored; each table of
   primes states its range of search.

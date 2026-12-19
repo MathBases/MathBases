@@ -19,7 +19,7 @@ format:
   - plain text
 license: "none"
 code_location: "https://users.wfu.edu/rouseja/451/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma scripts, lattice lists and log files for the proof that a positive-definite integral quadratic form represents all odd positive integers if it represents those up to 451."
 authors:
   - name: Jeremy Rouse

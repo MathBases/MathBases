@@ -15,7 +15,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The embedding degree 6 page gives a sample of 72 CM discriminants up to about 10^14 (out of
   nearly 500 with |D| < 10^12). The embedding degree 10 page states that its table is complete for

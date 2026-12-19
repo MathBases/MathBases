@@ -26,7 +26,7 @@ code_location: "https://github.com/sebastienpalcoux/grothendieck-ring-classifica
 related:
   - id: fusion-ring-census
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Unrestricted classification of the based rings over C in ranks 2-7 that are Grothendieck rings of fusion
   categories (133 rings). Census records for rank 7 through multiplicity 5, rank 8 through multiplicity 3,
@@ -39,6 +39,16 @@ authors:
     homepage: "https://sebastienpalcoux.github.io/"
 references:
   - url: "https://hexagonmath.org/2610.00300"
+citation:
+  - key: palcoux2026hexagon
+    type: article
+    authors:
+      - family-names: Palcoux
+        given-names: Sébastien
+    title: "Low-rank Grothendieck rings: an AI-assisted classification project, constructions, and open problems"
+    journal: Hexagon
+    year: 2026
+    url: https://hexagonmath.org/2610.00300
 tags:
   - "fusion categories"
   - "fusion rings"
@@ -55,6 +65,8 @@ badges:
   - provenance2
   - data_validation
   - collaborative
+badge_evidence:
+  citable: "How to cite section of the atlas page names the Hexagon announcement, with BibTeX"
 ---
 
 A research atlas on the question of which based fusion rings occur as Grothendieck rings of complex fusion

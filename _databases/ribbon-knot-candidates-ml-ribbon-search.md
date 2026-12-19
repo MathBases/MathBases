@@ -21,11 +21,11 @@ num_objects: 22400
 num_datasets: 2
 size: 17560364
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
-  200 generated ribbon knots for each crossing number from 15 to 70, for each of the two generation
+  200 generated ribbon knots for each number of crossings from 15 to 70, for each of the two generation
   methods SYM and UNSYM. These are samples, not a census.
-short_description: "Two tables of generated ribbon knots, 200 per crossing number from 15 to 70 for each of two generation methods, given as PD codes with volume and crossing number, together with a Python package that searches for ribbon bands."
+short_description: "Two tables of generated ribbon knots, 200 per number of crossings from 15 to 70 for each of two generation methods, given as PD codes with volume and number of crossings, together with a Python package that searches for ribbon bands."
 authors:
   - name: Sergei Gukov
     homepage: "https://gukov.caltech.edu/"
@@ -58,9 +58,9 @@ badges:
 
 Data and code for "Searching for ribbons with machine learning". To train and test the band search, the
 authors generated ribbon knots by two methods, SYM and UNSYM (explained in the paper), 200 knots per
-crossing number for every crossing number from 15 to 70. They are in `db/sym.csv` and `db/unsym.csv`
+number of crossings for every number from 15 to 70. They are in `db/sym.csv` and `db/unsym.csv`
 (about 8.8 MB each), one knot per row with columns `PD` (planar diagram code), `vol` and
-`num_xing` (crossing number).
+`num_xing` (number of crossings of the diagram).
 
 The `ribbon` Python package, installable with pip and usable from SageMath, attaches bands at random and
 simplifies the result until it reaches the unknot, which proves that the input is ribbon; it saves an

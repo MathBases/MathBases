@@ -15,7 +15,7 @@ format:
   - PDF
 license: "none"
 start_date: 2008
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Survey of (k,g)-cages listing all known cages and tables of the current best lower and upper bounds on cage orders n(k,g)."
 authors:
   - name: Geoffrey Exoo
@@ -34,6 +34,20 @@ changelog: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS16/v
 completeness: >
   Lists all cages known at the time of the 2013 edition; bound tables cover trivalent cages of girth up
   to 32, girth-5 and girth-6 cages, and a summary of upper bounds for n(k,g).
+citation:
+  - key: exoo2008dynamic
+    type: article
+    authors:
+      - family-names: Exoo
+        given-names: Geoffrey
+      - family-names: Jajcay
+        given-names: Robert
+    title: "Dynamic Cage Survey"
+    journal: The Electronic Journal of Combinatorics
+    volume: Dynamic Surveys
+    year: 2008
+    notes: "#DS16: Jul 26, 2013"
+    doi: 10.37236/37
 tags:
   - "girth"
   - "regular graphs"
@@ -48,6 +62,8 @@ badges:
   - content_documentation
   - completeness_guarantee
   - provenance2
+badge_evidence:
+  citable: "'How to Cite' box and BibTeX download on the article page"
 ---
 
 A (k,g)-cage is a k-regular graph of girth g of minimum order. This Dynamic Survey of the Electronic

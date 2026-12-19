@@ -13,7 +13,7 @@ compiled_by: computed
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Counts of polyominoes of area up to 28, fixed and free, classified by symmetry and by number of holes."
 authors:
   - name: Tomás Oliveira e Silva

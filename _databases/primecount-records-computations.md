@@ -15,7 +15,7 @@ license: BSD-2-Clause
 num_objects: 31
 num_datasets: 5
 code_location: "https://github.com/kimwalisch/primecount"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Record values of the prime-counting function and of the nth prime computed with primecount, such as pi(10^29), with dates and the people who computed them."
 authors:
   - name: Kim Walisch

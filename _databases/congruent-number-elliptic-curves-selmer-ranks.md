@@ -1,7 +1,7 @@
 ---
 id: congruent-number-elliptic-curves-selmer-ranks
 location: "https://doi.org/10.5281/zenodo.16731845"
-title: "Dataset of congruent number elliptic curves: Selmer ranks, Mordell-Weil ranks, BSD invariants and Frobenius traces"
+title: "Dataset of congruent number elliptic curves: 2-Selmer rank, 3-Selmer rank, MW rank, analytic rank, BSD parameters and Frobenius traces"
 area:
   - number theory
 msc:
@@ -19,7 +19,7 @@ num_datasets: 9
 size: 203500000
 doi: 10.5281/zenodo.16731844
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   2-Selmer ranks and Mordell-Weil ranks of E_n: y^2 = x^3 - n^2 x for square-free n up to 3 million;
   regulators, Sha, conductors and BSD quantities for square-free n up to 1 million; Frobenius traces a_p
@@ -43,6 +43,16 @@ tags:
   - "regulator"
   - "analytic rank"
   - "machine learning"
+citation:
+  - key: deshpande2025congruentdata
+    type: data
+    authors:
+      - family-names: Deshpande
+        given-names: Priyavrat
+    title: "Dataset of congruent number elliptic curves: 2-Selmer rank, 3-Selmer rank, MW rank, analytic rank, BSD parameters and Frobenius traces"
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.16731845
 badges:
   - citable2
   - versioned

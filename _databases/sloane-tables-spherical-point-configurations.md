@@ -18,7 +18,7 @@ license: "none"
 num_datasets: 7
 mirrors:
   - "https://hdl.handle.net/1721.1/147004"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Putatively optimal configurations on the 2-sphere: coverings for N = 4 to 130, spherical t-designs for
   N up to 100, maximal-volume arrangements, and packings, coverings and maximal-volume arrangements with
@@ -70,7 +70,7 @@ value of the configuration and names the coordinate file:
   (`des3-N-t.txt`);
 - maximal-volume arrangements of N points (`maxvol3-N.txt`);
 - clusters of equal nonoverlapping hard spheres in Euclidean 3- and 4-space that minimize the second moment
-  about their centroid (`clust3-N.txt`, `clust4-N.txt`); these are not constrained to a sphere;
+  about their centroid (`clust-n-N.txt` for dimension n = 3 or 4); these are not constrained to a sphere;
 - packings, coverings and maximal-volume arrangements with icosahedral symmetry, with one point per orbit
   (`ipack3-N.txt`, `icov3-N-i-j.txt`, `imaxvol3-N-i-j.txt`).
 

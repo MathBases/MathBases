@@ -15,7 +15,7 @@ version: "1.4"
 version_date: 2025-04-10
 changelog: "https://www.math.u-bordeaux.fr/~kbelabas/research/cubic.html"
 start_date: 2009
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Karim Belabas's standalone program, built on the PARI library, that counts or lists all cubic number fields with discriminant in a given range."
 authors:
   - name: Karim Belabas

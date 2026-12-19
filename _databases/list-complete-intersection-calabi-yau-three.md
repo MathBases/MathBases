@@ -20,7 +20,7 @@ format:
   - Mathematica
 license: "none"
 num_objects: 7890
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "The list of 7890 Calabi-Yau threefolds defined as complete intersections in products of projective spaces, as first compiled by Candelas, Dale, Lütken and Schimmrigk (1988)."
 short_description: "The 7890 complete intersection Calabi-Yau threefolds in products of projective spaces, with configuration matrices, Hodge numbers and Chern class data, and in the Mathematica version Braun's freely-acting symmetries."
 companion_papers:

@@ -17,7 +17,7 @@ software:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The Regina census of closed orientable triangulated 4-manifolds with 2, 4 or 6 pentachora,
   sorted into PL-spheres, non-spheres, and a list of complexes the heuristic

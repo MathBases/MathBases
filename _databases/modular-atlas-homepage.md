@@ -39,7 +39,7 @@ authors:
     homepage: "https://www.math.rwth-aachen.de/homes/Gerhard.Hiss/"
   - name: Thomas Breuer
     homepage: "http://www.math.rwth-aachen.de/homes/Thomas.Breuer/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Home of the Modular Atlas project, with decomposition matrices of bicyclic extensions of the ATLAS simple groups, minimal faithful degrees and errata to the Atlas of Brauer Characters."
 references:
   - doi: "10.1112/S1461157000000930"

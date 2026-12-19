@@ -18,7 +18,7 @@ format:
   - images
 license: "MIT"
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Isogeny classes of typical principally polarized abelian surfaces over Q, computed from a database of genus 2 curves with conductor up to 2^20, with the Sage code that computes them."
 authors:
   - name: Raymond van Bommel

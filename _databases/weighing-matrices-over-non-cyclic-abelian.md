@@ -19,7 +19,7 @@ doi: 10.5281/zenodo.24913080
 version: "1.4.0"
 version_date: 2026-12-09
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Every pair (G, k) with G abelian and non-cyclic of order at most 200 and k a square with 1 < k < |G|; 66 pairs remain open."
 short_description: "Existence status of group-developed weighing matrices W(|G|, k) for all 1,588 pairs (G, k) with G abelian non-cyclic of order at most 200, produced with AI systems and not checked by a person."
 authors:
@@ -31,6 +31,17 @@ tags:
   - "group-developed"
   - "group invariant"
   - "perfect ternary arrays"
+citation:
+  - key: johnson2026weighingtable
+    type: data
+    authors:
+      - family-names: Johnson
+        given-names: Addison J.
+    title: "Weighing matrices developed over non-cyclic abelian groups of order at most 200: a table with evidence tiers and prior-art classes (version 1)"
+    version: "1.4.0"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24994166
 badges:
   - citable3
   - versioned2

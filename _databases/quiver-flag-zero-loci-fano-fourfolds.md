@@ -21,10 +21,9 @@ license: CC-BY-4.0
 num_objects: 170
 size: 157998
 doi: 10.5281/zenodo.17742466
-version: "v1"
 version_date: 2025-11-28
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Macaulay2 database of 170 four-dimensional quiver flag zero loci, as zero loci of vector bundles on products of Grassmannians, with their Hodge numbers and main invariants."
 authors:
   - name: Fabio Tanturri
@@ -37,6 +36,20 @@ authors:
     orcid: "https://orcid.org/0009-0003-4738-4013"
 companion_papers:
   - "2406.04389"
+citation:
+  - key: tanturri2025quiverfourfoldsdata
+    type: data
+    authors:
+      - family-names: Tanturri
+        given-names: Fabio
+      - family-names: Fatighenti
+        given-names: Enrico
+      - family-names: Tufo
+        given-names: Federico
+    title: "On the geometry of some quiver zero loci Fano fourfolds: ancillary files"
+    year: 2025
+    publisher: Zenodo
+    doi: 10.5281/zenodo.17742466
 tags:
   - "Hodge numbers"
   - "Grassmannians"

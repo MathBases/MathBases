@@ -18,7 +18,7 @@ num_objects: 5071
 version_date: 2026-10-19
 changelog: "https://bendwavy.org/klitzing/version.htm"
 start_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Richard Klitzing's catalogue of 5071 polytopes (spherical in 2 to 10 dimensions, Euclidean and hyperbolic tilings, complex polytopes) with 11935 incidence matrices."
 contact_email: "richard.klitzing@t-online.de"
 authors:

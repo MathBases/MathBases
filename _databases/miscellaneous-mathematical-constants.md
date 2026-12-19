@@ -23,7 +23,7 @@ related:
   - id: "inverse-symbolic-calculator-tables"
     relation: "derived from"
 start_date: 1996
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Simon Plouffe's collection of decimal expansions of about a hundred mathematical constants, released as Project Gutenberg eBook #634."
 authors:
   - name: Simon Plouffe

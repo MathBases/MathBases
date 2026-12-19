@@ -17,7 +17,7 @@ format:
 license: "none"
 num_objects: 1001
 start_date: 2015
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A set of 1001 Hamiltonian graphs with 66 to 9528 vertices, built to be hard for standard Hamiltonian cycle heuristics, with a file of solutions."
 authors:
   - name: Michael Haythorpe
@@ -34,6 +34,19 @@ tags:
   - "heuristics"
   - "TSPLIB format"
   - "traveling salesman problem"
+citation:
+  - key: haythorpe2018fhcp
+    type: article
+    authors:
+      - family-names: Haythorpe
+        given-names: Michael
+    title: "FHCP Challenge Set: The first set of structurally difficult instances of the Hamiltonian cycle problem"
+    journal: Bulletin of the ICA
+    volume: 83
+    start: 98
+    end: 107
+    year: 2018
+    arxiv: "1902.10352"
 badges:
   - citable
   - downloadable2

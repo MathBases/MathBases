@@ -12,7 +12,7 @@ msc:
 kind: record table
 compiled_by: curated
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Largest known (n,r)-arcs in PG(2,q), equivalently longest linear [n,3,d] codes with n-d=r, for q up to 19 and r up to 18."
 authors:
   - name: Simeon Ball

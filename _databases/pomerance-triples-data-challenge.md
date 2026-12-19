@@ -16,7 +16,7 @@ format:
 license: MIT
 num_datasets: 5
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All Pomerance triples (p, A, x0) with p at most 2^12; all distinct prefixes
   (p, A) with p at most 2^16; one triple for each prime 3 < p < 2^24.
@@ -46,7 +46,9 @@ the Montgomery curve By^2 = x^3 + Ax^2 + x modulo p, a refinement of the definit
 Pomerance.
 
 The repository holds text files of all Pomerance triples with p at most 2^10 and 2^12, all distinct
-prefixes (p, A) with p at most 2^16, and one triple for each prime 3 < p < 2^20 and 3 < p < 2^24.
+prefixes (p, A) with p at most 2^16, and one triple for each prime 3 < p < 2^20 and 3 < p < 2^24. The README also links
+larger files on the author's MIT web space (all triples with p < 2^14 and p < 2^16, one triple per prime
+below 2^28, 2^30 and 2^32); on 2026-12-19 those links returned 404.
 `vpp.py` verifies a candidate triple, and `lean_vpp.py` writes Lean code that verifies one. The
 README also records large triples found during and after the challenge, for primes from 10^12 to
 10^27, with links to the searchers' code.

@@ -23,7 +23,7 @@ completeness: "136,924,520 curves of conductor up to 10^8 and 11,378,911 curves 
 related:
   - id: lmfdb
     relation: part of
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "About 137 million elliptic curves over Q of conductor up to 10^8, plus 11 million of prime conductor up to 10^10, with analytic ranks, special values and modular degrees."
 authors:
   - name: William Stein

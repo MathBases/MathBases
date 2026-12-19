@@ -23,7 +23,7 @@ doi: 10.5281/zenodo.14618075
 start_date: 2025
 mirrors:
   - "https://github.com/JorikJooken/edgeGirthRegularGraphs"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Edge-girth-regular graphs found in the paper Exhaustive generation of edge-girth-regular graphs, in graph6 format with their parameters, together with the generation code."
 authors:
   - name: Jan Goedgebeur
@@ -38,6 +38,18 @@ tags:
   - "egr graphs"
   - "extremal graphs"
   - "cycles"
+citation:
+  - key: goedgebeur2025egrdata
+    type: data
+    authors:
+      - family-names: Goedgebeur
+        given-names: Jan
+      - family-names: Jooken
+        given-names: Jorik
+    title: Dataset for Exhaustive generation of edge-girth-regular graphs
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.14618076
 badges:
   - citable2
   - versioned

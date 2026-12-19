@@ -23,7 +23,7 @@ code_location: "https://github.com/kengokishimoto-math/new-link-table/releases"
 start_date: 2026
 mirrors:
   - "https://arxiv.org/src/2612.16549v1/anc"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 115,702 prime non-split links with at least two components and crossing number at most 14,
   up to ambient isotopy, mirror image, component orientation and component order (Theorem 1 of
@@ -48,6 +48,24 @@ tags:
   - "Hoste-Thistlethwaite"
   - "crossing number"
   - "knot table"
+citation:
+  - key: kishimoto2026linktable
+    type: article
+    authors:
+      - family-names: Kishimoto
+        given-names: Kengo
+    title: A New Table of Prime Non-Split Links and Their Geometric Classification
+    year: 2026
+    arxiv: "2612.16549"
+  - key: kishimoto2026linktabledata
+    type: data
+    authors:
+      - family-names: Kishimoto
+        given-names: Kengo
+    title: "A New Table of Prime Non-Split Links and Their Geometric Classification — Data and Verification Materials"
+    version: "1.0.0"
+    year: 2026
+    url: https://github.com/kengokishimoto-math/new-link-table
 badges:
   - citable
   - versioned

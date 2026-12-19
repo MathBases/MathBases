@@ -11,7 +11,7 @@ kind: dataset
 compiled_by: curated
 access:
   - download
-license: CC-BY-4.0
+license: "none"
 num_objects: 453
 size: 779260934
 is_compressed: true
@@ -19,7 +19,7 @@ start_date: 2014
 related:
   - id: minlplib
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A curated library of quadratic programming instances (continuous, binary and mixed-integer) with instance statistics and best known solution points."
 contact_email: "fabio.furini@uniroma1.it"
 authors:
@@ -63,13 +63,50 @@ authors:
     orcid: "https://orcid.org/0000-0003-1670-7951"
 companion_papers:
   - "10.1007/s12532-018-0147-4"
+citation:
+  - key: furini2019qplib
+    type: article
+    authors:
+      - family-names: Furini
+        given-names: Fabio
+      - family-names: Traversi
+        given-names: Emiliano
+      - family-names: Belotti
+        given-names: Pietro
+      - family-names: Frangioni
+        given-names: Antonio
+      - family-names: Gleixner
+        given-names: Ambros
+      - family-names: Gould
+        given-names: Nick
+      - family-names: Liberti
+        given-names: Leo
+      - family-names: Lodi
+        given-names: Andrea
+      - family-names: Misener
+        given-names: Ruth
+      - family-names: Mittelmann
+        given-names: Hans
+      - family-names: Sahinidis
+        given-names: Nikolaos
+      - family-names: Vigerske
+        given-names: Stefan
+      - family-names: Wiegele
+        given-names: Angelika
+    title: "QPLIB: a library of quadratic programming instances"
+    journal: Mathematical Programming Computation
+    volume: 11
+    issue: 2
+    start: 237
+    end: 265
+    year: 2019
+    doi: 10.1007/s12532-018-0147-4
 tags:
   - "mixed integer programming"
   - "QCQP"
 badges:
   - citable
   - downloadable2
-  - has_license2
   - content_documentation2
   - schema2
   - provenance3

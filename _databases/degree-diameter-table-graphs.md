@@ -26,7 +26,7 @@ version_date: 2026-01-28
 changelog: "https://data.mendeley.com/datasets/d75dzbjd4k"
 mirrors:
   - "https://doi.org/10.17632/d75dzbjd4k"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Table of the largest known graphs of maximum degree 3 to 16 and diameter 2 to 10, with constructions, authors, references and adjacency lists."
 authors:
   - name: Francesc Comellas
@@ -41,6 +41,19 @@ tags:
   - "Cayley graphs"
   - "largest known graphs"
   - "adjacency lists"
+citation:
+  - key: comellas2026degreediameter
+    type: data
+    authors:
+      - family-names: Comellas
+        given-names: Francesc
+    title: Table of Large Degree/Diameter Graphs
+    version: "11"
+    publisher: Mendeley Data
+    year: 2026
+    doi: 10.17632/d75dzbjd4k
+badge_evidence:
+  citable: "The table's reference list gives [Co26b], the Mendeley Data deposit, with its DOI"
 badges:
   - citable2
   - versioned

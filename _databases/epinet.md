@@ -24,7 +24,7 @@ related:
 version: "3.0"
 version_date: 2022-04
 changelog: "https://epinet.anu.edu.au/page/release_notes"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A catalogue of 3-periodic nets obtained from tilings of the hyperbolic plane reticulating triply periodic minimal surfaces, with the hyperbolic nets and tilings they come from."
 contact_email: webmaster@epinet.anu.edu.au
 authors:
@@ -37,6 +37,24 @@ authors:
 companion_papers:
   - "10.1107/S0108767308040592"
   - "10.1098/rsfs.2025.0087"
+citation:
+  - key: ramsden2009threedimensional
+    type: article
+    authors:
+      - family-names: Ramsden
+        given-names: Stuart J.
+      - family-names: Robins
+        given-names: Vanessa
+      - family-names: Hyde
+        given-names: Stephen T.
+    title: "Three-dimensional Euclidean nets from two-dimensional hyperbolic tilings: kaleidoscopic examples"
+    journal: Acta Crystallographica Section A
+    volume: 65
+    issue: 2
+    start: 81
+    end: 108
+    year: 2009
+    doi: 10.1107/S0108767308040592
 tags:
   - "3-periodic nets"
   - "crystal nets"
@@ -56,6 +74,8 @@ badges:
   - schema
   - provenance
   - collaborative
+badge_evidence:
+  citable: "Home page: 'If you use data from EPINET please cite' Ramsden, Robins and Hyde, Acta Cryst. A 65 (2009) 81-108"
 ---
 
 EPINET catalogues crystalline frameworks (3-periodic nets) generated from tilings of two-dimensional

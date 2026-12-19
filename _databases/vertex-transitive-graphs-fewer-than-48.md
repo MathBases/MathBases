@@ -27,7 +27,7 @@ related:
 doi: 10.5281/zenodo.4010121
 version: "1.0.0"
 version_date: 2020-09-01
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All vertex-transitive graphs on 10 to 47 vertices, of every valency, connected or not."
 short_description: "All vertex-transitive graphs on 10 to 47 vertices in graph6 format, one tar file per order."
 authors:
@@ -42,6 +42,19 @@ tags:
   - "transitive groups"
   - "Cayley graphs"
   - "census"
+citation:
+  - key: royle2020vertextransitive
+    type: data
+    authors:
+      - family-names: Royle
+        given-names: Gordon
+      - family-names: Holt
+        given-names: Derek
+    title: Vertex-transitive Graphs On Fewer Than 48 Vertices
+    version: "1.0.0"
+    publisher: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.4010122
 badges:
   - citable3
   - versioned

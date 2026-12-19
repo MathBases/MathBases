@@ -17,7 +17,7 @@ software:
 format:
   - GAP
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "GAP data files on periodic triangulations of lattices in dimensions 4 and 5: triangulations, flips, C-types, centrally symmetric Delaunay polytopes and symmetry groups."
 authors:
   - name: Mathieu Dutour Sikirić
@@ -35,8 +35,11 @@ tags:
   - "hypermetric inequalities"
   - "non-regular triangulations"
   - "tilings"
+badge_evidence:
+  has_code: "The GAP scripts that search, flip and analyse the triangulations (SearchD5.g, FLIP_*.g, GetPeriodicTriang.g) sit beside the data in the repository"
 badges:
   - downloadable
+  - has_code
   - collaborative
 ---
 

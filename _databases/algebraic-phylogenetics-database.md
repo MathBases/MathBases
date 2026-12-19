@@ -19,7 +19,8 @@ software:
   - Julia
 format:
   - YAML
-license: "MIT"
+license: other
+license_note: "The repository README releases the data under CC-BY-SA, version not stated, with acknowledgement required; the website code is under MIT."
 num_objects: 24
 code_location: "https://github.com/chgoergen/smalltreeswebsite"
 version: "0.3"
@@ -28,7 +29,7 @@ changelog: "https://github.com/chgoergen/smalltreeswebsite/releases"
 mirrors:
   - "https://github.com/chgoergen/smalltreeswebsite"
   - "https://gitlab.mis.mpg.de/goergen/smalltreeswebsite"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Phylogenetic trees and networks with three to five leaves under the Cavender-Farris-Neyman, Jukes-Cantor, Kimura 2-parameter and Kimura 3-parameter models (version 0.3); some invariants are not yet computed for the larger cases."
 short_description: "Algebraic invariants of phylogenetic models on small trees and networks, with data loadable into OSCAR."
 contact_email: maintainers@algebraicphylogenetics.org
@@ -45,6 +46,15 @@ references:
   - url: "https://www.coloradocollege.edu/aapps/ldg/small-trees/small-trees_0.html"
   - doi: "10.1007/978-3-031-64529-7_25"
   - arxiv: "2601.15807"
+citation:
+  - key: algebraicphylogenetics
+    type: database
+    authors:
+      - name: The algebraic-phylogenetics collaboration
+    title: "A database of small trees and networks in algebraic phylogenetics"
+    version: "0.3"
+    year: 2026
+    url: "https://algebraicphylogenetics.org/"
 tags:
   - "phylogenetic trees"
   - "phylogenetic networks"
@@ -68,6 +78,8 @@ badges:
   - provenance
   - archived
   - collaborative2
+badge_evidence:
+  citable: "Citation section of https://algebraicphylogenetics.org/about gives BibTeX for the database, version 0.3"
 ---
 
 Algebraic invariants of phylogenetic models on small trees and networks: for each combination of a

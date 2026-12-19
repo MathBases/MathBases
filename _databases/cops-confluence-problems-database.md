@@ -32,7 +32,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-7366-8464"
 companion_papers:
   - "10.1007/978-3-319-94205-6_23"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Database of 1655 confluence problems for first-order, conditional, context-sensitive, many-sorted and higher-order rewrite systems, used by the Confluence Competition."
 references:
   - doi: 10.1007/978-3-032-32592-1_21

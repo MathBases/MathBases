@@ -24,9 +24,8 @@ related:
   - id: transgrp-transitive-groups-library
     relation: feeds
 doi: 10.5281/zenodo.5935750
-version: "v1"
 version_date: 2022-02-01
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All 195,826,352 transitive permutation groups of degree 48, up to conjugacy in S48, as enumerated by Holt, Royle and Tracey."
 short_description: "Generators for all 195,826,352 transitive permutation groups of degree 48, numbered as in Magma, with a GAP function to read one group at a time."
 authors:
@@ -36,6 +35,18 @@ authors:
     orcid: "https://orcid.org/0000-0003-2669-4437"
 companion_papers:
   - "2102.07183"
+citation:
+  - key: lansdown2022transitive48
+    type: data
+    authors:
+      - family-names: Lansdown
+        given-names: Jesse
+      - family-names: Royle
+        given-names: Gordon F.
+    title: Transitive groups of degree 48
+    year: 2022
+    publisher: Zenodo
+    doi: 10.5281/zenodo.5935751
 tags:
   - "permutation groups"
   - "TransitiveGroup48"

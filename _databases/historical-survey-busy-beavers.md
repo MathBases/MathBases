@@ -16,7 +16,7 @@ format:
   - HTML
 license: "none"
 start_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Chronology of busy beaver champions and proven values for Turing machines of many state and symbol counts, with discoverers, dates and references."
 authors:
   - name: Pascal Michel

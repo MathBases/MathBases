@@ -16,9 +16,9 @@ format:
 verification: certified
 license: "none"
 num_objects: 10
-code_location: "https://github.com/pjritee/OD_Designs"
+code_location: "https://github.com/pjritee/pl_search_cpp"
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "JSON files of ten orthogonal designs of orders 24 and 32 whose existence was listed as unknown in the appendices of Seberry's book on orthogonal designs."
 authors:
   - name: Peter Robinson

@@ -19,7 +19,7 @@ num_objects: 5402
 start_date: 2026
 mirrors:
   - "https://roed314.github.io/gq2-data/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "JSON files, one per finite test group, recording the generating quadruples that satisfy candidate presentations of the absolute Galois group of Q_2, used to check them against known counts of 2-adic Galois extensions."
 authors:
   - name: David Roe

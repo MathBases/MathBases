@@ -20,7 +20,7 @@ format:
   - SageMath
 license: "none"
 num_datasets: 4
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All cuspidal eigenforms of weight one, new at their level, for levels up to 1500 (one Dirichlet character
   from each Galois conjugacy class); dimensions of old and new spaces for levels 1 to 1500. Sage files of

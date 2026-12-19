@@ -13,7 +13,7 @@ compiled_by: curated
 access:
   - download
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Fortran codes and data files for large-scale nonsmooth test problems, unconstrained, bound-constrained and inequality-constrained, and for maximum-of-quadratics problems."
 authors:
   - name: Napsu Karmitsa

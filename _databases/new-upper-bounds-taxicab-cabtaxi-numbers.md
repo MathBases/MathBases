@@ -20,7 +20,7 @@ format:
 license: "none"
 start_date: 2006
 end_date: 2011
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Christian Boyer's tables of the known values and best known upper bounds for Taxicab(n) and Cabtaxi(n), with discoverers, decompositions and lists of solutions."
 authors:
   - name: Christian Boyer

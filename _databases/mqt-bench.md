@@ -21,7 +21,7 @@ version: "2.4.0"
 version_date: 2026-11-13
 changelog: "https://github.com/munich-quantum-toolkit/bench/releases"
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Quantum circuit benchmarks for algorithms such as GHZ, QFT, Grover, QAOA and Shor, at four abstraction levels from the algorithm down to circuits mapped onto specific devices."
 authors:
   - name: Nils Quetschlich
@@ -51,6 +51,23 @@ tags:
   - "QAOA"
   - "Grover's algorithm"
   - "quantum Fourier transform"
+citation:
+  - key: quetschlich2023mqtbench
+    type: article
+    authors:
+      - family-names: Quetschlich
+        given-names: Nils
+      - family-names: Burgholzer
+        given-names: Lukas
+      - family-names: Wille
+        given-names: Robert
+    title: "MQT Bench: Benchmarking Software and Design Automation Tools for Quantum Computing"
+    journal: Quantum
+    volume: 7
+    start: 1062
+    year: 2023
+    doi: 10.22331/q-2023-07-20-1062
+    notes: "MQT Bench is available at https://mqt-bench.app/"
 badges:
   - citable
   - versioned

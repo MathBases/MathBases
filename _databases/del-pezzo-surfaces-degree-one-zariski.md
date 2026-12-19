@@ -18,7 +18,7 @@ license: CC-BY-4.0
 size: 1080976
 doi: 10.5281/zenodo.16148576
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Computational data on the 240 lines of a del Pezzo surface of degree one and the Weyl group W(E8) monodromy used to construct Zariski N-tuples with large N."
 authors:
   - name: Ichiro Shimada
@@ -33,6 +33,16 @@ tags:
   - "E8"
   - "monodromy"
   - "240 lines"
+citation:
+  - key: shimada2025zariskidata
+    type: data
+    authors:
+      - family-names: Shimada
+        given-names: Ichiro
+    title: "Del Pezzo surfaces of degree one and examples of Zariski multiples: Computational Data"
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.16148577
 badges:
   - citable2
   - versioned

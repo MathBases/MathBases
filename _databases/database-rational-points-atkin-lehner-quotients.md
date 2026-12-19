@@ -20,7 +20,7 @@ license: "none"
 num_objects: 424
 version: "2"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Atkin-Lehner quotients of the Shimura curves X_0(D,N) that are geometrically hyperelliptic, with their
   rational points when finite.

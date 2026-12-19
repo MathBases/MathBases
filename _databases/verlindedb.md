@@ -18,7 +18,7 @@ searchable: true
 num_objects: 125
 start_date: 2026
 code_location: "https://github.com/verlindedb/verlindedb.github.io"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Verlinde modular categories C(g, k) of Cartan types A-G, mostly those of rank below 40; the choice of
   types and levels is limited by computation time and browser rendering, so the list is not complete.

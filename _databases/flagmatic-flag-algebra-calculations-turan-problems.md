@@ -18,7 +18,7 @@ license: "BSD-2-Clause"
 code_location: "https://github.com/jsliacan/flagmatic"
 references:
   - url: "https://github.com/emil79/flagmatic"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A SageMath package for flag algebra computations of Turán-type density bounds, with certificates for a number of graph problems and a checker for them."
 authors:
   - name: Emil R. Vaughan

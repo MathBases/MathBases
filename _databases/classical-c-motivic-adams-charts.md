@@ -18,7 +18,7 @@ license: CC-BY-4.0
 size: 2800000
 doi: 10.5281/zenodo.6987156
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Adams charts essentially complete through the 90-stem, with partial results to the 110-stem."
 short_description: "Large-format Adams charts and the CSV data behind them for the 2-complete classical and C-motivic stable stems, essentially complete through stem 90 and partial to stem 110."
 authors:
@@ -38,6 +38,20 @@ tags:
   - "Adams spectral sequence"
   - "Steenrod algebra"
   - "motivic homotopy"
+citation:
+  - key: isaksen2022adamscharts
+    type: data
+    authors:
+      - family-names: Isaksen
+        given-names: Daniel C.
+      - family-names: Wang
+        given-names: Guozhen
+      - family-names: Xu
+        given-names: Zhouli
+    title: Classical and C-motivic Adams charts
+    publisher: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.6987157
 badges:
   - citable2
   - versioned

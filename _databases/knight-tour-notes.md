@@ -16,9 +16,10 @@ access:
 format:
   - HTML
   - PDF
+  - Excel
 license: "none"
 start_date: 2000
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "George Jelliss's notes on the history, theory and enumeration of knight's tours and related chessboard paths, with catalogues of tours on boards of many shapes, including all 8x8 magic knight's tours."
 contact_email: "george.jelliss@btinternet.com"
 authors:
@@ -31,9 +32,12 @@ tags:
   - "figured tours"
   - "Hamiltonian paths"
 badges:
+  - downloadable
   - content_documentation
   - provenance
   - collaborative
+badge_evidence:
+  downloadable: "Spreadsheet of 133 of the 140 magic 8x8 tours at http://www.mayhematics.com/t/tm/mkt8x8.xls, linked from the catalogue page mc.htm"
 ---
 
 A large set of pages, compiled by George Jelliss since 2000, on knight's tours and other tours by chess pieces and

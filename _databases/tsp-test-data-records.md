@@ -16,7 +16,7 @@ format:
   - plain text
 license: "none"
 num_datasets: 5
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Large travelling salesman instances in TSPLIB format (national, VLSI, World, Mona Lisa and USA collections) with best known tours, lower bounds and computation logs."
 authors:
   - name: William Cook

@@ -23,7 +23,7 @@ num_objects: 107
 related:
   - id: cohomology-rings-2-groups-order-64
     relation: derived from
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Mod-2 cohomology rings of 2-groups of order 8 to 64 with Stiefel-Whitney classes and Chern classes of their representations and Steenrod operations."
 authors:
   - name: Pierre Guillot

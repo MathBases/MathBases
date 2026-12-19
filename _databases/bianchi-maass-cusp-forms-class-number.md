@@ -21,7 +21,7 @@ license: "GPL-3.0"
 num_objects: 812
 num_datasets: 4
 start_date: 2024
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Probable Laplace eigenvalues and coefficients of Maass cusp forms for the Bianchi groups PSL(2) over the rings of integers of Q(sqrt(-d)), d = 19, 43, 67, 163, with modularity checks, search logs and C++/SageMath code."
 authors:
   - name: Eric Moss

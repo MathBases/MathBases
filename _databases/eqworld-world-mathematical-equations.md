@@ -20,7 +20,7 @@ format:
   - PDF
 license: "none"
 start_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 contact_email: eqworld@ipmnet.ru
 short_description: "Website of exact solutions and solution methods for ordinary and partial differential, integral, functional and other equations, edited by Andrei D. Polyanin."
 authors:

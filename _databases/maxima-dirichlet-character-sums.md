@@ -13,7 +13,7 @@ format:
   - HTML
   - images
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Histograms and quantile tables of the normalized maximum M(chi)/sqrt(q) of character sums over all Dirichlet characters modulo primes q from 67 to 1749073."
 authors:
   - name: Jonathan Bober

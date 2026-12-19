@@ -17,7 +17,7 @@ format:
   - images
 license: MIT
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Averaged Frobenius traces of elliptic curves over Q ordered by naive height, and the predicted murmuration densities, behind the figures of the Sawin-Sutherland paper."
 authors:
   - name: Will Sawin

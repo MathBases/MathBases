@@ -25,7 +25,7 @@ start_date: 1994
 code_location: "https://github.com/ascherer/sgb"
 mirrors:
   - "https://cs.stanford.edu/pub/sgb/sgb.tar.gz"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Knuth's literate programs and standard data sets for generating benchmark graphs and other combinatorial instances, plus sample graphs from TAOCP."
 authors:
   - name: Donald E. Knuth

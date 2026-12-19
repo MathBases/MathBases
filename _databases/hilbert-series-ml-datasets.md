@@ -24,7 +24,7 @@ related:
 start_date: 2021
 end_date: 2022-07
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Generated Hilbert series of graded rings, as coefficient lists with the embedding weights, dimension and Gorenstein index that produced them, alongside real Hilbert series of Fano 3-folds from the Graded Ring Database, built for machine-learning experiments."
 authors:
   - name: Jiakang Bao
@@ -45,6 +45,29 @@ authors:
     orcid: "https://orcid.org/0000-0001-9861-2934"
 companion_papers:
   - "2103.13436"
+citation:
+  - key: bao2022hilbert
+    type: article
+    authors:
+      - family-names: Bao
+        given-names: Jiakang
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Hofscheier
+        given-names: Johannes
+      - family-names: Kasprzyk
+        given-names: Alexander
+      - family-names: Majumder
+        given-names: Suvajit
+    title: Hilbert series, machine learning, and applications to physics
+    journal: Physics Letters B
+    volume: 827
+    start: 136966
+    year: 2022
+    doi: 10.1016/j.physletb.2022.136966
+    arxiv: "2103.13436"
 tags:
   - "machine learning"
   - "graded rings"
@@ -58,6 +81,8 @@ badges:
   - has_code
   - content_documentation
   - provenance
+badge_evidence:
+  citable: "README 'BibTeX Citation' section gives the companion paper."
 ---
 
 Data for the paper "Hilbert series, machine learning, and applications to physics" (Phys. Lett. B, 2022),

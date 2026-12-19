@@ -23,7 +23,7 @@ license: "none"
 num_objects: 203
 code_location: "https://github.com/Genus-2-torsion/Genus-2-torsion.github.io"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Records every finite abelian group known to occur as the rational torsion subgroup of a genus 2
   Jacobian over Q, with the known curve of smallest conductor for each group in each of three classes;

@@ -22,7 +22,7 @@ license: MIT
 num_objects: 561077
 num_datasets: 3
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All open subgroups H of GL(2, Zhat) with surjective determinant containing -I of level less than 240
   for which the Jacobian J_H is completely decomposable (561,077 groups); the 84 curves of Table 1 of

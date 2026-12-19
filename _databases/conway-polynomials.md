@@ -26,7 +26,7 @@ authors:
   - name: Frank Lübeck
     homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
     orcid: "https://orcid.org/0009-0001-5424-9237"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Almost all currently known Conway polynomials f_{p,n}, for primes p up to about 110000.
   Some polynomials of prime degree n that are easy to compute in GAP are not listed explicitly.
@@ -45,7 +45,6 @@ badges:
   - completeness_guarantee
   - provenance3
   - data_validation
-  - collaborative
 ---
 
 Conway polynomials, defined by Richard Parker, give a standard representation of the elements of

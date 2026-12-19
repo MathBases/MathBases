@@ -19,7 +19,7 @@ code_location: "https://github.com/gap-packages/sonata"
 version: "2.9.8"
 version_date: 2026-07-29
 changelog: "https://github.com/gap-packages/sonata/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All nearrings up to order 15 and all nearrings with identity up to order 31.
 short_description: "GAP package for finite nearrings with a library of all nearrings of order up to 15 and all nearrings with identity of order up to 31"
@@ -35,6 +35,25 @@ authors:
     homepage: "https://www.colorado.edu/math/peter-mayr"
     orcid: "https://orcid.org/0000-0003-1163-313X"
   - name: Christof Nöbauer
+citation:
+  - key: sonata
+    type: software
+    authors:
+      - family-names: Aichinger
+        given-names: Erhard
+      - family-names: Binder
+        given-names: Franz
+      - family-names: Ecker
+        given-names: Jürgen
+      - family-names: Mayr
+        given-names: Peter
+      - family-names: Nöbauer
+        given-names: Christof
+    title: "SONATA, System of nearrings and their applications"
+    version: "2.9.8"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/sonata/"
 tags:
   - "near-rings"
   - "Frobenius groups"

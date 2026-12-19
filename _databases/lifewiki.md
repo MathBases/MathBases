@@ -27,5 +27,6 @@ tags:
 ---
 
 LifeWiki is the wiki of the ConwayLife.com community, with articles on Conway's Game of Life, other
-cellular automata, and individual patterns. Catagolue, for example, links to its article on the history of
-Catagolue and its tutorial on contributing to Catagolue.
+cellular automata, and individual patterns such as still lifes, oscillators, spaceships and guns. The
+main page reported 2,773 articles in November 2026. Content is available under the GNU Free Documentation
+License 1.2 unless otherwise noted.

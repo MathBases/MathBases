@@ -21,7 +21,7 @@ related:
 version: "Millennium edition"
 version_date: 2000-12-31
 changelog: "https://maths-people.anu.edu.au/~brent/pub/pub134.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Tables of factors of a^n +- 1 for bases 13 to 99 (perfect powers excluded) with a^n < 10^255, extending the Cunningham tables, with lists of composites, ECM factors, first holes and 385,251 factors for bases up to 10000."
 authors:
   - name: Richard P. Brent

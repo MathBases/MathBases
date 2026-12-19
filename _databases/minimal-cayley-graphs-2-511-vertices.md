@@ -17,12 +17,12 @@ format:
 license: CC-BY-4.0
 num_objects: 33645009
 num_datasets: 2
-size: 12300000000
+size: 55300000000
 is_compressed: true
 start_date: 2025
 mirrors:
   - "https://atlas.graphsym.net/MinCay/mincay_2_511.tar.gz"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All minimal Cayley graphs on 2 to 511 vertices (33645009 graphs). The main record holds every order except 384;
   the 24327615 graphs of order 384 are in a separate record.
@@ -50,6 +50,35 @@ version_date: 2025-06-30
 tags:
   - "minimal generating sets"
   - "vertex-transitive graphs"
+citation:
+  - key: evans2025mincay
+    type: data
+    authors:
+      - family-names: Evans
+        given-names: Rhys John
+      - family-names: Knauer
+        given-names: Kolja
+      - family-names: Potočnik
+        given-names: Primož
+    title: "Minimal Cayley graphs on 2 to 511 vertices (excluding 384)"
+    version: "0.1"
+    year: 2025
+    publisher: Zenodo
+    doi: 10.5281/zenodo.15704803
+  - key: evans2025mincay384
+    type: data
+    authors:
+      - family-names: Evans
+        given-names: Rhys John
+      - family-names: Knauer
+        given-names: Kolja
+      - family-names: Potočnik
+        given-names: Primož
+    title: "Minimal Cayley graphs on 384 vertices"
+    version: "0.1"
+    year: 2025
+    publisher: Zenodo
+    doi: 10.5281/zenodo.15721425
 badges:
   - citable2
   - versioned

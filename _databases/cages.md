@@ -16,7 +16,7 @@ format:
   - HTML
 license: "none"
 num_objects: 47
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Table of the known orders v(k,g) of (k,g)-cages, and 47 cages given as adjacency lists with group orders, distance distributions and spectra."
 authors:
   - name: Andries Brouwer

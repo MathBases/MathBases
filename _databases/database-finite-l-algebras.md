@@ -23,7 +23,7 @@ doi: 10.5281/zenodo.6630228
 version: "v1.0.0"
 version_date: 2022-06-10
 changelog: "https://github.com/vendramin/L/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "GAP files with the finite L-algebras and finite Hilbert algebras of small size, computed for the paper On the enumeration of finite L-algebras."
 authors:
   - name: Carsten Dietzel
@@ -38,6 +38,19 @@ companion_papers:
 tags:
   - "Hilbert algebras"
   - "discrete L-algebras"
+citation:
+  - key: vendramin2022lalgebras
+    type: software
+    authors:
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "vendramin/L: v1.0.0"
+    version: "v1.0.0"
+    publisher: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.6630229
+badge_evidence:
+  citable: "README carries the Zenodo DOI badge; the Zenodo record 10.5281/zenodo.6630229 gives the citation"
 badges:
   - citable2
   - downloadable2

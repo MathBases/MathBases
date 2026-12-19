@@ -21,7 +21,7 @@ size: 52603904
 num_datasets: 3
 code_location: "https://github.com/micjoswig/TropicalModuliData"
 start_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "polymake data and scripts for moduli spaces of tropical plane curves of genus 3 to 5 and related generalised cone complexes, organised by publication."
 authors:
   - name: Sarah Brodsky
@@ -53,6 +53,40 @@ tags:
   - "secondary fan"
   - "cone complexes"
   - "honeycomb curves"
+citation:
+  - key: tropicalmodulidata
+    type: data
+    authors:
+      - family-names: Brodsky
+        given-names: Sarah
+      - family-names: Bunnett
+        given-names: Dominic
+      - family-names: Eble
+        given-names: Holger
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Pfeifle
+        given-names: Julian
+      - family-names: Tewari
+        given-names: Ayush Kumar
+    title: Tropical Moduli Data
+    url: "https://github.com/micjoswig/TropicalModuliData"
+  - key: brodsky2015moduli
+    type: article
+    authors:
+      - family-names: Brodsky
+        given-names: Sarah
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Morrison
+        given-names: Ralph
+      - family-names: Sturmfels
+        given-names: Bernd
+    title: Moduli of tropical plane curves
+    journal: Research in the Mathematical Sciences
+    volume: 2
+    year: 2015
+    doi: 10.1186/s40687-014-0018-1
 badges:
   - citable
   - downloadable2

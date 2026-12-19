@@ -13,7 +13,7 @@ compiled_by:
   - community
 license: CC-BY-SA-4.0
 start_date: 2021
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A MathOverflow question, kept up to date by Bogdan Grechuk, listing the smallest polynomial Diophantine equations whose integer solvability is open, ordered by a size measure H and by length, with the solved ones and who solved them."
 authors:
   - name: Bogdan Grechuk

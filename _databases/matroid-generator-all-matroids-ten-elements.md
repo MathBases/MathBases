@@ -12,7 +12,7 @@ compiled_by: computed
 license: "GPL-3.0"
 code_location: "https://github.com/gmou3/matroid-generator"
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "C++ program that generates all non-isomorphic matroids of a given rank on a given number of elements, used to complete the generation of all matroids on 10 elements."
 authors:
   - name: Giorgos Mousa

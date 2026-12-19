@@ -16,7 +16,7 @@ format:
 license: "none"
 num_datasets: 3
 end_date: 2001
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "D. J. Bernstein's results of searches with Elkies's method for integer vectors (a,b,c) with a^3+b^3+c^3 between -10000 and 10000, with a summary of earlier computations on sums of three cubes."
 authors:
   - name: Daniel J. Bernstein

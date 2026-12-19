@@ -25,8 +25,8 @@ version: "1.0.0"
 version_date: 2025-05-30
 changelog: "https://github.com/vendramin/roots/releases"
 mirrors:
-  - "https://doi.org/10.5281/zenodo.15554003"
-last_checked: 2026-12-18
+  - "https://doi.org/10.5281/zenodo.15554004"
+last_checked: 2026-12-19
 short_description: "GAP files with the exceptional braidings of diagonal type of ranks 2 to 8, with scripts computing their root systems and the dimensions and defining relations of the corresponding Nichols algebras."
 authors:
   - name: Iván Angiono
@@ -43,6 +43,32 @@ tags:
   - "Lie superalgebras"
   - "Cartan roots"
   - "positive characteristic"
+citation:
+  - key: angiono2026weylgroupoids
+    type: article
+    authors:
+      - family-names: Angiono
+        given-names: Iván
+      - family-names: Vendramin
+        given-names: Leandro
+    title: Computing finite Weyl groupoids
+    journal: Annali dell'Università di Ferrara. Sezione VII. Scienze Matematiche
+    volume: 72
+    issue: 3
+    start: 109
+    year: 2026
+    doi: 10.1007/s11565-026-00736-y
+    arxiv: "2505.24555"
+  - key: vendramin2025roots
+    type: software
+    authors:
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "vendramin/roots: Computing finite Weyl gropoids"
+    version: "1.0.0"
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15554003
 badges:
   - citable2
   - versioned

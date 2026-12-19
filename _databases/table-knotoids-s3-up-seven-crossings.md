@@ -18,7 +18,7 @@ format:
   - PDF
 license: MIT
 num_objects: 427
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Complete classification of prime spherical knotoids up to six crossings,
   up to rotation and mirror image;

@@ -21,7 +21,7 @@ license: "none"
 num_objects: 117000
 version_date: 2019-03-26
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Warren Kuhfeld's SAS catalogue of over 117,000 orthogonal arrays, with a text library of strength-two parent arrays up to 143 runs, a library of difference schemes, and lists of the Hadamard matrices and difference schemes the MktEx macro can construct."
 authors:
   - name: Warren F. Kuhfeld

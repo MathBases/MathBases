@@ -20,7 +20,8 @@ software:
   - GAP
   - Magma
 verification: proven
-license: MIT
+license: CC-BY-4.0
+license_note: "The README in the deposit puts the data, documentation and logs under CC-BY-4.0 and the source code under MIT; the Zenodo record metadata lists only MIT."
 num_objects: 39676
 num_datasets: 2
 size: 28100000
@@ -28,7 +29,7 @@ doi: 10.5281/zenodo.24792741
 version: "v2.102"
 version_date: 2026-12-03
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "39,010 binary cyclic codes of odd length up to 255 with exactly proven minimum distances, and 666 binary linear codes built from them that beat the lower bounds in Grassl's tables."
 authors:
   - name: Scott Duplichan
@@ -40,11 +41,23 @@ tags:
   - "codetables.de"
   - "Brouwer-Zimmermann algorithm"
   - "code bounds"
+citation:
+  - key: duplichan2026cyclicsearch
+    type: data
+    authors:
+      - family-names: Duplichan
+        given-names: Scott
+    title: "cyclicSearch 102run1: binary cyclic codes and 666 improved binary linear codes"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24792742
+badge_evidence:
+  has_license: "README.md in the Zenodo deposit: data, documentation and logs CC-BY-4.0, source code MIT"
 badges:
   - citable2
   - versioned
   - downloadable2
-  - has_license
+  - has_license2
   - has_code
   - content_documentation
   - completeness_guarantee

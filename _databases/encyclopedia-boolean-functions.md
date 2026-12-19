@@ -21,7 +21,7 @@ format:
   - PDF
 license: "none"
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Wiki on Boolean and vectorial Boolean functions for cryptography (bent, APN, plateaued functions, equivalence relations, nonlinearity), with tables of known APN functions and Magma code."
 tags:
   - "bent functions"

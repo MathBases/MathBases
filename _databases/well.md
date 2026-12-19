@@ -21,7 +21,7 @@ size: 15000000000000
 code_location: "https://github.com/PolymathicAI/the_well"
 mirrors:
   - "https://huggingface.co/polymathic-ai"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A collection of machine-learning datasets of numerical simulations of spatiotemporal physical systems (fluids, acoustics, MHD, active matter, astrophysics), about 15 TB in total."
 contact_email: "rohana@flatironinstitute.org"
 authors:
@@ -38,6 +38,37 @@ tags:
   - "surrogate models"
   - "supernova"
   - "acoustic scattering"
+citation:
+  - key: ohana2024well
+    type: article
+    authors:
+      - family-names: Ohana
+        given-names: Ruben
+      - family-names: McCabe
+        given-names: Michael
+      - family-names: Meyer
+        given-names: Lucas
+      - family-names: Morel
+        given-names: Rudy
+      - family-names: Agocs
+        given-names: Fruzsina
+      - family-names: Beneitez
+        given-names: Miguel
+      - family-names: Berger
+        given-names: Marsha
+      - family-names: Burkhart
+        given-names: Blakesly
+      - family-names: Dalziel
+        given-names: Stuart
+      - family-names: Fielding
+        given-names: Drummond
+    et-al: true
+    title: "The Well: a large-scale collection of diverse physics simulations for machine learning"
+    journal: Advances in Neural Information Processing Systems
+    volume: 37
+    start: 44989
+    end: 45037
+    year: 2024
 badges:
   - citable
   - downloadable2

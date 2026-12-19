@@ -15,7 +15,7 @@ compiled_by:
 license: "none"
 code_location: "https://github.com/pbelmans/cubic-4-folds"
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Every discriminant d from 8 up to 1000 with d congruent to 0 or 2 mod 6, the values for which C_d is
   non-empty (up to 100 shown by default); rationality and contained

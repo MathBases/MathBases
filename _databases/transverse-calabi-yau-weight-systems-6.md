@@ -22,7 +22,7 @@ num_datasets: 4
 size: 91458623
 is_compressed: true
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The 7-weight and 8-weight files contain transverse weight systems with sum of weights at most 200.
   Hodge numbers for the 8-weight (Calabi-Yau sixfold candidate) systems are approximated.
@@ -34,6 +34,22 @@ authors:
     orcid: "https://orcid.org/0000-0003-4067-0941"
 companion_papers:
   - "2311.17146"
+citation:
+  - key: hirst2024calabiyaupnw
+    type: article
+    authors:
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Schettini Gherardini
+        given-names: Tancredi
+    title: "Calabi-Yau four-, five-, sixfolds as $\\mathbb{P}^n_w$ hypersurfaces: Machine learning, approximation, and generation"
+    journal: Physical Review D
+    volume: 109
+    issue: 10
+    start: 106006
+    year: 2024
+    doi: 10.1103/PhysRevD.109.106006
+    arxiv: "2311.17146"
 tags:
   - "weighted projective spaces"
   - "Hodge numbers"

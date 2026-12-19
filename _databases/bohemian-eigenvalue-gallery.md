@@ -18,7 +18,7 @@ format:
 license: CC-BY-NC-SA-4.0
 num_objects: 48
 code_location: "https://github.com/BohemianMatrices/BHIME-Project"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Gallery of density plots of the eigenvalues of families of Bohemian matrices, whose entries come from a small discrete set"
 authors:
   - name: Steven Thornton

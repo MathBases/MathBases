@@ -15,7 +15,7 @@ format:
   - plain text
 verification: heuristic
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Putatively optimal packings of n points on spheres in 3, 4 and 5 dimensions for n up to 130, and other good packings in dimensions up to 24, with coordinates."
 authors:
   - name: N. J. A. Sloane
@@ -29,6 +29,15 @@ related:
 contact_email: "njasloane@gmail.com"
 references:
   - paper: "R. H. Hardin, N. J. A. Sloane and W. D. Smith. Spherical Codes. Book in preparation."
+citation:
+  - key: sloane-spherical-codes
+    type: website
+    authors:
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "Tables of Spherical Codes"
+    notes: "With the collaboration of R. H. Hardin, W. D. Smith and others"
+    url: "https://neilsloane.com/packings/"
 tags:
   - "points on a sphere"
   - "spherical packings"

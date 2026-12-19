@@ -23,7 +23,7 @@ related:
     relation: overlaps
   - id: "tensorcategoriesdatabase-f-r-symbols-fusion-categories"
     relation: "overlaps"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All multiplicity-free unitary fusion categories of rank at most 6 up to equivalence,
   with all inequivalent braidings for those that admit braidings.

@@ -25,7 +25,7 @@ doi: 10.5281/zenodo.5914767
 version: "1"
 version_date: 2022-02-05
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "All n from 25 up to the stated bound for which r + p_a is at most n, where r is the largest prime below n - 1 and p_a the largest prime-power divisor of n, computed for a paper on invariable generation of alternating groups."
 authors:
   - name: Robert M. Guralnick
@@ -38,6 +38,22 @@ authors:
     homepage: "https://woodroofe.net/"
 companion_papers:
   - "2201.12371"
+citation:
+  - key: guralnick2022smooth
+    type: data
+    authors:
+      - family-names: Guralnick
+        given-names: Robert M.
+      - family-names: Shareshian
+        given-names: John
+      - family-names: Woodroofe
+        given-names: Russ
+    title: "Smooth numbers in large prime gaps"
+    version: "1"
+    year: 2022
+    month: 2
+    publisher: Zenodo
+    doi: 10.5281/zenodo.5914767
 tags:
   - "invariable generation"
   - "alternating groups"

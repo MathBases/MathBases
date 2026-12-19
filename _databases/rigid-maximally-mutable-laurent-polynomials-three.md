@@ -22,7 +22,7 @@ doi: 10.5281/zenodo.6636220
 version: "v1"
 version_date: 2022-06-12
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Not exhaustive: 130 examples of rigid MMLPs with three-dimensional canonical
   Fano Newton polytope, chosen to correspond to Q-Fano threefolds of
@@ -49,6 +49,21 @@ tags:
   - "Q-Fano threefolds"
   - "period sequence"
   - "Newton polytope"
+citation:
+  - key: coates2022rigidmmlps
+    type: data
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander
+      - family-names: Pitton
+        given-names: Giuseppe
+    title: "Certain rigid maximally mutable Laurent polynomials in three variables"
+    version: "v1"
+    year: 2022
+    publisher: Zenodo
+    doi: 10.5281/zenodo.6636220
 badges:
   - citable2
   - versioned

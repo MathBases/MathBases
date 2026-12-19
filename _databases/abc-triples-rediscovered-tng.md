@@ -20,7 +20,7 @@ num_objects: 681380
 size: 19700000
 is_compressed: true
 start_date: 2021
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The 681,380 abc triples, with their qualities, found by volunteers' browsers in the abc project of TNG Technology Consulting and Matt Parker."
 authors:
   - name: TNG Technology Consulting GmbH
@@ -32,6 +32,15 @@ related:
 doi: 10.5281/zenodo.18641939
 references:
   - url: "https://www.tngtech.com/en/abc-project/"
+citation:
+  - key: tng2026abc
+    type: data
+    authors:
+      - name: TNG Technology Consulting GmbH
+    title: "abc triples rediscovered at TNG"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.18641940
 tags:
   - "abc conjecture"
   - "quality"
@@ -45,6 +54,8 @@ badges:
   - content_documentation
   - provenance
   - archived2
+badge_evidence:
+  citable: "Zenodo's Cite as box on the record gives the authors and DOI"
 ---
 
 A Zenodo deposit (version 1, February 2026) listing all 681,380 abc triples found during a 2021 collaboration of

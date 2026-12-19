@@ -17,7 +17,7 @@ format:
   - PARI/GP
 license: "GPL-2.0-or-later"
 license_note: "The GPL covers the program files; the knot and link tables state no terms."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "PARI/GP program for computing and studying Khovanov homology of knots and links, shipped with knot and link tables in its input format."
 authors:
   - name: Alexander Shumakovitch

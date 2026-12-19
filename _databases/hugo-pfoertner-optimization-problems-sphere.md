@@ -21,7 +21,7 @@ num_datasets: 3
 related:
   - id: "sloane-tables-spherical-point-configurations"
     relation: "derived from"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Best known point configurations on the sphere for maximal convex-hull volume, covering by n equal caps (n = 4 to 50) and uniform illumination by N light sources (N up to 20), with coordinates, symmetry data and pictures."
 authors:
   - name: Hugo Pfoertner

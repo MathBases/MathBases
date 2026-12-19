@@ -27,7 +27,7 @@ authors:
     homepage: "https://math.arizona.edu/people/klux"
 companion_papers:
   - "10.1080/00927879608825701"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All faithful multiplicity-free permutation characters of the sporadic simple groups and their
   automorphism groups, as classified by Breuer and Lux (1996), with the errata listed on the page

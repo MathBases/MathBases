@@ -22,7 +22,7 @@ code_location: "https://github.com/gap-packages/modisom"
 version: "3.2.0"
 version_date: 2026-10-06
 changelog: "https://github.com/gap-packages/modisom/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "GAP package for nilpotent associative algebras and the modular isomorphism problem, with a small library of Kurosh algebras"
 authors:
   - name: Bettina Eick
@@ -45,6 +45,23 @@ tags:
   - "nilpotent associative algebras"
   - "nilpotent quotient"
   - "group rings"
+citation:
+  - key: modisom
+    type: software
+    authors:
+      - family-names: Eick
+        given-names: Bettina
+      - family-names: Garcia-Lucas
+        given-names: Diego
+      - family-names: Margolis
+        given-names: Leo
+      - family-names: Moede
+        given-names: Tobias
+    title: "ModIsom, Computing automorphisms and checking isomorphisms for modular group algebras of finite p-groups"
+    version: "3.2.0"
+    year: 2026
+    notes: GAP package
+    url: https://gap-packages.github.io/modisom/
 badges:
   - citable
   - versioned2

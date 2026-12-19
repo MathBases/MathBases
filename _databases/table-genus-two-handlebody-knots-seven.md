@@ -27,7 +27,7 @@ version_date: 2026-07-23
 changelog: "https://github.com/giove91/handlebody-knots-seven-crossings/releases"
 mirrors:
   - "https://github.com/giove91/handlebody-knots-seven-crossings"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All genus two handlebody-knots with seven crossings up to mirror image; the 69 irreducible ones are HK7_1 to HK7_69."
 short_description: "Candidate lists, diagrams, invariants and machine-checkable equivalence proofs for the table of genus two handlebody-knots with seven crossings, with a Python checker."
 authors:
@@ -43,6 +43,23 @@ authors:
     orcid: "https://orcid.org/0000-0001-7006-9319"
 companion_papers:
   - "2511.12194"
+citation:
+  - key: bellettini2026handlebodydata
+    type: data
+    authors:
+      - family-names: Bellettini
+        given-names: Giovanni
+      - family-names: Paolini
+        given-names: Giovanni
+      - family-names: Paolini
+        given-names: Maurizio
+      - family-names: Wang
+        given-names: Yi-Sheng
+    title: "Supplementary computational material for \"A table of genus two handlebody-knots with seven crossings\""
+    version: "1.0.0"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.21512666
 tags:
   - "spatial graphs"
   - "Reidemeister moves"

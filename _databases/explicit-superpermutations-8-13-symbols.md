@@ -24,7 +24,7 @@ license: Apache-2.0
 num_objects: 6
 code_location: "https://github.com/jaypantone/superperm-upper-43-80"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Explicit superpermutations on 8 to 13 symbols shorter than Egan's construction, with Lean proofs of an upper bound F_3(K) + (43/80 + o(1))(K-3)! on their length."
 authors:
   - name: "Jay Pantone"

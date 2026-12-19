@@ -15,7 +15,7 @@ format:
 license: "none"
 num_objects: 2
 end_date: 2010
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Record computations from 2010 of the number of points on elliptic curves over prime fields of 3,000 and 5,000 digits using the SEA algorithm with Weber modular polynomials."
 authors:
   - name: Andrew V. Sutherland
@@ -23,6 +23,20 @@ authors:
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1202.3985"
+citation:
+  - key: sutherland2013evaluation
+    type: conference-paper
+    authors:
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "On the evaluation of modular polynomials"
+    collection-title: "ANTS X: Proceedings of the Tenth Algorithmic Number Theory Symposium"
+    volume: 1
+    start: 531
+    end: 555
+    year: 2013
+    publisher: Mathematical Sciences Publishers
+    doi: 10.2140/obs.2013.1.531
 tags:
   - "elliptic curves"
   - "SEA algorithm"
@@ -35,6 +49,8 @@ badges:
   - citable
   - content_documentation
   - provenance2
+badge_evidence:
+  citable: "The page asks that 'On the evaluation of modular polynomials' be cited when citing the result"
 ---
 
 Two record point-counting computations for elliptic curves over prime fields, made with the

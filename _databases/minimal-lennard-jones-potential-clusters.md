@@ -1,6 +1,6 @@
 ---
 id: minimal-lennard-jones-potential-clusters
-location: "http://neilsloane.com/lennardjones/index.html"
+location: "https://neilsloane.com/lennardjones/index.html"
 title: "Clusters of points in three-dimensional space with minimal Lennard-Jones potential"
 area:
   - metric geometry
@@ -17,7 +17,7 @@ format:
 verification: heuristic
 license: "none"
 num_objects: 72
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The best arrangements found by Hardin and Sloane of n = 4 to 75 points in 3 dimensions minimising the Lennard-Jones potential, with coordinates."
 authors:
   - name: R. H. Hardin

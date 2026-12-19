@@ -14,7 +14,7 @@ format:
   - graph6
 license: "none"
 code_location: "https://github.com/ferihr/graphswitching"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Large collections of strongly regular graphs, up to tens of millions per parameter set, obtained by Godsil-McKay, Wang-Qiu-Hu and Kantor switching, as gzipped graph6 files."
 authors:
   - name: Ferdinand Ihringer

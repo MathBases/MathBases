@@ -13,7 +13,7 @@ compiled_by: curated
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Best known immersion and embedding (and non-immersion and non-embedding) dimensions of real projective spaces, with a reference for each value."
 authors:
   - name: Donald M. Davis

@@ -19,7 +19,7 @@ format:
   - Magma
 license: "none"
 num_objects: 65
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Models f(u,v) = 0 of 65 modular curves X1(m,mn) with m from 2 to 10, with the universal elliptic curve and points of orders m and mn, from the work of Derickx and Sutherland on torsion over quintic and sextic fields."
 authors:
   - name: Maarten Derickx
@@ -30,6 +30,22 @@ authors:
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
   - "1608.07549"
+citation:
+  - key: derickx2017torsion
+    type: article
+    authors:
+      - family-names: Derickx
+        given-names: Maarten
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Torsion subgroups of elliptic curves over quintic and sextic number fields"
+    journal: Proceedings of the American Mathematical Society
+    volume: 145
+    issue: 10
+    start: 4233
+    end: 4245
+    year: 2017
+    doi: 10.1090/proc/13605
 tags:
   - "modular curves"
   - "elliptic curves"
@@ -45,6 +61,8 @@ badges:
   - content_documentation2
   - schema
   - provenance
+badge_evidence:
+  citable: "The page asks users of the models to cite Derickx-Sutherland, Proc. AMS 145 (2017)."
 ---
 
 Equations f(u,v) = 0 for the modular curves X1(m,mn), with parametrizations

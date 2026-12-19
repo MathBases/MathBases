@@ -11,7 +11,7 @@ compiled_by: curated
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Best known lower bounds, for each torsion group allowed over Q, for the generic rank of elliptic curves over Q(t) and for the limsup of ranks over Q."
 authors:
   - name: Andrej Dujella

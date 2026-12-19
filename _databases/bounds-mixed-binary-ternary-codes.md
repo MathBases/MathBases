@@ -13,7 +13,7 @@ compiled_by: curated
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Lower and upper bounds on N(m,n,d) for minimum distance d = 3 to 10 and m + n at most 14; the rows and columns start
   at m = 0 and n = 0. The page notes that the cases d at most 2 and d at least m+n-1 are easy and settled.

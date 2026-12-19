@@ -17,7 +17,7 @@ format:
 license: "none"
 num_datasets: 8
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Perimeter polynomials and high-density size moments for site and bond percolation on the square lattice."
 authors:
   - name: Iwan Jensen

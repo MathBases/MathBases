@@ -17,7 +17,7 @@ format:
   - images
 license: "none"
 code_location: "https://wwwhomes.uni-bielefeld.de/achim/no3in/download/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All solutions are counted, by symmetry class, for n up to 20. For larger n up to 80 the table records known
   solutions, and complete counts only for some symmetry classes.

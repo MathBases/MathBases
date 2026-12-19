@@ -15,11 +15,20 @@ software:
 format:
   - Mathematica
 start_date: 2007
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Curated polyhedron data built into the Wolfram Language: named polyhedra and compounds in classes such as Platonic, Archimedean, Kepler-Poinsot, Johnson and uniform, with coordinates and combinatorial, geometric and graphical properties."
 authors:
   - name: Wolfram Research
     type: organization
+citation:
+  - key: wolfram-polyhedrondata
+    type: software
+    authors:
+      - name: Wolfram Research
+    title: PolyhedronData
+    year: 2007
+    notes: "Wolfram Language function, updated 2026"
+    url: https://reference.wolfram.com/language/ref/PolyhedronData.html
 tags:
   - "polyhedra"
   - "Platonic solids"

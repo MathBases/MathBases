@@ -25,7 +25,7 @@ version: "1.1.3"
 version_date: 2026-12-17
 changelog: "https://github.com/JuliaLinearAlgebra/MatrixDepot.jl/blob/master/NEWS.md"
 start_date: 2014
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "An extensible Julia collection of test matrices: built-in parametrized generators plus access to the SuiteSparse and Matrix Market collections."
 authors:
   - name: Weijian Zhang

@@ -21,8 +21,8 @@ format:
   - plain text
   - HTML
 license: "none"
-start_date: 1999-01-01
-last_checked: 2026-12-18
+start_date: 1999-01
+last_checked: 2026-12-19
 short_description: "Best known (fewest-term) solutions of equal sums of like powers a_1^k+...+a_m^k = b_1^k+...+b_n^k for powers k up to 32, with discoverers, from the EulerNet distributed search."
 contact_email: "euler@free.fr"
 authors:

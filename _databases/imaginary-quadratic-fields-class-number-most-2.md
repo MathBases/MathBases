@@ -22,7 +22,7 @@ num_datasets: 2
 size: 57042404
 is_compressed: true
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 16,453,493 imaginary quadratic fields with class number h <= 2000 (largest |d| = 1,062,350,083) and
   all 4,115,897 with h <= 1000 (largest |d| = 227,932,027), proved without assuming any Riemann

@@ -22,7 +22,7 @@ format:
 license: other
 license_note: "The author consigns all original code and data in the repository to the public domain; files attributed to other sources are excluded."
 start_date: 2021
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Notebooks and data, including candidate Weil polynomials and a table of curves of genus up to 5 over F_2 sorted by zeta function, for the resolution of the relative class number one problem for function fields."
 authors:
   - name: Kiran S. Kedlaya

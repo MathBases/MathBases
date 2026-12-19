@@ -27,7 +27,7 @@ mirrors:
   - "https://keeper.mpdl.mpg.de/d/b147e89d217c4643a2b8/"
 start_date: 2023
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 related:
   - id: mathrepo
     relation: part of

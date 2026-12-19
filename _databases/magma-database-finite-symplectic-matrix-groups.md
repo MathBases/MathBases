@@ -13,7 +13,7 @@ kind: dataset
 compiled_by: curated
 software:
   - Magma
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A Magma database of the maximal finite irreducible subgroups of Sp_2n(Q) up to conjugacy in GL_2n(Q), from Kirschmer's classification."
 authors:
   - name: Markus Kirschmer

@@ -15,7 +15,7 @@ format:
 license: "none"
 code_location: "https://github.com/pbelmans/rationality"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Interactive table of what is known about rationality, stable rationality, unirationality and rational connectedness of smooth complex hypersurfaces of each degree and dimension, with methods and references."
 authors:
   - name: Pieter Belmans

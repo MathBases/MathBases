@@ -17,7 +17,7 @@ format:
   - HTML
 license: "none"
 completeness: "Link immersions up to 11 crossings (up to four components for at most nine crossings); finite racks and quandles up to size 6, biracks and biquandles up to size 4; virtual doodles with one component up to 10 crossings, planar doodles up to 14 crossings (16 for one component); two-component virtual links up to four crossings; knotoids and multi-knotoids up to 8 crossings; Gauss codes of classical knots up to 16 crossings."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Lists of virtual links, welded knots, knotoids, doodles, link immersions, finite racks, quandles and biquandles, and Gauss codes of classical knots, with the braid invariant-computation program."
 contact_email: "andrewb@layer8.co.uk"
 authors:

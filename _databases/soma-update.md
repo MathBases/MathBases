@@ -18,7 +18,7 @@ software:
 license: "none"
 start_date: 2000
 end_date: 2012
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "New SOMAs (simple orthogonal multi-arrays) and classifications, including all SOMA(k,6)s and SOMA(k,n)s with n < 6, a SOMA(4,10), and SOMA(k,10)s invariant under a group of order 25."
 authors:
   - name: Leonard H. Soicher
@@ -26,6 +26,15 @@ authors:
     orcid: "https://orcid.org/0000-0001-5836-8914"
 companion_papers:
   - "10.37236/1464"
+citation:
+  - key: soicher2012somaupdate
+    type: website
+    authors:
+      - family-names: Soicher
+        given-names: Leonard H.
+    title: "SOMA Update"
+    year: 2012
+    url: "https://webspace.maths.qmul.ac.uk/l.h.soicher/soma/"
 tags:
   - "semi-Latin squares"
   - "simple orthogonal multi-arrays"

@@ -25,7 +25,7 @@ related:
     relation: overlaps
 version: "3.6.5"
 version_date: 2023-12-15
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Representatives of all transitive permutation groups up to conjugacy in the symmetric group, of degree up
   to 47; degree 48 (195,826,352 groups) can be added from a separate Zenodo deposit. Degree 32 (almost 3

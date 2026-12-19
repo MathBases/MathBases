@@ -22,7 +22,7 @@ doi: 10.5281/zenodo.22238983
 version: "1.0.0"
 version_date: 2026-09-02
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Every isomorphism class of perfect one-factorization of K18 whose
   automorphism group is non-trivial appears exactly once; classes with
@@ -38,6 +38,19 @@ companion_papers:
 references:
   - doi: 10.5281/zenodo.22215011
   - doi: 10.5281/zenodo.22548329
+citation:
+  - key: ivanov2026k18p1f
+    type: data
+    authors:
+      - family-names: Ivanov
+        given-names: Andrei V.
+      - family-names: Tertitski
+        given-names: Leonid M.
+    title: "Perfect one-factorizations of K18 with non-trivial automorphism group: a complete catalogue"
+    version: "1.0.0"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.22238983
 tags:
   - "P1F"
   - "1-factorization"

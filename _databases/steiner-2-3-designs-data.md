@@ -20,7 +20,7 @@ format:
   - GAP
 license: CC-BY-4.0
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "The known Steiner systems S(3,k,v) with v <= 50, with the number known for each parameter set (complete classifications only where the table gives an exact count); Steiner 2-designs for a selection of small parameters, explicitly not complete."
 short_description: "Incidence data in GAP DESIGN format for the known Steiner 3-designs S(3,k,v) with v <= 50 and large lists of Steiner 2-designs and unitals for selected small parameters."
 authors:
@@ -43,6 +43,37 @@ related:
 doi: 10.5281/zenodo.17153237
 version: "v1"
 version_date: 2025-09-18
+citation:
+  - key: kiermaier2026steiner3
+    type: article
+    authors:
+      - family-names: Kiermaier
+        given-names: Michael
+      - family-names: Krčadinac
+        given-names: Vedran
+      - family-names: Wassermann
+        given-names: Alfred
+    title: "Steiner 3-designs as extensions"
+    journal: "Designs, Codes and Cryptography"
+    volume: 94
+    issue: 7
+    start: 157
+    year: 2026
+    doi: 10.1007/s10623-026-01888-w
+    arxiv: "2509.23483"
+  - key: kiermaier2025smallsteiner3
+    type: data
+    authors:
+      - family-names: Kiermaier
+        given-names: Michael
+      - family-names: Krčadinac
+        given-names: Vedran
+      - family-names: Wassermann
+        given-names: Alfred
+    title: "Small Steiner 3-designs"
+    year: 2025
+    publisher: Zenodo
+    doi: 10.5281/zenodo.17153237
 tags:
   - "Steiner systems"
   - "t-designs"

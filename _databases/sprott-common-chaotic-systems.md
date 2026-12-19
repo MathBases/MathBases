@@ -21,7 +21,7 @@ related:
     relation: "overlaps"
 start_date: 1998
 end_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Reference values of Lyapunov exponents, Kaplan-Yorke dimension and correlation dimension for eight standard chaotic maps and flows."
 authors:
   - name: J. C. Sprott

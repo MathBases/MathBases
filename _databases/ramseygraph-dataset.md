@@ -28,7 +28,7 @@ authors:
   - name: Xueyuan Lin
     homepage: "https://linxueyuan.online/"
     orcid: "https://orcid.org/0000-0002-8489-7796"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Ramsey(s,t) graphs in graph6 format, repackaged as a Hugging Face dataset with a Python loader and a table of known Ramsey numbers."
 references:
   - doi: 10.37236/21

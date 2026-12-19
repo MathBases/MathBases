@@ -31,7 +31,7 @@ related:
 doi: 10.5281/zenodo.24211099
 version: "1.0.0"
 version_date: 2026-12-12
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Every GLSM class of the favourable reflexive polytopes in toricpf's list for
   h11 = 1 to 6: all classes proven for h11 <= 5 (4, 35, 240, 1,181 and 4,897
@@ -47,6 +47,29 @@ companion_papers:
   - "2612.23426"
 references:
   - doi: 10.5281/zenodo.25130392
+citation:
+  - key: stepniczka2026picardfuchsideals
+    type: article
+    authors:
+      - family-names: Stepniczka
+        given-names: Michael
+      - family-names: Kotlewski
+        given-names: Sören
+    title: "Picard-Fuchs Ideals from Mirror Symmetry: an Algorithm for Multiparameter Calabi-Yau Threefolds"
+    year: 2026
+    arxiv: "2612.23426"
+  - key: stepniczka2026toricpfdata
+    type: data
+    authors:
+      - family-names: Stepniczka
+        given-names: Michael
+      - family-names: Kotlewski
+        given-names: Sören
+    title: toricpf 1.0.0 data
+    version: "1.0.0"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.24211100
 tags:
   - "mirror symmetry"
   - "GKZ systems"

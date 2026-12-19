@@ -22,7 +22,7 @@ num_objects: 4576128
 size: 521920405
 is_compressed: true
 start_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The table lists 4,576,128 rational elliptic curves, up to Q-isomorphism, with good reduction outside
   {2, 3, 5, 7, 11, 13}. The authors expect it to be complete (by a heuristic using the abc and BSD

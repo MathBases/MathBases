@@ -27,7 +27,7 @@ code_location: "https://github.com/gap-packages/RightQuasigroups"
 version: "0.9.12"
 version_date: 2025-11-20
 changelog: "https://github.com/gap-packages/RightQuasigroups/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Up to isomorphism: all racks of order less than 11, all quandles of order less than 12, all connected
   quandles of order less than 48, all code loops of order up to 256, and the loop libraries of the LOOPS
@@ -48,6 +48,19 @@ tags:
   - "Steiner loops"
   - "isotopism"
   - "nonassociative"
+citation:
+  - key: rightquasigroups-gap
+    type: software
+    authors:
+      - family-names: Nagy
+        given-names: Gábor P.
+      - family-names: Vojtěchovský
+        given-names: Petr
+    title: "RightQuasigroups, Computing with one-sided quasigroups in GAP"
+    version: "0.9.12"
+    year: 2025
+    notes: GAP package
+    url: "https://gap-packages.github.io/RightQuasigroups/"
 badges:
   - citable
   - versioned

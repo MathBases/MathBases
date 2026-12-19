@@ -10,7 +10,7 @@ msc:
 kind: tool
 compiled_by: computed
 code_location: "https://github.com/SpectralSequences/sseq"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Web interface that computes Ext over the Steenrod algebra for a chosen or uploaded module and displays the Adams spectral sequence, with interactive entry and propagation of differentials."
 authors:
   - name: Hood Chatham

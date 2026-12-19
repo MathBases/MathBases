@@ -18,7 +18,7 @@ license: "none"
 size: 583699318
 is_compressed: true
 completeness: "All odd primes p < 2^31 = 2147483648, each with all of its irregular indices."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The irregular indices of every odd prime below 2^31, that is, all even k with 2 <= k <= p-3 for which p divides the numerator of the Bernoulli number B_k, from Hart, Harvey and Ong's computation."
 authors:
   - name: William Hart

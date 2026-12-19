@@ -20,7 +20,7 @@ format:
 license: "other"
 license_note: "Copies of parts of the site may be printed or saved for personal use; permission must be sought for any other use."
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Paul Bourke's collection of notes and pictures on surfaces, curves, polyhedra, tilings and computational geometry, many with equations, source code or model files."
 contact_email: "paul.bourke@gmail.com"
 authors:

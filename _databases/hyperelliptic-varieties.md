@@ -21,7 +21,7 @@ num_datasets: 3
 code_location: "https://github.com/pbelmans/hyperelliptic.info"
 mirrors:
   - "https://github.com/pbelmans/hyperelliptic.info"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 searchable: true
 completeness: "All hyperelliptic varieties in dimensions 2, 3 and 4 by the published classifications: the 7 Bagnera-De Franchis types of surfaces, 17 holonomy groups in dimension 3 and 79 in dimension 4. The tangent representations are enumerated from necessary conditions, so the dimension-4 list contains every hyperelliptic fourfold but may contain representations that are not realised."
 short_description: "The classification of hyperelliptic varieties (free quotients of complex tori) in dimensions 2, 3 and 4, with Hodge numbers, order of the canonical bundle, moduli and other invariants computed from the tangent representation."
@@ -43,6 +43,15 @@ tags:
   - "Hochschild cohomology"
   - "tangent representation"
   - "canonical bundle"
+citation:
+  - key: belmans2026hyperelliptic
+    type: database
+    authors:
+      - family-names: Belmans
+        given-names: Pieter
+    title: "hyperelliptic.ncag.info: the classification of hyperelliptic varieties in dimensions 2, 3 and 4"
+    year: 2026
+    url: https://hyperelliptic.ncag.info
 badges:
   - citable
   - downloadable2
@@ -53,6 +62,9 @@ badges:
   - provenance2
   - data_validation
   - collaborative
+badge_evidence:
+  citable: "BibTeX under 'How to cite' at https://hyperelliptic.ncag.info/about; CITATION.cff in the repository"
+  has_license: "CC-BY-4.0 in the repository's LICENSE and CITATION.cff, next to data/computed.yml"
 ---
 
 A hyperelliptic variety is a quotient of a complex torus by a finite group acting freely and without

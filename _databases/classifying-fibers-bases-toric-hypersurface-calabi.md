@@ -23,7 +23,7 @@ related:
   - id: calabi-yau-data
     relation: derived from
 doi: 10.5281/zenodo.18500235
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All toric genus-one and elliptic fibrations of the 473,800,776
   four-dimensional reflexive polytopes in the Kreuzer-Skarke list.
@@ -44,6 +44,20 @@ tags:
   - "F-theory"
   - "Hodge numbers"
   - "string theory"
+citation:
+  - key: abbasi2025toricfibers
+    type: data
+    authors:
+      - family-names: Abbasi
+        given-names: Fatima
+      - family-names: Nally
+        given-names: Richard
+      - family-names: Taylor
+        given-names: Washington
+    title: Classifying Fibers and Bases in Toric Hypersurface Calabi-Yau Threefolds
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.18500236
 badges:
   - citable2
   - versioned

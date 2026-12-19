@@ -18,7 +18,7 @@ license: "none"
 num_objects: 74
 start_date: 2003
 end_date: 2017
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The 74 open-ended aliquot sequences with leading term from 1464 to 9852; the seven sequences 276, 552, 564, 660,
   966, 1074 and 1134 are left to Paul Zimmermann's page.

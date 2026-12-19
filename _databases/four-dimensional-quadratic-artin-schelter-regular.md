@@ -27,7 +27,7 @@ changelog: "https://github.com/pbelmans/4d-as/releases"
 start_date: 2026
 mirrors:
   - "https://doi.org/10.5281/zenodo.21296619"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   56 known families of four-dimensional quadratic (Koszul) Artin-Schelter regular algebras,
   general in their family, following arXiv:2511.08390; non-quadratic algebras are outside the scope.
@@ -47,6 +47,17 @@ tags:
   - "Hochschild cohomology"
   - "noncommutative projective spaces"
   - "double Ore extensions"
+citation:
+  - key: belmans2026fourdas
+    type: database
+    authors:
+      - family-names: Belmans
+        given-names: Pieter
+    title: "4d-AS-regular: the classification of 4-dimensional Artin–Schelter regular algebras"
+    version: "1.0.0"
+    year: 2026
+    url: https://4d-as.ncag.info
+    doi: 10.5281/zenodo.21296619
 badges:
   - citable3
   - versioned

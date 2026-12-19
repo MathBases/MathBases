@@ -17,7 +17,7 @@ verification: proven
 license: "none"
 code_location: "https://github.com/sagemath/p_group_cohomology"
 end_date: 2015
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Mod-p cohomology rings of all 2-, 3-, 5- and 7-groups of order at most 128, of all but 6 groups of order
   243, and of some further examples of order up to 1024.

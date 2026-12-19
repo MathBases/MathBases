@@ -28,7 +28,7 @@ start_date: 2012
 authors:
   - name: "Institute of Geometry, TU Dresden"
     type: organization
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "An online archive of historical physical mathematical models from TU Dresden and other collections, with photographs and descriptions of each model."
 tags:
   - "plaster models"

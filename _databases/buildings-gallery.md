@@ -15,7 +15,7 @@ audience:
 license: "none"
 num_objects: 3
 code_location: "https://github.com/bekkermath/BuildingsGallery"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Interactive 3D models of two spherical buildings and one affine Bruhat-Tits building, labelling each chamber by a coset representative of its stabiliser."
 contact_email: "bekker.math@gmail.com"
 authors:
@@ -29,6 +29,7 @@ tags:
   - "2-adic numbers"
   - "finite fields"
 badges:
+  - has_code
   - content_documentation
 ---
 

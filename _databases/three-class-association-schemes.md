@@ -18,7 +18,7 @@ num_datasets: 4
 size: 351150
 is_compressed: true
 end_date: 2005
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The three-class association schemes on 35, 40, 45 and 64 points found in the Degraer-Coolsaet classification by backtracking, as relation matrices."
 authors:
   - name: Kris Coolsaet

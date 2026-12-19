@@ -25,7 +25,7 @@ related:
   - id: carmichael-numbers-up-1021
     relation: overlaps
 end_date: 2024-09-12
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The computations cover all Carmichael numbers up to 10^21 and all base-2 Fermat pseudoprimes up to
   10^13. The page's own files list Carmichael numbers up to 10^18 and pseudoprimes up to 10^13; the
@@ -55,8 +55,8 @@ September 2024. It reports 105,212 Carmichael numbers up to 10^15, 246,683 up to
 poster describing the back-tracking search and the checks used.
 
 Gzipped data files list all Carmichael numbers up to 10^16 and between successive powers of 10 up to
-10^18, those with three prime factors up to 10^18, the pseudoprimes up to 10^13, the 58,892 strong
-pseudoprimes up to 10^13 and the 155 even pseudoprimes up to 10^12. A tables page gives counts by powers of
+10^18, those with three prime factors up to 10^18, the 264,239 pseudoprimes up to 10^13 and the 155
+even pseudoprimes up to 10^12. A tables page gives counts by powers of
 10 and number of prime factors and other statistics.
 
 The page has moved from chalcedon.demon.co.uk to chalcedon.co.uk, and now also links the complete list of

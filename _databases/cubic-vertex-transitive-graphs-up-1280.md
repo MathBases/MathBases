@@ -25,9 +25,8 @@ related:
   - id: discretezoo
     relation: overlaps
 doi: 10.5281/zenodo.6576525
-version: "v1"
 version_date: 2022-05-27
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All connected cubic vertex-transitive graphs on at most 1280 vertices (census of Potočnik, Spiga and Verret)."
 short_description: "The census of all connected cubic vertex-transitive graphs on at most 1280 vertices with precomputed graph invariants, as an SQLite database and CSV tables."
 authors:
@@ -65,6 +64,32 @@ tags:
   - "distance-regular"
   - "Hamiltonian"
   - "CVT"
+citation:
+  - key: cvt1280zenodo
+    type: data
+    authors:
+      - family-names: Azarija
+        given-names: Jernej
+      - family-names: Berčič
+        given-names: Katja
+      - family-names: Koprivec
+        given-names: Filip
+      - family-names: Marc
+        given-names: Tilen
+      - family-names: Potočnik
+        given-names: Primož
+      - family-names: Rotar
+        given-names: Peter
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+      - family-names: Vidali
+        given-names: Janoš
+    title: Cubic vertex-transitive graphs on up to 1280 vertices
+    publisher: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.6576526
 badges:
   - citable2
   - versioned

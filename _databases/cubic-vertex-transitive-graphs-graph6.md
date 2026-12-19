@@ -19,7 +19,7 @@ license: "none"
 size: 294295479
 start_date: 2020-09
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All connected cubic vertex-transitive graphs on 4 to 1280 vertices, from the census of Potočnik, Spiga and Verret."
 short_description: "The Potočnik-Spiga-Verret census of connected cubic vertex-transitive graphs on up to 1280 vertices, converted from Magma code to graph6 strings for use in SageMath."
 authors:

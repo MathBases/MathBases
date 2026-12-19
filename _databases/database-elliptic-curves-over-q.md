@@ -20,7 +20,7 @@ completeness: "Conjecturally all elliptic curves over Q(sqrt(5)) with conductor 
 related:
   - id: lmfdb
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Tables of Hilbert modular forms of weight (2,2) over Q(sqrt(5)) and the corresponding elliptic curves, conjecturally all curves with conductor of norm up to 1831."
 authors:
   - name: Jonathan Bober

@@ -20,7 +20,7 @@ format:
   - plain text
 license: MIT
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All non-uniform self-dual matroids of rank 4 on 8 elements and the 1041 non-uniform self-dual matroids
   of rank 5 on 10 elements. Groebner bases of realization spaces are given for all but 9 of the rank 5

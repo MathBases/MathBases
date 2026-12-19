@@ -18,7 +18,7 @@ format:
   - PDF
 license: "none"
 start_date: 1996
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Tiling status of every polyomino up to 25 cells, polyhex up to 22 cells, polyiamond up to 30 cells and
   polykite up to 25 cells, holes included. Within these ranges every shape is resolved except two aperiodic

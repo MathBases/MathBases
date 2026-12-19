@@ -14,7 +14,7 @@ license: "GPL-3.0"
 code_location: "https://github.com/ashallue/CarmichaelAlgorithms"
 start_date: 2024
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "C++ code by Shallue and Webster that tests whether n is a Carmichael number and tabulates all Carmichael numbers below 10^24, used to find 308,279,939 of them."
 authors:
   - name: Andrew Shallue

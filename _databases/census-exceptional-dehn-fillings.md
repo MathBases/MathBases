@@ -21,7 +21,7 @@ doi: 10.7910/DVN/6WNVG0
 version: "1.0"
 version_date: 2018-12-31
 start_date: 2018
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 205,822 exceptional Dehn fillings on the orientable 1-cusped hyperbolic 3-manifolds that have ideal
   triangulations with at most 9 ideal tetrahedra.
@@ -38,6 +38,17 @@ tags:
   - "cusped manifolds"
   - "ideal triangulations"
   - "ideal tetrahedra"
+citation:
+  - key: dunfield2018exceptionaldata
+    type: data
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan
+    title: A census of exceptional Dehn fillings
+    version: "1"
+    publisher: Harvard Dataverse
+    year: 2018
+    doi: 10.7910/DVN/6WNVG0
 badges:
   - citable2
   - versioned

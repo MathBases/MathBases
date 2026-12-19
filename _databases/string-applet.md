@@ -12,7 +12,7 @@ license: "none"
 authors:
   - name: Jan Geuenich
     homepage: "https://www.math.uni-bielefeld.de/~jgeuenich/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "An interactive web tool that computes combinatorial invariants of special biserial, string and gentle algebras and their module categories."
 contact_email: "jgeuenich@math.uni-bielefeld.de"
 tags:

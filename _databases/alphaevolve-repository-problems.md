@@ -24,7 +24,7 @@ code_location: "https://github.com/google-deepmind/alphaevolve_repository_of_pro
 mirrors:
   - "https://google-deepmind.github.io/alphaevolve_repository_of_problems/"
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Problem pages and Colab notebooks for the 67 problems in analysis, combinatorics, geometry and number theory attacked with AlphaEvolve, with the evolved programs, verification code and a status table against the literature."
 authors:
   - name: Bogdan Georgiev
@@ -39,6 +39,21 @@ companion_papers:
   - "2511.02864"
 references:
   - arxiv: "2506.13131"
+citation:
+  - key: georgiev2025exploration
+    type: article
+    authors:
+      - family-names: Georgiev
+        given-names: Bogdan
+      - family-names: Gómez-Serrano
+        given-names: Javier
+      - family-names: Tao
+        given-names: Terence
+      - family-names: Wagner
+        given-names: Adam Zsolt
+    title: "Mathematical exploration and discovery at scale"
+    year: 2025
+    arxiv: "2511.02864"
 tags:
   - "Kakeya"
   - "kissing numbers"
@@ -55,6 +70,8 @@ badges:
   - content_documentation
   - data_validation
   - collaborative2
+badge_evidence:
+  citable: "Citing this work section of the repository README gives BibTeX for the companion paper"
 ---
 
 Companion repository of "Mathematical exploration and discovery at scale". It has a web page for each of the

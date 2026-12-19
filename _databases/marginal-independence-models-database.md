@@ -25,7 +25,7 @@ mirrors:
   - "https://github.com/taboege/CI-models-from-graphs/tree/master/DATA"
 start_date: 2021
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Simplicial complexes on 3 to 6 vertices up to isomorphism, each containing all singletons, with binary
   random variables; ED and ML degrees where computed; ideal data for matroids on 7 elements up to isomorphism.

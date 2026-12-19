@@ -20,7 +20,7 @@ doi: 10.7910/DVN/6AXP61
 version: "1.0"
 version_date: 2023-05-26
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 2176 prime knots with 12 crossings: 1288 alternating and 888 non-alternating.
 short_description: "Ropelength, writhe and average crossing number of tight (ideal) configurations of all 2176 knots with 12 crossings."
@@ -30,6 +30,17 @@ authors:
     orcid: "https://orcid.org/0000-0002-1581-6956"
 companion_papers:
   - "2305.17204"
+citation:
+  - key: klotz2023twelvecrossing
+    type: data
+    authors:
+      - family-names: Klotz
+        given-names: Alex
+    title: "12 Crossing Ideal Knots"
+    version: "V1"
+    year: 2023
+    publisher: Harvard Dataverse
+    doi: 10.7910/DVN/6AXP61
 tags:
   - "ropelength"
   - "writhe"

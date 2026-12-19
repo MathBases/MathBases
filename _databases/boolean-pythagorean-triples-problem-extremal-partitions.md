@@ -17,7 +17,7 @@ format:
   - plain text
 verification: proven
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "SAT encodings, an extremal 2-colouring of {1,...,7824} without monochromatic Pythagorean triples, and the parts of the cube-and-conquer proof that {1,...,7825} cannot be so coloured."
 authors:
   - name: Marijn J. H. Heule

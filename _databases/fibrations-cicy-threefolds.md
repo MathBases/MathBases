@@ -21,7 +21,7 @@ license: "none"
 num_datasets: 2
 size: 15528304
 start_date: 2017
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Favorable descriptions for all 7,890 CICY threefolds except 48, which are given in products of almost del Pezzo surfaces; obvious fibrations for 7,868 configurations, the 22 direct product CICYs being excluded."
 short_description: "Favorable configuration matrices, Hodge data and second Chern classes for the complete intersection Calabi-Yau threefolds, and their obvious genus one and K3 fibrations."
 authors:
@@ -48,6 +48,26 @@ tags:
   - "configuration matrices"
   - "Hodge numbers"
   - "second Chern class"
+citation:
+  - key: anderson2017fibrations
+    type: article
+    authors:
+      - family-names: Anderson
+        given-names: Lara B.
+      - family-names: Gao
+        given-names: Xin
+      - family-names: Gray
+        given-names: James
+      - family-names: Lee
+        given-names: Seung-Joo
+    title: Fibrations in CICY threefolds
+    journal: Journal of High Energy Physics
+    volume: 2017
+    issue: 10
+    start: 77
+    year: 2017
+    doi: 10.1007/JHEP10(2017)077
+    arxiv: "1708.07907"
 badges:
   - citable
   - downloadable2

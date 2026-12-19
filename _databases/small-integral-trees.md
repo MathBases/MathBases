@@ -15,7 +15,7 @@ format:
 verification: proven
 license: "none"
 num_objects: 28
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All integral trees on at most 50 vertices (28 trees). A second list of integral trees on at most 100 vertices is
   explicitly not claimed to be complete.

@@ -22,13 +22,23 @@ size: 6300000000
 is_compressed: true
 doi: 10.5281/zenodo.7254825
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Primitive quartic number fields with absolute discriminant at most 10^9, split by signature.
 short_description: "Primitive quartic number fields with absolute discriminant at most 10^9, with defining polynomials, discriminants and class groups, computed from Bhargava's parametrization by pairs of ternary quadratic forms."
 authors:
   - name: Anne-Edgar Wilke
     orcid: "https://orcid.org/0000-0001-5469-6216"
+citation:
+  - key: wilke2022quarticdata
+    type: data
+    authors:
+      - family-names: Wilke
+        given-names: Anne-Edgar
+    title: "Primitive quartic number fields of absolute discriminant at most $10^9$"
+    year: 2022
+    publisher: Zenodo
+    doi: 10.5281/zenodo.7254825
 references:
   - doi: 10.1090/S0025-5718-97-00846-6
   - doi: 10.4007/annals.2004.159.1329

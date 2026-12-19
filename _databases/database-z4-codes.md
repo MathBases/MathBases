@@ -15,7 +15,7 @@ access:
 license: "none"
 searchable: true
 start_date: 2008
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Best known linear codes over Z4 by length and type, searchable by n, k1 and k2."
 contact_email: "aydinn@kenyon.edu"
 authors:

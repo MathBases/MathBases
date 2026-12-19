@@ -26,7 +26,7 @@ authors:
 companion_papers:
   - "10.1112/S1461157000000838"
   - "2403.18190"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Frank Lübeck's computed data on conjugacy classes, character degrees, weight multiplicities and Green functions of finite groups of Lie type."
 references:
   - arxiv: "2408.16960"

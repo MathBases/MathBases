@@ -20,12 +20,12 @@ format:
 license: "none"
 searchable: true
 start_date: 2000
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All octal games with at most three octal places after the point (0.xyz and 4.xyz), reduced to
   172 standard forms, plus 0.61111..., Grundy's Game and the games 0.0...07 with the 7 in
   position k for 1 <= k <= 32. Sprague-Grundy values are computed up to a per-game bound
-  (column "max n"); 8 two-place and 65 three-place games are listed as unsettled.
+  (column "max n"); the page counts 65 two- and three-place games as unsolved.
 short_description: "Computed Sprague-Grundy sequences, periods and sparse-space structure of all octal games with at most three places, with the list of unsettled games."
 authors:
   - name: Achim Flammenkamp
@@ -64,6 +64,6 @@ table covers the games 0.0...07 for k up to 32, extending a table in Winning Way
 
 Per-game statistics, sparse-value and zero-position files are linked as plain text, along with
 summary listings of all 1024 three-place game codes and their standard forms; a form on the page looks
-up a game code. The page records which games remain unsettled (8 two-place and 65 three-place games,
-plus Grundy's Game and 0.6111...), explains how a period is proved computationally, and lists
+up a game code. The page marks which games remain unsettled (it counts 65 unsolved two- and three-place games;
+Grundy's Game and 0.6111... are also open), explains how a period is proved computationally, and lists
 corrections to Winning Ways.

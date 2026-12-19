@@ -17,7 +17,7 @@ verification: proven
 license: "none"
 num_objects: 216453
 num_datasets: 7
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All lattice 3-polytopes of width larger than one with 5 to 11 lattice points: 9, 76, 496, 2675, 11698, 45035 and 156464 polytopes of sizes 5 to 11."
 short_description: "Complete lists of the 216,453 lattice 3-polytopes of width larger than one with at most 11 lattice points, each given by its lattice points and a list of properties."
 authors:
@@ -43,6 +43,9 @@ badges:
   - completeness_guarantee2
   - provenance
   - archived
+badge_evidence:
+  has_code: "Appendix of Blanco's PhD thesis (MonicaBlanco_PhDThesis.pdf, linked from the page) contains the MATLAB code."
+  archived: "polyDB collection '3d-Lattice Polytopes with Few Lattice Points' holds the data, extended to 15 lattice points."
 ---
 
 The data page for Blanco and Santos, "Enumeration of lattice 3-polytopes by their number of lattice points"

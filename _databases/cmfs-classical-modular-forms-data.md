@@ -22,7 +22,7 @@ related:
   - id: lmfdb
     relation: feeds
 start_date: 2018
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Code and plain-text data for classical newforms: Galois orbit decompositions, traces, Hecke fields, Atkin-Lehner signs and eigenvalue data for N*k^2 <= 1000 and N*k <= 1000, plus weight one data, computed in Magma and PARI/GP."
 authors:
   - name: John Cremona

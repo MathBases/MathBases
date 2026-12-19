@@ -19,7 +19,8 @@ software:
   - Python
 format:
   - Python
-license: "GPL-3.0"
+license: GPL-2.0-or-later
+license_note: "As stated in the package's source headers; the repository's LICENSE file holds the GPL version 3 text."
 mirrors:
   - "https://github.com/soehms/database_cubic_hecke"
   - "https://pypi.org/project/database-cubic-hecke/"
@@ -27,7 +28,7 @@ code_location: "https://github.com/soehms/database_cubic_hecke"
 version: "2022.4.4"
 version_date: 2022-04-04
 changelog: "https://github.com/soehms/database_cubic_hecke/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Ivan Marin's bases and representation matrices for the cubic Hecke algebras on up to four strands, with Markov trace coefficients, packaged for SageMath"
 authors:
   - name: Ivan Marin

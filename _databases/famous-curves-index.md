@@ -17,7 +17,7 @@ format:
   - HTML
 license: CC-BY-SA-4.0
 num_objects: 63
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "MacTutor's index of 63 classical plane curves, each with its Cartesian, polar or parametric equations, (for most) an interactive plot and notes on its history and properties."
 authors:
   - name: John O'Connor

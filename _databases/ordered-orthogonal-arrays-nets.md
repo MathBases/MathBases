@@ -18,7 +18,7 @@ license: other
 license_note: "The site states that its texts, and files linked from it, may not be redistributed without the author's permission."
 mirrors:
   - "http://web.archive.org/web/20250101192011/https://www.mathi.uni-heidelberg.de/~yves/Matritzen/OOAs/OOAMatIndex.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Generator matrices of 121 linear ordered orthogonal arrays over GF(2), GF(3), GF(4) and GF(5), equivalent to digital (t,m,s)-nets, from the constructions of Edel and Bierbrauer."
 authors:
   - name: Yves Edel

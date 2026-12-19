@@ -17,11 +17,11 @@ format:
   - Excel
 license: CC-BY-NC-ND-4.0
 num_objects: 6195
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Codes, benchmark instances and best known bounds for one-dimensional bin packing and cutting stock problems."
 contact_email: "m.delorme@tilburguniversity.edu"
 authors:
-  - name: M. Delorme
+  - name: Maxence Delorme
     homepage: "https://www.tilburguniversity.edu/staff/m-delorme"
     orcid: "https://orcid.org/0000-0003-3730-0894"
   - name: Manuel Iori
@@ -39,6 +39,24 @@ tags:
   - "Hard28"
   - "integer linear programming"
   - "arc-flow formulation"
+citation:
+  - key: delorme2018bpplib
+    type: article
+    authors:
+      - family-names: Delorme
+        given-names: Maxence
+      - family-names: Iori
+        given-names: Manuel
+      - family-names: Martello
+        given-names: Silvano
+    title: "BPPLIB: a library for bin packing and cutting stock problems"
+    journal: Optimization Letters
+    volume: 12
+    issue: 2
+    start: 235
+    end: 250
+    year: 2018
+    doi: 10.1007/s11590-017-1192-z
 badges:
   - citable
   - downloadable2

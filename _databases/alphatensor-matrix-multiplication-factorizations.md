@@ -20,7 +20,7 @@ license: CC-BY-4.0
 num_datasets: 3
 code_location: "https://github.com/google-deepmind/alphatensor"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Low-rank factorizations of matrix multiplication tensors found by AlphaTensor, in standard and mod-2 arithmetic, and 14,236 nonequivalent factorizations for multiplying 4x4 matrices."
 authors:
   - name: Alhussein Fawzi
@@ -49,6 +49,44 @@ related:
     relation: overlaps
 companion_papers:
   - "10.1038/s41586-022-05172-4"
+citation:
+  - key: fawzi2022alphatensor
+    type: article
+    authors:
+      - family-names: Fawzi
+        given-names: Alhussein
+      - family-names: Balog
+        given-names: Matej
+      - family-names: Huang
+        given-names: Aja
+      - family-names: Hubert
+        given-names: Thomas
+      - family-names: Romera-Paredes
+        given-names: Bernardino
+      - family-names: Barekatain
+        given-names: Mohammadamin
+      - family-names: Novikov
+        given-names: Alexander
+      - family-names: Ruiz
+        given-names: Francisco J. R.
+      - family-names: Schrittwieser
+        given-names: Julian
+      - family-names: Swirszcz
+        given-names: Grzegorz
+      - family-names: Silver
+        given-names: David
+      - family-names: Hassabis
+        given-names: Demis
+      - family-names: Kohli
+        given-names: Pushmeet
+    title: "Discovering faster matrix multiplication algorithms with reinforcement learning"
+    journal: Nature
+    volume: 610
+    issue: 7930
+    start: 47
+    end: 53
+    year: 2022
+    doi: 10.1038/s41586-022-05172-4
 tags:
   - "tensor decomposition"
   - "Strassen algorithm"
@@ -62,6 +100,8 @@ badges:
   - content_documentation
   - provenance
   - data_validation
+badge_evidence:
+  citable: "Citing this work section of the repository README gives BibTeX for the Nature paper"
 ---
 
 Code and data accompanying "Discovering faster matrix multiplication algorithms with reinforcement learning"

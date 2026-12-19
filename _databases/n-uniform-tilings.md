@@ -15,7 +15,7 @@ format:
 license: "none"
 num_objects: 1248
 start_date: 2002
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All n-uniform edge-to-edge tilings by regular polygons for n <= 6, and all n-Archimedean
   n-uniform (Krotenheerdt) tilings for n <= 7.

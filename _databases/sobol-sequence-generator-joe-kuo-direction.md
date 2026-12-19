@@ -16,7 +16,7 @@ format:
 license: BSD-3-Clause
 num_datasets: 8
 end_date: 2010
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Primitive polynomials and initial direction numbers up to dimension 21201 for search criteria D(5),
   D(6) and D(7) (Property A holds up to dimension 1111); older sets go up to dimensions 1111, 3900, 5600,
@@ -31,6 +31,37 @@ authors:
 companion_papers:
   - "10.1137/070709359"
   - "10.1145/641876.641879"
+citation:
+  - key: joe2003remark
+    type: article
+    authors:
+      - family-names: Joe
+        given-names: Stephen
+      - family-names: Kuo
+        given-names: Frances Y.
+    title: "Remark on Algorithm 659: Implementing Sobol's quasirandom sequence generator"
+    journal: ACM Transactions on Mathematical Software
+    volume: 29
+    issue: 1
+    start: 49
+    end: 57
+    year: 2003
+    doi: 10.1145/641876.641879
+  - key: joe2008constructing
+    type: article
+    authors:
+      - family-names: Joe
+        given-names: Stephen
+      - family-names: Kuo
+        given-names: Frances Y.
+    title: "Constructing Sobol sequences with better two-dimensional projections"
+    journal: SIAM Journal on Scientific Computing
+    volume: 30
+    issue: 5
+    start: 2635
+    end: 2654
+    year: 2008
+    doi: 10.1137/070709359
 tags:
   - "quasi-Monte Carlo"
   - "low-discrepancy sequences"

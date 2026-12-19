@@ -11,8 +11,8 @@ msc:
 kind: dataset
 compiled_by: curated
 license: "none"
-start_date: 1997
-last_checked: 2026-12-18
+start_date: 1998
+last_checked: 2026-12-19
 completeness: >
   Aims to list all known cubature rules for the hypercube, the hypersphere (ball), the simplex,
   and the whole space with weights exp(-r) and exp(-r^2), in dimensions 2-4 (2-5 for exp(-r^2))
@@ -29,6 +29,48 @@ companion_papers:
 references:
   - doi: 10.1016/S0377-0427(99)00229-0
   - doi: 10.1016/0377-0427(93)90027-9
+citation:
+  - key: cools2003encyclopaedia
+    type: article
+    authors:
+      - family-names: Cools
+        given-names: Ronald
+    title: "An encyclopaedia of cubature formulas"
+    journal: Journal of Complexity
+    volume: 19
+    issue: 3
+    start: 445
+    end: 453
+    year: 2003
+    doi: 10.1016/S0885-064X(03)00011-6
+  - key: cools1999monomial
+    type: article
+    authors:
+      - family-names: Cools
+        given-names: Ronald
+    title: "Monomial cubature rules since “Stroud”: a compilation, part 2"
+    journal: Journal of Computational and Applied Mathematics
+    volume: 112
+    issue: 1-2
+    start: 21
+    end: 27
+    year: 1999
+    doi: 10.1016/S0377-0427(99)00229-0
+  - key: cools1993monomial
+    type: article
+    authors:
+      - family-names: Cools
+        given-names: Ronald
+      - family-names: Rabinowitz
+        given-names: Philip
+    title: "Monomial cubature rules since “Stroud”: a compilation"
+    journal: Journal of Computational and Applied Mathematics
+    volume: 48
+    issue: 3
+    start: 309
+    end: 326
+    year: 1993
+    doi: 10.1016/0377-0427(93)90027-9
 tags:
   - "numerical integration"
   - "quadrature"
@@ -41,6 +83,8 @@ badges:
   - content_documentation2
   - completeness_guarantee
   - provenance2
+badge_evidence:
+  citable: "Home page: 'When material presented here is used, please refer to the following published articles' (Cools 2003; Cools 1999; Cools and Rabinowitz 1993)"
 ---
 
 The Encyclopaedia of Cubature Formulas, maintained at the Department of Computer Science of KU Leuven, continues Stroud's 1971 book and the Cools-Rabinowitz compilations of monomial cubature rules. It covers rules for four kinds of region: the hypercube, the hypersphere (ball) and the simplex with weight 1, and the whole space with weights exp(-r) and exp(-r^2).

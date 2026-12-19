@@ -20,7 +20,7 @@ verification: proven
 license: MIT
 num_objects: 303
 start_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All definite quaternion orders over rings of integers of number fields that are Hermite rings: 375 up
   to R-algebra isomorphism over their centre R, 303 up to ring isomorphism; a second file has those with

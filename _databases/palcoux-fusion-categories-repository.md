@@ -20,7 +20,7 @@ format:
   - SageMath
 license: "none"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Code and lists accompanying the classification of integral Grothendieck rings up to rank 5 and beyond, of integral modular data up to rank 13, and a new integral modular categorification criterion."
 authors:
   - name: Sebastien Palcoux

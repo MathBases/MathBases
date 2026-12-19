@@ -20,7 +20,7 @@ format:
 license: "none"
 code_location: "https://github.com/edhirst/IsoSigPGML"
 start_date: 2024-04
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Pachner graphs of triangulations of several 3-manifolds and databases of their isomorphism signatures, generated for machine-learning classification of manifolds from triangulations."
 authors:
   - name: Francesco Costantino
@@ -36,6 +36,26 @@ authors:
     orcid: "https://orcid.org/0000-0003-1699-4399"
 companion_papers:
   - "2405.09610"
+citation:
+  - key: costantino2025learning
+    type: article
+    authors:
+      - family-names: Costantino
+        given-names: Francesco
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+    title: "Learning 3-manifold triangulations"
+    journal: "Journal of Physics A: Mathematical and Theoretical"
+    volume: 58
+    issue: 9
+    start: "095201"
+    year: 2025
+    doi: 10.1088/1751-8121/adb5de
+    arxiv: "2405.09610"
 tags:
   - "isomorphism signatures"
   - "Pachner moves"
@@ -50,6 +70,8 @@ badges:
   - has_code
   - content_documentation
   - provenance
+badge_evidence:
+  citable: "BibTeX citation for the companion paper in the repository README"
 ---
 
 Data and code for "Learning 3-manifold triangulations" (J. Phys. A, 2025). Triangulations are represented by

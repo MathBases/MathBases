@@ -20,7 +20,7 @@ software:
   - Julia
 license: "none"
 num_datasets: 6
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Data files from papers of Washington Taylor and collaborators: bases for 6D and 4D F-theory models and fibration structures of Kreuzer-Skarke Calabi-Yau threefolds."
 authors:
   - name: Washington Taylor

@@ -18,7 +18,7 @@ license: MIT
 num_objects: 11960
 size: 9813139
 start_date: 2024
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All agreeable subgroups of GL(2, Zhat) of genus at most 1, up to conjugacy.
 short_description: "Precomputed data on the 11,960 agreeable subgroups of GL(2, Zhat) of genus at most 1, up to conjugacy, with Magma code to load them and to recompute them."

@@ -20,7 +20,7 @@ verification: proven
 license: "none"
 num_objects: 370
 num_datasets: 2
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All totally definite Eichler orders (in quaternion algebras over totally real fields) with
   class number 1 (103 orders) or 2 (267 orders), as determined in the companion paper.

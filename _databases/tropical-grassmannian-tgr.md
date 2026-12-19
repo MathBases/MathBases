@@ -10,8 +10,10 @@ msc:
   - "14M15"
   - "68W10"
 compiled_by: computed
+access:
+  - download
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The tropical Grassmannian TGr(3,8), its 14763 Gröbner cone representatives up to S8-symmetry and its positive part, computed with the massively parallel Singular/GPI-Space framework."
 authors:
   - name: Janko Böhm

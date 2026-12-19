@@ -12,7 +12,7 @@ compiled_by: community
 access:
   - download
 license: CC0-1.0
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark instances for cutting and packing problems (bin packing, cutting stock, rectangular and irregular nesting, container loading) collected by the EURO working group ESICUP"
 contact_email: "esicup@gmail.com"
 authors:
@@ -20,6 +20,14 @@ authors:
     type: "organization"
 references:
   - url: "https://www.euro-online.org/websites/esicup/data-sets/"
+citation:
+  - key: esicup2025datasets
+    type: data
+    authors:
+      - name: EURO Special Interest Group on Cutting and Packing (ESICUP)
+    title: "Cutting & Packing Datasets"
+    year: 2025
+    url: https://github.com/ESICUP/datasets
 tags:
   - "bin packing"
   - "cutting stock"
@@ -29,12 +37,15 @@ tags:
   - "container loading"
   - "benchmark instances"
 badges:
+  - citable
   - versioned
   - downloadable2
   - has_license2
   - content_documentation
   - provenance2
   - collaborative2
+badge_evidence:
+  citable: "CITATION.cff with a preferred-citation: ESICUP, 'Cutting & Packing Datasets', 2025"
 ---
 
 Datasets for academic research on cutting and packing, maintained by the EURO Special Interest Group on
@@ -49,4 +60,4 @@ GitHub repository. Data are grouped into folders:
 
 Each folder README gives a short description of its datasets, for most of them with the source
 publication and its DOI, and many dataset folders document their file format. Contributions are made by pull request; the repository is
-released under CC0 1.0.
+released under CC0 1.0 and has a CITATION.cff.

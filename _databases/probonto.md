@@ -24,7 +24,7 @@ end_date: 2018
 mirrors:
   - "https://github.com/probonto/ontology"
   - "https://www.ebi.ac.uk/ols4/ontologies/probonto"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Ontology and knowledge base of probability distributions and their parameterisations, with density, distribution and hazard functions, moments, and relationships and re-parameterisation formulas between them."
 authors:
   - name: Maciej J. Swat

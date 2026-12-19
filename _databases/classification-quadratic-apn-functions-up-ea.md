@@ -20,7 +20,7 @@ license: CC-BY-4.0
 size: 164100000
 doi: 10.5281/zenodo.22010375
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All EA-equivalence classes of quadratic (n,m)-APN functions for the
   computationally feasible dimensions n ≤ m in the deposit (files from
@@ -51,6 +51,24 @@ tags:
   - "extended affine equivalence"
   - "differential uniformity"
   - "look-up tables"
+citation:
+  - key: beierle2026quadraticapn
+    type: data
+    authors:
+      - family-names: Beierle
+        given-names: Christof
+      - family-names: Langevin
+        given-names: Philippe
+      - family-names: Leander
+        given-names: Gregor
+      - family-names: Polujan
+        given-names: Alexandr
+      - family-names: Rasoolzadeh
+        given-names: Shahram
+    title: Classification of quadratic APN functions up to EA-equivalence
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.22010376
 badges:
   - citable2
   - versioned

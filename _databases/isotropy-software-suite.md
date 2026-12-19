@@ -23,7 +23,7 @@ related:
     relation: overlaps
   - id: magnetic-group-tables
     relation: derived from
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Programs applying group theory to phase transitions in crystalline solids, with downloadable tables of magnetic space groups, superspace groups and irreducible representations of space groups."
 contact_email: "branton_campbell@byu.edu"
 authors:
@@ -48,6 +48,18 @@ tags:
   - "crystallography"
   - "ISODISTORT"
   - "FINDSYM"
+citation:
+  - key: stokes-isotropy
+    type: software
+    authors:
+      - family-names: Stokes
+        given-names: Harold T.
+      - family-names: Hatch
+        given-names: Dorian M.
+      - family-names: Campbell
+        given-names: Branton J.
+    title: ISOTROPY Software Suite
+    url: https://iso.byu.edu
 badges:
   - citable
   - versioned2

@@ -17,7 +17,7 @@ format:
 license: "none"
 num_objects: 12482751
 completeness: "pi(k·10^m) for the first 10,000 multiples when m is up to 16, and fewer multiples for m from 17 to 22. pi2(k·10^m) for the first 10,000 multiples when m is up to 14, and the first 4,000 multiples for m = 15. Also pi(2^k), pi(10^k), pi2(2^k) and pi2(10^k) for small k."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Tables of the prime-counting function pi(x) at multiples of powers of ten up to 10^23, and of the twin-prime counting function pi2(x) up to 4·10^18."
 contact_email: "tos@ua.pt"
 authors:

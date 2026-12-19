@@ -15,7 +15,7 @@ format:
 license: "none"
 num_objects: 292
 end_date: 2003
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All groups of order 2, 4, 8, 16, 32, 3, 9, 27, 81, 5, 25, 125, 7, 49, 343 and 13 are listed and
   completely calculated; all 67 groups of order 243 and all 15 of order 625 are listed, of which 10 and 14

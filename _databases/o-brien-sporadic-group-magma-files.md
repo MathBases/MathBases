@@ -19,7 +19,7 @@ license: "none"
 related:
   - id: finite-group-representations
     relation: derived from
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma files for the sporadic simple groups and their automorphism groups: presentations on standard generators, black-box recognition procedures and generators of maximal subgroups, based on the ATLAS of Finite Group Representations."
 authors:
   - name: E. A. O'Brien

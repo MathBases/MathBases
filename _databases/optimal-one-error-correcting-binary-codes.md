@@ -18,7 +18,7 @@ verification: proven
 license: "none"
 num_objects: 461986
 num_datasets: 24
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All optimal binary one-error-correcting codes of lengths 4 to 15, up to equivalence, and their
   extensions (optimal codes with minimum distance 4 of lengths 5 to 16).

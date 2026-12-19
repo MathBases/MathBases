@@ -29,7 +29,7 @@ accessible: false
 mirrors:
   - "https://www.codetables.de/larsed/vncorbits/"
   - "https://web.archive.org/web/20250426005229/https://www.ii.uib.no/~larsed/vncorbits/"
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 completeness: >
   A representative of every local-complementation orbit, equivalently every inequivalent self-dual
   additive code over GF(4), for lengths n up to 12, and all extremal Type II codes of length 14.

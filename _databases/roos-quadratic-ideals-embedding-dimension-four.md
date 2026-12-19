@@ -13,13 +13,13 @@ software:
   - Macaulay2
 format:
   - Macaulay2
-license: "GPL-2.0-or-later"
+license: "none"
 num_objects: 83
 code_location: "https://github.com/Macaulay2/M2/blob/stable/M2/Macaulay2/packages/QuadraticIdealExamplesByRoos.m2"
 version: "0.1"
 version_date: 2023-06
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The 83 known cases of bi-graded Poincare series of quadratic ideals of embedding dimension four in
   characteristic zero from the Main Theorem and Tables 3-7 of Roos (2016).
@@ -45,6 +45,28 @@ tags:
   - "Koszul complex"
   - "toric ideals"
   - "local rings"
+citation:
+  - key: QuadraticIdealExamplesByRoosSource
+    type: software
+    authors:
+      - family-names: Eisenbud
+        given-names: David
+      - family-names: Perlman
+        given-names: Michael
+      - family-names: Ramkumar
+        given-names: Ritvik
+      - family-names: Sireeshan
+        given-names: Deepak
+      - family-names: Sobieska
+        given-names: Aleksandra
+      - family-names: Yu
+        given-names: Teresa
+      - family-names: Zoromski
+        given-names: Jacob
+    title: "QuadraticIdealExamplesByRoos: A Macaulay2 package"
+    version: "0.1"
+    notes: "A Macaulay2 package available at https://github.com/Macaulay2/M2/tree/stable/M2/Macaulay2/packages"
+    url: "https://github.com/Macaulay2/M2/tree/stable/M2/Macaulay2/packages"
 badges:
   - citable
   - versioned

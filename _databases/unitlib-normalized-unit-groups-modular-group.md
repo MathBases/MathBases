@@ -24,7 +24,7 @@ version_date: 2026-08-11
 changelog: "https://github.com/gap-packages/unitlib/blob/master/CHANGES.md"
 mirrors:
   - "https://github.com/gap-packages/unitlib"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The normalized unit group V(KG) for every finite p-group G of order at most 243,
   where K is the field with p elements.
@@ -42,6 +42,21 @@ tags:
   - "p-groups"
   - "LAGUNA"
   - "pc presentations"
+citation:
+  - key: konovalov2026unitlib
+    type: software
+    authors:
+      - family-names: Konovalov
+        given-names: Olexandr
+      - family-names: Yakimenko
+        given-names: Olena
+      - family-names: Zabielski
+        given-names: Kamil
+    title: "UnitLib, Library of normalized unit groups of modular group algebras"
+    version: "5.1.0"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/unitlib"
 badges:
   - citable
   - versioned2

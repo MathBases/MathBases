@@ -21,7 +21,7 @@ end_date: 2013
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20201205025643/http://ddmf.msr-inria.inria.fr/1.9.1/ddmf"
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 short_description: "Web site of computer-generated pages on elementary and special functions defined by linear differential equations, with series, asymptotic expansions, Chebyshev approximations, numerical evaluation and plots."
 authors:
   - name: Alexandre Benoit

@@ -30,7 +30,7 @@ related:
     relation: superseded by
   - id: self-avoiding-walks-polygons-series-data
     relation: superseded by
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 short_description: "Iwan Jensen's former Melbourne pages of exact series expansions and enumerations for lattice animals, Ising and Potts models, self-avoiding walks and polygons, meanders and percolation."
 authors:
   - name: Iwan Jensen
@@ -49,7 +49,7 @@ tags:
 
 Iwan Jensen's series pages at the University of Melbourne gave the coefficients of long series expansions computed
 with his enumeration algorithms, as downloadable series files, many of them linked to their OEIS entries. The
-address now redirects to a page that returns 404; a Wayback Machine capture of February 2016 holds the pages.
+address now redirects to a page that returns an error (403 Forbidden in December 2026); a Wayback Machine capture of February 2016 holds the pages.
 
 The pages were grouped as:
 

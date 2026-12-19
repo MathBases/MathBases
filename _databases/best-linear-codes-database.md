@@ -16,7 +16,7 @@ license: "none"
 changelog: "http://www.algorithm.uni-bayreuth.de/en/research/Coding_Theory/Linear_Codes_BKW/index.html"
 start_date: 2008-08
 end_date: 2013
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Generator matrices of linear codes with prescribed minimum distance over fields of order 2 to 9, constructed with prescribed automorphism groups, many improving the best known bounds."
 authors:
   - name: Michael Braun

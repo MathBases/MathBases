@@ -19,6 +19,7 @@ access:
 format:
   - plain text
 license: "LGPL"
+license_note: "Only the directory pages that carry a Licensing section put their files under the GNU LGPL; the index and some pages (PROPACK, SVDPACK, SGB) state no terms."
 num_datasets: 158
 last_checked: 2026-12-19
 short_description: "An index of 158 small dataset directories for testing numerical software: quadrature rules, sparse grids, quasi-random sequences, meshes, optimization test problems and assorted data."
@@ -40,7 +41,7 @@ badges:
   - has_license
   - content_documentation
 badge_evidence:
-  has_license: "Each directory page has a Licensing section saying its files are distributed under the GNU LGPL (11 of 11 pages sampled)"
+  has_license: "Many directory pages have a Licensing section putting their files under the GNU LGPL; others, such as PROPACK, SVDPACK and SGB, state no terms"
 ---
 
 An index of 158 dataset directories assembled by John Burkardt, most with their own page describing the files and their format (12 of the linked pages, including the face-image directories, now return 404). Most are small text files intended for testing and teaching numerical software. They include:
@@ -51,4 +52,4 @@ An index of 158 dataset directories assembled by John Burkardt, most with their 
 - meshes and triangulations, and test problems for knapsack, bin packing, subset sum, TSP and other optimization problems;
 - non-mathematical data (images, text, census and historical data) for statistics and teaching.
 
-The index was last revised on 24 April 2019. The index states no terms, but the directory pages each say that their code and data files are distributed under the GNU LGPL.
+The index was last revised on 24 April 2019. The index states no terms, and coverage is per directory: many directory pages say that their code and data files are distributed under the GNU LGPL, while others, such as PROPACK, SVDPACK and SGB, state no terms.

@@ -11,7 +11,7 @@ kind: dataset
 compiled_by: curated
 access:
   - download
-license: "none"
+license: CC-BY-4.0
 num_objects: 453
 size: 779260934
 is_compressed: true
@@ -107,6 +107,7 @@ tags:
 badges:
   - citable
   - downloadable2
+  - has_license2
   - content_documentation2
   - schema2
   - provenance3

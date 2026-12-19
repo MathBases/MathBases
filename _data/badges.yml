@@ -8,7 +8,8 @@
 # listed here.
 #
 # A badge with its own `tiers` has that many levels, named by them, in place of
-# the shared ones: the seal has a single level and no level suffix.
+# the shared ones: the seal has a single level and no level suffix. Tier names
+# are also CSS state names; `tier_labels`, if given, is the text shown instead.
 # Slots per row of the badge grid, filled in the order below. Rows must be of
 # equal length: the CSS staggers alternate rows by half a cell into a honeycomb.
 # Must sum to the number of badges.
@@ -89,6 +90,7 @@ badges:
     name: Seal of approval
     group: seal
     tiers: [approved]
+    tier_labels: ["great job!"]
     description: "The editors recognize the project as an exemplary resource."
     levels:
       - "The MathBases seal of approval is granted to projects manually by the editors using two criteria. First, the project should be a central and important resource in its discipline. Second, the site should demonstrate high standards in terms of usability and data practice."

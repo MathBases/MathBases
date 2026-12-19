@@ -268,6 +268,7 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_equal keys.uniq, keys
     data['badges'].each do |badge|
       assert_equal (badge['tiers'] || data['levels']).size, badge['levels'].size, badge['key']
+      assert_equal badge['tiers'].size, badge['tier_labels'].size, badge['key'] if badge['tier_labels']
       assert_includes groups, badge['group'], badge['key']
       refute_match(/\d\z/, badge['key'])
     end

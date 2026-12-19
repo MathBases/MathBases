@@ -12,6 +12,7 @@
     defs.badges.forEach(function (b) { byKey[b.key] = b; });
 
     function tiers(b) { return b.tiers || defs.levels; }
+    function labels(b) { return b.tier_labels || tiers(b); }
 
     function el(tag, cls, text) {
         var node = document.createElement(tag);
@@ -42,7 +43,7 @@
                 a.href = '/badges#' + b.key;
                 a.dataset.key = b.key;
                 a.dataset.level = level;
-                a.setAttribute('aria-label', b.name + ', ' + (level ? tiers(b)[level - 1] : 'not recorded'));
+                a.setAttribute('aria-label', b.name + ', ' + (level ? labels(b)[level - 1] : 'not recorded'));
                 var svg = document.createElementNS(SVG_NS, 'svg');
                 svg.setAttribute('class', 'mb-badge');
                 svg.dataset.state = level ? tiers(b)[level - 1] : 'not-recorded';
@@ -72,7 +73,8 @@
         var head = el('p', 'bcap-head');
         head.appendChild(el('strong', null, b.name));
         var tier = level ? tiers(b)[level - 1] : null;
-        head.appendChild(el('span', 'bcap-tier' + (tier ? ' bcap-tier--' + tier : ''), tier || 'not recorded'));
+        head.appendChild(el('span', 'bcap-tier' + (tier ? ' bcap-tier--' + tier : ''),
+            tier ? labels(b)[level - 1] : 'not recorded'));
         caption.appendChild(head);
         if (!level) {
             caption.appendChild(el('p', 'bcap-desc', b.description.replace(/`/g, '')));

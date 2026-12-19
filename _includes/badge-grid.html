@@ -21,10 +21,11 @@
   {%- assign i = level | minus: 1 -%}
   {%- assign tiers = b.tiers | default: site.data.badges.levels -%}
   {%- assign tier = tiers[i] -%}
+  {%- assign labels = b.tier_labels | default: tiers -%}
   {%- if include.mode == "mini" -%}
     <span class="bhex{% if level > 0 %} bhex--{{ tier }}{% endif %}"></span>
   {%- else -%}
-    {%- if level > 0 -%}{%- assign state = tier -%}{%- assign state_label = tier -%}
+    {%- if level > 0 -%}{%- assign state = tier -%}{%- assign state_label = labels[i] -%}
     {%- else -%}{%- assign state = "not-recorded" -%}{%- assign state_label = "not recorded" -%}{%- endif -%}
     <a class="bmedal{% if level == 0 %} bmedal--none{% endif %}" href="/badges#{{ b.key }}" data-key="{{ b.key }}" data-level="{{ level }}" aria-label="{{ b.name }}, {{ state_label }}">{% include badge-icon.html key=b.key state=state master=include.master %}</a>
   {%- endif -%}

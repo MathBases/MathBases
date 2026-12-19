@@ -116,7 +116,8 @@ layout: single
         {%- if level > 0 -%}
           {%- assign i = level | minus: 1 -%}
           {%- assign tiers = b.tiers | default: site.data.badges.levels -%}
-          <li><a href="/badges#{{ b.key }}">{{ b.name }}</a> <span class="ds-badge-tier ds-badge-tier--{{ tiers[i] }}">{{ tiers[i] }}</span></li>
+          {%- assign labels = b.tier_labels | default: tiers -%}
+          <li><a href="/badges#{{ b.key }}">{{ b.name }}</a> <span class="ds-badge-tier ds-badge-tier--{{ tiers[i] }}">{{ labels[i] }}</span></li>
         {%- endif -%}
       {%- endfor -%}
       </ul>

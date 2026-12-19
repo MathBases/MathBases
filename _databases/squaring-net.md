@@ -17,7 +17,7 @@ format:
   - plain text
   - PDF
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Simple perfect squared squares of orders 21 to 37 are complete; higher orders are a partial collection. Simple
   perfect squared rectangles are catalogued for orders 9 to 17 and offered as Bouwkamp codes to order 21, with

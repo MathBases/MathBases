@@ -28,7 +28,7 @@ doi: 10.5281/zenodo.25162189
 version: "v1"
 version_date: 2026-12-13
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   One canonical representative of every equivalence class of completed 9×9
   Sudoku grids under band, row, stack and column permutations, transposition
@@ -45,6 +45,16 @@ tags:
   - "equivalence classes"
   - "automorphism groups"
   - "combinatorial designs"
+citation:
+  - key: raaphorst2026sudokucatalog
+    type: data
+    authors:
+      - family-names: Raaphorst
+        given-names: Sebastian
+    title: A complete catalog of the 5,472,730,538 essentially different 9×9 Sudoku grids
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.25162190
 badges:
   - citable2
   - versioned

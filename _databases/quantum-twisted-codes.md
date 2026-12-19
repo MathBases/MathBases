@@ -20,7 +20,7 @@ related:
     relation: feeds
 mirrors:
   - "http://web.archive.org/web/20250101191839/https://www.mathi.uni-heidelberg.de/~yves/Matritzen/QTBCH/QTBCHIndex.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Tables of parameters of GF(q)-linear quantum twisted (BCH-type) stabilizer codes for q = 2, 3, 4, 5, 7, 8, 9 and length up to 1000."
 authors:
   - name: Yves Edel

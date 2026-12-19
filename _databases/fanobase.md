@@ -14,7 +14,7 @@ related:
   - id: "fano-fourfolds-type"
     relation: "overlaps"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Project to list the deformation families of smooth Fano fourfolds, with a running count of known families and a catalogue of zero loci on type A flag varieties."
 contact_email: "info@fanobase.net"
 authors:

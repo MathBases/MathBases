@@ -15,7 +15,7 @@ format:
 license: "none"
 num_objects: 6
 end_date: 2010
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Six record constructions of elliptic curves over prime fields by the CM method, from October 2008 to September 2010, with discriminants up to about 10^16 and class numbers up to 50 million."
 authors:
   - name: Andrew V. Sutherland

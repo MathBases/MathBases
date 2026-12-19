@@ -17,7 +17,7 @@ format:
   - CSV
 license: "none"
 num_datasets: 5
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Geometric Picard numbers of the reductions modulo primes of five quartic K3 surfaces over Q."
 authors:
   - name: Edgar Costa

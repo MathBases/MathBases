@@ -24,7 +24,7 @@ code_location: "https://github.com/gap-packages/liepring"
 version: "2.9.3"
 version_date: 2026-08-18
 changelog: "https://github.com/gap-packages/liepring/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   For each n from 1 to 7, a complete and irredundant list of isomorphism type representatives of the Lie
   p-rings of order p^n for primes p at least 5, given by generic presentations with parameters; for p = 3
@@ -45,6 +45,20 @@ tags:
   - "p-groups"
   - "Lazard correspondence"
   - "groups of order p^7"
+citation:
+  - key: liepring
+    type: software
+    authors:
+      - family-names: Eick
+        given-names: Bettina
+      - family-names: Vaughan-Lee
+        given-names: Michael
+    title: LiePRing, Database and algorithms for Lie p-rings
+    version: "2.9.3"
+    year: 2026
+    month: 8
+    notes: GAP package
+    url: "https://gap-packages.github.io/liepring/"
 badges:
   - citable
   - versioned2

@@ -21,7 +21,7 @@ format:
 license: CC-BY-4.0
 num_objects: 185821
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Distribution of beta invariants over all 568 special matroids of rank 4 for n = 4 and all 185,253 for n = 5; second-hypersimplex ML degree data for d = 4 to 8."
 short_description: "Distributions of beta invariants of all special rank-4 matroids for n = 4 and 5, which give ML degrees of scaled Segre embeddings, plus ML degree data for the second hypersimplex."
 authors:

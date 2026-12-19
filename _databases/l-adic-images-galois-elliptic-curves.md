@@ -22,7 +22,7 @@ format:
   - plain text
 license: MIT
 start_date: 2021
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma code and data for the classification of ℓ-adic images of Galois for elliptic curves over Q: open subgroups of GL(2,Z_ℓ), models of modular curves, point counts, Jacobian decompositions and rational point searches."
 authors:
   - name: Jeremy Rouse
@@ -35,6 +35,23 @@ authors:
     homepage: "https://dmzb.github.io/"
 companion_papers:
   - "2106.11141"
+citation:
+  - key: rouse2022elladic
+    type: article
+    authors:
+      - family-names: Rouse
+        given-names: Jeremy
+      - family-names: Sutherland
+        given-names: Andrew V.
+      - family-names: Zureick-Brown
+        given-names: David
+    title: "$\\ell$-adic images of Galois for elliptic curves over $\\mathbb{Q}$"
+    journal: "Forum of Mathematics, Sigma"
+    volume: 10
+    start: e62
+    year: 2022
+    doi: 10.1017/fms.2022.38
+    arxiv: "2106.11141"
 tags:
   - "modular curves"
   - "Galois representations"
@@ -56,7 +73,7 @@ badges:
 
 Code and data for the paper "ℓ-adic images of Galois for elliptic curves over Q" by Rouse,
 Sutherland and Zureick-Brown, which treats the primes ℓ = 3, 5, 7, 11 and classifies the rational
-points on the arithmetically maximal ℓ-power level modular curves X_H. Each directory has its own
+points on all but six of the arithmetically maximal ℓ-power level modular curves X_H. Each directory has its own
 README tied to sections of the paper:
 
 - `groups`: the lattice of open subgroups of GL(2,Z_ℓ) with surjective determinant up to level and

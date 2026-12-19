@@ -13,7 +13,7 @@ access:
   - search
 license: "none"
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Flat knots with 3 to 8 crossings, classified using matchings on Lyndon words.
 short_description: "Searchable table of flat knots up to 8 crossings with diagrammatic, based-matrix, polynomial and concordance invariants."
@@ -35,6 +35,14 @@ tags:
   - "u-polynomial"
   - "concordance"
   - "almost classical knots"
+citation:
+  - key: flatknotinfo
+    type: database
+    authors:
+      - family-names: Chen
+        given-names: Jie
+    title: "FlatKnotInfo: Table of Flat Knot Invariants"
+    url: https://flatknotinfo.com/
 badges:
   - citable
   - content_documentation

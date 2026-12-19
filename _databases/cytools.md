@@ -20,7 +20,7 @@ version: "v1.4.12"
 version_date: 2026-07-15
 changelog: "https://github.com/LiamMcAllisterGroup/cytools/releases"
 start_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A Python package for analysing and triangulating reflexive polytopes and computing the topological data of Calabi-Yau hypersurfaces in toric varieties, with direct access to the Kreuzer-Skarke list."
 contact_email: "support@cy.tools"
 authors:
@@ -43,6 +43,21 @@ tags:
   - "Hodge numbers"
   - "string landscape"
   - "F-theory"
+citation:
+  - key: demirtas2022cytools
+    type: article
+    authors:
+      - family-names: Demirtas
+        given-names: Mehmet
+      - family-names: Rios-Tascon
+        given-names: Andres
+      - family-names: McAllister
+        given-names: Liam
+    title: "CYTools: A Software Package for Analyzing Calabi-Yau Manifolds"
+    year: 2022
+    arxiv: "2211.03823"
+badge_evidence:
+  citable: "README and CITATION.cff ask users to cite the CYTools paper, arXiv:2211.03823"
 badges:
   - citable
   - versioned

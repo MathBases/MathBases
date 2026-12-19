@@ -19,7 +19,7 @@ related:
     relation: overlaps
 mirrors:
   - "http://web.archive.org/web/20260509144101/https://arnold-neumaier.at/glopt/coconut/Benchmark/Benchmark.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Test set of continuous global optimization and constraint satisfaction problems in AMPL, GAMS and DAG formats, with best known objective values."
 contact_email: "hermann.schichl@univie.ac.at"
 authors:

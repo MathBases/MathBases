@@ -24,7 +24,7 @@ authors:
     homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
     orcid: "https://orcid.org/0009-0001-5424-9237"
   - name: Jürgen Müller
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Twelve explicit matrix groups over finite fields, posed as challenges for matrix group recognition."
 contact_email: "Frank.Luebeck@Math.RWTH-Aachen.De"
 tags:

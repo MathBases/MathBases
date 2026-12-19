@@ -16,7 +16,7 @@ format:
   - plain text
 license: "none"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Series data for further enumeration problems, currently the gerrymander sequence and related polynomials on the square grid."
 authors:
   - name: Iwan Jensen

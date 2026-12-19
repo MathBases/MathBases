@@ -16,7 +16,7 @@ format:
   - PDF
 license: "none"
 start_date: 2005
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Survey of the degree/diameter problem with tables of the largest known graphs, Cayley graphs, bipartite graphs and digraphs of given degree and diameter."
 authors:
   - name: Mirka Miller
@@ -39,12 +39,26 @@ tags:
   - "vertex-transitive graphs"
   - "largest known graphs"
   - "dynamic survey"
+citation:
+  - key: miller2005moore
+    type: article
+    authors:
+      - family-names: Miller
+        given-names: Mirka
+      - family-names: Širáň
+        given-names: Jozef
+    title: "Moore Graphs and Beyond: A survey of the Degree/Diameter Problem"
+    journal: The Electronic Journal of Combinatorics
+    volume: Dynamic Surveys
+    start: DS14
+    year: 2005
+    notes: "Version of May 16, 2013"
+    doi: 10.37236/35
 badges:
   - citable
   - versioned
   - content_documentation
   - provenance2
-  - collaborative
 ---
 
 The degree/diameter problem asks for the largest graphs or digraphs of given maximum degree and

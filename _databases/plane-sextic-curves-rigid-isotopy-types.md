@@ -16,7 +16,7 @@ format:
 license: "none"
 num_objects: 64
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "One curve for each of the 64 rigid isotopy types (56 topological types) of smooth real plane sextics."
 related:
   - id: mathrepo

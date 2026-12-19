@@ -15,7 +15,7 @@ format:
   - HTML
 license: "none"
 num_objects: 29
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Gallery of 29 classical and recent minimal surfaces in R^3, with Weierstrass data and, for most, an interactive 3D model."
 authors:
   - name: Shoichi Fujimori

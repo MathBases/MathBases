@@ -19,7 +19,7 @@ format:
 license: Unlicense
 num_datasets: 23
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   p = 2 for types A7, B2-B6, C2-C6, D4-D6, E6, F4 and G2; p = 3 for types B6, C6, D6, E6, F4 and G2.
   In type C6 at p = 2, 37 elements are marked as unchanged although they change.

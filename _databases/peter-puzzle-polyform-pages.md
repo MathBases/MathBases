@@ -15,7 +15,7 @@ format:
   - HTML
   - images
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Constructions found by computer with sets of polyforms of many kinds, from modified pentominoes and polyabolos to polyrhons and coloured polycubes."
 authors:
   - name: "Peter F. Esser"

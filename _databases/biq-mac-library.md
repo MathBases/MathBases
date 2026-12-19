@@ -21,7 +21,7 @@ num_datasets: 5
 size: 10092455
 is_compressed: true
 start_date: 2007
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "343 Max-Cut and unconstrained binary quadratic programming instances with 20 to 500 variables, with optimal values or bounds."
 contact_email: "angelika.wiegele@aau.at"
 authors:

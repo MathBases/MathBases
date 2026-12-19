@@ -24,7 +24,7 @@ mirrors:
   - "https://huggingface.co/datasets/bohemian-matrices/upper-hessenberg-polynomials"
   - "https://huggingface.co/datasets/bohemian-matrices/unstructured-minimal-polynomials"
   - "https://huggingface.co/datasets/bohemian-matrices/polynomial-properties"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Characteristic and minimal polynomials and their properties for families of Bohemian matrices: 1.76 billion distinct characteristic polynomials from 2.37 trillion matrices"
 contact_email: "sthornt7@uwo.ca"
 authors:

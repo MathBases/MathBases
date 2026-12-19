@@ -14,7 +14,7 @@ access:
   - download
 license: "none"
 end_date: 1999
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Jim Hoste and Morwen Thistlethwaite's interactive program giving access to their tables of prime knots up to 16 crossings, with knot identification and computation of polynomial and hyperbolic invariants."
 authors:
   - name: Jim Hoste

@@ -29,7 +29,7 @@ related:
     relation: overlaps
 references:
   - url: "https://github.com/sedoglavic/fmm_digest"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Table of 5426 fast matrix multiplication algorithms (tensor decompositions) for almost all formats from 2×2 up to 32×32, with ranks, sources and symmetry groups."
 companion_papers:
   - "1712.07935"

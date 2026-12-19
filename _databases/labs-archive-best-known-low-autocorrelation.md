@@ -20,7 +20,7 @@ start_date: 2016
 related:
   - id: low-autocorrelation-binary-sequences-records-optimal
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Best known skew-symmetric solutions of the low autocorrelation binary sequence problem, with their energies and merit factors, together with the solvers that found them."
 authors:
   - name: Borko Bošković
@@ -32,6 +32,20 @@ authors:
     orcid: "https://orcid.org/0000-0001-5864-3533"
 companion_papers:
   - "1406.5301"
+citation:
+  - key: boskovic2016gitlabs
+    type: data
+    authors:
+      - family-names: Bošković
+        given-names: Borko
+      - family-names: Brglez
+        given-names: Franc
+      - family-names: Brest
+        given-names: Janez
+    title: "A GitHub Archive for Solvers and Solutions of the labs problem"
+    year: 2016
+    month: 1
+    url: https://github.com/borkob/git_labs
 tags:
   - "low autocorrelation binary sequences"
   - "merit factor"
@@ -49,13 +63,16 @@ badges:
   - content_documentation
   - schema
   - provenance
+badge_evidence:
+  citable: "README gives a recommended citation (BibTeX) for the archive."
+  versioned: "Results are kept as dated snapshots results-2016 and results-2018 in the git history; no tagged releases."
 ---
 
 An archive of best known solutions and solvers for the low autocorrelation binary sequence (labs)
 problem: minimise the aperiodic autocorrelation energy of a ±1 sequence, or equivalently maximise its
 merit factor. The results folders `results-2016` and `results-2018` hold tab-separated tables of
 skew-symmetric sequences with columns for the length L, merit factor F, energy E and the sequence as a
-0/1 string; the 2018 table has 125 lengths from 5 to 449. `results-2016` also keeps Knauer's original
+0/1 string; the 2018 table has 124 lengths from 5 to 449. `results-2016` also keeps Knauer's original
 2004 table. The `solvers` folders hold the open-source solvers, including lssOrel.
 
 The organisation follows Bošković, Brglez and Brest, "Low-Autocorrelation Binary Sequences: On Improved

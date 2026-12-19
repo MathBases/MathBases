@@ -26,7 +26,7 @@ code_location: "https://github.com/kim-em/f4_4"
 doi: 10.5281/zenodo.24269178
 mirrors:
   - "https://doi.org/10.5281/zenodo.24269179"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Exactly verified F-symbols over Q(zeta_13)^+ and R-symbols over Q(zeta_13) of the modular tensor category C(F4,4) in a normal-form gauge."
 authors:
   - name: Kim Morrison
@@ -39,6 +39,16 @@ tags:
   - "fusion categories"
   - "quantum groups"
   - "S-matrix"
+citation:
+  - key: morrison2026f44
+    type: data
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    title: "Explicit F- and R-symbols for the modular tensor category C(F4,4): the complete F-table"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24269178
 badges:
   - citable2
   - versioned

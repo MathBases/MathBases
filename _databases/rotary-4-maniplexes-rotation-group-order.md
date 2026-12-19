@@ -1,7 +1,7 @@
 ---
 id: rotary-4-maniplexes-rotation-group-order
 location: "https://doi.org/10.5281/zenodo.19323532"
-title: "Rotary 4-maniplexes with rotation group of order at most 5000"
+title: "Rotary 4-maniplexes with rotation group of order 5000 or less"
 area:
   - combinatorics
   - group theory
@@ -23,7 +23,7 @@ doi: 10.5281/zenodo.19323532
 version: "1.1"
 version_date: 2026-07-01
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All rotary (regular or chiral) 4-maniplexes whose rotation group has order 5000 or less."
 short_description: "Permutation representations of the automorphism groups of all rotary 4-maniplexes whose rotation group has order at most 5000, split by orientability, chirality and polytopality."
 authors:
@@ -44,6 +44,23 @@ tags:
   - "maps"
   - "Schläfli symbol"
   - "automorphism groups"
+citation:
+  - key: cunningham2026rotary4maniplexes
+    type: data
+    authors:
+      - family-names: Cunningham
+        given-names: Gabe
+      - family-names: Montero
+        given-names: Antonio
+      - family-names: Potočnik
+        given-names: Primož
+      - family-names: Toledo
+        given-names: Micael
+    title: "Rotary 4-maniplexes with rotation group of order 5000 or less"
+    version: "1.1"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.19323532
 badges:
   - citable2
   - versioned

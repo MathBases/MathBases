@@ -18,7 +18,7 @@ license: "none"
 num_datasets: 11
 start_date: 1990
 end_date: 2014
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Archive page of the first eleven DIMACS Implementation Challenges (1990-2014), linking to their benchmark instances, instance generators, implementations and proceedings."
 authors:
   - name: "DIMACS"

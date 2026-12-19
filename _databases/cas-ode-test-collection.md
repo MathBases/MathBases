@@ -26,7 +26,7 @@ license: "none"
 num_objects: 28076
 changelog: "https://www.12000.org/my_notes/CAS_ode_tests/index.htm#S2"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "28,076 differential equations collected from textbooks and the Kamke and Murphy collections, each with the solutions returned by Maple, Mathematica and SymPy"
 authors:
   - name: Nasser M. Abbasi

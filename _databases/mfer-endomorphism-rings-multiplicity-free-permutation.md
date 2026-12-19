@@ -30,7 +30,7 @@ authors:
   - name: Ines Höhler
   - name: Jürgen Müller
     homepage: "https://www.math.rwth-aachen.de/~Juergen.Mueller/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Character tables of the endomorphism rings of the multiplicity-free permutation modules of the sporadic simple groups and their cyclic and bicyclic extensions."
 companion_papers:
   - "10.1016/j.jalgebra.2008.01.040"

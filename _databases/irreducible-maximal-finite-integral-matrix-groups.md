@@ -18,8 +18,8 @@ software:
 format:
   - GAP
 license: GPL-2.0-or-later
-code_location: "https://github.com/gap-system/gap/tree/master/grp"
-last_checked: 2026-12-18
+num_objects: 525
+last_checked: 2026-12-19
 completeness: >
   Q-class representatives of all irreducible maximal finite integral matrix groups of dimension at most
   31, and Z-class representatives for dimension at most 11 and for dimensions 13, 17, 19 and 23.

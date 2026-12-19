@@ -19,10 +19,10 @@ format:
   - Magma
 license: MIT
 start_date: 2018
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
-  Passport representatives for all passports of degree at most 11 (up to the S3 action);
-  equations for the Belyi maps in 1,024 of the 2,042 passports of degree at most 9, as of the 2018 paper.
+  As of the 2018 paper, equations for the Belyi maps in 1,024 of the 2,042 passports of degree at most 9
+  (one passport per S3 orbit); the repository also has passport archives for degrees 8 to 12 and 14.
 short_description: "Magma database of Belyi maps of small degree, organized by passport, computed with a numerical method."
 authors:
   - name: Michael Musty

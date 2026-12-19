@@ -26,7 +26,7 @@ version_date: 2025-02-12
 changelog: "https://github.com/flatsurf/surface-dynamics/releases"
 mirrors:
   - "https://doi.org/10.5281/zenodo.13356803"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The origami database holds SL(2,Z)-orbits of reduced origamis (arithmetic
   Teichmueller curves) in components of Abelian strata of genus 2 to 6, each
@@ -44,6 +44,29 @@ authors:
     orcid: "https://orcid.org/0000-0002-7275-0965"
   - name: Diana Davis
     orcid: "https://orcid.org/0000-0001-9480-9510"
+citation:
+  - key: surfacedynamics
+    type: software
+    authors:
+      - family-names: Delecroix
+        given-names: Vincent
+      - family-names: Rüth
+        given-names: Julian
+      - family-names: Chapoton
+        given-names: Frédéric
+      - family-names: Lelièvre
+        given-names: Samuel
+      - family-names: Zhang
+        given-names: Christopher
+      - family-names: Fougeron
+        given-names: Charles
+      - family-names: Davis
+        given-names: Diana
+    title: "flatsurf/surface-dynamics"
+    version: "0.6.0"
+    year: 2024
+    publisher: Zenodo
+    doi: 10.5281/zenodo.13356803
 tags:
   - "square-tiled surfaces"
   - "Teichmüller curves"

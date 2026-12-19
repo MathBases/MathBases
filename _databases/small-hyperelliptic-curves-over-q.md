@@ -19,7 +19,7 @@ num_objects: 39500000
 num_datasets: 4
 size: 480499975
 is_compressed: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Curves of genus 2 to 5 with reduced discriminant at most 100,000; the page does not claim that every
   such curve is included.

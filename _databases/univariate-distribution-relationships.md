@@ -23,7 +23,7 @@ num_objects: 76
 related:
   - id: distributome
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   76 univariate distributions (19 discrete, 57 continuous); the About page lists
   known errors, unproven properties and relationships, and distributions not on the chart.

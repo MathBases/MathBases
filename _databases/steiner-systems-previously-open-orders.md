@@ -18,8 +18,9 @@ num_objects: 38
 num_datasets: 2
 doi: 10.5281/zenodo.24417861
 version: "1.0"
+version_date: 2026-11-21
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   S(2,6,n) for 24 of the 27 previously open orders n ≡ 1, 6 (mod 15)
   (51, 61 and 81 remain open), and S(2,7,n) for 14 of the 17 previously open
@@ -31,6 +32,29 @@ authors:
 references:
   - url: "https://lemmata.iol.berlin/html/2611.00006"
   - doi: 10.5281/zenodo.25128112
+citation:
+  - key: khoruzhii2026steiner26n
+    type: data
+    authors:
+      - family-names: Khoruzhii
+        given-names: Kirill
+    title: "Steiner Systems S(2,6,n)"
+    version: "1.0"
+    year: 2026
+    month: 11
+    publisher: Zenodo
+    doi: 10.5281/zenodo.24417861
+  - key: khoruzhii2026steiner27n
+    type: data
+    authors:
+      - family-names: Khoruzhii
+        given-names: Kirill
+    title: "Steiner Systems S(2,7,n)"
+    version: "1.0"
+    year: 2026
+    month: 12
+    publisher: Zenodo
+    doi: 10.5281/zenodo.25128112
 tags:
   - "block designs"
   - "2-designs"

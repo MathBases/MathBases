@@ -15,7 +15,7 @@ format:
   - HTML
 license: "none"
 start_date: 1999
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Pages on several hundred mechanical puzzles, with solutions, position counts and God's-algorithm tables, by Jaap Scherphuis."
 contact_email: puzzles@jaapsch.net
 authors:

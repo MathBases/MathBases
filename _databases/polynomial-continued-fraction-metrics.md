@@ -20,7 +20,7 @@ verification: heuristic
 license: "none"
 num_objects: 1768900
 start_date: 2024
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Code and data for an unsupervised study of 1,768,900 polynomial continued fractions, each scored by its approximate limit, irrationality measure and convergence-rate parameters and clustered to find formulas for constants."
 authors:
   - name: Michael Shalyt

@@ -16,7 +16,7 @@ related:
   - id: fermat-factoring-status
     relation: overlaps
 num_objects: 374
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A volunteer project searching for factors of Fermat numbers, with the list of known prime factors, compositeness status, range reservations and work statistics."
 contact_email: "L.Morelli@moreware.org"
 authors:

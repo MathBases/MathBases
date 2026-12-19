@@ -19,7 +19,7 @@ verification: proven
 license: "none"
 num_objects: 133
 end_date: 2009
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   For each odd prime power q from 3 to 67 the list of BLT-sets in O(5,q) up to equivalence is stated
   to be complete. The machine-readable coordinates file covers q up to 61.

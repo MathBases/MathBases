@@ -15,7 +15,7 @@ format:
   - plain text
 license: "none"
 num_datasets: 22
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Families of undirected benchmark graphs for graph isomorphism, automorphism and canonical labelling software, distributed with the bliss tool."
 authors:
   - name: Tommi Junttila

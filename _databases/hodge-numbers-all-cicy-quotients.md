@@ -20,7 +20,7 @@ license: "none"
 num_objects: 195
 size: 2212046
 is_compressed: false
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 195 CICY threefolds that admit freely-acting symmetries in Braun's classification, with the Hodge
   numbers of all their quotients.

@@ -24,7 +24,7 @@ doi: 10.5281/zenodo.5790078
 version: "1.0"
 version_date: 2022-01-05
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Random samples, not classifications: 150,000 terminal weighted projective
   spaces of dimensions 1 to 10 and 200,000 terminal Q-factorial toric varieties
@@ -43,6 +43,51 @@ companion_papers:
   - "2309.05473"
 references:
   - doi: 10.5281/zenodo.5790095
+citation:
+  - key: coates2023mldimension
+    type: article
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander M.
+      - family-names: Veneziale
+        given-names: Sara
+    title: Machine learning the dimension of a Fano variety
+    journal: Nature Communications
+    volume: 14
+    start: 5526
+    year: 2023
+    doi: 10.1038/s41467-023-41157-1
+    arxiv: "2309.05473"
+  - key: coates2022terminalwps
+    type: data
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander
+      - family-names: Veneziale
+        given-names: Sara
+    title: A dataset of 150000 terminal weighted projective spaces
+    version: "v1.0"
+    year: 2022
+    publisher: Zenodo
+    doi: 10.5281/zenodo.5790079
+  - key: coates2022terminaltoricrank2
+    type: data
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander
+      - family-names: Veneziale
+        given-names: Sara
+    title: A dataset of 200000 terminal toric varieties of Picard rank 2
+    version: "v1.0"
+    year: 2022
+    publisher: Zenodo
+    doi: 10.5281/zenodo.5790096
 tags:
   - "Fano varieties"
   - "machine learning"

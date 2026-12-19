@@ -14,7 +14,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A directory of about 260 plain text files of high-precision expansions of mathematical constants, long continued fractions, factorisations and zeta zeros."
 authors:
   - name: Simon Plouffe

@@ -24,7 +24,7 @@ format:
 license: "none"
 code_location: "https://gitlab.com/hatsya/open-source/catagolue"
 start_date: 2015
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Census of the objects (still lifes, oscillators, spaceships and others) that arise from a distributed search of random soups in Conway's Game of Life and many other cellular automaton rules."
 authors:
   - name: Adam P. Goucher

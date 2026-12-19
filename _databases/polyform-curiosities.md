@@ -18,7 +18,7 @@ format:
 license: "none"
 mirrors:
   - "http://www.recmath.org/PolyCur/polycur.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "George Sicherman's illustrated explorations of polyominoes, polyiamonds, polyhexes and other polyforms: compatibility figures, tilings, symmetric figures and catalogues."
 authors:
   - name: George Sicherman

@@ -16,7 +16,8 @@ format:
   - plain text
 license: "none"
 completeness: "Record-holders for D < 10^15. Above D = 394 the search was limited to primes congruent to 1 or 49 mod 60, and further restricted by quadratic-residue conditions, so it is not exhaustive."
-last_checked: 2026-12-18
+version_date: 2013-07-16
+last_checked: 2026-12-19
 short_description: "Record-holding values of D below 10^15 for the size of the fundamental solution of Dx^2+1=y^2 and the number of steps of the cyclic and English methods."
 contact_email: "tos@ua.pt"
 authors:

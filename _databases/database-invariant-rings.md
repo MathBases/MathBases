@@ -45,6 +45,32 @@ tags:
   - "secondary invariants"
   - "complex reflection groups"
   - "finite groups"
+citation:
+  - key: kemper2001invariantrings
+    type: article
+    authors:
+      - family-names: Kemper
+        given-names: Gregor
+      - family-names: Körding
+        given-names: Elmar
+      - family-names: Malle
+        given-names: Gunter
+      - family-names: Matzat
+        given-names: B. Heinrich
+      - family-names: Vogel
+        given-names: Denis
+      - family-names: Wiese
+        given-names: Gabor
+    title: A Database of Invariant Rings
+    journal: Experimental Mathematics
+    volume: 10
+    issue: 4
+    start: 537
+    end: 542
+    year: 2001
+    doi: 10.1080/10586458.2001.10504673
+badge_evidence:
+  citable: "The 2001 Experimental Mathematics paper asks users to quote it"
 badges:
   - citable
   - content_documentation

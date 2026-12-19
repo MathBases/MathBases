@@ -14,7 +14,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Alexander Stoimenow's tables of knot invariants and properties for prime knots up to 16 crossings: polynomials, mutants, braid representatives and braid index, genera, fibering, positivity and quasipositivity, amphicheirality and arc index."
 authors:
   - name: Alexander Stoimenow
@@ -25,6 +25,14 @@ related:
     relation: overlaps
 references:
   - arxiv: "2407.15859"
+citation:
+  - key: stoimenow-knot-data-tables
+    type: website
+    authors:
+      - family-names: Stoimenow
+        given-names: Alexander
+    title: "Knot data tables"
+    url: "http://stoimenov.net/stoimeno/homepage/ptab/"
 tags:
   - "braid index"
   - "arc index"

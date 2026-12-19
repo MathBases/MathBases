@@ -15,7 +15,7 @@ format:
   - plain text
 license: "none"
 num_datasets: 8
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Tables, over eight finite fields, of the numbers of inequivalent indecomposable [n,k,d] linear codes of large minimum distance, with generator matrices and automorphism groups."
 authors:
   - name: Anton Betten

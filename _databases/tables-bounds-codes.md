@@ -13,7 +13,7 @@ compiled_by: curated
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Binary codes: lower and upper bounds on A(n,d) for word length n from 6 to 28 and even d from 4 to 16; other
   cases follow from the rules stated on the page. Ternary, quaternary and 5-ary tables cover small n with

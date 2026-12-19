@@ -21,7 +21,7 @@ code_location: "https://github.com/gap-packages/liealgdb"
 version: "2.3.1"
 version_date: 2026-08-08
 changelog: "https://github.com/gap-packages/liealgdb/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Non-solvable Lie algebras over finite fields up to dimension 6; nilpotent Lie algebras of dimension up
   to 9 over GF(2) and up to 7 over GF(3) or GF(5); simple Lie algebras of dimension 7 to 9 over GF(2);
@@ -45,6 +45,22 @@ tags:
   - "solvable Lie algebras"
   - "simple Lie algebras"
   - "finite fields"
+citation:
+  - key: liealgdb
+    type: software
+    authors:
+      - family-names: Cicalò
+        given-names: Serena
+      - family-names: de Graaf
+        given-names: Willem Adriaan
+      - family-names: Schneider
+        given-names: Csaba
+    title: LieAlgDB, A database of Lie algebras
+    version: "2.3.1"
+    year: 2026
+    month: 8
+    notes: GAP package
+    url: "https://gap-packages.github.io/liealgdb/"
 badges:
   - citable
   - versioned2

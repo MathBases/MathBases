@@ -20,7 +20,7 @@ license_note: "Instances, datasets and challenge materials are provided for rese
 num_objects: 10832
 start_date: 2014
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 contact_email: galgos@inf.puc-rio.br
 short_description: "Benchmark instances for the capacitated vehicle routing problem and the VRP with time windows, with best known solutions and optimality status."
 authors:

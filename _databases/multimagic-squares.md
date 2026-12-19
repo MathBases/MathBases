@@ -17,7 +17,7 @@ format:
   - HTML
 license: "none"
 start_date: 2002
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Christian Boyer's site of records for multimagic squares, cubes and hypercubes, smallest known constructions, magic squares of squares and higher powers, and a list of open problems with prizes."
 authors:
   - name: Christian Boyer

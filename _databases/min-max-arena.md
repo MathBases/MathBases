@@ -28,7 +28,7 @@ related:
     relation: overlaps
   - id: erichs-packing-center
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 tags:
   - "packing"
   - "covering"
@@ -49,6 +49,6 @@ badges:
   - collaborative2
 ---
 
-MinMax Arena (Chinese at `/`, English at `/en/`) lists 79 extremal problems: 31 packing and covering problems and 49 extremal configuration problems, 56 of them classic and 23 originating on the site. Each problem is split into sub-problems indexed by a parameter (usually n), for example equal circles in a unit square, circles covering a square, Heilbronn-type problems, sums of radii, moving-sofa variants and low-autocorrelation sequences. The packing hub alone reports 23 families with 1489 sub-problems, of which 1357 are open.
+MinMax Arena (Chinese at `/`, English at `/en/`) lists 79 extremal problems: 31 packing and covering problems and 49 extremal configuration problems, 56 of them classic and 23 originating on the site. Each problem is split into sub-problems indexed by a parameter (usually n), for example equal circles in a unit square, circles covering a square, Heilbronn-type problems, sums of radii, moving-sofa variants and low-autocorrelation sequences. The packing hub alone reports 23 families with 1489 sub-problems, of which 1345 were open in December 2026.
 
 Anyone can submit a configuration. A server-side verifier checks containment and non-overlap in exact integer arithmetic, and a valid improvement becomes the record. For each sub-problem the site shows the current record, its holder, the best value or proven optimum from the literature with a citation, and its status. Every problem family has a JSON endpoint (for example `/data/square-circle-packing.json`) with all sub-problems, scores, proof status, coordinates, citations and verifier version, published under CC BY 4.0. A JSON API (`/api/problems`, `/api/instances/{id}`) is described in the site's agent protocol. The site described itself as a private beta when checked.

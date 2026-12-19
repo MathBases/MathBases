@@ -1,7 +1,7 @@
 ---
 id: computational-data-lagrange-markov-spectra-near
 location: "https://doi.org/10.5281/zenodo.24462297"
-title: "Computational data for the boundary of the Lagrange and Markov spectra near Hall's ray"
+title: "Computational data accompanying \"Boundary of the Lagrange and Markov spectra near Hall's ray\""
 area:
   - number theory
   - dynamical systems
@@ -26,7 +26,7 @@ doi: 10.5281/zenodo.24462296
 version: "1.0"
 version_date: 2026-11-23
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Finite central blocks, critical positions and joined interval coverings from the central-block algorithm used to study the boundary of the Lagrange and Markov spectra near Hall's ray."
 authors:
   - name: Harold Erazo
@@ -37,6 +37,17 @@ tags:
   - "Diophantine approximation"
   - "fractal geometry"
   - "central blocks"
+citation:
+  - key: erazo2026lagrangemarkovdata
+    type: data
+    authors:
+      - family-names: Erazo
+        given-names: Harold
+    title: "Computational data accompanying \"Boundary of the Lagrange and Markov spectra near Hall's ray\""
+    version: "1.0"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24462297
 badges:
   - citable2
   - versioned

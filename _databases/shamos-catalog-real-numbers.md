@@ -24,7 +24,7 @@ authors:
   - name: Michael Ian Shamos
     homepage: "https://euro.ecom.cmu.edu/shamos.html"
     orcid: "https://orcid.org/0009-0001-0776-3006"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A 663-page book listing more than 10,000 real numbers in lexicographic order of their decimal expansions, each with expressions that share its initial digits."
 tags:
   - "decimal expansions"

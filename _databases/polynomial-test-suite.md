@@ -22,7 +22,7 @@ format:
 license: "none"
 num_objects: 65
 num_datasets: 3
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark collection of univariate and multivariate polynomial systems, including the PoSSo test suite, most with their origin and references, in LaTeX, PostScript and Maple formats."
 contact_email: "bini@dm.unipi.it"
 authors:

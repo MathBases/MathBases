@@ -16,7 +16,7 @@ code_location: "https://github.com/MichaelStollBayreuth/ratpoints"
 version: "3.2.0"
 version_date: 2026-11-23
 changelog: "https://github.com/MichaelStollBayreuth/ratpoints/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Command-line programs that search for rational points on hyperelliptic curves (ratpoints) and on Jacobians of genus 2 curves via the Kummer surface (j-points) using a quadratic sieve."
 authors:
   - name: Michael Stoll

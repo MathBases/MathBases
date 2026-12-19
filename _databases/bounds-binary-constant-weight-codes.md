@@ -17,7 +17,7 @@ format:
   - HTML
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Lower and upper bounds on A(n,d,w) for even minimum distance d = 4 to 18 and certain smallish n and w;
   the main tables follow the 1990 Brouwer-Shearer-Sloane-Smith table for n at most 28, with some longer

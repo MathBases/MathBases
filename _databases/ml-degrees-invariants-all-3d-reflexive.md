@@ -24,7 +24,7 @@ verification: heuristic
 license: CC-BY-4.0
 num_objects: 4319
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All 4319 three-dimensional reflexive polytopes of the Kreuzer-Skarke list, numbered 0 to 4318."
 short_description: "ML degree, toric degree, f-vector, lattice point count and number of toric ideal generators for each of the 4319 three-dimensional reflexive polytopes."
 authors:

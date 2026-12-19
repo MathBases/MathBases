@@ -14,7 +14,7 @@ access:
 license: "none"
 searchable: true
 start_date: 2005
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "BOINC volunteer computing project searching for large primes of special forms, with a searchable list of the primes and Fermat-number divisors it has found."
 authors:
   - name: Rytis Slatkevičius

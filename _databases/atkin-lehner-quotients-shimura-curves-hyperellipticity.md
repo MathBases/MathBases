@@ -22,7 +22,7 @@ version: "v1.2"
 version_date: 2026-06-22
 changelog: "https://github.com/assaferan/ShimuraCurveALQuotients/releases"
 start_date: 2024
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Of the candidate quotients X_0(D,N)/W loaded by GetHyperellipticCandidates, 5846 are determined
   subhyperelliptic, 11706 non-hyperelliptic, and 827 (784 with D > 1) are undetermined.
@@ -36,6 +36,19 @@ authors:
     orcid: "https://orcid.org/0000-0002-8936-5545"
 companion_papers:
   - "2606.25153"
+citation:
+  - key: assaf2026shimuraalquotients
+    type: software
+    authors:
+      - family-names: Assaf
+        given-names: Eran
+      - family-names: Hashimoto
+        given-names: Sachi
+    title: "Shimura Curve Atkin-Lehner Quotients"
+    version: "1.2"
+    year: 2026
+    month: 6
+    url: "https://github.com/assaferan/ShimuraCurveALQuotients"
 tags:
   - "hyperelliptic"
   - "subhyperelliptic"
@@ -53,6 +66,9 @@ badges:
   - completeness_guarantee
   - provenance2
   - collaborative
+badge_evidence:
+  citable: "CITATION.cff in the repository (version 1.2)"
+  has_license: "MIT is stated in CITATION.cff; the repository has no LICENSE file"
 ---
 
 Code and data for Assaf and Hashimoto, "Hyperelliptic Atkin-Lehner quotients of Shimura curves", which

@@ -18,7 +18,7 @@ license: CC-BY-4.0
 num_datasets: 5
 size: 1021550038
 start_date: 2024
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "About 2.6 million hard unknot diagrams, 385 very hard ones, unknotting numbers with minimal unknotting trajectories for about 57,000 knots, and 20 counterexamples, from a reinforcement learning study."
 authors:
   - name: Taylor Applebaum

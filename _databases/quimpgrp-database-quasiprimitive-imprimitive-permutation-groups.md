@@ -23,7 +23,7 @@ code_location: "https://github.com/gap-packages/QuimpGrp"
 version: "0.1"
 version_date: 2021-11-25
 start_date: 2021
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All quasiprimitive but imprimitive permutation groups of degree at most 4095.
 short_description: "A GAP package with a database of all quasiprimitive, imprimitive permutation groups of degree at most 4095."
@@ -32,6 +32,17 @@ authors:
   - name: Dominik Bernhardt
     homepage: "https://dominikbernhardt.de/"
     orcid: "https://orcid.org/0000-0002-2609-9796"
+citation:
+  - key: bernhardt2021quimpgrp
+    type: software
+    authors:
+      - family-names: Bernhardt
+        given-names: Dominik
+    title: "QuimpGrp, a database of quasiprimitive, imprimitive permutation groups"
+    version: "0.1"
+    year: 2021
+    notes: GAP package
+    url: https://DominikBernhardt.github.io/QuimpGrp/
 references:
   - doi: 10.1112/jlms/s2-47.2.227
   - doi: 10.1016/S0021-8693(03)00113-3

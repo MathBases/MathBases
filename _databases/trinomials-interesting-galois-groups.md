@@ -13,7 +13,7 @@ compiled_by: computed
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Trinomials ax^n + bx^k + c over Q with unusual Galois groups, including the four septic trinomials with group in PSL(2,7) and new quintic and octic examples, with the curves that parametrize them."
 authors:
   - name: Noam D. Elkies

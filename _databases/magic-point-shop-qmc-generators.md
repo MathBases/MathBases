@@ -21,7 +21,7 @@ license: "none"
 code_location: "https://people.cs.kuleuven.be/~dirk.nuyens/fast-cbc/"
 version: "2017-12-14"
 version_date: 2017-12-14
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Generating vectors and matrices for rank-1 lattice rules and sequences and for (higher-order) digital nets and sequences in base 2, with point generators in MATLAB, C++ and Python."
 authors:
   - name: Dirk Nuyens
@@ -29,6 +29,23 @@ authors:
     orcid: "https://orcid.org/0000-0002-4555-2314"
 companion_papers:
   - "1606.06613"
+citation:
+  - key: kuo2016application
+    type: article
+    authors:
+      - family-names: Kuo
+        given-names: Frances Y.
+      - family-names: Nuyens
+        given-names: Dirk
+    title: "Application of quasi-Monte Carlo methods to elliptic PDEs with random diffusion coefficients: a survey of analysis and implementation"
+    journal: Foundations of Computational Mathematics
+    volume: 16
+    issue: 6
+    start: 1631
+    end: 1696
+    year: 2016
+    doi: 10.1007/s10208-016-9329-5
+    arxiv: "1606.06613"
 tags:
   - "quasi-Monte Carlo"
   - "lattice rules"

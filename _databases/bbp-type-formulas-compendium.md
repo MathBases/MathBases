@@ -16,7 +16,7 @@ format:
 license: "none"
 version_date: 2023-04-08
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "David H. Bailey's catalogue of known BBP-type (digit-extraction) series for constants such as π, log 2, π², Catalan's constant and ζ(3), in binary, ternary and other bases, with sources."
 authors:
   - name: David H. Bailey

@@ -39,8 +39,30 @@ authors:
 companion_papers:
   - "2110.05266"
   - "2303.08011"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Python implementations and JSON metadata for 222 named continuous-time chaotic systems and a set of discrete maps, with precomputed trajectories."
+citation:
+  - key: gilpin2021chaos
+    type: conference-paper
+    authors:
+      - family-names: Gilpin
+        given-names: William
+    title: "Chaos as an interpretable benchmark for forecasting and data-driven modelling"
+    collection-title: Advances in Neural Information Processing Systems (NeurIPS)
+    year: 2021
+    arxiv: "2110.05266"
+  - key: gilpin2023model
+    type: article
+    authors:
+      - family-names: Gilpin
+        given-names: William
+    title: "Model scale versus domain knowledge in statistical forecasting of chaotic systems"
+    journal: Physical Review Research
+    volume: 5
+    issue: 4
+    start: "043252"
+    year: 2023
+    doi: 10.1103/PhysRevResearch.5.043252
 tags:
   - "strange attractors"
   - "chaos"
@@ -61,6 +83,8 @@ badges:
   - schema
   - provenance2
   - collaborative2
+badge_evidence:
+  citable: "README 'Reference' section asks users to cite the NeurIPS 2021 and Physical Review Research 2023 papers"
 ---
 
 A Python package and database of named chaotic dynamical systems taken from the published

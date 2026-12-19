@@ -17,7 +17,7 @@ software:
 format:
   - SQLite
   - plain text
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All tetrahedral cusped hyperbolic 3-manifolds and all of their combinatorial tetrahedral tessellations
   with at most 25 regular ideal tetrahedra (orientable) and at most 21 (non-orientable).

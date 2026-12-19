@@ -18,7 +18,7 @@ verification: heuristic
 license: "none"
 num_objects: 133
 end_date: 1997
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Putatively optimal arrangements of n points on the sphere in 3 dimensions minimising the Coulomb (1/r) energy, for n = 4 to 132 and a few larger n, with coordinates."
 authors:
   - name: R. H. Hardin

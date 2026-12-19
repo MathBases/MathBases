@@ -15,7 +15,7 @@ format:
   - plain text
 license: "none"
 num_objects: 38682183
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All inequivalent binary [38,19] self-dual codes (38,682,183 codes), 2,744 of them with minimum distance 8.
 short_description: "Generator matrices of all 38,682,183 inequivalent binary [38,19] self-dual codes, with automorphism group orders and the numbers of codewords of weights 2, 4, 6 and 8."

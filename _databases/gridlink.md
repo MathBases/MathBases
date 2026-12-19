@@ -15,7 +15,7 @@ access:
 software:
   - Python
 license: "GPL-2.0-or-later"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A Python program for manipulating rectangular (grid) diagrams of knots and links, with Dynnikov's elementary moves and computation of knot Floer homology."
 authors:
   - name: Marc Culler

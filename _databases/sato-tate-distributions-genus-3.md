@@ -20,7 +20,7 @@ num_objects: 410
 related:
   - id: lmfdb
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 410 Sato-Tate groups of abelian threefolds (33 maximal, 14 minimal), following the
   classification previewed in the companion paper.

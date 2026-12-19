@@ -15,7 +15,7 @@ format:
   - HTML
   - images
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 contact_email: atlas@wolfram.com
 short_description: "Per-rule pages for elementary and other one-dimensional cellular automata, simple Turing machines, mobile automata, substitution systems and tag systems, with computed evolutions and properties."
 authors:

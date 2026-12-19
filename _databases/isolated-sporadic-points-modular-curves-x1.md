@@ -25,7 +25,7 @@ license: "none"
 num_objects: 2648
 code_location: "https://github.com/x1mn-sporadic/x1mn-sporadic.github.io"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   A census, not a complete list: it records submitted points on the curves X1(m,n) that are proven
   sporadic or isolated, or whose status is undecided. Cusps and points on genus 0

@@ -14,7 +14,7 @@ format:
   - HTML
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Wilfrid Keller's tables of primes k*2^n+1 and k*2^n-1, factors of Fermat and generalized Fermat numbers, and the status of the Sierpinski and Riesel problems, Brier numbers and Cullen and Woodall primes."
 authors:
   - name: Wilfrid Keller

@@ -17,7 +17,7 @@ mirrors:
   - "https://web.archive.org/web/20120206033000/http://www.costasarrays.org/"
 end_date: 2011
 num_objects: 144715
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 completeness: >
   All Costas arrays of size N up to 29, as enumerated by computer search; the downloadable database
   covered sizes 1 to 29.

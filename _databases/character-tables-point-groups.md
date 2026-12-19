@@ -1,6 +1,6 @@
 ---
 id: character-tables-point-groups
-location: "http://gernot-katzers-spice-pages.com/character_tables/"
+location: "https://gernot-katzers-spice-pages.com/character_tables/"
 title: "Character Tables for Point Groups used in Chemistry"
 area:
   - group theory
@@ -20,7 +20,7 @@ format:
 license: "none"
 size: 2602600
 is_compressed: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 searchable: true
 completeness: >
   The web pages cover the axial point groups C_n, C_nv, C_nh, D_n, D_nh, D_nd and S_n with

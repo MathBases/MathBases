@@ -21,7 +21,7 @@ license: "none"
 related:
   - id: lists-definite-quadratic-hermitian-lattices-class
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All definite Gorenstein quaternion orders over number fields with type number one or two, up to
   isomorphism; this classifies all definite quaternion orders of type number at most two.

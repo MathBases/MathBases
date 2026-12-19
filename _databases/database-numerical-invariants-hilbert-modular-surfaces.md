@@ -20,7 +20,7 @@ num_objects: 9034
 num_datasets: 4
 code_location: "https://github.com/edgarcosta/hilbertmodularforms"
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Hodge numbers, K^2, holomorphic Euler characteristic, possible Kodaira dimensions, cusp resolutions and Hilbert series of Hilbert modular surfaces for real quadratic fields and congruence subgroups Gamma_0(N)."
 authors:
   - name: Eran Assaf
@@ -86,6 +86,6 @@ each):
 - `*_kposs.txt`: the possible Kodaira dimensions.
 - `*_cusps.txt`: each cusp with its coordinates and the Hirzebruch-Jung continued fraction of its
   resolution.
-- `*_hs.txt`: Hilbert series as rational functions.
+- `*_hs.txt`: Hilbert series as rational functions, present only in the GL version, for 1,927 of the surfaces.
 
 The data was computed with the Magma package hilbertmodularforms (commit 9e65ff9) in Magma 2.28-2.

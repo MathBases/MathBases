@@ -16,7 +16,7 @@ license: "none"
 num_objects: 92800
 code_location: "https://www.math.toronto.edu/drorbn/Students/GreenJ/virtualknots.tar.gz"
 completeness: "All virtual knots with up to 6 classical crossings: 725,854 oriented, 364,253 unoriented, 92,800 up to mirror images and inverses; illustrated pages for the 117 reduced knots with up to 4 crossings."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Enumeration of virtual knots up to 6 crossings by Gauss codes, with illustrated pages and invariants for the 117 knots up to 4 crossings."
 contact_email: "jeremy.green@utoronto.ca"
 authors:

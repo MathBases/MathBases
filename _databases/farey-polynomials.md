@@ -21,7 +21,7 @@ license: "none"
 code_location: "https://github.com/aelzenaar/riley/"
 start_date: 2022
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "The elliptic Farey polynomials for all fractions p/q in (0,1] with denominator q at most 10 (32 polynomials)."
 related:
   - id: mathrepo

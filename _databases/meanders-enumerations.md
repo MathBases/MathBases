@@ -15,7 +15,7 @@ format:
 license: "none"
 num_datasets: 2
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Exact counts of closed and open plane meanders, one series per file."
 authors:
   - name: Iwan Jensen

@@ -16,7 +16,7 @@ format:
   - plain text
 verification: proven
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "SAT encodings, backdoors and proof files for the result that the Schur number S(5) is 160."
 authors:
   - name: Marijn J. H. Heule
@@ -40,7 +40,7 @@ badges:
 
 Companion page to the AAAI 2018 paper "Schur Number Five", which proves that every 5-colouring of
 {1,...,161} contains a monochromatic solution of a + b = c, while {1,...,160} has 5-colourings with no such solution; the
-page states there are exactly 2,447,113,088 of them, counted up to permutation of the colours, and
+page states there are exactly 2,447,113,088 of them (counted with the symmetry-broken formula), and
 that the proof is about 2 petabytes. The page
 provides:
 

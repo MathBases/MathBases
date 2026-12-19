@@ -21,7 +21,7 @@ license: GPL-2.0-or-later
 code_location: "https://github.com/3-manifolds/snappy_manifolds"
 mirrors:
   - "https://github.com/3-manifolds/snappy_manifolds"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   OrientableCuspedCensus is described as all orientable cusped hyperbolic 3-manifolds that can be
   triangulated with at most 10 ideal tetrahedra, and NonorientableCuspedCensus as all nonorientable ones
@@ -50,6 +50,20 @@ related:
 version: "1.4"
 version_date: 2026-01-02
 changelog: "https://github.com/3-manifolds/snappy_manifolds/releases"
+citation:
+  - key: snappy
+    type: software
+    authors:
+      - family-names: Culler
+        given-names: Marc
+      - family-names: Dunfield
+        given-names: Nathan M.
+      - family-names: Goerner
+        given-names: Matthias
+      - family-names: Weeks
+        given-names: Jeffrey R.
+    title: "SnapPy, a computer program for studying the geometry and topology of 3-manifolds"
+    url: "http://snappy.computop.org"
 tags:
   - "cusped hyperbolic manifolds"
   - "ideal triangulations"

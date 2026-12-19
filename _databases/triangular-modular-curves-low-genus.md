@@ -21,7 +21,7 @@ format:
 license: "none"
 num_objects: 362
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Lists all triangular modular curves X_0(a,b,c;p) and X_1(a,b,c;p) of genus at most 2 with
   prime p admissible for (a,b,c).

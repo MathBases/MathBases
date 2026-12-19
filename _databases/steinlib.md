@@ -19,7 +19,7 @@ format:
   - plain text
 license: "none"
 start_date: 2000
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A library of Steiner tree problem instances in graphs and variants, with their origins, optimal or best known values and difficulty status."
 authors:
   - name: Thorsten Koch
@@ -34,6 +34,21 @@ related:
     relation: overlaps
 companion_papers:
   - "10.1007/978-1-4613-0255-1_9"
+citation:
+  - key: koch2000steinlib
+    type: report
+    authors:
+      - family-names: Koch
+        given-names: Thorsten
+      - family-names: Martin
+        given-names: Alexander
+      - family-names: Voß
+        given-names: Stefan
+    title: "SteinLib: An Updated Library on Steiner Tree Problems in Graphs"
+    publisher: Konrad-Zuse-Zentrum für Informationstechnik Berlin
+    notes: ZIB-Report 00-37
+    year: 2000
+    url: "http://elib.zib.de/steinlib"
 tags:
   - "Steiner tree problem"
   - "test instances"

@@ -17,7 +17,7 @@ format:
 license: "none"
 num_objects: 1274
 end_date: 2009
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "All periodic fully-resonant azulene-transitive azulenoid tilings enumerated by Brinkmann, Delgado-Friedrichs, Kirby and Van Cleemput, as Delaney-Dress symbols and embedded tilings."
 authors:
   - name: Gunnar Brinkmann

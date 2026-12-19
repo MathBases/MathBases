@@ -26,7 +26,7 @@ doi: 10.7910/DVN/OK6YGC
 version: "1.0"
 version_date: 2020-10-31
 start_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 313,209 hyperbolic knots in S^3 with at most 15 crossings.
 short_description: "Hyperbolic torsion polynomials (twisted Alexander polynomials of the holonomy representation) of all 313,209 hyperbolic knots with at most 15 crossings, with software to compute them and to test genus and fibering."
@@ -49,6 +49,21 @@ tags:
   - "holonomy representation"
   - "SL(2,C)"
   - "chirality"
+citation:
+  - key: dunfield2020twistedalexanderdata
+    type: data
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan
+      - family-names: Friedl
+        given-names: Stefan
+      - family-names: Jackson
+        given-names: Nicholas
+    title: "Twisted Alexander polynomials for hyperbolic knots: data and software"
+    version: "V1"
+    publisher: Harvard Dataverse
+    year: 2020
+    doi: 10.7910/DVN/OK6YGC
 badges:
   - citable2
   - versioned

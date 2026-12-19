@@ -27,7 +27,7 @@ start_date: 2026
 mirrors:
   - "https://github.com/quadraticx0/quadraticx0.github.io"
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All isolated quadratic points (non-cuspidal, up to Galois conjugation) on X0(N) for every level N from 1 to
   400; for other levels the site makes no claim. Completeness at each level is the theorem of its source and

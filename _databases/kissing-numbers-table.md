@@ -22,7 +22,7 @@ related:
     relation: "derived from"
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153312"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Best known lower and upper bounds for the kissing number in each dimension from 1 to 48."
 short_description: "Table of the best known lower and upper bounds on kissing numbers in dimensions 1 through 48, with references."
 authors:
@@ -37,14 +37,25 @@ tags:
   - "spherical codes"
   - "Leech lattice"
   - "semidefinite programming"
+citation:
+  - key: cohn-kissing-numbers
+    type: database
+    authors:
+      - family-names: Cohn
+        given-names: Henry
+    title: Table of kissing number bounds
+    publisher: DSpace@MIT
+    url: "https://hdl.handle.net/1721.1/153312"
 badges:
-  - citable2
+  - citable
   - downloadable2
   - content_documentation
   - completeness_guarantee
   - provenance3
   - archived2
   - collaborative
+badge_evidence:
+  citable: "The page asks citations to use the DSpace handle https://hdl.handle.net/1721.1/153312 (record title 'Table of kissing number bounds', author Henry Cohn)"
 ---
 
 For each dimension from 1 to 48 the table gives the best known lower and upper bounds on the kissing number,

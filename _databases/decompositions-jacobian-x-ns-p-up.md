@@ -19,7 +19,7 @@ license: "none"
 num_objects: 21
 size: 1432000
 is_compressed: false
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "The 21 primes p from 11 to 97, with Hecke operators T_q for all primes q up to 97."
 short_description: "For the modular curves X_ns^+(p) of non-split Cartan level p, 11 <= p <= 97, the dimensions of the irreducible Hecke-stable pieces of the Jacobian and factored characteristic polynomials of the Hecke operators T_q, q <= 97."
 authors:

@@ -16,7 +16,7 @@ software:
 related:
   - id: invariant-forms-maximal-finite-quaternionic-matrix
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Finite absolutely irreducible subgroups of GL_n(D), D a definite quaternion algebra whose centre has
   degree d over Q, with nd at most 10, following Nebe's classification.

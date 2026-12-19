@@ -23,7 +23,7 @@ related:
   - id: genus-2-curves-over-q
     relation: overlaps
 start_date: 2015
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Source files for the LMFDB's genus 2 curves over Q of absolute discriminant up to 10^6, with invariants, L-function data and matches to modular forms, plus loading scripts."
 authors:
   - name: Andrew R. Booker

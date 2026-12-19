@@ -13,7 +13,7 @@ compiled_by: curated
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Two short tables of the highest known minimum distance, and the number of known codes attaining it, for binary self-dual codes of lengths 36 to 72 and ternary self-dual codes of lengths 36 to 72."
 authors:
   - name: Christos Koukouvinos

@@ -16,7 +16,7 @@ format:
   - PostScript
 license: "none"
 end_date: 2006
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Real quadratic fields Q(sqrt m), m squarefree, 103 <= m <= 400, except 28
   values of m with a large fundamental unit; cubic fields left open by

@@ -18,7 +18,7 @@ num_objects: 182
 related:
   - id: jsplib-job-shop-scheduling-benchmark-instances
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Tables of the best known lower and upper bounds on the makespan for Taillard's, Demirkol's and other standard job shop benchmark instances, with sources and solutions."
 authors:
   - name: Oleg Shylo

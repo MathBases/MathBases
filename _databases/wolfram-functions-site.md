@@ -25,7 +25,7 @@ format:
 num_objects: 307409
 start_date: 1998
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 contact_email: comments@functions.wolfram.com
 short_description: "Wolfram Research's collection of formulas and visualizations for elementary and special functions, organized function by function."
 authors:

@@ -17,12 +17,22 @@ verification: heuristic
 license: "none"
 num_datasets: 3
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Base-2 strong pseudoprimes just above 2^64, a list of large probable primes for benchmarking, and sets of strong Fermat bases with bounds on the first composite passing them."
 authors:
   - name: J. A. Sory
 references:
   - arxiv: "1509.00864"
+citation:
+  - key: sory2022primedata
+    type: data
+    authors:
+      - family-names: Sory
+        given-names: J. A.
+    title: Prime-Data
+    version: "0.0.0"
+    year: 2022
+    url: https://github.com/JASory/Prime-Data
 tags:
   - "strong pseudoprimes"
   - "probable primes"
@@ -33,6 +43,8 @@ badges:
   - downloadable2
   - content_documentation
   - collaborative
+badge_evidence:
+  citable: "CITATION.cff in the repository root"
 ---
 
 Reference data for optimizing and checking computational number theory software:

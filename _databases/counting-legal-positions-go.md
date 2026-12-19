@@ -13,7 +13,7 @@ format:
   - HTML
 license: "none"
 code_location: "https://github.com/tromp/golegal"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Exact counts of legal Go positions on n x n boards for n up to 19, and on m x n boards, computed with a transfer-matrix method."
 authors:
   - name: John Tromp

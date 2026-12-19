@@ -20,7 +20,7 @@ license: "none"
 num_objects: 227
 size: 1308455
 is_compressed: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Primitive L-types (Delaunay triangulation types of positive definite quadratic forms) in dimensions 2 to 5, as GAP records."
 authors:
   - name: Mathieu Dutour Sikirić

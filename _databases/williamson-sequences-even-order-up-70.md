@@ -19,7 +19,7 @@ num_datasets: 47
 start_date: 2018
 mirrors:
   - "https://doi.org/10.5281/zenodo.1195693"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All inequivalent Williamson sequences of every order n <= 70 divisible by 2 or 3, under the equivalence operations listed on the page."
 short_description: "All inequivalent Williamson sequences of each order up to 70 divisible by 2 or 3, one text file per order, found with a SAT+CAS search."
 authors:
@@ -43,6 +43,20 @@ tags:
   - "SAT solvers"
   - "Williamson conjecture"
   - "MathCheck"
+citation:
+  - key: bright2018williamsondata
+    type: data
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Ganesh
+        given-names: Vijay
+    title: Enumeration of Williamson sequences divisible by 2 or 3
+    publisher: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1195693
 badges:
   - citable2
   - versioned

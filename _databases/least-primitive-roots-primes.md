@@ -16,7 +16,7 @@ format:
   - plain text
 license: "none"
 completeness: "All primes up to 10^14 were tested and double-checked. Preliminary data on least positive or negative (prime) primitive roots extend to 10^16."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "First occurrences and counts of least primitive roots, least prime primitive roots and least primality-proving bases, for all primes up to 10^14."
 authors:
   - name: Tomás Oliveira e Silva
@@ -35,6 +35,8 @@ badges:
   - completeness_guarantee2
   - provenance
   - data_validation
+badge_evidence:
+  data_validation: "Page and file headers state the test and double-test intervals ([3,1d14]); the disclaimer at sweet.ua.pt/tos/hobbies.html describes the screening tests and their limits."
 ---
 
 For every prime p up to 10^14 (tested and double-checked by April 2001), the computation found the

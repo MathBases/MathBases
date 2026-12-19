@@ -1,6 +1,6 @@
 ---
 id: explicit-matrices-irreducible-representations-weyl-groups
-location: "https://websites.umich.edu/jrs/data/models/"
+location: "https://websites.umich.edu/~jrs/data/models/"
 title: "Hereditary Matrix Models for Weyl Groups"
 area:
   - representation theory

@@ -20,7 +20,7 @@ format:
   - plain text
 license: "none"
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma package and tables of genera and other invariants of the Shimura curves X_H attached to a quaternion order with a polarized element and level N."
 references:
   - arxiv: "2308.15193"

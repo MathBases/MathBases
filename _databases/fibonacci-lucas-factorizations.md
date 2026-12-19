@@ -15,7 +15,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Known factorizations of the Fibonacci numbers F_n and Lucas numbers L_n for
   n < 10,000. Numbers not completely factored are listed in separate "holes"

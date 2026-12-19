@@ -22,7 +22,7 @@ size: 369880000000
 code_location: "https://github.com/pdearena/pdearena"
 start_date: 2022
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Numerically simulated trajectories of the 2D Navier-Stokes, 2D shallow-water and 3D Maxwell equations, released with a framework for training and comparing neural PDE surrogate models."
 authors:
   - name: Jayesh K. Gupta
@@ -32,6 +32,32 @@ authors:
 companion_papers:
   - "2209.15616"
   - "2209.04934"
+citation:
+  - key: gupta2022towards
+    type: article
+    authors:
+      - family-names: Gupta
+        given-names: Jayesh K.
+      - family-names: Brandstetter
+        given-names: Johannes
+    title: Towards Multi-spatiotemporal-scale Generalized PDE Modeling
+    year: 2022
+    arxiv: "2209.15616"
+  - key: brandstetter2022clifford
+    type: article
+    authors:
+      - family-names: Brandstetter
+        given-names: Johannes
+      - family-names: Berg
+        given-names: Rianne
+        name-particle: van den
+      - family-names: Welling
+        given-names: Max
+      - family-names: Gupta
+        given-names: Jayesh K.
+    title: Clifford Neural Layers for PDE Modeling
+    year: 2022
+    arxiv: "2209.04934"
 references:
   - url: "https://huggingface.co/pdearena"
 tags:
@@ -49,6 +75,8 @@ badges:
   - content_documentation
   - provenance2
   - collaborative
+badge_evidence:
+  citable: "README and documentation home page ask users to cite arXiv:2209.15616 (Navier-Stokes, shallow water) and arXiv:2209.04934 (Maxwell)"
 ---
 
 PDEArena is a framework and benchmark for learning surrogate models of PDEs, accompanying Gupta and

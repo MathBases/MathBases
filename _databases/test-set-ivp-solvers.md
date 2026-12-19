@@ -28,10 +28,24 @@ authors:
     orcid: "https://orcid.org/0000-0003-1072-9578"
   - name: Cecilia Magherini
     orcid: "https://orcid.org/0000-0002-2921-5756"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A standard test set of stiff and non-stiff ODE, DAE and implicit differential equation initial value problems, with reference solutions, Fortran code and solver comparisons."
 references:
   - paper: "F. Mazzia and C. Magherini. Test set for initial value problem solvers, release 2.4. Technical Report 4/2008, Department of Mathematics, University of Bari, February 2008."
+citation:
+  - key: mazzia2008testsetivp
+    type: report
+    authors:
+      - family-names: Mazzia
+        given-names: Francesca
+      - family-names: Magherini
+        given-names: Cecilia
+    title: "Test set for initial value problem solvers, release 2.4"
+    publisher: "Department of Mathematics, University of Bari, Italy"
+    notes: "Technical Report 4/2008"
+    year: 2008
+    month: 2
+    url: https://archimede.uniba.it/~testset/
 tags:
   - "initial value problems"
   - "stiff ODEs"
@@ -49,6 +63,8 @@ badges:
   - content_documentation2
   - provenance2
   - collaborative2
+badge_evidence:
+  citable: "How to cite page (?page_id=49) links BibTeX and ASCII citations of the release 2.4 report at archimede.uniba.it/~testset/testsetcit.bib."
 ---
 
 A test set for initial value problem solvers, started at CWI Amsterdam (release 1.0, 1996) and

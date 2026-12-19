@@ -23,7 +23,7 @@ size: 1332346599
 start_date: 2021
 end_date: 2021
 code_location: "https://github.com/google-deepmind/mathematics_conjectures"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Hyperbolic invariants and signatures of large samples of knots, used with machine learning to discover the natural slope inequality."
 authors:
   - name: Alex Davies
@@ -44,7 +44,50 @@ tags:
   - "Chern-Simons invariant"
   - "knot theory"
   - "machine learning"
+citation:
+  - key: davies2021advancing
+    type: article
+    authors:
+      - family-names: Davies
+        given-names: Alex
+      - family-names: Veličković
+        given-names: Petar
+      - family-names: Buesing
+        given-names: Lars
+      - family-names: Blackwell
+        given-names: Sam
+      - family-names: Zheng
+        given-names: Daniel
+      - family-names: Tomašev
+        given-names: Nenad
+      - family-names: Tanburn
+        given-names: Richard
+      - family-names: Battaglia
+        given-names: Peter
+      - family-names: Blundell
+        given-names: Charles
+      - family-names: Juhász
+        given-names: András
+      - family-names: Lackenby
+        given-names: Marc
+      - family-names: Williamson
+        given-names: Geordie
+      - family-names: Hassabis
+        given-names: Demis
+      - family-names: Kohli
+        given-names: Pushmeet
+    title: Advancing mathematics by guiding human intuition with AI
+    journal: Nature
+    volume: 600
+    issue: 7887
+    start: 70
+    end: 74
+    year: 2021
+    doi: 10.1038/s41586-021-04086-x
+badge_evidence:
+  citable: "The mathematics_conjectures README, under Citing this work, asks users to cite the Nature paper"
 badges:
+  - citable
   - downloadable2
   - has_license2
   - schema

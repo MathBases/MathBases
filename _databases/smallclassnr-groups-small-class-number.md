@@ -24,7 +24,7 @@ version_date: 2026-12-13
 changelog: "https://github.com/stertooy/SmallClassNr/blob/main/CHANGELOG.md"
 mirrors:
   - "https://doi.org/10.5281/zenodo.14283157"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All finite groups with at most 20 conjugacy classes. The classification for class numbers 15 to 20 has not
   been refereed and is disabled by default; class numbers up to 14 rest on published classifications.
@@ -34,6 +34,18 @@ authors:
   - name: Sam Tertooy
     homepage: "https://stertooy.github.io/"
     orcid: "https://orcid.org/0000-0002-5750-9153"
+citation:
+  - key: smallclassnr
+    type: software
+    authors:
+      - family-names: Tertooy
+        given-names: Sam
+    title: "SmallClassNr: Library of finite groups with small class number"
+    version: "1.8.0"
+    year: 2026
+    month: 12
+    doi: 10.5281/zenodo.14283157
+    url: "https://stertooy.github.io/SmallClassNr"
 tags:
   - "conjugacy classes"
 badges:

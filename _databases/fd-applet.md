@@ -16,7 +16,7 @@ version: "0.4.0"
 version_date: 2023-07-25
 changelog: "https://haruhisa-enomoto.github.io/fd-applet/#changelog"
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "An application that computes modules, subcategories and Hasse quivers for a finite-dimensional algebra given by a quiver with relations."
 authors:
   - name: Haruhisa Enomoto

@@ -20,7 +20,7 @@ changelog: "https://github.com/pbelmans/hodge-diamond-cutter/releases"
 start_date: 2019
 mirrors:
   - "https://doi.org/10.5281/zenodo.3893509"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A SageMath package computing Hodge diamonds and Hochschild homology of many families of smooth projective varieties and of constructions such as blowups, bundles and products."
 authors:
   - name: Pieter Belmans
@@ -35,6 +35,15 @@ tags:
   - "Grassmannians"
   - "K3 surfaces"
   - "hyperkähler varieties"
+citation:
+  - key: hodge-diamond-cutter
+    type: software
+    authors:
+      - family-names: Belmans
+        given-names: Pieter
+    title: Hodge diamond cutter
+    doi: 10.5281/zenodo.3893509
+    url: https://github.com/pbelmans/hodge-diamond-cutter
 badges:
   - citable3
   - versioned
@@ -43,6 +52,8 @@ badges:
   - has_code3
   - content_documentation2
   - archived2
+badge_evidence:
+  citable: "README 'How to cite' gives BibTeX with the concept DOI 10.5281/zenodo.3893509; each release v1.0-v1.2 has its own Zenodo DOI"
 ---
 
 A Python library for SageMath that represents Hodge diamonds and Hochschild homology and computes them

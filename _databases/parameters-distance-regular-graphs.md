@@ -19,7 +19,7 @@ num_datasets: 22
 related:
   - id: "non-feasible-intersection-arrays-distance-regular"
     relation: "overlaps"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Feasible intersection arrays of distance-regular graphs on at most 4096 vertices, as in the tables of Brouwer, Cohen
   and Neumaier with additions and corrections; extended files cover diameter 4 or 5 up to 16384 vertices and diameter at

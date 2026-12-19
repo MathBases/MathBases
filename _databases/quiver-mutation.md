@@ -16,7 +16,7 @@ audience:
 access:
   - download
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Browser and Java applications for quiver and cluster mutation, with example files including the mutation class of the quiver of type E8++."
 authors:
   - name: Bernhard Keller

@@ -16,7 +16,7 @@ format:
 license: "none"
 num_objects: 5134216
 num_datasets: 21
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All Halin graphs on 4 to 24 vertices."
 short_description: "Complete lists of the Halin graphs on 4 to 24 vertices in graph6 format, extending OEIS A346779."
 authors:

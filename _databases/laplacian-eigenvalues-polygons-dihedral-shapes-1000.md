@@ -18,7 +18,8 @@ verification: heuristic
 license: other
 license_note: "arXiv non-exclusive distribution license; no reuse terms beyond that are stated."
 size: 2716171
-last_checked: 2026-12-18
+last_checked: 2026-12-19
+version_date: 2022-10-24
 completeness: >
   Lowest Dirichlet eigenvalue of the 649 regular n-gons with 12 <= n <= 660 (estimated 801 to 1051 correct digits);
   lowest nonzero Neumann eigenvalue among fully dihedrally symmetric eigenfunctions (not the first positive
@@ -39,6 +40,26 @@ companion_papers:
   - "2210.13229"
 references:
   - doi: 10.1007/s10444-024-10138-3
+citation:
+  - key: berghaus2024laplacian
+    type: article
+    authors:
+      - family-names: Berghaus
+        given-names: David
+      - family-names: Jones
+        given-names: Robert Stephen
+      - family-names: Monien
+        given-names: Hartmut
+      - family-names: Radchenko
+        given-names: Danylo
+    title: "Computation of Laplacian eigenvalues of two-dimensional shapes with dihedral symmetry"
+    journal: Advances in Computational Mathematics
+    volume: 50
+    issue: 3
+    start: 38
+    year: 2024
+    doi: 10.1007/s10444-024-10138-3
+    arxiv: "2210.13229"
 tags:
   - "Dirichlet eigenvalue"
   - "Neumann eigenvalue"
@@ -56,6 +77,8 @@ badges:
   - provenance2
   - data_validation
   - archived2
+badge_evidence:
+  citable: "The data are ancillary files of arXiv:2210.13229, whose page gives the citation of the paper (published in Adv. Comput. Math. 2024)."
 ---
 
 The 21 ancillary text files of the paper "Computation of Laplacian eigenvalues of two-dimensional shapes with

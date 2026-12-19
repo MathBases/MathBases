@@ -17,9 +17,9 @@ audience:
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
-  All class records up to 2368 are known (as of July 2026); all numbers up to 51.7 * 10^18 have been
+  All class records up to 2368 are known (as of December 2026); all numbers up to 51.7 * 10^18 have been
   checked for class records.
 short_description: "Definitions and record tables for the 3x+1 (Collatz) problem: glide, delay, completeness, gamma, class, strength and path records, maintained with a distributed search."
 authors:

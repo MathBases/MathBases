@@ -21,7 +21,7 @@ doi: 10.7910/DVN/FZIHMB
 version: "2.0"
 version_date: 2020-10-06
 start_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The companion paper's sample: the 44,692 orientable one-cusped hyperbolic
   3-manifolds with ideal triangulations of at most 9 tetrahedra and
@@ -45,6 +45,17 @@ tags:
   - "hyperbolic 3-manifolds"
   - "knot exteriors"
   - "census manifolds"
+citation:
+  - key: dunfield2020countingdata
+    type: data
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan
+    title: Counting essential surfaces in 3-manifolds
+    version: "2.0"
+    publisher: Harvard Dataverse
+    year: 2020
+    doi: 10.7910/DVN/FZIHMB
 badges:
   - citable2
   - versioned

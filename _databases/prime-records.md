@@ -18,7 +18,7 @@ format:
 license: "none"
 mirrors:
   - "http://web.archive.org/web/20261117000248/http://primerecords.dk/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Jens Kruse Andersen's tables of the largest and smallest known primes in many patterns, mainly prime constellation records such as primes in arithmetic progression, prime gaps and Cunningham chains."
 contact_email: "jens.k.a@get2net.dk"
 authors:

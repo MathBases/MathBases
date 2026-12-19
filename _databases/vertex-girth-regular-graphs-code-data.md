@@ -19,7 +19,7 @@ license: "none"
 num_objects: 197
 code_location: "https://github.com/JorikJooken/vertexGirthRegularGraphs"
 start_date: 2024
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The 197 vertex-girth-regular graphs found in the paper of Jajcay, Jooken and Porupsánszki, in graph6, with the C programs that generate them."
 authors:
   - name: Robert Jajcay

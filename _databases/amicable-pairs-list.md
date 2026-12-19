@@ -17,12 +17,12 @@ audience:
 access:
   - download
 license: "none"
-num_objects: 1255458602
+num_objects: 1255480765
 size: 30803445760
 is_compressed: true
 code_location: "https://github.com/SChernykh/Amicable"
 start_date: 2015
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The index page states that the list contains all amicable pairs with smaller member below 10^20, plus
   all other known pairs. A news item of April 2026 reports that the exhaustive search up to 10^21 is

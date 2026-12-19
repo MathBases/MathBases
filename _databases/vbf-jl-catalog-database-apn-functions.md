@@ -27,8 +27,9 @@ related:
   - id: millions-inequivalent-quadratic-apn-functions-eight
     relation: derived from
 doi: 10.5281/zenodo.24297661
+version: "2026-11-19+1a6a55b448e6"
 version_date: 2026-11-19
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Prebuilt SQLite files of the VBF.jl catalog of APN functions, S-boxes and corpora, including the 3,775,599 quadratic APN functions of Beierle et al. (2025)."
 authors:
   - name: Tiago Faustino de Siqueira
@@ -42,6 +43,19 @@ tags:
   - "EA equivalence"
   - "S-boxes"
   - "cryptography"
+citation:
+  - key: siqueira2026vbfcatalog
+    type: data
+    authors:
+      - family-names: Siqueira
+        given-names: Tiago Faustino de
+      - family-names: Zambonin
+        given-names: Gustavo
+    title: "VBF.jl catalog database: prebuilt SQLite files"
+    version: "2026-11-19+1a6a55b448e6"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24356111
 badges:
   - citable3
   - versioned

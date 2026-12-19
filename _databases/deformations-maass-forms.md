@@ -17,7 +17,7 @@ format:
 verification: heuristic
 license: "none"
 end_date: 2008
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Spectral parameters of Maass forms along deformations of groups related to Gamma_0(5), Gamma_0(6) and nonarithmetic groups, with some Fourier coefficients."
 authors:
   - name: David W. Farmer
@@ -44,7 +44,9 @@ Numerical data accompanying Farmer and Lemurell's paper on the Phillips-Sarnak c
 a data file corresponds to a Maass form on a group in a two-parameter deformation family and gives the
 spectral parameter R and the two parameters b and a defining the group. Files are grouped into
 deformations of Maass forms related to Gamma_0(5) (6 files), to Gamma_0(6) (7 files) and seemingly not
-related to any arithmetic group.
+related to any arithmetic group (17 links). Twelve of those 17 links all point to the same file,
+`webdata20.dat`; the directory also holds unlinked files `webdata9.dat` and `webdata21.dat` to `webdata34.dat` in
+the same three-column format.
 
 Two further files give Fourier coefficients for five Maass forms on nonarithmetic groups, three from
 Figure 4.2.1 of the paper and two odd forms near the avoided crossing of Figure 4.4.2. A short PDF readme

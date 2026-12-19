@@ -24,7 +24,7 @@ version_date: 2022-11-07
 start_date: 2022
 mirrors:
   - "https://github.com/abaeuerle/fano-3d-lt-gor-rho-1"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The 538 families of non-toric, Q-factorial, log terminal Gorenstein Fano threefolds of
   Picard number one with an effective action of a two-dimensional torus, as classified in
@@ -36,6 +36,19 @@ authors:
   - name: Jürgen Hausen
 companion_papers:
   - "2108.03029"
+citation:
+  - key: hausen2022gorensteinfanodata
+    type: data
+    authors:
+      - family-names: Hausen
+        given-names: Jürgen
+      - family-names: Bäuerle
+        given-names: Andreas
+    title: On Gorenstein Fano threefolds with an action of a twodimensional torus
+    version: "1.0"
+    year: 2022
+    publisher: Zenodo
+    doi: 10.5281/zenodo.7298788
 tags:
   - "Picard number one"
   - "Cox ring"
@@ -44,7 +57,7 @@ tags:
   - "Fano index"
   - "torus action"
 badges:
-  - citable2
+  - citable3
   - versioned
   - has_labels
   - downloadable3
@@ -54,6 +67,8 @@ badges:
   - completeness_guarantee
   - provenance
   - archived2
+badge_evidence:
+  citable: "Zenodo record with version DOI 10.5281/zenodo.7298788 and concept DOI; Zenodo exports BibTeX/CSL citations."
 ---
 
 The database accompanying Bäuerle and Hausen, "On Gorenstein Fano threefolds with an action of a

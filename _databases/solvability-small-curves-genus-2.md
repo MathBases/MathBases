@@ -23,7 +23,7 @@ size: 2700000
 is_compressed: true
 mirrors:
   - "https://web.archive.org/web/20250831120613/http://www.cecm.sfu.ca/~nbruin/smallgenus2curves/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All curves y^2 = f(x) with f squarefree of degree 5 or 6 and integer coefficients between -3 and 3, up to isomorphism, sorted by whether they have a rational point."
 short_description: "All genus 2 curves y^2 = f(x) with coefficients in {-3,...,3}, up to isomorphism, sorted by solvability: rational points, local or 2-cover obstructions, Mordell-Weil sieve proofs, and unresolved cases."
 authors:

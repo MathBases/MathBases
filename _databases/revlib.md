@@ -19,7 +19,7 @@ format:
 license: "none"
 num_objects: 608
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark library of reversible Boolean functions with reversible and quantum circuit realizations over the Toffoli, Fredkin, Peres and elementary quantum gate libraries, with their line counts, gate counts and costs."
 authors:
   - name: Robert Wille
@@ -35,6 +35,27 @@ authors:
     orcid: "https://orcid.org/0000-0002-9872-1740"
 companion_papers:
   - "10.1109/ISMVL.2008.43"
+citation:
+  - key: wille2008revlib
+    type: conference-paper
+    authors:
+      - family-names: Wille
+        given-names: Robert
+      - family-names: Große
+        given-names: Daniel
+      - family-names: Teuber
+        given-names: Lisa
+      - family-names: Dueck
+        given-names: Gerhard W.
+      - family-names: Drechsler
+        given-names: Rolf
+    title: "RevLib: an online resource for reversible functions and reversible circuits"
+    collection-title: "38th International Symposium on Multiple Valued Logic (ISMVL 2008)"
+    start: 220
+    end: 225
+    year: 2008
+    doi: 10.1109/ISMVL.2008.43
+    notes: RevLib is available at http://www.revlib.org
 tags:
   - "reversible circuits"
   - "reversible logic"

@@ -18,7 +18,7 @@ mirrors:
 related:
   - id: covering-array-tools-table-best-known
     relation: superseded by
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 completeness: >
   Best known upper bounds on CAN(t,k,v) for strengths t = 2 to 6 and v = 2 to 25 symbols, for every k up to
   20000 (t = 2) or 10000 (t = 3 to 6). Only explicit constructions are counted; constructions are labelled, but without references.

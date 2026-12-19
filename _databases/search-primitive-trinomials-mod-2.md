@@ -15,8 +15,10 @@ access:
 format:
   - plain text
 verification: certified
+license: "none"
+license_note: "The page states no terms for the tables and certificates; the linked gf2x and irred-ntl software is under the GNU GPL."
 end_date: 2016
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   For every Mersenne exponent r in the summary table, up to r = 74207281, the
   primitive trinomials x^r + x^s + 1 over GF(2) with 0 < 2s < r are listed and

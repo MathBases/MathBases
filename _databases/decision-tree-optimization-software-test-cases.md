@@ -13,7 +13,7 @@ compiled_by: curated
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "An annotated list of test-problem collections for linear, integer, quadratic, conic, nonlinear, stochastic, global, nonsmooth and discrete optimization, some mirrored on the same server."
 contact_email: "mittelmann@asu.edu"
 authors:

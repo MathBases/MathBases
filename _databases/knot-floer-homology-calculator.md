@@ -9,9 +9,12 @@ msc:
   - "57K10"
 kind: tool
 compiled_by: computed
+software:
+  - Python
+  - SnapPy
 license: "none"
 code_location: "https://web.math.princeton.edu/~szabo/ComputeHFKv3.zip"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Zoltán Szabó's C++ program computing knot Floer homology with coefficients mod p from a planar diagram code, a companion to Ozsváth and Szabó's work on bordered knot algebras."
 authors:
   - name: Zoltán Szabó
@@ -33,6 +36,8 @@ tags:
 badges:
   - cas_connection
   - has_code
+badge_evidence:
+  cas_connection: "The PyPI package knot_floer_homology (https://github.com/3-manifolds/knot_floer_homology) documents pd_to_hfk in Python and accepts Spherogram/SnapPy links"
 ---
 
 A downloadable C++11 program, companion to the papers "Bordered knot algebras with matchings" and
@@ -41,6 +46,6 @@ knots given as planar diagram (PD) codes and a prime p, and writes knot Floer ho
 the Morse presentation of the diagram that it used. The current version requires diagrams that cannot be
 simplified by Reidemeister 1 moves and handles knots only.
 
-A Python wrapper, `knot_floer_homology`, installable from PyPI and copyright Szabó, Culler, Dunfield and Goerner,
-returns the ranks together with the Seifert genus, fiberedness, tau, nu, epsilon and the L-space-knot
+The C++ source on the page carries no licence. A Python wrapper, `knot_floer_homology`, installable from PyPI,
+copyright Szabó, Culler, Dunfield and Goerner and released under GPL-2.0-or-later, returns the ranks together with the Seifert genus, fiberedness, tau, nu, epsilon and the L-space-knot
 property, and accepts Spherogram links as input.

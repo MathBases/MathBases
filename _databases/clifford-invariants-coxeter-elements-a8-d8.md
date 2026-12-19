@@ -16,7 +16,7 @@ access:
   - download
 license: "none"
 code_location: "https://github.com/edhirst/ML_Clifford_Invariants"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "For every Coxeter element of the A8, D8 and E8 Weyl groups, written as an ordering of the simple reflections, the nine Clifford-algebra invariants of the Coxeter transformation."
 authors:
   - name: Siqi Chen
@@ -42,6 +42,30 @@ tags:
   - "geometric algebra"
   - "machine learning"
   - "root systems"
+citation:
+  - key: Chen:2023whk
+    type: article
+    authors:
+      - family-names: Chen
+        given-names: Siqi
+      - family-names: Dechant
+        given-names: Pierre-Philippe
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Riabchenko
+        given-names: Dmitrii
+    title: Machine Learning Clifford Invariants of ADE Coxeter Elements
+    journal: Advances in Applied Clifford Algebras
+    volume: 34
+    issue: 3
+    start: 20
+    year: 2024
+    doi: 10.1007/s00006-024-01325-y
+    arxiv: "2310.00041"
 badges:
   - citable
   - downloadable2

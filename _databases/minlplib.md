@@ -20,7 +20,7 @@ format:
 license: CC-BY-4.0
 num_objects: 1634
 start_date: 2001
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A library of mixed-integer and continuous nonlinear programming instances with best known primal and dual bounds, in GAMS and several other formats."
 contact_email: "svigerske@gams.com"
 authors:

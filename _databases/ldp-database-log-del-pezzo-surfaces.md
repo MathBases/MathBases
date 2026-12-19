@@ -25,7 +25,7 @@ doi: 10.5281/zenodo.13991982
 version: "1.0.0"
 version_date: 2024-10-25
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Complete classifications of: log del Pezzo surfaces with torus action of Picard number 1 and
   Gorenstein index at most 200 (271,203); 1/3-log canonical ones (129,904); toric ones of Picard number 1
@@ -51,6 +51,17 @@ companion_papers:
   - "2306.03796"
 references:
   - url: "https://www.math.uni-tuebingen.de/forschung/algebra/ldp-database/"
+citation:
+  - key: springer2023ldp
+    type: data
+    authors:
+      - family-names: Springer
+        given-names: Justus
+    title: Log del Pezzo surfaces with torus action - a searchable database
+    version: "1.0.0"
+    year: 2023
+    publisher: Zenodo
+    doi: 10.5281/zenodo.13991983
 tags:
   - "C*-surfaces"
   - "toric surfaces"
@@ -72,6 +83,8 @@ badges:
   - completeness_guarantee2
   - provenance
   - archived2
+badge_evidence:
+  citable: "Zenodo record 13991983 (concept DOI 10.5281/zenodo.13991982) with its creator, version and citation export."
 ---
 
 The ldp-database holds complex log del Pezzo surfaces that admit a non-trivial action of an algebraic torus:
@@ -91,4 +104,4 @@ the defining data and block structure), the class group, Gorenstein and Picard i
 anticanonical self-intersection, singularity types, smoothness, factoriality and quasismoothness flags, and
 whether the surface admits a Kähler-Einstein metric, a Kähler-Ricci soliton or a Sasaki-Einstein metric.
 The record also names a web search interface at the University of Tübingen, which did not respond on
-2026-12-17, and the Julia package CStarSurfaces.jl as ways to query it.
+2026-12-17 or 2026-12-19, and the Julia package CStarSurfaces.jl as ways to query it.

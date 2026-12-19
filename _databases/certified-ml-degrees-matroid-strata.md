@@ -20,7 +20,7 @@ size: 2200000000
 is_compressed: true
 doi: 10.5281/zenodo.7454825
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Certificates and summaries giving lower bounds for the ML degrees of the strata of matroids of rank 3 on 5 to 9 elements and of rank 4 on 8 elements, made for the paper Likelihood Degenerations."
 authors:
   - name: Daniele Agostini
@@ -52,6 +52,26 @@ tags:
   - "interval arithmetic"
   - "Euler characteristic"
   - "likelihood degenerations"
+citation:
+  - key: agostini2022certifyingml
+    type: data
+    authors:
+      - family-names: Agostini
+        given-names: Daniele
+      - family-names: Brysiewicz
+        given-names: Taylor
+      - family-names: Fevola
+        given-names: Claudia
+      - family-names: Kühne
+        given-names: Lukas
+      - family-names: Sturmfels
+        given-names: Bernd
+      - family-names: Telen
+        given-names: Simon
+    title: Certifying Maximum Likelihood Degrees of Matroid Strata
+    publisher: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.7454826
 badges:
   - citable2
   - versioned

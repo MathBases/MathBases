@@ -25,7 +25,7 @@ related:
 version: "v2026.04.03"
 version_date: 2026-04-03
 changelog: "https://github.com/sona-tau/costas/releases"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Files of all Costas arrays of each order up to 20 and of their D4 classes; counts are tabulated for arrays up to order 14 and classes up to order 20."
 short_description: "Plain-text files of all Costas arrays and their D4 equivalence classes up to order 20, with search and classification code in C++ and Julia."
 authors:
@@ -38,6 +38,22 @@ tags:
   - "Costas arrays"
   - "dihedral group"
   - "D4 orbits"
+citation:
+  - key: estradarivera2026costas
+    type: data
+    authors:
+      - family-names: Estrada Rivera
+        given-names: Sona
+        name-particle: Tau
+      - family-names: Torres Hance
+        given-names: Gustavo
+      - family-names: Rodríguez de Jesús
+        given-names: Sergio
+    title: Costas Arrays
+    version: v2026.04
+    year: 2026
+    month: 4
+    url: https://github.com/sona-tau/costas
 badges:
   - citable
   - versioned2

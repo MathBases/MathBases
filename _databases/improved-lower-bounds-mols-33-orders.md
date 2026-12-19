@@ -17,7 +17,7 @@ license: MIT
 num_objects: 33
 code_location: "https://github.com/Constructive-Codes/MOLS"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Explicit sets of mutually orthogonal Latin squares that improve the lower bound on N(n) at 33 orders between 22 and 494, with a verification script."
 authors:
   - name: Christopher D. Rosin
@@ -27,6 +27,16 @@ companion_papers:
 tags:
   - "strongly regular graph"
   - "combinatorial designs"
+citation:
+  - key: rosin2026mols33
+    type: article
+    authors:
+      - family-names: Rosin
+        given-names: Christopher D.
+    title: "Improved Lower Bounds for Mutually Orthogonal Latin Squares (MOLS) at 33 Orders"
+    year: 2026
+    month: 11
+    arxiv: "2611.16299"
 badges:
   - citable
   - downloadable3
@@ -36,6 +46,8 @@ badges:
   - schema
   - provenance
   - data_validation
+badge_evidence:
+  citable: "The README names the data as belonging to C.D. Rosin (November 2026), arXiv:2611.16299, with the full reference"
 ---
 
 The new sets of mutually orthogonal Latin squares from C. D. Rosin, "Improved Lower Bounds for Mutually

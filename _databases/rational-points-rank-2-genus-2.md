@@ -25,7 +25,7 @@ related:
   - id: lmfdb
     relation: derived from
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The 411 locally solvable genus 2 curves in the LMFDB whose automorphism
   group over Q contains C2 x C2 and whose Jacobian is isogenous to E1 x E2 with

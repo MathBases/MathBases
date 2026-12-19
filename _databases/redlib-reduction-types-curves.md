@@ -23,7 +23,7 @@ license: "none"
 code_location: "https://people.maths.bris.ac.uk/~matyd/redlib/redlib.zip"
 version: "3.4"
 version_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma, Python and JavaScript libraries for reduction types of curves over discrete valuation rings, with the classification of reduction types in small genus and data files of their shapes."
 authors:
   - name: Tim Dokchitser

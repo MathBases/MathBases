@@ -22,7 +22,7 @@ license: "none"
 searchable: true
 size: 51662000000
 is_compressed: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The length l(n) of a shortest addition chain for every n <= 2^39; the smallest number c(r) with
   l = r for r <= 47 and the count d(r) for r <= 45; all 1-, 2- and 3-small-step numbers.

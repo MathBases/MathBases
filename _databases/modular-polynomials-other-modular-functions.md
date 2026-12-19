@@ -23,7 +23,7 @@ related:
     relation: overlaps
   - id: weber-modular-polynomials
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   For each of 45 modular functions g, the modular polynomials Phi_l(X,Y) relating g(z) and g(z/l)
   for primes l < 200 that do not divide the level of g.

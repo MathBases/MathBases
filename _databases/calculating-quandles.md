@@ -50,7 +50,7 @@ companion_papers:
   - "1409.8396"
   - "1505.06595"
   - "1411.5194"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All connected quandles of order less than 36. The list of small simple quandles is conjectured,
   not proven, to be complete up to size at least 100.

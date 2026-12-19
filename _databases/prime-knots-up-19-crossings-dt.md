@@ -17,7 +17,7 @@ format:
   - CSV
 license: "none"
 code_location: "https://github.com/ryanmaguire/knot_data"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   DT codes of all prime knots with crossing number at most 19, with Jones and HOMFLY-PT polynomials
   through 19 crossings. Khovanov polynomials are listed for hyperbolic knots up to 17 crossings and for

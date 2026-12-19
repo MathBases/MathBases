@@ -20,7 +20,7 @@ version_date: 2026-11-09
 changelog: "https://github.com/sigma-py/quadpy/blob/main/CHANGELOG.md"
 start_date: 2016
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A Python package holding more than 1500 quadrature and cubature schemes for intervals, polygons, polyhedra, spheres, balls, simplices, cubes and weighted whole spaces, each with its degree, points, weights and literature source."
 contact_email: "nico.schloemer@gmail.com"
 authors:

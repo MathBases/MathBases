@@ -20,7 +20,7 @@ format:
 num_objects: 61539
 mirrors:
   - "http://ctp.lns.mit.edu/wati/data/6D-toric/toric-bases.m"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 61,539 smooth toric surfaces that can serve as bases of elliptically fibered Calabi-Yau threefolds
   (and hence of 6D F-theory models).

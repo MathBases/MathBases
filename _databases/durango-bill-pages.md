@@ -17,7 +17,7 @@ audience:
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A personal site with computed enumerations and probabilities for games, puzzles and small problems in graph theory and number theory."
 authors:
   - name: Bill Butler

@@ -20,7 +20,7 @@ format:
 license: other
 license_note: "Each contribution carries an open licence chosen by its contributor and stated next to the item (for example CC BY-NC-SA 3.0)"
 start_date: 2013
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 searchable: true
 short_description: "User-contributed galleries of mathematical images, with descriptions, formulas and high-resolution files"
 contact_email: "info@imaginary.org"

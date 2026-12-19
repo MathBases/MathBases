@@ -28,7 +28,7 @@ version: "1"
 version_date: 2014-05-24
 changelog: "https://github.com/gap-packages/rig/blob/master/CHANGES"
 start_date: 2014
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The complete list of non-isomorphic indecomposable (connected) quandles of order less than 48.
 short_description: "A GAP package for racks, quandles and Nichols algebras whose database contains all indecomposable quandles of order less than 48."
@@ -45,6 +45,17 @@ tags:
   - "virtual knots"
   - "planar diagrams"
   - "OEIS A181771"
+citation:
+  - key: rig-gap
+    type: software
+    authors:
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "rig, Racks in GAP"
+    version: "1"
+    year: 2014
+    notes: GAP package
+    url: "https://gap-packages.github.io/rig/"
 badges:
   - citable
   - versioned2

@@ -1,7 +1,7 @@
 ---
 id: poor-yuen-paramodular-cusp-forms-website
 location: "http://www.siegelmodularforms.org/pages/degree2/paramodular-wt2-prime/"
-title: "The Paramodular Forms Website"
+title: "Paramodular Forms of Weight 2, Prime Levels to 600"
 area:
   - number theory
 msc:
@@ -16,7 +16,7 @@ format:
 license: "none"
 mirrors:
   - "https://web.archive.org/web/20250418130402/http://math.lfc.edu/~yuen/paramodular/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Computations of weight 2 paramodular cusp forms of prime level below 600, with proofs of the absence of nonlifts and Fourier coefficients of nonlift candidates."
 authors:
   - name: David S. Yuen

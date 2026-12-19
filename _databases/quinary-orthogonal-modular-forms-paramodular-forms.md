@@ -25,7 +25,7 @@ version: "1.0.2"
 version_date: 2023-07-02
 changelog: "https://github.com/assaferan/omf5_data/releases"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Hecke matrices, Hecke eigensystems and single rows of Hecke matrices for
   paramodular forms of weight (3,0) and level N < 1000; eigensystems of

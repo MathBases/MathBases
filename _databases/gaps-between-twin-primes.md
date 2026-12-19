@@ -16,7 +16,7 @@ format:
 license: "none"
 num_objects: 4052
 code_location: "https://sweet.ua.pt/tos/software/prime_sieve.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All gaps between consecutive twin prime pairs (p, p+2), (q, q+2) with q+2 < 10^16.
 short_description: "The count T(g) and first occurrence F(g) of each gap g between consecutive twin prime pairs up to 10^16."

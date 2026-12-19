@@ -15,11 +15,19 @@ software:
 format:
   - Mathematica
 start_date: 2007
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Curated data on named and small graphs, with a large set of computed properties, built into the Wolfram Language."
 authors:
   - name: Wolfram Research
     type: organization
+citation:
+  - key: wolfram-graphdata
+    type: software
+    authors:
+      - name: Wolfram Research
+    title: GraphData
+    notes: Wolfram Language function, introduced 2007
+    url: "https://reference.wolfram.com/language/ref/GraphData.html"
 references:
   - url: "https://reference.wolfram.com/language/note/GraphDataSourceInformation.html"
 tags:
@@ -35,6 +43,8 @@ badges:
   - cas_connection2
   - content_documentation2
   - schema
+badge_evidence:
+  citable: "'Cite this as' box on the documentation page."
 ---
 
 GraphData is a built-in Wolfram Language function giving access to curated data on graphs. `GraphData[]`

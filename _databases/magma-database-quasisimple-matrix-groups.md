@@ -13,7 +13,7 @@ kind: dataset
 compiled_by: curated
 software:
   - Magma
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A Magma database of characteristic 0 representations of some finite quasisimple groups, which can be reduced modulo a prime to give absolutely irreducible matrix groups."
 tags:
   - "representations"

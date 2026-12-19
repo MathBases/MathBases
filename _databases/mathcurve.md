@@ -24,7 +24,7 @@ authors:
   - name: Robert Ferréol
     homepage: "https://mathcurve.com/index3.htm"
   - name: Jacques Mandonnet
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A French encyclopedia of remarkable mathematical shapes, with one illustrated page per plane curve, space curve, surface, fractal or polyhedron."
 contact_email: "mathcurves@gmail.com"
 tags:

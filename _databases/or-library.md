@@ -16,7 +16,7 @@ format:
   - plain text
 license: MIT
 start_date: 1990
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A collection of test data sets for a wide range of operations research problems, from bin packing and scheduling to Steiner trees and vehicle routing."
 authors:
   - name: J. E. Beasley

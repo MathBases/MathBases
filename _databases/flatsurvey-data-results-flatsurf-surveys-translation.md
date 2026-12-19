@@ -17,7 +17,7 @@ license: "none"
 num_datasets: 5
 code_location: "https://github.com/flatsurf/flatsurvey"
 start_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Raw JSON results of automated flatsurvey runs on translation surfaces unfolded from polygons: orbit-closure computations, flow decompositions, undetermined interval exchanges and Boshernitzan-conjecture checks."
 authors:
   - name: Julian Rüth

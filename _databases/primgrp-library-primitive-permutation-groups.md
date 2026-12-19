@@ -20,7 +20,7 @@ code_location: "https://github.com/gap-packages/primgrp"
 version: "5.0.1"
 version_date: 2026-12-11
 changelog: "https://github.com/gap-packages/primgrp/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All primitive permutation groups of degree less than 8192, up to permutation isomorphism (conjugacy in
   the symmetric group).
@@ -45,6 +45,23 @@ companion_papers:
 references:
   - url: "http://wrap.warwick.ac.uk/169404/"
   - doi: 10.5281/zenodo.10411366
+citation:
+  - key: primgrp
+    type: software
+    authors:
+      - family-names: Hulpke
+        given-names: Alexander
+      - family-names: Lansdown
+        given-names: Jesse
+      - family-names: Roney-Dougal
+        given-names: Colva M.
+      - family-names: Russell
+        given-names: Christopher
+    title: "PrimGrp, GAP Primitive Permutation Groups Library"
+    version: "5.0.1"
+    year: 2026
+    notes: GAP package
+    url: https://gap-packages.github.io/primgrp/
 tags:
   - "O'Nan-Scott type"
   - "Sims numbers"

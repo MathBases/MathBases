@@ -22,7 +22,7 @@ verification: certified
 license: "none"
 num_objects: 65
 start_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "One explicit witness spectrahedron for each of the 65 generic combinatorial types (rho, sigma) of quintic spectrahedra; the paper shows there are at most 65 types (Corollary 2.10)."
 short_description: "Explicit quintic spectrahedra realising each of the 65 generic combinatorial types, with HomotopyContinuation.jl certificates and pictures."
 authors:

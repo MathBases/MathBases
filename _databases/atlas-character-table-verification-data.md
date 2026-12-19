@@ -22,10 +22,10 @@ license: "none"
 num_objects: 399
 start_date: 2015-11-11
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
-  Indexes all 399 ATLAS character tables of bicyclic extensions in the GAP character table library,
-  including the four broken-box groups. Representations are given for all but 2.B and M, which have
+  Indexes all 399 ATLAS character tables of bicyclic extensions, counted up to isoclinism, including
+  the four broken-box groups. Representations are given for all but 2.B and M, which have
   no known construction. The cited paper recomputes every table except those of J4, 2.2E6(2), 2.2E6(2).2,
   B, 2.B and M; the first three are verified by other means, and B, 2.B and M are treated separately.
 short_description: "Group names, generating representations, MAGMA input files and runtimes used by Breuer, Malle and O'Brien to verify the ordinary character tables in the ATLAS of Finite Groups."
@@ -56,7 +56,7 @@ badges:
 
 The ATLAS of Finite Groups (Conway, Curtis, Norton, Parker and Wilson, 1985) prints the ordinary character
 tables of many simple groups and of their upward and downward extensions by cyclic groups, which it calls
-bicyclic extensions. Up to isoclinism the GAP character table library has 399 such tables, and this page
+bicyclic extensions. Up to isoclinism there are 399 such tables, and this page
 indexes all of them, including the four groups described with "broken boxes" (4.A6.2_3, 12.A6.2_3,
 4.L2(25).2_3 and 9.U3(8).3_3). It holds the input data used in Breuer, Malle and O'Brien, "Reliability and
 reproducibility of Atlas information" (Contemp. Math. 694, 2017). Theorem 3.1 of that paper recomputes

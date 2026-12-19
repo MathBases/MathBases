@@ -14,7 +14,7 @@ format:
 num_objects: 10
 verification: proven
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Ten representations found by Booker and Sutherland: 3, 42, 165, 579 and 906 as sums of three cubes, and 3676, 4108 and 5540 as x^3 + y^3 + 2z^3."
 authors:
   - name: Andrew R. Booker

@@ -20,7 +20,7 @@ format:
   - plain text
 license: "LGPL"
 num_datasets: 158
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "An index of 158 small dataset directories for testing numerical software: quadrature rules, sparse grids, quasi-random sequences, meshes, optimization test problems and assorted data."
 authors:
   - name: John Burkardt
@@ -37,7 +37,10 @@ tags:
   - "meshes"
 badges:
   - downloadable
+  - has_license
   - content_documentation
+badge_evidence:
+  has_license: "Each directory page has a Licensing section saying its files are distributed under the GNU LGPL (11 of 11 pages sampled)"
 ---
 
 An index of 158 dataset directories assembled by John Burkardt, most with their own page describing the files and their format (12 of the linked pages, including the face-image directories, now return 404). Most are small text files intended for testing and teaching numerical software. They include:
@@ -48,4 +51,4 @@ An index of 158 dataset directories assembled by John Burkardt, most with their 
 - meshes and triangulations, and test problems for knapsack, bin packing, subset sum, TSP and other optimization problems;
 - non-mathematical data (images, text, census and historical data) for statistics and teaching.
 
-The index was last revised on 24 April 2019. Individual directory pages state their own licensing; the quadrature-rule directory, for example, says its files are distributed under the GNU LGPL.
+The index was last revised on 24 April 2019. The index states no terms, but the directory pages each say that their code and data files are distributed under the GNU LGPL.

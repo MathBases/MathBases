@@ -30,7 +30,7 @@ changelog: "https://www.math.rwth-aachen.de/~Thomas.Breuer/ctbllib/htm/ctbldiff.
 authors:
   - name: Thomas Breuer
     homepage: "https://www.math.rwth-aachen.de/~Thomas.Breuer/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A GAP package of ordinary and Brauer character tables of finite groups, including those of the ATLAS of Finite Groups and the ATLAS of Brauer Characters."
 contact_email: "sam@math.rwth-aachen.de"
 references:

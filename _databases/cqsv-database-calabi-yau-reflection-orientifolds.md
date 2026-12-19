@@ -27,7 +27,7 @@ version: "v.0.1.0"
 version_date: 2022-04-27
 changelog: "https://github.com/AndreasSchachner/CY_Orientifold_database/releases"
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Orientifolds from reflection involutions of Calabi-Yau hypersurfaces from
   favourable 4D reflexive polytopes: all favourable fine, regular, star

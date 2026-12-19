@@ -18,7 +18,7 @@ format:
   - plain text
 license: "none"
 code_location: "https://github.com/adamthomas22/nilpotent-fusion"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma programs and output tables giving, for each reductive maximal connected subgroup M of an exceptional algebraic group G and each prime p, the orbit of G containing each nilpotent orbit and unipotent class of M."
 authors:
   - name: Adam R. Thomas

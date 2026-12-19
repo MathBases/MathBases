@@ -16,7 +16,7 @@ version: "2.2.2"
 version_date: 2026-09-30
 changelog: "https://gitlab.com/sagemath/lcalc/-/releases"
 start_date: 2001
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "C++ library and command-line program, by Michael Rubinstein, that computes values and zeros of L-functions, by default the Riemann zeta function."
 authors:
   - name: Michael Rubinstein

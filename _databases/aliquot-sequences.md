@@ -16,7 +16,7 @@ format:
   - HTML
 license: "none"
 completeness: "Every aliquot sequence starting in [1, 10^6] was computed until it ended or reached at least 80 digits (finished March 2003). Later terminations are included in the statistics, and some sequences have been extended further by others."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Status of all aliquot sequences with starting values up to 10^6, with downloadable databases of their 9-, 30-, 60- and 80-digit terms, open-end sequence counts and records."
 contact_email: "Wolfgang.Creyaufmueller@t-online.de"
 authors:

@@ -15,18 +15,18 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Explicit orthogonal arrays (over 200), fixed-level and mixed-level, as text files named by runs, factors, levels and strength, with sources cited for many of the arrays with up to 100 runs."
 authors:
   - name: N. J. A. Sloane
-    homepage: "http://NeilSloane.com/"
+    homepage: "https://neilsloane.com/"
 related:
   - id: parameters-orthogonal-arrays-up-100-runs
     relation: overlaps
   - id: library-hadamard-matrices
     relation: overlaps
 references:
-  - url: "http://NeilSloane.com/doc/OA.html"
+  - url: "https://neilsloane.com/doc/OA.html"
   - doi: 10.1007/978-1-4612-1478-6
 tags:
   - "mixed-level arrays"

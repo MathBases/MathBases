@@ -20,7 +20,7 @@ code_location: "https://github.com/gap-packages/aclib"
 version: "1.4"
 version_date: 2026-08-12
 changelog: "https://github.com/gap-packages/aclib/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The almost crystallographic groups of Hirsch length 3 and part of those of Hirsch length 4, following
   Dekimpe's classification; this includes all almost Bieberbach groups of Hirsch length 3 and 4.
@@ -37,6 +37,19 @@ companion_papers:
 references:
   - doi: 10.1080/10586458.2002.10504685
   - doi: 10.1017/cbo9780511542770.016
+citation:
+  - key: aclib
+    type: software
+    authors:
+      - family-names: Dekimpe
+        given-names: Karel
+      - family-names: Eick
+        given-names: Bettina
+    title: "AClib, Almost Crystallographic Groups - A Library and Algorithms"
+    version: "1.4"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/aclib/"
 tags:
   - "almost Bieberbach groups"
   - "virtually nilpotent groups"

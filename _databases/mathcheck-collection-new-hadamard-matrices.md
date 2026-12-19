@@ -16,7 +16,7 @@ related:
     relation: "part of"
 accessible: false
 code_location: "https://github.com/curtisbright/mathcheck2"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Hadamard matrices found by the SAT+CAS system MathCheck2 that are pairwise inequivalent and not in Magma's Hadamard matrix database."
 authors:
   - name: Curtis Bright

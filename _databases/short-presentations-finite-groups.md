@@ -23,7 +23,7 @@ version: "arxiv-v1"
 version_date: 2026-12-15
 changelog: "https://github.com/rokicki/last11group/tags"
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Every presentation of total relator length n ≤ 11, up to reordering, rotating or inverting relators and renaming generators, excluding the documented classes of presentations that are infinite or have a shorter equivalent; each is decided finite (with its order) or infinite."
 short_description: "Every group presentation of total relator length at most 11, up to obvious equivalences, each decided finite with its order or infinite, giving the largest finite order f(n) (OEIS A403614)."
 authors:
@@ -42,7 +42,6 @@ tags:
 badges:
   - versioned
   - downloadable2
-  - fm_connection
   - has_license3
   - has_code2
   - content_documentation2

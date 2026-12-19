@@ -22,7 +22,7 @@ doi: 10.18419/darus-2986
 version: "8.0"
 version_date: 2024-02-13
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark datasets of numerically simulated solutions of time-dependent PDEs for scientific machine learning."
 authors:
   - name: Makoto Takamoto
@@ -44,6 +44,49 @@ authors:
     homepage: "https://www.ipvs.uni-stuttgart.de/institute/team/Niepert/"
 companion_papers:
   - "2210.07182"
+citation:
+  - key: takamoto2022pdebench
+    type: conference-paper
+    authors:
+      - family-names: Takamoto
+        given-names: Makoto
+      - family-names: Praditia
+        given-names: Timothy
+      - family-names: Leiteritz
+        given-names: Raphael
+      - family-names: MacKinlay
+        given-names: Dan
+      - family-names: Alesiani
+        given-names: Francesco
+      - family-names: Pflüger
+        given-names: Dirk
+      - family-names: Niepert
+        given-names: Mathias
+    title: "PDEBench: An Extensive Benchmark for Scientific Machine Learning"
+    collection-title: 36th Conference on Neural Information Processing Systems (NeurIPS 2022) Track on Datasets and Benchmarks
+    year: 2022
+    arxiv: "2210.07182"
+  - key: takamoto2022pdebenchdata
+    type: data
+    authors:
+      - family-names: Takamoto
+        given-names: Makoto
+      - family-names: Praditia
+        given-names: Timothy
+      - family-names: Leiteritz
+        given-names: Raphael
+      - family-names: MacKinlay
+        given-names: Dan
+      - family-names: Alesiani
+        given-names: Francesco
+      - family-names: Pflüger
+        given-names: Dirk
+      - family-names: Niepert
+        given-names: Mathias
+    title: PDEBench Datasets
+    publisher: DaRUS
+    year: 2022
+    doi: 10.18419/darus-2986
 tags:
   - "scientific machine learning"
   - "physics-informed machine learning"

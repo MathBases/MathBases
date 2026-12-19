@@ -18,7 +18,7 @@ software:
 format:
   - GAP
 num_datasets: 11
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All modular data of modular tensor categories of rank 2 to 12, with a few possible exceptions at rank
   12 and levels 5, 7 and 14, which are eliminated only up to a bound by a finite search. The list may

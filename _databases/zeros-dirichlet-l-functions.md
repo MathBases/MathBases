@@ -17,7 +17,7 @@ software:
   - PARI/GP
 license: "none"
 completeness: "The first 10,000 zeros with positive imaginary part on the critical line for 65 primitive characters of modulus up to 120, and the first 10 zeros for 103 non-primitive characters."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The first 10,000 zeros on the critical line of the L-functions of 65 primitive Dirichlet characters of modulus up to 120, to 20 decimal places."
 contact_email: "tos@ua.pt"
 authors:

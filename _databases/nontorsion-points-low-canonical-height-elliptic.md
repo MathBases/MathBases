@@ -13,7 +13,7 @@ format:
   - HTML
 license: "none"
 num_objects: 54
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The 54 pairs (E, P) with canonical height of P below 1/100 known to Elkies,
   found by an exhaustive search over the parameters (A, u); William Stein

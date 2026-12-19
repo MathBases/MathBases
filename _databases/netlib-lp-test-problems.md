@@ -17,7 +17,7 @@ related:
   - id: netlib
     relation: part of
 changelog: "https://www.netlib.org/lp/data/readme"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The classic Netlib collection of linear programming test problems in compressed MPS format, with optimal values, plus the Kennington problems."
 authors:
   - name: David M. Gay

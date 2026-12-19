@@ -21,7 +21,7 @@ related:
   - id: elements-order-3-sha
     relation: overlaps
 end_date: 2015
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   For every elliptic curve over Q in Cremona's tables with conductor below 350000 and analytic order of
   Sha divisible by 5, a subgroup of Sha isomorphic to (Z/5Z)^2 (for 165066d3, (Z/5Z)^4) is given.

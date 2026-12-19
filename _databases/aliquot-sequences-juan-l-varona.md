@@ -18,7 +18,7 @@ related:
   - id: aliquot-sequences-christophe-clavier
     relation: overlaps
 end_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Lists the 81 main aliquot sequences starting below 10000 whose end was unknown as of the last
   update (September 16, 2004), each pursued to at least 100 digits; sequences merging with a

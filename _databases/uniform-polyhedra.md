@@ -21,7 +21,7 @@ software:
 license: other
 license_note: "Copyright Roman E. Maeder; images may be used for noncommercial purposes only, and inclusion in data collections or publications is prohibited without permission."
 num_objects: 80
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Eighty pages covering the 75 uniform polyhedra and the prism and antiprism families, each with a rendered image, animation, Wythoff symbol, vertex configuration, counts of faces, edges and vertices and symmetry group."
 authors:
   - name: Roman E. Maeder
@@ -37,7 +37,6 @@ tags:
   - "star polyhedra"
   - "nonconvex polyhedra"
 badges:
-  - has_labels
   - has_license
   - content_documentation2
   - provenance

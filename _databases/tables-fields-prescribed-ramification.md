@@ -18,7 +18,7 @@ format:
   - plain text
   - PARI/GP
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Unless a table says otherwise, for each degree and each finite set S of
   primes in the tables, every number field of that degree unramified outside S

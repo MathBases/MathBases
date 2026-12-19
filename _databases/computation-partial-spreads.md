@@ -16,7 +16,7 @@ format:
 verification: proven
 license: "none"
 end_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All partial spreads of lines in PG(3,2), PG(4,2) and PG(3,3), all maximal partial spreads in
   PG(3,4), and the maximal partial spreads of size 45 in PG(3,7) invariant under a group of order 5,

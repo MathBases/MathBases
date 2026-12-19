@@ -26,7 +26,7 @@ doi: 10.5281/zenodo.24386513
 version: "v2"
 version_date: 2026-12-02
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All Costas arrays of order 30, from an exhaustive symmetry-reduced search split into 152,652,849 stubs; the same pipeline reproduces the 164 arrays of order 29."
 short_description: "All 664 Costas arrays of order 30 (85 classes under D4), with the per-stub search records, verifier outputs and the search code."
 authors:
@@ -39,6 +39,16 @@ tags:
   - "Lempel arrays"
   - "dihedral group"
   - "sonar"
+citation:
+  - key: qin2026costas30data
+    type: data
+    authors:
+      - family-names: Qin
+        given-names: Zhikai
+    title: "The Costas arrays of order 30: data and code"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24750834
 badges:
   - citable3
   - versioned2

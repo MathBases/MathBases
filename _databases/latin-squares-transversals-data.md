@@ -13,7 +13,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Latin squares with no transversals, bachelor squares, and squares with the fewest or most transversals or with unusual transversal structure, for small orders."
 authors:
   - name: Ian Wanless

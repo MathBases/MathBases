@@ -22,7 +22,7 @@ format:
 verification: proven
 license: "none"
 start_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The companion paper classifies all sets of nonzero vectors in R^3 whose pairwise angles are
   rational multiples of pi; for tetrahedra whose dihedral angles are all rational multiples of

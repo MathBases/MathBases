@@ -19,7 +19,7 @@ verification: proven
 license: "none"
 num_objects: 24454
 code_location: "https://github.com/PermutaTriangle/Tilings"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A database of 24,454 permutation classes with automatically found combinatorial specifications, generating functions and counting sequences."
 authors:
   - name: Michael H. Albert
@@ -42,6 +42,45 @@ related:
   - id: permutation-pattern-avoidance
     relation: overlaps
 contact_email: "jay.pantone@marquette.edu"
+citation:
+  - key: albert2026combinatorial
+    type: article
+    authors:
+      - family-names: Albert
+        given-names: Michael H.
+      - family-names: Bean
+        given-names: Christian
+      - family-names: Claesson
+        given-names: Anders
+      - family-names: Nadeau
+        given-names: Émile
+      - family-names: Pantone
+        given-names: Jay
+      - family-names: Ulfarsson
+        given-names: Henning
+    title: "Combinatorial exploration: An algorithmic framework for enumeration"
+    journal: Memoirs of the American Mathematical Society
+    volume: 317
+    issue: 1611
+    year: 2026
+    doi: 10.1090/memo/1611
+  - key: permpal
+    type: database
+    authors:
+      - family-names: Albert
+        given-names: Michael H.
+      - family-names: Bean
+        given-names: Christian
+      - family-names: Claesson
+        given-names: Anders
+      - family-names: Nadeau
+        given-names: Émile
+      - family-names: Pantone
+        given-names: Jay
+      - family-names: Ulfarsson
+        given-names: Henning
+    title: The Permutation Pattern Avoidance Library (PermPAL)
+    url: https://permpal.com
 tags:
   - "permutation classes"
   - "Wilf-equivalence"

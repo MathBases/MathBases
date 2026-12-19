@@ -12,7 +12,7 @@ msc:
 kind: record table
 compiled_by: computed
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Neill Clift's pages on optimal addition chains: tables of c(r) and d(r), counts of optimal chains, Scholz-Brauer cases, conjectures and a bibliography."
 authors:
   - name: Neill Clift

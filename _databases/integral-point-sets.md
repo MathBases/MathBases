@@ -16,7 +16,7 @@ license: "none"
 num_datasets: 4
 start_date: 2005-07
 end_date: 2005
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Tables of upper and lower bounds on the minimum diameter of n-point integral point sets in m-dimensional Euclidean space, plain, in semi-general and in general position, and counts of integral simplices."
 authors:
   - name: Sascha Kurz

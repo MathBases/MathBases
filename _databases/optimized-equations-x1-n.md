@@ -18,7 +18,7 @@ format:
 license: "none"
 num_objects: 95
 end_date: 2014
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   One equation for each N from 6 to 100. In each case the map to P^1 given by y matches the
   Derickx-van Hoeij upper bound on the gonality of X1(N), which is known to be tight for N <= 40.

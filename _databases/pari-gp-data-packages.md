@@ -16,7 +16,7 @@ format:
   - PARI/GP
 license: GPL-2.0-or-later
 num_datasets: 6
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Optional data packages for PARI/GP: Cremona's elliptic curve data, the GALPOL database, modular polynomials for SEA point counting, the Bordeaux number field tables, and data for polgalois and nflist."
 authors:
   - name: The PARI Group
@@ -56,4 +56,4 @@ The PARI group distributes several data sets as optional packages, each a dated 
 - galdata: data needed by polgalois for Galois groups in degrees 8 to 11.
 - nflistdata: data used by nflist to list fields of small discriminant (currently for A5 and A5(6)) and regular extensions of Q(T) in degrees 7 to 15.
 
-The page explains how to install each package into a source build, a Windows binary or an existing installation, gives the minimum PARI/GP version each one requires, and gives a test command for each. All packages are distributed under the GNU GPL, version 2 or any later version.
+The page explains how to install each package into a source build, a Windows binary or an existing installation, gives the minimum PARI/GP version each one requires, and gives test commands for all but nftables, which needs no installation. All packages are distributed under the GNU GPL, version 2 or any later version.

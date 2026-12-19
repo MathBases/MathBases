@@ -17,7 +17,7 @@ format:
   - PDF
 license: "none"
 num_objects: 30
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Prime uncolored bonded knots and links with singularity number at most seven, one representative of each mirror pair; connected sums of order 1 and 2 and disjoint unions are left out, connected sums of order 3 are kept."
 short_description: "Classification of prime uncolored bonded knots, handcuff links and links with singularity number at most seven, a model for proteins with intramolecular bridges."
 authors:

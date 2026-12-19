@@ -19,7 +19,7 @@ access:
 license: "none"
 start_date: 2004
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Online database of the best known bounds on the parameters of (t, m, s)-nets, (t, s)-sequences, orthogonal arrays, linear codes and ordered orthogonal arrays, with the derivation of each bound."
 contact_email: mint@sbg.ac.at
 authors:

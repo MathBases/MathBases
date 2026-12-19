@@ -23,7 +23,7 @@ doi: 10.5281/zenodo.18734902
 version: "1.0"
 version_date: 2026-08-19
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Datasets of Z-hat (homological block) q-series invariants of plumbed 3-manifolds with topological labels, with a C++ Z-hat calculator and machine-learning notebooks."
 authors:
   - name: Brandon Robinson
@@ -49,6 +49,27 @@ tags:
   - "machine learning"
   - "Seifert fibered manifolds"
   - "3-manifold invariants"
+citation:
+  - key: robinson2026zhatdata
+    type: data
+    authors:
+      - family-names: Robinson
+        given-names: Brandon
+      - family-names: Harichurn
+        given-names: Shimal
+      - family-names: Ruehle
+        given-names: Fabian
+      - family-names: Gukov
+        given-names: Sergei
+      - family-names: Seong
+        given-names: Rak-Kyeong
+      - family-names: Cheng
+        given-names: Miranda C. N.
+    title: "Learning Topological Features of $\\widehat{Z}$ Invariants: Supplementary Material"
+    version: "1.0"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.18734903
 badges:
   - citable2
   - versioned

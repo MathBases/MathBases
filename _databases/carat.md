@@ -18,7 +18,7 @@ code_location: "https://github.com/lbfm-rwth/carat"
 version: "2.1b1"
 version_date: 2008-07-19
 changelog: "https://github.com/lbfm-rwth/carat/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Programs and built-in tables for enumerating, constructing, naming and comparing crystallographic groups up to dimension 6."
 contact_email: carat@momo.math.rwth-aachen.de
 authors:
@@ -40,6 +40,21 @@ tags:
   - "affine classes"
   - "Hermann-Mauguin symbols"
   - "klassengleich subgroups"
+citation:
+  - key: opgenorth2008carat
+    type: software
+    authors:
+      - family-names: Opgenorth
+        given-names: Jürgen
+      - family-names: Plesken
+        given-names: Wilhelm
+      - family-names: Schulz
+        given-names: Tilman
+    title: "Carat, Crystallographic AlgoRithms And Tables"
+    version: "2.1b1"
+    year: 2008
+    month: 7
+    url: https://github.com/lbfm-rwth/carat/
 badges:
   - citable
   - versioned

@@ -17,7 +17,7 @@ format:
   - plain text
 license: MIT
 code_location: "https://github.com/TomasSilva/MLcCY7"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "For the weighted projective spaces P^4(w) admitting Calabi-Yau threefold hypersurfaces: Calabi-Yau polynomials, Sasakian Hodge numbers and Crowley-Nordstrom invariants of the associated 7-dimensional contact Calabi-Yau links."
 authors:
   - name: Daattavya Aggarwal
@@ -40,6 +40,29 @@ tags:
   - "machine learning"
   - "contact manifolds"
   - "Gröbner bases"
+citation:
+  - key: aggarwal2024sasakiang2
+    type: article
+    authors:
+      - family-names: Aggarwal
+        given-names: Daattavya
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Sá Earp
+        given-names: Henrique N.
+      - family-names: Silva
+        given-names: Tomás S. R.
+    title: "Machine learning Sasakian and $G_2$ topology on contact Calabi-Yau 7-manifolds"
+    journal: Physics Letters B
+    volume: 850
+    start: 138517
+    year: 2024
+    doi: 10.1016/j.physletb.2024.138517
+    arxiv: "2310.03064"
 badges:
   - citable
   - downloadable2

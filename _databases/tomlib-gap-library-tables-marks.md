@@ -23,7 +23,7 @@ version_date: 2024-01-12
 changelog: "https://github.com/gap-packages/tomlib/blob/master/CHANGES.md"
 mirrors:
   - "https://github.com/gap-packages/tomlib"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Tables of marks of the alternating groups A5 to A13, the symmetric groups S4 to S13,
   L2(n) for the values of n up to 125 listed in the manual, several further linear and
@@ -39,6 +39,21 @@ authors:
     orcid: "https://orcid.org/0000-0002-4512-3819"
 references:
   - doi: 10.1080/10586458.1997.10504613
+citation:
+  - key: merkwitz2024tomlib
+    type: software
+    authors:
+      - family-names: Merkwitz
+        given-names: Thomas
+      - family-names: Naughton
+        given-names: Liam
+      - family-names: Pfeiffer
+        given-names: Götz
+    title: "TomLib, The GAP Library of Tables of Marks"
+    version: "1.2.11"
+    year: 2024
+    notes: GAP package
+    url: https://gap-packages.github.io/tomlib
 tags:
   - "Burnside ring"
   - "subgroup lattice"
@@ -58,6 +73,8 @@ badges:
   - content_documentation2
   - completeness_guarantee
   - collaborative
+badge_evidence:
+  citable: "Package home page section Citing, and Cite(\"TomLib\") in GAP."
 ---
 
 TomLib is a GAP package holding the library of tables of marks. The table of marks of a

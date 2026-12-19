@@ -24,7 +24,7 @@ version_date: 2006-03
 changelog: "http://www.complib.de/"
 start_date: 2004
 end_date: 2006
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Library of 168 linear control system design problems, used as test examples for linear and nonlinear semidefinite programs and related matrix problems"
 authors:
   - name: Friedemann Leibfritz
@@ -36,6 +36,16 @@ references:
   - url: "http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_Main_Paper.pdf"
   - url: "http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_User_Guide.pdf"
   - url: "http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_Test_Set.pdf"
+citation:
+  - key: leibfritz2004compleib
+    type: report
+    authors:
+      - family-names: Leibfritz
+        given-names: F.
+    title: "COMPleib: COnstraint Matrix-optimization Problem library - a collection of test examples for nonlinear semidefinite programs, control system design and related problems"
+    publisher: University of Trier
+    year: 2004
+    url: http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_Main_Paper.pdf
 tags:
   - "COMPlib"
   - "semidefinite programming"
@@ -52,6 +62,8 @@ badges:
   - has_license
   - content_documentation2
   - provenance
+badge_evidence:
+  citable: "The licence agreement (friedemann-leibfritz.de/License/License_COMPlib.htm) says COMPleib must be referenced in published work and lists the main report first."
 ---
 
 A collection of test examples for linear and nonlinear semidefinite programs, minimization of spectral

@@ -17,7 +17,7 @@ related:
   - id: "aliquot-sequences"
     relation: "overlaps"
 end_date: 2008
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Every aliquot sequence with starting value up to 50000 was followed until it terminated, entered a
   cycle, or reached at least 80 digits; the tables list those not (yet) known to terminate.

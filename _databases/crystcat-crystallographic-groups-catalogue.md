@@ -22,7 +22,7 @@ version_date: 2026-12-14
 changelog: "https://github.com/gap-packages/crystcat/blob/master/CHANGES.md"
 start_date: 2000
 completeness: "Crystallographic groups of dimensions 2, 3 and 4, covering most of the data in Brown, Bülow, Neubüser, Wondratschek and Zassenhaus, Crystallographic groups of four-dimensional space (1978)."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A GAP package with a catalog of the crystallographic groups of dimensions 2, 3 and 4, covering most of the data in the book of Brown, Bülow, Neubüser, Wondratschek and Zassenhaus."
 authors:
   - name: Volkmar Felsch

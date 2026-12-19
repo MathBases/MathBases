@@ -16,7 +16,7 @@ format:
   - HTML
 license: "none"
 num_objects: 72
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Best known packings of n equal spheres in a sphere for n = 1 to 72; optimality is not proved for n > 12."
 short_description: "Radii, coordinates and symmetry groups of the best known packings of n equal spheres in a sphere for n up to 72, including results of Liang Yu, with an interactive 3-d viewer."
 authors:

@@ -19,7 +19,7 @@ end_date: 2025
 mirrors:
   - "http://web.archive.org/web/20250429113016/https://www.uwyo.edu/jwilliford/files/data/qprim3table.html"
   - "https://github.com/jaanos/tables"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Williford's tables of feasible parameter sets for primitive 3-class and Q-bipartite 4- and 5-class Q-polynomial association schemes, with existence status."
 authors:
   - name: Jason S. Williford

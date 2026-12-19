@@ -19,7 +19,7 @@ format:
 license: CC0-1.0
 num_datasets: 15
 start_date: 2023
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma code and sample tables of traces and characteristic polynomials of Hecke operators T_P on spaces of Drinfeld cusp forms over F_q[T], computed with the trace formula."
 authors:
   - name: Sjoerd de Vries

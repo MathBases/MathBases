@@ -13,7 +13,7 @@ format:
   - HTML
 license: "none"
 start_date: 1997
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Records for prime k-tuplets: largest known and smallest n-digit k-tuplets, initial members, counts pi_k(x), Hardy-Littlewood constants and Skewes numbers, maintained by Norman Luhn after Tony Forbes."
 authors:
   - name: Norman Luhn

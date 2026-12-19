@@ -17,7 +17,7 @@ doi: 10.7910/DVN/YBDTBT
 version: "1.0"
 version_date: 2025-12-29
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The roughly 352.2 million prime knots in S^3 with at most 19 crossings;
   sliceness is undetermined for about 11,400 knots smoothly and about 1,400
@@ -33,6 +33,19 @@ authors:
     homepage: "https://people.tamu.edu/~sgongli/"
 companion_papers:
   - "2512.21825"
+citation:
+  - key: dunfield2025ribbondata
+    type: data
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan
+      - family-names: Gong
+        given-names: Sherry
+    title: "Ribbon concordances and slice obstructions: code and data"
+    version: "1.0"
+    year: 2025
+    publisher: Harvard Dataverse
+    doi: 10.7910/DVN/YBDTBT
 tags:
   - "slice knots"
   - "knot concordance"

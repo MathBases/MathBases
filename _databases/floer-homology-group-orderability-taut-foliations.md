@@ -19,7 +19,7 @@ doi: 10.7910/DVN/LCYXPO
 version: "1.0"
 version_date: 2019-04-09
 start_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   A census of 307,301 hyperbolic rational homology 3-spheres, each a Dehn
   filling of a one-cusped hyperbolic 3-manifold with an ideal triangulation of
@@ -38,6 +38,17 @@ tags:
   - "Heegaard Floer homology"
   - "rational homology spheres"
   - "Dehn filling"
+citation:
+  - key: dunfield2019lspacedata
+    type: data
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan
+    title: Floer homology, group orderability, and taut foliations of hyperbolic 3-manifolds
+    version: "1"
+    publisher: Harvard Dataverse
+    year: 2019
+    doi: 10.7910/DVN/LCYXPO
 badges:
   - citable2
   - versioned

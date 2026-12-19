@@ -21,7 +21,7 @@ num_datasets: 2
 related:
   - id: lmfdb
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 52 Sato-Tate groups of abelian surfaces (9 maximal, 6 minimal), as classified in the
   companion paper, and the 3 Sato-Tate groups in genus 1.

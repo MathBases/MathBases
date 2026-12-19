@@ -29,7 +29,7 @@ related:
 doi: 10.7910/DVN/BFEXZA
 version: "2.1"
 version_date: 2026-09-01
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All orientable cusped hyperbolic 3-manifolds whose minimal ideal
   triangulations have exactly 10 tetrahedra: 150,730 manifolds with 496,638
@@ -50,6 +50,17 @@ tags:
   - "Thurston norm"
   - "twisted Alexander polynomial"
   - "isometry signature"
+citation:
+  - key: li2025tetrahedracensus
+    type: data
+    authors:
+      - family-names: Li
+        given-names: Shana Yunsheng
+    title: The complete 10-tetrahedra census of orientable cusped hyperbolic 3-manifolds
+    version: "2.1"
+    publisher: Harvard Dataverse
+    year: 2025
+    doi: 10.7910/DVN/BFEXZA
 badges:
   - citable2
   - versioned

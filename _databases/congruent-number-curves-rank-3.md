@@ -13,7 +13,7 @@ format:
   - HTML
 license: "none"
 num_objects: 339
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 339 squarefree n = 8k+7 < 10^6 for which the Heegner point P(n) on
   ny^2 = x^3 - x appears numerically to be torsion, which indicates analytic

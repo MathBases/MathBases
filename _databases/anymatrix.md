@@ -22,7 +22,7 @@ version: "v1.4"
 version_date: 2023-04-26
 changelog: "https://github.com/north-numerical-computing/anymatrix/releases"
 start_date: 2021
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "MATLAB toolbox providing an extensible collection of test matrices organized in groups, searchable by matrix properties."
 authors:
   - name: Nicholas J. Higham
@@ -35,6 +35,35 @@ companion_papers:
   - "10.1007/s11075-021-01226-2"
 references:
   - url: "http://eprints.maths.manchester.ac.uk/2834/"
+citation:
+  - key: higham2022anymatrix
+    type: article
+    authors:
+      - family-names: Higham
+        given-names: Nicholas J.
+      - family-names: Mikaitis
+        given-names: Mantas
+    title: "Anymatrix: an extensible MATLAB matrix collection"
+    journal: Numerical Algorithms
+    volume: 90
+    issue: 3
+    start: 1175
+    end: 1196
+    year: 2022
+    doi: 10.1007/s11075-021-01226-2
+  - key: higham2021anymatrixguide
+    type: report
+    authors:
+      - family-names: Higham
+        given-names: Nicholas J.
+      - family-names: Mikaitis
+        given-names: Mantas
+    title: "Anymatrix: An Extensible MATLAB Matrix Collection. Users' Guide"
+    publisher: Manchester Institute for Mathematical Sciences, The University of Manchester
+    notes: MIMS EPrint 2021.15
+    year: 2021
+    month: 10
+    url: "http://eprints.maths.manchester.ac.uk/2834/"
 tags:
   - "test matrices"
   - "Hadamard matrices"
@@ -50,6 +79,8 @@ badges:
   - has_code2
   - content_documentation2
   - collaborative
+badge_evidence:
+  citable: "citation.bib in the repository gives BibTeX for the paper and the users' guide"
 ---
 
 Anymatrix is a MATLAB toolbox providing a collection of matrices organized in groups, with

@@ -29,7 +29,7 @@ end_date: 2024
 related:
   - id: cas-ode-test-collection
     relation: superseded by
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The 1,940 ordinary differential equations of Kamke's Differentialgleichungen in Maple and Mathematica syntax, with reports of how each system solves them"
 authors:
   - name: Nasser M. Abbasi

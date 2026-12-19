@@ -15,7 +15,7 @@ software:
   - Magma
 num_objects: 10986
 num_datasets: 2
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Fundamental groups of all 10,986 small-volume closed hyperbolic 3-manifolds in the Hodgson-Weeks census;
   automatic structures for 5,389 of them.

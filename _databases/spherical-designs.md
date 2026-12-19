@@ -19,7 +19,7 @@ num_objects: 112
 end_date: 2002
 mirrors:
   - "https://hdl.handle.net/1721.1/147004"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   For each N up to 100 the table gives the largest t for which the authors
   found an N-point spherical t-design in 3 dimensions; these values are

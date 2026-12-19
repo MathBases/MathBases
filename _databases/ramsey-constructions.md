@@ -14,7 +14,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Explicit colourings giving lower bounds for classical, multicolour and hypergraph Ramsey numbers."
 authors:
   - name: Geoffrey Exoo

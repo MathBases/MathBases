@@ -15,7 +15,7 @@ access:
 license: "none"
 num_objects: 789
 searchable: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A beta catalogue of 789 smooth Fano fourfolds presented as zero loci of homogeneous bundles on products of type A partial flag varieties, with Hodge and Chern numbers, Hochschild cohomology, Hilbert series and quantum periods."
 contact_email: info@fanobase.net
 related:

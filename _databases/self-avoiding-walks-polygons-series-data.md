@@ -30,7 +30,7 @@ related:
 companion_papers:
   - "2208.06744"
   - "2207.09731"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Exact enumeration series for self-avoiding walks and polygons on the square, triangular, hexagonal and other lattices, including walks and polygons crossing a domain."
 tags:
   - "SAW"

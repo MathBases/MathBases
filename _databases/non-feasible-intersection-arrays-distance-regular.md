@@ -11,7 +11,7 @@ compiled_by: curated
 format:
   - HTML
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "List of intersection arrays from the distance-regular graph parameter tables that have been ruled out, each with the reason and a reference."
 authors:
   - name: Andries Brouwer

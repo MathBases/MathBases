@@ -22,7 +22,7 @@ num_datasets: 9
 code_location: "https://github.com/pnnl/ML4AlgComb"
 mirrors:
   - "https://huggingface.co/ACDRepo"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Nine machine-learning datasets from algebraic combinatorics, on open problems and on classical results, with train/test splits and background for each."
 contact_email: acbenchdataset@gmail.com
 authors:

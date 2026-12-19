@@ -38,7 +38,7 @@ companion_papers:
 references:
   - url: "https://github.com/ccz181078/Coq-BB5"
   - url: "https://wiki.bbchallenge.org/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The collaborative project that determined BB(5) = 47,176,870, with its downloadable database of 88,664,064 initially undecided 5-state Turing machines, deciders and a Coq proof."
 authors:
   - name: bbchallenge collaboration

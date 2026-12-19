@@ -18,7 +18,7 @@ num_objects: 36993853
 size: 319400000
 is_compressed: true
 start_date: 2026
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 36,993,853 fundamental discriminants -1.98*10^10 < D < 0 with class number h(D) <= 3000. Assuming
   Kimura's bound (K) for real zeros of Dirichlet L-functions, these are all the imaginary quadratic fields
@@ -42,6 +42,17 @@ tags:
   - "binary quadratic forms"
   - "fundamental discriminants"
   - "zero-free regions"
+citation:
+  - key: jaswal2026classno3000data
+    type: data
+    authors:
+      - family-names: Jaswal
+        given-names: Manvir
+    title: "Programs and data for \"Imaginary quadratic fields of class number at most 3000\""
+    version: "v3"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.23251366
 badges:
   - citable2
   - versioned2

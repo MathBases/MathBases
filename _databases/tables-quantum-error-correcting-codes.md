@@ -19,7 +19,7 @@ related:
     relation: superseded by
 mirrors:
   - "https://www.codetables.de/TableIII.html"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Markus Grassl's early tables of bounds on the minimum distance of qubit [[n,k,d]] codes, with encoding circuits, superseded by codetables.de."
 authors:
   - name: Markus Grassl

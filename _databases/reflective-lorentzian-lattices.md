@@ -19,7 +19,7 @@ license: "none"
 num_objects: 675
 size: 26721
 is_compressed: true
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All genera of strongly squarefree reflective Lorentzian lattices of signature (n,1), n >= 3.
   The lists for n = 4 and n = 5 are complete; for n > 5 they are complete under the assumption that

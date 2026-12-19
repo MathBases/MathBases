@@ -15,7 +15,7 @@ format:
   - plain text
 license: "none"
 num_objects: 999
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Exact minimum lengths l(k) for k up to 300; for 300 < k <= 1000 the table gives estimates from the formula
   k(1 + log k).

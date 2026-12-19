@@ -1,6 +1,6 @@
 ---
 id: atlasrep-gap-interface-atlas-group-representations
-location: "https://www.math.rwth-aachen.de/~Thomas.Breuer/atlasrep"
+location: "https://www.math.rwth-aachen.de/homes/Thomas.Breuer/atlasrep"
 title: "AtlasRep: a GAP interface to the ATLAS of Group Representations"
 area:
   - group theory
@@ -20,7 +20,7 @@ format:
 license: "GPL-3.0-or-later"
 version: "2.1.12"
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "GAP package giving access, from inside GAP, to the permutation and matrix representations of almost simple groups and the programs for their maximal subgroups held in the ATLAS of Group Representations."
 authors:
   - name: Thomas Breuer
@@ -30,7 +30,7 @@ related:
   - id: finite-group-representations
     relation: overlaps
 version_date: 2026-08-19
-changelog: "https://www.math.rwth-aachen.de/~Thomas.Breuer/atlasrep/doc/chap1.html#sect:news"
+changelog: "https://www.math.rwth-aachen.de/homes/Thomas.Breuer/atlasrep/doc/chap1.html#sect:news"
 start_date: 2001-04-03
 contact_email: "R.A.Wilson@qmul.ac.uk"
 tags:

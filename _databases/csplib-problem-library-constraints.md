@@ -18,7 +18,7 @@ start_date: 1999
 code_location: "https://github.com/csplib/csplib"
 mirrors:
   - "https://github.com/csplib/csplib"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Library of structured test problems for constraint solvers, such as Golomb rulers, social golfers and car sequencing, with specifications, data, models and results"
 authors:
   - name: Christopher Jefferson
@@ -48,6 +48,24 @@ tags:
   - "social golfers"
   - "car sequencing"
   - "quasigroup existence"
+citation:
+  - key: csplib
+    type: database
+    editors:
+      - family-names: Jefferson
+        given-names: Christopher
+      - family-names: Miguel
+        given-names: Ian
+      - family-names: Hnich
+        given-names: Brahim
+      - family-names: Walsh
+        given-names: Toby
+      - family-names: Gent
+        given-names: Ian P.
+    title: "CSPLib: A problem library for constraints"
+    publisher: CSPLib
+    year: 1999
+    url: http://www.csplib.org
 badges:
   - citable
   - has_labels
@@ -57,6 +75,8 @@ badges:
   - provenance
   - archived
   - collaborative2
+badge_evidence:
+  citable: "Each problem's Cite page (e.g. csplib.org/Problems/prob001/cite) gives BibTeX for the problem and for CSPLib as a whole (editors, 1999, csplib.org); the publisher field is ours, the BibTeX has none."
 ---
 
 A library of test problems for constraint solvers, created in 1999 to move research away from purely random

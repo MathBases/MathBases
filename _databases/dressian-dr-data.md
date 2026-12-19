@@ -20,7 +20,7 @@ format:
 verification: proven
 license: "none"
 size: 7619936
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The entire fan Dr(3,8): all 15,470 rays, and one cone per Sym(8)-orbit in
   each dimension from 2 to 9 with the orbit size.

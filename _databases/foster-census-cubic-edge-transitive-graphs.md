@@ -26,7 +26,7 @@ version: "1.0.0"
 version_date: 2026-06-09
 mirrors:
   - "https://doi.org/10.5281/zenodo.20609902"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All connected cubic edge-transitive graphs (arc-transitive and semisymmetric) on at most 10000 vertices."
 short_description: "All connected cubic arc-transitive and semisymmetric graphs on at most 10000 vertices, in sparse6, as Magma packages, and as LCF codes, with tables of invariants."
 authors:
@@ -45,6 +45,36 @@ tags:
   - "symmetric graphs"
   - "LCF notation"
   - "Hamiltonian cycles"
+citation:
+  - key: conder2025edgetransitive
+    type: article
+    authors:
+      - family-names: Conder
+        given-names: Marston
+      - family-names: Potočnik
+        given-names: Primož
+    title: "Edge-transitive cubic graphs: analysis, cataloguing and enumeration"
+    journal: Journal of Algebra
+    volume: 685
+    start: 703
+    end: 737
+    year: 2025
+    doi: 10.1016/j.jalgebra.2025.07.035
+    arxiv: "2502.02250"
+  - key: conder2026fostercensusdata
+    type: data
+    authors:
+      - family-names: Conder
+        given-names: Marston
+      - family-names: Potočnik
+        given-names: Gregor
+      - family-names: Potočnik
+        given-names: Primož
+    title: Census of cubic edge-transitive graphs and their optimal LCF codes
+    version: "1.0.0"
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.20609901
 badges:
   - citable2
   - has_labels

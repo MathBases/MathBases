@@ -20,7 +20,7 @@ start_date: 2018
 mirrors:
   - "https://doi.org/10.5281/zenodo.1492023"
   - "https://cs.uwaterloo.ca/~cbright/cgpsat/enumeration/"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All complex Golay pairs of every length n <= 28 (none exist for lengths 7, 9, 14, 15, 17, 19, 21, 23, 25, 27 and 28); 1,752 inequivalent pairs in total."
 short_description: "Complete enumeration of complex Golay pairs of each length up to 28, as lists of sequences, of all pairs and of inequivalent pairs."
 authors:
@@ -44,6 +44,22 @@ tags:
   - "Golay sequences"
   - "SAT solver"
   - "MathCheck"
+citation:
+  - key: bright2018golaydata
+    type: data
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Heinle
+        given-names: Albert
+      - family-names: Ganesh
+        given-names: Vijay
+    title: Enumeration of complex Golay pairs
+    publisher: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1492023
 badges:
   - citable2
   - versioned

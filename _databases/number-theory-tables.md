@@ -19,7 +19,7 @@ format:
   - plain text
 license: "none"
 num_datasets: 5
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Hilbert class fields of all non-principal totally real fields of degree 2 with discriminant up to
   30000 (5763 fields), of degree 3 up to 150000 (999 fields) and of degree 4 up to 600000 (543

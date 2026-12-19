@@ -18,7 +18,7 @@ format:
   - HTML
 license: "none"
 end_date: 2002
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Pictures of regular tilings {p,q} of the hyperbolic plane at nine stages of truncation with their duals, plus omnitruncated, runcinated and snub tilings, and notes on enumerating uniform tilings."
 authors:
   - name: Don Hatch

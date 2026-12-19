@@ -16,7 +16,7 @@ format:
 license: "none"
 num_objects: 15844
 num_datasets: 2
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Intended to list all cusped hyperbolic 3-manifolds built from 8 ideal tetrahedra; the readme says a
   reasonable attempt was made at completeness but omissions, and duplications caused by SnapPea

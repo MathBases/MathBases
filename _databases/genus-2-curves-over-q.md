@@ -24,7 +24,7 @@ related:
     relation: feeds
   - id: "g2c-data-raw-genus-2-curve"
     relation: "overlaps"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The 66,158 curves of absolute discriminant at most 10^6 found by the search described in the
   companion paper, and 487,493 curves with 5-smooth discriminant found by the same methods.
@@ -47,6 +47,29 @@ authors:
     orcid: "https://orcid.org/0000-0001-8179-8197"
 companion_papers:
   - "1602.03715"
+citation:
+  - key: booker2016genus2database
+    type: article
+    authors:
+      - family-names: Booker
+        given-names: Andrew R.
+      - family-names: Sijsling
+        given-names: Jeroen
+      - family-names: Sutherland
+        given-names: Andrew V.
+      - family-names: Voight
+        given-names: John
+      - family-names: Yasaki
+        given-names: Dan
+    title: A database of genus-2 curves over the rational numbers
+    journal: LMS Journal of Computation and Mathematics
+    volume: 19
+    issue: A
+    start: 235
+    end: 254
+    year: 2016
+    doi: 10.1112/S146115701600019X
+    arxiv: "1602.03715"
 tags:
   - "hyperelliptic curves"
   - "conductor"
@@ -61,6 +84,8 @@ badges:
   - schema2
   - completeness_guarantee
   - provenance2
+badge_evidence:
+  citable: "The page asks users to cite the companion paper (MR3540958)."
 ---
 
 Two downloadable lists of genus 2 curves over Q, each curve given as a global minimal model

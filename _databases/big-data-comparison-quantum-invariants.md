@@ -17,7 +17,7 @@ code_location: "https://github.com/dtubbenhauer/quantumdata"
 related:
   - id: knot-invariants
     relation: derived from
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Knots up to 16 crossings from KnotInfo; data up to 18 crossings was computed but is
   not hosted.

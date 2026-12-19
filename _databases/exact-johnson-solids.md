@@ -24,7 +24,7 @@ related:
   - id: visual-polyhedra
     relation: overlaps
 doi: 10.5281/zenodo.10729582
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Exact vertex, facet and incidence data over number fields, with floating-point approximations, for all 92 Johnson solids, in the MaRDI file format readable by OSCAR."
 authors:
   - name: Zoe Geiselmann
@@ -51,6 +51,26 @@ tags:
   - "number fields"
   - "vertices"
   - "facets"
+citation:
+  - key: geiselmann2024johnson
+    type: data
+    authors:
+      - family-names: Geiselmann
+        given-names: Zoe
+      - family-names: Jordan
+        given-names: Alexej
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Sturmfels
+        given-names: Bernd
+      - family-names: Panizzut
+        given-names: Marta
+      - family-names: Röhrig
+        given-names: Olivia
+    title: Exact Johnson Solids
+    publisher: Zenodo
+    year: 2024
+    doi: 10.5281/zenodo.10729582
 badges:
   - citable2
   - versioned

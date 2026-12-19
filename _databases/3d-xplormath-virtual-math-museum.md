@@ -18,7 +18,7 @@ format:
   - HTML
 license: "none"
 start_date: 2004
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "A gallery of images, animations and explanations of minimal and other surfaces, curves, conformal maps, fractals and polyhedra made with the 3D-XplorMath program."
 authors:
   - name: Richard S. Palais

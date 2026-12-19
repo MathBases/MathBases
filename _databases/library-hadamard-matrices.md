@@ -14,7 +14,7 @@ access:
 format:
   - plain text
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All inequivalent Hadamard matrices of orders up to 28 (1, 1, 1, 1, 5, 3, 60 and 487 of orders
   0, 4, ..., 28, each set verified to be inequivalent), and at least one matrix of every order up to 256,
@@ -44,6 +44,9 @@ badges:
   - schema
   - completeness_guarantee2
   - provenance
+  - collaborative
+badge_evidence:
+  collaborative: "Index page: 'Comments or contributions of further matrices are welcomed', with the maintainer's email."
 ---
 
 N. J. A. Sloane's library of Hadamard matrices. It contains all Hadamard matrices of orders up to 28 up to

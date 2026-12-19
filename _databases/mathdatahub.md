@@ -38,7 +38,7 @@ related:
     relation: overlaps
   - id: regular-maps-hypermaps-polytopes
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Hosting and searchable interface, from the KWARC group at FAU Erlangen-Nürnberg, for imported mathematical datasets with typed schemas and provenance."
 companion_papers:
   - "10.1007/978-3-030-23250-4_3"

@@ -26,7 +26,7 @@ related:
 doi: 10.5281/zenodo.23836798
 version: "1.1.0"
 version_date: 2026-12-01
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All families of general hypersurfaces X_d in P(a_1,...,a_6) with
   d = a_1 + ... + a_6 - 1 <= 200 and at worst terminal singularities:
@@ -41,6 +41,17 @@ references:
   - doi: 10.5281/zenodo.24723211
   - arxiv: "2603.15437"
   - doi: 10.1080/10586458.2015.1054054
+citation:
+  - key: truter2026terminalfano4data
+    type: data
+    authors:
+      - family-names: Truter
+        given-names: Marc
+    title: Classification of Terminal Fano 4-Fold Hypersurfaces in Weighted Projective Space of Index 1 up to Degree 200
+    version: "v1.1.0"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.24717744
 tags:
   - "terminal singularities"
   - "quasismooth"

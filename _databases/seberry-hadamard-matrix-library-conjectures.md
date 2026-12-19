@@ -20,7 +20,7 @@ related:
     relation: overlaps
   - id: library-hadamard-matrices
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Hadamard matrices of orders 16 to 36 from known constructions and other researchers, with conjectures on the numbers of inequivalent matrices of orders 32 and 36."
 contact_email: "j.seberry@uow.edu.au"
 authors:

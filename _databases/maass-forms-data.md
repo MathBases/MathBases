@@ -19,7 +19,7 @@ format:
 license: "none"
 num_objects: 23
 code_location: "https://www2.math.uu.se/~ast10761/emaass/verify.c"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "High-precision Laplace eigenvalues and Fourier coefficients of Maass cusp forms for PSL(2,Z), Gamma_0(5) and Gamma_0(6), and of deformations from Gamma_0(5)."
 authors:
   - name: Andrew Booker

@@ -14,7 +14,7 @@ format:
 license: "none"
 num_datasets: 6
 start_date: 2011
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The Gauss-Kronrod pairs G7/K15, G10/K21, G15/K31, G20/K41, G25/K51 and G30/K61 on [-1, 1], with values
   stated to be accurate to quadruple precision (34 decimal places).

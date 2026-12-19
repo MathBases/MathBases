@@ -19,7 +19,7 @@ related:
   - id: lmfdb
     relation: feeds
 start_date: 2014
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Raw text files of elliptic curves over number fields other than Q, from several contributors, prepared for upload to the LMFDB."
 authors:
   - name: John Cremona

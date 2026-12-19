@@ -18,7 +18,7 @@ software:
 license: "none"
 searchable: true
 code_location: "https://github.com/homalg-project/MatroidGeneration"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All non-isomorphic simple matroids of rank 3 with at most 14 atoms whose characteristic polynomial splits (integrally), per arXiv:1907.01073."
 short_description: "Read-only ArangoDB collection of all simple rank 3 matroids with at most 14 atoms and splitting characteristic polynomial, with representability, moduli spaces, freeness properties, Tutte polynomials and automorphism groups."
 authors:

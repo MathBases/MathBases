@@ -18,7 +18,7 @@ format:
   - HTML
 license: "none"
 num_datasets: 4
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Clique numbers of the Paley graphs of all primes p ≡ 1 (mod 4) from 5 to
   16741; chromatic numbers for all primes p ≡ 1 (mod 4) up to 317 and for 797.

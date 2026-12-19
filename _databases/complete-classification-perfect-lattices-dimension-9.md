@@ -22,7 +22,7 @@ size: 160300000000
 is_compressed: true
 doi: 10.5281/zenodo.15707639
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 2,237,251,040 perfect lattices (perfect quadratic forms) in dimension 9, up to
   equivalence, enumerated with Voronoi's algorithm.
@@ -47,6 +47,18 @@ tags:
   - "laminated lattice"
   - "Voronoi graph"
   - "minimal vectors"
+citation:
+  - key: dutoursikiric2025perfectdim9
+    type: data
+    authors:
+      - family-names: Dutour Sikirić
+        given-names: Mathieu
+      - family-names: van Woerden
+        given-names: Wessel
+    title: Complete classification of perfect lattices in dimension 9
+    publisher: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15707640
 badges:
   - citable2
   - versioned

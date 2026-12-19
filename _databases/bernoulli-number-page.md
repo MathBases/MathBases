@@ -19,7 +19,7 @@ contact_email: info@bernoulli.org
 related:
   - id: irregular-primes-two-billion
     relation: overlaps
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Reference site on Bernoulli numbers, Bernoulli polynomials and Euler numbers, with the CalcBn program and tables of factorizations and irregular pairs."
 authors:
   - name: Bernd C. Kellner

@@ -24,7 +24,7 @@ related:
 doi: 10.5281/zenodo.7339847
 version: "1.0.1"
 version_date: 2023-06-09
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "Additive structure complete up to stem 256 and homological degree 132; products and Adams d2 complete up to stem 200 and homological degree 128."
 short_description: "The cohomology of the mod 2 Steenrod algebra with complete additive data to stem 256 and products and Adams d2 differentials to stem 200, computed with ext-rs."
 authors:
@@ -36,6 +36,21 @@ authors:
     homepage: "https://dec41.user.srcf.net/"
 references:
   - arxiv: "2109.13117"
+citation:
+  - key: beauvaisfeisthauer2023e2
+    type: data
+    authors:
+      - family-names: Beauvais-Feisthauer
+        given-names: Joey
+      - family-names: Chatham
+        given-names: Hood
+      - family-names: Chua
+        given-names: Dexter
+    title: "The $E_2$ page of the 2-primary Adams spectral sequence in a large range"
+    version: "1.0.1"
+    publisher: Zenodo
+    year: 2023
+    doi: 10.5281/zenodo.8021736
 tags:
   - "Steenrod algebra"
   - "Ext"
@@ -54,6 +69,8 @@ badges:
   - completeness_guarantee2
   - provenance
   - archived2
+badge_evidence:
+  citable: "Zenodo record's citation box; version DOI 10.5281/zenodo.8021736, concept DOI 10.5281/zenodo.7339847"
 ---
 
 The cohomology of the 2-primary Steenrod algebra (the E2 page of the Adams spectral sequence for the sphere), computed

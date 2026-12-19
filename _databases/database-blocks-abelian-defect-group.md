@@ -17,7 +17,7 @@ format:
   - plain text
 license: "none"
 num_objects: 1031
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Hypertext indices to data sheets for 3-, 5- and 7-blocks with abelian defect group (1031 blocks according to the documentation), sorted by invariants and linked by Morita equivalences, built to study Broué's conjecture."
 authors:
   - name: Mary Schaps

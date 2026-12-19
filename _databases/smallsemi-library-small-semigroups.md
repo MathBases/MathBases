@@ -22,7 +22,7 @@ code_location: "https://github.com/gap-packages/smallsemi"
 version: "0.7.4"
 version_date: 2026-10-06
 changelog: "https://github.com/gap-packages/smallsemi/blob/main/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All semigroups with at most 8 elements, up to isomorphism and anti-isomorphism.
 short_description: "GAP data library of all semigroups with at most 8 elements up to isomorphism and anti-isomorphism, with precomputed properties"
@@ -41,6 +41,27 @@ authors:
   - name: Wilf A. Wilson
     homepage: "https://wilf.me"
     orcid: "https://orcid.org/0000-0002-3382-9603"
+citation:
+  - key: smallsemi
+    type: software
+    authors:
+      - family-names: Distler
+        given-names: Andreas
+      - family-names: Horn
+        given-names: Max
+      - family-names: James
+        given-names: Jerry
+      - family-names: Mitchell
+        given-names: James
+      - family-names: Ragavan
+        given-names: Pramoth
+      - family-names: Wilson
+        given-names: Wilf A.
+    title: "Smallsemi, A library of small semigroups"
+    version: "0.7.4"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/smallsemi/"
 tags:
   - "multiplication tables"
   - "anti-isomorphism"

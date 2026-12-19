@@ -16,7 +16,7 @@ format:
   - plain text
   - Excel
 license: "none"
-num_datasets: 24
+num_datasets: 27
 authors:
   - name: Rafael Martí
     homepage: "https://www.uv.es/rmarti/"
@@ -24,7 +24,7 @@ authors:
   - name: Abraham Duarte
     homepage: "https://grafo.etsii.urjc.es/en/author/abraham-duarte/"
     orcid: "https://orcid.org/0000-0002-4532-3124"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark instance libraries and best known values for about two dozen hard combinatorial optimization problems, collected by the Optsicom project."
 contact_email: "rafael.marti@uv.es"
 tags:
@@ -49,7 +49,7 @@ literature with a description of their origin and size, downloadable archives of
 and spreadsheets of best known values and computational comparisons. A few pages have no
 spreadsheet, and the max-min diversity page currently shows only the project overview.
 
-The home page lists 24 problems, among them max-cut, linear ordering (LOLIB), maximum diversity
+The home page menu lists 27 problems, among them max-cut, linear ordering (LOLIB), maximum diversity
 (MDPLIB), maximally diverse grouping, max-min diversity, antibandwidth, bandwidth coloring,
 cutwidth, vertex separation, obnoxious p-median, uncapacitated r-allocation p-hub median,
 quadratic minimum spanning tree, quadratic multiple knapsack, single row facility layout and

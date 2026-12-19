@@ -16,7 +16,7 @@ format:
   - plain text
 license: "none"
 start_date: 2018
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "p-adic computations on elliptic curves minus the origin supporting the numerical checks of the Balakrishnan-Dan-Cohen-Kim-Wewers conjecture."
 authors:
   - name: Jennifer Balakrishnan

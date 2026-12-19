@@ -17,7 +17,7 @@ changelog: "https://bertdobbelaere.github.io/sorting_networks.html"
 start_date: 2017-12-27
 mirrors:
   - "https://github.com/bertdobbelaere/bertdobbelaere.github.io"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Best known sorting networks for up to 64 inputs in size (comparators) and depth (layers), with explicit comparator lists, bounds and sources."
 contact_email: "bert.o.dobbelaere@telenet.be"
 authors:

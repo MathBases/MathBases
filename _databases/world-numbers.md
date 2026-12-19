@@ -19,7 +19,7 @@ format:
   - plain text
 license: "none"
 start_date: 1996
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Patrick De Geest's long-running site of tables on palindromic and other digit-pattern numbers, primes and related curiosities."
 contact_email: "pdg@worldofnumbers.com"
 authors:

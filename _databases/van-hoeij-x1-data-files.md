@@ -24,7 +24,7 @@ verification: certified
 license: "none"
 start_date: 2012
 end_date: 2020
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Q-gonality of X1(N) exact for N <= 40 (lower bounds proved by Magma files) and upper bounds, each
   witnessed by a function of that degree, for N <= 300 (an explicit modular unit for 4 <= N <= 300). Low degree places (one per diamond orbit) for

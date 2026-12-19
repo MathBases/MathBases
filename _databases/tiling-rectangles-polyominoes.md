@@ -21,7 +21,7 @@ format:
 code_location: "https://github.com/eklhad/trec"
 license: other
 license_note: "Copyright Karl Dahlke; images and software may not be used for commercial purposes without written consent, personal use is allowed."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Orders of polyominoes (the fewest copies that tile a rectangle), with pictures of the tilings found by Karl Dahlke's search program."
 authors:
   - name: Karl Dahlke

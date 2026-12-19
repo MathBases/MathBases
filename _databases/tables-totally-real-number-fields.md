@@ -17,7 +17,7 @@ num_datasets: 21
 accessible: false
 mirrors:
   - "http://web.archive.org/web/20231202214248/https://math.dartmouth.edu/~jvoight/nf-tables/index.html"
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 completeness: >
   Each table lists all totally real fields of the given degree n with root discriminant at most
   the given bound, for degrees 2 to 9. The list of 792 small totally real decic fields is not

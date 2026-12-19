@@ -26,7 +26,7 @@ changelog: "https://github.com/tejaswigowda/tlf-enum/releases"
 start_date: 2026
 mirrors:
   - "https://github.com/tejaswigowda/tlf-enum/releases/tag/n9-records"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All canonical threshold functions of nine variables, one per class under
   permuting and complementing inputs.
@@ -42,6 +42,26 @@ tags:
   - "A000609"
   - "A000617"
   - "self-dual functions"
+citation:
+  - key: gowda2026thresholdten
+    type: article
+    authors:
+      - family-names: Gowda
+        given-names: Tejaswi
+    title: "The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning"
+    year: 2026
+    month: 12
+    arxiv: "2612.02719"
+  - key: gowda2026thresholdninedata
+    type: data
+    authors:
+      - family-names: Gowda
+        given-names: Tejaswi
+    title: Canonical threshold functions of nine variables with verified integer weights (tlf-enum n9-records)
+    version: n9-records
+    publisher: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.25219290
 badges:
   - citable2
   - versioned

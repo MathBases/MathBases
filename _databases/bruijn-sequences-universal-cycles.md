@@ -11,7 +11,7 @@ msc:
 kind: knowledge base
 compiled_by: curated
 license: "none"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Survey of constructions of de Bruijn sequences and universal cycles, with algorithms, implementations and generators."
 contact_email: "jsawada@uoguelph.ca"
 authors:
@@ -30,7 +30,6 @@ tags:
   - "orientable sequences"
   - "necklaces"
 badges:
-  - citable
   - has_code
   - content_documentation2
   - provenance

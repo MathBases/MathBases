@@ -27,7 +27,7 @@ changelog: "https://github.com/vendramin/enumeration/releases"
 start_date: 2020
 mirrors:
   - "https://doi.org/10.5281/zenodo.5180745"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Involutive non-degenerate solutions up to isomorphism of size at most 10 (321,931 of size 9 and
   4,895,272 of size 10, per the paper); non-involutive solutions up to size 8 (422,449,480 of size 8, the
@@ -49,6 +49,34 @@ tags:
   - "biquandles"
   - "racks"
   - "YBE"
+citation:
+  - key: akgun2022enumeration
+    type: article
+    authors:
+      - family-names: Akgün
+        given-names: Ö.
+      - family-names: Mereb
+        given-names: M.
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "Enumeration of set-theoretic solutions to the Yang-Baxter equation"
+    journal: Mathematics of Computation
+    volume: 91
+    start: 1469
+    end: 1481
+    year: 2022
+    doi: 10.1090/mcom/3696
+    arxiv: "2008.04483"
+  - key: vendramin2021enumerationrepo
+    type: software
+    authors:
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "vendramin/enumeration"
+    version: "v1.0.0"
+    year: 2021
+    publisher: Zenodo
+    doi: 10.5281/zenodo.5180744
 badges:
   - citable2
   - versioned

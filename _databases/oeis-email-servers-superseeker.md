@@ -12,7 +12,7 @@ kind: tool
 compiled_by: computed
 license: "CC-BY-SA-4.0"
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Two email services of the OEIS: one looks up a sequence of integers or an A-number in the OEIS, and Superseeker also applies many transformations and algorithms to try to explain a sequence."
 related:
   - id: on-line-encyclopedia-integer-sequences

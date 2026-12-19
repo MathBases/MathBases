@@ -16,7 +16,7 @@ format:
 license: "none"
 num_datasets: 56
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Series expansions of the partition function, magnetization, specific heat and susceptibility for spin-S Ising models and q-state Potts models."
 authors:
   - name: Iwan Jensen

@@ -19,10 +19,10 @@ format:
   - plain text
   - CSV
 license: "none"
-num_objects: 17174
+num_objects: 17268
 mirrors:
   - "https://dspace.mit.edu/handle/1721.1/153543"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Best known codes in dimensions 3 to 32 with more than 2n and at most 1024 points, plus a few
   exceptions (dimensions 52 and 64); cases solved systematically (dimension below 3, at most 2n
@@ -37,12 +37,22 @@ related:
     relation: part of
   - id: spherical-codes
     relation: overlaps
+citation:
+  - key: cohn2024sphericalcodes
+    type: data
+    authors:
+      - family-names: Cohn
+        given-names: Henry
+    title: Table of spherical codes
+    year: 2024
+    publisher: MIT DSpace
+    url: https://hdl.handle.net/1721.1/153543
 tags:
   - "Tammes problem"
   - "minimal angle"
   - "point configurations"
 badges:
-  - citable2
+  - citable
   - has_labels2
   - downloadable2
   - content_documentation2
@@ -51,11 +61,14 @@ badges:
   - data_validation
   - archived2
   - collaborative3
+badge_evidence:
+  citable: "The site asks that citations refer to the MIT DSpace data set, Handle 1721.1/153543; it has no DOI, so silver is not claimed here."
+  archived: "Coordinates and table deposited in MIT DSpace (hdl.handle.net/1721.1/153543), item last modified December 2026."
 ---
 
 The table lists the best spherical codes known, configurations of N points on the unit sphere in
 dimension n that maximise the minimal angle between points, for n from 3 to 32 and N up to 1024, with
-a few exceptions in dimensions 52 and 64; it currently has 16,752 entries. Cases known to be optimal are
+a few exceptions in dimensions 52 and 64; it had 17,268 entries in December 2026. Cases known to be optimal are
 marked. For each code the table gives the cosine of the minimal angle as a rigorous upper bound rounded
 up to twelve decimal places, references and notes, and in some cases the minimal polynomial of the
 cosine, in which case a code with this exact angle has been proved to exist.

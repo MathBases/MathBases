@@ -16,7 +16,7 @@ format:
 license: "none"
 num_objects: 216
 end_date: 2007-12-20
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Generating vectors for 18 choices of weights (order-2, order-3 and product weights), each as fixed
   rank-1 lattice rules with n = 2^10 to 2^20 points and as one extensible rule for n between 2^10 and

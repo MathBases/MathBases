@@ -27,7 +27,7 @@ start_date: 2017
 contact_email: mathrepo@mis.mpg.de
 companion_papers:
   - "2202.04022"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The Max Planck Institute for Mathematics in the Sciences' repository of research data, code and supplementary computations for papers, mostly from its nonlinear algebra group."
 tags:
   - "nonlinear algebra"

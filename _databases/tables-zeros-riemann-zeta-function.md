@@ -17,7 +17,7 @@ format:
   - plain text
 license: "none"
 num_datasets: 6
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "The first 2,001,052 zeros of the Riemann zeta function, the first 100 to over 1000 digits, and blocks of 10^4 zeros beyond the 10^12th, 10^21st and 10^22nd zeros."
 authors:
   - name: Andrew Odlyzko

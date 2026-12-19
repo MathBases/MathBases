@@ -26,7 +26,7 @@ size: 7520969281
 is_compressed: true
 code_location: "https://github.com/HFriberg/cblib-base"
 start_date: 2012
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Benchmark library of conic continuous and mixed-integer optimization instances (second-order, semidefinite and other cones) in the CBF file format."
 authors:
   - name: Henrik A. Friberg

@@ -17,7 +17,7 @@ format:
 license: Unlicense
 num_objects: 27
 start_date: 2025
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All monoids of order 4 up to isomorphism and anti-isomorphism, as given by the GAP package Smallsemi;
   the opposite monoid algebras are not computed separately.

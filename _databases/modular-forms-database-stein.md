@@ -23,7 +23,7 @@ software:
 license: "none"
 num_datasets: 36
 size: 2800000000
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 date_added: 2026-12-17
 short_description: "William Stein's archive of static tables and bulk downloads on modular forms, elliptic curves and modular abelian varieties, assembled over several decades."
 authors:
@@ -41,6 +41,15 @@ tags:
   - "Birch and Swinnerton-Dyer conjecture"
   - "Hilbert modular forms"
   - "isogeny"
+citation:
+  - key: stein2012mfd
+    type: database
+    authors:
+      - family-names: Stein
+        given-names: William
+    title: The Modular Forms Database
+    year: 2012
+    url: http://wstein.org/Tables
 badges:
   - citable
   - downloadable

@@ -18,7 +18,7 @@ version: "1.2"
 version_date: 1999-06
 mirrors:
   - "https://github.com/vsdp/SDPLIB"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Version 1.2 (June 1999): 92 problems; hinf37 was removed as identical to hinf9.
 short_description: "A library of 92 semidefinite programming test problems in SDPA sparse format, with optimal objective values."
@@ -36,6 +36,20 @@ tags:
   - "Lovász theta"
   - "truss topology design"
   - "test problems"
+citation:
+  - key: borchers1999sdplib
+    type: article
+    authors:
+      - family-names: Borchers
+        given-names: Brian
+    title: "SDPLIB 1.2, A Library of Semidefinite Programming Test Problems"
+    journal: Optimization Methods and Software
+    volume: 11
+    issue: 1
+    start: 683
+    end: 690
+    year: 1999
+    doi: 10.1080/10556789908805769
 badges:
   - citable
   - versioned2
@@ -57,5 +71,6 @@ against results from the problem originators; four problems are primal or dual i
 The problems come from truss topology design, control and system theory, graph equipartition and
 partitioning, max cut, Lovász theta, quadratic assignment, box-constrained quadratic programming
 relaxations, and linear matrix inequalities; notes give the contributor and source of each family.
-The whole library can be downloaded as one archive, and a page of solutions is provided. The GitHub
+The whole library can be downloaded as one archive; the site's directories of individual problem files
+and of CSDP solution output returned 403 Forbidden when checked. The GitHub
 mirror `vsdp/SDPLIB` presents the same problems and records a corrected optimal value for `qap10`.

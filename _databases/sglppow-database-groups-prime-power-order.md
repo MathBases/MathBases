@@ -23,7 +23,7 @@ code_location: "https://github.com/gap-packages/sglppow"
 version: "2.7"
 version_date: 2026-09-17
 changelog: "https://github.com/gap-packages/sglppow/blob/master/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All groups of order 3^8 (1,396,077 groups, by the table of ranks and p-classes in the manual) and all
   groups of order p^7 for primes p > 11.
@@ -44,6 +44,19 @@ tags:
   - "p-group generation"
   - "nilpotent Lie rings"
   - "Baker-Campbell-Hausdorff formula"
+citation:
+  - key: sglppow-gap
+    type: software
+    authors:
+      - family-names: Vaughan-Lee
+        given-names: Michael
+      - family-names: Eick
+        given-names: Bettina
+    title: "SglPPow, Database of groups of prime-power order for some prime-powers"
+    version: "2.7"
+    year: 2026
+    notes: GAP package
+    url: "https://gap-packages.github.io/sglppow/"
 badges:
   - citable
   - versioned2

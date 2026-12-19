@@ -20,7 +20,7 @@ format:
 verification: heuristic
 license: "none"
 num_datasets: 7
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "High-precision tables of the Hastings-McLeod solution of Painlevé II, the GUE and GOE Tracy-Widom distributions, the Baik-Rains distribution F_0 and the stationary KPZ scaling function g(y)."
 authors:
   - name: Michael Prähofer
@@ -46,7 +46,6 @@ badges:
   - content_documentation2
   - schema
   - provenance
-  - data_validation
 ---
 
 Numerical tables accompanying Prähofer and Spohn, "Exact scaling functions for one-dimensional stationary KPZ growth"

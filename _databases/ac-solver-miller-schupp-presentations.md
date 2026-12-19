@@ -21,7 +21,7 @@ num_objects: 1190
 code_location: "https://github.com/shehper/AC-Solver"
 start_date: 2024
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   1,190 Miller-Schupp presentations MS(n, w) with 1 <= n <= 7 and w of length at most 7, taken up to
   free and cyclic reduction and cyclic permutation of x^-1 w.
@@ -43,6 +43,25 @@ authors:
     orcid: "https://orcid.org/0000-0002-9486-1762"
 companion_papers:
   - "2408.15332"
+citation:
+  - key: shehper2024hard
+    type: article
+    authors:
+      - family-names: Shehper
+        given-names: Ali
+      - family-names: Medina-Mardones
+        given-names: Anibal M.
+      - family-names: Lewandowski
+        given-names: Bartłomiej
+      - family-names: Gruen
+        given-names: Angus
+      - family-names: Kucharski
+        given-names: Piotr
+      - family-names: Gukov
+        given-names: Sergei
+    title: "What makes math problems hard for reinforcement learning: a case study"
+    year: 2024
+    arxiv: "2408.15332"
 tags:
   - "balanced presentations"
   - "AC moves"
@@ -56,6 +75,8 @@ badges:
   - content_documentation
   - provenance
   - collaborative
+badge_evidence:
+  citable: "Citation section of the repository README gives BibTeX for the companion paper"
 ---
 
 The repository accompanying "What makes math problems hard for reinforcement learning: a case study"

@@ -21,7 +21,7 @@ license: "none"
 mirrors:
   - "http://s208785153.online.de/SICPOVM/"
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Numerical and exact fiducial vectors of SIC-POVMs from the computer studies of Scott and Grassl and the Stark-unit constructions of Appleby, Bengtsson, Grassl, Harrison and McConnell, in dimensions up to 39604."
 authors:
   - name: Markus Grassl

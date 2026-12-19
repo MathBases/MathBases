@@ -17,7 +17,7 @@ format:
   - PDF
 license: other
 license_note: "MIT License with a citation requirement: publications, presentations or derived works using the software must cite Gabrovšek, Tabulation of Prime Knots in Lens Spaces, Mediterr. J. Math. 14, 88 (2017)."
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Prime knots up to five crossings in the solid torus and in the lens spaces
   L(p,q); a handful of 5-crossing cases for p >= 13 remain unresolved.
@@ -35,6 +35,20 @@ tags:
   - "prime knots"
   - "knot tables"
   - "3-manifolds"
+citation:
+  - key: gabrovsek2017lensknots
+    type: article
+    authors:
+      - family-names: Gabrovšek
+        given-names: Boštjan
+    title: Tabulation of Prime Knots in Lens Spaces
+    journal: Mediterranean Journal of Mathematics
+    volume: 14
+    issue: 2
+    start: 88
+    year: 2017
+    doi: 10.1007/s00009-016-0814-5
+    arxiv: "1611.07006"
 badges:
   - citable
   - downloadable

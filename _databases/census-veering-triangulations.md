@@ -27,7 +27,7 @@ version_date: 2026-03-21
 changelog: "https://github.com/henryseg/Veering/tags"
 mirrors:
   - "https://github.com/henryseg/Veering/tree/master/veering/data"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: "All transverse veering triangulations with up to 16 tetrahedra (87,047 veering structures)."
 short_description: "All 87,047 transverse veering triangulations of 3-manifolds with up to 16 tetrahedra, given as taut isoSigs, with SnapPy-derived data, pictures, Cannon-Thurston maps and drilling data."
 authors:
@@ -50,6 +50,18 @@ tags:
   - "Cannon-Thurston maps"
   - "finite depth foliations"
   - "knot complements"
+citation:
+  - key: VeeringCensus
+    type: database
+    authors:
+      - family-names: Giannopoulos
+        given-names: Andreas
+      - family-names: Schleimer
+        given-names: Saul
+      - family-names: Segerman
+        given-names: Henry
+    title: A census of veering structures
+    url: https://www.segerman.org/veering.html
 badges:
   - citable
   - versioned

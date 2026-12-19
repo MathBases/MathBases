@@ -27,7 +27,7 @@ related:
 doi: 10.5281/zenodo.5708306
 version: "v1.0"
 version_date: 2021-11-17
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Complete in dimensions one, two and three (1, 10 and 105 entries, one per
   deformation class of Fano manifolds); the four-dimensional database holds
@@ -43,6 +43,33 @@ authors:
     homepage: "https://kasprzyk.work/"
 companion_papers:
   - "2112.00632"
+citation:
+  - key: coates2022quantumperioddatabases
+    type: article
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander
+    title: "Databases of quantum periods for Fano manifolds"
+    journal: Scientific Data
+    volume: 9
+    start: 163
+    year: 2022
+    doi: 10.1038/s41597-022-01232-6
+    arxiv: "2112.00632"
+  - key: coates2021smoothfano4data
+    type: data
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander
+    title: "Regularized quantum periods for four-dimensional Fano manifolds"
+    version: "v1.0"
+    year: 2021
+    publisher: Zenodo
+    doi: 10.5281/zenodo.5708307
 references:
   - doi: 10.5281/zenodo.5708187
   - doi: 10.5281/zenodo.5708231

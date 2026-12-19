@@ -17,7 +17,7 @@ format:
 verification: conditional
 license: "none"
 start_date: 2016
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   The finite connected components of the aliquot graph containing an even number below 10^9, an even
   amicable pair with smaller member below 10^14, or a known even perfect or sociable cycle with smallest

@@ -18,7 +18,7 @@ format:
   - plain text
 license: "none"
 num_datasets: 9
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Each table states its range: sphere packing densities, kissing numbers and stealth radii in
   dimensions 1 to 48; harmonic energy for 3 <= n <= 32 and n+1 <= N <= 64 plus some larger cases;
@@ -38,6 +38,31 @@ related:
     relation: overlaps
   - id: table-spherical-codes
     relation: overlaps
+citation:
+  - key: cohn-sphere-packing-bounds
+    type: database
+    authors:
+      - family-names: Cohn
+        given-names: Henry
+    title: Table of sphere packing density bounds
+    publisher: DSpace@MIT
+    url: "https://hdl.handle.net/1721.1/153311"
+  - key: cohn-kissing-number-bounds
+    type: database
+    authors:
+      - family-names: Cohn
+        given-names: Henry
+    title: Table of kissing number bounds
+    publisher: DSpace@MIT
+    url: "https://hdl.handle.net/1721.1/153312"
+  - key: cohn-stealth-radius-bounds
+    type: database
+    authors:
+      - family-names: Cohn
+        given-names: Henry
+    title: Table of stealth radius bounds
+    publisher: DSpace@MIT
+    url: "https://hdl.handle.net/1721.1/178306"
 references:
   - url: "https://dspace.mit.edu/handle/1721.1/153311"
   - url: "https://dspace.mit.edu/handle/1721.1/153312"
@@ -58,6 +83,8 @@ badges:
   - completeness_guarantee
   - provenance3
   - collaborative
+badge_evidence:
+  citable: "The sphere packing, kissing number and stealth pages each ask that citations use their DSpace handle."
 ---
 
 Henry Cohn's index of record tables in discrete geometry, each on its own page:

@@ -14,7 +14,7 @@ format:
 license: "none"
 num_objects: 12802
 end_date: 2009
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Parameter sets of simple t-designs with t from 3 to 9 constructed with prescribed automorphism groups by the DISCRETA project, with a table of parameters of large sets of t-designs."
 authors:
   - name: Anton Betten

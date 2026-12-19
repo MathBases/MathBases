@@ -18,11 +18,11 @@ format:
 license: "none"
 start_date: 1999
 end_date: 2014
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
-  Williamson matrices for odd m up to 63, exhaustive for the orders the page
-  marks (for example 29 and 31, and 37, 39, 45 and 51 according to van
-  Vliet); good matrices complete up to m = 31 according to Koukouvinos.
+  Williamson matrices for odd m up to 63, stated complete for m up to 39
+  (Djokovic and van Vliet believe m = 45, and van Vliet m = 51, complete);
+  good matrices complete up to m = 31 according to Koukouvinos.
 short_description: "Lists of Williamson matrices, good matrices, weighing matrices, base sequences, SBIBDs and D-optimal designs, with counts of inequivalent Hadamard matrices."
 authors:
   - name: Jennifer Seberry
@@ -48,7 +48,7 @@ badges:
 
 Libraries linked from Jennifer Seberry's home page at the University of Wollongong, as plain text and HTML pages:
 
-- Williamson matrices of odd order m (for Hadamard matrices of order 4m), listed by decomposition of 4m into four squares with the number of solutions, for m up to 63; supplied by C. Koukouvinos (1999), with additions by R. van Vliet (2001) and notes on which orders are exhaustively searched.
+- Williamson matrices of odd order m (for Hadamard matrices of order 4m), listed by decomposition of 4m into four squares with the number of solutions, for m up to 63; supplied by C. Koukouvinos (1999), with additions by R. van Vliet (2001); the list is stated complete up to m = 39.
 - Good matrices (for skew Hadamard matrices), complete up to m = 31 according to Koukouvinos, with partial results for 33 and 35 and a solution for m = 127.
 - Weighing matrices W(n,w) for several small n and w, and base sequences.
 - Symmetric BIBDs such as SBIBD(16,6,2) and SBIBD(61,25,10).

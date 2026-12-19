@@ -14,7 +14,7 @@ access:
 software:
   - Mathematica
 start_date: 2008
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Curated Wolfram Language data on named finite groups and small groups by order, with structural, representation-theoretic, permutation-group and crystallographic properties."
 authors:
   - name: Wolfram Research
@@ -26,7 +26,16 @@ tags:
   - "sporadic groups"
   - "crystallographic point groups"
   - "permutation representations"
+citation:
+  - key: wolfram-finitegroupdata
+    type: software
+    authors:
+      - name: Wolfram Research
+    title: FiniteGroupData
+    notes: Wolfram Language function, introduced 2008, updated 2020
+    url: "https://reference.wolfram.com/language/ref/FiniteGroupData.html"
 badges:
+  - citable
   - has_labels
   - cas_connection2
   - content_documentation

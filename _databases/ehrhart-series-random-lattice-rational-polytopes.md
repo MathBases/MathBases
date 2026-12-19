@@ -21,7 +21,7 @@ size: 1970000000
 is_compressed: true
 doi: 10.5281/zenodo.6614820
 start_date: 2022
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Random samples, not classifications: 2,918 lattice polytopes of dimensions 2 to 8, and 84,000
   rational polytopes of dimensions 2 to 4 with quasi-period 2 to 15 (2,000 for each pair of
@@ -41,6 +41,45 @@ companion_papers:
   - "2207.07717"
 references:
   - doi: 10.5281/zenodo.6614828
+citation:
+  - key: coates2022mldimension
+    type: article
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Hofscheier
+        given-names: Johannes
+      - family-names: Kasprzyk
+        given-names: Alexander M.
+    title: "Machine Learning the Dimension of a Polytope"
+    year: 2022
+    arxiv: "2207.07717"
+  - key: coates2022ehrhartlattice
+    type: data
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Hofscheier
+        given-names: Johannes
+      - family-names: Kasprzyk
+        given-names: Alexander M.
+    title: "Ehrhart series coefficients for random lattice polytopes"
+    publisher: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.6614821
+  - key: coates2022ehrhartrational
+    type: data
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Hofscheier
+        given-names: Johannes
+      - family-names: Kasprzyk
+        given-names: Alexander M.
+    title: "Ehrhart series coefficients and quasi-period for random rational polytopes"
+    publisher: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.6614829
 tags:
   - "Ehrhart polynomial"
   - "Ehrhart quasi-polynomial"
@@ -56,10 +95,13 @@ badges:
   - has_license3
   - has_code
   - content_documentation
-  - schema
+  - schema2
   - completeness_guarantee
   - provenance
   - archived2
+badge_evidence:
+  citable: "Each README.txt asks users to cite the paper and the record DOI (10.5281/zenodo.6614821, 10.5281/zenodo.6614829)"
+  schema: "README.txt documents each key of the records with its type and meaning"
 ---
 
 Two Zenodo records made for "Machine Learning the Dimension of a Polytope" (Coates, Hofscheier and

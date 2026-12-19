@@ -23,7 +23,7 @@ version: "0.2.1"
 version_date: 2025-07-07
 changelog: "https://github.com/nt-lib/mdmagma/releases"
 start_date: 2013
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Magma package for computing with modular curves, with stored models of X_1(N) and X_1(m,n), used for gonality and torsion of elliptic curves over number fields."
 authors:
   - name: Maarten Derickx

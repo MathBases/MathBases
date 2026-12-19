@@ -17,7 +17,7 @@ format:
 verification: heuristic
 license: "none"
 start_date: 2025-04-04
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All 44 essential Schubert problems on LG(4), of which one (768 solutions)
   resisted computation; on LG(5) the 472 essential problems with at most 320

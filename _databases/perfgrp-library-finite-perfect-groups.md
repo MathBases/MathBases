@@ -21,7 +21,7 @@ code_location: "https://github.com/gap-packages/perfgrp"
 version: "1.0.0"
 version_date: 2026-08-11
 changelog: "https://github.com/gap-packages/perfgrp/blob/main/CHANGES.md"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   All perfect groups of order less than 2,000,000 up to isomorphism. The data files for orders 1376256
   and 1966080 are not distributed with the package and must be obtained separately.
@@ -37,6 +37,23 @@ authors:
   - name: Volkmar Felsch
 companion_papers:
   - "2104.10828"
+citation:
+  - key: perfgrp
+    type: software
+    authors:
+      - family-names: Hulpke
+        given-names: Alexander
+      - family-names: Holt
+        given-names: Derek F.
+      - family-names: Plesken
+        given-names: Wilhelm
+      - family-names: Felsch
+        given-names: Volkmar
+    title: "PerfGrp, GAP Library of Finite Perfect Groups"
+    version: "1.0.0"
+    year: 2026
+    notes: GAP package
+    url: https://gap-packages.github.io/perfgrp/
 badges:
   - citable
   - versioned2

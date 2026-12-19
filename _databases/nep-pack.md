@@ -21,7 +21,7 @@ version: "1.1.1"
 version_date: 2023-06-29
 start_date: 2018
 date_added: 2026-12-18
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Julia package of solvers for nonlinear eigenvalue problems M(λ)v = 0, with a gallery of benchmark problems from delay equations, discretized PDEs and the NLEVP collection."
 authors:
   - name: Elias Jarlebring
@@ -38,6 +38,24 @@ companion_papers:
 tags:
   - "delay eigenvalue problem"
   - "polynomial eigenvalue problem"
+citation:
+  - key: jarlebring2018neppack
+    type: article
+    authors:
+      - family-names: Jarlebring
+        given-names: E.
+      - family-names: Bennedich
+        given-names: M.
+      - family-names: Mele
+        given-names: G.
+      - family-names: Ringh
+        given-names: E.
+      - family-names: Upadhyaya
+        given-names: P.
+    title: "NEP-PACK: A Julia package for nonlinear eigenproblems"
+    year: 2018
+    arxiv: "1811.09592"
+    url: https://github.com/nep-pack
 badges:
   - citable
   - versioned

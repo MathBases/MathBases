@@ -18,7 +18,7 @@ format:
 license: "none"
 num_objects: 196
 num_datasets: 5
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Library of benchmark instances for the symmetric and asymmetric traveling salesman, Hamiltonian cycle, sequential ordering and capacitated vehicle routing problems, with optimal or best known solution values."
 authors:
   - name: Gerhard Reinelt

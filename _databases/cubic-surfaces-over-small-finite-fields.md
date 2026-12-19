@@ -17,7 +17,7 @@ format:
 license: "none"
 code_location: "https://github.com/abetten/orbiter"
 start_date: 2019
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "Computer-generated PDF reports classifying the cubic surfaces with 27 lines in PG(3,q) for q = 4, 7, 8, 9, 11, 13 and 16."
 authors:
   - name: Anton Betten

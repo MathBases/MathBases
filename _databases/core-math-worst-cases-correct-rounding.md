@@ -22,7 +22,7 @@ related:
 code_location: "https://gitlab.inria.fr/zimmerma/bacsel"
 mirrors:
   - "https://gitlab.inria.fr/core-math/core-math"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   For binary64, the worst cases cover the full range of each function, except outputs beyond the underflow or
   overflow thresholds and trivial worst cases (such as cos(x) for tiny x); for pow(x,y) they are mainly computed for

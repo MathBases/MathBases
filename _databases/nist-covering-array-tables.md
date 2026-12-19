@@ -16,7 +16,7 @@ format:
 license: "none"
 num_objects: 21964
 end_date: 2008
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 short_description: "About 22,000 covering arrays CA(N; t, k, v) of strengths 2 to 6 on 2 to 6 symbols, produced by the IPOG-F algorithm, each downloadable as a text file."
 contact_email: coveringarrays@nist.gov
 authors:

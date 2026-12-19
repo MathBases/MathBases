@@ -27,7 +27,7 @@ version_date: 2023-07-04
 changelog: "https://github.com/vendramin/subgroups/releases"
 mirrors:
   - "https://doi.org/10.5281/zenodo.8113635"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 completeness: >
   Kulkarni diagrams of all subgroups of index at most 20, up to conjugation in SL2(Z)
   and, separately, in GL2(Z).
@@ -49,6 +49,34 @@ tags:
   - "SL2(Z)"
   - "GL2(Z)"
   - "conjugacy classes of subgroups"
+citation:
+  - key: mayorgauruburu2025psl2
+    type: article
+    authors:
+      - family-names: Mayorga Uruburu
+        given-names: Nicolás
+      - family-names: Pacetti
+        given-names: Ariel
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "On computing finite index subgroups of $PSL_2(\\mathbb{Z})$"
+    journal: Journal of Algebra and Its Applications
+    volume: 24
+    issue: 9
+    start: 2550215
+    year: 2025
+    doi: 10.1142/S0219498825502159
+    arxiv: "2307.01826"
+  - key: vendramin2023subgroups
+    type: software
+    authors:
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "vendramin/subgroups: v1.0.0"
+    version: "1.0.0"
+    publisher: Zenodo
+    year: 2023
+    doi: 10.5281/zenodo.8113634
 badges:
   - citable2
   - downloadable2

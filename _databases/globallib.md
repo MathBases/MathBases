@@ -1,6 +1,6 @@
 ---
 id: globallib
-location: "http://www.gamsworld.org/global/globallib.htm"
+location: "https://github.com/GAMS-dev/gamsworld/tree/master/GlobalLib"
 title: "GLOBALLib"
 area:
   - optimization and control
@@ -13,13 +13,12 @@ access:
   - download
 license: "none"
 num_objects: 397
-accessible: false
 mirrors:
   - "https://web.archive.org/web/20221223053339/https://gamsworld.org/global/globallib.htm"
 related:
   - id: minlplib
     relation: superseded by
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 short_description: "Collection of 397 nonlinear programming models in scalar GAMS format, with best known solutions, for testing global optimization codes"
 tags:
   - "nonlinear programming"
@@ -44,5 +43,5 @@ attaining it. Models could also be browsed by contributor, with a changelog and 
 downloaded as one zip file.
 
 GLOBALLib has been integrated into MINLPLib; the old page stated that this version was no longer
-maintained. The gamsworld.org domain now serves a parked page, and the library survives in Wayback Machine
-captures.
+maintained. The gamsworld.org domain now serves a parked page. GAMS keeps the models, solution points and a
+README on the formats in its gamsworld repository on GitHub, and the Wayback Machine holds the old site.

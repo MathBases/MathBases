@@ -18,7 +18,7 @@ mirrors:
   - "https://web.archive.org/web/20170309044045/http://algo.inria.fr/encyclopedia/"
   - "https://web.archive.org/web/20190817061854/http://ecs.inria.fr/"
 last_checked: 2026-12-17
-short_description: "Combinatorial structures given by grammar specifications, each with its counting sequence, generating function, recurrence, closed form and asymptotics."
+short_description: "Combinatorial structures given by grammar specifications, each with its counting sequence and, where they could be computed, generating function, recurrence, closed form and asymptotics."
 authors:
   - name: Stéphanie Petit
   - name: "Alexis Darrasse"
@@ -45,9 +45,9 @@ badges:
 A database of decomposable combinatorial structures from the INRIA Algorithms project, conceived as a
 companion to Sloane's encyclopedia of integer sequences and originally written by Stéphanie Petit. Each
 structure, identified by an ECS number, is given with its name, its `combstruct` grammar specification,
-the first terms of its counting sequence, its (ordinary or exponential) generating function, a linear
-recurrence, a closed form, the first term of the asymptotic expansion, a description, and references
-including the matching OEIS number. These were computed with the Maple packages `combstruct`, `gfun`
+the first terms of its counting sequence, a description, and references including the matching OEIS
+number; where the computation succeeded, it also gives the (ordinary or exponential) generating function,
+a linear recurrence, a closed form and the first term of the asymptotic expansion. These were computed with the Maple packages `combstruct`, `gfun`
 and `equivalent`. The database could be searched by first terms, ECS number, keyword, generating
 function or closed form, and accepted submissions of new structures.
 

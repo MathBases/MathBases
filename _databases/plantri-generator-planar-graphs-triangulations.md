@@ -18,7 +18,7 @@ version_date: 2026-03-04
 changelog: "https://users.cecs.anu.edu.au/~bdm/plantri/plantri-guide.txt"
 start_date: 1996
 last_checked: 2026-12-19
-short_description: "Programs that generate one representative of each isomorphism class of planar triangulations, quadrangulations, 3-connected planar graphs, planar cubic and quartic graphs, fullerenes and related classes."
+short_description: "Programs that generate one representative of each isomorphism class of embedded planar graphs (respecting the embedding, and the outer face in disk modes): triangulations, quadrangulations, 3-connected planar graphs, planar cubic and quartic graphs, fullerenes and related classes."
 authors:
   - name: Gunnar Brinkmann
     homepage: "https://research.ugent.be/web/person/gunnar-brinkmann-0/en"
@@ -48,8 +48,9 @@ badges:
   - schema
 ---
 
-plantri generates planar graphs so that exactly one member of each isomorphism class is output,
-without storing the graphs. Classes include planar triangulations (connectivity 1 to 5, minimum degree
+plantri generates planar graphs so that exactly one member of each isomorphism class of embedded
+(plane) graphs is output, without storing the graphs; in disk modes the outer face is also marked.
+Below connectivity three, or in disk modes, two outputs can be isomorphic as abstract graphs. Classes include planar triangulations (connectivity 1 to 5, minimum degree
 3 to 5, eulerian), planar quadrangulations, planar simple and bipartite graphs with given connectivity
 and minimum degree, triangulations and quadrangulations of a disk, planar cubic graphs (by
 connectivity, girth and cyclic connectivity), planar quartic graphs and Apollonian triangulations. The

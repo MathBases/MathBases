@@ -67,4 +67,4 @@ The package includes three CSV censuses, loaded with `flipper.census(name)`:
 - `CHW`: 255 census manifolds with a surface, monodromy word, dilatation, polynomial
   coefficients, singularity and puncture orders.
 - `knots`: 779 knots with the same fields.
-- `hard`: 30 mapping classes that are hard for the program, with comments.
+- `hard`: 29 mapping classes that are hard for the program, with comments.

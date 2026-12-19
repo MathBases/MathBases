@@ -116,7 +116,8 @@ compressible Navier-Stokes, 2D Darcy flow and the 2D shallow-water equations, ov
 and boundary conditions and PDE parameters, for forward and inverse problems.
 
 The data is deposited on DaRUS (University of Stuttgart) as 336 files totalling about 3.9 TB,
-version 8.0, under CC BY 4.0. Files are in HDF5, with arrays laid out as [batch, time, x1, ..., xd,
-variables]. The GitHub repository holds the generation scripts for each equation, download scripts
+version 8.0, under CC BY 4.0. Files are in HDF5, mostly with arrays laid out as [batch, time, x1, ...,
+xd, variables]; the compressible Navier-Stokes files store each variable (density, pressure, velocity
+components) as a separate dataset without a variable axis, and time-invariant arrays omit the time axis. The GitHub repository holds the generation scripts for each equation, download scripts
 with a metadata table, and code to train and evaluate baseline models; pretrained models are a
 separate DaRUS deposit.

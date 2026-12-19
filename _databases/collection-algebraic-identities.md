@@ -1,6 +1,6 @@
 ---
 id: collection-algebraic-identities
-location: "http://sites.google.com/site/tpiezas/"
+location: "https://sites.google.com/view/tpiezas/home"
 title: "A Collection of Algebraic Identities"
 area:
   - number theory
@@ -16,10 +16,9 @@ audience:
 format:
   - HTML
 license: "none"
-accessible: false
 mirrors:
   - "https://web.archive.org/web/20230326021830/https://sites.google.com/site/tpiezas/"
-last_checked: 2026-12-17
+last_checked: 2026-12-19
 short_description: "An online book of polynomial identities and parametric solutions of Diophantine equations, from sums of squares to equal sums of like powers, and of Ramanujan-style formulas."
 contact_email: "tpiezas@gmail.com"
 authors:
@@ -45,5 +44,5 @@ powers, including the Prouhet-Tarry-Escott problem. A series of articles covers 
 j-function, Ramanujan's continued fractions and pi series, singular moduli, Euler bricks and
 related topics, and monthly update pages record additions.
 
-The original site now redirects to a Google sign-in page; the Wayback Machine holds a copy from
-March 2023.
+The book has moved to sites.google.com/view/tpiezas; the old sites.google.com/site/tpiezas address
+redirects to a Google sign-in page, and the Wayback Machine holds a copy of it from March 2023.

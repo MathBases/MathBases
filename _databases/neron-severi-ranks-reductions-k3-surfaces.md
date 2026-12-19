@@ -18,7 +18,7 @@ format:
 license: "none"
 num_datasets: 5
 last_checked: 2026-12-19
-short_description: "Geometric Picard numbers of the reductions modulo primes of five quartic K3 surfaces over Q."
+short_description: "Geometric Picard numbers of the reductions modulo odd primes of good reduction below 2^16 of five quartic K3 surfaces over Q."
 authors:
   - name: Edgar Costa
     homepage: "https://edgarcosta.org/"
@@ -39,7 +39,7 @@ badges:
 ---
 
 Data accompanying "Variation of Néron-Severi ranks of reductions of K3 surfaces", which computes
-the geometric Picard ranks of reductions of smooth quartic surfaces modulo all primes p < 2^16 for
+the geometric Picard ranks of reductions of smooth quartic surfaces modulo the odd primes p < 2^16 of good reduction for
 several representative examples. There is one CSV file for each of five examples (conic and line,
 elliptic curve and line, line, conic, elliptic curve). Each row gives the prime, the Picard number,
 a discriminant, a polynomial (column `P2`) and the computation time.

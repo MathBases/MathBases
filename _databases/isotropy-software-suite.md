@@ -17,7 +17,8 @@ format:
   - plain text
   - PDF
   - Excel
-license: "none"
+license: other
+license_note: "Only the ISO(3+d)D superspace tables state terms: use with acknowledgement of the source is allowed, redistribution of the information, including complete tables, is not. The other components state no terms."
 related:
   - id: bilbao-crystal
     relation: overlaps

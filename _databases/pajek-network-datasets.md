@@ -13,6 +13,7 @@ access:
   - download
 format:
   - plain text
+license: "CC-BY-NC-SA-2.5"
 license_note: "Applies unless a data set's own source states other terms."
 accessible: false
 mirrors:

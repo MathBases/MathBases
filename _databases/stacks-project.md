@@ -20,6 +20,7 @@ access:
 format:
   - HTML
   - PDF
+license: "GFDL-1.2-or-later"
 num_objects: 21489
 code_location: "https://github.com/stacks/stacks-project"
 start_date: 2008

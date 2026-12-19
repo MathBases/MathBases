@@ -17,6 +17,7 @@ access:
 software:
   - Rocq
 verification: formally verified
+license: "CECILL-B"
 code_location: "https://github.com/math-comp/math-comp"
 version: "2.6.0"
 version_date: 2026-07-10

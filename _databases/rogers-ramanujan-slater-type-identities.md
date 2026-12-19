@@ -15,6 +15,7 @@ access:
   - PDF
 format:
   - PDF
+license: "CC-BY-ND-4.0"
 version: "Second edition"
 version_date: 2022-12-15
 start_date: 2008

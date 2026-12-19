@@ -15,6 +15,7 @@ format:
   - plain text
   - Lean
 verification: proven
+license: "MPL-2.0"
 license_note: "Dual-licensed: may also be used under GPL-3.0-or-later, at the user's choice."
 num_objects: 12109
 code_location: "https://github.com/rokicki/last11group"

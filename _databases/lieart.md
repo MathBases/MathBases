@@ -14,6 +14,7 @@ access:
   - PDF
 software:
   - Mathematica
+license: "LGPL-3.0-only"
 code_location: "https://github.com/rfeger/LieART"
 version: "2.1.1"
 version_date: 2025-02-06

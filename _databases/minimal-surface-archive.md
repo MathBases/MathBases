@@ -16,6 +16,7 @@ software:
 format:
   - images
   - Mathematica
+license: "CC-BY-NC-ND-3.0"
 num_objects: 150
 end_date: 2013-09
 accessible: false

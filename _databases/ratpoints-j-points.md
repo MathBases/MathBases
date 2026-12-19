@@ -10,6 +10,7 @@ msc:
   - "14G05"
   - "11G30"
 kind: tool
+license: "LGPL-2.1-or-later"
 license_note: "j-points is under GPL-2.0-or-later."
 code_location: "https://github.com/MichaelStollBayreuth/ratpoints"
 version: "3.2.0"

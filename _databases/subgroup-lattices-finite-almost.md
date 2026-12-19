@@ -43,7 +43,6 @@ badges:
 - completeness_guarantee
 - provenance
 - collaborative
----
 badge_evidence:
   citable: "The atlas asks users to cite Connor and Leemans, 'An atlas of subgroup lattices of finite almost simple groups', arXiv:1306.4820. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"
   has_license: "States lattices are free to use and distribute provided the paper is cited. https://web.archive.org/web/20260714214319/https://leemans.dimitri.web.ulb.be/atlaslat/"

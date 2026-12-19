@@ -46,7 +46,6 @@ badges:
 - completeness_guarantee2
 - provenance2
 - data_validation
----
 badge_evidence:
   downloadable: "Magma text files for every listed length and class (split by length, type and minimum weight). https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"
   cas_connection: "The page states the data files are in Magma format (each file assigns a list of LinearCode objects) and gives Magma load times for length 36. https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"

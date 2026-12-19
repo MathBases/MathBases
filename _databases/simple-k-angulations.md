@@ -23,6 +23,7 @@ msc:
 - "05C10"
 - "05C30"
 license: "none"
+accessible: false
 mirrors:
 - "https://web.archive.org/web/20210228073607/http://jooyandeh.com/Combinatorics/Data/K-Angulations.aspx"
 date_added: 2023-12-06

@@ -5,6 +5,18 @@ authors:
 id: atlas-graphs
 location: https://zbmath.org/?q=an%3A1080.05001
 num_objects: 10000
+citation:
+  - key: read2005atlas
+    type: book
+    authors:
+      - family-names: Read
+        given-names: Ronald C.
+      - family-names: Wilson
+        given-names: Robin J.
+    title: "An Atlas of Graphs"
+    publisher: "Oxford University Press"
+    year: 2005
+    isbn: 978-0-19-852650-6
 references:
 - isbn: 0198526504
 area:

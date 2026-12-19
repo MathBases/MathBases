@@ -53,7 +53,8 @@ transversals intersect in unusual ways). The files, all but the last two in Wanl
 
 - Latin squares without transversals of orders 2, 4, 6 and 8, and confirmed bachelor squares of orders
   up to 9;
-- squares with the fewest transversals (odd orders 3 to 11) and the fewest disjoint transversals;
+- squares with the fewest known transversals (odd orders 3 to 11; the order-11 square with 778 is the
+  fewest among those checked and may not be minimal) and the fewest disjoint transversals;
 - squares with the most transversals for orders 3 to 20 (provisional for orders 10 and above, with the
   counts, up to 697292390400 for order 20);
 - squares in which every set of disjoint transversals extends to a 1-partition, and squares with a

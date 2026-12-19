@@ -22,8 +22,8 @@ accessible: false
 mirrors:
   - "https://web.archive.org/web/20231114060437/http://www.desy.de/~westphal/GV_CICY_webpage/GVInvariants.html"
 last_checked: 2026-12-17
-completeness: "Gopakumar-Vafa invariants up to degree 10 for all non-product favourable CICY threefolds, grouped by h^{1,1} = 1, ..., 9."
-short_description: "Gopakumar-Vafa invariants up to degree 10 of all non-product favourable complete intersection Calabi-Yau threefolds, as zip files by h^{1,1}."
+completeness: "Genus-zero Gopakumar-Vafa invariants of total degree (sum of the multidegree components) at most 10 for all non-product favourable CICY threefolds with h^{1,1} <= 9, grouped by h^{1,1}."
+short_description: "Genus-zero Gopakumar-Vafa invariants up to total degree 10 of the non-product favourable complete intersection Calabi-Yau threefolds with h^{1,1} <= 9, as zip files by h^{1,1}."
 authors:
   - name: Federico Carta
     orcid: "https://orcid.org/0000-0002-3131-5457"
@@ -55,12 +55,12 @@ badges:
   - provenance
 ---
 
-Gopakumar-Vafa invariants up to degree 10 for all non-product favourable complete intersection Calabi-Yau (CICY)
-threefolds, offered as one zip file for each value of h^{1,1} from 1 to 9. Files for each CICY are named by the number
+Genus-zero Gopakumar-Vafa invariants, with total degree (the sum of the multidegree components) at most 10, for
+all non-product favourable complete intersection Calabi-Yau (CICY) threefolds with h^{1,1} <= 9, offered as one zip file for each value of h^{1,1} from 1 to 9. Files for each CICY are named by the number
 given to it in the CICY list of arXiv:1708.07907. The computation, based on the methods of hep-th/9308122 and
 hep-th/9406055, is described in arXiv:2101.07272.
 
-A second part lists redundancies among CICYs (manifolds isomorphic by Wall's theorem): a Mathematica notebook holds
+A second part lists redundancies among CICYs (manifolds diffeomorphic as real manifolds by Wall's theorem): a Mathematica notebook holds
 transformation matrices for a subset of them, from which the rest can be obtained by multiplication.
 
 The DESY page no longer responds. The Wayback Machine holds the page and some of the zip files (h^{1,1} = 1, 2 and 6 to

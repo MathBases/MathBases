@@ -20,7 +20,7 @@ related:
   - id: lmfdb
     relation: part of
 last_checked: 2026-12-19
-short_description: "All 238,764,310 elliptic curves over Q of naive height up to 2.7·10^10, with conductor, torsion, Tamagawa product, 2-Selmer rank, root number and rank."
+short_description: "All 238,764,310 elliptic curves over Q of naive height up to 2.7·10^10, with conductor, torsion, Tamagawa product, 2-Selmer rank, root number and rank (for about 19% of curves the rank assumes GRH, BSD or the parity conjecture)."
 authors:
   - name: Jennifer S. Balakrishnan
     homepage: "https://math.bu.edu/people/jbala/"
@@ -66,5 +66,7 @@ form for fetching any one of them. Each line describes one curve with |-separate
 height, a-invariants of the reduced minimal model, the Weierstrass parameters, conductor, Tamagawa
 product, torsion structure, 2-Selmer rank, root number, an analytic rank upper bound and its
 parameter, mwrank bounds and timing, an occasional Magma rank, the rank, and a CM flag. The LMFDB page
-documents each column, and a column that was not computed is left empty. The paper's own page
+documents each column, and a column that was not computed is left empty. Some recorded ranks depend on
+GRH, BSD or the parity conjecture; the paper proves the rank unconditionally for at least 192,850,627
+curves (about 80.77%). The paper's own page
 (wstein.org) pointed to a Box folder, which no longer resolves.

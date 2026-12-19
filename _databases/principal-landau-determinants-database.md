@@ -16,7 +16,8 @@ software:
   - Julia
 format:
   - plain text
-license: "none"
+license: CC-BY-4.0
+license_note: "CC BY 4.0 covers the project page content and data; the code is under the MIT License."
 num_objects: 114
 size: 515293
 is_compressed: true
@@ -51,6 +52,7 @@ tags:
 badges:
   - downloadable2
   - has_code
+  - has_license2
   - content_documentation2
   - schema
   - provenance3

@@ -40,6 +40,6 @@ the number of solutions), the N-queens problem (queens to N = 26, superqueens to
 and whist tournament schedules.
 
 Graph theory and number theory pages tabulate the number of set partitions, rooted and free trees,
-binary trees and unlabeled graphs by vertices and edges, and report searches for Euler bricks (none with
-odd side up to 3.0e12), Ramanujan taxicab numbers, and counterexamples to Beal's conjecture (none up
+binary trees and unlabeled graphs by vertices and edges, and report searches for perfect cuboids (Euler bricks with
+an integral space diagonal; none with odd side up to 3.0e12), Ramanujan taxicab numbers, and counterexamples to Beal's conjecture (none up
 to C^z = 1.0e28). Many pages describe the algorithm used.

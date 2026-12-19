@@ -13,7 +13,7 @@ kind: dataset # OPTIONAL, one of dataset, collection, record table, knowledge ba
 compiled_by: computed # ENCOURAGED, computed, curated or community (may be a list); see _data/facets.yml
 audience: # OPTIONAL, any of research, education, recreational (defaults to research)
   - research
-access: # OPTIONAL, any of search, download, API, PDF; search is also inferred from `searchable`, download from the `downloadable2` and `downloadable3` badges
+access: # OPTIONAL, any of search, download, API, PDF, book (a printed book, with location a catalogue record); search is also inferred from `searchable`, download from the `downloadable2` and `downloadable3` badges
   - download
 software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, SageMath, ...); see _data/facets.yml
   - GAP

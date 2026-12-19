@@ -50,6 +50,7 @@ classes: index-page
             {%- assign successor = p.related | where: "relation", "superseded by" | first -%}
             {%- if p.accessible == false -%}{%- assign status = "offline" -%}
             {%- elsif successor -%}{%- assign status = "superseded" -%}
+            {%- elsif p.access contains "book" -%}{%- assign status = "print" -%}
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
             {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
@@ -67,7 +68,11 @@ classes: index-page
                     {%- else -%}
                     <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
+                        {%- if p.access contains "book" %}
+                        <i class="fas fa-book-open" title="Printed book: links to a catalogue record" aria-hidden="true"></i><span class="sr-only"> (printed book)</span>
+                        {%- else %}
                         <i class="fas fa-external-link-alt"></i>
+                        {%- endif %}
                     </a>
                     {%- endif -%}
                     {%- if p.kind and p.kind != "dataset" %} <span class="kind-badge">{{ p.kind }}</span>{% endif -%}

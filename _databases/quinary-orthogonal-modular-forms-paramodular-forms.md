@@ -67,8 +67,9 @@ badges:
 Tables of paramodular forms of degree two computed through orthogonal modular forms on quinary
 lattices, generated with the programs omf5 and quinary. For weight (3,0) and level N < 1000 there
 are single rows of Hecke matrices T(p,1) for p < 100, full Hecke matrices for p < 10, and Hecke
-eigensystems with eigenvalues of T(p,1) and T(p,2) for p < 100, split by Atkin-Lehner space. A
-second set gives eigenvalues for p < 200 for 7,586 forms. Further folders hold eigensystems of
+eigensystems with eigenvalues of T(p,1) for p < 100 and of T(p,2) for p <= 7, split by Atkin-Lehner
+space. A second set gives eigenvalues of T(p,1) for p < 200 and of T(p,2) for p <= 13 for 7,586 forms;
+larger bounds appear only in selected extended records. Further folders hold eigensystems of
 weights (4,0), (3,2) and (4,2) for all levels 2 <= N <= 150, and raw omf5 output at larger primes.
 
 Each eigensystem record gives the automorphic type (F, P, Y, G or old), the Hecke field, a Z-basis

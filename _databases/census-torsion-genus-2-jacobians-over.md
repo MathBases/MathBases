@@ -28,7 +28,7 @@ completeness: >
   Records every finite abelian group known to occur as the rational torsion subgroup of a genus 2
   Jacobian over Q, with the known curve of smallest conductor for each group in each of three classes;
   no claim that the list of groups is complete.
-short_description: "A census of the finite abelian groups known to occur as rational torsion of genus 2 Jacobians over Q, with a Magma-certified curve of smallest conductor for each group in each simplicity class."
+short_description: "A census of the finite abelian groups known to occur as rational torsion of genus 2 Jacobians over Q, with the known curve of smallest conductor, Magma-certified, for each group in each simplicity class."
 authors:
   - name: Filip Najman
     homepage: "https://web.math.pmf.unizg.hr/~fnajman/"

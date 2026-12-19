@@ -25,7 +25,7 @@ related:
 last_checked: 2026-12-19
 completeness: >
   Each list is stated to contain all genera of its kind: binary rational forms with class number one or
-  two (complete assuming GRH), quadratic lattices of rank 3 to 16 and hermitian lattices of rank 2 to 9
+  two (complete assuming GRH), similarity classes of genera of quadratic lattices of rank 3 to 16 and of hermitian lattices of rank 2 to 9
   over number fields with class number one or two (rank 2 hermitian only over imaginary quadratic
   fields), unary quaternionic hermitian lattices, one-class genera of maximal integral lattices of rank at
   least 3, and unimodular lattices of rank at least 3 over fields other than Q with mass at most 1/2.
@@ -57,9 +57,9 @@ Lists accompanying Markus Kirschmer's Habilitation, as Magma-readable text files
 for number fields, elements, diagonal forms and modules:
 
 - discriminants of imaginary quadratic orders whose binary forms have proper class number 1, 2 or 3;
-- representatives of all genera of definite quadratic lattices over number fields of rank 3 to 16 with
+- representatives of the similarity classes of all genera of definite quadratic lattices over number fields of rank 3 to 16 with
   class number one or two;
-- representatives of all genera of definite hermitian lattices of rank 2 to 9 with class number one or two;
+- representatives of the similarity classes of all genera of definite hermitian lattices of rank 2 to 9 with class number one or two;
 - the definite quaternion algebras admitting unary lattices of class number one or two (higher ranks are
   given in the Habilitation by genus symbols);
 - all one-class genera of maximal integral lattices of rank at least 3;

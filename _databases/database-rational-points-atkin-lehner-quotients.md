@@ -22,9 +22,9 @@ version: "2"
 start_date: 2022
 last_checked: 2026-12-19
 completeness: >
-  Atkin-Lehner quotients of the Shimura curves X_0(D,N) that are geometrically hyperelliptic, with their
+  Atkin-Lehner quotients of the geometrically hyperelliptic Shimura curves X_0(D,N), with their
   rational points when finite.
-short_description: "Magma files with defining equations of the geometrically hyperelliptic Atkin-Lehner quotients of Shimura curves X_0(D,N), their maps from the top curve, and their rational points when finite."
+short_description: "Magma files with defining equations of the Atkin-Lehner quotients of geometrically hyperelliptic Shimura curves X_0(D,N), their maps from the top curve, and their rational points when finite."
 authors:
   - name: Oana Padurariu
     homepage: "https://sites.google.com/view/oanapadurariu/home"

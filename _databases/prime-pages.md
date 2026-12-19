@@ -19,6 +19,7 @@ msc:
 - "11A41"
 - "11Y11"
 license: "GPL-3.0"
+license_note: "Excludes individual contributions and works derived solely from them, whose rights stay with their authors (https://t5k.org/primes/includes/copyright.php)."
 start_date: 1994
 searchable: true
 short_description: Records for primes of different types

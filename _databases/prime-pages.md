@@ -18,6 +18,7 @@ title: The PrimePages
 msc:
 - "11A41"
 - "11Y11"
+license: "GPL-3.0"
 start_date: 1994
 searchable: true
 short_description: Records for primes of different types

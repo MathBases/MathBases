@@ -5,8 +5,7 @@ authors:
 - name: Hans-Gert Gräbe, Albert Heinle and others
 code_location: https://github.com/symbolicdata/
 title: The SymbolicData Project
-license: other
-license_note: "GNU Public License (version not stated)"
+license: GPL
 start_date: 1998
 end_date: 2018
 area:

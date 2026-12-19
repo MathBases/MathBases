@@ -10,6 +10,8 @@ msc:
   - "57"
 kind: knowledge base
 compiled_by: community
+license: "GFDL-1.3"
+license_note: "The site states GFDL 1.3; one page also says contributions are released into the public domain."
 last_checked: 2026-12-18
 short_description: "A wiki on manifolds, their constructions, invariants, theory, definitions, open problems and history, whose refereed pages are published in the Bulletin of the Manifold Atlas."
 authors:

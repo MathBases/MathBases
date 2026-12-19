@@ -255,30 +255,29 @@ module CompanionPapers
   end
 
   # The lines of the companion_papers block in the front matter `fm`, as [start, stop).
+  # [start, stop, flow]: a flow list, on the header line or below it, ends where the
+  # parser says, past nested lists and quoted brackets.
   def block_range(lines)
     start = lines.index { |l| l.match?(/\Acompanion_papers:/) } or return nil
-    # A flow list ends where the parser says, past nested lists and quoted brackets.
-    if lines[start].sub(/\Acompanion_papers:/, '').strip.start_with?('[')
-      pairs = Psych.parse(lines.join).root.children.each_slice(2)
-      value = pairs.find { |k, _| k.is_a?(Psych::Nodes::Scalar) && k.value == 'companion_papers' }&.last
-      return [start, value.end_line + 1] if value
-    end
+    pairs = Psych.parse(lines.join).root.children.each_slice(2)
+    value = pairs.find { |k, _| k.is_a?(Psych::Nodes::Scalar) && k.value == 'companion_papers' }&.last
+    return [start, value.end_line + 1, true] if value.is_a?(Psych::Nodes::Sequence) && value.style == Psych::Nodes::Sequence::FLOW
+
     stop = start + 1
     # A comment at column 0 does not end a YAML list.
     stop += 1 while stop < lines.size && (lines[stop].match?(/\A[ \t#-]/) || lines[stop].strip.empty?)
     stop -= 1 while stop > start + 1 && (lines[stop - 1].strip.empty? || lines[stop - 1].start_with?('#'))
-    [start, stop]
+    [start, stop, false]
   end
 
   # The front matter with the companion_papers block rewritten: each bare identifier
   # in `filled` becomes its record, everything else keeps its text.
   def rewrite(fm, filled)
     lines = fm.lines
-    start, stop = block_range(lines)
+    start, stop, flow = block_range(lines)
     head = lines[start].chomp
-    inline = head.sub(/\Acompanion_papers:/, '').sub(/\s+#.*\z/, '').strip
     out = ["companion_papers:#{head[/\s+#.*\z/]}\n"]
-    if inline.empty?
+    unless flow
       body = lines[(start + 1)...stop]
       indent = body.find { |l| l.match?(/\A\s*- /) }&.[](/\A */)&.size || 2
       chunks = []
@@ -390,9 +389,16 @@ module CompanionPapers
       end
       next if filled.empty?
 
-      fm = rewrite(m[2], filled)
-      expected = data.merge('companion_papers' => data['companion_papers'].map { |p| filled.fetch(p, p) })
-      raise "#{path}: rewriting companion_papers changed something else" unless load(fm) == expected
+      begin
+        fm = rewrite(m[2], filled)
+        expected = data.merge('companion_papers' => data['companion_papers'].map { |p| filled.fetch(p, p) })
+        raise 'rewriting companion_papers changed something else' unless load(fm) == expected
+      rescue StandardError => e
+        # Leave this entry for a person rather than stop the run.
+        failed.concat(filled.keys)
+        warn "fill_companion_papers: #{File.basename(path)}: #{e.message}"
+        next
+      end
 
       File.write(path, m.pre_match + m[1] + fm + m[3] + m.post_match)
       filled_count += filled.size

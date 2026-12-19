@@ -113,6 +113,14 @@ class FillCompanionPapersTest < Minitest::Test
     assert_equal ['algebra'], YAML.safe_load(out)['area']
   end
 
+  def test_rewrite_flow_list_below_commented_header
+    fm = %(companion_papers: # Papers\n  ["0807.0468", "1405.2695"]\narea: [algebra]\n)
+    out = CP.rewrite(fm, '1405.2695' => { 'key' => 'b2014', 'arxiv' => '1405.2695' })
+    assert_equal ['0807.0468', { 'key' => 'b2014', 'arxiv' => '1405.2695' }], YAML.safe_load(out)['companion_papers']
+    assert out.start_with?("companion_papers: # Papers\n")
+    assert_equal ['algebra'], YAML.safe_load(out)['area']
+  end
+
   def test_rewrite_flow_list
     out = CP.rewrite(%(companion_papers: ["10.1/a", "2401.00001"]\nid: x\n), { '2401.00001' => { 'key' => 'k2024', 'arxiv' => '2401.00001' } })
     assert_equal ['10.1/a', { 'key' => 'k2024', 'arxiv' => '2401.00001' }], YAML.safe_load(out)['companion_papers']

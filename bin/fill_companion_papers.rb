@@ -257,10 +257,11 @@ module CompanionPapers
   # The lines of the companion_papers block in the front matter `fm`, as [start, stop).
   def block_range(lines)
     start = lines.index { |l| l.match?(/\Acompanion_papers:/) } or return nil
-    # A flow list runs to its closing bracket, which may be on a later line.
+    # A flow list ends where the parser says, past nested lists and quoted brackets.
     if lines[start].sub(/\Acompanion_papers:/, '').strip.start_with?('[')
-      close = (start...lines.size).find { |i| lines[i].sub(/\s#.*/, '').include?(']') }
-      return [start, close + 1] if close
+      pairs = Psych.parse(lines.join).root.children.each_slice(2)
+      value = pairs.find { |k, _| k.is_a?(Psych::Nodes::Scalar) && k.value == 'companion_papers' }&.last
+      return [start, value.end_line + 1] if value
     end
     stop = start + 1
     # A comment at column 0 does not end a YAML list.

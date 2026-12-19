@@ -98,6 +98,21 @@ class FillCompanionPapersTest < Minitest::Test
     assert_equal ['algebra'], YAML.safe_load(out)['area']
   end
 
+  def test_rewrite_multiline_flow_list_with_nested_record
+    fm = <<~YAML
+      companion_papers: [
+        {key: e2008, type: article, authors: [{family-names: Doe}], title: "A [b]", year: 2008, arxiv: "0807.0468"},
+        "1405.2695"
+      ]
+      area: [algebra]
+    YAML
+    out = CP.rewrite(fm, '1405.2695' => { 'key' => 'b2014', 'arxiv' => '1405.2695' })
+    papers = YAML.safe_load(out)['companion_papers']
+    assert_equal ['e2008', 'b2014'], papers.map { |p| p['key'] }
+    assert_equal 'A [b]', papers[0]['title']
+    assert_equal ['algebra'], YAML.safe_load(out)['area']
+  end
+
   def test_rewrite_flow_list
     out = CP.rewrite(%(companion_papers: ["10.1/a", "2401.00001"]\nid: x\n), { '2401.00001' => { 'key' => 'k2024', 'arxiv' => '2401.00001' } })
     assert_equal ['10.1/a', { 'key' => 'k2024', 'arxiv' => '2401.00001' }], YAML.safe_load(out)['companion_papers']

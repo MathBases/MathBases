@@ -34,6 +34,12 @@ badges:
 - completeness_guarantee
 - provenance2
 - collaborative2
+badge_evidence:
+  content_documentation: "Defines E_q(n,d), the largest size of a code under the edit metric, and explains fixed- versus variable-length codes. https://web.archive.org/web/20250929194817/https://www.cosc.brocku.ca/~houghten/edit.html"
+  schema: "Tables are indexed by length n and distance d, and exact values are marked apart from bounds. https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
+  completeness_guarantee: "The n and d ranges are given for each alphabet, with values not known exactly shown as bounds. https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
+  provenance: "Tables cite the original report and credit each later change, e.g. E2(9,3)=34 (Houghten 2005) and von Bromssen 2024. https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
+  collaborative: "Invites improved values by email and credits outside contributors, e.g. P. von Bromssen (2024). https://web.archive.org/web/2025/https://www.cosc.brocku.ca/~houghten/binaryedit.html"
 ---
 
 Edit-metric codes are designed to correct not only substitution errors, but also insertion and deletion errors. These are useful in biological applications.  The database gives bounds on the number of optimal edit codes with given length and edit distance.

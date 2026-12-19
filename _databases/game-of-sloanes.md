@@ -52,6 +52,18 @@ badges:
 - provenance3
 - data_validation
 - collaborative3
+badge_evidence:
+  citable: "README asks users to cite Game of Sloanes, crediting Jasper, King and Mixon, and the JKM19 paper. https://github.com/gnikylime/GameofSloanes"
+  has_labels: "Packings are identified by d and n, and the dxn_init.txt file-naming convention is explained in the README. https://github.com/gnikylime/GameofSloanes"
+  downloadable: "All packings as plain-text files in the public repository, format documented (2dn reals, real parts then imaginary parts). https://github.com/gnikylime/GameofSloanes"
+  has_license: "README states CC-BY-4.0. https://github.com/gnikylime/GameofSloanes"
+  has_code: "MATLAB and Mathematica tools are public in the repo; there is no license file. https://github.com/gnikylime/GameofSloanes/tree/master/MatlabTools"
+  content_documentation: "Defines coherence, Grassmannian frames and each lower bound used (Welch-Rankin, orthoplex, Levenstein, Bukh-Cox). https://github.com/gnikylime/GameofSloanes"
+  schema: "File layout and leaderboard columns are described. https://github.com/gnikylime/GameofSloanes"
+  completeness_guarantee: "Scope 2<=d<=7, d+2<=n<=49 plus sporadic cases; entries known to be provably or conjecturally optimal are marked, and the rest are unmarked. https://github.com/gnikylime/GameofSloanes"
+  provenance: "Every packing carries a creator code (including AUTO and oai derivations), with a legend. https://github.com/gnikylime/GameofSloanes"
+  data_validation: "Each entry shows the best lower bound beside the coherence; the acceptance threshold is 8 decimal places. https://github.com/gnikylime/GameofSloanes"
+  collaborative: "Documented PR submission route with an explicit acceptance criterion, and creators credited per packing. https://github.com/gnikylime/GameofSloanes"
 ---
 
 A game to find putatively optimal packings in complex projective space with the goal of proving optimality of as many packings as possible.

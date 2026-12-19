@@ -43,6 +43,10 @@ tags:
 - "layer groups"
 - "Brillouin zones"
 - "MAGNDATA"
+badge_evidence:
+  citable: "How-to-cite page asks users to cite the three Aroyo et al. articles describing the Bilbao Crystallographic Server, with DOIs. https://www.cryst.ehu.eus/wiki/index.php/How_to_cite_the_Bilbao_Crystallographic_Server"
+  content_documentation: "Home page describes the server's databases and programs and their crystallographic purpose. https://www.cryst.ehu.eus/"
+  collaborative: "Home page asks for comments to be mailed to the server's administrator address. https://www.cryst.ehu.eus/"
 ---
 
 Initiated in 1997, at the Materials Laboratory of the University of the Basque Country, Spain, the Bilbao Crystallographic Server has since been offering its crystallographic and solid state programs and utilities, free of charge.

@@ -61,6 +61,18 @@ badges:
 - provenance2
 - data_validation
 - collaborative
+badge_evidence:
+  citable: "Names the paper to cite for each dataset (e.g. Burton, 'The next 350 million knots', SoCG 2020). https://regina-normal.github.io/data.html"
+  has_labels: "The data page explains the knot naming scheme c[an][tsh]_k and the virtual knot names such as v6_97. https://regina-normal.github.io/data.html"
+  downloadable: "Knot tables as bzip2 CSV files partitioned by crossing number and class; census .rga files downloadable. https://regina-normal.github.io/data.html"
+  cas_connection: "Data files open directly in Regina, whose Python module rebuilds knots via Link.fromKnotSig() and loads the census triangulations as objects. https://regina-normal.github.io/data.html"
+  has_code: "Regina, used to tabulate the knot and census data, is GPL-licensed on public GitHub. https://github.com/regina-normal/regina"
+  content_documentation: "The data page describes each table precisely, with equivalence conventions (reflections, reversals) and references to the defining papers. https://regina-normal.github.io/data.html"
+  schema: "The data page lists each CSV field (name, knot_sig, dt_code, dt_name, structure, genus) with its meaning and the tables where it is absent. https://regina-normal.github.io/data.html"
+  completeness_guarantee: "The data page states exact regions: all prime knots up to 19 crossings, virtual knots up to 6 crossings, minimal triangulations up to 10 or 11 tetrahedra. https://regina-normal.github.io/data.html"
+  provenance: "The data page gives the origin of each census file (tabulated by Burton, by Hodgson and Weeks, and others), and each file opens with its source. https://regina-normal.github.io/data.html"
+  data_validation: "The data page says distinctness and hyperbolicity are proven by exact computation, sorting uses approximate volumes, and notes a duplicate in Green's tables. https://regina-normal.github.io/data.html"
+  collaborative: "Regina's public GitHub repository has an issue tracker for reporting problems. https://github.com/regina-normal/regina/issues"
 ---
 
 Supporting data for Regina, an open source package for low-dimensional topology.  In particular, it includes

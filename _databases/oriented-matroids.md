@@ -30,6 +30,10 @@ badges:
 - content_documentation
 - completeness_guarantee
 - provenance
+badge_evidence:
+  content_documentation: "The site explains oriented matroids, point configurations and hyperplane arrangements, has a glossary and links Finschi's thesis. https://finschi.com/math/om/"
+  completeness_guarantee: "The catalog's table of counts by rank and number of elements marks which cases are still unknown. https://finschi.com/math/om/?p=catom"
+  provenance: "Home page says the catalog was generated with Finschi's code (thesis) and the 9-element rank-4 uniform classes were computed by Moriyama. https://finschi.com/math/om/"
 ---
 
 Objects in discrete geometry and their abstraction in terms of oriented matroids.  Includes a catalog of oriented matroids, of point configurations, of hyperplane arrangements and a small glossary.

@@ -41,6 +41,12 @@ badges:
 - schema2
 - completeness_guarantee
 - provenance
+badge_evidence:
+  downloadable: "All listed pairs in two CSV files, oddhts.csv and quadpolyhts.csv. https://rlbenedetto.people.amherst.edu/quadpolydata/"
+  content_documentation: "Defines the family z^2-c, the canonical height h_c(z), the height ratio to h(c), with a worked example. https://rlbenedetto.people.amherst.edu/quadpolydata/"
+  schema: "Line format c,z,h_c(z),h_c(z)/h(c) is documented with types and an interpreted sample entry. https://rlbenedetto.people.amherst.edu/quadpolydata/"
+  completeness_guarantee: "Scope stated: c in (-10,-3/4), denominator n^2 with 1<n<60061, height ratio below about 0.037. https://rlbenedetto.people.amherst.edu/quadpolydata/"
+  provenance: "Identifies the 2011 REU computation that produced the data. https://rlbenedetto.people.amherst.edu/quadpolydata/"
 ---
 
 Computes the set of non-pre-periodic, small height points for polynomials of the form z^2 - c with c between -10 and -3/4 with denominator n^2 for 1 < n < 60061.

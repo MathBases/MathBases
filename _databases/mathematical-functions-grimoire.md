@@ -41,6 +41,14 @@ badges:
 - content_documentation2
 - schema
 - collaborative
+badge_evidence:
+  has_labels: "Entries have 6-hex-digit IDs with entry/<id>/ URLs, explained on the front page. https://fungrim.org/"
+  downloadable: "All entries are in the public repository as Python source files. https://github.com/fredrik-johansson/fungrim"
+  has_license: "MIT license stated on the site and every entry page, permitting open reuse. https://github.com/fredrik-johansson/fungrim/blob/master/LICENSE"
+  has_code: "Public GitHub repository under the MIT license, with build instructions. https://github.com/fredrik-johansson/fungrim"
+  content_documentation: "Each entry links every symbol to a definitions table and states the assumptions of its formula. https://fungrim.org/entry/9ee8bc/"
+  schema: "Entry components (ID, formula, assumptions, symbols, source expression) are identified. https://fungrim.org/entry/9ee8bc/"
+  collaborative: "GitHub issue tracker and pull requests are open. https://github.com/fredrik-johansson/fungrim/issues"
 ---
 
 The Mathematical Functions Grimoire (Fungrim) is an open source library of formulas and data for special functions.

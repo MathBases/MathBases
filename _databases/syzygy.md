@@ -51,6 +51,13 @@ badges:
 - completeness_guarantee
 - provenance
 - data_validation
+badge_evidence:
+  cas_connection: "Authors' SchurVeronese package (ships with Macaulay2) returns Betti tallies and Schur data as M2 objects. https://macaulay2.com/doc/Macaulay2/share/doc/Macaulay2/SchurVeronese/html/index.html"
+  has_license: "Site licensed CC BY 3.0 Unported. https://syzygydata.com/about"
+  content_documentation: "Background and Approach pages define Koszul cohomology, Betti tables, multigraded and Schur decompositions. https://syzygydata.com/background"
+  completeness_guarantee: "Per-(d,b) status colouring (complete / in progress / known errors) and the relevant range are stated. https://syzygydata.com/p2"
+  provenance: "Numerical method (LU ranks of multigraded strands, HTC) described with paper reference. https://syzygydata.com/approach"
+  data_validation: "'Verifications' section records agreement with symbolic computations for d<=4 and other checks, and notes numerical rounding risk. https://syzygydata.com/p2"
 ---
 
 The goal of this project is to use numerical linear algebra and high throughput, distributed computing to systematically gather new examples of Betti tables of Veronese embeddings of Pn.

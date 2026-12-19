@@ -47,6 +47,14 @@ badges:
 - completeness_guarantee2
 - provenance2
 - collaborative
+badge_evidence:
+  downloadable: "The full database is a single downloadable SQLite file (445 MB). https://data.discretezoo.xyz/discretezoo.db"
+  cas_connection: "The Sage package imports the db and provides graph objects, with install notes and a wiki of examples. https://github.com/discretezoo/DiscreteZOO-sage"
+  has_code: "Interface and computation code are public on GitHub; only some repos carry a license (Computations is MIT). https://github.com/discretezoo"
+  content_documentation: "The README explains the collection's purpose and contents. https://github.com/discretezoo/DiscreteZOO-sage"
+  completeness_guarantee: "States exact complete ranges inherited from the source censuses (cubic VT up to 1280 vertices, cubic AT up to 2048, VT up to 31). https://github.com/discretezoo/DiscreteZOO-sage"
+  provenance: "Each sub-dataset is attributed to its source census (Potocnik-Spiga-Verret, Conder, Royle). https://github.com/discretezoo/DiscreteZOO-sage"
+  collaborative: "Public GitHub issue tracking; the Data repo has a contributions branch but no contribution instructions. https://github.com/discretezoo/Overview"
 ---
 
 A central repository of discrete objects with a website front-end and extensions for software packages like Sage.

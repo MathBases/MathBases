@@ -59,6 +59,20 @@ badges:
 - data_validation
 - archived2
 - collaborative
+badge_evidence:
+  citable: "A Zenodo concept DOI, with per-release DOIs made via GitHub integration, identifies the data. https://doi.org/10.5281/zenodo.593611"
+  versioned: "Dated tags (2015 to 2026-04-22) and release notes describing additions, corrections and relabellings. https://github.com/JohnCremona/ecdata/blob/master/docs/release_notes.md"
+  has_labels: "The Cremona label scheme (conductor, class code, curve number) and its 2005 change are explained. https://johncremona.github.io/ecdata/"
+  downloadable: "All tables as plain-text files split by conductor range, with the field format documented in docs/file-format.txt. https://github.com/JohnCremona/ecdata/blob/master/docs/file-format.txt"
+  has_license: "Artistic License 2.0, which permits redistribution. https://github.com/JohnCremona/ecdata/blob/master/LICENSE"
+  has_code: "eclib (modular symbols) is in a public GPL GitHub repo; processing scripts are in ecdata/scripts. https://github.com/JohnCremona/eclib"
+  content_documentation: "Each table's invariants, conventions (optimal curve, Manin constant, labelling) and sample lines are explained. https://johncremona.github.io/ecdata/"
+  schema: "Field names and meanings are documented for every file type. https://github.com/JohnCremona/ecdata/blob/master/docs/file-format.txt"
+  completeness_guarantee: "All curves of conductor up to 500000, with conditional parts stated (optimality above 400000, the Galois image range checked). https://johncremona.github.io/ecdata/"
+  provenance: "Per-table sources and methods (eclib, Watkins, Sutherland, Rouse, Gonzalez-Jimenez and Najman, ...). https://johncremona.github.io/ecdata/"
+  data_validation: "Documents checks (generators verified, integral points compared with Magma V2.24-1, surjectivity checked for 37<p<80) and their limits. https://johncremona.github.io/ecdata/"
+  archived: "Releases are deposited on Zenodo via GitHub integration. https://doi.org/10.5281/zenodo.593611"
+  collaborative: "GitHub issues are open; release notes credit people who report errors. https://github.com/JohnCremona/ecdata/issues"
 ---
 
 Tables of all 3,064,705 elliptic curves over Q of conductor up to 500,000 (in 2,164,260 isogeny classes), giving for each curve its rank, generators, torsion, Hecke eigenvalues, isogeny matrices, BSD invariants and analytic order of Sha, modular parametrization degrees, integral points, optimality and Manin constants, images of mod-p and 2-adic Galois representations, and torsion growth in number fields. This data has been incorporated into the LMFDB, which provides a more sophisticated web interface for it.

@@ -47,3 +47,11 @@ badges:
 - provenance2
 - data_validation
 ---
+badge_evidence:
+  downloadable: "Magma text files for every listed length and class (split by length, type and minimum weight). https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"
+  cas_connection: "The page states the data files are in Magma format (each file assigns a list of LinearCode objects) and gives Magma load times for length 36. https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"
+  content_documentation: "Explains the families listed (type I/II, minimum weight, beta as the number of weight-4 words in the shadow). https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"
+  completeness_guarantee: "Binary page marks lengths 2-34 as 'all' with counts, and gives the partial classes at lengths 36-40 explicitly by type and minimum weight. https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"
+  provenance: "Each length range cites the classification paper it comes from (Pless, Conway-Pless-Sloane, Bilous, Harada-Munemasa, ...). https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"
+  data_validation: "Magma programs check inequivalence and the mass formula, with stated scope (lengths up to 34; length 40 Type II, minimum weight 8). https://www.math.is.tohoku.ac.jp/~mharada/research/codes/sd2.htm"
+---

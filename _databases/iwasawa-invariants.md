@@ -37,6 +37,15 @@ badges:
 - provenance
 - data_validation
 - archived
+badge_evidence:
+  has_labels: "Curves are labelled as in Cremona's tables, explained by reference. https://archive.math.arizona.edu/rpollack/Data/data.html"
+  downloadable: "Tables are downloadable as plain-text files (main table about 700 KB). https://archive.math.arizona.edu/rpollack/Data/curves1-5000"
+  content_documentation: "Explains the tables of mu, lambda and lambda_MW invariants of elliptic curves and their purpose. https://archive.math.arizona.edu/rpollack/Data/data.html"
+  schema: "Columns described, with conventions for supersingular (plus/minus rows), split multiplicative ('*') and additive (blank) primes. https://archive.math.arizona.edu/rpollack/Data/data.html"
+  completeness_guarantee: "Scope stated: Cremona curves for p=2..13, twists of conductor <=100, 37A for varying p; additive primes excluded. https://archive.math.arizona.edu/rpollack/Data/data.html"
+  provenance: "Computed with MAGMA on William Stein's cluster. https://archive.math.arizona.edu/rpollack/Data/data.html"
+  data_validation: "Documents limitations: higher-order zeros not detected, rank and lambda_MW are lower bounds, rank 2 listed as rank 1, known bugs. https://archive.math.arizona.edu/rpollack/Data/data.html"
+  archived: "A copy of the page and data files is hosted at the University of Arizona, independent of the BU site. https://archive.math.arizona.edu/rpollack/Data/data.html"
 ---
 
 Tables of the p-adic Iwasawa invariants mu, lambda, and Mordell-Weil lambda for elliptic curves over Q of conductor 1-5000 (in Cremona's labeling) at each prime p in {2, 3, 5, 7, 11, 13}, computed with MAGMA. Supplementary tables cover quadratic twists of curves of conductor up to 100 and the curve 37A as p varies.

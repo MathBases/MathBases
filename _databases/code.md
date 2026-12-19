@@ -44,6 +44,14 @@ badges:
 - completeness_guarantee
 - provenance3
 - collaborative2
+badge_evidence:
+  citable: "'How to cite' page with a recommended citation and BibTeX (author, title, URL). http://www.codetables.de/citation.php"
+  has_labels: "Entries are identified by parameters [n,k]_q, and each resolves to a query URL showing bounds and construction. http://www.codetables.de/BKLC/BKLC.php?q=2&n=20&k=8"
+  cas_connection: "The codes are realised as MAGMA's code database, with functions for creating and accessing them credited on the acknowledgments page. http://www.codetables.de/acknowledgments.html"
+  content_documentation: "Explains the tables of bounds on minimum distance for linear, quantum and EA-quantum codes. http://www.codetables.de/"
+  completeness_guarantee: "Parameter ranges are stated per field (GF(q) for q<=9, n up to 256/243/256/130/100/130/130). http://www.codetables.de/BKLC/index.html"
+  provenance: "Each record gives the explicit construction of the lower-bound code and the source of the upper bound. http://www.codetables.de/BKLC/BKLC.php?q=2&n=20&k=8"
+  collaborative: "Record pages ask for improving codes or errors by email; the acknowledgments page lists code contributors. http://www.codetables.de/acknowledgments.html"
 ---
 
 Bounds on the parameters of various types of codes: linear block codes, quantum error-correcting codes, entanglement-assisted quantum error-correcting codes.

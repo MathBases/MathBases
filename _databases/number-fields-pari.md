@@ -57,6 +57,16 @@ badges:
 - completeness_guarantee
 - provenance
 - data_validation
+badge_evidence:
+  versioned: "Package dated 2008-09-29; README erratum lists every correction relative to the original megrez tables. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  downloadable: "All tables per degree and signature plus a full tarball, in documented plain-text GP format. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/"
+  cas_connection: "README: readvec loads the tables in GP, Pol(V)/bnfinit give field objects; PARI >= 2.2.11 required. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  has_license: "All PARI packages are distributed under GPL v2 or later. https://pari.math.u-bordeaux.fr/packages.html"
+  content_documentation: "README defines each invariant: discriminant, polynomial, class number, class group in elementary-divisor form. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  schema: "README documents the 4-component record [disc, V, h, cyc], with types, meanings and sort order. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  completeness_guarantee: "README lists per-table discriminant bounds and field counts. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  provenance: "README: Bordeaux group tables of about 1995, repackaged by Belabas in 2007. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/README.txt"
+  data_validation: "Published GP check script recomputes disc/h/cyc via bnfinit (GRH) or bnfcertify; erratum documents fixed errors. https://pari.math.u-bordeaux.fr/pub/pari/packages/nftables/check"
 ---
 
 GP-format tables (one file per degree and signature, readable directly by PARI/GP) of number fields of degrees 2 through 7 within signature-dependent discriminant bounds, totalling 1,153,447 fields. Each entry records the discriminant, defining polynomial coefficients, class number and class group elementary divisors. This is a stripped-down, corrected version (with an explicit erratum list) of the tables computed by the Bordeaux computational number theory group around 1995, repackaged for the PARI group in 2007. These ranges are largely subsumed by the LMFDB global number field database.

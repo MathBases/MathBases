@@ -59,6 +59,17 @@ tags:
 - "numerical linear algebra"
 - "benchmark"
 - "graphs"
+badge_evidence:
+  citable: "How to Cite asks users of the Collection as a data set to cite Davis and Hu, 'The University of Florida Sparse Matrix Collection', ACM TOMS 2011. https://sparse.tamu.edu/about"
+  has_labels: "Matrices have numeric IDs and Group/Name, described in the site README, with record URLs such as /HB/1138_bus. https://sparse.tamu.edu/HB/1138_bus"
+  downloadable: "Every matrix downloadable in Matrix Market and Rutherford-Boeing (documented open formats) and MAT; the ssget tools iterate over the whole index. https://sparse.tamu.edu/HB/1138_bus"
+  has_api: "ssget (MATLAB/Java), ssgetpy, Julia and R interfaces are documented with examples. https://sparse.tamu.edu/interfaces"
+  has_license: "About states the matrices themselves are under the CC-BY 4.0 license. https://sparse.tamu.edu/about"
+  has_code: "db/ssdbgen.m computes norm, numerical rank, condition number and related fields from the singular values and writes them into the records; MIT. https://github.com/DrTimothyAldenDavis/suitesparse-matrix-collection-website/blob/master/db/ssdbgen.m"
+  content_documentation: "About explains the collection of sparse matrices from real applications and its purpose for benchmarking sparse algorithms. https://sparse.tamu.edu/about"
+  schema: "Each record page identifies its fields (ID, group, kind, dimensions, nonzeros, symmetry, rank, author, editor, date). https://sparse.tamu.edu/HB/1138_bus"
+  provenance: "Each matrix page records its author, editor, date, kind and descriptive title. https://sparse.tamu.edu/HB/1138_bus"
+  collaborative: "A submission form with instructions takes new matrices. https://sparse.tamu.edu/submit"
 ---
 
 A large and actively growing set of sparse matrices that arise in real applications. The Collection is widely used by the numerical linear algebra community for the development and performance evaluation of sparse matrix algorithms.

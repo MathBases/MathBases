@@ -46,6 +46,14 @@ badges:
 - completeness_guarantee
 - provenance2
 - collaborative
+badge_evidence:
+  versioned: "Main tables and appendices are published as dated snapshots ('Main Tables as of November 29, 2026'), with numbered update pages. https://homes.cerias.purdue.edu/~ssw/cun/"
+  has_labels: "Numbers are labelled base,exponent,sign (e.g. 2,651+) and new factors carry sequence numbers; notat.txt explains the notation. https://homes.cerias.purdue.edu/~ssw/cun/notat.txt"
+  downloadable: "The complete main tables, appendices and update pages are plain-text files linked from the project page. https://homes.cerias.purdue.edu/~ssw/cun/"
+  content_documentation: "The introduction explains the project's purpose and the numbers b^n±1 for the eight bases. https://homes.cerias.purdue.edu/~ssw/cun/intro.txt"
+  completeness_guarantee: "Each main table states its bounds (e.g. 'Factorizations of 2^n-1, n odd, n<1500'), and the 'first five holes' lists show what is unfactored. https://homes.cerias.purdue.edu/~ssw/cun/pmain1126a.txt"
+  provenance: "Each numbered update page (since 1981, archived under oldp/) records the finder and method of every new factor. https://homes.cerias.purdue.edu/~ssw/cun/page151.txt"
+  collaborative: "Home page offers e-mail to the maintainer, and who.txt asks factorers to send their plans and results. https://homes.cerias.purdue.edu/~ssw/cun/who.txt"
 ---
 
 Ongoing project to factor the integers of the form

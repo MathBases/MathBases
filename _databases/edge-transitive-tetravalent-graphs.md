@@ -45,11 +45,22 @@ badges:
 - versioned2
 - has_labels2
 - downloadable2
-- cas_connection2
+- cas_connection
 - content_documentation2
 - schema
 - completeness_guarantee2
 - provenance2
 - collaborative
+badge_evidence:
+  citable: "Asks users to cite the companion paper (arXiv:1608.04158), which names the authors. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  versioned: "Fourth edition; dated update notes record additions and corrections (a representation change and BC-graph fix in 2008, 512 vertices in 2014, BGCG constructions in 2016). https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  has_labels: "Tags C4[n,i] are committed: new graphs are appended, not renumbered; each tag links to its own page, e.g. N010/N010i002. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  downloadable: "The full census is one Magma-readable text file (28 MB), with a summary spreadsheet C4.xls. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
+  cas_connection: "The Magma file's header documents Census[n,i] as a triple of a Magma Graph, its name and its constructions. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
+  content_documentation: "The Glossary defines the families, constructions and invariants used in the Table. https://jan.ucc.nau.edu/~swilson/C4FullSite/Glossary.html"
+  schema: "The components of each census record (graph, primary name, constructions) are identified in the Magma file header. https://jan.ucc.nau.edu/~swilson/C4FullSite/FinalFull"
+  completeness_guarantee: "Up to 512 vertices, dart-transitive and half-arc-transitive graphs are complete (from Potocnik-Spiga-Verret); semisymmetric graphs are flagged as not known complete. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  provenance: "Sources are credited per category (PSV censuses, Conder, Orbanič and Potočnik map censuses), and Families lists every construction of each graph. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
+  collaborative: "The home page invites comments and contributions and gives email links for both authors. https://jan.ucc.nau.edu/~swilson/C4FullSite/index.html"
 ---
 

@@ -46,6 +46,18 @@ badges:
 - provenance
 - archived2
 - collaborative
+badge_evidence:
+  citable: "About gives BibTeX with concept DOI 10.5281/zenodo.21296892; v1.0.0 has version DOI 10.5281/zenodo.21296893; CITATION.cff in the repo. https://hyperkaehler.info/about"
+  versioned: "Archived release v1.0.0 (tag v1.0.0). https://zenodo.org/doi/10.5281/zenodo.21296892"
+  downloadable: "Hand-curated data as data.yml (YAML) in the public repository; derived invariants are generated at build time. https://github.com/pbelmans/hyperkaehler-info"
+  has_license: "CC-BY-4.0 LICENSE in the repo and CC BY 4.0 in the Zenodo metadata of the archived release. https://zenodo.org/doi/10.5281/zenodo.21296892"
+  has_code: "Build and derivation scripts are public in the CC-BY-4.0 GitHub repository. https://github.com/pbelmans/hyperkaehler-info"
+  content_documentation: "Invariant pages define each invariant with conventions (BBF form normalised via the Fujiki relation, signature, sign conventions). https://hyperkaehler.info/bbf"
+  schema: "Tables name their fields (lattice, Fujiki constant, discriminant, ...). https://hyperkaehler.info/bbf"
+  completeness_guarantee: "Scope is the known deformation types: K3, K3[n], Kum_n, OG6, OG10. https://hyperkaehler.info/"
+  provenance: "Home page cites the foundational papers (Beauville, O'Grady) for the known deformation types. https://hyperkaehler.info/"
+  archived: "Repository snapshot including the source data file data.yml is deposited on Zenodo with a DOI. https://zenodo.org/doi/10.5281/zenodo.21296892"
+  collaborative: "Asks for error reports via GitHub issues or email. https://hyperkaehler.info/about"
 ---
 
 Describes the known deformation types of compact hyperkähler (irreducible holomorphic symplectic) varieties — K3 surfaces, the two infinite families of K3^[n]- and Kum^n-type, and O'Grady's sporadic OG6 and OG10 types — with the focus on deformation-invariant properties. For each type it records Betti and Hodge numbers, Chern numbers, the Beauville-Bogomolov-Fujiki form, number of moduli, monodromy group, Riemann-Roch polynomial and an interactive Looijenga-Lunts-Verbitsky decomposition of the cohomology.

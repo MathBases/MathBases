@@ -71,7 +71,9 @@ A hyperelliptic variety is a quotient of a complex torus by a finite group actin
 translations. The site collects the classification of these varieties in dimensions 2, 3 and 4: the seven
 Bagnera-De Franchis types of bielliptic surfaces, the 17 holonomy groups of hyperelliptic threefolds and the 79
 hyperelliptic groups in dimension 4. For each holonomy group it lists the admissible tangent representations
-(511 in all, up to automorphisms of the group and Galois conjugation) with their invariants: Hodge diamond,
+(508 up to automorphisms of the group and Galois conjugation: 4 in dimension 2, 38 in dimension 3
+and 466 in dimension 4; the site has 511 entries because the 7 surface types share the 4 dimension-2
+representations) with their invariants: Hodge diamond,
 irregularity, order of the canonical bundle, number of moduli, polyvector fields, twisted Hodge numbers,
 Hochschild cohomology, and whether the derived category is indecomposable. Group pages give the character table
 and a presentation.

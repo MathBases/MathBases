@@ -90,8 +90,9 @@ which tests whether machine learning can recover geometric properties of a grade
 of its Hilbert series. Most of the data is synthetic: the README calls them "(fake) Hilbert Series",
 rational functions of the form a Hilbert series takes, with chosen parameters, expanded by a Mathematica
 notebook in the repository. The regression and classification datasets pair coefficient lists, of orders 0-100 and 1000-1009,
-with the parameters behind them; the binary-classification files are plain lists of coefficients (100 per
-series in `BC-fakeHS.txt`), labelled by which file they are in:
+with the parameters behind them; the binary-classification files are labelled by which file they are in. For the fake-versus-real task
+(`BC-fakeHS.txt`, `BC-realHS.txt`) each record is a flat list of 100 coefficients; for the palindromicity
+task each record has two coefficient blocks, low and high order:
 
 - `Regressor-HS.txt` and `Regressor-weights.txt`: series and their embedding weights;
 - `Classifier-HS.txt` and `Classifier-params.txt`: series with their dimension and Gorenstein index;

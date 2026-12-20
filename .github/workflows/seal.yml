@@ -1,0 +1,29 @@
+name: Seal of approval
+
+# pull_request_target runs the base branch's copy of this workflow and of
+# bin/check_seal.rb, so a PR cannot change the check that judges it. The PR's
+# files are only read through git, never run.
+on:
+  pull_request_target:
+
+permissions:
+  contents: read
+
+jobs:
+  seal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch the pull request
+        run: git fetch --no-tags origin "+refs/pull/${{ github.event.pull_request.number }}/head:refs/remotes/pr/head"
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - name: Only editors may add the seal
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: ruby bin/check_seal.rb "${{ github.event.pull_request.base.sha }}" pr/head "$AUTHOR"

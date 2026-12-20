@@ -2,7 +2,7 @@
 layout: plain
 ---
 <h1 class="smallcaps">Ideas for Mathematical DataBases</h1>
-<table class="display datatable">
+<table class="display datatable" data-order-columns="[1]">
   <thead>
     <tr>
       <th data-dt-order="disable">Info</th>
@@ -30,11 +30,6 @@ layout: plain
               {% if forloop.index0 != 0 %}, {% endif %} {{ t }}
             {%- endfor -%}
           {%- endif %}
-        </td>
-        <td>
-          {%- if idea.short_description -%}
-            {{ p.short_description }}
-          {%- endif -%}
         </td>
       </tr>
     {%- endfor -%}

@@ -1,5 +1,10 @@
 # MathBases
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/mathbases-logo-on-navy.svg">
+  <img src="assets/images/mathbases-logo.svg" alt="MathBases.org" width="360">
+</picture>
+
 To contribute dataset information, fill in `template.md`, rename based on the dataset title, place into `_databases`, and submit via a pull request.
 
 ## Directory/file structure
@@ -7,18 +12,18 @@ To contribute dataset information, fill in `template.md`, rename based on the da
 Files in the root directory:
 
 * page not found file: `404.html`,
+* website icons: `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`,
 * configuration files: `Gemfile` (Gem dependencies), `Makefile`, `CNAME`, `.gitignore`, `_config.local.yml`, `_config.yml`,
 * content: `board.md`, `create.md`, `index.md`, `info.md`, `policies.md`,
-* database entry template: `template.md`,
-* deprecated: `DATA.md` (MathDB data in Markdown) and `split_data.py` (a script converting old data to YAML).
+* database entry template: `template.md`, and the history of its fields: `CHANGES.md`.
 
 ### Directories
 
-* `_data`: YAML files for navigation, badges and tags.
+* `_data`: YAML files for navigation, areas, index filters (`facets.yml`) and badges.
 * `_databases`: the contents of the MathBases database, one file for each entry.
 * `_includes` and `_layouts`: page templates.
 * `_topics`: short expository articles about data in various areas of mathematics (currently just for algebraic geometry).
-* `_assets`: currently just the css overrides.
+* `assets`: the css overrides, the index page's filter script, and the logo in `assets/images`. Use `mathbases-logo.svg` (full) or `mathbases-mark.svg` (symbol only) on light backgrounds, and the `-on-navy` versions on navy. The colors and the rules for using them are in [COLORS.md](COLORS.md).
 
 ## Installing
 

@@ -18,7 +18,7 @@ format:
   - CSV
   - Python
 license: CC-BY-4.0
-num_objects: 1634
+num_objects: 1633
 start_date: 2001
 last_checked: 2026-12-19
 short_description: "A library of mixed-integer and continuous nonlinear programming instances with best known primal and dual bounds, in GAMS and several other formats."
@@ -50,7 +50,7 @@ badges:
 
 MINLPLib collects test instances of mixed-integer nonlinear programming (MINLP) and continuous nonlinear
 programming (NLP), and since its recent updates also includes the instances of the former GLOBALLib. The
-instance property file lists 1634 instances. Each instance has its own page with its source, application,
+instance property file lists 1633 instances. Each instance has its own page with its source, application,
 problem characteristics (numbers of variables and constraints by type, nonlinear operators, curvature and
 convexity) and best known primal and dual bounds, and the listing can be browsed by author, source,
 application and date.

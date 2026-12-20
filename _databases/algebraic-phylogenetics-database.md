@@ -19,8 +19,8 @@ software:
   - Julia
 format:
   - YAML
-license: other
-license_note: "The repository README releases the data under CC-BY-SA, version not stated, with acknowledgement required; the website code is under MIT."
+license: CC-BY-SA-4.0
+license_note: "The repository README releases the data under CC-BY-SA without a version (recorded as the latest, per contributing.md), with acknowledgement required; the website code is under MIT."
 num_objects: 24
 code_location: "https://github.com/chgoergen/smalltreeswebsite"
 version: "0.3"

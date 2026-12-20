@@ -25,9 +25,10 @@ related:
     relation: overlaps
 last_checked: 2026-12-19
 completeness: >
-  76 univariate distributions (19 discrete, 57 continuous); the About page lists
+  76 distribution entries (19 discrete, 57 continuous), all univariate except the bivariate
+  Gamma-normal; the About page lists
   known errors, unproven properties and relationships, and distributions not on the chart.
-short_description: "An interactive chart of 76 univariate probability distributions and the special-case, transformation, limiting and Bayesian relationships between them."
+short_description: "An interactive chart of 76 probability distributions (all univariate but one) and the special-case, transformation, limiting and Bayesian relationships between them."
 authors:
   - name: Lawrence Leemis
     homepage: "https://www.math.wm.edu/~leemis/"
@@ -65,4 +66,4 @@ generation, maximum).
 Each distribution links to a PDF sheet with alternative functional forms and its mean, variance, skewness
 and kurtosis, and arrows and properties link to PDF proofs where one exists. The About page lists
 incorrect and unproven properties and relationships found since publication, and a partial list of
-distributions not on the chart.
+distributions that do not belong on the chart, which notes that the Gamma-normal entry is bivariate.

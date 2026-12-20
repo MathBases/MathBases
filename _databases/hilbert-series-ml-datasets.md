@@ -89,8 +89,9 @@ Data for the paper "Hilbert series, machine learning, and applications to physic
 which tests whether machine learning can recover geometric properties of a graded ring from the coefficients
 of its Hilbert series. Most of the data is synthetic: the README calls them "(fake) Hilbert Series",
 rational functions of the form a Hilbert series takes, with chosen parameters, expanded by a Mathematica
-notebook in the repository. Each dataset pairs the coefficient lists, of orders 0-100 or 1000-1009, with
-the parameters behind them:
+notebook in the repository. The regression and classification datasets pair coefficient lists, of orders 0-100 and 1000-1009,
+with the parameters behind them; the binary-classification files are plain lists of coefficients (100 per
+series in `BC-fakeHS.txt`), labelled by which file they are in:
 
 - `Regressor-HS.txt` and `Regressor-weights.txt`: series and their embedding weights;
 - `Classifier-HS.txt` and `Classifier-params.txt`: series with their dimension and Gorenstein index;

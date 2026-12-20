@@ -22,7 +22,7 @@ num_objects: 812
 num_datasets: 4
 start_date: 2024
 last_checked: 2026-12-19
-short_description: "Probable Laplace eigenvalues and coefficients of Maass cusp forms for the Bianchi groups PSL(2) over the rings of integers of Q(sqrt(-d)), d = 19, 43, 67, 163, with modularity checks, search logs and C++/SageMath code."
+short_description: "Probable spectral parameters r (Laplace eigenvalue 1 + r^2) and coefficients of Maass cusp forms for the Bianchi groups PSL(2) over the rings of integers of Q(sqrt(-d)), d = 19, 43, 67, 163, with modularity checks, search logs and C++/SageMath code."
 authors:
   - name: Eric Moss
     homepage: "https://www.ericmoss.net"
@@ -48,7 +48,8 @@ badges:
 
 Data and code from Eric Moss's Boston College PhD thesis, which adapts Hejhal's method to compute Maass
 cusp forms for the Bianchi groups PSL(2, O_d) with d = 19, 43, 67 and 163. The final data, in
-`Output/Tested, Hand Checked, and Final`, has one plain-text file per probable Laplace eigenvalue r, sorted
+`Output/Tested, Hand Checked, and Final`, has one plain-text file per probable spectral parameter r (the Laplace
+eigenvalue is 1 + r^2), sorted
 by d and symmetry class, giving r, the parameters used, the modularity and Hecke-relation checks and the
 Fourier coefficients. In December 2026 that folder held 812 files (422 for d = 19, 283 for d = 43, 95 for
 d = 67 and 12 for d = 163).

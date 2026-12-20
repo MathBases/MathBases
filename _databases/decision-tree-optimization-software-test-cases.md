@@ -36,9 +36,10 @@ Test instances for optimization software that Hans Mittelmann (Arizona State Uni
 converted or generated and hosts on plato.asu.edu, mostly as files in MPS, extended MPS, AMPL or sparse
 SDPA format, grouped by problem class:
 
-- MILP: MILPlib in MPS and AMPL format, and the UniBo set of difficult instances from Bologna
+- MILP: MILPlib in MPS and AMPL format, the UniBo set of difficult instances from Bologna, and the
+  fixed charge transportation benchmark (binary variables, in MPS format)
 - MIQP and MIQCP: MIQPlib in extended MPS and AMPL format
-- LP: Netlib LP in AMPL format, additional LP test sets, and the fixed charge transportation benchmark
+- LP: Netlib LP in AMPL format, and additional LP test sets
 - QP: convex QP test problems in AMPL format
 - SDP and SOCP: Kocvara's structural optimization SDPs, SDP relaxations of QAP problems (Rendl, Sotirov
   and Wolkowicz), DIMACS Challenge problems in sparse SDPA format, second-order cone problems from the

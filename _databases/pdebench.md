@@ -112,7 +112,7 @@ badges:
 
 PDEBench is a benchmark for scientific machine learning made of numerically simulated solutions of
 PDEs: 1D advection, 1D Burgers, 1D and 2D diffusion-reaction, 1D diffusion-sorption, 1D, 2D and 3D
-compressible Navier-Stokes, 2D Darcy flow and the 2D shallow-water equations, over ranges of initial
+compressible Navier-Stokes, 2D incompressible Navier-Stokes (about 70% of the deposit by size), 2D Darcy flow and the 2D shallow-water equations, over ranges of initial
 and boundary conditions and PDE parameters, for forward and inverse problems.
 
 The data is deposited on DaRUS (University of Stuttgart) as 336 files totalling about 3.9 TB,

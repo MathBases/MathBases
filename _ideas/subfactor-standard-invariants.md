@@ -13,11 +13,11 @@ area:
 
 **Record.** A standard invariant of a finite-index subfactor, given as a subfactor planar algebra or by equivalent categorical data.  The record is the standard invariant and not a subfactor: a standard invariant determines a subfactor only under further hypotheses, such as amenability for subfactors of the hyperfinite factor of type II$_1$.
 
-**Data.** Index, principal and dual principal graphs, depth, the even parts as fusion categories, known constructions, and relations such as duality and Morita equivalence of the even parts.
+**Data.** Index, principal and dual principal graphs, depth, the even parts as tensor categories (fusion categories exactly when the depth is finite), known constructions, and relations such as duality and Morita equivalence of the even parts.
 
-**Example searches.** The standard invariants with index in a given range; those with a given principal graph; those whose even part is a given fusion category.
+**Example searches.** The standard invariants with index in a given range; those with a given principal graph; those of finite depth whose even part is a given fusion category.
 
-**First collection.** The standard invariants of index less than 5, in the setting and under the hypotheses of the [classification](https://arxiv.org/abs/1304.6141) of Jones, Morrison and Snyder, which the database would state with each record.
+**First collection.** The standard invariants of index less than 5, in the setting and under the hypotheses of the [classification](https://arxiv.org/abs/1304.6141) of Jones, Morrison and Snyder, which the database would state with each record.  The classification includes infinite-depth cases, such as the Temperley–Lieb standard invariants with principal graph $A_\infty$; links to fusion category data apply to the finite-depth records.
 
 **Existing resources.** Databases of fusion categories and of [vertex operator algebras and modular categories](/d/vertex-operator-algebras-modular) hold neighbouring categorical data.
 

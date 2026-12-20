@@ -12,7 +12,7 @@ area:
 
 **Record.** A homogeneous ideal in a polynomial ring over a specified field, given by generators.  Equality up to permutation of variables, and up to a linear change of coordinates, are separate relations.
 
-**Data.** Hilbert series, graded Betti table, regularity, projective dimension, depth, and whether the quotient is Cohen–Macaulay, Gorenstein, a complete intersection or Koszul; primary decomposition for the smaller examples.  A Betti table that depends on the characteristic is recorded for each characteristic.  Koszulness is recorded with a certificate or a reference, and may be unknown: no finite part of the resolution decides it.
+**Data.** Hilbert series, graded Betti table, regularity, projective dimension, depth, and whether the quotient is Cohen–Macaulay, Gorenstein, a complete intersection or Koszul; primary decomposition for the smaller examples.  A Betti table that depends on the characteristic is recorded for each characteristic.  Koszulness is recorded with a certificate or a reference, and may be unknown: a finite linear prefix of the resolution of the residue field does not by itself establish it, although a nonlinear term disproves it.
 
 **Example searches.** An ideal with a given Betti table; the smallest ideals whose Betti numbers depend on the characteristic; quadratic ideals whose quotient is not Koszul.
 

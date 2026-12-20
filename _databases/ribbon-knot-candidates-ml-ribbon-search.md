@@ -63,6 +63,7 @@ number of crossings for every number from 15 to 70. They are in `db/sym.csv` and
 `num_xing` (number of crossings of the diagram).
 
 The `ribbon` Python package, installable with pip and usable from SageMath, attaches bands at random and
-simplifies the result until it reaches the unknot, which proves that the input is ribbon; it saves an
+simplifies the result until it is an unlink with one more component than the number of bands, which
+proves that the input is ribbon; it saves an
 image and a description of the band found. The search core ships as a compiled Cython binary (the README
 states the code is still closed source), with examples as a notebook and a command-line script.

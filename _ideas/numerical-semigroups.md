@@ -9,7 +9,7 @@ area:
   - algebraic geometry
 ---
 
-**Purpose.** Connect the discrete data of a numerical semigroup to geometry: for each semigroup, is it the Weierstrass semigroup of a point on a curve, and what is the evidence?  The answer is a realization, an obstruction, or an open case, and none of these can be read off the routine invariants.
+**Purpose.** Connect the discrete data of a numerical semigroup to geometry: for each semigroup, is it the Weierstrass semigroup of a point on a curve, and what is the evidence?  The answer is a realization, an obstruction, or an open case, and the routine invariants do not settle the question in general.
 
 **Record.** A numerical semigroup, identified by its minimal generators or its set of gaps, with its realization status over a stated base field, initially the complex numbers.
 

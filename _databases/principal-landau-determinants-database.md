@@ -37,9 +37,6 @@ authors:
 companion_papers:
   - "2311.16219"
   - "2311.14669"
-related:
-  - id: mathrepo
-    relation: part of
 contact_email: "claudia.fevola@inria.fr"
 tags:
   - "Landau singularities"

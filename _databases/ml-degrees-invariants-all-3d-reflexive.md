@@ -36,8 +36,6 @@ authors:
 companion_papers:
   - "2311.13572"
 related:
-  - id: mathrepo
-    relation: part of
   - id: calabi-yau-data
     relation: derived from
 tags:

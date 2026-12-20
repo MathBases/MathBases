@@ -34,9 +34,6 @@ authors:
   - name: Linus Sommer
 companion_papers:
   - "2211.06876"
-related:
-  - id: mathrepo
-    relation: part of
 contact_email: "julia.lindberg@mis.mpg.de"
 tags:
   - "tritangent circles"

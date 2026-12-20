@@ -25,9 +25,6 @@ license_note: "Stated for the content of the project page; its code is MIT-licen
 start_date: 2023
 date_added: 2026-12-18
 last_checked: 2026-12-19
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "Combinatorial data on the E6 and E7 pezzotopes (rays and cones of the tropical positive Yoshida and Göpel prevarieties), the strata of Y(3,6), tropical critical points and ML degree computations for moduli of del Pezzo surfaces."
 contact_email: "geiger@mis.mpg.de"
 authors:

@@ -24,9 +24,6 @@ license_note: "Stated for the content of the project page; its code is MIT-licen
 start_date: 2023
 date_added: 2026-12-18
 last_checked: 2026-12-19
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "The 126 candidate quatroids on eight points in the plane up to symmetry, which stratify 8-point configurations by their linear and quadratic dependencies: 125 are realizable over the complex numbers and 124 have rational representatives. With orbit sizes and the number of rational cubics through each stratum's generic configuration."
 contact_email: "avi.steiner@gmail.com"
 authors:

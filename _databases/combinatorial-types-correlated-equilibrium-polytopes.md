@@ -23,9 +23,6 @@ license: "none"
 num_datasets: 3
 start_date: 2022
 last_checked: 2026-12-19
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "Representatives of the oriented matroid strata of (2x3)-games and random-sampling archives on combinatorial types of correlated equilibrium polytopes for (2xn)- and (2x2x2)-games, with the code used in the proofs."
 contact_email: "marie.brandenburg@mis.mpg.de"
 authors:

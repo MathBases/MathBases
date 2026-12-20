@@ -36,9 +36,6 @@ companion_papers:
   - "2312.10010"
 references:
   - doi: 10.2140/astat.2024.15.199
-related:
-  - id: mathrepo
-    relation: part of
 contact_email: "oldekop@math.tu-berlin.de"
 tags:
   - "maximum likelihood degree"

@@ -28,9 +28,6 @@ last_checked: 2026-12-19
 completeness: >
   The complete Euler stratification of binary octics in C* (182 strata) and of the GKZ families of five
   toric Fano polytopes, as computed in the paper.
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "Ideals of all strata of the Euler stratification of binary octics, labelled by decorated partitions and loadable into OSCAR, and of the GKZ families of five toric Fano polytopes, with the Julia package that computes them."
 contact_email: "wiesmann@pks.mpg.de"
 authors:

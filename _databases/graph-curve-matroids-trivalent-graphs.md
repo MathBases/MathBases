@@ -39,8 +39,6 @@ companion_papers:
 references:
   - doi: 10.1007/s13366-026-00854-w
 related:
-  - id: mathrepo
-    relation: part of
   - id: house-graphs
     relation: derived from
 contact_email: "geiger@mis.mpg.de"

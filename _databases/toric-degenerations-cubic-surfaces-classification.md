@@ -32,9 +32,6 @@ authors:
     orcid: "https://orcid.org/0009-0001-4439-4633"
 companion_papers:
   - "1909.06690"
-related:
-  - id: mathrepo
-    relation: part of
 tags:
   - "Khovanskii bases"
   - "tropical Grassmannian"

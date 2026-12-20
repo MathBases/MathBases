@@ -28,9 +28,6 @@ mirrors:
 start_date: 2023
 date_added: 2026-12-18
 last_checked: 2026-12-19
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "Macaulay2-checkable certificates, one per case, verifying the Expected Syzygy Conjecture on chopped ideals of general points in projective spaces of dimension 2 to 10."
 contact_email: "kayser@mis.mpg.de"
 authors:

@@ -17,9 +17,9 @@ license: "none"
 last_checked: 2026-12-19
 completeness: >
   All inequivalent Hadamard matrices of orders up to 28 (1, 1, 1, 1, 5, 3, 60 and 487 of orders
-  0, 4, ..., 28, each set verified to be inequivalent), and at least one matrix of every order up to 256,
+  0, 4, ..., 28, each set verified to be inequivalent), and at least one matrix of each order 1, 2 and 4k up to 256,
   plus one of order 428.
-short_description: "Hadamard matrices as plain-text files: all inequivalent matrices of orders up to 28, at least one of every order up to 256, and one of order 428."
+short_description: "Hadamard matrices as plain-text files: all inequivalent matrices of orders up to 28, at least one of each order 1, 2 and 4k up to 256, and one of order 428."
 authors:
   - name: N. J. A. Sloane
     homepage: "https://www.neilsloane.com/"
@@ -51,7 +51,7 @@ badge_evidence:
 
 N. J. A. Sloane's library of Hadamard matrices. It contains all Hadamard matrices of orders up to 28 up to
 equivalence (5 of order 16, 3 of order 20, the 60 of order 24 and Kimura's 487 of order 28, the last also
-as a gzipped tar file), at least one matrix of every order up to 256, and a matrix of order 428 found by
+as a gzipped tar file), at least one matrix of each order 1, 2 and 4k up to 256 (the possible Hadamard orders), and a matrix of order 428 found by
 Kharaghani and Tayfeh-Rezaie, added in 2004. Matrices of orders 204 to 252 were supplied by Saeed
 Ghassemzadeh.
 

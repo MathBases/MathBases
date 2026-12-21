@@ -20,6 +20,9 @@ version_date: 2013-07-16
 last_checked: 2026-12-19
 short_description: "Record-holding values of D below 10^15 for the size of the fundamental solution of Dx^2+1=y^2 and the number of steps of the cyclic and English methods."
 contact_email: "tos@ua.pt"
+related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"

@@ -21,6 +21,8 @@ authors:
   - name: N. J. A. Sloane
     homepage: "https://neilsloane.com/"
 related:
+  - id: sloane-tables
+    relation: part of
   - id: parameters-orthogonal-arrays-up-100-runs
     relation: overlaps
   - id: library-hadamard-matrices

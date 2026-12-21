@@ -20,6 +20,9 @@ last_checked: 2026-12-19
 completeness: >
   All gaps between consecutive twin prime pairs (p, p+2), (q, q+2) with q+2 < 10^16.
 short_description: "The count T(g) and first occurrence F(g) of each gap g between consecutive twin prime pairs up to 10^16."
+related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"

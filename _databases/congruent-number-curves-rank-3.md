@@ -22,6 +22,9 @@ completeness: >
   to the origin, giving rank 1. For each of the 339 a nontorsion point is given,
   which proves that every such n below 10^6 is congruent.
 short_description: "The 339 values n = 8k+7 < 10^6 for which the congruent number curve ny^2 = x^3 - x numerically appears to have analytic rank at least 3, with factorizations and a rational point on each."
+related:
+  - id: elkies-algorithmic-number-theory-tables
+    relation: part of
 authors:
   - name: Noam D. Elkies
     homepage: "https://people.math.harvard.edu/~elkies/"

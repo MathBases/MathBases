@@ -20,6 +20,9 @@ completeness: "pi(k·10^m) for the first 10,000 multiples when m is up to 16, an
 last_checked: 2026-12-19
 short_description: "Tables of the prime-counting function pi(x) at multiples of powers of ten up to 10^23, and of the twin-prime counting function pi2(x) up to 4·10^18."
 contact_email: "tos@ua.pt"
+related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"

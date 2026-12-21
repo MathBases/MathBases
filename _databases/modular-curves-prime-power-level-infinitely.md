@@ -20,6 +20,9 @@ format:
 license: "none"
 last_checked: 2026-12-19
 short_description: "Magma files listing the open subgroups of GL2 of prime-power level whose modular curves have genus 0 or 1 and infinitely many rational points, with code verifying the paper's computations."
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

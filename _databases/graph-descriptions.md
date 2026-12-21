@@ -13,6 +13,8 @@ format:
   - HTML
 license: "none"
 related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
   - id: "graphdata"
     relation: "feeds"
 last_checked: 2026-12-18

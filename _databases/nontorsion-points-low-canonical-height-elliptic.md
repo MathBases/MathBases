@@ -20,6 +20,9 @@ completeness: >
   confirmed with the extended Cremona tables that the list includes all 32
   instances of conductor below 12000.
 short_description: "The 54 known elliptic curves E over Q with a nontorsion rational point P of canonical height below 1/100, sorted by height, with conductor, parameters and integral multiples."
+related:
+  - id: elkies-algorithmic-number-theory-tables
+    relation: part of
 authors:
   - name: Noam D. Elkies
     homepage: "https://people.math.harvard.edu/~elkies/"

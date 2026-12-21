@@ -19,6 +19,9 @@ completeness: >
   One point for each prime p = 4 mod 9 below 5000 and each prime p = 7 mod 9
   below 10000, obtained from Elkies's CM-point construction.
 short_description: "Integer solutions (x, y, z) of x^3 + y^3 = p z^3 from a CM-point construction, for all primes p = 4 mod 9 below 5000 and p = 7 mod 9 below 10000."
+related:
+  - id: elkies-algorithmic-number-theory-tables
+    relation: part of
 authors:
   - name: Noam D. Elkies
     homepage: "https://people.math.harvard.edu/~elkies/"

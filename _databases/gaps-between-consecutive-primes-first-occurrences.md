@@ -30,6 +30,8 @@ authors:
 companion_papers:
   - "10.1090/S0025-5718-2013-02787-1"
 related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
   - id: prime-gap-list-project
     relation: overlaps
 tags:

@@ -18,6 +18,8 @@ format:
 license: "none"
 num_objects: 410
 related:
+  - id: sutherland-data-pages
+    relation: part of
   - id: lmfdb
     relation: overlaps
 last_checked: 2026-12-19

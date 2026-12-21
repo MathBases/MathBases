@@ -24,6 +24,9 @@ completeness: >
   lengths for particular (d,w).
 short_description: "Tables of the best known lower and upper bounds on A(n,d,w), the largest size of a binary code of length n, minimum distance d and constant weight w, with explicit codes for many entries."
 contact_email: "aeb@cwi.nl"
+related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"

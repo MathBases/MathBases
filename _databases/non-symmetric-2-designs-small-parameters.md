@@ -19,6 +19,9 @@ completeness: >
   Parameter sets for which the number of designs is completely determined. For most files only the
   designs with a nontrivial automorphism group are included; designs with trivial group are omitted.
 short_description: "Files of non-symmetric 2-(v,k,λ) designs for 43 small parameter sets whose designs are completely classified, as v by b incidence matrices."
+related:
+  - id: spence-combinatorial-data
+    relation: part of
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"

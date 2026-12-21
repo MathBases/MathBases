@@ -22,6 +22,9 @@ completeness: >
   n < 10000000022400000.
 short_description: "Maximum excursion record-holders for the 5x+1 and 7x+1 analogues of the Collatz map, from a verification of all starting values below about 10^16."
 contact_email: "tos@ua.pt"
+related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"

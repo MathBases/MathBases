@@ -19,6 +19,8 @@ license: "none"
 num_objects: 55
 num_datasets: 2
 related:
+  - id: sutherland-data-pages
+    relation: part of
   - id: lmfdb
     relation: overlaps
 last_checked: 2026-12-19

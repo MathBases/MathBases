@@ -26,6 +26,9 @@ completeness: >
   absolute discriminant at most 10^7. Genus 3 curves that are degree-two covers of pointless
   conics are not included. The page does not state that the lists are complete.
 short_description: "Global minimal models of 67,879 hyperelliptic and 82,240 plane quartic genus 3 curves over Q with absolute discriminant at most 10^7."
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

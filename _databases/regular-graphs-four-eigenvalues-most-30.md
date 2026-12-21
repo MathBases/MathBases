@@ -22,6 +22,9 @@ completeness: >
   known from an incomplete search, and 18 cases are open. Files list graphs on 18 to 30 vertices.
 short_description: "Connected regular graphs with four distinct eigenvalues on 18 to 30 vertices, from the van Dam-Spence classification of the 244 feasible spectra on at most 30 vertices."
 contact_email: "ted@maths.gla.ac.uk"
+related:
+  - id: spence-combinatorial-data
+    relation: part of
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"

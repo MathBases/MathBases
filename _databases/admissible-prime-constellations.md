@@ -25,6 +25,8 @@ authors:
     homepage: "https://sweet.ua.pt/tos/"
     orcid: "https://orcid.org/0000-0002-8878-3219"
 related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
   - id: narrow-admissible-tuples
     relation: overlaps
 contact_email: "tos@ua.pt"

@@ -16,6 +16,8 @@ format:
 license: "none"
 num_objects: 759
 related:
+  - id: spence-combinatorial-data
+    relation: part of
   - id: library-hadamard-matrices
     relation: overlaps
 last_checked: 2026-12-18

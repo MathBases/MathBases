@@ -20,6 +20,8 @@ num_datasets: 2
 size: 37105884
 is_compressed: false
 related:
+  - id: sutherland-data-pages
+    relation: part of
   - id: lmfdb
     relation: feeds
   - id: "g2c-data-raw-genus-2-curve"

@@ -21,6 +21,9 @@ completeness: >
   explicitly not claimed to be complete.
 short_description: "All 28 integral trees (trees whose adjacency eigenvalues are all integers) on at most 50 vertices, and further examples up to 100 vertices, as level sequences with spectra."
 contact_email: "aeb@cwi.nl"
+related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"

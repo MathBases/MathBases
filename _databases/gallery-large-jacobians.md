@@ -17,6 +17,9 @@ license: "none"
 last_checked: 2026-12-19
 short_description: "Zeta functions of genus 2 and genus 3 hyperelliptic curves over large prime fields whose Jacobians or trace zero varieties have near-prime order."
 contact_email: "drew@math.mit.edu"
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

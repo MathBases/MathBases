@@ -16,6 +16,9 @@ format:
 license: "none"
 last_checked: 2026-12-19
 short_description: "Explicit genus 2 curves over Q whose absolutely simple Jacobians have rational torsion points of order 32, 34, 39 and 40, with background and further examples."
+related:
+  - id: elkies-algorithmic-number-theory-tables
+    relation: part of
 authors:
   - name: Noam D. Elkies
     homepage: "https://people.math.harvard.edu/~elkies/"

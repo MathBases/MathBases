@@ -2,6 +2,8 @@
 id: github
 title: Github
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Github is the world's largest host of source code, and provides several valuable services for [open source](/a/licenses) projects: a home for your code, a place to discuss it, free hosting for static websites, and free computing time for automated tests.  Most of these are also available from alternatives such as [Gitlab](https://docs.gitlab.com/) and the non-profit [Codeberg](https://docs.codeberg.org/).  MathBases itself lives in a [Github repository](https://github.com/MathBases/MathBases).

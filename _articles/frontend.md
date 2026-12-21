@@ -2,6 +2,8 @@
 id: frontend
 title: Frontend tools
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Frontend tools are the code that runs in the user's browser, as opposed to [backend tools](/a/backend) that run on your server.  A web page is made of three languages: HTML describes the content and its structure, [CSS](/a/css) describes its appearance, and Javascript makes it respond to the user.  MDN's [Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development) is the standard free curriculum for all three, and its page on [how the web works](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works) is a good first read if none of this is familiar.

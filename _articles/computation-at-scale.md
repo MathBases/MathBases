@@ -2,6 +2,8 @@
 id: computation-at-scale
 title: Computation at scale
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Once you have finished [writing](/a/math-coding) and [testing](/a/math-testing) the code for computing your data, you need to decide how extensively to run it.  While some mathematical datasets are finite, most enumerate a slice of an infinite set determined by bounds on some parameters.  Choosing the bounds is an optimization problem, aiming to derive the most scientific payoff from the resources spent.

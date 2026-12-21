@@ -2,6 +2,8 @@
 id: css
 title: Cascading style sheets
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 CSS controls how the HTML elements of a web page are displayed: colors, fonts, spacing, borders and layout.  A style sheet consists of rules, each of which selects some set of elements and assigns properties to them, so that a change in one place affects every matching element on every page of your site.

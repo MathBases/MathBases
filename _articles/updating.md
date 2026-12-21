@@ -2,6 +2,8 @@
 id: updating
 title: Updating and correcting data
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A database is not finished when it is first published.  Users will find errors, you will extend the range of the computation, and better algorithms will make it possible to fill in columns that were left empty.  Meanwhile, papers will have cited what the database said on a particular day.  The practices below keep a changing database trustworthy for both its current and its past users.

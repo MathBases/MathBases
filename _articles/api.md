@@ -2,6 +2,8 @@
 id: api
 title: APIs and bulk downloads
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Some of the users of your database will be programs: a script that tests a conjecture against every object, a command in a computer algebra system that looks up a single one, another database that links to yours.  If you provide nothing for them, their authors will write code that reads your HTML pages, which breaks whenever you change the layout and is indistinguishable from the [scraping](/a/bot-fighting) that you are trying to prevent.  The options below are in increasing order of the work they require from you.

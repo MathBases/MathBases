@@ -2,6 +2,8 @@
 id: github-pages
 title: GitHub Pages and Jekyll
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [Github Pages](https://docs.github.com/en/pages) publishes the contents of a repository as a website, at no charge for public repositories.  It serves only static files, but it will run [Jekyll](https://jekyllrb.com/docs/) for you each time the repository changes, turning a folder of data files and templates into a site with a page for every object.  For a database of a few hundred or a few thousand objects, this gives you hosting, version history, and a way to accept [contributions](/a/users) by pull request, with no server to maintain.  See [Github](/a/github) for the platform in general and [hosting](/a/hosting) for the alternatives.

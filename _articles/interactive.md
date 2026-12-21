@@ -2,6 +2,8 @@
 id: interactive
 title: Interactive features
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A website can do more than display text and images.  Beyond [search](/a/searching), here are some of the ways that existing mathematical databases use interactivity, with pointers to the tools that make them possible.  The underlying technology in each case is [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript), which runs in the user's browser; see [frontend tools](/a/frontend).

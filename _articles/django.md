@@ -2,6 +2,8 @@
 id: django
 title: Django
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [Django](https://www.djangoproject.com/) is a web application framework written in Python.  Like [Flask](/a/flask), it runs your code in response to each request and returns a page built from a template.  Where Flask supplies a small core and leaves the rest to you, Django comes with most of what a database-backed site needs: a layer that maps tables to Python classes, a system for changing the schema over time, user accounts and permissions, forms, and an administrative interface for editing data.  The cost is more to learn at the start and more conventions to follow.

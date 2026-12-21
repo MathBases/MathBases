@@ -2,6 +2,8 @@
 id: documentation
 title: Documenting data
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 In order for your data to be useful, users need to know what it means.  A file of integers is worthless without a statement of what the integers are, and the person best placed to write that statement is you, now, while you remember.  Documentation is also what remains when you are no longer available to answer questions; see [archiving](/a/archiving).

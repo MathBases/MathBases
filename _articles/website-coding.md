@@ -2,6 +2,8 @@
 id: website-coding
 title: Creating a website or user interface
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Having decided on a method for [distributing](/a/distribute) your data and having started the process of [computing](/a/math-coding) it, you need to create the interface through which users will meet it.  We recommend beginning this early, on a small sample of data: seeing objects displayed on a page is the fastest way to notice errors in the data, gaps in the [schema](/a/schema), and quantities that you should have computed.

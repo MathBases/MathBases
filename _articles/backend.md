@@ -2,6 +2,8 @@
 id: backend
 title: Backend tools
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Backend tools are the programs that run on the computer serving a website, as opposed to [frontend tools](/a/frontend) that run within a user's browser.  They include the database software that stores and searches your data, the framework that assembles web pages, and possibly a computer algebra system for computations on demand.  MDN's [introduction to the server side](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps) explains the division of labor for someone who has not built a website before.

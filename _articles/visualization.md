@@ -2,6 +2,8 @@
 id: visualization
 title: Visualization and object portraits
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A mathematical database is mostly tables, and tables are slow to read.  A picture attached to each object gives users something to recognize, makes browsing pleasant, and makes the site memorable to people who are not yet users.  This article is about static pictures generated from the data; for pictures the user can manipulate, see [interactive features](/a/interactive).

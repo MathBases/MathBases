@@ -2,6 +2,8 @@
 id: bot-fighting
 title: Fighting bots
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 If you have a database with many dynamically generated pages, you will eventually face automated traffic that requests all of them.  Since about 2023 the main source has been crawlers collecting text for training machine learning models, and their volume is enough to overwhelm a modest web server and make it unusable by humans.  This is not a problem peculiar to mathematics: in a 2025 [survey](https://coar-repositories.org/news-updates/open-repositories-are-being-profoundly-impacted-by-ai-bots-and-other-crawlers-results-of-a-coar-survey/) of open access repositories, over 90% reported encounters with aggressive bots, often leading to slowdowns and outages, and the Wikimedia Foundation has [reported](https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/) that bots account for 65% of its most expensive traffic.

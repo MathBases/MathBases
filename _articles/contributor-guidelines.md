@@ -2,6 +2,8 @@
 id: contributor-guidelines
 title: Contributor guidelines and codes of conduct
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 As soon as someone other than you adds to a database, four things need to be written down: how to submit a contribution, what standard it must meet, under what terms it is given, and how the people involved are expected to treat one another.  The first three belong in a contributing guide and the last in a code of conduct.  Both are much easier to write before the first disagreement than after it.  The mechanics of accepting contributions are covered in [user accounts and contributions](/a/users), and the running of a group in [finding collaborators](/a/team-building).

@@ -2,6 +2,8 @@
 id: searching
 title: Search interface
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 The ability to find examples satisfying specified criteria adds greatly to the value of a dataset.  A table of all groups of order up to 2000 is useful; being able to ask for the nonabelian groups of order 96 in which every subgroup is normal is much more so.  How you provide search depends on how you [distribute](/a/distribute) the data.

@@ -2,6 +2,8 @@
 id: flask
 title: Flask
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [Flask](https://flask.palletsprojects.com/en/stable/) is a web application framework written in Python.  A Flask application is a collection of Python functions, each attached to a URL pattern; when a request arrives, the corresponding function runs, usually queries a [database](/a/backend), and returns a web page built by filling in a [Jinja](/a/jinja) template.  This technique allows the [LMFDB](/d/lmfdb) to contain hundreds of millions of pages, each created on demand from a few dozen templates and an underlying [PostgreSQL database](/a/postgres).

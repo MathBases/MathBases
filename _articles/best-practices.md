@@ -2,6 +2,8 @@
 id: best-practices
 title: Best practices and badges
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 This page collects, in one place, the properties that make a mathematical database useful to people other than its authors.  Each is treated at more length in another article, so here we give a sentence or two, an existing database that does it well, and a link.

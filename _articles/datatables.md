@@ -2,6 +2,8 @@
 id: datatables
 title: DataTables
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [DataTables](https://datatables.net/) is a Javascript library that takes an ordinary HTML table and makes it interactive: the reader can sort by any column, type in a box to filter the rows, and page through the results.  All of this happens in the browser, so it works on a [static site](/a/github-pages) with no [backend](/a/backend).  For a dataset of a few thousand objects it can serve as the whole [search interface](/a/searching), and the front page of MathBases is an example.

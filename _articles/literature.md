@@ -2,6 +2,8 @@
 id: literature
 title: Connections to the literature
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Every entry in a mathematical database is a claim, and a reader is entitled to ask where it comes from.  Much of a database's value also lies in pointing back to the papers it draws on and sideways to other databases.  Recording these connections is easy if you plan for it in the [schema](/a/schema) and tedious to reconstruct afterward.

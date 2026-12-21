@@ -2,6 +2,8 @@
 id: maintenance
 title: Keeping a site running
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A database served as [static files](/a/hosting) needs almost no upkeep: there is no server to patch, no database to back up, and nothing to restart.  That is a strong reason to prefer one.  This article describes the chores that come with running your own server, rented or owned.  None is difficult, but all of them recur for as long as the site does.

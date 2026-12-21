@@ -2,6 +2,8 @@
 id: math-testing
 title: Data tests
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Users of mathematical datasets have an expectation of correctness that differs from most other kinds of databases: a single wrong entry can become a false lemma in someone's paper.  Unfortunately, software has bugs, and a computation run on millions of inputs will find the inputs on which it fails.  As you [write code](/a/math-coding) to create the data, you should also design and run tests of its reliability.

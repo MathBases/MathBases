@@ -2,6 +2,8 @@
 id: funding
 title: Funding
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A database costs money in three ways, which are usually paid for from different sources: the time of the people who build and maintain it, the computation that produces the data, and the hosting that keeps it online.  People are by far the largest of the three.  Funding differs so much between countries that we give pointers here and not a survey.  The status of each program was checked in December 2026; read the current call before you plan around one.

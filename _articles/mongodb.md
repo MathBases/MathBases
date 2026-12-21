@@ -2,6 +2,8 @@
 id: mongodb
 title: MongoDB
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [MongoDB](https://www.mongodb.com/docs/manual/) is a document database.  Where a relational database such as [PostgreSQL](/a/postgres) or [SQLite](/a/sqlite) stores rows in tables with fixed columns, MongoDB stores [documents](https://www.mongodb.com/docs/manual/core/document/), which resemble JSON objects or Python dictionaries, in collections.  Documents in the same collection need not have the same fields, and a field can hold a list or another document.

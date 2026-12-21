@@ -2,6 +2,8 @@
 id: citation
 title: Getting cited and getting credit
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Mathematicians are credited through citations, and the machinery of citation was built for papers.  A database has no volume or page numbers, changes after it is published, and may have a hundred contributors, so users need to be told exactly what to cite.  The basic advice is in [documenting data](/a/documentation); this article goes into more detail.

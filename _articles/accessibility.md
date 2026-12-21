@@ -2,6 +2,8 @@
 id: accessibility
 title: Accessibility and typesetting mathematics
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Some of your users are blind and listen to pages through a screen reader, more have low vision or cannot distinguish certain colors, and some cannot use a mouse.  Interface design for them is a subject mathematicians rarely think about.  The arXiv's [accessibility research report](https://info.arxiv.org/about/accessibility_research_report.html) records what researchers with disabilities said about reading papers online, and proposed what the arXiv now offers: [papers in HTML](https://info.arxiv.org/about/accessible_HTML.html) alongside PDF.  The W3C's stories of [how people with disabilities use the web](https://www.w3.org/WAI/people-use-web/) are a good place to start.

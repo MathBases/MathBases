@@ -732,3 +732,5 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 a.practice-badge, a.practice-badge:hover { border-bottom: 0; }
 .practice-badge .mb-badge { transition: transform 0.1s; }
 .practice-badge:hover .mb-badge, .practice-badge:focus-visible .mb-badge { transform: scale(1.12); }
+
+.page__content p.article-author-note { margin-top: -1.5em; font-size: 0.8em; color: #666; }

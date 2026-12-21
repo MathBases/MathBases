@@ -2,6 +2,8 @@
 id: postgres
 title: PostgreSQL
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [PostgreSQL](https://www.postgresql.org/) (usually called Postgres) is an open source relational database.  It needs a server to host it, so it cannot be used with [Github Pages](/a/github), but offers powerful search features, excellent performance and data types that suit mathematical data.  It is the database behind the [LMFDB](/d/lmfdb).  If your dataset is of modest size and changes rarely, consider first whether [SQLite](/a/backend) would do, since it is much less work to run.

@@ -2,6 +2,8 @@
 id: logo
 title: Logos
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 As your project matures, a logo helps users recognize it: at the top left of each page, in the browser tab, on slides in talks, and on stickers at conferences.  See the [index](/) for examples.  A logo is not urgent, and a project with good data and no logo is in much better shape than the reverse, but at some point you will give a talk about the database and want something for the title slide.

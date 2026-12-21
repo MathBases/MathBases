@@ -2,6 +2,8 @@
 id: sqlite
 title: SQLite
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [SQLite](https://www.sqlite.org/) is a relational database that runs inside your own program instead of as a separate server, and keeps a whole database, tables and indexes included, in a [single file](https://www.sqlite.org/onefile.html).  There is nothing to install or administer, and the file can be copied, attached to a Github release or deposited on Zenodo like any other.  The code is in the [public domain](https://www.sqlite.org/copyright.html).  For a dataset that is computed once and then mostly read, it is the first thing we suggest trying among the [backend tools](/a/backend).  Sage, for example, ships its [database of graphs](https://doc.sagemath.org/html/en/reference/graphs/sage/graphs/graph_database.html) on at most seven vertices as an SQLite file.

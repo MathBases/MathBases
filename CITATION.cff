@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use MathBases, please cite it as below, with the date you consulted it."
+title: "MathBases: an index of mathematical databases"
+type: dataset
+authors:
+  - name: "MathBases contributors"
+    website: "https://mathbases.org/board"
+url: "https://mathbases.org"
+repository-code: "https://github.com/MathBases/MathBases"
+license: CC-BY-SA-4.0
+keywords:
+  - mathematics
+  - mathematical databases
+  - research data

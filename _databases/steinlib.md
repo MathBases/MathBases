@@ -29,6 +29,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-2877-074X"
   - name: Stefan Voß
     orcid: "https://orcid.org/0000-0003-1296-4221"
+related:
+  - id: or-library
+    relation: overlaps
 companion_papers:
   - "10.1007/978-1-4613-0255-1_9"
 citation:

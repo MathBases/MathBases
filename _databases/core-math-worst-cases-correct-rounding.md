@@ -16,6 +16,9 @@ format:
   - plain text
 license: MIT
 num_objects: 72
+related:
+  - id: "worst-cases-correct-rounding-c-math"
+    relation: "overlaps"
 code_location: "https://gitlab.inria.fr/zimmerma/bacsel"
 mirrors:
   - "https://gitlab.inria.fr/core-math/core-math"

@@ -37,6 +37,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-1864-0183"
   - name: Vladimir Sedlacek
     orcid: "https://orcid.org/0000-0003-2409-661X"
+related:
+  - id: safecurves
+    relation: overlaps
 tags:
   - "elliptic curve cryptography"
   - "ECC"

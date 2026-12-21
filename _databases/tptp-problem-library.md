@@ -14,6 +14,7 @@ access:
   - search
 format:
   - plain text
+  - TPTP
 license: other
 license_note: "Copyright Geoff Sutcliffe and Christian Suttner; verbatim redistribution of the TPTP or parts of it is permitted with attribution, and distributing modified versions requires permission."
 num_objects: 26719

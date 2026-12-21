@@ -12,6 +12,8 @@ kind: collection
 compiled_by: curated
 access:
   - download
+format:
+  - TPTP
 license: "none"
 version: "12/2008"
 version_date: 2008-12

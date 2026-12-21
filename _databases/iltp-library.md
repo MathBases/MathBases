@@ -13,6 +13,7 @@ access:
   - download
 format:
   - plain text
+  - TPTP
 license: "none"
 num_objects: 2824
 num_datasets: 2

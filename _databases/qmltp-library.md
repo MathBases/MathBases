@@ -13,6 +13,7 @@ access:
   - download
 format:
   - plain text
+  - TPTP
 license: "none"
 num_objects: 600
 version: "1.1"

@@ -12,6 +12,8 @@ kind: dataset
 compiled_by: curated
 access:
   - download
+format:
+  - MATLAB
 software:
   - MATLAB
 license: other

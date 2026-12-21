@@ -17,6 +17,7 @@ software:
   - MATLAB
 format:
   - HTML
+  - MATLAB
 license: "GPL-3.0"
 code_location: "https://github.com/matrix-toolbox/chm"
 version: "v.2026.11.28"

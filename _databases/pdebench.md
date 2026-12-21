@@ -12,6 +12,8 @@ kind: dataset
 compiled_by: computed
 access:
   - download
+format:
+  - HDF5
 software:
   - Python
 verification: heuristic

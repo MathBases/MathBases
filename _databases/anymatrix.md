@@ -13,6 +13,8 @@ kind: collection
 compiled_by: curated
 access:
   - download
+format:
+  - MATLAB
 software:
   - MATLAB
 license: BSD-2-Clause

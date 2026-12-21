@@ -33,9 +33,9 @@ If our [list](/) of databases has inspired you to create your own, you've come t
 # Searching and User interface
 
 {:start="11"}
-11. Create a [search interface](a/searching) that is appopriate for your dataset.
+11. Create a [search interface](a/searching) that is appropriate for your dataset.
 
-12. If making a website, refine your design using [CSS](a/css), [a logo](a/logo), [user logins](a/users), connections to the mathematical literature, and [interactive features](a/interactive).
+12. If making a website, refine your design using [CSS](a/css), [a logo](a/logo), [user contributions](a/users), connections to the mathematical literature, and [interactive features](a/interactive).
 
 13. Create [documentation and tutorials](a/documentation) for using your data.
 

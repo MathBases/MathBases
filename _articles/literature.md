@@ -10,7 +10,7 @@ Every entry in a mathematical database is a claim, and a reader is entitled to a
 
 # Recording sources
 
-There are two levels at which to record where data came from, and most databases need both.
+There are two levels at which to record where data came from.  Every database should do so for each dataset.  References for single objects matter when the objects have a literature of their own, as sequences, statistics and topological spaces do; many databases of computed objects can do without them.
 
  * For a whole dataset: who computed it, with what software, described in which paper.  The LMFDB has a page on the [source](https://www.lmfdb.org/EllipticCurve/Q/Source) of its elliptic curve data that names the people responsible for each range of conductors and for each computed invariant, with links to their papers and software.
  * For a single object: the papers in which it appears.  Each [OEIS](/d/on-line-encyclopedia-integer-sequences) entry has separate [fields](https://oeis.org/eishelp2.html) for references to printed literature, links to online resources, cross-references to other sequences, and the author of the entry.  A [FindStat](/d/findstat) statistic has a list of references, as [St000001](https://www.findstat.org/StatisticsDatabase/St000001/) shows.  In [π-Base](/d/pi-base), the file for each space, property and theorem can carry a list of references, and the [contributing guide](https://github.com/pi-base/data/blob/main/CONTRIBUTING.md) asks that contributions cite a publication.
@@ -23,7 +23,7 @@ A reference stored as a formatted string cannot be linked, checked or reformatte
 
  * A [DOI](https://www.doi.org/the-identifier/what-is-a-doi/), which resolves at `https://doi.org/` followed by the identifier.
  * An [arXiv identifier](https://info.arxiv.org/help/arxiv_identifier.html) such as `2409.09189`, which resolves at `https://arxiv.org/abs/2409.09189`.
- * A [zbMATH Open](https://zbmath.org/) document number.  zbMATH Open no longer requires a subscription, so every reader can follow the link, and it is the form of reference that π-Base recommends.
+ * A [zbMATH Open](https://zbmath.org/) document number.  zbMATH Open no longer requires a subscription, so every reader can follow the link, and it is the form of reference that π-Base [recommends](https://github.com/pi-base/data/blob/main/CONTRIBUTING.md).
  * An MR number from MathSciNet, the subscription database of the AMS.  The AMS's [MR Lookup](https://mathscinet.ams.org/mrlookup) finds the MR number and a BibTeX entry for a paper given its author and title.
 
 Given an identifier, the bibliographic details can be fetched by a program.
@@ -34,7 +34,7 @@ Given an identifier, the bibliographic details can be fetched by a program.
 
 Keep the fetched metadata in the repository, as a BibTeX file or as JSON, and do not query these services each time a page is displayed.
 
-A note on copyright.  Bibliographic facts such as authors, titles and page numbers are free to reuse, and Crossref says as much of its metadata.  Abstracts and reviews are different: arXiv releases its metadata, including abstracts, under CC0, but its terms forbid serving the papers themselves from your site without permission; the zbMATH Open API [terms](https://static.zbmath.org/legal/api-terms-and-conditions.html) license its data under CC BY-SA, which requires attribution; and abstracts from publishers may be under copyright.  Link to papers and cite them, and write your own descriptions.
+A note on copyright.  Bibliographic facts such as authors, titles and page numbers are free to reuse, and Crossref [says as much](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) of its metadata.  Abstracts and reviews are different: arXiv releases its metadata, including abstracts, under CC0, but its [terms](https://info.arxiv.org/help/api/tou.html) forbid serving the papers themselves from your site without permission; the zbMATH Open API [terms](https://static.zbmath.org/legal/api-terms-and-conditions.html) license its data under CC BY-SA, which requires attribution; and abstracts from publishers may be under copyright.  Link to papers and cite them, and write your own descriptions.
 
 # Linking to other databases
 

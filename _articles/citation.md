@@ -14,7 +14,7 @@ Put a page titled "How to cite" where every user will find it, and give text tha
 
  * The LMFDB's [citation page](https://www.lmfdb.org/citation) gives a BibTeX entry for the database, and suggests citing a single object the way one cites a theorem within a book: `\cite[\href{https://www.lmfdb.org/EllipticCurve/Q/11.a2}{Elliptic Curve 11.a2}]{lmfdb}`.  The Stacks project recommends the same form for its [tags](https://stacks.math.columbia.edu/tags).
  * The [OEIS](https://oeis.org/wiki/Welcome#Referencing_the_OEIS) gives a one-line citation for the database, and asks that a particular sequence be cited by its A-number and URL.
- * The [House of Graphs](https://houseofgraphs.org/) asks on its front page that users cite the paper describing it, which appeared in Discrete Applied Mathematics.
+ * The [House of Graphs](https://houseofgraphs.org/) asks on its front page that users cite the [paper describing it](https://doi.org/10.1016/j.dam.2012.07.018), which appeared in Discrete Applied Mathematics.
  * [FindStat](https://www.findstat.org/Citations/) gives a BibTeX entry, a URL form for individual statistics, and an email address to which users are asked to report their publications.
  * [GAP](https://www.gap-system.org/cite/) has a `Cite` function that prints the citation for the running version, and asks users to cite each package they relied on with its version.
 
@@ -35,7 +35,7 @@ The reasoning behind these practices is set out in two documents from FORCE11: t
 
 A paper remains the unit of credit that hiring committees and citation indexes understand best, so write at least one, and name it on the citation page.
 
- * A paper in a mathematics journal can describe the database together with the mathematics and algorithms behind it.  The House of Graphs paper above is one example, and [A database of Belyi maps](https://arxiv.org/abs/1805.07751) appeared in the proceedings of the [Algorithmic Number Theory Symposium](https://antsmath.org/), which is held every two years.
+ * A paper in a mathematics journal can describe the database together with the mathematics and algorithms behind it.  The [House of Graphs paper](https://doi.org/10.1016/j.dam.2012.07.018) above is one example, and [A database of Belyi maps](https://arxiv.org/abs/1805.07751) appeared in the proceedings of the [Algorithmic Number Theory Symposium](https://antsmath.org/), which is held every two years.
  * The [Journal of Software for Algebra and Geometry](https://msp.org/jsag/about/journal/about.html) publishes short articles on software, each accompanied by its source code, which is refereed along with the article.  It charges no fees to authors or readers.
  * The [Journal of Open Source Software](https://joss.readthedocs.io/en/latest/submitting.html) publishes brief papers describing research software, reviewed in the open on Github and free of charge.  It requires an open source license and evidence of use in research, and excludes most web-based tools, so it fits the library behind a database better than the website.
  * The LMS Journal of Computation and Mathematics, which covered computational aspects of mathematics and published two of the ANTS proceedings, [ceased publication](https://www.cambridge.org/core/journals/lms-journal-of-computation-and-mathematics) in 2017.

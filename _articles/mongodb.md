@@ -32,7 +32,7 @@ The [LMFDB](/d/lmfdb) was first built on MongoDB.  Costa and Roe, in [Zen and th
 
  * The manual's [getting started](https://www.mongodb.com/docs/manual/tutorial/getting-started/) guide introduces inserting and querying, and the section on [data modeling](https://www.mongodb.com/docs/manual/data-modeling/) discusses how to divide data among documents and collections.
  * From Python, [PyMongo](https://www.mongodb.com/docs/languages/python/pymongo-driver/current/) is the official driver.  Queries are themselves dictionaries: `db.graphs.find({"invariants.girth": 3, "vertices": {"$lte": 10}})` returns the graphs on at most ten vertices with girth 3.
- * As in any database, a search is fast only with an [index](https://www.mongodb.com/docs/manual/indexes/); without one, every document in the collection is scanned.  A [multikey index](https://www.mongodb.com/docs/manual/core/indexes/index-types/index-multikey/) covers fields that hold arrays.
+ * As in any database, a search of a large collection is fast only with an [index](https://www.mongodb.com/docs/manual/indexes/); without one, every document in the collection is scanned, which is tolerable only while the collection is small.  A [multikey index](https://www.mongodb.com/docs/manual/core/indexes/index-types/index-multikey/) covers fields that hold arrays.
  * [Schema validation](https://www.mongodb.com/docs/manual/core/schema-validation/) lets you attach rules to a collection, giving the required fields and their types, once the structure has settled.  Violations can be rejected or merely logged.
 
 Two limits bear on mathematical data.  The [numeric types](https://www.mongodb.com/docs/manual/reference/bson-types/) are 32-bit and 64-bit integers, floating point numbers, and a decimal type with 34 digits of precision; there are no arbitrary precision integers, so large integers must be stored as strings.  A single document may be at most 16MiB.
@@ -45,7 +45,7 @@ Since October 2018 the server has been released under the [Server Side Public Li
 
 # The LMFDB's migration
 
-In March 2018 the LMFDB decided to move from MongoDB to PostgreSQL, and most of the work was done by that August.  The paper cited above is the primary account, and anyone weighing the two systems should read its fourth section.  The reasons it gives are these.
+In March 2018 the LMFDB decided to move from MongoDB to PostgreSQL, and most of the work was done by that August.  The paper of Costa and Roe cited above, [Zen and the Art of Database Maintenance](https://math.mit.edu/~edgarc/files/papers/Costa,%20Roe%20-%20Zen%20and%20the%20Art%20of%20Database%20Maintenance.pdf), is the primary account, and anyone weighing the two systems should read its fourth section.  The reasons it gives are these.
 
  * Performance was the main one.  Searches that the site wanted to support stalled on common inputs; for instance, searching number fields by conditions on their set of ramified primes took several minutes, where in PostgreSQL most such queries finish in a couple of seconds.
  * MongoDB lacked arbitrary precision integers, so that large integers were stored as strings and "various workarounds were required to sort and search the data correctly".

@@ -29,7 +29,7 @@ A search form on the public internet will receive every input imaginable.
 
  * Never build an SQL query by pasting the user's text into a string.  Doing so allows [SQL injection](https://xkcd.com/327/), where a suitably crafted input runs arbitrary commands against your database.  Every database library provides a way to pass values separately from the query; see the documentation for [psycopg](https://www.psycopg.org/psycopg3/docs/basic/params.html) and the OWASP [cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html).  Connect to the database as a user with read-only access as well.
  * Set a time limit on queries (see [PostgreSQL](/a/postgres)), and tell the user when it is exceeded.
- * Create indexes for the searches you expect.  [Use The Index, Luke](https://use-the-index-luke.com/) explains how.
+ * Once a table is too large to scan quickly, create indexes for the searches you expect.  [Use The Index, Luke](https://use-the-index-luke.com/) explains how.
  * Return results a page at a time.  The obvious way to fetch page 500 has the database compute and discard the first 499; the better way is explained in [We need tool support for keyset pagination](https://use-the-index-luke.com/no-offset).
  * Counting all the matches for a query can be far slower than finding the first fifty.  Consider reporting counts only when they are cheap.
 

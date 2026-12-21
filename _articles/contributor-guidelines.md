@@ -24,7 +24,7 @@ The Open Source Guides have a [checklist](https://opensource.guide/starting-a-pr
 
 This is the part with no counterpart in software projects.  A contribution to a database is a mathematical claim, and the guide should say what evidence must accompany it.
 
- * Require a source.  π-Base asks that contributions cite a peer-reviewed publication, preferably through its zbMATH entry, and states that it is not itself a forum for peer review: a result not in the literature should first be posted as a question and answer on Mathematics Stack Exchange or MathOverflow and then cited from there.  See [connections to the literature](/a/literature) for how to record sources.
+ * Require a source.  π-Base [asks](https://github.com/pi-base/data/blob/main/CONTRIBUTING.md) that contributions cite a peer-reviewed publication, preferably through its zbMATH entry, and states that it is not itself a forum for peer review: a result not in the literature should first be posted as a question and answer on Mathematics Stack Exchange or MathOverflow and then cited from there.  See [connections to the literature](/a/literature) for how to record sources.
  * For computed data, say what level of rigor you accept (proved, conditional on a named conjecture, or heuristic), and ask how the data was [checked](/a/math-testing).  The LMFDB's section on elliptic curves, for example, has a page on the source of its data and another on its [reliability](https://www.lmfdb.org/EllipticCurve/Q/Reliability).
  * Say who decides when a contributor and a reviewer disagree about the mathematics.
 

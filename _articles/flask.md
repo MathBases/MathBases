@@ -22,7 +22,7 @@ Flask does not prescribe how to reach your data.  You can write SQL directly, us
 
 # Deployment
 
-The server that starts when you type `flask run` is meant for development, and the documentation is emphatic that it should not be used for a public site.  In production, the application runs under a server such as [Gunicorn](https://gunicorn.org/), usually behind nginx.  The Flask documentation has a section on [deploying to production](https://flask.palletsprojects.com/en/stable/deploying/), and its page of [security considerations](https://flask.palletsprojects.com/en/stable/web-security/) is short and worth reading before your site is public.
+The server that starts when you type `flask run` is meant for development, and the documentation is [emphatic](https://flask.palletsprojects.com/en/stable/server/) that it should not be used for a public site.  In production, the application runs under a server such as [Gunicorn](https://gunicorn.org/), usually behind nginx.  The Flask documentation has a section on [deploying to production](https://flask.palletsprojects.com/en/stable/deploying/), and its page of [security considerations](https://flask.palletsprojects.com/en/stable/web-security/) is short and worth reading before your site is public.
 
 # Freezing
 

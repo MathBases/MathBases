@@ -40,7 +40,7 @@ By default, a column's declared type is a recommendation, and any column will ac
 
 # Indexes and search
 
-A search is fast only if there is an index it can use.  SQLite's [query planning](https://www.sqlite.org/queryplanner.html) page introduces what an index is and which queries it helps, and [`EXPLAIN QUERY PLAN`](https://www.sqlite.org/eqp.html) reports whether a particular query uses one.
+On a table of a few thousand rows every search is fast, since reading the whole table takes little time.  As a table grows, a search stays fast only if there is an index it can use.  SQLite's [query planning](https://www.sqlite.org/queryplanner.html) page introduces what an index is and which queries it helps, and [`EXPLAIN QUERY PLAN`](https://www.sqlite.org/eqp.html) reports whether a particular query uses one.
 
 Two built-in features go beyond ordinary columns.
 

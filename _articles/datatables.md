@@ -34,7 +34,7 @@ The [data](https://datatables.net/manual/core/data/) page of the manual describe
 
 # How large a table
 
-The DataTables [FAQ](https://datatables.net/faqs/index) gives rough capacities of 5,000 rows when the data is in the HTML, 50,000 when it is loaded from JSON, and millions with server-side processing, described below.  The manual's own rule of thumb is to process in the browser below 10,000 rows and on the server above 100,000.  Every visitor downloads the entire table, so its size in megabytes matters as well.
+The DataTables [FAQ](https://datatables.net/faqs/index) gives rough capacities of 5,000 rows when the data is in the HTML, 50,000 when it is loaded from JSON, and millions with server-side processing, described below.  The manual's own [rule of thumb](https://datatables.net/manual/core/data/) is to process in the browser below 10,000 rows and on the server above 100,000.  Every visitor downloads the entire table, so its size in megabytes matters as well.
 
 With [server-side processing](https://datatables.net/manual/core/server-side), each sort, search or change of page sends a request to your server, which replies with the rows to display and the total counts.  This requires a [web application](/a/flask) that translates those requests into database queries.  At that point DataTables supplies only the display, and you should weigh it against writing a search form and results page yourself.
 

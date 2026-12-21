@@ -3,7 +3,7 @@ layout: plain
 ---
 <h1 class="smallcaps">Improving Mathbases</h1>
 
-We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  Any contributions will be released under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file).
+We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  Any contributions will be released under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file), and contributions of code under the [MIT](https://github.com/MathBases/MathBases/blob/main/LICENSE-CODE) license.
 
 ## Adding databases to the index
 
@@ -46,6 +46,10 @@ You may have an idea for a database but lack the time or mathematical expertise 
 ## Announcing a conference
 
 If you know of a conference or workshop focused on mathematical databases, please let us know or add it to the list of [conferences](conferences) by making a pull request.
+
+## Working with an AI agent
+
+If you are using an AI agent to prepare a contribution, read [Working with AI agents](/agents/), which says what agents do well here, what to keep for yourself and what to check.  Point the agent at the guide for the task: <a href="/agents/add-dataset.md">adding a dataset</a>, <a href="/agents/badges.md">evaluating badges</a> or <a href="/agents/create.md">helping to create a database</a>.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and say in the pull request that an agent drafted it.
 
 ## Validation
 

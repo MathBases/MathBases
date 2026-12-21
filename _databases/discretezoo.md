@@ -7,6 +7,8 @@ authors:
   homepage: https://jaanos.github.io/
   orcid: "https://orcid.org/0000-0001-8061-9169"
 id: discretezoo
+redirect_from:
+  - /dataset/discretezoo
 location: https://www.discretezoo.xyz/
 code_location: https://github.com/discretezoo
 date_added: 2023-12-06

@@ -5,6 +5,9 @@ authors:
   orcid: "https://orcid.org/0000-0003-3097-1572"
 - name: Igor Schein
 id: galois-polynomials
+redirect_from:
+  - /d/galois_polynomials
+  - /dataset/galois-polynomials
 location: http://pari.math.u-bordeaux.fr/galpol/
 access:
 - download

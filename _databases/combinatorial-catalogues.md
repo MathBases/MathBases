@@ -4,6 +4,9 @@ authors:
   name: Gordon Royle
   orcid: "https://orcid.org/0000-0003-2669-4437"
 id: combinatorial-catalogues
+redirect_from:
+  - /d/combinatorial_catalogues
+  - /dataset/combinatorial-catalogues
 location: http://staffhome.ecm.uwa.edu.au/~00013890/data.html
 title: Combinatorial Catalogues
 area:

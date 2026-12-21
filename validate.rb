@@ -15,6 +15,8 @@ class DatabaseEntryValidator
   REQUIRED_FIELDS = %w[id location title area].freeze
   STRING_FIELDS = %w[id location title].freeze
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
+  # /dataset/ was the entries' address prefix for a day in December 2023.
+  REDIRECT_RE = %r{\A/(d|dataset)/[A-Za-z0-9_-]+\z}
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
   AUTHOR_TYPES = %w[person organization].freeze
@@ -40,7 +42,7 @@ class DatabaseEntryValidator
     license license_note num_objects num_datasets related num_contributors size is_compressed
     generation_time code_location doi version version_date changelog start_date end_date accessible
     mirrors date_added last_checked completeness searchable short_description contact_email authors
-    companion_papers citation references tags badges badge_evidence
+    companion_papers citation references tags badges badge_evidence redirect_from
   ].freeze
 
   def initialize(databases_dir: '_databases', areas_file: '_data/areas.yml', facets_file: '_data/facets.yml',
@@ -57,6 +59,8 @@ class DatabaseEntryValidator
     badges = YAML.load_file(badges_file)
     @badge_levels = badges['badges'].to_h { |b| [b['key'], (b['tiers'] || badges['levels']).size] }
     @related = {}
+    @redirects = Hash.new { |h, k| h[k] = [] }
+    @pages = {}
     @errors = []
     @warnings = []
     @ids_to_files = Hash.new { |h, k| h[k] = [] }
@@ -76,6 +80,7 @@ class DatabaseEntryValidator
     check_duplicate_ids
     check_citation_keys
     check_related_ids
+    check_former_ids
     report
   end
 
@@ -150,10 +155,13 @@ class DatabaseEntryValidator
     check_book_citation(filename, fm)
     check_reference_arxiv_ids(filename, fm)
     check_related(filename, fm)
+    check_redirect_from(filename, fm)
     check_id_matches_filename(filename, fm)
 
     id = fm['id']
     @ids_to_files[id] << filename if text?(id)
+    @pages[page_path(filename)] = filename
+    @pages["/d/#{id.downcase}"] ||= filename if text?(id)
   end
 
   def check_duplicate_keys(filename, frontmatter_text)
@@ -637,6 +645,17 @@ class DatabaseEntryValidator
     end
   end
 
+  def check_redirect_from(filename, fm)
+    return unless fm.key?('redirect_from')
+
+    paths = fm['redirect_from']
+    unless paths.is_a?(Array) && paths.all? { |p| p.is_a?(String) && p.match?(REDIRECT_RE) }
+      @errors << "#{filename}: redirect_from must be a list of former entry paths such as /d/old-id"
+      return
+    end
+    paths.each { |p| @redirects[p] << filename }
+  end
+
   def check_id_matches_filename(filename, fm)
     id = fm['id']
     return unless text?(id)
@@ -659,6 +678,21 @@ class DatabaseEntryValidator
 
       @errors << "duplicate id '#{id}' used by #{files.join(', ')}"
     end
+  end
+
+  # An address that an entry once had stays its own: no other entry may take it.
+  def check_former_ids
+    @redirects.each do |path, files|
+      owner = @pages[path.downcase]
+      @errors << "#{files.first}: redirect_from '#{path}' is the address of #{owner}" if owner
+      @errors << "redirect_from '#{path}' is claimed by #{files.join(', ')}" if files.size > 1
+    end
+  end
+
+  # Jekyll serves an entry at /d/ followed by the slug of its file name, which
+  # differs from the id when that has a trailing hyphen or capitals.
+  def page_path(filename)
+    "/d/#{File.basename(filename, '.md').downcase.gsub(/[^a-z0-9]+/, '-').gsub(/\A-|-\z/, '')}"
   end
 
   def check_related_ids

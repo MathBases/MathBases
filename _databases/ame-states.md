@@ -7,6 +7,9 @@ authors:
   name: Nikolai Wyderka
   orcid: "https://orcid.org/0000-0003-3002-9878"
 id: ame-states
+redirect_from:
+  - /d/ame_states
+  - /dataset/ame-states
 location: https://huberfe.github.io/ame
 companion_papers:
   - key: huber2018bounds

@@ -6,6 +6,9 @@ authors:
 - name: Bernardo Rodrigues
   orcid: "https://orcid.org/0000-0002-1349-0219"
 id: primitive-geometries-rank-2
+redirect_from:
+  - /d/primitive_geometries_rank_2
+  - /dataset/primitive-geometries-rank-2
 location: https://data.adam-journal.eu/apg/
 accessible: false
 mirrors:

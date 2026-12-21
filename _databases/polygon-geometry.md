@@ -3,6 +3,9 @@ authors:
 - name: Chris van Tienhoven
   homepage: https://chrisvantienhoven.nl/
 id: polygon-geometry
+redirect_from:
+  - /d/polygon_geometry
+  - /dataset/polygon-geometry
 location: https://www.chrisvantienhoven.nl/epg/
 date_added: 2023-12-06
 last_checked: 2026-12-18

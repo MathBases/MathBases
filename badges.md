@@ -10,6 +10,8 @@ Each medal in the tables below links to the index entries that hold the badge at
 
 A missing badge means the practice has not been assessed, and a level is the highest one checked so far.  Levels are not comparable between badges.
 
+If an AI agent is assessing a database for you, give it the <a href="/agents/badges.md">badge guide for agents</a> and see [Working with AI agents](/agents/).
+
 <div class="bgrid-host bgrid-host--legend">{% capture all %}{% for b in site.data.badges.badges %}{{ b.key }}{{ b.tiers.size | default: site.data.badges.levels.size }} {% endfor %}{% endcapture %}{% assign all = all | split: " " %}{% include badge-grid.html badges=all mode="full" master="large" %}</div>
 
 {% for group in site.data.badges.groups %}{% if group.key == "seal" %}{% continue %}{% endif %}

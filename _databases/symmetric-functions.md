@@ -4,6 +4,9 @@ authors:
   name: Per Alexandersson
   orcid: "https://orcid.org/0000-0003-2176-0554"
 id: symmetric-functions
+redirect_from:
+  - /d/symmetric_functions
+  - /dataset/symmetric-functions
 location: https://www.symmetricfunctions.com
 title: The symmetric functions catalog
 kind: knowledge base

@@ -1,5 +1,7 @@
 ---
 id: polyhedron
+redirect_from:
+  - /dataset/polyhedron
 location: https://netlib.org/polyhedra/
 date_added: 2023-12-06
 last_checked: 2026-12-18

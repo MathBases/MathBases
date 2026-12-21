@@ -4,6 +4,9 @@ authors:
   homepage: "https://www.jooyandeh.com/"
   orcid: "https://orcid.org/0009-0002-3183-7703"
 id: simple-k-angulations
+redirect_from:
+  - /d/simple_k_angulations
+  - /dataset/simple-k-angulations
 location: https://www.jooyandeh.com/combinatorics/graph/data/planar/k-angulation/
 area:
 - combinatorics

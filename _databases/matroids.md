@@ -9,6 +9,8 @@ authors:
 - homepage: "https://www.cs.unb.ca/~bremner/"
   name: David Bremner
 id: matroids
+redirect_from:
+  - /dataset/matroids
 location: https://pypi.org/project/matroid-database/
 companion_papers:
   - key: matsumoto2011matroid

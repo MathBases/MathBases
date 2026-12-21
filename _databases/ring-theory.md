@@ -4,6 +4,9 @@ authors:
   name: Ryan C. Schwiebert
   orcid: "https://orcid.org/0000-0001-9230-3938"
 id: ring-theory
+redirect_from:
+  - /d/ring_theory
+  - /dataset/ring-theory
 location: https://ringtheory.herokuapp.com/
 code_location: https://github.com/rschwiebert/RingApp
 date_added: 2023-12-06

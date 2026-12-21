@@ -5,6 +5,9 @@ authors:
 - homepage: "https://agag-malle.math.rptu.de/~malle/en/index.html"
   name: Gunter Malle
 id: number-fields-km
+redirect_from:
+  - /d/number_fields_km
+  - /dataset/number-fields-km
 location: https://galoisdb.math.uni-paderborn.de/
 area:
 - number theory

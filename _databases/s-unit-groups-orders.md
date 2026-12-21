@@ -14,6 +14,9 @@ authors:
   name: "Sebastian Sch\xF6nnenbeck"
   email: schoennenbeck@gmail.com
 id: s-unit-groups-orders
+redirect_from:
+  - /d/s_unit_groups_orders
+  - /dataset/s-unit-groups-orders
 location: https://www.math.rwth-aachen.de/~Gabriele.Nebe/UnitGroupsOfOrders/
 title: (S-)Unit Groups of Orders
 num_datasets: 8

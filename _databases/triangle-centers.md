@@ -4,6 +4,9 @@ authors:
   name: Clark Kimberling
   orcid: "https://orcid.org/0000-0001-8811-4392"
 id: triangle-centers
+redirect_from:
+  - /d/triangle_centers
+  - /dataset/triangle-centers
 location: https://faculty.evansville.edu/ck6/encyclopedia/ETC.html
 num_objects: 73461
 area:

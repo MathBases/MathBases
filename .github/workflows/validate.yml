@@ -23,3 +23,18 @@ jobs:
         run: ruby bin/gen_ref_labels_test.rb
       - name: Validate database entries
         run: ruby validate.rb
+
+  api:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Generate sort keys
+        run: ruby bin/gen_sort_keys.rb
+      - name: Build with Jekyll
+        run: bundle exec jekyll build
+      - name: Check the JSON index against its schema
+        run: ruby bin/check_api.rb

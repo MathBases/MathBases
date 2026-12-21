@@ -1,5 +1,8 @@
 ---
 id: encyclopedia-graphs
+redirect_from:
+  - /d/encyclopedia_graphs
+  - /dataset/encyclopedia-graphs
 location: https://atlas.gregas.eu/
 authors:
 - name: Abelium d.o.o., Research & Development

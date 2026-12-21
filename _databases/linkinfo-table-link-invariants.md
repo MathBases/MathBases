@@ -6,6 +6,9 @@ authors:
   name: Allison Moore
   orcid: "https://orcid.org/0000-0002-3266-9601"
 id: linkinfo-table-link-invariants
+redirect_from:
+  - /d/linkinfo_table_link_invariants
+  - /dataset/linkinfo-table-link-invariants
 location: https://knotinfo.org/linkinfo/
 title: 'LinkInfo: Table of Link Invariants'
 area:

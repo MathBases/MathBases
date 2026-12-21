@@ -6,6 +6,9 @@ authors:
   name: Alexander Hulpke
   orcid: "https://orcid.org/0000-0002-5210-6283"
 id: polytopes-derived-from-sporadic
+redirect_from:
+  - /d/polytopes_derived_from_sporadic
+  - /dataset/polytopes-derived-from-sporadic
 location: https://www.abstract-polytopes.com/sporpolys/
 date_added: 2023-12-06
 last_checked: 2026-12-18

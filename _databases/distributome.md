@@ -10,6 +10,8 @@ authors:
   name: Kyle Siegrist
   orcid: "https://orcid.org/0000-0002-8273-6438"
 id: distributome
+redirect_from:
+  - /dataset/distributome
 location: https://distributome.org/
 date_added: 2023-12-06
 last_checked: 2026-12-18

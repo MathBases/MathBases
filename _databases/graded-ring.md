@@ -7,6 +7,9 @@ authors:
   name: Alexander Kasprzyk
   orcid: "https://orcid.org/0000-0003-2340-5257"
 id: graded-ring
+redirect_from:
+  - /d/graded_ring
+  - /dataset/graded-ring
 location: https://www.grdb.co.uk/
 num_contributors: 14
 num_datasets: 18

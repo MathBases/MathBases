@@ -6,6 +6,9 @@ authors:
     name: Steven Clontz
     orcid: "https://orcid.org/0000-0002-4938-4274"
 id: pi-base
+redirect_from:
+  - /d/pi_base
+  - /dataset/pi-base
 location: https://topology.pi-base.org
 title: "π-Base"
 ascii_name: "pi-base"

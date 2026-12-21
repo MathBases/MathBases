@@ -20,9 +20,6 @@ num_objects: 133
 end_date: 1997
 last_checked: 2026-12-19
 short_description: "Putatively optimal arrangements of n points on the sphere in 3 dimensions minimising the Coulomb (1/r) energy, for n = 4 to 132 and a few larger n, with coordinates."
-related:
-  - id: sloane-tables
-    relation: part of
 authors:
   - name: R. H. Hardin
   - name: N. J. A. Sloane
@@ -30,6 +27,8 @@ authors:
     orcid: "https://orcid.org/0000-0001-7386-5222"
   - name: W. D. Smith
 related:
+  - id: sloane-tables
+    relation: part of
   - id: cambridge-energy-landscape-database
     relation: superseded by
 references:

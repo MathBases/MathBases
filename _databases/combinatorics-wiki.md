@@ -7,12 +7,12 @@ area:
 msc:
   - "05C35"
   - "05B15"
-kind: knowledge base
+kind: record table
 compiled_by: curated
 license: "none"
 start_date: 2010
 last_checked: 2026-12-19
-short_description: "Wiki, edited by researchers in each field, on the current state of extremal problems such as the degree/diameter problem, the cage problem and extremal C_t-free graphs, with tables of best known results and open problems."
+short_description: "Tables, kept by researchers in each area, of the largest known graphs for the degree/diameter problem, the smallest known cages for the degree/girth problem and extremal C_t-free graphs, with bounds, constructions and references."
 authors:
   - name: E. Loz
   - name: H. Pérez-Rosés
@@ -25,7 +25,7 @@ tags:
   - "cages"
   - "girth"
   - "extremal graphs"
-  - "open problems"
+  - "record graphs"
 citation:
   - key: combinatoricswiki
     type: website
@@ -47,13 +47,16 @@ badges:
   - collaborative
 ---
 
-Combinatorics Wiki presents the latest results on a few problem areas in combinatorics, updated only by
-active researchers in those areas. The problem areas are enumeration of Latin squares and rectangles, the
-cage (degree/girth) problem, the degree/diameter problem, the maximum degree-and-diameter-bounded subgraph
-problem, and extremal C<sub>t</sub>-free graphs. The cage, degree/diameter and extremal C<sub>t</sub>-free pages
-define the problems and keep tables of the largest known graphs and best bounds for several graph classes, with
-references; the Latin squares and degree-and-diameter-bounded subgraph areas have no page yet. There are also lists of
-open problems in degree/diameter and degree/girth.
+The data in Combinatorics Wiki are its record tables, updated only by active researchers in each area. The
+degree/diameter pages give the largest known graphs of given maximum degree and diameter, for general, Cayley,
+bipartite, planar and other classes of graphs, with the construction and reference behind each entry. The cage
+pages give the orders of the smallest known regular graphs of given degree and girth with upper and lower
+bounds, and the extremal C<sub>t</sub>-free pages give the maximum numbers of edges in graphs without cycles of
+given lengths. Each table records who found the graph and how.
+
+Around the tables the wiki has expository pages defining the problems and lists of open problems in
+degree/diameter and degree/girth; the Latin squares and degree-and-diameter-bounded subgraph areas have no page
+yet.
 
 In December 2026 the wiki had 144 content pages. The main page gives a recommended citation and asks people
 proposing new problem areas to contact the moderators.

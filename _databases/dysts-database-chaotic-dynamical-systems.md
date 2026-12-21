@@ -26,9 +26,6 @@ code_location: "https://github.com/GilpinLab/dysts"
 start_date: 2020
 mirrors:
   - "https://huggingface.co/datasets/williamgilpin/dysts"
-related:
-  - id: sprott-common-chaotic-systems
-    relation: overlaps
 version: "1.0"
 version_date: 2026-11-09
 changelog: "https://github.com/GilpinLab/dysts/releases"

@@ -2,6 +2,8 @@
 id: math-coding
 title: Writing code
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 While the details will of course vary with the mathematics, we collect here some advice for writing the code that computes a dataset.  Such code differs from the code written for a single paper in that it will run for much longer, on many more inputs, and its output will be used by people who cannot ask you what it means.

@@ -2,6 +2,8 @@
 id: team-building
 title: Finding collaborators
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A database is more work than a paper, and the work is of more kinds: mathematics, programming, web development, system administration and writing.  Few people enjoy all of these.  Working in a group lets each part be done by someone who is good at it, and provides the feedback that catches both mathematical errors and confusing interfaces before users find them.  It also improves the odds that the project survives when its founder becomes busy with something else.

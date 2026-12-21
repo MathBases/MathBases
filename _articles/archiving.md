@@ -2,6 +2,8 @@
 id: archiving
 title: Archiving data
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Mathematical publications have a well developed infrastructure for preservation over long time scales.  Libraries worldwide provide the ability to find and read articles from a century ago.

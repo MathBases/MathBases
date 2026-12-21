@@ -724,3 +724,13 @@ a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
 @keyframes desc-in {
   from { opacity: 0; }
 }
+
+/* Best-practices article: a badge medal in the margin of each practice */
+.practice-list { list-style: none; padding-left: 0; }
+.practice-list > li { position: relative; min-height: 48px; padding-left: 54px; }
+.practice-badge { position: absolute; left: 0; top: 3px; --badge-size: 40px; }
+a.practice-badge, a.practice-badge:hover { border-bottom: 0; }
+.practice-badge .mb-badge { transition: transform 0.1s; }
+.practice-badge:hover .mb-badge, .practice-badge:focus-visible .mb-badge { transform: scale(1.12); }
+
+.page__content p.article-author-note { margin-top: -1.5em; font-size: 0.8em; color: #666; }

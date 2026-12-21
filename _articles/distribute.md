@@ -2,6 +2,8 @@
 id: distribute
 title: Distributing data
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 The first decision to make about a dataset is the form in which other people will receive it.  The options below are not exclusive: the [LMFDB](/d/lmfdb) is a website, but its elliptic curves over the rationals are also available inside Sage, Magma and Pari, and many of its sections are described in papers with their own supplementary files.  Still, each option makes different demands on your time, and it is worth choosing a primary one early since it shapes the [schema](/a/schema), the [hosting](/a/hosting) and the amount of [interface work](/a/website-coding) ahead of you.

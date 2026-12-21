@@ -2,6 +2,8 @@
 id: flask
 title: Flask
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [Flask](https://flask.palletsprojects.com/en/stable/) is a web application framework written in Python.  A Flask application is a collection of Python functions, each attached to a URL pattern; when a request arrives, the corresponding function runs, usually queries a [database](/a/backend), and returns a web page built by filling in a [Jinja](/a/jinja) template.  This technique allows the [LMFDB](/d/lmfdb) to contain hundreds of millions of pages, each created on demand from a few dozen templates and an underlying [PostgreSQL database](/a/postgres).
@@ -20,7 +22,7 @@ Flask does not prescribe how to reach your data.  You can write SQL directly, us
 
 # Deployment
 
-The server that starts when you type `flask run` is meant for development, and the documentation is emphatic that it should not be used for a public site.  In production, the application runs under a server such as [Gunicorn](https://gunicorn.org/), usually behind nginx.  The Flask documentation has a section on [deploying to production](https://flask.palletsprojects.com/en/stable/deploying/), and its page of [security considerations](https://flask.palletsprojects.com/en/stable/web-security/) is short and worth reading before your site is public.
+The server that starts when you type `flask run` is meant for development, and the documentation is [emphatic](https://flask.palletsprojects.com/en/stable/server/) that it should not be used for a public site.  In production, the application runs under a server such as [Gunicorn](https://gunicorn.org/), usually behind nginx.  The Flask documentation has a section on [deploying to production](https://flask.palletsprojects.com/en/stable/deploying/), and its page of [security considerations](https://flask.palletsprojects.com/en/stable/web-security/) is short and worth reading before your site is public.
 
 # Freezing
 

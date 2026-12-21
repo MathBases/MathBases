@@ -2,6 +2,8 @@
 id: jinja
 title: Jinja
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 [Jinja](https://jinja.palletsprojects.com/en/stable/) is a templating engine for Python.  A template is a text file with placeholders; rendering it against some data fills in the placeholders and produces a document.  Jinja is best known as the engine behind [Flask](/a/flask), where it produces the HTML for each page, but it is a general tool that can equally generate a static website, a LaTeX table or a file of Magma code from the contents of a database.

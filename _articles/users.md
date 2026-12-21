@@ -2,6 +2,8 @@
 id: users
 title: User accounts and contributions
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Many databases benefit from contributions by their users: new objects, corrections, references to the literature, comments.  Accepting them requires a way to know who is contributing and a process for reviewing what they submit.  There are two broad approaches, which differ greatly in the amount of work they require from you.

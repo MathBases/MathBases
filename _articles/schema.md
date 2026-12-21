@@ -2,6 +2,8 @@
 id: schema
 title: Creating a schema
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A schema is a document that describes the tables in your database: the name, type and meaning of each column, and how the tables relate to each other.  If you are using a relational database, creating a schema is a necessary step in defining how your data fits together.  Even if you are storing your data in another way, writing a schema before you compute forces you to decide exactly what you are computing, which is worth doing before the computation and not after.

@@ -2,6 +2,8 @@
 id: name-and-url
 title: Names and URLs
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 If you are creating a website to distribute your database, it needs a name, an address, and a scheme for addressing the objects inside it.  All three are difficult to change once people have begun citing you, so they deserve more thought than they usually get.

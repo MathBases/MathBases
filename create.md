@@ -11,9 +11,9 @@ If our [list](/) of databases has inspired you to create your own, you've come t
 
 2. Decide how you want to [distribute](a/distribute) your data: as a webpage, within a computer algebra system, as an appendix to a paper, within an existing database, or as plain-text files.
 
-3. Decide how you want to collaborate: is this a solo project or are you [building a team](a/team-building)?
+3. Decide how you want to collaborate: is this a solo project or are you [building a team](a/team-building)?  If others will contribute, write down [contributor guidelines](a/contributor-guidelines), and think early about [funding](a/funding).
 
-4. Decide how you want to [host](a/hosting) your data and what [back-end](a/backend) and [front-end](a/frontend) tools best suit your needs.  We are working on creating [templates](a/templates) to make getting started even easier.
+4. Decide how you want to [host](a/hosting) your data and what [back-end](a/backend) and [front-end](a/frontend) tools best suit your needs.  We have articles on the tools we would start with: [SQLite](a/sqlite) or [PostgreSQL](a/postgres) to hold the data, [GitHub Pages and Jekyll](a/github-pages) or [Flask](a/flask) to serve it, and [DataTables](a/datatables) to display it.  Two more cover tools that suit particular cases: [Django](a/django), for sites where people enter and edit the data, and [MongoDB](a/mongodb), for data too irregular for tables.  We are working on creating [templates](a/templates) to make getting started even easier.
 
 5. Pick [licenses](a/licenses) for your data and code, as well as a [name and URL](a/name-and-url) for your project.
 
@@ -35,21 +35,27 @@ If our [list](/) of databases has inspired you to create your own, you've come t
 {:start="11"}
 11. Create a [search interface](a/searching) that is appropriate for your dataset.
 
-12. If making a website, refine your design using [CSS](a/css), [a logo](a/logo), [user contributions](a/users), connections to the mathematical literature, and [interactive features](a/interactive).
+12. If making a website, refine your design using [CSS](a/css), [a logo](a/logo), [user contributions](a/users), [connections to the mathematical literature](a/literature), [pictures of your objects](a/visualization), and [interactive features](a/interactive).  Check that the result is [accessible](a/accessibility) and that the mathematics is typeset well.
 
-13. Create [documentation and tutorials](a/documentation) for using your data.
+13. Provide an [API or bulk downloads](a/api) so that programs can use your data as well as people.
+
+14. Create [documentation and tutorials](a/documentation) for using your data, and explain [how to cite it](a/citation).
+
+15. Compare your project against our list of [best practices](a/best-practices).
 
 # Maintenance
 
-{:start="14"}
-14. If your project continues to grow, it is very helpful to add [continuous integration testing](a/ci-testing) to catch interface errors.
+{:start="16"}
+16. If your project continues to grow, it is very helpful to add [continuous integration testing](a/ci-testing) to catch interface errors.
 
-15. If you are hosting a website, you may eventually need to implement strategies for [fighting bots](a/bot-fighting).
+17. If you are hosting a website, [keeping it running](a/maintenance) takes ongoing work, and you may eventually need to implement strategies for [fighting bots](a/bot-fighting).
 
-16. Make a plan for the [long term preservation](a/archiving) of your data so that it is still available after you have retired and are no longer paying for website hosting.
+18. Have a process for [updating and correcting](a/updating) your data as errors are found and new results come in.
+
+19. Make a plan for the [long term preservation](a/archiving) of your data so that it is still available after you have retired and are no longer paying for website hosting.
 
 # Help others
 
-{:start="17"}
-17. Now that you are an expert on databases, [contribute an article here](contributing), [create a template](a/templates) or join the [MathBases Zulip chat server](https://code4math.zulipchat.com/#narrow/stream/416464-MathBases) and help others realize their data dreams!
+{:start="20"}
+20. Now that you are an expert on databases, [contribute an article here](contributing), [create a template](a/templates) or join the [MathBases Zulip chat server](https://code4math.zulipchat.com/#narrow/stream/416464-MathBases) and help others realize their data dreams!
 

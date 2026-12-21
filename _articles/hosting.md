@@ -2,6 +2,8 @@
 id: hosting
 title: Hosting options
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 Where your data lives determines what kind of interface you can offer, how much you pay, and how much time you spend as a system administrator.  The main question is whether you need to run your own code on a server in response to each request (a *dynamic* site), or whether it suffices to serve files that were prepared in advance (a *static* site).  Static hosting is free or nearly so and needs no maintenance; dynamic hosting is neither.  See [backend tools](/a/backend) for how much can be done with a static site, which is more than one might expect.

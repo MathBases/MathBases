@@ -2,6 +2,8 @@
 id: licenses
 title: Licensing data and code
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 A license tells others what they are legally allowed to do with your code and data.  Without one, the default in most countries is that they may do nothing: code with no license cannot legally be copied or modified, whatever its author intended.  We recommend open licenses for both code and data, as the way to maximize their use.  Choosing takes a few minutes and is much easier at the start of a project than after a dozen people have contributed.

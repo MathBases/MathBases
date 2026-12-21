@@ -2,6 +2,8 @@
 id: ci-testing
 title: Continuous integration
 author: David Roe
+author_homepage: https://math.mit.edu/~roed/
+author_note: with additions and revisions using Claude Fable 5.2
 ---
 
 If development of your database continues past its initial publication, changes will eventually break something: a page that no longer loads, a search that returns the wrong results, a link that leads nowhere.  Tests catch such problems, but only if they are run, and people forget to run them.  Continuous integration is the practice of having a server run the tests automatically every time the code changes, and report the result before the change is accepted.

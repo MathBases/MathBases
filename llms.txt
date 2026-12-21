@@ -25,4 +25,5 @@
 - [Index](https://mathbases.org/): searchable table of databases
 - [Creating a database](https://mathbases.org/create): the step-by-step guide the agent guides follow
 - [Contributing](https://mathbases.org/contributing)
+- [Working with AI agents](https://mathbases.org/agents/): what to hand an agent and what to check
 - [Policies](https://mathbases.org/policies): what is in scope

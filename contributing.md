@@ -49,7 +49,7 @@ If you know of a conference or workshop focused on mathematical databases, pleas
 
 ## Working with an AI agent
 
-If you are using an AI agent to prepare a contribution, point it at the [guides for agents](/agents/), which cover adding a database to the index and helping to create a new one.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and say in the pull request that an agent drafted it.
+If you are using an AI agent to prepare a contribution, read [Working with AI agents](/agents/), which says what agents do well here, what to keep for yourself and what to check.  Point the agent at the guide for the task: <a href="/agents/add-dataset.md">adding a dataset</a>, <a href="/agents/badges.md">evaluating badges</a> or <a href="/agents/create.md">helping to create a database</a>.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and say in the pull request that an agent drafted it.
 
 ## Validation
 

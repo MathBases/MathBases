@@ -3,7 +3,7 @@ layout: plain
 ---
 <h1 class="smallcaps">Implementing Mathematical DataBases</h1>
 
-If our [list](/) of databases has inspired you to create your own, you've come to the right place.  We've collected articles and documentation aimed at helping mathematicians create their own databases for inclusion in the index.  In addition to these written resources, you can find other people interested in mathematical databases on the [MathBases Zulip chat server](https://code4math.zulipchat.com/#narrow/stream/416464-MathBases).  Attending a [conference or workshop](conferences) is also a good way to find people to talk to about your project.  If you are working with an AI agent, there is a [version of this page for agents](/agents/).
+If our [list](/) of databases has inspired you to create your own, you've come to the right place.  We've collected articles and documentation aimed at helping mathematicians create their own databases for inclusion in the index.  In addition to these written resources, you can find other people interested in mathematical databases on the [MathBases Zulip chat server](https://code4math.zulipchat.com/#narrow/stream/416464-MathBases).  Attending a [conference or workshop](conferences) is also a good way to find people to talk to about your project.  If you are working with an AI agent, see [what to hand it and what to check](/agents/), and give it the <a href="/agents/create.md">version of this page written for agents</a>.
 
 # Planning
 

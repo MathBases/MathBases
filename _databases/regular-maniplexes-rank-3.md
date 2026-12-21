@@ -31,8 +31,6 @@ authors:
 related:
   - id: regular-maps-hypermaps-polytopes
     relation: overlaps
-  - id: rotary-4-maniplexes-rotation-group-order
-    relation: overlaps
 tags:
   - "maniplexes"
   - "regular maps"
@@ -43,11 +41,11 @@ tags:
   - "MathDataHub"
 badges:
   - has_api
-  - schema2
+  - schema
   - provenance
 badge_evidence:
   has_api: "JSON query interface, e.g. https://data.mathhub.info/api/query/maniplexes/ and /count, documented in https://github.com/MathHubInfo/mhd"
-  schema: "Typed properties with a schema theory: https://gl.mathhub.info/ODK/mbgen/blob/master/source/regular_maniplexes_schema.mmt"
+  schema: "Typed properties with a schema theory: https://gl.mathhub.info/ODK/mbgen/blob/master/source/regular_maniplexes_schema.mmt (it declares a field `degenerate` where the served collection has `polytope`, and describes 6 of the 13 fields)"
   provenance: "Provenance page: computed with GAP by Gabe Cunningham on 2019-08-20. https://data.mathhub.info/collection/maniplexes/provenance"
 ---
 

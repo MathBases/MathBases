@@ -31,8 +31,9 @@ Noam Elkies's page of tables of solutions and other information on Diophantine e
 dated between 2002 and 2004:
 
 - trinomials with unusual Galois groups;
-- congruent number curves ny^2 = x^3 - x: all |n| < 10^6 in the classes 8k+5, 8k+6 and 8k+7 for which the
-  curve has analytic rank at least 3, and conditional lists up to 10^7;
+- congruent number curves ny^2 = x^3 - x: all |n| = 8k+7 < 10^6 for which the curve has analytic rank at least
+  3, the same lists for 8k+5 and 8k+6 under an additional conjecture, and lists up to 10^7 that assume the
+  conjecture of Birch and Swinnerton-Dyer (and, for 8k+5 and 8k+6, generalized Gross-Zagier);
 - rational points on the twisted Fermat cubics x^3 + y^3 = p^f z^3 for certain primes p;
 - small nonzero values of |x^3 - y^2| (Hall's conjecture) and of |x^n + y^n - z^n| for n from 4 to 20;
 - elliptic curves over Q with nontorsion points of low canonical height, a curve y^2 = x^3 - Dx of rank
@@ -43,6 +44,6 @@ dated between 2002 and 2004:
   cubic Fermat surface.
 
 Two arXiv papers on elliptic curves of large rank and small conductor, and on curves x^3 + y^3 = k of high
-rank, are listed with summaries of their records. The page ends with links to other tables: Odlyzko's zeta
+rank, are listed with summaries of their records. The page ends with links to other tables, among them Odlyzko's zeta
 zeros, Rubinstein's L-function data, number field tables, Mordell curve tables, and the rank records of
 Womack and Dujella.

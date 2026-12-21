@@ -40,7 +40,7 @@ tags:
   - "galdata"
 badges:
   - versioned
-  - downloadable
+  - downloadable2
   - cas_connection3
   - has_license2
 badge_evidence:

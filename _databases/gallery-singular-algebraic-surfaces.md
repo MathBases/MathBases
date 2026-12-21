@@ -19,6 +19,9 @@ license: "none"
 num_objects: 72
 last_checked: 2026-12-19
 short_description: "Pictures of 72 named real algebraic surfaces, most of them singular, each with its defining equation."
+related:
+  - id: surfer-galleries
+    relation: overlaps
 authors:
   - name: Herwig Hauser
     homepage: "https://homepage.univie.ac.at/herwig.hauser/"

@@ -19,7 +19,7 @@ authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 related:
-  - id: parameters-directed-strongly-regular-graphs
+  - id: code
     relation: overlaps
 tags:
   - "distance-regular graphs"
@@ -30,8 +30,8 @@ tags:
   - "constant weight codes"
 ---
 
-Andries Brouwer's home page at Eindhoven links his tables from a Math section, between lecture notes and pages
-on games, Linux and other subjects.
+Andries Brouwer's home page at Eindhoven opens with a Math section that links his tables; lecture notes and pages
+on games, Linux and other subjects follow it.
 
 Under algebraic graph theory: additions and corrections to Distance-Regular Graphs by Brouwer, Cohen and
 Neumaier; machine-readable intersection arrays of distance-regular graphs and a list of arrays proved
@@ -39,9 +39,11 @@ infeasible; tables of parameters of strongly regular and directed strongly regul
 collection of descriptions of individual graphs; all small (0,2)-graphs, small integral trees and the known
 cages; and counts of cospectral graphs on at most 12 vertices.
 
-Under coding theory: a server for bounds on the minimum distance of q-ary linear codes for q up to 9, with
-plots of rates; small tables of bounds for binary, ternary, quaternary and 5-ary codes; tables for mixed
-binary/ternary codes; and bounds on constant weight codes. The page notes that the e-mail servers for
+Under coding theory: plots of the rates of the best known q-ary linear codes (q = 2, 3, 4, 5, 7, 8, 9); small
+tables of bounds for binary, ternary, quaternary and 5-ary codes; tables for mixed
+binary/ternary codes; and bounds on constant weight codes. The server for bounds on the minimum distance of
+linear codes that used to be here was discontinued when Markus Grassl took over the bounds table; its page
+now points to codetables.de. The page notes that the e-mail servers for
 distance-regular graphs and for linear codes stopped working in 2004.
 
 The section also has data on invariants of binary forms and a count of symmetric nilpotent matrices over

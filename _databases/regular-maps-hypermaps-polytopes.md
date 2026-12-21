@@ -1,4 +1,7 @@
 ---
+related:
+  - id: regular-maniplexes-rank-3
+    relation: overlaps
 authors:
 - homepage: https://www.math.auckland.ac.nz/~conder/
   name: Marston Conder

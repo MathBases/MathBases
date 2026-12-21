@@ -13,7 +13,7 @@ msc:
 kind: collection
 compiled_by: curated
 access:
-  - search
+  - download
 software:
   - Magma
 format:
@@ -21,15 +21,13 @@ format:
   - Magma
   - PDF
 license: "none"
-searchable: true
 last_checked: 2026-12-19
-short_description: "Tables of the known almost perfect nonlinear (APN) functions over GF(2^n): infinite families, all known quadratic instances in dimensions 7 and 8, CCZ-inequivalent representatives up to dimension 11, their Walsh spectra and CCZ-invariants, switching classes, and differential uniformity of power functions up to dimension 13."
+short_description: "Tables of the known almost perfect nonlinear (APN) functions over GF(2^n): infinite families, all known instances in dimensions 7 and 8 with their CCZ-invariants, Walsh spectra in dimension 8, CCZ-inequivalent representatives of the known families up to dimension 11, switching classes, and differential uniformity of power functions up to dimension 13."
 tags:
-  - "bent functions"
   - "APN functions"
   - "almost perfect nonlinear"
-  - "plateaued functions"
-  - "nonlinearity"
+  - "Walsh spectrum"
+  - "differential uniformity"
   - "CCZ-equivalence"
   - "S-boxes"
   - "cryptography"
@@ -38,6 +36,11 @@ badges:
   - downloadable
   - has_code
   - content_documentation2
+badge_evidence:
+  versioned: "MediaWiki keeps the revision history of every table page (https://boolean.wiki.uib.no/index.php?title=Tables&action=history)"
+  downloadable: "The Magma Code page (https://boolean.wiki.uib.no/Magma_Code) serves text files that produce the lists of quadratic APN functions in dimensions 7 and 8"
+  has_code: "The Magma Code page gives routines for the APN test, Walsh transform, CCZ-equivalence and rank computations"
+  content_documentation: "The article on almost perfect nonlinear functions defines the objects and the equivalences the tables use"
 ---
 
 The Tables page of the Encyclopedia of Boolean Functions, a MediaWiki site at the University of Bergen, catalogues the

@@ -21,6 +21,8 @@ authors:
     homepage: "https://members.loria.fr/PZimmermann/"
     orcid: "https://orcid.org/0000-0003-0718-4458"
 related:
+  - id: aliquot-sequences-zimmermann
+    relation: overlaps
   - id: ecm-records-top-50-largest-factors
     relation: overlaps
   - id: records-prime-numbers

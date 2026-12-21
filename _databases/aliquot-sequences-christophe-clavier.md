@@ -26,6 +26,8 @@ short_description: "Status of the 74 open-ended aliquot sequences with leading t
 authors:
   - name: Christophe Clavier
 related:
+  - id: aliquot-sequences-zimmermann
+    relation: overlaps
   - id: aliquot-sequences-juan-l-varona
     relation: derived from
 contact_email: "christophe.clavier@free.fr"

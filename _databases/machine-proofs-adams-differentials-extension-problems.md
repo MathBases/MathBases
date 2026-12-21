@@ -32,7 +32,18 @@ authors:
   - name: Zhouli Xu
     orcid: "https://orcid.org/0000-0001-8546-715X"
 companion_papers:
-  - "2412.10879"
+  - key: lin2024last
+    type: article
+    authors:
+      - family-names: Lin
+        given-names: Weinan
+      - family-names: Wang
+        given-names: Guozhen
+      - family-names: Xu
+        given-names: Zhouli
+    title: "On the Last Kervaire Invariant Problem"
+    year: 2024
+    arxiv: "2412.10879"
 references:
   - url: "https://waynelin92.github.io/ss/kervaire-49.html"
 citation:

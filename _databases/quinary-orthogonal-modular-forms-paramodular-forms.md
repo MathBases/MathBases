@@ -45,7 +45,22 @@ authors:
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
-  - "2308.09824"
+  - key: assaf2023databaseb
+    type: article
+    authors:
+      - family-names: Assaf
+        given-names: Eran
+      - family-names: Ladd
+        given-names: Watson
+      - family-names: Rama
+        given-names: Gustavo
+      - family-names: Tornaria
+        given-names: Gonzalo
+      - family-names: Voight
+        given-names: John
+    title: "A database of paramodular forms from quinary orthogonal modular forms"
+    year: 2023
+    arxiv: "2308.09824"
 tags:
   - "Siegel modular forms"
   - "Hecke eigenvalues"

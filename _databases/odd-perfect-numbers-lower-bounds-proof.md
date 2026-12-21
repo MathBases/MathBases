@@ -25,8 +25,36 @@ authors:
   - name: Michael Rao
     homepage: "https://perso.ens-lyon.fr/michael.rao/"
 companion_papers:
-  - "10.1090/S0025-5718-2012-02563-4"
-  - "10.1090/S0025-5718-2013-02776-7"
+  - key: ochem2012odd
+    type: article
+    authors:
+      - family-names: Ochem
+        given-names: Pascal
+      - family-names: Rao
+        given-names: Michaël
+    title: "Odd perfect numbers are greater than $10^{1500}$"
+    year: 2012
+    journal: "Mathematics of Computation"
+    volume: 81
+    issue: 279
+    start: 1869
+    end: 1877
+    doi: "10.1090/S0025-5718-2012-02563-4"
+  - key: ochem2013number
+    type: article
+    authors:
+      - family-names: Ochem
+        given-names: Pascal
+      - family-names: Rao
+        given-names: Michaël
+    title: "On the number of prime factors of an odd perfect number"
+    year: 2013
+    journal: "Mathematics of Computation"
+    volume: 83
+    issue: 289
+    start: 2435
+    end: 2439
+    doi: "10.1090/S0025-5718-2013-02776-7"
 tags:
   - "sum of divisors"
   - "factorization"

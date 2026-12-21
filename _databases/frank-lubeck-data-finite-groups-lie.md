@@ -24,8 +24,26 @@ authors:
     homepage: "https://www.math.rwth-aachen.de/~Frank.Luebeck/"
     orcid: "https://orcid.org/0009-0001-5424-9237"
 companion_papers:
-  - "10.1112/S1461157000000838"
-  - "2403.18190"
+  - key: lubeck2001small
+    type: article
+    authors:
+      - family-names: Lübeck
+        given-names: Frank
+    title: "Small Degree Representations of Finite Chevalley Groups in Defining Characteristic"
+    year: 2001
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 4
+    start: 135
+    end: 169
+    doi: "10.1112/S1461157000000838"
+  - key: lubeck2024green
+    type: article
+    authors:
+      - family-names: Lübeck
+        given-names: Frank
+    title: "Green Functions in Small Characteristic"
+    year: 2024
+    arxiv: "2403.18190"
 last_checked: 2026-12-19
 short_description: "Frank Lübeck's computed data on conjugacy classes, character degrees, weight multiplicities and Green functions of finite groups of Lie type."
 references:

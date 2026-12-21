@@ -19,7 +19,23 @@ short_description: "q-analogs of 2- and 3-designs over GF(2) constructed with Si
 authors:
   - name: Michael Braun
 companion_papers:
-  - "10.1007/s10623-003-4194-z"
+  - key: braun2005systematic
+    type: article
+    authors:
+      - family-names: Braun
+        given-names: Michael
+      - family-names: Kerber
+        given-names: Adalbert
+      - family-names: Laue
+        given-names: Reinhard
+    title: "Systematic Construction of q-Analogs of t?(v,k,?)-Designs"
+    year: 2005
+    journal: "Designs, Codes and Cryptography"
+    volume: 34
+    issue: 1
+    start: 55
+    end: 70
+    doi: "10.1007/s10623-003-4194-z"
 tags:
   - "subspace designs"
   - "designs over finite fields"

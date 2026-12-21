@@ -35,7 +35,16 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "1001.3394"
+  - key: enge2010class
+    type: article
+    authors:
+      - family-names: Enge
+        given-names: Andreas
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Class invariants by the CRT method"
+    year: 2010
+    arxiv: "1001.3394"
 tags:
   - "j-invariant"
   - "Weber functions"

@@ -35,7 +35,16 @@ authors:
   - name: David Zureick-Brown
     homepage: "https://dmzb.github.io/"
 companion_papers:
-  - "1402.5997"
+  - key: rouse2014elliptic
+    type: article
+    authors:
+      - family-names: Rouse
+        given-names: Jeremy
+      - family-names: Zureick-Brown
+        given-names: David
+    title: "Elliptic curves over $\\mathbb{Q}$ and 2-adic images of Galois"
+    year: 2014
+    arxiv: "1402.5997"
 tags:
   - "Galois representations"
   - "modular curves"

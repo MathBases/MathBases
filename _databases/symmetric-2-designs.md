@@ -24,8 +24,36 @@ authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
-  - "10.1016/S0012-365X(98)00205-2"
-  - "10.1002/(SICI)1520-6610(1999)7:6<426::AID-JCD3>3.0.CO;2-P"
+  - key: pavcevic1999symmetric
+    type: article
+    authors:
+      - family-names: Pavčević
+        given-names: Mario-Osvin
+      - family-names: Spence
+        given-names: Edward
+    title: "Some new symmetric designs with λ = 10 having an automorphism of order 5"
+    year: 1999
+    journal: "Discrete Mathematics"
+    volume: 196
+    issue: "1-3"
+    start: 257
+    end: 266
+    doi: "10.1016/S0012-365X(98)00205-2"
+  - key: pavevi1999symmetric
+    type: article
+    authors:
+      - family-names: "Pav?evi?"
+        given-names: Mario -O.
+      - family-names: Spence
+        given-names: Edward
+    title: "Some new symmetric designs"
+    year: 1999
+    journal: "Journal of Combinatorial Designs"
+    volume: 7
+    issue: 6
+    start: 426
+    end: 430
+    doi: "10.1002/(SICI)1520-6610(1999)7:6<426::AID-JCD3>3.0.CO;2-P"
 tags:
   - "Hadamard matrices"
   - "incidence matrices"

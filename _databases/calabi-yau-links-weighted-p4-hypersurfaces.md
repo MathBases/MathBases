@@ -33,7 +33,28 @@ authors:
   - name: Tomás S. R. Silva
     orcid: "https://orcid.org/0000-0002-5825-9133"
 companion_papers:
-  - "2310.03064"
+  - key: aggarwal2024sasakiang2
+    type: article
+    authors:
+      - family-names: Aggarwal
+        given-names: Daattavya
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Sá Earp
+        given-names: Henrique N.
+      - family-names: Silva
+        given-names: Tomás S. R.
+    title: "Machine learning Sasakian and $G_2$ topology on contact Calabi-Yau 7-manifolds"
+    year: 2024
+    journal: "Physics Letters B"
+    volume: 850
+    start: 138517
+    doi: "10.1016/j.physletb.2024.138517"
+    arxiv: "2310.03064"
 tags:
   - "Sasakian manifolds"
   - "G2-structures"

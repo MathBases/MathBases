@@ -27,7 +27,27 @@ authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 companion_papers:
-  - "10.1109/TIT.1978.1055827"
+  - key: best1978bounds
+    type: article
+    authors:
+      - family-names: Best
+        given-names: M.
+      - family-names: Brouwer
+        given-names: A.
+      - family-names: MacWilliams
+        given-names: F.
+      - family-names: Odlyzko
+        given-names: A.
+      - family-names: Sloane
+        given-names: N.
+    title: "Bounds for binary codes of length less than 25"
+    year: 1978
+    journal: "IEEE Transactions on Information Theory"
+    volume: 24
+    issue: 1
+    start: 81
+    end: 93
+    doi: "10.1109/TIT.1978.1055827"
 tags:
   - "Hamming distance"
   - "binary codes"

@@ -37,7 +37,16 @@ related:
   - id: sloane-tables-spherical-point-configurations
     relation: superseded by
 companion_papers:
-  - "math/0207211"
+  - key: hardin2002mclaren
+    type: article
+    authors:
+      - family-names: Hardin
+        given-names: R. H.
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "McLaren's Improved Snub Cube and Other New Spherical Designs in Three Dimensions"
+    year: 2002
+    arxiv: "math/0207211"
 tags:
   - "numerical integration"
   - "snub cube"

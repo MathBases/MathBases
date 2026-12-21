@@ -33,7 +33,19 @@ authors:
     homepage: "https://nhigham.com/"
     orcid: "https://orcid.org/0000-0001-5956-4976"
 companion_papers:
-  - "10.7717/peerj-cs.58"
+  - key: zhang2016matrix
+    type: article
+    authors:
+      - family-names: Zhang
+        given-names: Weijian
+      - family-names: Higham
+        given-names: Nicholas J.
+    title: "Matrix Depot: an extensible test matrix collection for Julia"
+    year: 2016
+    journal: "PeerJ Computer Science"
+    volume: 2
+    start: e58
+    doi: "10.7717/peerj-cs.58"
 references:
   - doi: 10.1145/114697.116805
   - doi: 10.1145/2049662.2049663

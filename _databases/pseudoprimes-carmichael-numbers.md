@@ -36,9 +36,38 @@ authors:
     homepage: "http://www.chalcedon.co.uk/rgep/"
     orcid: "https://orcid.org/0000-0002-4370-5882"
 companion_papers:
-  - "math/9803082"
-  - "10.1090/S0025-5718-1993-1202611-7"
-  - "10.1007/10722028_30"
+  - key: pinch1998carmichael
+    type: article
+    authors:
+      - family-names: Pinch
+        given-names: Richard G. E.
+    title: "The Carmichael numbers up to $10^{16}$"
+    year: 1998
+    arxiv: "math/9803082"
+  - key: pinch1993carmichael
+    type: article
+    authors:
+      - family-names: Pinch
+        given-names: R. G. E.
+    title: "The Carmichael numbers up to 10¹⁵"
+    year: 1993
+    journal: "Mathematics of Computation"
+    volume: 61
+    issue: 203
+    start: 381
+    end: 391
+    doi: "10.1090/S0025-5718-1993-1202611-7"
+  - key: pinch2000pseudoprimes
+    type: conference-paper
+    authors:
+      - family-names: Pinch
+        given-names: Richard G. E.
+    title: "The Pseudoprimes up to 1013"
+    year: 2000
+    collection-title: "Algorithmic Number Theory"
+    start: 459
+    end: 473
+    doi: "10.1007/10722028_30"
 tags:
   - "Fermat pseudoprimes"
   - "primality testing"

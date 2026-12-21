@@ -32,7 +32,16 @@ authors:
     homepage: "https://people.maths.bris.ac.uk/~maarb/"
     orcid: "https://orcid.org/0000-0002-8393-5877"
 companion_papers:
-  - "1710.00603"
+  - key: booker2017turing
+    type: article
+    authors:
+      - family-names: Booker
+        given-names: Andrew R.
+      - family-names: Platt
+        given-names: David J.
+    title: "Turing's method for the Selberg zeta-function"
+    year: 2017
+    arxiv: "1710.00603"
 tags:
   - "modular surface"
   - "Maass cusp forms"

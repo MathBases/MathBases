@@ -27,9 +27,44 @@ authors:
   - name: J. H. Conway
   - name: R. H. Hardin
 companion_papers:
-  - "math/0208004"
-  - "math/0208002"
-  - "math/0208003"
+  - key: conway2002packing
+    type: article
+    authors:
+      - family-names: Conway
+        given-names: J. H.
+      - family-names: Hardin
+        given-names: R. H.
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "Packing Lines, Planes, etc.: Packings in Grassmannian Space"
+    year: 2002
+    arxiv: "math/0208004"
+  - key: calderbank2002group
+    type: article
+    authors:
+      - family-names: Calderbank
+        given-names: A. R.
+      - family-names: Hardin
+        given-names: R. H.
+      - family-names: Rains
+        given-names: E. M.
+      - family-names: Shor
+        given-names: P. W.
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "A Group-Theoretic Framework for the Construction of Packings in Grassmannian Spaces"
+    year: 2002
+    arxiv: "math/0208002"
+  - key: shor2002family
+    type: article
+    authors:
+      - family-names: Shor
+        given-names: P. W.
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "A Family of Optimal Packings in Grassmannian Manifolds"
+    year: 2002
+    arxiv: "math/0208003"
 tags:
   - "principal angles"
   - "line packing"

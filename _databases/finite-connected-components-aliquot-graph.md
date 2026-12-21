@@ -28,7 +28,14 @@ authors:
     homepage: "http://www.maths.bris.ac.uk/~maarb/"
     orcid: "https://orcid.org/0000-0002-8393-5877"
 companion_papers:
-  - "1610.07471"
+  - key: booker2016finite
+    type: article
+    authors:
+      - family-names: Booker
+        given-names: Andrew R.
+    title: "Finite connected components of the aliquot graph"
+    year: 2016
+    arxiv: "1610.07471"
 tags:
   - "aliquot sequences"
   - "sum of divisors"

@@ -25,7 +25,16 @@ authors:
     homepage: "https://faculty.fordham.edu/poor/"
     orcid: "https://orcid.org/0000-0002-2290-8947"
 companion_papers:
-  - "0912.0049"
+  - key: poor2009paramodular
+    type: article
+    authors:
+      - family-names: Poor
+        given-names: Cris
+      - family-names: Yuen
+        given-names: David S.
+    title: "Paramodular Cusp Forms"
+    year: 2009
+    arxiv: "0912.0049"
 tags:
   - "Siegel modular forms"
   - "nonlifts"

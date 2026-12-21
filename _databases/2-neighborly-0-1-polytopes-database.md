@@ -30,7 +30,14 @@ authors:
   - name: Aleksandr N. Maksimenko
     orcid: "https://orcid.org/0000-0002-0887-1500"
 companion_papers:
-  - "1904.03638"
+  - key: maksimenko20192
+    type: article
+    authors:
+      - family-names: Maksimenko
+        given-names: Aleksandr
+    title: "2-neighborly 0/1-polytopes of dimension 7"
+    year: 2019
+    arxiv: "1904.03638"
 tags:
   - "f-vector"
   - "neighborly polytopes"

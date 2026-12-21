@@ -34,7 +34,21 @@ authors:
   - name: Thomas Breuer
     homepage: "https://www.math.rwth-aachen.de/~Thomas.Breuer/"
 companion_papers:
-  - "10.1007/978-3-031-62127-7_10"
+  - key: breuer2025atlas
+    type: conference-paper
+    authors:
+      - family-names: Breuer
+        given-names: Thomas
+      - family-names: Nebe
+        given-names: Gabriele
+      - family-names: Parker
+        given-names: Richard
+    title: "An Atlas of Orthogonal Representations"
+    year: 2025
+    collection-title: "The Computer Algebra System OSCAR"
+    start: 243
+    end: 270
+    doi: "10.1007/978-3-031-62127-7_10"
 references:
   - arxiv: "2205.15907"
   - url: "https://github.com/ThomasBreuer/OrthogonalDiscriminants.jl"

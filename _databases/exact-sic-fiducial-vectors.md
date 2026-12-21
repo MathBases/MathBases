@@ -27,7 +27,20 @@ end_date: 2017
 last_checked: 2026-12-17
 short_description: "Exact algebraic fiducial vectors of SIC-POVMs in dimensions up to 48 and in dimensions 124 and 323, as Magma-readable files with the defining number fields."
 companion_papers:
-  - "1703.05981"
+  - key: appleby2017constructing
+    type: article
+    authors:
+      - family-names: Appleby
+        given-names: Marcus
+      - family-names: Chien
+        given-names: Tuan-Yow
+      - family-names: Flammia
+        given-names: Steven
+      - family-names: Waldron
+        given-names: Shayne
+    title: "Constructing exact symmetric informationally complete measurements from numerical solutions"
+    year: 2017
+    arxiv: "1703.05981"
 references:
   - arxiv: "1707.02944"
 tags:

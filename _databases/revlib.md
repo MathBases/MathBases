@@ -34,7 +34,26 @@ authors:
   - name: Rolf Drechsler
     orcid: "https://orcid.org/0000-0002-9872-1740"
 companion_papers:
-  - "10.1109/ISMVL.2008.43"
+  - key: wille2008revlib
+    type: conference-paper
+    authors:
+      - family-names: Wille
+        given-names: Robert
+      - family-names: Große
+        given-names: Daniel
+      - family-names: Teuber
+        given-names: Lisa
+      - family-names: Dueck
+        given-names: Gerhard W.
+      - family-names: Drechsler
+        given-names: Rolf
+    title: "RevLib: an online resource for reversible functions and reversible circuits"
+    year: 2008
+    collection-title: "38th International Symposium on Multiple Valued Logic (ISMVL 2008)"
+    start: 220
+    end: 225
+    doi: "10.1109/ISMVL.2008.43"
+    notes: "RevLib is available at http://www.revlib.org"
 citation:
   - key: wille2008revlib
     type: conference-paper

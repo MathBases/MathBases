@@ -27,7 +27,18 @@ authors:
     orcid: "https://orcid.org/0000-0002-4933-658X"
   - name: Wilson Ong
 companion_papers:
-  - "1605.02398"
+  - key: hart2016irregular
+    type: article
+    authors:
+      - family-names: Hart
+        given-names: William
+      - family-names: Harvey
+        given-names: David
+      - family-names: Ong
+        given-names: Wilson
+    title: "Irregular primes to two billion"
+    year: 2016
+    arxiv: "1605.02398"
 references:
   - url: "https://web.maths.unsw.edu.au/~davidharvey/index.php?page=research"
   - arxiv: "0912.2121"

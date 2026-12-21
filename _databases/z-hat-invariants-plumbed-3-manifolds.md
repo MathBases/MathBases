@@ -39,7 +39,24 @@ authors:
   - name: Miranda C. N. Cheng
     orcid: "https://orcid.org/0000-0002-4651-095X"
 companion_papers:
-  - "2608.18570"
+  - key: robinson2026learning
+    type: article
+    authors:
+      - family-names: Robinson
+        given-names: Brandon
+      - family-names: Harichurn
+        given-names: Shimal
+      - family-names: Ruehle
+        given-names: Fabian
+      - family-names: Gukov
+        given-names: Sergei
+      - family-names: Seong
+        given-names: Rak-Kyeong
+      - family-names: Cheng
+        given-names: Miranda C. N.
+    title: "Learning Topological Features of $\\widehat Z$-invariants"
+    year: 2026
+    arxiv: "2608.18570"
 references:
   - url: "https://github.com/peterkj1/plum"
 tags:

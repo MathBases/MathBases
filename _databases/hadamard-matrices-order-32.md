@@ -29,8 +29,36 @@ authors:
   - name: Behruz Tayfeh-Rezaie
     homepage: "https://math.ipm.ac.ir/~tayfeh-r/"
 companion_papers:
-  - "10.1002/jcd.20245"
-  - "10.1002/jcd.21323"
+  - key: kharaghani2010classification
+    type: article
+    authors:
+      - family-names: Kharaghani
+        given-names: H.
+      - family-names: "Tayfeh‐Rezaie"
+        given-names: B.
+    title: "On the classification of Hadamard matrices of order 32"
+    year: 2010
+    journal: "Journal of Combinatorial Designs"
+    volume: 18
+    issue: 5
+    start: 328
+    end: 336
+    doi: "10.1002/jcd.20245"
+  - key: kharaghani2012hadamard
+    type: article
+    authors:
+      - family-names: Kharaghani
+        given-names: Hadi
+      - family-names: "Tayfeh‐Rezaie"
+        given-names: Behruz
+    title: "Hadamard Matrices of Order 32"
+    year: 2012
+    journal: "Journal of Combinatorial Designs"
+    volume: 21
+    issue: 5
+    start: 212
+    end: 221
+    doi: "10.1002/jcd.21323"
 badges:
   - downloadable2
   - schema

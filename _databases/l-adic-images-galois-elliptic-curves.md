@@ -34,7 +34,22 @@ authors:
   - name: David Zureick-Brown
     homepage: "https://dmzb.github.io/"
 companion_papers:
-  - "2106.11141"
+  - key: rouse2022elladic
+    type: article
+    authors:
+      - family-names: Rouse
+        given-names: Jeremy
+      - family-names: Sutherland
+        given-names: Andrew V.
+      - family-names: Zureick-Brown
+        given-names: David
+    title: "$\\ell$-adic images of Galois for elliptic curves over $\\mathbb{Q}$"
+    year: 2022
+    journal: "Forum of Mathematics, Sigma"
+    volume: 10
+    start: e62
+    doi: "10.1017/fms.2022.38"
+    arxiv: "2106.11141"
 citation:
   - key: rouse2022elladic
     type: article

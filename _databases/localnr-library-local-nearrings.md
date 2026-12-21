@@ -40,7 +40,26 @@ authors:
     homepage: "https://www.imath.kiev.ua/~algebra/Sysak/"
     orcid: "https://orcid.org/0009-0006-4387-1924"
 companion_papers:
-  - "10.12958/adm2427"
+  - key: instituteofmathematicsofnasofukraine2025construction
+    type: article
+    authors:
+      - name: Institute of Mathematics of NAS of Ukraine
+      - family-names: Sysak
+        given-names: Yaroslav
+      - family-names: Raievska
+        given-names: Iryna
+      - name: Institute of Mathematics of NAS of Ukraine
+      - family-names: Raievska
+        given-names: Maryna
+      - name: Institute of Mathematics of NAS of Ukraine
+    title: "Construction of local nearrings using GAP"
+    year: 2025
+    journal: "Algebra and Discrete Mathematics"
+    volume: 40
+    issue: 1
+    start: 133
+    end: 144
+    doi: "10.12958/adm2427"
 tags:
   - "near-rings"
   - "additive group"

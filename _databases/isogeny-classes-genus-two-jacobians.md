@@ -34,7 +34,21 @@ authors:
     homepage: "https://members.loria.fr/JKieffer/"
     orcid: "https://orcid.org/0000-0002-9953-0137"
 companion_papers:
-  - "2301.10118"
+  - key: vanbommel2023computing
+    type: article
+    authors:
+      - family-names: Bommel
+        given-names: Raymond
+        name-particle: van
+      - family-names: Chidambaram
+        given-names: Shiva
+      - family-names: Costa
+        given-names: Edgar
+      - family-names: Kieffer
+        given-names: Jean
+    title: "Computing isogeny classes of typical principally polarized abelian surfaces over the rationals"
+    year: 2023
+    arxiv: "2301.10118"
 tags:
   - "abelian surfaces"
   - "genus 2 curves"

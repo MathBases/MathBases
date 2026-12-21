@@ -36,8 +36,41 @@ authors:
     homepage: "https://physics.byu.edu/faculty/campbell/home"
     orcid: "https://orcid.org/0000-0002-7109-0854"
 companion_papers:
-  - "10.1107/S0108767310042297"
-  - "10.1107/S0108767313007538"
+  - key: stokes2010generation
+    type: article
+    authors:
+      - family-names: Stokes
+        given-names: Harold T.
+      - family-names: Campbell
+        given-names: Branton J.
+      - family-names: Smaalen
+        given-names: Sander
+        name-particle: van
+    title: "Generation of (3 + d )-dimensional superspace groups for describing the symmetry of modulated crystalline structures"
+    year: 2010
+    journal: "Acta Crystallographica Section A Foundations of Crystallography"
+    volume: 67
+    issue: 1
+    start: 45
+    end: 55
+    doi: "10.1107/S0108767310042297"
+  - key: stokes2013tabulation
+    type: article
+    authors:
+      - family-names: Stokes
+        given-names: Harold T.
+      - family-names: Campbell
+        given-names: Branton J.
+      - family-names: Cordes
+        given-names: Ryan
+    title: "Tabulation of irreducible representations of the crystallographic space groups and their superspace extensions"
+    year: 2013
+    journal: "Acta Crystallographica Section A Foundations of Crystallography"
+    volume: 69
+    issue: 4
+    start: 388
+    end: 395
+    doi: "10.1107/S0108767313007538"
 references:
   - doi: 10.1107/S0108767312041657
 tags:

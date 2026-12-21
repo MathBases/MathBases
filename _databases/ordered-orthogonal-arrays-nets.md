@@ -25,8 +25,36 @@ authors:
     homepage: "http://www.yvesedel.de/"
     orcid: "https://orcid.org/0009-0004-3419-4867"
 companion_papers:
-  - "10.1002/jcd.10015"
-  - "10.1007/978-1-4612-1690-2_13"
+  - key: bierbrauer2002coding
+    type: article
+    authors:
+      - family-names: Bierbrauer
+        given-names: Jürgen
+      - family-names: Edel
+        given-names: Yves
+      - family-names: Schmid
+        given-names: Wolfgang Ch.
+    title: "Coding‐theoretic constructions for (t,m,s)‐nets and ordered orthogonal arrays"
+    year: 2002
+    journal: "Journal of Combinatorial Designs"
+    volume: 10
+    issue: 6
+    start: 403
+    end: 418
+    doi: "10.1002/jcd.10015"
+  - key: edel1998construction
+    type: conference-paper
+    authors:
+      - family-names: Edel
+        given-names: Yves
+      - family-names: Bierbrauer
+        given-names: Jürgen
+    title: "Construction of digital nets from BCH-codes"
+    year: 1998
+    collection-title: "Monte Carlo and Quasi-Monte Carlo Methods 1996"
+    start: 221
+    end: 231
+    doi: "10.1007/978-1-4612-1690-2_13"
 tags:
   - "ordered orthogonal arrays"
   - "digital nets"

@@ -32,8 +32,31 @@ authors:
   - name: Jörg Jahnel
     homepage: "https://wwwuser.gwdguser.de/~jjahnel/indexe.html"
 companion_papers:
-  - "10.1090/S0025-5718-08-02168-6"
-  - "1209.5591"
+  - key: elsenhans2008sums
+    type: article
+    authors:
+      - family-names: Elsenhans
+        given-names: Andreas-Stephan
+      - family-names: Jahnel
+        given-names: Jörg
+    title: "New sums of three cubes"
+    year: 2008
+    journal: "Mathematics of Computation"
+    volume: 78
+    issue: 266
+    start: 1227
+    end: 1230
+    doi: "10.1090/S0025-5718-08-02168-6"
+  - key: elsenhans2012moduli
+    type: article
+    authors:
+      - family-names: Elsenhans
+        given-names: Andreas-Stephan
+      - family-names: Jahnel
+        given-names: Jörg
+    title: "Moduli spaces and the inverse Galois problem for cubic surfaces"
+    year: 2012
+    arxiv: "1209.5591"
 tags:
   - "27 lines"
   - "Weyl group W(E6)"

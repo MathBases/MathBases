@@ -30,7 +30,21 @@ authors:
   - name: Stefan Voß
     orcid: "https://orcid.org/0000-0003-1296-4221"
 companion_papers:
-  - "10.1007/978-1-4613-0255-1_9"
+  - key: koch2001steinlib
+    type: conference-paper
+    authors:
+      - family-names: Koch
+        given-names: Thorsten
+      - family-names: Martin
+        given-names: Alexander
+      - family-names: Voß
+        given-names: Stefan
+    title: "SteinLib: An Updated Library on Steiner Tree Problems in Graphs"
+    year: 2001
+    collection-title: "Steiner Trees in Industry"
+    start: 285
+    end: 325
+    doi: "10.1007/978-1-4613-0255-1_9"
 citation:
   - key: koch2000steinlib
     type: report

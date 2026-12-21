@@ -25,8 +25,32 @@ short_description: "Coefficients of explicit Runge-Kutta pairs of orders 6(5) to
 authors:
   - name: Jim Verner
 companion_papers:
-  - "10.1007/s11075-009-9290-3"
-  - "10.1007/s11075-023-01731-6"
+  - key: verner2009numerically
+    type: article
+    authors:
+      - family-names: Verner
+        given-names: J. H.
+    title: "Numerically optimal Runge–Kutta pairs with interpolants"
+    year: 2009
+    journal: "Numerical Algorithms"
+    volume: 53
+    issue: "2-3"
+    start: 383
+    end: 396
+    doi: "10.1007/s11075-009-9290-3"
+  - key: verner2024nullspaces
+    type: article
+    authors:
+      - family-names: Verner
+        given-names: J. H.
+    title: "Nullspaces yield new explicit Runge–Kutta pairs"
+    year: 2024
+    journal: "Numerical Algorithms"
+    volume: 96
+    issue: 3
+    start: 1363
+    end: 1390
+    doi: "10.1007/s11075-023-01731-6"
 tags:
   - "explicit Runge-Kutta methods"
   - "interpolants"

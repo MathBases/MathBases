@@ -23,7 +23,15 @@ authors:
   - name: Christopher D. Rosin
     homepage: "https://chrisrosin.com/"
 companion_papers:
-  - "2611.16299"
+  - key: rosin2026mols33
+    type: article
+    authors:
+      - family-names: Rosin
+        given-names: Christopher D.
+    title: "Improved Lower Bounds for Mutually Orthogonal Latin Squares (MOLS) at 33 Orders"
+    year: 2026
+    month: 11
+    arxiv: "2611.16299"
 tags:
   - "strongly regular graph"
   - "combinatorial designs"

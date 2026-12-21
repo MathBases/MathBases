@@ -29,7 +29,16 @@ authors:
     homepage: "https://www.csulb.edu/physics-astronomy/page/alex-klotz"
     orcid: "https://orcid.org/0000-0002-1581-6956"
 companion_papers:
-  - "2305.17204"
+  - key: klotz2023ropelength
+    type: article
+    authors:
+      - family-names: Klotz
+        given-names: Alexander R.
+      - family-names: Anderson
+        given-names: Caleb J.
+    title: "Ropelength and writhe quantization of 12-crossing knots"
+    year: 2023
+    arxiv: "2305.17204"
 citation:
   - key: klotz2023twelvecrossing
     type: data

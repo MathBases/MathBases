@@ -40,9 +40,38 @@ authors:
   - name: Joost Slingerland
     orcid: "https://orcid.org/0000-0002-9112-269X"
 companion_papers:
-  - "2205.15637"
-  - "2405.20075"
-  - "2610.30081"
+  - key: vercleyen2022low
+    type: article
+    authors:
+      - family-names: Vercleyen
+        given-names: Gert
+      - family-names: Slingerland
+        given-names: Joost
+    title: "On Low Rank Fusion Rings"
+    year: 2022
+    arxiv: "2205.15637"
+  - key: vercleyen2024low
+    type: article
+    authors:
+      - family-names: Vercleyen
+        given-names: Gert
+    title: "On Low-Rank Multiplicity-Free Fusion Categories"
+    year: 2024
+    arxiv: "2405.20075"
+  - key: delaney2026anyonwiki
+    type: article
+    authors:
+      - family-names: Delaney
+        given-names: Colleen
+      - family-names: Razzouk
+        given-names: Ralph
+      - family-names: Slingerland
+        given-names: Joost
+      - family-names: Vercleyen
+        given-names: Gert
+    title: "AnyonWiki.org"
+    year: 2026
+    arxiv: "2610.30081"
 citation:
   - key: delaney2026anyonwiki
     type: article

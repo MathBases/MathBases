@@ -26,7 +26,14 @@ authors:
     homepage: "http://users.wfu.edu/rouseja/"
     orcid: "https://orcid.org/0009-0001-0452-7411"
 companion_papers:
-  - "1111.0979"
+  - key: rouse2011quadratic
+    type: article
+    authors:
+      - family-names: Rouse
+        given-names: Jeremy
+    title: "Quadratic forms representing all odd positive integers"
+    year: 2011
+    arxiv: "1111.0979"
 tags:
   - "quadratic forms"
   - "ternary quadratic forms"

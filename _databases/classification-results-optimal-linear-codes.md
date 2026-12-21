@@ -25,9 +25,51 @@ related:
   - id: codes-combinatorial-configurations-database
     relation: part of
 companion_papers:
-  - "10.1023/a:1008215724132"
-  - "10.1016/s0012-365x(96)00104-5"
-  - "10.1109/18.567723"
+  - key: boukliev1997optimal
+    type: article
+    authors:
+      - family-names: Boukliev
+        given-names: Iliya
+    title: "Some New Optimal Ternary Linear Codes"
+    year: 1997
+    journal: "Designs, Codes and Cryptography"
+    volume: 12
+    issue: 1
+    start: 5
+    end: 11
+    doi: "10.1023/a:1008215724132"
+  - key: boukliev1997bounds
+    type: article
+    authors:
+      - family-names: Boukliev
+        given-names: Iliya G.
+    title: "New bounds for the minimum length of quaternary linear codes of dimension five"
+    year: 1997
+    journal: "Discrete Mathematics"
+    volume: 169
+    issue: "1-3"
+    start: 185
+    end: 192
+    doi: "10.1016/s0012-365x(96)00104-5"
+  - key: boukliev1997optimalb
+    type: article
+    authors:
+      - family-names: Boukliev
+        given-names: I.
+      - family-names: Kapralov
+        given-names: S.
+      - family-names: Maruta
+        given-names: T.
+      - family-names: Fukui
+        given-names: M.
+    title: "Optimal linear codes of dimension 4 over F/sub 5/"
+    year: 1997
+    journal: "IEEE Transactions on Information Theory"
+    volume: 43
+    issue: 1
+    start: 308
+    end: 313
+    doi: "10.1109/18.567723"
 references:
   - paper: "I. Boukliev. Cyclotomic description of some optimal codes. Proc. ACCT, Pskov, 1998, 52-56."
   - paper: "I. Boukliev. Some binary linear codes with dimension 8 constructed from subgroups of F*_{2^8}. Proc. OCRT, Sozopol, 1998, 28-32."

@@ -37,16 +37,110 @@ authors:
   - name: Filip Najman
     homepage: "https://web.math.pmf.unizg.hr/~fnajman/"
 companion_papers:
-  - "1406.0655"
-  - "1806.08192"
-  - "1906.05206"
-  - "2112.03226"
-  - "2111.11399"
-  - "2203.10672"
-  - "2206.08891"
-  - "2303.12566"
-  - "2508.14480"
-  - "2310.10432"
+  - key: bruin2014hyperelliptic
+    type: article
+    authors:
+      - family-names: Bruin
+        given-names: Peter
+      - family-names: Najman
+        given-names: Filip
+    title: "Hyperelliptic modular curves $X_0(n)$ and isogenies of elliptic curves over quadratic fields"
+    year: 2014
+    arxiv: "1406.0655"
+  - key: ozman2018quadratic
+    type: article
+    authors:
+      - family-names: Ozman
+        given-names: Ekin
+      - family-names: Siksek
+        given-names: Samir
+    title: "Quadratic Points on Modular Curves"
+    year: 2018
+    arxiv: "1806.08192"
+  - key: box2019quadratic
+    type: article
+    authors:
+      - family-names: Box
+        given-names: Josha
+    title: "Quadratic points on modular curves with infinite Mordell–Weil group"
+    year: 2019
+    arxiv: "1906.05206"
+  - key: najman2021quadratic
+    type: article
+    authors:
+      - family-names: Najman
+        given-names: Filip
+      - family-names: Vukorepa
+        given-names: Borna
+    title: "Quadratic points on bielliptic modular curves"
+    year: 2021
+    arxiv: "2112.03226"
+  - key: balcik2021growth
+    type: article
+    authors:
+      - family-names: Balçık
+        given-names: Irmak
+    title: "Growth of Odd Torsion Over Imaginary Quadratic Fields of Class Number 1"
+    year: 2021
+    arxiv: "2111.11399"
+  - key: vukorepa2022isogenies
+    type: article
+    authors:
+      - family-names: Vukorepa
+        given-names: Borna
+    title: "Isogenies over quadratic fields of elliptic curves with rational $j$-invariant"
+    year: 2022
+    arxiv: "2203.10672"
+  - key: banwait2022cyclic
+    type: article
+    authors:
+      - family-names: Banwait
+        given-names: Barinder S.
+      - family-names: Najman
+        given-names: Filip
+      - family-names: Padurariu
+        given-names: Oana
+    title: "Cyclic isogenies of elliptic curves over fixed quadratic fields"
+    year: 2022
+    arxiv: "2206.08891"
+  - key: adzaga2023computing
+    type: article
+    authors:
+      - family-names: Adžaga
+        given-names: Nikola
+      - family-names: Keller
+        given-names: Timo
+      - family-names: Michaud-Jacobs
+        given-names: Philippe
+      - family-names: Najman
+        given-names: Filip
+      - family-names: Ozman
+        given-names: Ekin
+      - family-names: Vukorepa
+        given-names: Borna
+    title: "Computing quadratic points on modular curves $X_0(N)$"
+    year: 2023
+    arxiv: "2303.12566"
+  - key: najman2025quadratic
+    type: article
+    authors:
+      - family-names: Najman
+        given-names: Filip
+      - family-names: Novak
+        given-names: Ivan
+    title: "Quadratic points on modular curves $X_0(N)$ for $N\\leq 100$"
+    year: 2025
+    arxiv: "2508.14480"
+  - key: michaudjacobs2023quadratic
+    type: article
+    authors:
+      - family-names: Michaud-Jacobs
+        given-names: Philippe
+      - family-names: Najman
+        given-names: Filip
+    title: "Quadratic points on $X_0(163)$"
+    year: 2023
+    arxiv: "2310.10432"
 references:
   - arxiv: "1808.04520"
   - doi: 10.2307/2048726

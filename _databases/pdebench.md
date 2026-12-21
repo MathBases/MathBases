@@ -45,7 +45,27 @@ authors:
     orcid: "https://orcid.org/0000-0002-8401-3751"
     homepage: "https://www.ipvs.uni-stuttgart.de/institute/team/Niepert/"
 companion_papers:
-  - "2210.07182"
+  - key: takamoto2022pdebench
+    type: conference-paper
+    authors:
+      - family-names: Takamoto
+        given-names: Makoto
+      - family-names: Praditia
+        given-names: Timothy
+      - family-names: Leiteritz
+        given-names: Raphael
+      - family-names: MacKinlay
+        given-names: Dan
+      - family-names: Alesiani
+        given-names: Francesco
+      - family-names: Pflüger
+        given-names: Dirk
+      - family-names: Niepert
+        given-names: Mathias
+    title: "PDEBench: An Extensive Benchmark for Scientific Machine Learning"
+    year: 2022
+    collection-title: "36th Conference on Neural Information Processing Systems (NeurIPS 2022) Track on Datasets and Benchmarks"
+    arxiv: "2210.07182"
 citation:
   - key: takamoto2022pdebench
     type: conference-paper

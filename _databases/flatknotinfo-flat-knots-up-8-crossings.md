@@ -25,7 +25,14 @@ authors:
     homepage: "https://math.mcmaster.ca/~boden/"
     orcid: "https://orcid.org/0000-0001-5516-8327"
 companion_papers:
-  - "2410.00216"
+  - key: chen2024flatknotinfo
+    type: article
+    authors:
+      - family-names: Chen
+        given-names: Jie
+    title: "FlatKnotInfo: the first 1.24 million flat knots"
+    year: 2024
+    arxiv: "2410.00216"
 tags:
   - "virtual knots"
   - "Gauss codes"

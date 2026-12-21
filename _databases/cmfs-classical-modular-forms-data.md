@@ -29,7 +29,34 @@ authors:
     homepage: "https://johncremona.github.io/"
     orcid: "https://orcid.org/0000-0002-7212-0162"
 companion_papers:
-  - "2002.04717"
+  - key: best2020computing
+    type: article
+    authors:
+      - family-names: Best
+        given-names: Alex J.
+      - family-names: Bober
+        given-names: Jonathan
+      - family-names: Booker
+        given-names: Andrew R.
+      - family-names: Costa
+        given-names: Edgar
+      - family-names: Cremona
+        given-names: John
+      - family-names: Derickx
+        given-names: Maarten
+      - family-names: Lee
+        given-names: Min
+      - family-names: Lowry-Duda
+        given-names: David
+      - family-names: Roe
+        given-names: David
+      - family-names: Sutherland
+        given-names: Andrew V.
+      - family-names: Voight
+        given-names: John
+    title: "Computing classical modular forms"
+    year: 2020
+    arxiv: "2002.04717"
 tags:
   - "newforms"
   - "Hecke eigenvalues"

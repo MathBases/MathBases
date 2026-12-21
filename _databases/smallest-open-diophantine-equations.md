@@ -20,7 +20,14 @@ authors:
     homepage: "https://mathoverflow.net/users/89064/bogdan-grechuk"
     orcid: "https://orcid.org/0000-0002-2624-5765"
 companion_papers:
-  - "2108.08705"
+  - key: grechuk2021diophantine
+    type: article
+    authors:
+      - family-names: Grechuk
+        given-names: Bogdan
+    title: "Diophantine equations: a systematic approach"
+    year: 2021
+    arxiv: "2108.08705"
 references:
   - doi: "10.1007/978-3-031-62949-5"
   - arxiv: "2404.08518"

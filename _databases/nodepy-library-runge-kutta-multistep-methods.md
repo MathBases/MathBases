@@ -35,7 +35,26 @@ authors:
   - name: Yiannis Hadjimichael
     orcid: "https://orcid.org/0000-0003-3517-8557"
 companion_papers:
-  - "10.21105/joss.02515"
+  - key: ketcheson2020nodepy
+    type: article
+    authors:
+      - family-names: Ketcheson
+        given-names: David I.
+      - family-names: Ranocha
+        given-names: Hendrik
+      - family-names: Parsani
+        given-names: Matteo
+      - family-names: bin Waheed
+        given-names: Umair
+      - family-names: Hadjimichael
+        given-names: Yiannis
+    title: "NodePy: A package for the analysis of numerical ODE solvers"
+    year: 2020
+    journal: "Journal of Open Source Software"
+    volume: 5
+    issue: 55
+    start: 2515
+    doi: "10.21105/joss.02515"
 citation:
   - key: ketcheson-nodepy
     type: software

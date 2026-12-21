@@ -33,7 +33,18 @@ authors:
   - name: Denis Rosset
     orcid: "https://orcid.org/0000-0003-0444-7558"
 companion_papers:
-  - "1404.1306"
+  - key: rosset2014classifying
+    type: article
+    authors:
+      - family-names: Rosset
+        given-names: Denis
+      - family-names: Bancal
+        given-names: Jean-Daniel
+      - family-names: Gisin
+        given-names: Nicolas
+    title: "Classifying 50 years of Bell inequalities"
+    year: 2014
+    arxiv: "1404.1306"
 tags:
   - "Bell inequalities"
   - "non-signaling boxes"

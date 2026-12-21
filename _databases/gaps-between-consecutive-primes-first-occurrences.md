@@ -28,7 +28,23 @@ authors:
     homepage: "https://sweet.ua.pt/tos/"
     orcid: "https://orcid.org/0000-0002-8878-3219"
 companion_papers:
-  - "10.1090/S0025-5718-2013-02787-1"
+  - key: oliveiraesilva2013empirical
+    type: article
+    authors:
+      - family-names: Oliveira e Silva
+        given-names: Tomás
+      - family-names: Herzog
+        given-names: Siegfried
+      - family-names: Pardi
+        given-names: Silvio
+    title: "Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4⋅10¹⁸"
+    year: 2013
+    journal: "Mathematics of Computation"
+    volume: 83
+    issue: 288
+    start: 2033
+    end: 2060
+    doi: "10.1090/S0025-5718-2013-02787-1"
 related:
   - id: oliveira-e-silva-computational-projects
     relation: part of

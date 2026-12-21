@@ -37,8 +37,38 @@ authors:
   - name: Jackie Taber
   - name: Peter Vermeer
 companion_papers:
-  - "10.1080/10691898.2012.11889648"
-  - "10.1198/000313008X270448"
+  - key: leemis2012univariate
+    type: article
+    authors:
+      - family-names: Leemis
+        given-names: Lawrence M.
+      - family-names: Luckett
+        given-names: Daniel J.
+      - family-names: Powell
+        given-names: Austin G.
+      - family-names: Vermeer
+        given-names: Peter E.
+    title: "Univariate Probability Distributions"
+    year: 2012
+    journal: "Journal of Statistics Education"
+    volume: 20
+    issue: 3
+    doi: "10.1080/10691898.2012.11889648"
+  - key: leemis2008univariate
+    type: article
+    authors:
+      - family-names: Leemis
+        given-names: Lawrence M
+      - family-names: McQueston
+        given-names: Jacquelyn T
+    title: "Univariate Distribution Relationships"
+    year: 2008
+    journal: "The American Statistician"
+    volume: 62
+    issue: 1
+    start: 45
+    end: 53
+    doi: "10.1198/000313008X270448"
 tags:
   - "normal"
   - "gamma"

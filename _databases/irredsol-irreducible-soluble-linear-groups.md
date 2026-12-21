@@ -37,7 +37,20 @@ authors:
   - name: Burkhard Höfling
     orcid: "https://orcid.org/0009-0009-6177-2155"
 companion_papers:
-  - "10.1112/S146115700000036X"
+  - key: eick2003solvable
+    type: article
+    authors:
+      - family-names: Eick
+        given-names: B.
+      - family-names: Höfling
+        given-names: B.
+    title: "The Solvable Primitive Permutation Groups of Degree at Most 6560"
+    year: 2003
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 6
+    start: 29
+    end: 39
+    doi: "10.1112/S146115700000036X"
 tags:
   - "solvable groups"
   - "primitive permutation groups"

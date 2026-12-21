@@ -30,8 +30,31 @@ authors:
     orcid: "https://orcid.org/0000-0002-4742-9942"
   - name: Johannes Brandstetter
 companion_papers:
-  - "2209.15616"
-  - "2209.04934"
+  - key: gupta2022towards
+    type: article
+    authors:
+      - family-names: Gupta
+        given-names: Jayesh K.
+      - family-names: Brandstetter
+        given-names: Johannes
+    title: "Towards Multi-spatiotemporal-scale Generalized PDE Modeling"
+    year: 2022
+    arxiv: "2209.15616"
+  - key: brandstetter2022clifford
+    type: article
+    authors:
+      - family-names: Brandstetter
+        given-names: Johannes
+      - family-names: Berg
+        given-names: Rianne
+        name-particle: van den
+      - family-names: Welling
+        given-names: Max
+      - family-names: Gupta
+        given-names: Jayesh K.
+    title: "Clifford Neural Layers for PDE Modeling"
+    year: 2022
+    arxiv: "2209.04934"
 citation:
   - key: gupta2022towards
     type: article

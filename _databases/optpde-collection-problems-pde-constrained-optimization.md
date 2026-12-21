@@ -40,7 +40,26 @@ authors:
     homepage: "https://www.math.uni-hamburg.de/home/wollner"
     orcid: "https://orcid.org/0000-0002-6571-8043"
 companion_papers:
-  - "10.1007/978-3-319-05083-6_34"
+  - key: herzog2014optpde
+    type: conference-paper
+    authors:
+      - family-names: Herzog
+        given-names: Roland
+      - family-names: Rösch
+        given-names: Arnd
+      - family-names: Ulbrich
+        given-names: Stefan
+      - family-names: Wollner
+        given-names: Winnifried
+    title: "OPTPDE: A Collection of Problems in PDE-Constrained Optimization"
+    year: 2014
+    collection-title: "Trends in PDE Constrained Optimization"
+    start: 539
+    end: 543
+    publisher: "Springer International Publishing"
+    isbn: "978-3-319-05082-9"
+    doi: "10.1007/978-3-319-05083-6_34"
+    notes: International Series of Numerical Mathematics 165
 citation:
   - key: optpde
     type: database

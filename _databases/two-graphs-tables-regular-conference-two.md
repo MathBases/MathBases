@@ -29,7 +29,18 @@ related:
   - id: strongly-regular-graphs-on
     relation: overlaps
 companion_papers:
-  - "10.1016/0024-3795(95)00158-n"
+  - key: spence1995regular
+    type: article
+    authors:
+      - family-names: Spence
+        given-names: Edward
+    title: "Regular two-graphs on 36 vertices"
+    year: 1995
+    journal: "Linear Algebra and its Applications"
+    volume: "226-228"
+    start: 459
+    end: 497
+    doi: "10.1016/0024-3795(95)00158-n"
 references:
   - paper: "B. D. McKay and E. Spence. The classification of regular two-graphs on 36 and 38 vertices. Australas. J. Combin. 24 (2001) 293-300."
   - paper: "F. C. Bussemaker, R. A. Mathon and J. J. Seidel. Tables of two-graphs. Technical Report 79-WSK-05, Technische Hogeschool Eindhoven, 1979."

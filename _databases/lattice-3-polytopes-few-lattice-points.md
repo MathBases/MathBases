@@ -29,7 +29,16 @@ related:
   - id: polydb
     relation: superseded by
 companion_papers:
-  - "1601.02577"
+  - key: blanco2016enumeration
+    type: article
+    authors:
+      - family-names: Blanco
+        given-names: Mónica
+      - family-names: Santos
+        given-names: Francisco
+    title: "Enumeration of lattice 3-polytopes by their number of lattice points"
+    year: 2016
+    arxiv: "1601.02577"
 references:
   - url: "https://personales.unican.es/santosf/3polytopes/MonicaBlanco_PhDThesis.pdf"
 tags:

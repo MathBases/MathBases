@@ -32,7 +32,26 @@ authors:
     homepage: "https://www.nist.gov/people/d-richard-kuhn"
     orcid: "https://orcid.org/0000-0003-0050-1596"
 companion_papers:
-  - "10.6028/jres.113.022"
+  - key: forbes2008refining
+    type: article
+    authors:
+      - family-names: Forbes
+        given-names: Michael
+      - family-names: Lawrence
+        given-names: Jim
+      - family-names: Lei
+        given-names: Yu
+      - family-names: Kacker
+        given-names: Raghu N.
+      - family-names: Kuhn
+        given-names: D. Richard
+    title: "Refining the In-Parameter-Order Strategy for Constructing Covering Arrays"
+    year: 2008
+    journal: "Journal of Research of the National Institute of Standards and Technology"
+    volume: 113
+    issue: 5
+    start: 287
+    doi: "10.6028/jres.113.022"
 references:
   - doi: 10.1109/ECBS.2007.47
 tags:

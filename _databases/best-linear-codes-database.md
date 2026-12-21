@@ -26,8 +26,36 @@ authors:
     orcid: "https://orcid.org/0000-0001-5946-668X"
   - name: Johannes Zwanzger
 companion_papers:
-  - "10.1109/TIT.2005.859291"
-  - "10.1109/TIT.2008.920323"
+  - key: braun2005optimal
+    type: article
+    authors:
+      - family-names: Braun
+        given-names: M.
+      - family-names: Kohnert
+        given-names: A.
+      - family-names: Wassermann
+        given-names: A.
+    title: "Optimal Linear Codes From Matrix Groups"
+    year: 2005
+    journal: "IEEE Transactions on Information Theory"
+    volume: 51
+    issue: 12
+    start: 4247
+    end: 4251
+    doi: "10.1109/TIT.2005.859291"
+  - key: zwanzger2008heuristic
+    type: article
+    authors:
+      - family-names: Zwanzger
+        given-names: Johannes
+    title: "A Heuristic Algorithm for the Construction of Good Linear Codes"
+    year: 2008
+    journal: "IEEE Transactions on Information Theory"
+    volume: 54
+    issue: 5
+    start: 2388
+    end: 2392
+    doi: "10.1109/TIT.2008.920323"
 tags:
   - "minimum distance"
   - "optimal codes"

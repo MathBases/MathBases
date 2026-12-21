@@ -40,7 +40,20 @@ authors:
   - name: Michael Rubinstein
     homepage: "https://www.math.uwaterloo.ca/~mrubinst/"
 companion_papers:
-  - "2011.14232"
+  - key: kedlaya2020space
+    type: article
+    authors:
+      - family-names: Kedlaya
+        given-names: Kiran S.
+      - family-names: Kolpakov
+        given-names: Alexander
+      - family-names: Poonen
+        given-names: Bjorn
+      - family-names: Rubinstein
+        given-names: Michael
+    title: "Space vectors forming rational angles"
+    year: 2020
+    arxiv: "2011.14232"
 tags:
   - "tetrahedra"
   - "dihedral angles"

@@ -25,9 +25,67 @@ short_description: "Clearinghouse for Costas arrays with the complete enumeratio
 authors:
   - name: Scott Rickard
 companion_papers:
-  - "10.1109/tit.2008.928979"
-  - "10.3934/amc.2011.5.69"
-  - "10.3934/amc.2011.5.547"
+  - key: drakakis2008results
+    type: article
+    authors:
+      - family-names: Drakakis
+        given-names: Konstantinos
+      - family-names: Rickard
+        given-names: Scott
+      - family-names: Beard
+        given-names: James K.
+      - family-names: Caballero
+        given-names: Rodrigo
+      - family-names: Iorio
+        given-names: Francesco
+      - family-names: O'Brien
+        given-names: Gareth
+      - family-names: Walsh
+        given-names: John
+    title: "Results of the Enumeration of Costas Arrays of Order $27$"
+    year: 2008
+    journal: "IEEE Transactions on Information Theory"
+    volume: 54
+    issue: 10
+    start: 4684
+    end: 4687
+    doi: "10.1109/tit.2008.928979"
+  - key: drakakis2011enumeration
+    type: article
+    authors:
+      - family-names: Drakakis
+        given-names: Konstantinos
+      - family-names: Iorio
+        given-names: Francesco
+      - family-names: Rickard
+        given-names: Scott
+    title: "The enumeration of Costas arrays of order 28 and its consequences"
+    year: 2011
+    journal: "Advances in Mathematics of Communications"
+    volume: 5
+    issue: 1
+    start: 69
+    end: 86
+    doi: "10.3934/amc.2011.5.69"
+  - key: drakakis2011results
+    type: article
+    authors:
+      - family-names: Drakakis
+        given-names: Konstantinos
+      - family-names: Iorio
+        given-names: Francesco
+      - family-names: Rickard
+        given-names: Scott
+      - family-names: Walsh
+        given-names: John
+    title: "Results of the enumeration of Costas arrays of order 29"
+    year: 2011
+    journal: "Advances in Mathematics of Communications"
+    volume: 5
+    issue: 3
+    start: 547
+    end: 553
+    doi: "10.3934/amc.2011.5.547"
 references:
   - url: "https://oeis.org/A008404"
 tags:

@@ -37,11 +37,80 @@ authors:
     orcid: "https://orcid.org/0000-0002-0532-3349"
   - name: Christopher Russell
 companion_papers:
-  - "10.1016/j.jalgebra.2005.04.017"
-  - "10.1080/00927872.2010.515521"
-  - "10.1017/S0305004100064793"
-  - "10.1016/S0747-7171(03)00031-2"
-  - "10.1112/S146115700000036X"
+  - key: roneydougal2005primitive
+    type: article
+    authors:
+      - family-names: Roney-Dougal
+        given-names: Colva M.
+    title: "The primitive permutation groups of degree less than 2500"
+    year: 2005
+    journal: "Journal of Algebra"
+    volume: 292
+    issue: 1
+    start: 154
+    end: 183
+    doi: "10.1016/j.jalgebra.2005.04.017"
+  - key: coutts2011primitive
+    type: article
+    authors:
+      - family-names: Coutts
+        given-names: Hannah J.
+      - family-names: Quick
+        given-names: Martyn
+      - family-names: Roney-Dougal
+        given-names: Colva M.
+    title: "The Primitive Permutation Groups of Degree Less Than 4096"
+    year: 2011
+    journal: "Communications in Algebra"
+    volume: 39
+    issue: 10
+    start: 3526
+    end: 3546
+    doi: "10.1080/00927872.2010.515521"
+  - key: dixon1988primitive
+    type: article
+    authors:
+      - family-names: Dixon
+        given-names: John D.
+      - family-names: Mortimer
+        given-names: Brian
+    title: "The primitive permutation groups of degree less than 1000"
+    year: 1988
+    journal: "Mathematical Proceedings of the Cambridge Philosophical Society"
+    volume: 103
+    issue: 2
+    start: 213
+    end: 238
+    doi: "10.1017/S0305004100064793"
+  - key: roneydougal2003affine
+    type: article
+    authors:
+      - family-names: Roney-Dougal
+        given-names: Colva M.
+      - family-names: Unger
+        given-names: William R.
+    title: "The affine primitive permutation groups of degree less than 1000"
+    year: 2003
+    journal: "Journal of Symbolic Computation"
+    volume: 35
+    issue: 4
+    start: 421
+    end: 439
+    doi: "10.1016/s0747-7171(03)00031-2"
+  - key: eick2003solvable
+    type: article
+    authors:
+      - family-names: Eick
+        given-names: B.
+      - family-names: Höfling
+        given-names: B.
+    title: "The Solvable Primitive Permutation Groups of Degree at Most 6560"
+    year: 2003
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 6
+    start: 29
+    end: 39
+    doi: "10.1112/S146115700000036X"
 references:
   - url: "http://wrap.warwick.ac.uk/169404/"
   - doi: 10.5281/zenodo.10411366

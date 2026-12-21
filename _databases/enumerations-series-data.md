@@ -22,7 +22,16 @@ authors:
   - name: Iwan Jensen
     orcid: "https://orcid.org/0000-0001-6618-8470"
 companion_papers:
-  - "2211.14482"
+  - key: guttmann2022gerrymander
+    type: article
+    authors:
+      - family-names: Guttmann
+        given-names: Anthony J
+      - family-names: Jensen
+        given-names: Iwan
+    title: "The gerrymander sequence, or A348456"
+    year: 2022
+    arxiv: "2211.14482"
 tags:
   - "gerrymander sequence"
   - "A348456"

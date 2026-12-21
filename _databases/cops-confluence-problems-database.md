@@ -31,7 +31,21 @@ authors:
     homepage: "https://cl-informatik.uibk.ac.at/ami"
     orcid: "https://orcid.org/0000-0001-7366-8464"
 companion_papers:
-  - "10.1007/978-3-319-94205-6_23"
+  - key: hirokawa2018cops
+    type: conference-paper
+    authors:
+      - family-names: Hirokawa
+        given-names: Nao
+      - family-names: Nagele
+        given-names: Julian
+      - family-names: Middeldorp
+        given-names: Aart
+    title: "Cops and CoCoWeb: Infrastructure for Confluence Tools"
+    year: 2018
+    collection-title: "Automated Reasoning"
+    start: 346
+    end: 353
+    doi: "10.1007/978-3-319-94205-6_23"
 last_checked: 2026-12-19
 short_description: "Database of 1655 confluence problems for first-order, conditional, context-sensitive, many-sorted and higher-order rewrite systems, used by the Confluence Competition."
 references:

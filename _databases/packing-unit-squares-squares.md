@@ -23,7 +23,18 @@ authors:
   - name: Erich Friedman
     homepage: "https://erich-friedman.github.io/"
 companion_papers:
-  - "10.37236/28"
+  - key: friedman1998packing
+    type: article
+    authors:
+      - family-names: Friedman
+        given-names: Erich
+    title: "Packing Unit Squares in Squares: A Survey and New Results"
+    year: 1998
+    journal: "The Electronic Journal of Combinatorics"
+    volume: Dynamic Surveys
+    start: DS7
+    doi: "10.37236/28"
+    notes: "Version of Aug 14, 2009"
 related:
   - id: erichs-packing-center
     relation: overlaps

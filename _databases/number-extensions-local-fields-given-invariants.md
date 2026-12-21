@@ -24,7 +24,16 @@ completeness: >
   each; the total for each degree is given by Krasner's mass formula.
 short_description: "Tables of the number of totally ramified extensions of p-adic fields of given degree, split by discriminant, ramification polygon and residual polynomial classes, from the UNCG number theory group."
 companion_papers:
-  - "1504.06671"
+  - key: pauli2015enumerating
+    type: article
+    authors:
+      - family-names: Pauli
+        given-names: Sebastian
+      - family-names: Sinclair
+        given-names: Brian
+    title: "Enumerating Extensions of $(π)$-Adic Fields with Given Invariants"
+    year: 2015
+    arxiv: "1504.06671"
 references:
   - paper: "B. Sinclair. Algorithms for Enumerating Invariants and Extensions of Local Fields (2015)."
 tags:

@@ -39,7 +39,16 @@ authors:
     homepage: "https://science.ai.cam.ac.uk/team/challenger-mishra"
     orcid: "https://orcid.org/0000-0001-7920-0897"
 companion_papers:
-  - "1708.08943"
+  - key: lukas2017discrete
+    type: article
+    authors:
+      - family-names: Lukas
+        given-names: Andre
+      - family-names: Mishra
+        given-names: Challenger
+    title: "Discrete Symmetries of Complete Intersection Calabi-Yau Manifolds"
+    year: 2017
+    arxiv: "1708.08943"
 references:
   - arxiv: "1003.3235"
   - doi: 10.1016/0550-3213(88)90352-5

@@ -42,7 +42,25 @@ authors:
     orcid: "https://orcid.org/0009-0003-4657-8668"
   - name: John Dethridge
 companion_papers:
-  - "10.1137/120867366"
+  - key: rokicki2013diameter
+    type: article
+    authors:
+      - family-names: Rokicki
+        given-names: Tomas
+      - family-names: Kociemba
+        given-names: Herbert
+      - family-names: Davidson
+        given-names: Morley
+      - family-names: Dethridge
+        given-names: John
+    title: "The Diameter of the Rubik's Cube Group Is Twenty"
+    year: 2013
+    journal: "SIAM Journal on Discrete Mathematics"
+    volume: 27
+    issue: 2
+    start: 1082
+    end: 1105
+    doi: "10.1137/120867366"
 tags:
   - "Rubik's Cube"
   - "diameter"

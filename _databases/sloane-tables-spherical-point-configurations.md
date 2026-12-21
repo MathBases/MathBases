@@ -43,8 +43,35 @@ related:
   - id: sloane-tables
     relation: derived from
 companion_papers:
-  - "math/0207211"
-  - "10.1007/BF02570704"
+  - key: hardin2002mclaren
+    type: article
+    authors:
+      - family-names: Hardin
+        given-names: R. H.
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "McLaren's Improved Snub Cube and Other New Spherical Designs in Three Dimensions"
+    year: 2002
+    arxiv: "math/0207211"
+  - key: sloane1995minimal
+    type: article
+    authors:
+      - family-names: Sloane
+        given-names: N. J. A.
+      - family-names: Hardin
+        given-names: R. H.
+      - family-names: Duff
+        given-names: T. D. S.
+      - family-names: Conway
+        given-names: J. H.
+    title: "Minimal-energy clusters of hard spheres"
+    year: 1995
+    journal: "Discrete & Computational Geometry"
+    volume: 14
+    issue: 3
+    start: 237
+    end: 259
+    doi: "10.1007/BF02570704"
 tags:
   - "spherical codes"
   - "spherical designs"

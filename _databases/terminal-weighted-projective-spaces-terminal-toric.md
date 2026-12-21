@@ -40,7 +40,22 @@ authors:
   - name: Sara Veneziale
     orcid: "https://orcid.org/0000-0003-2851-3820"
 companion_papers:
-  - "2309.05473"
+  - key: coates2023mldimension
+    type: article
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander M.
+      - family-names: Veneziale
+        given-names: Sara
+    title: "Machine learning the dimension of a Fano variety"
+    year: 2023
+    journal: "Nature Communications"
+    volume: 14
+    start: 5526
+    doi: "10.1038/s41467-023-41157-1"
+    arxiv: "2309.05473"
 references:
   - doi: 10.5281/zenodo.5790095
 citation:

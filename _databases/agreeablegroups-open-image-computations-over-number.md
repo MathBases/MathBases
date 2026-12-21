@@ -27,7 +27,14 @@ authors:
     homepage: "https://davidzywina.github.io/"
     orcid: "https://orcid.org/0000-0001-9420-1425"
 companion_papers:
-  - "2403.16147"
+  - key: zywina2024open
+    type: article
+    authors:
+      - family-names: Zywina
+        given-names: David
+    title: "Open image computations for elliptic curves over number fields"
+    year: 2024
+    arxiv: "2403.16147"
 tags:
   - "Galois representations"
   - "Serre's open image theorem"

@@ -39,7 +39,28 @@ authors:
   - name: Daniel Zheng
     orcid: "https://orcid.org/0009-0005-4026-8997"
 companion_papers:
-  - "2409.09032"
+  - key: applebaum2024unknotting
+    type: article
+    authors:
+      - family-names: Applebaum
+        given-names: Taylor
+      - family-names: Blackwell
+        given-names: Sam
+      - family-names: Davies
+        given-names: Alex
+      - family-names: Edlich
+        given-names: Thomas
+      - family-names: Juhász
+        given-names: András
+      - family-names: Lackenby
+        given-names: Marc
+      - family-names: Tomašev
+        given-names: Nenad
+      - family-names: Zheng
+        given-names: Daniel
+    title: "The unknotting number, hard unknot diagrams, and reinforcement learning"
+    year: 2024
+    arxiv: "2409.09032"
 tags:
   - "reinforcement learning"
   - "crossing changes"

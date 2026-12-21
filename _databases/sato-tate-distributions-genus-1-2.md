@@ -42,7 +42,20 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "1110.6638"
+  - key: fite2011sato
+    type: article
+    authors:
+      - family-names: Fité
+        given-names: Francesc
+      - family-names: Kedlaya
+        given-names: Kiran S.
+      - family-names: Rotger
+        given-names: Victor
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Sato-Tate distributions and Galois endomorphism modules in genus 2"
+    year: 2011
+    arxiv: "1110.6638"
 references:
   - url: "https://math.mit.edu/~drew/g1SatoTateDistributions.html"
 tags:

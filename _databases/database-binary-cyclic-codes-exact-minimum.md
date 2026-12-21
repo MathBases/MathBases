@@ -34,7 +34,14 @@ short_description: "39,010 binary cyclic codes, all but four of odd length up to
 authors:
   - name: Scott Duplichan
 companion_papers:
-  - "2612.07889"
+  - key: duplichan2026database
+    type: article
+    authors:
+      - family-names: Duplichan
+        given-names: Scott
+    title: "A Database of Binary Cyclic Codes for Constructions, and 666 Improved Binary Linear Codes"
+    year: 2026
+    arxiv: "2612.07889"
 tags:
   - "Construction X"
   - "Grassl tables"

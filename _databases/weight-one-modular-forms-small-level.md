@@ -33,7 +33,16 @@ authors:
   - name: Alan Lauder
     homepage: "https://people.maths.ox.ac.uk/lauder/"
 companion_papers:
-  - "1605.05346"
+  - key: buzzard2016computation
+    type: article
+    authors:
+      - family-names: Buzzard
+        given-names: Kevin
+      - family-names: Lauder
+        given-names: Alan
+    title: "A computation of modular forms of weight one and small level"
+    year: 2016
+    arxiv: "1605.05346"
 related:
   - id: lmfdb
     relation: overlaps

@@ -35,7 +35,18 @@ authors:
   - name: Washington Taylor
     orcid: "https://orcid.org/0000-0001-8566-6706"
 companion_papers:
-  - "2511.10601"
+  - key: abbasi2025classifying
+    type: article
+    authors:
+      - family-names: Abbasi
+        given-names: Fatima
+      - family-names: Nally
+        given-names: Richard
+      - family-names: Taylor
+        given-names: Washington
+    title: "Classifying Fibers and Bases in Toric Hypersurface Calabi-Yau Threefolds"
+    year: 2025
+    arxiv: "2511.10601"
 tags:
   - "Kreuzer-Skarke"
   - "reflexive polytopes"

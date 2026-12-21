@@ -28,7 +28,14 @@ authors:
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
-  - "0802.0194"
+  - key: voight2008enumeration
+    type: article
+    authors:
+      - family-names: Voight
+        given-names: John
+    title: "Enumeration of totally real number fields of bounded root discriminant"
+    year: 2008
+    arxiv: "0802.0194"
 tags:
   - "root discriminant"
 badges:

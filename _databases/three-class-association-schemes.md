@@ -26,7 +26,21 @@ authors:
     orcid: "https://orcid.org/0000-0002-7657-900X"
   - name: Jan Degraer
 companion_papers:
-  - "10.1016/j.disc.2005.06.014"
+  - key: degraer2005classification
+    type: article
+    authors:
+      - family-names: Degraer
+        given-names: J.
+      - family-names: Coolsaet
+        given-names: K.
+    title: "Classification of three-class association schemes using backtracking with dynamic variable ordering"
+    year: 2005
+    journal: "Discrete Mathematics"
+    volume: 300
+    issue: "1-3"
+    start: 71
+    end: 81
+    doi: "10.1016/j.disc.2005.06.014"
 tags:
   - "strongly regular graphs"
   - "distance-regular graphs"

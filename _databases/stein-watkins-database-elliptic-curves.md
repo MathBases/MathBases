@@ -31,7 +31,19 @@ authors:
     orcid: "https://orcid.org/0000-0002-6544-584X"
   - name: Mark Watkins
 companion_papers:
-  - "10.1007/3-540-45455-1_22"
+  - key: stein2002database
+    type: conference-paper
+    authors:
+      - family-names: Stein
+        given-names: William A.
+      - family-names: Watkins
+        given-names: Mark
+    title: "A Database of Elliptic Curves — First Report"
+    year: 2002
+    collection-title: "Algorithmic Number Theory"
+    start: 267
+    end: 275
+    doi: "10.1007/3-540-45455-1_22"
 references:
   - url: "https://wstein.org/papers/stein-watkins/"
   - url: "https://doc.sagemath.org/html/en/reference/databases/sage/databases/stein_watkins.html"

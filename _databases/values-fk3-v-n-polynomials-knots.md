@@ -39,7 +39,16 @@ authors:
     orcid: "https://orcid.org/0000-0001-5381-1593"
     homepage: "https://people.mpim-bonn.mpg.de/stavros/"
 companion_papers:
-  - "2609.01506"
+  - key: garoufalidis2026knot
+    type: article
+    authors:
+      - family-names: Garoufalidis
+        given-names: Stavros
+      - family-names: Li
+        given-names: Shana Yunsheng
+    title: "The $\\mathrm{FK}_3$ knot polynomial"
+    year: 2026
+    arxiv: "2609.01506"
 tags:
   - "Nichols algebra"
   - "knot invariant"

@@ -47,7 +47,20 @@ authors:
     homepage: "https://df.units.it/en/department/people/valandro-roberto/10673"
     orcid: "https://orcid.org/0000-0003-2958-388X"
 companion_papers:
-  - "2204.13115"
+  - key: crino2022database
+    type: article
+    authors:
+      - family-names: Crinò
+        given-names: Chiara
+      - family-names: Quevedo
+        given-names: Fernando
+      - family-names: Schachner
+        given-names: Andreas
+      - family-names: Valandro
+        given-names: Roberto
+    title: "A Database of Calabi-Yau Orientifolds and the Size of D3-Tadpoles"
+    year: 2022
+    arxiv: "2204.13115"
 tags:
   - "Kreuzer-Skarke"
   - "reflexive polytopes"

@@ -32,7 +32,16 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "1608.07549"
+  - key: derickx2016torsion
+    type: article
+    authors:
+      - family-names: Derickx
+        given-names: Maarten
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Torsion subgroups of elliptic curves over quintic and sextic number fields"
+    year: 2016
+    arxiv: "1608.07549"
 citation:
   - key: derickx2017torsion
     type: article

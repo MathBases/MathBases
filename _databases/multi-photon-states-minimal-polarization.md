@@ -24,9 +24,74 @@ authors:
     homepage: "http://www.markus-grassl.de/index.html"
     orcid: "https://orcid.org/0000-0002-3720-5195"
 companion_papers:
-  - "1503.03446"
-  - "1612.06804"
-  - "10.1088/0031-8949/90/10/108008"
+  - key: bjork2015extremal
+    type: article
+    authors:
+      - family-names: Bjork
+        given-names: G.
+      - family-names: Klimov
+        given-names: A. B.
+      - family-names: Hoz
+        given-names: P.
+        name-particle: de la
+      - family-names: Grassl
+        given-names: M.
+      - family-names: Leuchs
+        given-names: G.
+      - family-names: Sanchez-Soto
+        given-names: L. L.
+    title: "Extremal quantum states and their Majorana constellations"
+    year: 2015
+    arxiv: "1503.03446"
+  - key: bouchard2016quantum
+    type: article
+    authors:
+      - family-names: Bouchard
+        given-names: F.
+      - family-names: Hoz
+        given-names: P.
+        name-particle: de la
+      - family-names: Bjork
+        given-names: G.
+      - family-names: Boyd
+        given-names: R. W.
+      - family-names: Grassl
+        given-names: M.
+      - family-names: Hradil
+        given-names: Z.
+      - family-names: Karimi
+        given-names: E.
+      - family-names: Klimov
+        given-names: A. B.
+      - family-names: Leuchs
+        given-names: G.
+      - family-names: Rehacek
+        given-names: J.
+      - family-names: Sanchez-Soto
+        given-names: L. L.
+    title: "Quantum metrology at the limit with extremal Majorana constellations"
+    year: 2016
+    arxiv: "1612.06804"
+  - key: bjork2015stars
+    type: article
+    authors:
+      - family-names: Björk
+        given-names: Gunnar
+      - family-names: Grassl
+        given-names: Markus
+      - family-names: Hoz
+        given-names: Pablo de la
+      - family-names: Leuchs
+        given-names: Gerd
+      - family-names: Sánchez-Soto
+        given-names: Luis L
+    title: "Stars of the quantum Universe: extremal constellations on the Poincaré sphere"
+    year: 2015
+    journal: "Physica Scripta"
+    volume: 90
+    issue: 10
+    start: 108008
+    doi: "10.1088/0031-8949/90/10/108008"
 tags:
   - "Majorana constellations"
   - "spherical designs"

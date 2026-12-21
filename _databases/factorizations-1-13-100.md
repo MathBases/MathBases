@@ -30,7 +30,18 @@ authors:
   - name: Peter L. Montgomery
   - name: Herman te Riele
 companion_papers:
-  - "1004.3169"
+  - key: brent2010factorizations
+    type: article
+    authors:
+      - family-names: Brent
+        given-names: Richard P.
+      - family-names: Montgomery
+        given-names: Peter L.
+      - family-names: Riele
+        given-names: Herman J. J. te
+    title: "Factorizations of Cunningham numbers with bases 13 to 99"
+    year: 2010
+    arxiv: "1004.3169"
 references:
   - paper: "R. P. Brent and H. J. J. te Riele. Factorizations of a^n +- 1, 13 <= a < 100. Report NM-R9212, Centrum voor Wiskunde en Informatica, Amsterdam, 1992 (with updates 1994, 1996)."
   - url: "http://myfactors.mooo.com/"

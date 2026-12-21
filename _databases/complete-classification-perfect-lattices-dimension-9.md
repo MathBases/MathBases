@@ -35,7 +35,17 @@ authors:
     orcid: "https://orcid.org/0000-0002-5565-4015"
     homepage: "https://wesselvanwoerden.com/"
 companion_papers:
-  - "2508.20719"
+  - key: sikiric2025lattice
+    type: article
+    authors:
+      - family-names: Sikirić
+        given-names: Mathieu Dutour
+      - family-names: Woerden
+        given-names: Wessel
+        name-particle: van
+    title: "The lattice packing problem in dimension 9 by Voronoi's algorithm"
+    year: 2025
+    arxiv: "2508.20719"
 references:
   - url: "https://github.com/WvanWoerden/AccessPerfectDim9Py"
   - url: "https://github.com/MathieuDutSik/AccessPerfectDim9"

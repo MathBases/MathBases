@@ -22,7 +22,14 @@ authors:
   - name: Simon A. King
     homepage: "https://users.fmi.uni-jena.de/~king/"
 companion_papers:
-  - "1004.0736"
+  - key: king2010completeness
+    type: article
+    authors:
+      - family-names: King
+        given-names: Simon
+    title: "Completeness criteria for modular cohomology rings of non prime power groups"
+    year: 2010
+    arxiv: "1004.0736"
 references:
   - url: "https://users.fmi.uni-jena.de/cohomology/"
   - arxiv: "1001.2577"

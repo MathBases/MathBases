@@ -30,7 +30,20 @@ authors:
   - name: Markus Kirschmer
     homepage: "https://www.math.uni-bielefeld.de/~mkirschm/"
 companion_papers:
-  - "10.1016/j.jnt.2014.11.001"
+  - key: kirschmer2016ternary
+    type: article
+    authors:
+      - family-names: Kirschmer
+        given-names: Markus
+      - family-names: Lorch
+        given-names: David
+    title: "Ternary quadratic forms over number fields with small class number"
+    year: 2016
+    journal: "Journal of Number Theory"
+    volume: 161
+    start: 343
+    end: 361
+    doi: "10.1016/j.jnt.2014.11.001"
 tags:
   - "Gorenstein orders"
   - "Eichler orders"

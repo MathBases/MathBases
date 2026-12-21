@@ -25,7 +25,17 @@ authors:
     homepage: "https://webspace.maths.qmul.ac.uk/l.h.soicher/"
     orcid: "https://orcid.org/0000-0001-5836-8914"
 companion_papers:
-  - "10.37236/1464"
+  - key: soicher1999structure
+    type: article
+    authors:
+      - family-names: Soicher
+        given-names: Leonard H.
+    title: "On the Structure and Classification of SOMAs: Generalizations of Mutually Orthogonal Latin Squares"
+    year: 1999
+    journal: "The Electronic Journal of Combinatorics"
+    volume: 6
+    issue: 1
+    doi: "10.37236/1464"
 citation:
   - key: soicher2012somaupdate
     type: website

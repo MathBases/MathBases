@@ -27,7 +27,16 @@ authors:
     homepage: "https://johncremona.github.io/"
     orcid: "https://orcid.org/0000-0002-7212-0162"
 companion_papers:
-  - "1910.12290"
+  - key: cremona2019global
+    type: article
+    authors:
+      - family-names: Cremona
+        given-names: John
+      - family-names: Freitas
+        given-names: Nuno
+    title: "Global methods for the symplectic type of congruences between elliptic curves"
+    year: 2019
+    arxiv: "1910.12290"
 tags:
   - "Galois representations"
   - "symplectic"

@@ -28,7 +28,24 @@ authors:
     homepage: "https://www.nikhef.nl/~t68/"
     orcid: "https://orcid.org/0000-0003-0338-8584"
 companion_papers:
-  - "0907.2557"
+  - key: bluemlein2010mzv
+    type: article
+    authors:
+      - family-names: Blümlein
+        given-names: J.
+      - family-names: Broadhurst
+        given-names: D. J.
+      - family-names: Vermaseren
+        given-names: J. A. M.
+    title: "The Multiple Zeta Value Data Mine"
+    year: 2010
+    journal: "Computer Physics Communications"
+    volume: 181
+    issue: 3
+    start: 582
+    end: 625
+    doi: "10.1016/j.cpc.2009.11.007"
+    arxiv: "0907.2557"
 last_checked: 2026-12-19
 tags:
   - "MZV"

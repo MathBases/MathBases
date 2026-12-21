@@ -32,7 +32,22 @@ authors:
     homepage: "https://sites.google.com/site/edwinrvandam"
     orcid: "https://orcid.org/0000-0002-4380-3108"
 companion_papers:
-  - "10.1016/S0012-365X(98)00085-5"
+  - key: vandam1998small
+    type: article
+    authors:
+      - family-names: Dam
+        given-names: Edwin R.
+        name-particle: van
+      - family-names: Spence
+        given-names: Edward
+    title: "Small regular graphs with four eigenvalues"
+    year: 1998
+    journal: "Discrete Mathematics"
+    volume: 189
+    issue: "1-3"
+    start: 233
+    end: 257
+    doi: "10.1016/S0012-365X(98)00085-5"
 tags:
   - "graph spectrum"
   - "adjacency matrix"

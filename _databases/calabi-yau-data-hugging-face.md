@@ -34,7 +34,22 @@ related:
   - id: calabi-yau-data
     relation: part of
 companion_papers:
-  - "1808.02422"
+  - key: scholler2019weightsystems
+    type: article
+    authors:
+      - family-names: Schöller
+        given-names: Friedrich
+      - family-names: Skarke
+        given-names: Harald
+    title: "All Weight Systems for Calabi-Yau Fourfolds from Reflexive Polyhedra"
+    year: 2019
+    journal: "Communications in Mathematical Physics"
+    volume: 372
+    issue: 2
+    start: 657
+    end: 678
+    doi: "10.1007/s00220-019-03331-9"
+    arxiv: "1808.02422"
 references:
   - url: "http://rgc.itp.tuwien.ac.at/fourfolds/"
   - url: "https://huggingface.co/datasets/calabi-yau-data/polytopes-4d"

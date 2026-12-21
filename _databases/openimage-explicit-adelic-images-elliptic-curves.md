@@ -28,7 +28,14 @@ authors:
     homepage: "https://davidzywina.github.io/"
     orcid: "https://orcid.org/0000-0001-9420-1425"
 companion_papers:
-  - "2206.14959"
+  - key: zywina2022explicit
+    type: article
+    authors:
+      - family-names: Zywina
+        given-names: David
+    title: "Explicit open images for elliptic curves over $\\mathbb{Q}$"
+    year: 2022
+    arxiv: "2206.14959"
 tags:
   - "Galois representations"
   - "Galois image"

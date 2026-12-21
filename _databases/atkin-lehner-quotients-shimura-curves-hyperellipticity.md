@@ -35,7 +35,16 @@ authors:
     homepage: "https://sachihashimoto.github.io/"
     orcid: "https://orcid.org/0000-0002-8936-5545"
 companion_papers:
-  - "2606.25153"
+  - key: assaf2026hyperelliptic
+    type: article
+    authors:
+      - family-names: Assaf
+        given-names: Eran
+      - family-names: Hashimoto
+        given-names: Sachi
+    title: "Hyperelliptic Atkin-Lehner quotients of Shimura curves"
+    year: 2026
+    arxiv: "2606.25153"
 citation:
   - key: assaf2026shimuraalquotients
     type: software

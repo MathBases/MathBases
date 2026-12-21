@@ -29,7 +29,24 @@ authors:
   - name: Mathieu Dutour Sikirić
     orcid: "https://orcid.org/0000-0001-7641-4785"
 companion_papers:
-  - "10.1016/j.ejc.2018.02.038"
+  - key: alahmadi2019covering
+    type: article
+    authors:
+      - family-names: Alahmadi
+        given-names: Adel
+      - family-names: Deza
+        given-names: Michel
+      - family-names: Sikirić
+        given-names: Mathieu Dutour
+      - family-names: Solé
+        given-names: Patrick
+    title: "Covering aspects of the Niemeier lattices"
+    year: 2019
+    journal: "European Journal of Combinatorics"
+    volume: 80
+    start: 102
+    end: 106
+    doi: "10.1016/j.ejc.2018.02.038"
 citation:
   - key: dutour2024delaunay
     type: data

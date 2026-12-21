@@ -34,7 +34,14 @@ authors:
     orcid: "https://orcid.org/0000-0002-0398-7643"
     homepage: "https://waynelin92.github.io/"
 companion_papers:
-  - "2304.00506"
+  - key: lin2023noncommutative
+    type: article
+    authors:
+      - family-names: Lin
+        given-names: Weinan
+    title: "Noncommutative Gröbner Bases and Ext groups; Application to the Steenrod Algebra"
+    year: 2023
+    arxiv: "2304.00506"
 references:
   - url: "https://waynelin92.github.io/ss/index.html"
 tags:

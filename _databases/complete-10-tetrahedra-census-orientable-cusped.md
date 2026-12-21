@@ -41,7 +41,14 @@ authors:
     orcid: "https://orcid.org/0009-0006-5320-106X"
     homepage: "https://shana-y-li.github.io/"
 companion_papers:
-  - "2512.02142"
+  - key: li2025complete
+    type: article
+    authors:
+      - family-names: Li
+        given-names: Shana Yunsheng
+    title: "The complete $10$-tetrahedra census of orientable cusped hyperbolic $3$-manifolds"
+    year: 2025
+    arxiv: "2512.02142"
 tags:
   - "ideal triangulations"
   - "Dehn filling"

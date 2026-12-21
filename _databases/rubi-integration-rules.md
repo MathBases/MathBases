@@ -35,7 +35,23 @@ authors:
   - name: Nasser M. Abbasi
     orcid: "https://orcid.org/0000-0003-1333-1549"
 companion_papers:
-  - "10.21105/joss.01073"
+  - key: rich2018rubi
+    type: article
+    authors:
+      - family-names: Rich
+        given-names: Albert
+      - family-names: Scheibe
+        given-names: Patrick
+      - family-names: Abbasi
+        given-names: Nasser
+    title: "Rule-based integration: An extensive system of symbolic integration rules"
+    year: 2018
+    month: 12
+    journal: "Journal of Open Source Software"
+    volume: 3
+    issue: 32
+    start: 1073
+    doi: "10.21105/joss.01073"
 references:
   - doi: "10.1145/2768577.2768649"
 tags:

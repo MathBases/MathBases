@@ -26,8 +26,40 @@ authors:
   - name: Eric Schoen
     orcid: "https://orcid.org/0000-0002-4431-6117"
 companion_papers:
-  - "10.1002/jcd.20236"
-  - "10.1214/18-AOS1723"
+  - key: schoen2010complete
+    type: article
+    authors:
+      - family-names: Schoen
+        given-names: Eric D.
+      - family-names: Eendebak
+        given-names: Pieter T.
+      - family-names: Nguyen
+        given-names: Man V. M.
+    title: "Complete enumeration of pure-level and mixed-level orthogonal arrays"
+    year: 2010
+    journal: "Journal of Combinatorial Designs"
+    volume: 18
+    issue: 2
+    start: 123
+    end: 140
+    doi: "10.1002/jcd.20236"
+  - key: schoen2019classification
+    type: article
+    authors:
+      - family-names: Schoen
+        given-names: Eric D.
+      - family-names: Eendebak
+        given-names: Pieter T.
+      - family-names: Goos
+        given-names: Peter
+    title: "A classification criterion for definitive screening designs"
+    year: 2019
+    journal: "The Annals of Statistics"
+    volume: 47
+    issue: 2
+    start: 1179
+    end: 1202
+    doi: "10.1214/18-AOS1723"
 references:
   - doi: 10.21105/joss.01097
   - doi: 10.1080/00401706.2016.1142903

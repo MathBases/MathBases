@@ -26,7 +26,21 @@ authors:
     homepage: "http://www.yvesedel.de/"
     orcid: "https://orcid.org/0009-0004-3419-4867"
 companion_papers:
-  - "10.1023/A:1011216716700"
+  - key: edel2001large
+    type: article
+    authors:
+      - family-names: Edel
+        given-names: Yves
+      - family-names: Bierbrauer
+        given-names: Jürgen
+    title: "Large Caps in Small Spaces"
+    year: 2001
+    journal: "Designs, Codes and Cryptography"
+    volume: 23
+    issue: 2
+    start: 197
+    end: 212
+    doi: "10.1023/A:1011216716700"
 tags:
   - "projective spaces"
   - "finite geometry"

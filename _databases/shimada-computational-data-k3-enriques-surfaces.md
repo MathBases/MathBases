@@ -35,7 +35,14 @@ authors:
   - name: Ichiro Shimada
     homepage: "https://home.hiroshima-u.ac.jp/ichiro-shimada/index.html"
 companion_papers:
-  - "math/0505140"
+  - key: shimada2005elliptic
+    type: article
+    authors:
+      - family-names: Shimada
+        given-names: Ichiro
+    title: "On elliptic K3 surfaces"
+    year: 2005
+    arxiv: "math/0505140"
 tags:
   - "automorphism groups"
   - "elliptic fibrations"

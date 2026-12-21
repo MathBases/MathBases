@@ -48,7 +48,43 @@ related:
   - id: catalogue-fast-matrix-multiplication-algorithms
     relation: overlaps
 companion_papers:
-  - "10.1038/s41586-022-05172-4"
+  - key: fawzi2022alphatensor
+    type: article
+    authors:
+      - family-names: Fawzi
+        given-names: Alhussein
+      - family-names: Balog
+        given-names: Matej
+      - family-names: Huang
+        given-names: Aja
+      - family-names: Hubert
+        given-names: Thomas
+      - family-names: Romera-Paredes
+        given-names: Bernardino
+      - family-names: Barekatain
+        given-names: Mohammadamin
+      - family-names: Novikov
+        given-names: Alexander
+      - family-names: Ruiz
+        given-names: Francisco J. R.
+      - family-names: Schrittwieser
+        given-names: Julian
+      - family-names: Swirszcz
+        given-names: Grzegorz
+      - family-names: Silver
+        given-names: David
+      - family-names: Hassabis
+        given-names: Demis
+      - family-names: Kohli
+        given-names: Pushmeet
+    title: "Discovering faster matrix multiplication algorithms with reinforcement learning"
+    year: 2022
+    journal: "Nature"
+    volume: 610
+    issue: 7930
+    start: 47
+    end: 53
+    doi: "10.1038/s41586-022-05172-4"
 citation:
   - key: fawzi2022alphatensor
     type: article

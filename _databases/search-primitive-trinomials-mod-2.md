@@ -34,7 +34,16 @@ authors:
     homepage: "http://www.loria.fr/~zimmerma/"
     orcid: "https://orcid.org/0000-0003-0718-4458"
 companion_papers:
-  - "1005.1967"
+  - key: brent2010great
+    type: article
+    authors:
+      - family-names: Brent
+        given-names: Richard P.
+      - family-names: Zimmermann
+        given-names: Paul
+    title: "The great trinomial hunt"
+    year: 2010
+    arxiv: "1005.1967"
 references:
   - url: "https://maths-people.anu.edu.au/~brent/trinomlg.html"
 tags:

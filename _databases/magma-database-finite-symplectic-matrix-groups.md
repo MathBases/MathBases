@@ -18,7 +18,14 @@ short_description: "A Magma database of the maximal finite irreducible subgroups
 authors:
   - name: Markus Kirschmer
 companion_papers:
-  - "0909.3989"
+  - key: kirschmer2009finite
+    type: article
+    authors:
+      - family-names: Kirschmer
+        given-names: Markus
+    title: "Finite symplectic matrix groups"
+    year: 2009
+    arxiv: "0909.3989"
 references:
   - paper: "M. Kirschmer. Finite symplectic matrix groups. Dissertation, RWTH Aachen, 2009."
 tags:

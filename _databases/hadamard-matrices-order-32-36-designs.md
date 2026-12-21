@@ -23,7 +23,23 @@ authors:
   - name: Veerle Fack
   - name: Joost Winne
 companion_papers:
-  - "10.1007/s10623-008-9247-x"
+  - key: bouyukliev20082
+    type: article
+    authors:
+      - family-names: Bouyukliev
+        given-names: Iliya
+      - family-names: Fack
+        given-names: Veerle
+      - family-names: Winne
+        given-names: Joost
+    title: "2-(31,15,7), 2-(35,17,8) and 2-(36,15,6) designs with automorphisms of odd prime order, and their related Hadamard matrices and codes"
+    year: 2008
+    journal: "Designs, Codes and Cryptography"
+    volume: 51
+    issue: 2
+    start: 105
+    end: 122
+    doi: "10.1007/s10623-008-9247-x"
 tags:
   - "symmetric designs"
   - "block designs"

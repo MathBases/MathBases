@@ -37,7 +37,18 @@ authors:
     orcid: "https://orcid.org/0000-0002-8199-3483"
     homepage: "https://woodroofe.net/"
 companion_papers:
-  - "2201.12371"
+  - key: guralnick2022invariable
+    type: article
+    authors:
+      - family-names: Guralnick
+        given-names: Robert M.
+      - family-names: Shareshian
+        given-names: John
+      - family-names: Woodroofe
+        given-names: Russ
+    title: "On invariable generation of alternating groups by elements of prime and prime power order"
+    year: 2022
+    arxiv: "2201.12371"
 citation:
   - key: guralnick2022smooth
     type: data

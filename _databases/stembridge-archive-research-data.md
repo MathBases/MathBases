@@ -29,8 +29,32 @@ authors:
   - name: John R. Stembridge
     homepage: "https://websites.umich.edu/~jrs/"
 companion_papers:
-  - "10.1007/bf01608531"
-  - "10.1090/s1088-4165-04-00236-5"
+  - key: stembridge1998counting
+    type: article
+    authors:
+      - family-names: Stembridge
+        given-names: John R.
+    title: "Counting points on varieties over finite fields related to a conjecture of Kontsevich"
+    year: 1998
+    journal: "Annals of Combinatorics"
+    volume: 2
+    issue: 4
+    start: 365
+    end: 385
+    doi: "10.1007/bf01608531"
+  - key: stembridge2004explicit
+    type: article
+    authors:
+      - family-names: Stembridge
+        given-names: John
+    title: "Explicit matrices for irreducible representations of Weyl groups"
+    year: 2004
+    journal: "Representation Theory"
+    volume: 8
+    issue: 11
+    start: 267
+    end: 289
+    doi: "10.1090/s1088-4165-04-00236-5"
 tags:
   - "posets"
   - "Jack symmetric functions"

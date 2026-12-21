@@ -35,8 +35,30 @@ authors:
     homepage: "https://sites.google.com/view/simontelen/home-page"
     orcid: "https://orcid.org/0000-0002-3459-5845"
 companion_papers:
-  - "2311.16219"
-  - "2311.14669"
+  - key: fevola2023principal
+    type: article
+    authors:
+      - family-names: Fevola
+        given-names: Claudia
+      - family-names: Mizera
+        given-names: Sebastian
+      - family-names: Telen
+        given-names: Simon
+    title: "Principal Landau Determinants"
+    year: 2023
+    arxiv: "2311.16219"
+  - key: fevola2023landau
+    type: article
+    authors:
+      - family-names: Fevola
+        given-names: Claudia
+      - family-names: Mizera
+        given-names: Sebastian
+      - family-names: Telen
+        given-names: Simon
+    title: "Landau Singularities Revisited: Computational Algebraic Geometry for Feynman Integrals"
+    year: 2023
+    arxiv: "2311.14669"
 contact_email: "claudia.fevola@inria.fr"
 tags:
   - "Landau singularities"

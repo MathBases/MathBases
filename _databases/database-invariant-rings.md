@@ -33,7 +33,29 @@ authors:
     homepage: "https://math.uni.lu/wiese/"
     orcid: "https://orcid.org/0000-0001-5106-6737"
 companion_papers:
-  - "10.1080/10586458.2001.10504673"
+  - key: kemper2001invariantrings
+    type: article
+    authors:
+      - family-names: Kemper
+        given-names: Gregor
+      - family-names: Körding
+        given-names: Elmar
+      - family-names: Malle
+        given-names: Gunter
+      - family-names: Matzat
+        given-names: B. Heinrich
+      - family-names: Vogel
+        given-names: Denis
+      - family-names: Wiese
+        given-names: Gabor
+    title: "A Database of Invariant Rings"
+    year: 2001
+    journal: "Experimental Mathematics"
+    volume: 10
+    issue: 4
+    start: 537
+    end: 542
+    doi: "10.1080/10586458.2001.10504673"
 references:
   - url: "https://www.mathi.uni-heidelberg.de/~vogel/KKMMVW.pdf"
 tags:

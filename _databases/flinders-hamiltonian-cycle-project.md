@@ -24,7 +24,18 @@ authors:
     homepage: "https://www.flinders.edu.au/people/michael.haythorpe"
     orcid: "https://orcid.org/0000-0001-8143-6583"
 companion_papers:
-  - "1902.10352"
+  - key: haythorpe2018fhcp
+    type: article
+    authors:
+      - family-names: Haythorpe
+        given-names: Michael
+    title: "FHCP Challenge Set: The first set of structurally difficult instances of the Hamiltonian cycle problem"
+    year: 2018
+    journal: "Bulletin of the ICA"
+    volume: 83
+    start: 98
+    end: 107
+    arxiv: "1902.10352"
 references:
   - url: "https://sites.flinders.edu.au/flinders-hamiltonian-cycle-project/"
 tags:

@@ -34,7 +34,18 @@ authors:
   - name: Xiao-Gang Wen
     orcid: "https://orcid.org/0000-0002-5874-581X"
 companion_papers:
-  - "2308.09670"
+  - key: ng2023classification
+    type: article
+    authors:
+      - family-names: Ng
+        given-names: Siu-Hung
+      - family-names: Rowell
+        given-names: Eric C.
+      - family-names: Wen
+        given-names: Xiao-Gang
+    title: "Classification of modular data up to rank 12"
+    year: 2023
+    arxiv: "2308.09670"
 tags:
   - "modular tensor categories"
   - "fusion rules"

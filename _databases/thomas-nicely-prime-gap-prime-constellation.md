@@ -27,7 +27,19 @@ related:
   - id: prime-gap-list-project
     relation: overlaps
 companion_papers:
-  - "10.1090/s0025-5718-99-01065-0"
+  - key: nicely1999maximal
+    type: article
+    authors:
+      - family-names: Nicely
+        given-names: Thomas
+    title: "New maximal prime gaps and first occurrences"
+    year: 1999
+    journal: "Mathematics of Computation"
+    volume: 68
+    issue: 227
+    start: 1311
+    end: 1315
+    doi: "10.1090/s0025-5718-99-01065-0"
 references:
   - paper: "T. R. Nicely. Enumeration to 1e14 of the twin primes and Brun's constant. Virginia Journal of Science 46:3 (1995), 195-204."
   - paper: "T. R. Nicely. A new error analysis for Brun's constant. Virginia Journal of Science 52:1 (2001), 45-55."

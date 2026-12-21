@@ -21,7 +21,16 @@ authors:
   - name: Jonathan Webster
     orcid: "https://orcid.org/0009-0000-0809-9867"
 companion_papers:
-  - "2506.09903"
+  - key: shallue2025algorithms
+    type: article
+    authors:
+      - family-names: Shallue
+        given-names: Andrew
+      - family-names: Webster
+        given-names: Jonathan
+    title: "Algorithms for Carmichael numbers"
+    year: 2025
+    arxiv: "2506.09903"
 references:
   - arxiv: "2401.14495"
   - url: "https://github.com/ashallue/tabulate_car"

@@ -27,7 +27,14 @@ authors:
   - name: Tanya Khovanova
     homepage: "http://www.tanyakhovanova.com"
 companion_papers:
-  - "0804.2277"
+  - key: khovanova2008number
+    type: article
+    authors:
+      - family-names: Khovanova
+        given-names: Tanya
+    title: "Number Gossip"
+    year: 2008
+    arxiv: "0804.2277"
 tags:
   - "unique properties"
   - "integer properties"

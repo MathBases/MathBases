@@ -31,7 +31,16 @@ related:
   - id: self-dual-codes
     relation: overlaps
 companion_papers:
-  - "1106.5930"
+  - key: bouyuklieva2011algorithm
+    type: article
+    authors:
+      - family-names: Bouyuklieva
+        given-names: Stefka
+      - family-names: Bouyukliev
+        given-names: Iliya
+    title: "An Algorithm for Classification of Binary Self-Dual Codes"
+    year: 2011
+    arxiv: "1106.5930"
 tags:
   - "automorphism groups"
   - "weight distribution"

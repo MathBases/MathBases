@@ -28,6 +28,7 @@ layout: null
 "mirrors": {{ p.mirrors | default: no_items | jsonify }},
 "short_description": {{ p.short_description | jsonify }},
 "area": {{ p.area | default: no_items | jsonify }},
+"msc": {{ p.msc | default: no_items | jsonify }},
 "kind": {{ p.kind | default: "dataset" | jsonify }},
 "audience": {{ p.audience | default: "research" | join: "|" | split: "|" | jsonify }},
 "compiled_by": {{ p.compiled_by | join: "|" | split: "|" | jsonify }},
@@ -40,7 +41,12 @@ layout: null
 "num_objects": {{ p.num_objects | jsonify }},
 "completeness": {% if p.completeness %}{{ p.completeness | strip | jsonify }}{% else %}null{% endif %},
 "code_location": {{ p.code_location | join: "|" | split: "|" | jsonify }},
+"doi": {{ p.doi | jsonify }},
+"version": {% if p.version %}{{ p.version | append: "" | jsonify }}{% else %}null{% endif %},
+"version_date": {% if p.version_date %}{{ p.version_date | append: "" | jsonify }}{% else %}null{% endif %},
+"changelog": {{ p.changelog | jsonify }},
 "companion_papers": {{ p.companion_papers | default: no_items | jsonify }},
+"citation": {{ p.citation | default: no_items | jsonify }},
 "references": [{%- for ref in p.references -%}{%- unless forloop.first -%},{%- endunless -%}{ {%- for pair in ref -%}{%- unless forloop.first -%},{%- endunless -%}{{ pair[0] | jsonify }}: {{ pair[1] | append: "" | jsonify }}{%- endfor -%} }{%- endfor -%}],
 "related": {{ p.related | default: no_items | jsonify }},
 "authors": {{ p.authors | default: no_items | jsonify }},
@@ -48,6 +54,7 @@ layout: null
 "badges": {{ p.badges | default: no_items | jsonify }},
 "start_date": {% if p.start_date %}{{ p.start_date | append: "" | jsonify }}{% else %}null{% endif %},
 "end_date": {% if p.end_date %}{{ p.end_date | append: "" | jsonify }}{% else %}null{% endif %},
+"date_added": {{ p.date_added | date: "%Y-%m-%d" | jsonify }},
 "last_checked": {{ p.last_checked | date: "%Y-%m-%d" | jsonify }}
 }
 {%- endfor %}

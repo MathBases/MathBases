@@ -51,12 +51,13 @@ following and note where you found it, since the pull request should say.
 | Field | Where to look |
 | --- | --- |
 | `title`, `authors` | Home page, about page, citation page |
-| `license` | Footer, LICENSE file, terms page, Zenodo record. If none is stated, omit the field |
+| `license` | Footer, LICENSE file, terms page, Zenodo record. If you looked and none is stated, the value is `none` |
 | `num_objects`, `completeness` | Statistics or completeness page, the companion paper's abstract |
 | `access`, `format`, `software` | Download and API pages; the file extensions actually offered |
 | `verification` | Reliability page or the paper's account of how the data was checked |
 | `code_location` | A repository linked from the site |
-| `companion_papers`, `references` | "How to cite" page, README |
+| `citation`, `companion_papers`, `references` | "How to cite" page, `CITATION.cff`, README |
+| `doi`, `version`, `version_date`, `changelog` | Zenodo or repository record, release notes |
 | `start_date`, `end_date` | Changelog, release list, copyright line. Omit `end_date` if the project is still updated |
 | `mirrors` | Zenodo or institutional deposits of the same data; a Wayback Machine capture if the site is gone |
 
@@ -77,7 +78,7 @@ Copy `template.md` to `_databases/<id>.md` and fill it in.
 | Field | Notes |
 | --- | --- |
 | `id` | As above |
-| `location` | One `http(s)` URL, quoted. An ISBN or DOI of a book goes under `references` |
+| `location` | One `http(s)` URL, quoted. For a printed book, a catalogue record, with `access: book` and the ISBN under `references` |
 | `title` | Display name, quoted |
 | `area` | A list, even for one value, from `_data/areas.yml` |
 
@@ -90,32 +91,42 @@ Copy `template.md` to `_databases/<id>.md` and fill it in.
 | `kind` | single value | Defaults to `dataset`. Choose by what an entry of the resource *is*: an object (`dataset`), a concept or result (`knowledge base`), a record (`record table`), and so on |
 | `compiled_by` | value or list | `computed`, `curated`, `community`. Encouraged |
 | `audience` | list | Defaults to `research` |
-| `access` | list | `search`, `download`, `API`, `PDF`. `search` is also inferred from `searchable: true` |
+| `access` | list | `search`, `download`, `API`, `PDF`, `book` (a printed book). `search` is also inferred from `searchable: true`, and `download` from the `downloadable2` and `downloadable3` badges |
+| `msc` | list | MSC2020 codes at any depth, each quoted (`"11"`, `"11G05"`) |
 | `software` | list | Systems the data ships with or loads into |
 | `format` | list | File formats actually offered |
 | `verification` | value or list | How far the data can be trusted. Set it only if the source says how the data was checked |
 | `num_objects` | integer | Feeds the size filter. A count the source states, not an estimate of yours |
 
-The status filter is computed: `end_date` marks an entry static, a `superseded by` relation
-marks it superseded, and `accessible: false` marks it offline.
+The status filter is computed: `end_date` marks an entry static, `access: book` marks it print,
+a `superseded by` relation marks it superseded, and `accessible: false` marks it offline.
 
 ### License
 
 `license` is an SPDX identifier from the `license` vocabulary in `_data/facets.yml`. If the
 dataset's license has an SPDX identifier that is not in the list, add it to the list in the same
 pull request. For terms with no SPDX identifier use `license: other` together with
-`license_note`, a sentence stating the terms. A site that states no license gets no `license`
-field: do not infer one from the code's license or from the field's customs.
+`license_note`, a sentence stating the terms. If you looked and the site states no terms, use
+`license: none`; a bare copyright notice counts as none. Omit the field only if you did not
+look. Do not infer a license from the code's license or from the field's customs.
+
+A GNU license stated without its version, or without "only" or "or later", has its own values
+(`GPL`, `GPL-3.0`, `LGPL-2.1`, `GFDL-1.3` and so on). Record what the site says and do not pick
+the variant for it.
 
 ### Provenance and links
 
 | Field | Notes |
 | --- | --- |
+| `date_added` | For a new entry, today's date as `YYYY-MM-DD`, unquoted. Leave it alone when editing |
 | `last_checked` | Today's date as `YYYY-MM-DD`, unquoted. Set it: you have just checked the entry |
 | `accessible` | Omit when the site is up. `false` when it is gone |
 | `mirrors` | List of `http(s)` URLs holding the same data. With `accessible: false`, put an archived copy first |
 | `related` | List of `{id, relation}`. `id` must be an existing entry. The relation reads from this entry to the other: "this entry is `part of` lmfdb" |
-| `companion_papers` | List of arXiv identifiers or DOIs, each **quoted** (unquoted, `2611.26727` is read as a number) |
+| `doi` | The data's own DOI (Zenodo, Dryad), bare, preferably the one that resolves to the latest version. A paper's DOI does not go here |
+| `version`, `version_date`, `changelog` | The current release as the maintainers label it (quoted), when it came out, and the URL of the release notes |
+| `citation` | What the maintainers ask users to cite: a list of records with `CITATION.cff`'s field names (`key`, `type`, `authors`, `title`, `year`, ...), as laid out in `template.md`. Required with the `citable` badge; `citable2` and `citable3` need a `data`, `database` or `software` item with a `doi`. Copy the fields from the site's own citation; do not compose one |
+| `companion_papers` | Papers the data was produced for. Each is a record like a `citation` item with a `doi`, `arxiv` or `url`, or just a **quoted** arXiv identifier or DOI (unquoted, `2611.26727` is read as a number), which a workflow expands into a record after the merge |
 | `references` | List of mappings, one per work, keyed by `url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn` or `other`. One key is usual; add a second when it identifies the same work, such as `paper` (the citation in words) with `doi` |
 | `authors` | List of mappings, each with `name`; optional `homepage`, `email`, `orcid`. Omit for large collaborations |
 | `code_location` | URL of the code that generated the data |
@@ -132,10 +143,12 @@ field: do not infer one from the code's license or from the field's customs.
 
 ### Tags and badges
 
-`tags` are short lowercase keywords. `badges` record good practices such as a stated license, a
+`tags` are free-form search keywords that are not already in the title or areas: the objects,
+invariants and other names a reader might search for. `badges` record good practices such as a stated license, a
 bulk download or stable labels, each at a bronze, silver or gold level. Their keys and criteria
 are in `_data/badges.yml`, and [badges.md](badges.md) says how to assess each one. Claim a badge
-only if you can name the page on the dataset's site that earns it.
+only if you can name the page on the dataset's site that earns it, and record that page under
+`badge_evidence`, keyed by the badge without its level, in at most 255 characters.
 
 ### YAML pitfalls
 
@@ -162,6 +175,7 @@ format:
   - CSV
 license: CC-BY-4.0
 num_objects: 12345
+date_added: 2026-12-17
 last_checked: 2026-12-17
 short_description: "Genus 2 curves over the rationals with small discriminant."
 authors:
@@ -232,7 +246,7 @@ This also needs the human's agreement first.
 - [ ] `location` loads today
 - [ ] File is `_databases/<id>.md` and `id` matches the file name
 - [ ] Every value traces to a source; nothing left from the template
-- [ ] `license` is stated by the source, or absent
+- [ ] `license` is stated by the source, or `none` if you looked and found no terms
 - [ ] `last_checked` is today
 - [ ] Body is written in your own words
 - [ ] `make test` passes with no warning for the file

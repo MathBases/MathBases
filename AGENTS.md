@@ -20,7 +20,8 @@ databases, one Markdown file per entry, and articles on how to create such datab
 | `_databases/<id>.md` | Index entries: YAML front matter plus a short description. Served at `/d/<id>` |
 | `template.md` | Every front matter field an entry can have, with comments |
 | `_data/areas.yml`, `_data/facets.yml` | Allowed values for entry fields; `validate.rb` enforces them |
-| `_data/badges.yml`, `_data/tags.yml` | Badge and tag vocabularies |
+| `_data/badges.yml` | Badges and the criterion for each level |
+| `CHANGES.md` | History of the entry fields; add a line when you change one |
 | `validate.rb`, `validate_test.rb` | Entry validator and its tests (Ruby standard library only) |
 | `_articles/<id>.md` | Articles behind the create page, served at `/a/<id>` |
 | `create.md`, `contributing.md`, `policies.md`, `info.md` | Top-level pages |

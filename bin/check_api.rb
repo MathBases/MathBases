@@ -15,6 +15,10 @@ TYPES = {
 # Handles the JSON Schema keywords that api/v1/schema.json uses, no others.
 def violations(value, schema, root, path, out = [])
   schema = root.dig(*schema["$ref"].delete_prefix("#/").split("/")) if schema["$ref"]
+  if schema["anyOf"]
+    return out if schema["anyOf"].any? { |s| violations(value, s, root, path).empty? }
+    return out << "#{path}: matches none of the allowed shapes, got #{value.inspect[0, 60]}"
+  end
   if schema["type"] && Array(schema["type"]).none? { |t| value.is_a?(TYPES.fetch(t)) }
     return out << "#{path}: expected #{Array(schema['type']).join(' or ')}, got #{value.inspect[0, 60]}"
   end

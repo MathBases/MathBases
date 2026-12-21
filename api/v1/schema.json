@@ -98,6 +98,7 @@
           "enum": [
             "active",
             "static",
+            "print",
             "superseded",
             "offline"
           ]
@@ -115,6 +116,12 @@
           ]
         },
         "area": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "msc": {
           "type": "array",
           "items": {
             "type": "string"
@@ -189,10 +196,48 @@
             "type": "string"
           }
         },
+        "doi": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "changelog": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "companion_papers": {
           "type": "array",
           "items": {
-            "type": "string"
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "$ref": "#/$defs/work"
+              }
+            ]
+          }
+        },
+        "citation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/work"
           }
         },
         "references": {
@@ -238,6 +283,9 @@
               },
               "orcid": {
                 "type": "string"
+              },
+              "type": {
+                "type": "string"
               }
             },
             "required": [
@@ -271,6 +319,13 @@
           ],
           "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
         },
+        "date_added": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
         "last_checked": {
           "type": [
             "string",
@@ -288,6 +343,7 @@
         "mirrors",
         "short_description",
         "area",
+        "msc",
         "kind",
         "audience",
         "compiled_by",
@@ -300,7 +356,12 @@
         "num_objects",
         "completeness",
         "code_location",
+        "doi",
+        "version",
+        "version_date",
+        "changelog",
         "companion_papers",
+        "citation",
         "references",
         "related",
         "authors",
@@ -308,8 +369,38 @@
         "badges",
         "start_date",
         "end_date",
+        "date_added",
         "last_checked"
       ]
+    },
+    "work": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "doi": {
+          "type": "string"
+        },
+        "arxiv": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
     }
   }
 }

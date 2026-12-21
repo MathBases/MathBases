@@ -22,10 +22,10 @@ record when known.
 ```json
 {
   "version": 1,
-  "generated": "2026-12-17",
+  "generated": "2026-12-21",
   "license": "CC-BY-SA-4.0",
   "deprecation": null,
-  "count": 179,
+  "count": 899,
   "databases": [ { "id": "dynabase", "...": "..." } ]
 }
 ```
@@ -34,7 +34,8 @@ The envelope also carries the URLs of this guide, the schema, the changelog and 
 
 Each record has every field below. A field that the entry does not set is `null` (scalars) or
 `[]` (lists). **Absent means not recorded, not "no"**: an empty `access` list does not mean the
-data cannot be downloaded, and a `null` license does not mean the data is unlicensed.
+data cannot be downloaded, and a `null` license means that nobody has looked. A database found
+to state no terms has the license `none`.
 
 | Field | Type | Meaning |
 | --- | --- | --- |
@@ -42,28 +43,34 @@ data cannot be downloaded, and a `null` license does not mean the data is unlice
 | `title` | string | Display name |
 | `page` | string | The entry's page on MathBases, which also has a prose description |
 | `location` | string | URL of the dataset itself |
-| `status` | string | `active`, `static` (no longer updated), `superseded`, or `offline` (`location` no longer works; try `mirrors`) |
+| `status` | string | `active`, `static` (no longer updated), `print` (a printed book; `location` is a catalogue record), `superseded`, or `offline` (`location` no longer works; try `mirrors`) |
 | `mirrors` | list of strings | Other URLs holding the same data; for an offline entry, an archived copy comes first |
 | `short_description` | string | One sentence |
 | `area` | list of strings | Areas of mathematics |
+| `msc` | list of strings | MSC2020 codes at any depth (`11`, `11G`, `11G05`) |
 | `kind` | string | What the resource is: `dataset`, `collection`, `record table`, `knowledge base`, `gallery`, `tool`, `link list` |
 | `audience` | list of strings | `research`, `education`, `recreational` |
 | `compiled_by` | list of strings | `computed`, `curated`, `community` |
-| `access` | list of strings | `search`, `download`, `API`, `PDF` |
+| `access` | list of strings | `search`, `download`, `API`, `PDF`, `book` |
 | `software` | list of strings | Systems the data ships with or loads into |
 | `format` | list of strings | File formats offered |
 | `verification` | list of strings | How far the data can be trusted: `proven`, `formally verified`, `certified`, `conditional`, `heuristic`, `unverified` |
-| `license` | string | SPDX identifier, or `other` with the terms in `license_note` |
+| `license` | string | SPDX identifier; `other` with the terms in `license_note`; or `none` when the database states no terms. A GNU license stated without its version or variant appears as `GPL`, `GPL-3.0` and the like |
 | `license_note` | string | Terms or qualifications that the identifier does not capture |
 | `num_objects` | integer | Number of objects |
 | `completeness` | string | The range covered and whether it is complete, as the dataset claims |
 | `code_location` | list of strings | URLs of the code that generated the data |
-| `companion_papers` | list of strings | arXiv identifiers or DOIs (a DOI starts with `10.`) |
+| `doi` | string | The data's own DOI, bare |
+| `version`, `version_date` | string | The current release as its maintainers label it, and when it came out (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`) |
+| `changelog` | string | URL of the database's own release notes |
+| `companion_papers` | list of objects or strings | Papers the data was produced for. Each is an object with the fields of a `citation` item and a `doi`, `arxiv` or `url`, or, until a workflow has expanded it, a string holding an arXiv identifier or a DOI (a DOI starts with `10.`) |
+| `citation` | list of objects | What the maintainers ask users to cite, with `CITATION.cff`'s field names: `key`, `type`, `title`, `authors` (objects with `family-names` and `given-names`, or `name` for an organisation), and as applicable `year`, `journal`, `volume`, `doi`, `arxiv`, `url`, `version` and others |
 | `references` | list of objects | One object per work. Its keys name ways of identifying that work (`paper` for a citation in words, `doi`, `arxiv`, `mr`, `url`, `isbn`, `issn`, `eprint`, `blog`, `web`, `other`), each with a string value. An object usually has one key and may have several, such as `paper` with `doi`; other keys may appear |
 | `related` | list of objects | `{"id", "relation"}`, read from this entry to the other: `part of`, `superseded by`, `overlaps`, `feeds`, `derived from` |
-| `authors` | list of objects | `name`, and optionally `homepage`, `email`, `orcid` |
+| `authors` | list of objects | `name`, and optionally `homepage`, `email`, `orcid`, `type` (`organization` for a collaboration) |
 | `tags`, `badges` | list of strings | Keywords; properties such as a bulk download or stable labels |
 | `start_date`, `end_date` | string | When the project started and when it was last updated: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, as precisely as known |
+| `date_added` | string | Date (`YYYY-MM-DD`) the entry joined MathBases |
 | `last_checked` | string | Date (`YYYY-MM-DD`) someone last confirmed the entry against the dataset |
 
 `kind` and `audience` have their defaults filled in, `status` is derived, and `access` includes
@@ -72,7 +79,7 @@ values implied by other fields, so the records match the filters on the index pa
 ## Limits, pagination and errors
 
 - **Pagination**: none. `databases.json` is a single response holding every record (about
-  180 KB, 30 KB compressed); `count` is the number of records.
+  1.6 MB, 340 KB compressed); `count` is the number of records.
 - **Authentication and rate limits**: no key, and MathBases sets no rate limit. The files are
   served by GitHub Pages, which may answer heavy traffic with `429`; wait and retry. One fetch
   per run is enough: the data changes only when the site is deployed.
@@ -148,6 +155,6 @@ curl -s https://mathbases.org/api/v1/databases.json |
 - Check `last_checked` and `status` before relying on a record, and confirm the license at the
   source before redistributing data.
 - When you rely on a dataset in mathematical work, report its `completeness` and
-  `verification` along with the result, and cite the dataset as it asks (see `companion_papers`
-  and its own citation page).
+  `verification` along with the result, and cite the dataset as it asks (see `citation`,
+  `companion_papers` and its own citation page).
 - If a record is wrong or out of date, fix it: [add-dataset.md](add-dataset.md), section 7.

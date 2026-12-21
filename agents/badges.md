@@ -66,8 +66,19 @@ If the entry has `completeness_guarantee` at any level, fill in `completeness` t
 Coverage below). `downloadable2` and `downloadable3` put the entry under the index's "download"
 filter whether or not `access` lists `download`.
 
+Record where each badge's evidence is under `badge_evidence`, keyed by the badge without its
+level, in at most 255 characters:
+
+```yaml
+badge_evidence:
+  citable: "Recommended citation and concept DOI at https://example.org/cite"
+```
+
 In the pull request, give one line per badge: key, level, URL, and what the page shows. List
 separately anything you could not check.
+
+The seal of approval (`seal`) is not one of these badges: the editors grant it, and a check in
+the repository limits who may add it. Never add or remove it.
 
 ## Find and cite
 
@@ -130,8 +141,8 @@ The four access badges are independent: a database can have an API without a bul
 
 The data can be taken away rather than only viewed.
 
-- **Bronze:** Some or all of the data can be downloaded; a complete-file download satisfies this
-  criterion.
+- **Bronze:** Some or all of the data can be downloaded as data files; a complete-file download
+  satisfies this criterion. HTML pages, PDFs and images do not count.
 - **Silver:** All data within the stated scope can be obtained in bulk.
 - **Gold:** The complete export uses a documented, non-proprietary, machine-readable format.
 

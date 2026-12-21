@@ -7,7 +7,7 @@ area:
   - combinatorics
 msc:
   - "03B05"
-  - "68Q25"
+  - "68R07"
   - "05C15"
 kind: collection
 compiled_by: curated
@@ -17,6 +17,7 @@ format:
   - plain text
 license: "none"
 version: "1.4.4"
+version_date: 2001-05-11
 date_added: 2026-12-20
 last_checked: 2026-12-20
 short_description: "Hoos and Stützle's library of satisfiability instances in DIMACS CNF format: uniform and controlled-backbone random 3-SAT test sets, SAT-encoded flat and morphed graph colouring, quasigroup, all-interval-series and planning instances, and the DIMACS benchmark set (pigeonhole, parity, AIM, Dubois, PRET and others)."
@@ -61,6 +62,10 @@ instances are satisfiable.
   learning, inductive inference, Towers of Hanoi, pigeonhole (PHOLE), PRET 2-colouring parity problems, circuit
   fault analysis (BF, SSA) and large graph colouring encodings; the original files are still in the DIMACS archive.
 - The Beijing competition instances.
+
+The home page also offers, as single archives outside the benchmark page, the SAT-02 Challenge Set (147 MB) and
+the SAT-03 Competition Problems (345 MB), contributed by Laurent Simon and Daniel Le Berre, and 18 benchmark
+suites from Miroslav Velev's formal verification of microprocessors.
 
 The benchmark page was last updated in August 2000, and the library itself is at version 1.4.4. The site also
 lists SAT solvers and tools. The former main address satlib.org no longer belongs to the project, and the Darmstadt

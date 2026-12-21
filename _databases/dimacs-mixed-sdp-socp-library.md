@@ -24,10 +24,10 @@ num_datasets: 12
 size: 26706695
 is_compressed: true
 start_date: 2000
-end_date: 2000
+end_date: 2002-07
 date_added: 2026-12-20
 last_checked: 2026-12-20
-short_description: "The 12 test sets of semidefinite, second-order cone and linear programs assembled for the Seventh DIMACS Implementation Challenge, including max-cut on toroidal grids, theta functions of Hamming graphs, copositivity tests and min-bisection, with problem sizes and known optimal values."
+short_description: "The 12 test sets of semidefinite, second-order cone and linear programs assembled for the Seventh DIMACS Implementation Challenge, including max-cut on toroidal grids, theta functions of Hamming graphs, copositivity tests and min-bisection, with problem sizes and optimal values or best bounds."
 authors:
   - name: Gábor Pataki
   - name: Stefan H. Schmieta
@@ -58,7 +58,7 @@ badges:
 ---
 
 Gábor Pataki and Stefan Schmieta assembled this library of test problems for the Seventh DIMACS Implementation
-Challenge (2000), aiming at the widest range of sources, realistic instances, all levels of difficulty and
+Challenge (2000; the library file is dated April 2001 and the report July 2002), aiming at the widest range of sources, realistic instances, all levels of difficulty and
 documented origin and formulation. It has 12 sets, about 50 instance files in all, each a conic program
 min { c'x : Ax = b, x in K } where K mixes semidefinite, second-order cone and nonnegative-orthant blocks:
 

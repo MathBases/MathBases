@@ -22,6 +22,9 @@ last_checked: 2026-12-19
 completeness: >
   Version 1.2 (June 1999): 92 problems; hinf37 was removed as identical to hinf9.
 short_description: "A library of 92 semidefinite programming test problems in SDPA sparse format, with optimal objective values."
+related:
+  - id: dimacs-mixed-sdp-socp-library
+    relation: overlaps
 authors:
   - name: Brian Borchers
     homepage: "http://euler.nmt.edu/~brian/"

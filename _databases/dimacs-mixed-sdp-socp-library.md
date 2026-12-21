@@ -14,7 +14,7 @@ compiled_by: curated
 access:
   - download
 format:
-  - binary
+  - MATLAB
   - plain text
 software:
   - MATLAB

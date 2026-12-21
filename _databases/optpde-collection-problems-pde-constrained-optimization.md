@@ -15,6 +15,8 @@ compiled_by: curated
 access:
   - search
   - download
+format:
+  - MATLAB
 software:
   - MATLAB
 license: "none"

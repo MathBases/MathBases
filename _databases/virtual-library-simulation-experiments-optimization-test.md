@@ -13,6 +13,7 @@ software:
   - MATLAB
 format:
   - HTML
+  - MATLAB
 license: "none"
 license_note: "The MATLAB and R implementations are distributed under the GNU General Public License, 'version 2.0', per their headers."
 num_objects: 47

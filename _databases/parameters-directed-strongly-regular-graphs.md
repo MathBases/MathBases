@@ -22,6 +22,9 @@ completeness: >
   conditions; the cases t = 0 and t = k are excluded), with complementary
   pairs listed together.
 short_description: "Tables of feasible parameter sets of directed strongly regular graphs on up to 110 vertices, with constructions, nonexistence results and enumeration counts."
+related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
 authors:
   - name: Sylvia A. Hobart
   - name: Andries E. Brouwer

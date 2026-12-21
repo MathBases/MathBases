@@ -39,7 +39,9 @@ related:
   - id: henry-cohn-data-tables
     relation: part of
   - id: spherical-designs
-    relation: overlaps
+    relation: derived from
+  - id: sloane-tables
+    relation: derived from
 companion_papers:
   - "math/0207211"
   - "10.1007/BF02570704"

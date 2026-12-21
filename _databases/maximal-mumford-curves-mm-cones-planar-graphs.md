@@ -25,9 +25,6 @@ date_added: 2026-12-18
 last_checked: 2026-12-19
 completeness: >
   All planar graphs among the trivalent 3-connected graphs of genus 3 to 7 (1, 1, 2, 5 and 14 graphs).
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "For each planar trivalent 3-connected graph of genus 3 to 7, the graph curve ideal and the cone of first-order deformations of the graph curve that lift to maximal Mumford curves."
 contact_email: "raluca_vlad@brown.edu"
 authors:

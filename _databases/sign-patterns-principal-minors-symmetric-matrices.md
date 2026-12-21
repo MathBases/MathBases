@@ -24,9 +24,6 @@ license_note: "Stated for the content of the project page; its code is MIT-licen
 start_date: 2024
 date_added: 2026-12-18
 last_checked: 2026-12-19
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "Canonical representatives, up to the hyperoctahedral group, of the admissible sign patterns of principal minors of real symmetric n x n matrices (uniform oriented Lagrangian matroids) for n up to 5, with representing rational matrices."
 contact_email: "boege@kth.se"
 authors:

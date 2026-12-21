@@ -35,9 +35,6 @@ authors:
     orcid: "https://orcid.org/0000-0001-6378-4808"
 companion_papers:
   - "2011.13860"
-related:
-  - id: mathrepo
-    relation: part of
 contact_email: "Taylor.Brysiewicz@mis.mpg.de"
 tags:
   - "symmetroids"

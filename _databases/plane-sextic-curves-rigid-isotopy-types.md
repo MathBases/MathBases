@@ -18,9 +18,6 @@ num_objects: 64
 date_added: 2026-12-18
 last_checked: 2026-12-19
 completeness: "One curve for each of the 64 rigid isotopy types (56 topological types) of smooth real plane sextics."
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "Explicit polynomials for each of the 64 rigid isotopy types of smooth real plane sextic curves, labelled by topological type and dividing type, with a Mathematica classifier that computes the topological type of a given sextic."
 authors:
   - name: Nidhi Kaihnsa

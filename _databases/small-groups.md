@@ -86,3 +86,4 @@ badge_evidence:
   collaborative: "README directs bug reports to the GitHub issue tracker. https://github.com/gap-packages/smallgrp/issues"
 ---
 
+MathDataHub (https://data.mathhub.info/collection/smallgp) hosts the groups of order at most 1023, with Michael Torpey's structure descriptions, in a filterable table and a JSON API.

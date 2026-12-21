@@ -24,9 +24,6 @@ completeness: >
   Fundamental models in the simplex Delta_n of degree d for small n and d, as files named by (n, d) for
   n <= 8 (only d = 8, 9 for n = 8, and no file for n = 7, d = 8); candidate supports are given for the
   same n with d <= 9, plus n = 6 with d = 10, 11, the others being omitted because of their size.
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "All fundamental one-dimensional discrete statistical models with rational maximum likelihood estimator in the simplex for small n and degree, with the candidate supports and the chipsplitting code used to find them."
 contact_email: "oldekop@math.tu-berlin.de"
 authors:

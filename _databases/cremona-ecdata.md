@@ -86,3 +86,5 @@ badge_evidence:
 ---
 
 Tables of all 3,064,705 elliptic curves over Q of conductor up to 500,000 (in 2,164,260 isogeny classes), giving for each curve its rank, generators, torsion, Hecke eigenvalues, isogeny matrices, BSD invariants and analytic order of Sha, modular parametrization degrees, integral points, optimality and Manin constants, images of mod-p and 2-adic Galois representations, and torsion growth in number fields. This data has been incorporated into the LMFDB, which provides a more sophisticated web interface for it.
+
+The PARI group packages a version of this data as elldata (https://pari.math.u-bordeaux.fr/packages.html#elldata, 54.8 MB, March 2021), which PARI/GP's ellinit, ellsearch and ellidentify read.

@@ -20,8 +20,6 @@ start_date: 2022
 related:
   - id: graphs-prescribed-symmetry-type
     relation: overlaps
-  - id: mathdatahub
-    relation: feeds
   - id: discretezoo
     relation: overlaps
 doi: 10.5281/zenodo.6576525
@@ -116,4 +114,6 @@ Hamiltonian, partial cube, strongly regular, Möbius ladder, prism and SPX.
 
 Most properties were computed or verified with SageMath; is_cayley, odd_girth and is_partial_cube were
 contributed because SageMath did not support them, and is_moebius_ladder, is_prism and is_spx were
-computed in DiscreteZOO. The collection can also be searched on MathDataHub.
+computed in DiscreteZOO.
+The census, with these invariants, can also be searched on MathDataHub (https://data.mathhub.info/collection/cvt),
+in a filterable table and through a JSON API.

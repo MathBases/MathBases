@@ -23,9 +23,6 @@ start_date: 2022
 date_added: 2026-12-18
 last_checked: 2026-12-19
 completeness: "The elliptic Farey polynomials for all fractions p/q in (0,1] with denominator q at most 10 (32 polynomials)."
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "The elliptic Farey polynomials, trace polynomials of Farey words that coordinatise the Riley slice of two-generator Kleinian groups, for all p/q in (0,1] with q at most 10, with Mathematica code and pictures of their zero sets."
 contact_email: "elzenaar@mis.mpg.de"
 authors:

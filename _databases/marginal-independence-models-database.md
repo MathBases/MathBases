@@ -29,9 +29,6 @@ last_checked: 2026-12-19
 completeness: >
   Simplicial complexes on 3 to 6 vertices up to isomorphism, each containing all singletons, with binary
   random variables; ED and ML degrees where computed; ideal data for matroids on 7 elements up to isomorphism.
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "For every simplicial complex on up to six vertices, the toric ideal of its binary marginal independence model (dimension, codimension, degree, generator degrees) and its Euclidean distance and maximum likelihood degrees where computed."
 contact_email: "tobias.boege@mis.mpg.de"
 authors:

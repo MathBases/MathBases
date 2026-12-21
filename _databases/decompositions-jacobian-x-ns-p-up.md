@@ -26,9 +26,6 @@ authors:
   - name: Eran Assaf
     homepage: "https://math.mit.edu/~eranasaf/"
     orcid: "https://orcid.org/0000-0003-3591-6687"
-related:
-  - id: simons-collaboration-arithmetic-geometry-number-theory
-    relation: part of
 tags:
   - "non-split Cartan"
   - "modular curves"

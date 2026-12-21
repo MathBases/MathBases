@@ -25,9 +25,6 @@ completeness: >
   All 508,817 gaussoids on a 5-element ground set up to isomorphism, with the subsets that are structural
   semigraphoids (336,838), orientable (175,215), both (175,139), and their selfadhesions, and the 1224
   selfadhesive structural semigraphoids on 4 elements.
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "The 508,817 isomorphism classes of gaussoids on 5 elements as binary vectors of length 80, filtered by structural semigraphoid, orientability and selfadhesivity properties, with the Perl and SAT/LP tools that compute them."
 contact_email: "post@taboege.de"
 authors:

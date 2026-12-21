@@ -56,3 +56,4 @@ badge_evidence:
   provenance: "Computed with Magma's LowIndexNormalSubgroups, from August 2006 onwards. https://www.math.auckland.ac.nz/~conder/RegularOrientableMaps101.txt"
 ---
 
+MathDataHub (https://data.mathhub.info/collection/polyhedra) hosts the 7,898 regular polyhedra with automorphism group of order at most 2000, imported by Gabe Cunningham with f-vectors, faithfulness, Small Group IDs and other computed properties, in a filterable table and a JSON API.

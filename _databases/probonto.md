@@ -1,6 +1,6 @@
 ---
 id: probonto
-location: "http://probonto.org/"
+location: "https://sites.google.com/site/probonto/"
 title: "ProbOnto"
 area:
   - probability

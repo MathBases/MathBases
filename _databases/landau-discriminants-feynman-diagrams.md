@@ -21,9 +21,6 @@ license: "none"
 start_date: 2021
 date_added: 2026-12-18
 last_checked: 2026-12-19
-related:
-  - id: mathrepo
-    relation: part of
 short_description: "Components of the Landau discriminants of Feynman diagrams up to three loops, among them the envelope and double box diagrams, computed numerically with the Julia package Landau.jl."
 contact_email: "Simon.Telen@mis.mpg.de"
 authors:

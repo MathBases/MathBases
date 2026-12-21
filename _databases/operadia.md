@@ -1,16 +1,19 @@
 ---
 id: operadia
-location: "https://operadia.pythonanywhere.com/"
+location: "https://operadia.pages.math.unistra.fr/"
 title: "Operadia"
 area:
   - algebraic topology
   - combinatorics
-num_objects: 126
-num_datasets: 1
+msc:
+  - "18M70"
+  - "18M60"
+license: "none"
+num_objects: 132
 num_contributors: 3
-code_location: "https://github.com/pbelmans/operadia"
 start_date: 2023
-accessible: true
+date_added: 2025-07-01
+last_checked: 2026-12-18
 searchable: true
 short_description: "A database of operads in sets and vector spaces"
 authors:
@@ -22,6 +25,21 @@ authors:
     orcid: "https://orcid.org/0000-0002-0140-2824"
   - name: Paul Laubie
     orcid: https://orcid.org/0009-0007-1713-4514
+    homepage: "https://plaubie.github.io/"
+references:
+  - arxiv: "1101.0267"
+tags:
+  - "operads"
+  - "Koszul duality"
+  - "generating series"
+  - "Nielsen-Schreier"
+  - "Hopf operads"
+badges:
+- content_documentation2
+- provenance
+badge_evidence:
+  content_documentation: "About page states the purpose (an encyclopedia of operads and morphisms); the Explained page defines each property: binary, quadratic, Koszul, Hopf, cyclic. https://operadia.pages.math.unistra.fr/explained"
+  provenance: "About page names Zinbiel's 'Encyclopedia of types of algebras 2010' as a source of the data; operad pages list references. https://operadia.pages.math.unistra.fr/about"
 ---
 
 This database contains some of the most studied operads, mostly

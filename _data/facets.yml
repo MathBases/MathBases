@@ -1,0 +1,290 @@
+# Filters shown on the index page, in display order.
+#
+# A facet with `field` reads that front-matter field of each entry (a string or
+# a list); validate.rb rejects values not listed here. `default` is the value
+# assumed when an entry omits the field. Facets without `field` are computed by
+# index.md from other fields.
+facets:
+  - key: area
+    label: Area
+  - key: kind
+    field: kind
+    label: Kind
+    default: dataset
+    values:
+      - name: dataset
+        description: "A table or enumeration of mathematical objects"
+      - name: collection
+        description: "A site or library holding several separate datasets"
+      - name: record table
+        description: "Best known values, bounds, or open cases, updated as records fall"
+      - name: knowledge base
+        description: "Entries are facts catalogued for a class of objects, such as formulas, solutions or methods, rather than the objects themselves"
+      - name: gallery
+        description: "Hand-picked examples, usually with pictures or models"
+      - name: tool
+        description: "Software or a web service that computes answers on request"
+      - name: link list
+        description: "Pointers to resources hosted elsewhere"
+  - key: audience
+    field: audience
+    label: Audience
+    default: research
+    values:
+      - name: research
+        description: "Of use in mathematical research"
+      - name: education
+        description: "Aimed at students and teaching"
+      - name: recreational
+        description: "Recreational mathematics"
+  - key: status
+    label: Status
+    values:
+      - name: active
+        description: "Online, with no end date recorded"
+      - name: static
+        description: "Online but no longer updated (has an `end_date`)"
+      - name: superseded
+        description: "Contained in a newer resource (has a `superseded by` relation)"
+      - name: print
+        description: "A printed book (has `access: book`)"
+      - name: offline
+        description: "No longer reachable (`accessible: false`)"
+  - key: access
+    field: access
+    label: Access
+    values:
+      - name: search
+        description: "Has a search interface (also set by `searchable: true`)"
+      - name: download
+        description: "Bulk download available (also set by the `downloadable2` and `downloadable3` badges)"
+      - name: API
+        description: "Programmatic access"
+      - name: PDF
+        description: "Tables inside a paper or other document"
+      - name: book
+        description: "A printed book; the link goes to a catalogue record"
+  - key: compiled_by
+    field: compiled_by
+    label: Compiled by
+    values:
+      - name: computed
+        description: "Produced by a systematic computation or enumeration"
+      - name: curated
+        description: "Assembled by hand by its authors, often from the literature"
+      - name: community
+        description: "Open to contributions from the public"
+  # `below` is the exclusive upper bound on num_objects; entries without
+  # num_objects match no value.
+  - key: size
+    label: Number of objects
+    values:
+      - name: under 1000
+        label: "under 1,000"
+        below: 1000
+      - name: 1000 to 1 million
+        label: "1,000 to 1 million"
+        below: 1000000
+      - name: over 1 million
+  - key: software
+    field: software
+    label: Software
+    values:
+      - name: GAP
+      - name: Magma
+      - name: SageMath
+      - name: PARI/GP
+      - name: Macaulay2
+      - name: OSCAR
+      - name: Singular
+      - name: polymake
+      - name: Mathematica
+      - name: Maple
+      - name: Python
+      - name: Julia
+      - name: MATLAB
+      - name: Regina
+      - name: SnapPy
+      - name: Lean
+      - name: Rocq
+      - name: Isabelle
+
+# Controlled values for fields that are not filters. validate.rb rejects
+# values not listed here.
+vocabularies:
+  # `related` entries are read from this entry to the other one:
+  # "<this entry> is part of <id>".
+  relation:
+    - name: part of
+      description: "This entry is one piece of the other"
+    - name: superseded by
+      description: "The other entry now contains this one"
+    - name: overlaps
+      description: "The two hold some of the same objects"
+    - name: feeds
+      description: "This entry's data is ingested by the other"
+    - name: derived from
+      description: "This entry was built from the other's data"
+  verification:
+    - name: proven
+      description: "Correct and complete by proof or exhaustive computation"
+    - name: formally verified
+      description: "Checked in a proof assistant"
+    - name: certified
+      description: "Ships certificates that can be checked independently"
+    - name: conditional
+      description: "Depends on an unproven hypothesis such as GRH"
+    - name: heuristic
+      description: "Numerical or probabilistic; not rigorous"
+    - name: unverified
+      description: "Not checked, for example machine-generated without review"
+  format:
+    - name: plain text
+    - name: CSV
+    - name: JSON
+    - name: XML
+    - name: YAML
+    - name: RDF
+    - name: SQL
+    - name: SQLite
+    - name: Excel
+    - name: Matrix Market
+    - name: graph6
+      description: "Including sparse6 and digraph6"
+    - name: GAP
+    - name: Magma
+    - name: SageMath
+    - name: PARI/GP
+    - name: Macaulay2
+    - name: Mathematica
+    - name: Maple
+    - name: Python
+    - name: Lean
+    - name: HTML
+      description: "Readable only as web pages"
+    - name: Markdown
+    - name: PDF
+    - name: PostScript
+    - name: images
+    - name: binary
+  # SPDX identifiers, spelled exactly as in the Identifier column of
+  # https://spdx.org/licenses/. Add a line here when an entry needs one that is
+  # missing; use `other` plus `license_note` for terms with no SPDX identifier,
+  # and `none` when the database states no terms at all. A GPL, LGPL or GFDL
+  # stated without "only" or "or later" uses the bare version (GPL-3.0), or
+  # GPL/LGPL/GFDL when no version is stated. Entries with `url` are linked there instead of
+  # to spdx.org: those ids are deprecated on SPDX or not listed there.
+  # `unqualified` marks a value missing the version or variant SPDX requires;
+  # it supports the has_license badge at bronze only.
+  # validate.rb checks the spelling's form but not that the identifier exists.
+  license:
+    - name: CC0-1.0
+    - name: CC-BY-2.0
+    - name: CC-BY-3.0
+    - name: CC-BY-4.0
+    - name: CC-BY-ND-4.0
+    - name: CC-BY-SA-2.0
+    - name: CC-BY-SA-2.5
+    - name: CC-BY-SA-3.0
+    - name: CC-BY-SA-4.0
+    - name: CC-BY-NC-3.0
+    - name: CC-BY-NC-4.0
+    - name: CC-BY-NC-SA-2.0
+    - name: CC-BY-NC-SA-2.5
+    - name: CC-BY-NC-SA-3.0
+    - name: CC-BY-NC-SA-3.0-AU
+      description: "Creative Commons BY-NC-SA 3.0 Australia (not on the SPDX list)"
+      url: "https://creativecommons.org/licenses/by-nc-sa/3.0/au/"
+    - name: CC-BY-NC-SA-4.0
+    - name: CC-BY-NC-ND-3.0
+    - name: CC-BY-NC-ND-4.0
+    - name: ODC-By-1.0
+    - name: ODbL-1.0
+    - name: PDDL-1.0
+    - name: MIT
+    - name: Apache-2.0
+    - name: BSD-2-Clause
+    - name: BSD-3-Clause
+    - name: GPL-2.0-only
+    - name: GPL-2.0-or-later
+    - name: GPL-2.0
+      unqualified: true
+      description: "GNU GPL version 2, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    - name: GPL-3.0-only
+    - name: GPL-3.0-or-later
+    - name: GPL-3.0
+      unqualified: true
+      description: "GNU GPL version 3, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/gpl-3.0.html"
+    - name: GPL
+      unqualified: true
+      description: "GNU GPL, no version stated (not an SPDX identifier)"
+      url: "https://www.gnu.org/licenses/licenses.html#GPL"
+    - name: LGPL-2.1-only
+    - name: LGPL-2.1-or-later
+    - name: LGPL-2.1
+      unqualified: true
+      description: "GNU LGPL version 2.1, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+    - name: LGPL-3.0-only
+    - name: LGPL-3.0-or-later
+    - name: LGPL-3.0
+      unqualified: true
+      description: "GNU LGPL version 3, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/lgpl-3.0.html"
+    - name: LGPL
+      unqualified: true
+      description: "GNU LGPL, no version stated (not an SPDX identifier)"
+      url: "https://www.gnu.org/licenses/licenses.html#LGPL"
+    - name: AGPL-3.0-or-later
+    - name: MPL-2.0
+    - name: GFDL-1.2
+      unqualified: true
+      description: "GNU FDL version 1.2, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+    - name: GFDL-1.2-or-later
+    - name: GFDL-1.3-only
+    - name: GFDL-1.3-or-later
+    - name: GFDL-1.3
+      unqualified: true
+      description: "GNU FDL version 1.3, stated without 'only' or 'or later'"
+      url: "https://www.gnu.org/licenses/fdl-1.3.html"
+    - name: GFDL
+      unqualified: true
+      description: "GNU FDL, no version stated (not an SPDX identifier)"
+      url: "https://www.gnu.org/licenses/licenses.html#FDL"
+    - name: CECILL-B
+    - name: ISC
+    - name: Artistic-2.0
+    - name: Unlicense
+    - name: other
+    - name: none
+      description: "Checked: the database states no terms"
+
+# Quick selections above the table. The one marked `default` is what a visitor
+# with no saved selection sees. An empty `filters` shows everything.
+# A visitor's saved selection follows its preset when `filters` changes; list
+# the old `filters` under `formerly` so selections saved before that also follow.
+presets:
+  - label: Core datasets
+    default: true
+    filters:
+      kind: [dataset, collection, record table]
+      audience: [research]
+      status: [active, static, print]
+    formerly:
+      - kind: [dataset, collection, record table]
+        audience: [research]
+        status: [active, static]
+  - label: Plus reference works
+    filters:
+      kind: [dataset, collection, record table, knowledge base, gallery]
+      audience: [research, education]
+      status: [active, static, print]
+    formerly:
+      - kind: [dataset, collection, record table, knowledge base, gallery]
+        audience: [research, education]
+        status: [active, static]
+  - label: Everything
+    filters: {}

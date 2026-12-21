@@ -33,9 +33,6 @@ authors:
   - name: The PARI Group
     type: organization
     homepage: "https://pari.math.u-bordeaux.fr/"
-related:
-  - id: modular-polynomials
-    relation: overlaps
 tags:
   - "modular polynomials"
   - "Atkin modular polynomials"

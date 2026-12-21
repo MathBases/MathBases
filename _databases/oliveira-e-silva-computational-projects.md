@@ -37,7 +37,7 @@ tags:
 ---
 
 The page lists the ongoing and stopped computational projects that Tomás Oliveira e Silva ran on idle
-workstation time, nearly all in number theory, each with a summary page and gzip-compressed text files of
+workstation time, nearly all in number theory, most with a summary page that links gzip-compressed text files of
 selected results:
 
 - the 3x+1 conjecture and some of its generalizations;

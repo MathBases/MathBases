@@ -1,4 +1,7 @@
 ---
+related:
+  - id: spence-combinatorial-data
+    relation: part of
 authors:
 - name: Ted Spence
   homepage: https://www.maths.gla.ac.uk/~es/index.php

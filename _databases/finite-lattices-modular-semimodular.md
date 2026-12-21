@@ -82,3 +82,5 @@ Listings of finite lattices in four families, stored in xz-compressed digraph6 f
 * Duals of semimodular vertically indecomposable lattices up to 25 elements
 * Graded vertically indecomposable lattices up to 20 elements. (For 21 elements see a separate repository.)
 * Duals of geometric lattices up to 34 elements
+
+MathDataHub (https://data.mathhub.info/collection/lat) hosts 375,692 of these lattices (all graded ones up to 14 elements, semimodular up to 17, modular up to 20 and geometric up to 34) with extra boolean properties such as distributivity and atomisticity, in a filterable table and a JSON API.

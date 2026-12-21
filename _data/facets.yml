@@ -149,6 +149,9 @@ vocabularies:
     - name: SQLite
     - name: Excel
     - name: Matrix Market
+    - name: HDF5
+    - name: TPTP
+      description: "The TPTP syntax for theorem-prover problems and its extensions"
     - name: graph6
       description: "Including sparse6 and digraph6"
     - name: GAP
@@ -158,6 +161,8 @@ vocabularies:
     - name: Macaulay2
     - name: Mathematica
     - name: Maple
+    - name: MATLAB
+      description: "MAT-files, or data given as MATLAB or Octave code"
     - name: Python
     - name: Lean
     - name: HTML

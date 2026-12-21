@@ -18,6 +18,9 @@ num_objects: 490
 date_added: 2026-07-14
 last_checked: 2026-12-18
 short_description: Classical modular polynomials for the modular curves X_0(N), for all levels N <= 400 and all prime levels N <= 1000.
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

@@ -1,4 +1,7 @@
 ---
+related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
 authors:
 - homepage: https://aeb.win.tue.nl/
   name: Andries Brouwer

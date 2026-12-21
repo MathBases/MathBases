@@ -102,3 +102,4 @@ badge_evidence:
   collaborative: "README directs bug reports to the GitHub issue tracker. https://github.com/gap-packages/smallgrp/issues"
 ---
 
+MathDataHub (https://data.mathhub.info/collection/smallgp) is titled as the groups of order at most 1023 but, when checked on 2026-12-21, served the 92,804 groups of order at most 511, with Michael Torpey's structure descriptions, in a filterable table and a JSON API.

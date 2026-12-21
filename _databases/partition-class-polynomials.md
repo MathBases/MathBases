@@ -21,6 +21,9 @@ is_compressed: true
 date_added: 2026-07-14
 last_checked: 2026-12-18
 short_description: The partition class polynomials H_n(X) for 1 <= n <= 750, whose traces encode the partition numbers p(n).
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

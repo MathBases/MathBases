@@ -13,7 +13,7 @@ If our [list](/) of databases has inspired you to create your own, you've come t
 
 3. Decide how you want to collaborate: is this a solo project or are you [building a team](a/team-building)?  If others will contribute, write down [contributor guidelines](a/contributor-guidelines), and think early about [funding](a/funding).
 
-4. Decide how you want to [host](a/hosting) your data and what [back-end](a/backend) and [front-end](a/frontend) tools best suit your needs.  We have articles on specific tools: [SQLite](a/sqlite), [PostgreSQL](a/postgres), [MongoDB](a/mongodb), [GitHub Pages and Jekyll](a/github-pages), [Flask](a/flask), [Django](a/django) and [DataTables](a/datatables).  We are working on creating [templates](a/templates) to make getting started even easier.
+4. Decide how you want to [host](a/hosting) your data and what [back-end](a/backend) and [front-end](a/frontend) tools best suit your needs.  We have articles on the tools we would start with: [SQLite](a/sqlite) or [PostgreSQL](a/postgres) to hold the data, [GitHub Pages and Jekyll](a/github-pages) or [Flask](a/flask) to serve it, and [DataTables](a/datatables) to display it.  Two more cover tools that suit particular cases: [Django](a/django), for sites where people enter and edit the data, and [MongoDB](a/mongodb), for data too irregular for tables.  We are working on creating [templates](a/templates) to make getting started even easier.
 
 5. Pick [licenses](a/licenses) for your data and code, as well as a [name and URL](a/name-and-url) for your project.
 

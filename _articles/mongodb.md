@@ -18,6 +18,8 @@ author: David Roe
 
 Like PostgreSQL, it runs as a server, so it needs a [host](/a/hosting) and a [web framework](/a/backend) in front of it.
 
+We do not usually recommend MongoDB for a new mathematical database.  A relational database with a JSON column, [described below](#documents-inside-a-relational-database), offers the same flexibility together with joins, constraints and a schema, and the [LMFDB](/d/lmfdb), the best-known mathematical database to have been built on MongoDB, [moved away from it](#the-lmfdbs-migration).  This article is for readers who are deciding whether their project is one of the exceptions, or who have inherited a database that already uses it.
+
 # What the document model offers
 
 Mathematical objects are often irregular.  Some polytopes have a known face lattice and some do not; one family of curves has invariants that make no sense for another; a new invariant is computed for half of the objects before the paper is written.  In a document database none of this requires a decision in advance: you insert what you have, and add fields later without altering anything that exists.  Nested data such as a list of edges is stored as it is, without being split across several tables.
@@ -55,4 +57,4 @@ The authors also note that a relational database permits joins between tables, w
 
 The choice is no longer between the two models.  PostgreSQL's [`jsonb`](https://www.postgresql.org/docs/current/datatype-json.html) type stores a JSON document in a column and can index its contents, and SQLite has [JSON functions](https://www.sqlite.org/json1.html) that query inside a text column.  A table can therefore have ordinary typed columns for the invariants that every object has and that people search on, and one document column for everything irregular.
 
-We suggest this hybrid as the starting point for a new mathematical database, and MongoDB when the objects are irregular throughout or when your collaborators already know it.  Whichever you choose, write the [schema](/a/schema) down, even where the software does not demand one; the LMFDB found the typos in its field names only when it finally did so.
+We suggest this hybrid as the starting point for a new mathematical database.  MongoDB remains a reasonable choice in two cases: when the objects are irregular throughout, so that there would be no typed columns worth having, and when your collaborators already know it.  Whichever you choose, write the [schema](/a/schema) down, even where the software does not demand one; the LMFDB found the typos in its field names only when it finally did so.

@@ -25,7 +25,7 @@ mirrors:
   - "https://google-deepmind.github.io/alphaevolve_repository_of_problems/"
 start_date: 2025
 last_checked: 2026-12-19
-short_description: "Problem pages and Colab notebooks for the 67 problems in analysis, combinatorics, geometry and number theory attacked with AlphaEvolve, with the evolved programs, verification code and a status table against the literature."
+short_description: "Explicit constructions found with AlphaEvolve for 67 extremal problems in analysis, combinatorics, geometry and number theory (packings, Sidon sets, autocorrelation inequalities, Kakeya-type sets and others), with the programs that produce them, verifiers, and a table of which bounds beat, match or fall short of the literature."
 authors:
   - name: Bogdan Georgiev
   - name: Javier Gómez-Serrano
@@ -74,11 +74,16 @@ badge_evidence:
   citable: "Citing this work section of the repository README gives BibTeX for the companion paper"
 ---
 
-Companion repository of "Mathematical exploration and discovery at scale". It has a web page for each of the
-67 problems considered in the paper, and Colab notebooks for many of them containing the prompt, the
-verification code, the initial program, the final evolved programs and analysis code. The constructions are
-mostly contained in these notebooks. The file `status.json` sorts the problems into categories such as
-"world record" and "former record" against the literature, summarised in a status graphic.
+Companion repository of "Mathematical exploration and discovery at scale". What it catalogues are explicit
+witnesses for extremal problems: point configurations and packings, sets and sequences, functions and step
+functions, each attaining a stated bound, together with code that checks the bound. There is a page for each of
+the 67 problems of the paper and an `experiments` folder of Colab notebooks holding, for each problem, the final
+evolved program and the construction it outputs, the verification code, the prompt and the initial program.
+
+The file `status.json` classifies 43 of the problems against the literature: 19 world records, 4 former records,
+12 that match a known optimum and 8 that fall short of the best known bound; a status graphic summarises it. The
+problem statements themselves are a means to these constructions; the problems without a verified construction
+are the weakest part of the repository as data.
 
 The repository describes itself as live and expects to grow; comments and pull requests are invited, and
 contributions are reviewed under Google's contributor licence agreement. Software is under Apache-2.0 and other

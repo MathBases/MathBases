@@ -1,8 +1,8 @@
 ---
 # Fill in the content below, move into _databases folder
 id: my-favorite-database # REQUIRED, SAME AS FILE NAME; permanent once merged, see the policies page
-redirect_from: # OPTIONAL, former addresses of this entry, which redirect to it
-  - /d/my_favorite_database
+# redirect_from: # OPTIONAL, not for a new entry: former addresses of this entry, which redirect to it
+#   - /d/my_favorite_database
 location: "https://my-favorite-database.org" # REQUIRED, a URL (put an ISBN, ISSN, etc. under references)
 title: "My Favorite Dataβase" # REQUIRED, the display name
 ascii_name: "My Favorite Database" # REQUIRED IFF title contains a non-standard character

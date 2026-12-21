@@ -2,6 +2,11 @@
 // _data/facets.yml via the #facet-config JSON block; each row carries its
 // values in data-<facet key> attributes, "|"-separated.
 //
+// "?badge=citable3" additionally keeps only the entries holding that badge at
+// exactly that level (comma-separated for several). It has a chip but no place
+// in the panel, and is not remembered between visits. The Seal button before
+// the presets is "?badge=seal" over every entry.
+//
 // NB: the minimal-mistakes theme bundles its own jQuery which replaces the one
 // loaded in head/custom.html, so DataTables is only reachable via the global
 // `DataTable`, not $.fn.dataTable. Hence: plain DOM + the global constructor.
@@ -48,6 +53,26 @@
         const chipsEl = document.getElementById('facet-chips');
         const clearEl = document.getElementById('facet-clear');
 
+        const defsEl = document.getElementById('badge-defs');
+        const badgeDefs = defsEl ? JSON.parse(defsEl.textContent) : { badges: [], levels: [] };
+
+        // "citable" and "citable1" are both level 1; an entry's level for a
+        // badge is the highest it lists.
+        function badgeLevels(text) {
+            const levels = {};
+            (text || '').split(/[\s,]+/).filter(Boolean).forEach(b => {
+                const m = /^(.*?)([1-9])?$/.exec(b);
+                const level = parseInt(m[2] || '1', 10);
+                if (!(levels[m[1]] >= level)) { levels[m[1]] = level; }
+            });
+            return levels;
+        }
+        function badgesFrom(text) {
+            const levels = badgeLevels(text);
+            return badgeDefs.badges.filter(b => levels[b.key] <= (b.tiers || badgeDefs.levels).length)
+                .map(b => ({ key: b.key, name: b.name, level: levels[b.key], tiers: b.tiers || badgeDefs.levels }));
+        }
+
         const facets = config.facets.map(f =>
             f.key === 'area' ? Object.assign({}, f, { values: config.areas.map(a => ({ name: a })) }) : f);
 
@@ -65,7 +90,7 @@
                 if (!v.length && f.default) { v = [f.default]; }
                 vals[f.key] = v;
             });
-            return { tr: tr, vals: vals };
+            return { tr: tr, vals: vals, badges: badgeLevels(tr.getAttribute('data-badges')) };
         });
         const rowOf = new Map(rows.map(r => [r.tr, r]));
 
@@ -100,37 +125,46 @@
         // the default preset. "?show=all" is the explicit empty selection.
         function initialState() {
             const params = new URLSearchParams(window.location.search);
-            if (params.get('show') === 'all' || facets.some(f => params.has(f.key))) {
+            if (params.get('show') === 'all' || params.has('badge') || facets.some(f => params.has(f.key))) {
                 const filters = {};
                 facets.forEach(f => { filters[f.key] = (params.get(f.key) || '').split(',').filter(Boolean); });
                 return stateFrom(filters);
             }
             try {
                 const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY));
-                if (saved) { return stateFrom(saved); }
+                if (saved) {
+                    const savedState = stateFrom(saved);
+                    const preset = config.presets.find(p => saved.preset !== undefined ? p.label === saved.preset
+                        : (p.formerly || []).some(f => sameState(savedState, stateFrom(f))));
+                    return preset ? stateFrom(preset.filters) : savedState;
+                }
             } catch (e) {}
             return stateFrom(defaultPreset.filters);
         }
         let state = initialState();
+        let badges = badgesFrom(new URLSearchParams(window.location.search).get('badge'));
 
         // A bare URL means "whatever this visitor last chose", so once a
         // selection is made the URL always spells it out, default included.
         let explicit = window.location.search.length > 1;
 
         function persist() {
-            try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+            const preset = config.presets.find(p => sameState(state, stateFrom(p.filters)));
+            const saved = Object.assign({ preset: preset ? preset.label : null }, state);
+            try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
             if (!explicit) { return; }
             const params = new URLSearchParams();
-            if (isEmpty(state)) { params.set('show', 'all'); }
+            if (isEmpty(state) && !badges.length) { params.set('show', 'all'); }
             else {
                 facets.forEach(f => { if (state[f.key].length) { params.set(f.key, state[f.key].join(',')); } });
+                if (badges.length) { params.set('badge', badges.map(b => b.key + (b.tiers.length === 1 ? '' : b.level)).join(',')); }
             }
-            const query = params.toString();
+            const query = params.toString().replace(/%2C/g, ',');
             window.history.replaceState(null, '', window.location.pathname + (query ? '?' + query : '') + window.location.hash);
         }
 
         function matches(row, skipKey) {
-            return facets.every(f => f.key === skipKey || !state[f.key].length ||
+            return badges.every(b => row.badges[b.key] === b.level) && facets.every(f => f.key === skipKey || !state[f.key].length ||
                 state[f.key].some(v => row.vals[f.key].includes(v)));
         }
 
@@ -189,14 +223,19 @@
             panel.appendChild(group);
         });
 
+        const sealBtn = el('button', { type: 'button', class: 'facet-preset facet-preset--seal',
+            title: 'Entries with the MathBases seal of approval' }, 'Seal of approval');
+        sealBtn.addEventListener('click', function () { explicit = true; state = emptyState(); badges = badgesFrom('seal'); table.draw(); });
+        if (badgeDefs.badges.some(b => b.key === 'seal')) { presetsEl.appendChild(sealBtn); }
+
         const presetButtons = config.presets.map(p => {
             const btn = el('button', { type: 'button', class: 'facet-preset' }, p.label);
-            btn.addEventListener('click', function () { explicit = true; state = stateFrom(p.filters); table.draw(); });
+            btn.addEventListener('click', function () { explicit = true; state = stateFrom(p.filters); badges = []; table.draw(); });
             presetsEl.appendChild(btn);
             return { preset: p, btn: btn, state: stateFrom(p.filters) };
         });
 
-        clearEl.addEventListener('click', function () { explicit = true; state = emptyState(); table.draw(); });
+        clearEl.addEventListener('click', function () { explicit = true; state = emptyState(); badges = []; table.draw(); });
         panelToggle.addEventListener('click', function () {
             const open = panel.classList.toggle('is-open');
             panelToggle.setAttribute('aria-expanded', String(open));
@@ -213,10 +252,14 @@
             });
 
             presetButtons.forEach(p => {
-                const on = sameState(state, p.state);
+                const on = !badges.length && sameState(state, p.state);
                 p.btn.classList.toggle('is-active', on);
                 p.btn.setAttribute('aria-pressed', String(on));
             });
+
+            const sealOn = isEmpty(state) && badges.length === 1 && badges[0].key === 'seal';
+            sealBtn.classList.toggle('is-active', sealOn);
+            sealBtn.setAttribute('aria-pressed', String(sealOn));
 
             chipsEl.textContent = '';
             facets.forEach(f => {
@@ -233,7 +276,18 @@
                     chipsEl.appendChild(chip);
                 });
             });
-            clearEl.hidden = isEmpty(state);
+            badges.forEach(b => {
+                const chip = el('button', { type: 'button', class: 'facet-chip', title: 'Remove badge filter' },
+                    b.tiers.length === 1 ? b.name : b.name + ' badge: ' + b.tiers[b.level - 1]);
+                chip.appendChild(el('span', { class: 'facet-chip-x', 'aria-hidden': 'true' }, '×'));
+                chip.addEventListener('click', function () {
+                    explicit = true;
+                    badges = badges.filter(x => x !== b);
+                    table.draw();
+                });
+                chipsEl.appendChild(chip);
+            });
+            clearEl.hidden = isEmpty(state) && !badges.length;
 
             const shown = table.rows({ search: 'applied' }).count();
             countEl.textContent = shown + ' of ' + rows.length + ' resources';
@@ -247,6 +301,23 @@
         const wrapper = tableEl.closest('.dataTables_wrapper');
         const search = wrapper && wrapper.querySelector('.dataTables_filter');
         if (search) { toolbar.appendChild(search); }
+
+        // On this page the masthead's Random button picks among the rows the
+        // filters and search box leave (with none left it keeps /random). The
+        // pick lives on the href, redrawn with the results and re-rolled on
+        // each press, so new-tab, middle and context-menu opens use it too.
+        const randomEl = document.getElementById('random-entry');
+        if (randomEl) {
+            const fallback = randomEl.getAttribute('href');
+            const pick = function () {
+                const links = table.rows({ search: 'applied' }).nodes().toArray()
+                    .map(tr => tr.querySelector('.entry-details')).filter(Boolean);
+                randomEl.href = links.length ? links[Math.floor(Math.random() * links.length)].href : fallback;
+            };
+            table.on('draw', pick);
+            randomEl.addEventListener('pointerdown', pick);
+            randomEl.addEventListener('keydown', function (e) { if (e.key === 'Enter') { pick(); } });
+        }
 
         table.on('draw', render);
         panel.hidden = false;

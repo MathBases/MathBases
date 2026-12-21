@@ -35,8 +35,8 @@
     {"@type": {% if a.type == "organization" %}"Organization"{% else %}"Person"{% endif %}, "name": {{ a.name | jsonify }}{% if a.homepage %}, "url": {{ a.homepage | jsonify }}{% endif %}{% if a.orcid %}, "identifier": {{ a.orcid | jsonify }}{% endif %}}{% unless forloop.last %},{% endunless %}
     {%- endfor %}
   ]{% endif %}
-  {%- if page.license and page.license != "other" %},
-  {%- assign license_url = "https://spdx.org/licenses/" | append: page.license | append: ".html" %}
+  {%- if page.license and page.license != "other" and page.license != "none" %},
+  {%- capture license_url %}{% include license_url.html id=page.license %}{% endcapture %}
   "license": {% if page.license_note %}{"@type": "CreativeWork", "url": {{ license_url | jsonify }}, "description": {{ page.license_note | jsonify }}}{% else %}{{ license_url | jsonify }}{% endif %}{% endif %}
   {%- if keywords.size > 0 %},
   "keywords": {{ keywords | jsonify }}{% endif %}
@@ -53,8 +53,7 @@
   {%- if page.companion_papers.size > 0 %},
   "citation": [
     {%- for c in page.companion_papers -%}
-      {%- assign head = c | slice: 0, 3 -%}
-      {%- if head == "10." %}{% assign link = "https://doi.org/" | append: c %}{% else %}{% assign link = "https://arxiv.org/abs/" | append: c %}{% endif -%}
+      {%- capture link -%}{% include ref_link.html c=c %}{%- endcapture -%}
       {{ link | jsonify }}{% unless forloop.last %}, {% endunless %}
     {%- endfor -%}
   ]{% endif %},

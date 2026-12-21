@@ -17,13 +17,13 @@ a:hover {
     vertical-align: middle;
 }
 
-ul.reference-list, ul.area-list, ul.tag-list {
+ul.area-list {
   padding-left: 0;
   list-style-type: none;
   margin: 0;
   white-space: nowrap;
 }
-ul.reference-list li, ul.area-list li, ul.tag-list li {
+ul.area-list li {
   margin: 0;
 }
 
@@ -74,6 +74,21 @@ ul.authors-list li:last-child:after {
 .greedy-nav .hidden-links a:hover {
   color: #0a1045;
 }
+.greedy-nav .visible-links .masthead__random { display: flex; align-items: center; }
+.greedy-nav .visible-links a.random-btn {
+  margin: 0 0.5rem;
+  padding: 0.25em 0.75em;
+  font-size: 0.9em;
+  color: #0a1045;
+  background: #ffca76;
+  border: none;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.greedy-nav .visible-links a.random-btn:hover { background: #FBE6C5; }
+.random-btn .random-d20 { width: 1.4em; height: 1.4em; vertical-align: middle; margin: -0.2em 0.2em -0.15em -0.1em; position: relative; top: -1px; }
+.greedy-nav .visible-links a.random-btn::before { display: none; }
+.greedy-nav .hidden-links a.random-btn { background: none; }
 .initial-content {
   background: #fffcf7;
 }
@@ -100,8 +115,17 @@ h1, h2 {
    masthead's 1280px content box once the window is wide enough for both. */
 .index-page #main { max-width: none; margin-top: 0; padding: 0; }
 .index-page .page__footer { margin-top: 0; }
+.index-page { --panel-width: 250px; }
+/* The logo sits just right of the panel at every width, at the list's narrowest
+   offset; the nav's right end keeps the 1280px content box. */
+@media (min-width: 901px) {
+  .index-page .masthead__inner-wrap {
+    max-width: none;
+    padding-left: calc(var(--panel-width) + 2em);
+    padding-right: max(1em, calc(50% - 640px + 1em));
+  }
+}
 .facet-layout {
-  --panel-width: 250px;
   display: grid;
   grid-template-columns:
     var(--panel-width)
@@ -119,8 +143,8 @@ h1, h2 {
 .facet-layout:has(> .facet-panel[hidden]) > * { grid-column: 2 / -2; }
 /* Other tables tuck their search box up beside the page title. */
 .facet-layout .dataTables_wrapper { margin-top: 0; }
-/* The panel takes a column, so let long tags and areas wrap. */
-.facet-layout ul.area-list, .facet-layout ul.tag-list { white-space: normal; }
+/* The panel takes a column, so let long areas wrap. */
+.facet-layout ul.area-list { white-space: normal; }
 
 .facet-panel {
   grid-column: 1;
@@ -210,6 +234,7 @@ h1, h2 {
 }
 .facet-preset:hover { background: #FBE6C5; }
 .facet-preset.is-active { background: #ffca76; }
+.facet-preset--seal.is-active { background: #0a1045; color: #fffcf7; }
 .facet-panel-toggle { display: none; background: #FBE6C5; }
 .facet-toolbar .dataTables_filter { float: none; margin: 0; }
 .facet-toolbar .dataTables_filter input { height: 34px; box-sizing: border-box; margin: 0; }
@@ -230,12 +255,7 @@ h1, h2 {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 2px 6px 2px 10px;
-  color: #0a1045;
-  background: #ffca76;
   border: 1px solid #0a1045;
-  border-radius: 12px;
-  line-height: 1.3;
 }
 .facet-chip-x {
   font-weight: bold;
@@ -248,15 +268,7 @@ h1, h2 {
 }
 .facet-chip:hover .facet-chip-x { background: #0a1045; color: #ffca76; }
 
-.kind-badge {
-  display: inline-block;
-  padding: 0 7px;
-  font-size: 0.8em;
-  color: #0a1045;
-  background: #DCE6EF;
-  border-radius: 10px;
-  white-space: nowrap;
-}
+.kind-badge { font-size: 0.8em; }
 
 @media (max-width: 900px) {
   .facet-layout { display: block; padding: 0 1em; }
@@ -340,16 +352,7 @@ h1, h2 {
 .ds-facts dd { margin: 1px 0 0 0; }
 
 .ds-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
-.ds-chip {
-  display: inline-block;
-  padding: 1px 9px;
-  font-size: 0.92em;
-  color: #0a1045;
-  background: #FBE6C5;
-  border-radius: 10px;
-  white-space: nowrap;
-}
-.ds-chip--tag { background: #DCE6EF; }
+.ds-chip { font-size: 0.92em; }
 
 .ds-badges {
   display: flex;
@@ -380,8 +383,12 @@ h1, h2 {
 /* Badge grid (_includes/badge-grid.html, assets/js/badge-grid.js). Rows of
    pointy-top hexagons interlock: each row is pulled up by a quarter of the
    hexagon height, and the short row sits half a slot in from the long ones. */
-.bgrid { display: inline-flex; flex-direction: column; align-items: center; line-height: 0; }
+.bgrid { display: inline-flex; flex-direction: column; align-items: center; line-height: 0; --bpitch: 15px; }
 .bgrid-row { display: flex; }
+/* Rows hold the same number of cells, so the middle one sits half a cell to
+   the left of its neighbours to interlock as a honeycomb. */
+.bgrid-row { padding-left: calc(var(--bpitch) / 2); }
+.bgrid-row:nth-child(2n) { padding-left: 0; padding-right: calc(var(--bpitch) / 2); }
 
 .bgrid--mini .bgrid-row { gap: 2px; }
 .bgrid--mini .bgrid-row + .bgrid-row { margin-top: -2px; }
@@ -397,6 +404,9 @@ h1, h2 {
 .bhex--bronze { background: linear-gradient(to top, #A15E33 40%, #E6DCC9 40%); }
 .bhex--silver { background: linear-gradient(to top, #90A1B1 70%, #E6DCC9 70%); }
 .bhex--gold { background: #E0A53E; }
+.bhex--approved { background: #0A1045; }
+/* Keeps the slot so the other cells stay in place. */
+.bslot--hidden { visibility: hidden; }
 
 .bfp {
   padding: 3px;
@@ -409,7 +419,7 @@ h1, h2 {
 .bfp:focus-visible { outline: 2px solid #0a1045; outline-offset: 1px; }
 td.badge-cell { vertical-align: middle; }
 
-.bgrid--full { --bmedal: 44px; }
+.bgrid--full { --bmedal: 44px; --bpitch: calc(var(--bmedal) * 0.92); }
 /* The drawing leaves a margin at each side of its box, so boxes overlap a
    little across and by about a quarter of the hexagon down. */
 .bgrid--full .bmedal + .bmedal { margin-left: calc(var(--bmedal) * -0.08); }
@@ -446,7 +456,8 @@ td.badge-cell { vertical-align: middle; }
 }
 .mb-badge[data-state="bronze"],
 .mb-badge[data-state="silver"],
-.mb-badge[data-state="gold"] {
+.mb-badge[data-state="gold"],
+.mb-badge[data-state="approved"] {
   --badge-ink: #0A1045;
   --badge-earned-display: inline;
   --badge-unrecorded-display: none;
@@ -459,6 +470,11 @@ td.badge-cell { vertical-align: middle; }
 }
 .mb-badge[data-state="gold"] {
   --badge-rim: #E0A53E;
+  --badge-middle-display: inline;
+  --badge-top-display: inline;
+}
+.mb-badge[data-state="approved"] {
+  --badge-rim: #0A1045;
   --badge-middle-display: inline;
   --badge-top-display: inline;
 }
@@ -501,6 +517,7 @@ td.badge-cell { vertical-align: middle; }
 .bcap-tier--bronze { background: #E8CFC0; }
 .bcap-tier--silver { background: #DCE6EF; }
 .bcap-tier--gold { background: #FBE6C5; }
+.bcap-tier--approved { background: #0A1045; color: #FFFCF7; }
 .bcap-list { margin: 0; padding-left: 1.2em; }
 .bcap-list li { margin: 0 0 2px 0; }
 
@@ -529,7 +546,9 @@ td.badge-cell { vertical-align: middle; }
   .bgrid-host--legend { flex-direction: column; align-items: center; gap: 10px; }
   .bgrid-host--legend .bcap { flex: none; width: 100%; max-width: none; padding: 8px 0 0; border-left: 0; border-top: 1px solid #e6dcc9; }
 }
-.bgrid-host--legend .bgrid--full { --bmedal: 56px; }
+.bgrid-host--legend { container-type: inline-size; }
+/* A staggered row of six spans about 6.06 medal widths. */
+.bgrid-host--legend .bgrid--full { --bmedal: min(56px, 100cqi / 6.1); }
 
 .badge-table {
   display: table;
@@ -549,6 +568,9 @@ td.badge-cell { vertical-align: middle; }
 .badge-table th + th { width: 27%; }
 .badge-table td { position: relative; padding-left: 66px; height: 64px; }
 .badge-table-img { position: absolute; left: 10px; top: 8px; --badge-size: 48px; }
+a.badge-table-img, a.badge-table-img:hover { border-bottom: 0; }
+.badge-table-img .mb-badge { transition: transform 0.1s; }
+.badge-table-img:hover .mb-badge, .badge-table-img:focus-visible .mb-badge { transform: scale(1.12); }
 .badge-table-tier { display: none; font-weight: bold; }
 @media (max-width: 767px) {
   .badge-table thead { display: none; }
@@ -559,6 +581,8 @@ td.badge-cell { vertical-align: middle; }
 }
 .badge-table code { font-size: 0.85em; }
 .badge-table tr:target { background: #f4efe6; }
+.badge-seal { position: relative; min-height: 64px; padding-left: 66px; }
+.badge-seal .badge-table-img { top: 0; }
 
 .ds-completeness {
   padding: 9px 13px;
@@ -576,6 +600,20 @@ td.badge-cell { vertical-align: middle; }
 }
 .ds-references { margin: 0 0 0 1.2em; }
 .ds-references li { margin: 4px 0; overflow-wrap: anywhere; }
+.ds-cite-entry { position: relative; margin: 8px 0; }
+.ds-cite-entry pre {
+  margin: 0; padding: 10px 12px; font-size: 0.7em; line-height: 1.45; overflow-x: auto;
+  background: #F4EFE6; border-radius: 4px;
+}
+.ds-cite-item { margin: 0 0 14px; }
+.ds-cite-ref { margin: 0 0 4px; font-size: 0.9em; line-height: 1.5; overflow-wrap: anywhere; }
+.ds-cite-copy {
+  position: absolute; top: 6px; right: 6px;
+  font-size: 0.8em; padding: 3px 6px; line-height: 1; cursor: pointer;
+  border: 1px solid #ccc; border-radius: 4px; background: #fff; color: #555;
+}
+.ds-cite-copy:hover { color: #000; border-color: #999; }
+.ds-cite-note { font-size: 0.85em; color: #666; margin: 4px 0; }
 
 @media (max-width: 767px) {
   .ds-body { flex-direction: column; }
@@ -600,17 +638,31 @@ td.badge-cell { vertical-align: middle; }
 .datatable .entry-meta ul.authors-list { display: inline; margin: 0; }
 .datatable .entry-meta ul.authors-list::after { content: "\00b7"; margin: 0 0.4em; }
 .datatable ul.authors-list a, .datatable ul.authors-list a:visited { color: inherit; }
+.datatable .entry-refs::before { content: "\00b7"; margin: 0 0.4em 0 0.15em; color: #6B6558; }
 
 /* Areas are pills in the index as on entry pages. */
 .datatable ul.area-list { display: flex; flex-wrap: wrap; gap: 3px; }
-.datatable ul.area-list li {
+.datatable ul.area-list li { font-size: 0.9em; }
+
+/* One pill shape for every label. Colour says what is labelled: peach a
+   subject (area, MSC), steel a kind or status, sand a tag, amber with a
+   rule an active filter that a click removes. */
+.kind-badge, .ds-chip, .datatable ul.area-list li, .facet-chip {
+  display: inline-block;
   padding: 0 8px;
-  font-size: 0.9em;
+  line-height: 1.5;
   color: #0a1045;
   background: #FBE6C5;
-  border-radius: 10px;
+  border-radius: 0.75em;
+  white-space: nowrap;
 }
-.facet-chip { border-radius: 10px; }
+.facet-chip { display: inline-flex; padding: 0 4px 0 8px; background: #ffca76; }
+.kind-badge, .ds-chip--kind { background: #DCE6EF; }
+.ds-chip--tag { background: #e6dcc9; }
+
+/* Phones get the name and badges only; area and tags stay searchable and
+   filterable. */
+@media (max-width: 700px) { .datatable .col-wide { display: none; } }
 
 /* Footer: the tagline and the site-wide links, on every page. */
 .page__footer footer { margin-top: 0; padding: 1.25em 1em; }
@@ -636,3 +688,49 @@ td.badge-cell { vertical-align: middle; }
 
 /* The card's links are one group, so they sit closer than paragraphs. */
 .ds-card .ds-access-note { margin: 4px 0; }
+
+/* DataTables' display style tints stripes, hover and the sorted column with
+   translucent black inset shadows, which turn grey on cream. */
+#imdb_table.display > tbody > tr > * {
+  box-shadow: none;
+}
+#imdb_table.display > tbody > tr.odd > * {
+  box-shadow: inset 0 0 0 9999px #FAF6EF;
+}
+#imdb_table.display > tbody > tr:hover > *,
+#imdb_table.display > tbody > tr.desc-open > * {
+  box-shadow: inset 0 0 0 9999px #F4EFE6;
+}
+#imdb_table.display > tbody > tr.desc-open > * {
+  border-bottom-color: #F4EFE6;
+}
+
+/* Set on <body> by assets/js/index-desc.js; the theme's table is a scroll
+   container and would clip it below the last row. */
+.desc-drawer {
+  position: absolute;
+  z-index: 40;
+  box-sizing: border-box;
+  padding: 2px 10px 9px;
+  background: #F4EFE6;
+  color: #494E52;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  border-bottom: 1px solid #E6DCC9;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 4px 8px rgba(10, 16, 69, 0.12);
+  animation: desc-in 0.15s ease-in;
+}
+@keyframes desc-in {
+  from { opacity: 0; }
+}
+
+/* Best-practices article: a badge medal in the margin of each practice */
+.practice-list { list-style: none; padding-left: 0; }
+.practice-list > li { position: relative; min-height: 48px; padding-left: 54px; }
+.practice-badge { position: absolute; left: 0; top: 3px; --badge-size: 40px; }
+a.practice-badge, a.practice-badge:hover { border-bottom: 0; }
+.practice-badge .mb-badge { transition: transform 0.1s; }
+.practice-badge:hover .mb-badge, .practice-badge:focus-visible .mb-badge { transform: scale(1.12); }
+
+.page__content p.article-author-note { margin-top: -1.5em; font-size: 0.8em; color: #666; }

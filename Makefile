@@ -1,4 +1,4 @@
-serve: sortkeys
+serve: sortkeys reflabels
 	bundle exec jekyll serve --trace $(extra) --config _config.yml,_config.local.yml
 
 bootstrap:
@@ -9,9 +9,17 @@ bootstrap:
 sortkeys:
 	ruby bin/gen_sort_keys.rb
 
+# Label companion papers from the entries (no network).
+reflabels:
+	ruby bin/gen_ref_labels.rb
+
+# Spell out companion papers given only as an arXiv id or DOI, in the entries (needs network).
+companion-papers:
+	ruby bin/fill_companion_papers.rb
+
 all: _site
 
-_site: sortkeys
+_site: sortkeys reflabels
 	bundle exec jekyll build --trace $(extra) --config _config.yml,_config.local.yml
 
 build: _site
@@ -21,11 +29,14 @@ clean:
 
 test:
 	ruby validate_test.rb
+	ruby bin/check_seal_test.rb
+	ruby bin/fill_companion_papers_test.rb
+	ruby bin/gen_ref_labels_test.rb
 	ruby validate.rb
 
 print-%:
 	@echo '$*=$($*)'
 
-.PHONY: all serve bootstrap build clean sortkeys test
+.PHONY: all serve bootstrap build clean sortkeys reflabels companion-papers test
 
 

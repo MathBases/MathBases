@@ -6,6 +6,9 @@ ascii_name: "The Hales-Jewett Explorer and Certificate Archive"
 area:
   - combinatorics
   - number theory
+msc:
+  - "05D10"
+  - "11B25"
 license: "MIT"
 num_datasets: 4
 code_location:
@@ -15,17 +18,52 @@ code_location:
   - "https://github.com/ysmouhib/vdw-exact-research"
   - "https://github.com/ysmouhib/ramsey-bounds-repo"
   - "https://github.com/ysmouhib/hj-certificates"
+version: "2.18.0"
+version_date: 2026-12-14
+changelog: "https://github.com/ysmouhib/hj-vdw-reproducibility/releases"
 start_date: 2026
+last_checked: 2026-12-18
 searchable: true
 contact_email: ysmouhib@gmail.com
 short_description: "Interactive explorer and machine-checkable certificate archives for Hales–Jewett, van der Waerden, Gallai, Rado, and small Ramsey numbers."
 authors:
   - name: Younes Mouhib
     homepage: "https://ysmouhib.github.io/"
+    orcid: "https://orcid.org/0009-0009-4338-4933"
+companion_papers:
+  - key: mouhib2026lower
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "Lower Bounds for the Hales–Jewett Numbers via Symmetric and One-Weight Colorings"
+    year: 2026
+    arxiv: "2606.22155"
+  - key: mouhib2026oneweight
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "One-Weight Colorings, the Symmetric Class, and Lower Bounds for Hales–Jewett Numbers"
+    year: 2026
+    arxiv: "2607.02226"
+  - key: mouhib2026more
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "More lower bounds for Hales–Jewett and van der Waerden numbers"
+    year: 2026
+    arxiv: "2611.22205"
+  - key: mouhib2026upper
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "Upper bounds and bracket ceilings for Hales–Jewett numbers: $\\mathrm{HJ}(4,2)\\le 134$, $\\mathrm{HJ}_{\\mathrm{sym}}(4,2)\\le 48$, and $\\mathrm{HJ}(3,r)<r^{2^r}$"
+    year: 2026
+    arxiv: "2612.00469"
 references:
-  - arxiv: "2606.22155"
-  - arxiv: "2611.22205"
-  - arxiv: "2612.00469"
   - doi: 10.5281/zenodo.24297573
   - doi: 10.5281/zenodo.21537624
   - doi: 10.5281/zenodo.24861932
@@ -44,6 +82,51 @@ tags:
   - Hales-Jewett numbers
   - van der Waerden numbers
   - SAT certificates
+  - "Ramsey numbers"
+  - "Rado numbers"
+  - "combinatorial lines"
+citation:
+  - key: mouhib2026explorer
+    type: software
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "The Hales–Jewett Explorer: Interactive Polymath-Style Studio & Certification Platform"
+    publisher: "Zenodo"
+    year: 2026
+    doi: 10.5281/zenodo.24861932
+  - key: mouhib2026upper
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: 'Upper bounds and bracket ceilings for Hales–Jewett numbers: $\mathrm{HJ}(4,2)\le 134$, $\mathrm{HJ}_{\mathrm{sym}}(4,2)\le 48$, and $\mathrm{HJ}(3,r)<r^{2^r}$'
+    year: 2026
+    arxiv: "2612.00469"
+  - key: mouhib2026more
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "More lower bounds for Hales–Jewett and van der Waerden numbers"
+    year: 2026
+    arxiv: "2611.22205"
+  - key: mouhib2026oneweight
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "One-Weight Colorings, the Symmetric Class, and Lower Bounds for Hales–Jewett Numbers"
+    year: 2026
+    arxiv: "2607.02226"
+  - key: mouhib2026lower
+    type: article
+    authors:
+      - family-names: Mouhib
+        given-names: Younes
+    title: "Lower Bounds for the Hales–Jewett Numbers via Symmetric and One-Weight Colorings"
+    year: 2026
+    arxiv: "2606.22155"
 badges:
   - has_license
   - downloadable

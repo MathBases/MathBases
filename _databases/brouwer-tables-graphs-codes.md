@@ -39,10 +39,11 @@ infeasible; tables of parameters of strongly regular and directed strongly regul
 collection of descriptions of individual graphs; all small (0,2)-graphs, small integral trees and the known
 cages; and counts of cospectral graphs on at most 12 vertices.
 
-Under coding theory: the former server for bounds on the minimum distance of q-ary linear codes (q = 2, 3, 4,
-5, 7, 8, 9), whose page now says it was discontinued when Markus Grassl took over the bounds table and points
-to codetables.de, with plots of the rates of the codes in those tables; small tables of bounds for binary, ternary, quaternary and 5-ary codes; tables for mixed
-binary/ternary codes; and bounds on constant weight codes. The page notes that the e-mail servers for
+Under coding theory: plots of the rates of the best known q-ary linear codes (q = 2, 3, 4, 5, 7, 8, 9); small
+tables of bounds for binary, ternary, quaternary and 5-ary codes; tables for mixed
+binary/ternary codes; and bounds on constant weight codes. The server for bounds on the minimum distance of
+linear codes that used to be here was discontinued when Markus Grassl took over the bounds table; its page
+now points to codetables.de. The page notes that the e-mail servers for
 distance-regular graphs and for linear codes stopped working in 2004.
 
 The section also has data on invariants of binary forms and a count of symmetric nilpotent matrices over

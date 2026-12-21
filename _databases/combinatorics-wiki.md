@@ -49,13 +49,13 @@ badges:
 
 The data in Combinatorics Wiki are its record tables, updated only by active researchers in each area. The
 degree/diameter pages give the largest known graphs of given maximum degree and diameter, for general, Cayley,
-bipartite, planar and other classes of graphs, with the construction and reference behind each entry; the general table is headed "as of September 2009". The
-cage tables cover the known trivalent cages, with bounds for girth 5 to 32, and cages of girth 5 and 6. The
-extremal C<sub>t</sub>-free pages give the known values of, or best bounds on, the maximum number of edges in
-graphs of girth greater than t, with exact values in bold. A page on Latin squares and rectangles, taken
-from Douglas Stones's thesis, tabulates the numbers of reduced Latin rectangles, and the pages on the maximum
-degree-and-diameter-bounded subgraph problem give the largest known subgraphs of the mesh. Each record table
-names who found the graph and how.
+bipartite, planar and other classes of graphs, with the construction and reference behind each entry; the
+general table is headed "as of September 2009". The cage tables cover the known trivalent cages, with bounds for
+girth 5 to 32, and cages of girth 5 and 6. The extremal C<sub>t</sub>-free pages give the known values of, or
+best bounds on, the maximum number of edges in graphs of girth greater than t, with exact values in bold. A page
+on Latin squares and rectangles, taken from Douglas Stones's thesis, tabulates the numbers of reduced Latin
+rectangles, and the pages on the maximum degree-and-diameter-bounded subgraph problem give the largest known
+subgraphs of the mesh. Each record table names who found the graph and how.
 
 Around the tables the wiki has expository pages defining the problems and lists of open problems in
 degree/diameter and degree/girth. The main page's links to the Latin squares and degree-and-diameter-bounded

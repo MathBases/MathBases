@@ -37,7 +37,7 @@ badges:
   - has_code
   - content_documentation2
 badge_evidence:
-  versioned: "MediaWiki keeps the revision history of every table page"
+  versioned: "MediaWiki keeps the revision history of every table page (https://boolean.wiki.uib.no/index.php?title=Tables&action=history)"
   downloadable: "The Magma Code page (https://boolean.wiki.uib.no/Magma_Code) serves text files that produce the lists of quadratic APN functions in dimensions 7 and 8"
   has_code: "The Magma Code page gives routines for the APN test, Walsh transform, CCZ-equivalence and rank computations"
   content_documentation: "The article on almost perfect nonlinear functions defines the objects and the equivalences the tables use"

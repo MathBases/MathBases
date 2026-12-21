@@ -21,6 +21,9 @@ license: "none"
 num_objects: 65
 last_checked: 2026-12-19
 short_description: "Models f(u,v) = 0 of 65 modular curves X1(m,mn) with m from 2 to 10, with the universal elliptic curve and points of orders m and mn, from the work of Derickx and Sutherland on torsion over quintic and sextic fields."
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Maarten Derickx
     homepage: "https://www.maartenderickx.nl/"

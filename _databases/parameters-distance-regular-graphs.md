@@ -17,6 +17,8 @@ license: "none"
 num_objects: 1519
 num_datasets: 22
 related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
   - id: "non-feasible-intersection-arrays-distance-regular"
     relation: "overlaps"
 last_checked: 2026-12-19

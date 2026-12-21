@@ -32,6 +32,8 @@ authors:
     homepage: "http://NeilSloane.com/"
     orcid: "https://orcid.org/0000-0001-7386-5222"
 related:
+  - id: sloane-tables
+    relation: part of
   - id: sloane-tables-spherical-point-configurations
     relation: superseded by
 companion_papers:

@@ -25,6 +25,8 @@ authors:
     homepage: "http://NeilSloane.com/"
     orcid: "https://orcid.org/0000-0001-7386-5222"
 related:
+  - id: sloane-tables
+    relation: part of
   - id: library-orthogonal-arrays
     relation: overlaps
 contact_email: "njasloane@gmail.com"

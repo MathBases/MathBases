@@ -17,6 +17,9 @@ verification: heuristic
 license: "none"
 last_checked: 2026-12-19
 short_description: "Best packings known to the authors of N n-dimensional subspaces of real m-space for m from 3 to 16, with a table of minimal distances and coordinate files."
+related:
+  - id: sloane-tables
+    relation: part of
 authors:
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"

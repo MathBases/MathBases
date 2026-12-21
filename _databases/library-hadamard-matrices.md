@@ -24,6 +24,8 @@ authors:
   - name: N. J. A. Sloane
     homepage: "https://www.neilsloane.com/"
 related:
+  - id: sloane-tables
+    relation: part of
   - id: seberry-hadamard-matrix-library-conjectures
     relation: overlaps
   - id: hadamard-matrices-orders-16-36

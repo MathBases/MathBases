@@ -15,6 +15,8 @@ format:
 license: "none"
 num_datasets: 4
 related:
+  - id: spence-combinatorial-data
+    relation: part of
   - id: number-cospectral-graphs
     relation: overlaps
 last_checked: 2026-12-18

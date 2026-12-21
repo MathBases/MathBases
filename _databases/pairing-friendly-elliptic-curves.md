@@ -21,6 +21,9 @@ completeness: >
   nearly 500 with |D| < 10^12). The embedding degree 10 page states that its table is complete for
   |D| < 10^12 as of 29 November 2008, with 85 non-isogenous curves.
 short_description: "Ordinary elliptic curves of prime order over prime fields with embedding degree 6 or 10, organized by CM discriminant, with files listing all such curves up to isomorphism."
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

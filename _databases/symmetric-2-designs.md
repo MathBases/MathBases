@@ -17,6 +17,9 @@ num_datasets: 17
 last_checked: 2026-12-18
 short_description: "Files of symmetric 2-(v,k,λ) designs for 16 parameter sets from 7-3-1 to 113-49-21, complete for several of them, as incidence matrices."
 contact_email: "ted@maths.gla.ac.uk"
+related:
+  - id: spence-combinatorial-data
+    relation: part of
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"

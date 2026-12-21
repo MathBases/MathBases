@@ -19,6 +19,8 @@ num_datasets: 45
 size: 1106063536
 is_compressed: false
 related:
+  - id: sutherland-data-pages
+    relation: part of
   - id: modular-polynomials
     relation: overlaps
   - id: weber-modular-polynomials

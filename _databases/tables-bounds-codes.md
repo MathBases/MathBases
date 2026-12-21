@@ -20,6 +20,9 @@ completeness: >
   3 <= d < n.
 short_description: "Andries Brouwer's tables of lower and upper bounds on A_q(n,d), the largest size of a q-ary code of length n and minimum distance d, for binary, ternary, quaternary and 5-ary codes, with references for each improvement."
 contact_email: "aeb@cwi.nl"
+related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"

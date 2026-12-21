@@ -24,6 +24,8 @@ authors:
   - name: R. H. Hardin
   - name: W. D. Smith
 related:
+  - id: sloane-tables
+    relation: part of
   - id: table-spherical-codes
     relation: superseded by
 contact_email: "njasloane@gmail.com"

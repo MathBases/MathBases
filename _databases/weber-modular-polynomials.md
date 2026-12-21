@@ -16,6 +16,9 @@ num_objects: 667
 date_added: 2026-07-14
 last_checked: 2026-12-18
 short_description: "Modular polynomials for Weber's f-function for all primes 5 <= l < 5000."
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

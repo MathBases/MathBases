@@ -24,6 +24,8 @@ authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 related:
+  - id: spence-combinatorial-data
+    relation: part of
   - id: strongly-regular-graphs-on
     relation: overlaps
 companion_papers:

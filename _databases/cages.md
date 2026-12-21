@@ -22,6 +22,8 @@ authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
   - id: dynamic-cage-survey
     relation: overlaps
 references:

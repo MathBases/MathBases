@@ -24,6 +24,9 @@ completeness: >
   Derickx-van Hoeij upper bound on the gonality of X1(N), which is known to be tight for N <= 40; for the
   genus-zero cases N = 6, 7, 8, 9, 10, 12 the model is y = 0 and x gives the degree-one map.
 short_description: "Plane models f(x,y) = 0 of the modular curves X1(N) for 6 <= N <= 100, with the universal elliptic curve and point of order N, whose degree in x matches the known gonality bound (for the six genus-zero N, the model is y = 0 and x is the coordinate)."
+related:
+  - id: sutherland-data-pages
+    relation: part of
 authors:
   - name: Andrew V. Sutherland
     homepage: "https://math.mit.edu/~drew/"

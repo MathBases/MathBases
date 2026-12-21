@@ -19,6 +19,9 @@ completeness: "Every even number from 4 up to 4·10^18 was checked, and the resu
 last_checked: 2026-12-18
 short_description: "Distributed verification of the even Goldbach conjecture up to 4·10^18, with tables of minimal Goldbach partitions."
 contact_email: "tos@ua.pt"
+related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"

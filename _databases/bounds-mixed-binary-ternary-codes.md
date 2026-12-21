@@ -18,6 +18,9 @@ completeness: >
   Lower and upper bounds on N(m,n,d) for minimum distance d = 3 to 10 and m + n at most 14; the rows and columns start
   at m = 0 and n = 0. The page notes that the cases d at most 2 and d at least m+n-1 are easy and settled.
 short_description: "Tables of lower and upper bounds on N(m,n,d), the largest size of a code with m binary and n ternary coordinates and minimum distance d, for d = 3 to 10 and m + n up to 14."
+related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"

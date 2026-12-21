@@ -17,6 +17,9 @@ last_checked: 2026-12-19
 completeness: >
   Counts for all simple graphs on at most 12 vertices, with respect to the adjacency matrix only.
 short_description: "Numbers of graphs, distinct characteristic polynomials and graphs with a cospectral mate (adjacency matrix) for all graphs on up to 12 vertices, also split by number of edges."
+related:
+  - id: brouwer-tables-graphs-codes
+    relation: part of
 authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"

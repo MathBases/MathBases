@@ -20,6 +20,9 @@ completeness: "The first 10,000 zeros with positive imaginary part on the critic
 last_checked: 2026-12-19
 short_description: "The first 10,000 zeros on the critical line of the L-functions of 65 primitive Dirichlet characters of modulus up to 120, to 20 decimal places."
 contact_email: "tos@ua.pt"
+related:
+  - id: oliveira-e-silva-computational-projects
+    relation: part of
 authors:
   - name: Tomás Oliveira e Silva
     homepage: "https://sweet.ua.pt/tos/"

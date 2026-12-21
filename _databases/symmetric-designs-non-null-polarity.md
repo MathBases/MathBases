@@ -17,6 +17,9 @@ license: "none"
 last_checked: 2026-12-18
 short_description: "Examples of symmetric designs with a polarity having each possible number of absolute points, for the parameter sets (35,17,8), (36,15,6), (40,13,4), (45,12,3) and several others."
 contact_email: "ted@maths.gla.ac.uk"
+related:
+  - id: spence-combinatorial-data
+    relation: part of
 authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"

@@ -34,8 +34,23 @@ authors:
     homepage: "https://www.wgilpin.com/"
     orcid: "https://orcid.org/0000-0001-8666-6951"
 companion_papers:
-  - "2110.05266"
-  - "2303.08011"
+  - key: gilpin2021chaos
+    type: conference-paper
+    authors:
+      - family-names: Gilpin
+        given-names: William
+    title: "Chaos as an interpretable benchmark for forecasting and data-driven modelling"
+    year: 2021
+    collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
+    arxiv: "2110.05266"
+  - key: gilpin2023modelb
+    type: article
+    authors:
+      - family-names: Gilpin
+        given-names: William
+    title: "Model scale versus domain knowledge in statistical forecasting of chaotic systems"
+    year: 2023
+    arxiv: "2303.08011"
 last_checked: 2026-12-19
 short_description: "Python implementations and JSON metadata for 222 named continuous-time chaotic systems and a set of discrete maps, with precomputed trajectories."
 citation:

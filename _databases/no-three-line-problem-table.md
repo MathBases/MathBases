@@ -26,8 +26,32 @@ authors:
   - name: Achim Flammenkamp
     homepage: "https://wwwhomes.uni-bielefeld.de/achim/"
 companion_papers:
-  - "10.1016/0097-3165(92)90012-J"
-  - "10.1006/jcta.1997.2829"
+  - key: flammenkamp1992progress
+    type: article
+    authors:
+      - family-names: Flammenkamp
+        given-names: Achim
+    title: "Progress in the no-three-in-line-problem"
+    year: 1992
+    journal: "Journal of Combinatorial Theory, Series A"
+    volume: 60
+    issue: 2
+    start: 305
+    end: 311
+    doi: "10.1016/0097-3165(92)90012-J"
+  - key: flammenkamp1998progress
+    type: article
+    authors:
+      - family-names: Flammenkamp
+        given-names: Achim
+    title: "Progress in the No-Three-in-Line Problem, II"
+    year: 1998
+    journal: "Journal of Combinatorial Theory, Series A"
+    volume: 81
+    issue: 1
+    start: 108
+    end: 113
+    doi: "10.1006/jcta.1997.2829"
 references:
   - url: "https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html"
 tags:

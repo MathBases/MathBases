@@ -28,7 +28,21 @@ authors:
   - name: Angelika Wiegele
     orcid: "https://orcid.org/0000-0003-1670-7951"
 companion_papers:
-  - "10.1007/978-3-540-72792-7_23"
+  - key: rendl2007branch
+    type: conference-paper
+    authors:
+      - family-names: Rendl
+        given-names: Franz
+      - family-names: Rinaldi
+        given-names: Giovanni
+      - family-names: Wiegele
+        given-names: Angelika
+    title: "A Branch and Bound Algorithm for Max-Cut Based on Combining Semidefinite and Polyhedral Relaxations"
+    year: 2007
+    collection-title: "Integer Programming and Combinatorial Optimization"
+    start: 295
+    end: 309
+    doi: "10.1007/978-3-540-72792-7_23"
 references:
   - url: "https://biqmac.aau.at/biqmaclib.pdf"
 tags:

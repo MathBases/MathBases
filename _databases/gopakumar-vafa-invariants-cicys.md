@@ -35,7 +35,20 @@ authors:
   - name: Alexander Westphal
     orcid: "https://orcid.org/0000-0003-1578-6539"
 companion_papers:
-  - "2101.07272"
+  - key: carta2021gopakumar
+    type: article
+    authors:
+      - family-names: Carta
+        given-names: Federico
+      - family-names: Mininno
+        given-names: Alessandro
+      - family-names: Righi
+        given-names: Nicole
+      - family-names: Westphal
+        given-names: Alexander
+    title: "Gopakumar-Vafa Hierarchies in Winding Inflation and Uplifts"
+    year: 2021
+    arxiv: "2101.07272"
 references:
   - arxiv: "hep-th/9308122"
   - arxiv: "hep-th/9406055"

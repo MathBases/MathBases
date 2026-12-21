@@ -24,7 +24,17 @@ authors:
     homepage: "https://www.tugraz.at/institute/atcs/people/oswin-aichholzer"
     orcid: "https://orcid.org/0000-0002-2364-0583"
 companion_papers:
-  - "10.1007/978-3-0348-8438-9_5"
+  - key: aichholzer2000extremal
+    type: conference-paper
+    authors:
+      - family-names: Aichholzer
+        given-names: Oswin
+    title: "Extremal Properties of 0/1-Polytopes of Dimension 5"
+    year: 2000
+    collection-title: "Polytopes — Combinatorics and Computation"
+    start: 111
+    end: 130
+    doi: "10.1007/978-3-0348-8438-9_5"
 tags:
   - "unit cube"
   - "2-neighborly"

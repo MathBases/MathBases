@@ -36,8 +36,28 @@ doi: 10.5281/zenodo.20825406
 version: "0.1.0"
 version_date: 2026-06-24
 companion_papers:
-  - "2406.13438"
-  - "2601.20012"
+  - key: maurer2024computing
+    type: article
+    authors:
+      - family-names: Mäurer
+        given-names: Fabian
+      - family-names: Thiel
+        given-names: Ulrich
+    title: "Computing the center of a fusion category"
+    year: 2024
+    arxiv: "2406.13438"
+  - key: maurer2026f
+    type: article
+    authors:
+      - family-names: Mäurer
+        given-names: Fabian
+      - family-names: Thiel
+        given-names: Ulrich
+      - family-names: Vercleyen
+        given-names: Gert
+    title: "F-symbols and R-symbols for the Drinfeld center of the Haagerup subfactor"
+    year: 2026
+    arxiv: "2601.20012"
 references:
   - doi: 10.5281/zenodo.18760250
 citation:

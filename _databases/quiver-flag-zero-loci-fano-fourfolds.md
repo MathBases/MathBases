@@ -35,7 +35,18 @@ authors:
   - name: Federico Tufo
     orcid: "https://orcid.org/0009-0003-4738-4013"
 companion_papers:
-  - "2406.04389"
+  - key: fatighenti2024geometry
+    type: article
+    authors:
+      - family-names: Fatighenti
+        given-names: Enrico
+      - family-names: Tanturri
+        given-names: Fabio
+      - family-names: Tufo
+        given-names: Federico
+    title: "On the geometry of some quiver zero loci Fano fourfolds (with an appendix by E. Kalashnikov and F. Tufo)"
+    year: 2024
+    arxiv: "2406.04389"
 citation:
   - key: tanturri2025quiverfourfoldsdata
     type: data

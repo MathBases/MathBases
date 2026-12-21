@@ -37,8 +37,43 @@ authors:
     homepage: "https://math.berkeley.edu/~bernd/"
   - name: Claudia He Yun
 companion_papers:
-  - "2306.13604"
-  - "10.4171/AIHPD/205"
+  - key: early2023positive
+    type: article
+    authors:
+      - family-names: Early
+        given-names: Nick
+      - family-names: Geiger
+        given-names: Alheydis
+      - family-names: Panizzut
+        given-names: Marta
+      - family-names: Sturmfels
+        given-names: Bernd
+      - family-names: Yun
+        given-names: Claudia He
+    title: "Positive del Pezzo Geometry"
+    year: 2023
+    arxiv: "2306.13604"
+  - key: early2025positive
+    type: article
+    authors:
+      - family-names: Early
+        given-names: Nick
+      - family-names: Geiger
+        given-names: Alheydis
+      - family-names: Panizzut
+        given-names: Marta
+      - family-names: Sturmfels
+        given-names: Bernd
+      - family-names: Yun
+        given-names: Claudia He
+    title: "Positive del Pezzo geometry"
+    year: 2025
+    journal: "Annales de l’Institut Henri Poincaré D, Combinatorics, Physics and their Interactions"
+    volume: 12
+    issue: 4
+    start: 819
+    end: 868
+    doi: "10.4171/AIHPD/205"
 tags:
   - "del Pezzo surfaces"
   - "positive geometry"

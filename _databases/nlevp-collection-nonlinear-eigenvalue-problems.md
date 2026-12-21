@@ -40,7 +40,27 @@ authors:
     homepage: "https://www.maths.manchester.ac.uk/~ftisseur/"
     orcid: "https://orcid.org/0000-0002-1011-2570"
 companion_papers:
-  - "10.1145/2427023.2427024"
+  - key: betcke2013nlevp
+    type: article
+    authors:
+      - family-names: Betcke
+        given-names: Timo
+      - family-names: Higham
+        given-names: Nicholas J.
+      - family-names: Mehrmann
+        given-names: Volker
+      - family-names: Schröder
+        given-names: Christian
+      - family-names: Tisseur
+        given-names: Françoise
+    title: "NLEVP"
+    year: 2013
+    journal: "ACM Transactions on Mathematical Software"
+    volume: 39
+    issue: 2
+    start: 1
+    end: 28
+    doi: "10.1145/2427023.2427024"
 references:
   - url: "http://eprints.maths.manchester.ac.uk/2699/3/nlevp_update.pdf"
   - url: "http://eprints.maths.manchester.ac.uk/2697/3/nlevp_ugVer4.pdf"

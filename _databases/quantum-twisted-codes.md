@@ -27,7 +27,21 @@ authors:
     homepage: "http://www.yvesedel.de/"
     orcid: "https://orcid.org/0009-0004-3419-4867"
 companion_papers:
-  - "10.1002/(SICI)1520-6610(2000)8:3<174::AID-JCD3>3.0.CO;2-T"
+  - key: bierbrauer2000quantum
+    type: article
+    authors:
+      - family-names: Bierbrauer
+        given-names: "J�rgen"
+      - family-names: Edel
+        given-names: Yves
+    title: "Quantum twisted codes"
+    year: 2000
+    journal: "Journal of Combinatorial Designs"
+    volume: 8
+    issue: 3
+    start: 174
+    end: 188
+    doi: "10.1002/(SICI)1520-6610(2000)8:3<174::AID-JCD3>3.0.CO;2-T"
 tags:
   - "quantum codes"
   - "BCH bound"

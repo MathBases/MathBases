@@ -31,8 +31,43 @@ authors:
   - name: Bernd Sturmfels
     homepage: "https://math.berkeley.edu/~bernd/"
 companion_papers:
-  - "1703.01660"
-  - "10.1080/10586458.2017.1360808"
+  - key: kaihnsa2017sixty
+    type: article
+    authors:
+      - family-names: Kaihnsa
+        given-names: Nidhi
+      - family-names: Kummer
+        given-names: Mario
+      - family-names: Plaumann
+        given-names: Daniel
+      - family-names: Namin
+        given-names: Mahsa Sayyary
+      - family-names: Sturmfels
+        given-names: Bernd
+    title: "Sixty-Four Curves of Degree Six"
+    year: 2017
+    arxiv: "1703.01660"
+  - key: kaihnsa2017sixtyb
+    type: article
+    authors:
+      - family-names: Kaihnsa
+        given-names: Nidhi
+      - family-names: Kummer
+        given-names: Mario
+      - family-names: Plaumann
+        given-names: Daniel
+      - family-names: Namin
+        given-names: Mahsa Sayyary
+      - family-names: Sturmfels
+        given-names: Bernd
+    title: "Sixty-Four Curves of Degree Six"
+    year: 2017
+    journal: "Experimental Mathematics"
+    volume: 28
+    issue: 2
+    start: 132
+    end: 150
+    doi: "10.1080/10586458.2017.1360808"
 tags:
   - "Hilbert's 16th problem"
   - "real algebraic curves"

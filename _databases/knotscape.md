@@ -30,7 +30,23 @@ related:
 version: "1.01"
 version_date: 1999-05-20
 companion_papers:
-  - "10.1007/BF03025227"
+  - key: hoste1998first
+    type: article
+    authors:
+      - family-names: Hoste
+        given-names: Jim
+      - family-names: Thistlethwaite
+        given-names: Morwen
+      - family-names: Weeks
+        given-names: Jeff
+    title: "The first 1,701,936 knots"
+    year: 1998
+    journal: "The Mathematical Intelligencer"
+    volume: 20
+    issue: 4
+    start: 33
+    end: 48
+    doi: "10.1007/BF03025227"
 tags:
   - "Hoste-Thistlethwaite tables"
   - "HOMFLY polynomial"

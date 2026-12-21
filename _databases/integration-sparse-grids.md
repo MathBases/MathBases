@@ -32,7 +32,21 @@ authors:
     orcid: "https://orcid.org/0000-0003-0036-9580"
   - name: Viktor Winschel
 companion_papers:
-  - "10.1016/j.jeconom.2007.12.004"
+  - key: heiss2008likelihood
+    type: article
+    authors:
+      - family-names: Heiss
+        given-names: Florian
+      - family-names: Winschel
+        given-names: Viktor
+    title: "Likelihood approximation by numerical integration on sparse grids"
+    year: 2008
+    journal: "Journal of Econometrics"
+    volume: 144
+    issue: 1
+    start: 62
+    end: 80
+    doi: "10.1016/j.jeconom.2007.12.004"
 tags:
   - "Smolyak"
   - "quadrature"

@@ -32,7 +32,24 @@ authors:
     homepage: "https://edhirst.github.io/personal-website/"
     orcid: "https://orcid.org/0000-0003-1699-4399"
 companion_papers:
-  - "2203.13847"
+  - key: "Dechant:2022ccf"
+    type: article
+    authors:
+      - family-names: Dechant
+        given-names: Pierre-Philippe
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+    title: "Cluster Algebras: Network Science and Machine Learning"
+    year: 2023
+    journal: "Journal of Computer Algebra"
+    volume: 8
+    start: 100008
+    doi: "10.1016/j.jaca.2023.100008"
+    arxiv: "2203.13847"
 tags:
   - "quivers"
   - "mutation type"

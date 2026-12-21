@@ -34,7 +34,48 @@ completeness: >
   enumeration) that phase 1 could not decide within its time and space limits; all of them have
   since been decided, establishing BB(5) = 47,176,870, with a Coq proof.
 companion_papers:
-  - "2509.12337"
+  - key: thebbchallengecollaboration2025determination
+    type: article
+    authors:
+      - name: The bbchallenge Collaboration
+      - family-names: Blanchard
+        given-names: Justin
+      - family-names: Briggs
+        given-names: Daniel
+      - family-names: Deka
+        given-names: Konrad
+      - family-names: Fenner
+        given-names: Nathan
+      - family-names: Forster
+        given-names: Yannick
+      - family-names: Georgiev
+        given-names: Georgi
+      - family-names: House
+        given-names: Matthew L.
+      - family-names: Hunter
+        given-names: Rachel
+      - name: Iijil
+      - family-names: Kądziołka
+        given-names: Maja
+      - family-names: Kropitz
+        given-names: Pavel
+      - family-names: Ligocki
+        given-names: Shawn
+      - name: mxdys
+      - family-names: Naściszewski
+        given-names: Mateusz
+      - name: savask
+      - family-names: Stérin
+        given-names: Tristan
+      - family-names: Xu
+        given-names: Chris
+      - family-names: Yuen
+        given-names: Jason
+      - family-names: Zimmermann
+        given-names: Théo
+    title: "Determination of the fifth Busy Beaver value"
+    year: 2025
+    arxiv: "2509.12337"
 references:
   - url: "https://github.com/ccz181078/Coq-BB5"
   - url: "https://wiki.bbchallenge.org/"

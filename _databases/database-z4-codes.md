@@ -25,8 +25,28 @@ authors:
   - name: Tsvetan Asamov
     orcid: "https://orcid.org/0000-0002-7556-1350"
 companion_papers:
-  - "1505.03406"
-  - "2208.06832"
+  - key: aydin2015database
+    type: article
+    authors:
+      - family-names: Aydin
+        given-names: Nuh
+      - family-names: Asamov
+        given-names: Tsvetan
+    title: "A Database of $\\mathbb{Z}_4$ Codes"
+    year: 2015
+    arxiv: "1505.03406"
+  - key: aydin2022updated
+    type: article
+    authors:
+      - family-names: Aydin
+        given-names: Nuh
+      - family-names: Lu
+        given-names: Yiang
+      - family-names: Onta
+        given-names: Vishad R.
+    title: "An Updated Database of $\\mathbb{Z}_4$ Codes"
+    year: 2022
+    arxiv: "2208.06832"
 tags:
   - "quaternary codes"
   - "linear codes"

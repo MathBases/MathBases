@@ -37,8 +37,33 @@ authors:
     homepage: "https://users.fmf.uni-lj.si/potocnik/"
     orcid: "https://orcid.org/0000-0001-5028-3545"
 companion_papers:
-  - "2502.02250"
-  - "2606.21941"
+  - key: conder2025edgetransitive
+    type: article
+    authors:
+      - family-names: Conder
+        given-names: Marston
+      - family-names: Potočnik
+        given-names: Primož
+    title: "Edge-transitive cubic graphs: analysis, cataloguing and enumeration"
+    year: 2025
+    journal: "Journal of Algebra"
+    volume: 685
+    start: 703
+    end: 737
+    doi: "10.1016/j.jalgebra.2025.07.035"
+    arxiv: "2502.02250"
+  - key: conder2026computing
+    type: article
+    authors:
+      - family-names: Conder
+        given-names: Marston
+      - family-names: Potocnik
+        given-names: Gregor
+      - family-names: Potocnik
+        given-names: Primoz
+    title: "Computing the Hamiltonian compression factors of cubic graphs"
+    year: 2026
+    arxiv: "2606.21941"
 tags:
   - "arc-transitive graphs"
   - "semisymmetric graphs"

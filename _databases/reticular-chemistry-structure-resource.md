@@ -29,7 +29,25 @@ authors:
     homepage: "https://physics.anu.edu.au/contact/people/profile.php?ID=641"
     orcid: "https://orcid.org/0000-0001-8034-5057"
 companion_papers:
-  - "10.1021/ar800124u"
+  - key: okeeffe2008reticular
+    type: article
+    authors:
+      - family-names: "O’Keeffe"
+        given-names: Michael
+      - family-names: Peskov
+        given-names: Maxim A.
+      - family-names: Ramsden
+        given-names: Stuart J.
+      - family-names: Yaghi
+        given-names: Omar M.
+    title: "The Reticular Chemistry Structure Resource (RCSR) Database of, and Symbols for, Crystal Nets"
+    year: 2008
+    journal: "Accounts of Chemical Research"
+    volume: 41
+    issue: 12
+    start: 1782
+    end: 1789
+    doi: "10.1021/ar800124u"
 tags:
   - "periodic nets"
   - "crystal nets"

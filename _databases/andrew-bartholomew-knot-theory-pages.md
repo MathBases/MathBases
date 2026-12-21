@@ -23,9 +23,44 @@ contact_email: "andrewb@layer8.co.uk"
 authors:
   - name: Andrew Bartholomew
 companion_papers:
-  - "1001.5127"
-  - "1612.08473"
-  - "1806.05885"
+  - key: bartholomew2010biquandles
+    type: article
+    authors:
+      - family-names: Bartholomew
+        given-names: Andrew
+      - family-names: Fenn
+        given-names: Roger
+    title: "Biquandles of Small Size and some Invariants of Virtual and Welded Knots"
+    year: 2010
+    arxiv: "1001.5127"
+  - key: bartholomew2016doodles
+    type: article
+    authors:
+      - family-names: Bartholomew
+        given-names: Andrew
+      - family-names: Fenn
+        given-names: Roger
+      - family-names: Kamada
+        given-names: Naoko
+      - family-names: Kamada
+        given-names: Seiichi
+    title: "Doodles on surfaces"
+    year: 2016
+    arxiv: "1612.08473"
+  - key: bartholomew2018gauss
+    type: article
+    authors:
+      - family-names: Bartholomew
+        given-names: Andrew
+      - family-names: Fenn
+        given-names: Roger
+      - family-names: Kamada
+        given-names: Naoko
+      - family-names: Kamada
+        given-names: Seiichi
+    title: "On Gauss codes of virtual doodles"
+    year: 2018
+    arxiv: "1806.05885"
 tags:
   - "virtual knots"
   - "welded knots"

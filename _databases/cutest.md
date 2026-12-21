@@ -32,7 +32,23 @@ authors:
     homepage: "https://perso.unamur.be/~phtoint/"
     orcid: "https://orcid.org/0000-0002-6166-1860"
 companion_papers:
-  - "10.1007/s10589-014-9687-3"
+  - key: gould2014cutest
+    type: article
+    authors:
+      - family-names: Gould
+        given-names: Nicholas I. M.
+      - family-names: Orban
+        given-names: Dominique
+      - family-names: Toint
+        given-names: Philippe L.
+    title: "CUTEst: a Constrained and Unconstrained Testing Environment with safe threads for mathematical optimization"
+    year: 2014
+    journal: "Computational Optimization and Applications"
+    volume: 60
+    issue: 3
+    start: 545
+    end: 557
+    doi: "10.1007/s10589-014-9687-3"
 references:
   - url: "https://github.com/ralna/SIF"
   - url: "https://bitbucket.org/optrove/sif"

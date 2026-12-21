@@ -37,7 +37,16 @@ authors:
   - name: Tommy Hofmann
     homepage: "https://www.thofma.com/"
 companion_papers:
-  - "2112.07715"
+  - key: brandhorst2021finite
+    type: article
+    authors:
+      - family-names: Brandhorst
+        given-names: Simon
+      - family-names: Hofmann
+        given-names: Tommy
+    title: "Finite subgroups of automorphisms of K3 surfaces"
+    year: 2021
+    arxiv: "2112.07715"
 tags:
   - "non-symplectic automorphisms"
   - "K3 lattice"

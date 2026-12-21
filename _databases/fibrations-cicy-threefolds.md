@@ -35,7 +35,25 @@ authors:
   - name: Seung-Joo Lee
     orcid: "https://orcid.org/0000-0002-9485-3121"
 companion_papers:
-  - "1708.07907"
+  - key: anderson2017fibrations
+    type: article
+    authors:
+      - family-names: Anderson
+        given-names: Lara B.
+      - family-names: Gao
+        given-names: Xin
+      - family-names: Gray
+        given-names: James
+      - family-names: Lee
+        given-names: Seung-Joo
+    title: "Fibrations in CICY threefolds"
+    year: 2017
+    journal: "Journal of High Energy Physics"
+    volume: 2017
+    issue: 10
+    start: 77
+    doi: "10.1007/JHEP10(2017)077"
+    arxiv: "1708.07907"
 related:
   - id: list-complete-intersection-calabi-yau-three
     relation: derived from

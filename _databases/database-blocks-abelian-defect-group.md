@@ -28,7 +28,27 @@ authors:
   - name: Mikhal Cohen
   - name: Ruthi Leabovich
 companion_papers:
-  - "10.1017/CBO9780511721212.013"
+  - key: barilan2007explicit
+    type: conference-paper
+    authors:
+      - family-names: Bar-Ilan
+        given-names: Ayala
+      - family-names: Berrebi
+        given-names: Tzviya
+      - family-names: Chereshnya
+        given-names: Genadi
+      - family-names: Leabovich
+        given-names: Ruth
+      - family-names: Cohen
+        given-names: Mikhal
+      - family-names: Schaps
+        given-names: Mary
+    title: "Explicit tilting complexes for the Broué conjecture on 3-blocks"
+    year: 2007
+    collection-title: "Groups St Andrews 2005"
+    start: 207
+    end: 223
+    doi: "10.1017/CBO9780511721212.013"
 tags:
   - "Broué conjecture"
   - "Morita equivalence"

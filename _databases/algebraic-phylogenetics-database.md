@@ -41,7 +41,20 @@ authors:
     homepage: "https://sites.google.com/view/goergen"
     orcid: "https://orcid.org/0000-0002-6476-956X"
 companion_papers:
-  - "2501.10823"
+  - key: bacher2025making
+    type: article
+    authors:
+      - family-names: Bacher
+        given-names: Tabea
+      - family-names: Garrote-López
+        given-names: Marina
+      - family-names: Görgen
+        given-names: Christiane
+      - family-names: Neubert
+        given-names: Marius J.
+    title: "Making mathematical online resources FAIR: at the example of small phylogenetic trees"
+    year: 2025
+    arxiv: "2501.10823"
 references:
   - url: "https://www.coloradocollege.edu/aapps/ldg/small-trees/small-trees_0.html"
   - doi: "10.1007/978-3-031-64529-7_25"

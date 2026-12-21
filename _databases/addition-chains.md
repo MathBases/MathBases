@@ -22,7 +22,19 @@ related:
     relation: overlaps
 contact_email: "neillclift@live.com"
 companion_papers:
-  - "10.1007/s00607-010-0118-8"
+  - key: clift2010calculating
+    type: article
+    authors:
+      - family-names: Clift
+        given-names: Neill Michael
+    title: "Calculating optimal addition chains"
+    year: 2010
+    journal: "Computing"
+    volume: 91
+    issue: 3
+    start: 265
+    end: 284
+    doi: "10.1007/s00607-010-0118-8"
 references:
   - doi: 10.1016/j.disc.2020.112200
 tags:

@@ -35,10 +35,47 @@ related:
   - id: combinatorial-data-iw
     relation: part of
 companion_papers:
-  - "1905.07535"
-  - "2506.02455"
-  - "2211.13826"
-  - "10.37236/1919"
+  - key: gill2019perfect
+    type: article
+    authors:
+      - family-names: Gill
+        given-names: Michael J.
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Perfect 1-factorisations of $K_{16}$"
+    year: 2019
+    arxiv: "1905.07535"
+  - key: allsop2025perfect
+    type: article
+    authors:
+      - family-names: Allsop
+        given-names: Jack
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Perfect $1$-factorisations of $K_{11,11}$"
+    year: 2025
+    arxiv: "2506.02455"
+  - key: allsop2022row
+    type: article
+    authors:
+      - family-names: Allsop
+        given-names: Jack
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Row-Hamiltonian Latin squares and Falconer varieties"
+    year: 2022
+    arxiv: "2211.13826"
+  - key: wanless2005atomic
+    type: article
+    authors:
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Atomic Latin Squares based on Cyclotomic Orthomorphisms"
+    year: 2005
+    journal: "The Electronic Journal of Combinatorics"
+    volume: 12
+    issue: 1
+    doi: "10.37236/1919"
 tags:
   - "P1F"
   - "1-factorization"

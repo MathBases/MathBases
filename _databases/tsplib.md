@@ -23,7 +23,19 @@ short_description: "Library of benchmark instances for the symmetric and asymmet
 authors:
   - name: Gerhard Reinelt
 companion_papers:
-  - "10.1287/ijoc.3.4.376"
+  - key: reinelt1991tsplib
+    type: article
+    authors:
+      - family-names: Reinelt
+        given-names: Gerhard
+    title: "TSPLIB—A Traveling Salesman Problem Library"
+    year: 1991
+    journal: "ORSA Journal on Computing"
+    volume: 3
+    issue: 4
+    start: 376
+    end: 384
+    doi: "10.1287/ijoc.3.4.376"
 tags:
   - "traveling salesman problem"
   - "TSP"

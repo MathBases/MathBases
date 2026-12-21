@@ -30,7 +30,19 @@ short_description: "Explicit orthogonal and rational seminormal matrices for eve
 authors:
   - name: John R. Stembridge
 companion_papers:
-  - "10.1090/s1088-4165-04-00236-5"
+  - key: stembridge2004explicit
+    type: article
+    authors:
+      - family-names: Stembridge
+        given-names: John
+    title: "Explicit matrices for irreducible representations of Weyl groups"
+    year: 2004
+    journal: "Representation Theory"
+    volume: 8
+    issue: 11
+    start: 267
+    end: 289
+    doi: "10.1090/s1088-4165-04-00236-5"
 tags:
   - "irreducible representations"
   - "orthogonal representations"

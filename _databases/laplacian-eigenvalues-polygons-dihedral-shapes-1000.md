@@ -37,7 +37,25 @@ authors:
     homepage: "http://danrad.net"
     orcid: "https://orcid.org/0000-0003-1457-6214"
 companion_papers:
-  - "2210.13229"
+  - key: berghaus2024laplacian
+    type: article
+    authors:
+      - family-names: Berghaus
+        given-names: David
+      - family-names: Jones
+        given-names: Robert Stephen
+      - family-names: Monien
+        given-names: Hartmut
+      - family-names: Radchenko
+        given-names: Danylo
+    title: "Computation of Laplacian eigenvalues of two-dimensional shapes with dihedral symmetry"
+    year: 2024
+    journal: "Advances in Computational Mathematics"
+    volume: 50
+    issue: 3
+    start: 38
+    doi: "10.1007/s10444-024-10138-3"
+    arxiv: "2210.13229"
 references:
   - doi: 10.1007/s10444-024-10138-3
 citation:

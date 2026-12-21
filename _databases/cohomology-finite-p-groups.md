@@ -29,7 +29,16 @@ authors:
   - name: Simon A. King
     homepage: "https://users.fmi.uni-jena.de/~king/"
 companion_papers:
-  - "1001.2577"
+  - key: green2010computation
+    type: article
+    authors:
+      - family-names: Green
+        given-names: David J.
+      - family-names: King
+        given-names: Simon A.
+    title: "The computation of the cohomology rings of all groups of order 128"
+    year: 2010
+    arxiv: "1001.2577"
 references:
   - url: "https://users.fmi.uni-jena.de/~king/cohomology/nonprimepower/"
 tags:

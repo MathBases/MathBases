@@ -56,7 +56,34 @@ authors:
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
-  - "2301.10302"
+  - key: assaf2023database
+    type: article
+    authors:
+      - family-names: Assaf
+        given-names: Eran
+      - family-names: Babei
+        given-names: Angelica
+      - family-names: Breen
+        given-names: Ben
+      - family-names: Costa
+        given-names: Edgar
+      - family-names: Duque-Rosero
+        given-names: Juanita
+      - family-names: Horawa
+        given-names: Aleksander
+      - family-names: Kieffer
+        given-names: Jean
+      - family-names: Kulkarni
+        given-names: Avinash
+      - family-names: Molnar
+        given-names: Grant
+      - family-names: Schiavone
+        given-names: Sam
+      - family-names: Voight
+        given-names: John
+    title: "A database of basic numerical invariants of Hilbert modular surfaces"
+    year: 2023
+    arxiv: "2301.10302"
 tags:
   - "Hodge numbers"
   - "Kodaira dimension"

@@ -37,7 +37,24 @@ authors:
     homepage: "https://ulfarsson.github.io/"
     orcid: "https://orcid.org/0000-0001-6428-7117"
 companion_papers:
-  - "2202.07715"
+  - key: albert2022combinatorial
+    type: article
+    authors:
+      - family-names: Albert
+        given-names: Michael H.
+      - family-names: Bean
+        given-names: Christian
+      - family-names: Claesson
+        given-names: Anders
+      - family-names: Nadeau
+        given-names: Émile
+      - family-names: Pantone
+        given-names: Jay
+      - family-names: Ulfarsson
+        given-names: Henning
+    title: "Combinatorial Exploration: An algorithmic framework for enumeration"
+    year: 2022
+    arxiv: "2202.07715"
 related:
   - id: permutation-pattern-avoidance
     relation: overlaps

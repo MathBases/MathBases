@@ -38,7 +38,18 @@ authors:
     orcid: "https://orcid.org/0000-0003-2340-5257"
     homepage: "https://kasprzyk.work/"
 companion_papers:
-  - "2207.07717"
+  - key: coates2022mldimension
+    type: article
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Hofscheier
+        given-names: Johannes
+      - family-names: Kasprzyk
+        given-names: Alexander M.
+    title: "Machine Learning the Dimension of a Polytope"
+    year: 2022
+    arxiv: "2207.07717"
 references:
   - doi: 10.5281/zenodo.6614828
 citation:

@@ -26,7 +26,20 @@ authors:
     homepage: "https://www.markus-grassl.de/"
     orcid: "https://orcid.org/0000-0002-3720-5195"
 companion_papers:
-  - "quant-ph/9608006"
+  - key: calderbank1996quantum
+    type: article
+    authors:
+      - family-names: Calderbank
+        given-names: A. R.
+      - family-names: Rains
+        given-names: E. M
+      - family-names: Shor
+        given-names: P. W.
+      - family-names: Sloane
+        given-names: N. J. A.
+    title: "Quantum Error Correction via Codes over GF(4)"
+    year: 1996
+    arxiv: "quant-ph/9608006"
 tags:
   - "QECC"
   - "CSS codes"

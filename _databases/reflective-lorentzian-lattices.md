@@ -33,7 +33,15 @@ authors:
   - name: C. Walhorn
   - name: I. Turkalj
 companion_papers:
-  - "10.17877/DE290R-18103"
+  - key: turkalj2017reflective
+    type: article
+    authors:
+      - family-names: Turkalj
+        given-names: Ivica
+    title: "Reflective Lorentzian lattices of signature (5, 1)"
+    year: 2017
+    journal: "Technische Universität Dortmund"
+    doi: "10.17877/DE290R-18103"
 tags:
   - "Vinberg's algorithm"
   - "hyperbolic reflection groups"

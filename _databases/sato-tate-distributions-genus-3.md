@@ -38,8 +38,30 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "1911.02071"
-  - "2106.13759"
+  - key: fite2019sato
+    type: article
+    authors:
+      - family-names: Fité
+        given-names: Francesc
+      - family-names: Kedlaya
+        given-names: Kiran S.
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Sato-Tate groups of abelian threefolds: a preview of the classification"
+    year: 2019
+    arxiv: "1911.02071"
+  - key: fite2021sato
+    type: article
+    authors:
+      - family-names: Fité
+        given-names: Francesc
+      - family-names: Kedlaya
+        given-names: Kiran S.
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Sato-Tate groups of abelian threefolds"
+    year: 2021
+    arxiv: "2106.13759"
 tags:
   - "Sato-Tate groups"
   - "abelian threefolds"

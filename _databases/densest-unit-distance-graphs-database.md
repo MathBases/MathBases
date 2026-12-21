@@ -34,7 +34,22 @@ authors:
   - name: Pál Zsámboki
     orcid: "https://orcid.org/0000-0002-1703-6371"
 companion_papers:
-  - "2406.15317"
+  - key: engel2024diverse
+    type: article
+    authors:
+      - family-names: Engel
+        given-names: Peter
+      - family-names: Hammond-Lee
+        given-names: Owen
+      - family-names: Su
+        given-names: Yiheng
+      - family-names: Varga
+        given-names: Dániel
+      - family-names: Zsámboki
+        given-names: Pál
+    title: "Diverse beam search to find densest-known planar unit distance graphs"
+    year: 2024
+    arxiv: "2406.15317"
 references:
   - url: "https://figshare.com/s/a7e6426c318e1d550366"
 citation:

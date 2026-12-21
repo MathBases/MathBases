@@ -26,7 +26,26 @@ authors:
     homepage: "https://tcs.uos.de/staff/wagner"
     orcid: "https://orcid.org/0000-0003-4593-8740"
 companion_papers:
-  - "10.4230/LIPIcs.ESA.2016.29"
+  - key: chimani2016ilpproofsystem
+    type: conference-paper
+    authors:
+      - family-names: Chimani
+        given-names: Markus
+      - family-names: Wiedera
+        given-names: Tilo
+    editors:
+      - family-names: Sankowski
+        given-names: Piotr
+      - family-names: Zaroliagis
+        given-names: Christos
+    title: "An ILP-based Proof System for the Crossing Number Problem"
+    year: 2016
+    collection-title: "24th Annual European Symposium on Algorithms (ESA 2016)"
+    volume: 57
+    start: "29:1"
+    end: "29:13"
+    publisher: "Schloss Dagstuhl – Leibniz-Zentrum für Informatik"
+    doi: "10.4230/LIPIcs.ESA.2016.29"
 references:
   - url: "https://tcs.uos.de/research/cr"
 tags:

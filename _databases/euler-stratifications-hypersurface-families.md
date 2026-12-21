@@ -38,7 +38,16 @@ authors:
     homepage: "https://maximilianwiesmann.github.io/"
     orcid: "https://orcid.org/0000-0001-8345-7740"
 companion_papers:
-  - "2407.18176"
+  - key: telen2024euler
+    type: article
+    authors:
+      - family-names: Telen
+        given-names: Simon
+      - family-names: Wiesmann
+        given-names: Maximilian
+    title: "Euler Stratifications of Hypersurface Families"
+    year: 2024
+    arxiv: "2407.18176"
 tags:
   - "Euler characteristic"
   - "binary octics"

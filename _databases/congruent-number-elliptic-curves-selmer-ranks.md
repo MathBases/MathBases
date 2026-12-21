@@ -36,7 +36,18 @@ authors:
   - name: Pratiksha Shingavekar
     orcid: "https://orcid.org/0000-0002-6903-2479"
 companion_papers:
-  - "2509.03129"
+  - key: deshpande2025unveiling
+    type: article
+    authors:
+      - family-names: Deshpande
+        given-names: Priyavrat
+      - family-names: Karnataki
+        given-names: Aditya
+      - family-names: Shingavekar
+        given-names: Pratiksha
+    title: "Unveiling Arithmetic Statistics of Congruent Number Elliptic Curves via Data Science and Machine Learning"
+    year: 2025
+    arxiv: "2509.03129"
 references:
   - url: "https://huggingface.co/datasets/Zenodo-ML/Congruent-Number-Elliptic-Curves-2-Selmer-3-Selmer-MW-Rank-Analytic-Rank-BSD"
 tags:

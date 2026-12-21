@@ -32,7 +32,14 @@ short_description: "All 115,702 prime non-split links with at least two componen
 authors:
   - name: Kengo Kishimoto
 companion_papers:
-  - "2612.16549"
+  - key: kishimoto2026linktable
+    type: article
+    authors:
+      - family-names: Kishimoto
+        given-names: Kengo
+    title: "A New Table of Prime Non-Split Links and Their Geometric Classification"
+    year: 2026
+    arxiv: "2612.16549"
 related:
   - id: linkinfo-table-link-invariants
     relation: overlaps

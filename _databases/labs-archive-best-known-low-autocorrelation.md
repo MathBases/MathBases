@@ -31,7 +31,18 @@ authors:
     homepage: "http://labraj.feri.um.si/en/Janez_Brest"
     orcid: "https://orcid.org/0000-0001-5864-3533"
 companion_papers:
-  - "1406.5301"
+  - key: boskovic2014low
+    type: article
+    authors:
+      - family-names: Bošković
+        given-names: Borko
+      - family-names: Brglez
+        given-names: Franc
+      - family-names: Brest
+        given-names: Janez
+    title: "Low-Autocorrelation Binary Sequences: On Improved Merit Factors and Runtime Predictions to Achieve Them"
+    year: 2014
+    arxiv: "1406.5301"
 citation:
   - key: boskovic2016gitlabs
     type: data

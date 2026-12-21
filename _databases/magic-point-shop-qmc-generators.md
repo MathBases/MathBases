@@ -28,7 +28,22 @@ authors:
     homepage: "https://people.cs.kuleuven.be/~dirk.nuyens/"
     orcid: "https://orcid.org/0000-0002-4555-2314"
 companion_papers:
-  - "1606.06613"
+  - key: kuo2016application
+    type: article
+    authors:
+      - family-names: Kuo
+        given-names: Frances Y.
+      - family-names: Nuyens
+        given-names: Dirk
+    title: "Application of quasi-Monte Carlo methods to elliptic PDEs with random diffusion coefficients: a survey of analysis and implementation"
+    year: 2016
+    journal: "Foundations of Computational Mathematics"
+    volume: 16
+    issue: 6
+    start: 1631
+    end: 1696
+    doi: "10.1007/s10208-016-9329-5"
+    arxiv: "1606.06613"
 citation:
   - key: kuo2016application
     type: article

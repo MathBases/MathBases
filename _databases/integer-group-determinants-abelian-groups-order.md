@@ -30,7 +30,16 @@ authors:
     homepage: "https://www.math.ksu.edu/about/personal/pinner/"
     orcid: "https://orcid.org/0009-0009-5582-676X"
 companion_papers:
-  - "2611.32806"
+  - key: mossinghoff2026integer
+    type: article
+    authors:
+      - family-names: Mossinghoff
+        given-names: Michael J.
+      - family-names: Pinner
+        given-names: Chris
+    title: "The integer group determinants for the abelian groups of order 27"
+    year: 2026
+    arxiv: "2611.32806"
 badges:
   - downloadable2
   - has_license2

@@ -42,7 +42,24 @@ authors:
     homepage: "https://gukov.caltech.edu/"
     orcid: "https://orcid.org/0000-0002-9486-1762"
 companion_papers:
-  - "2408.15332"
+  - key: shehper2024hard
+    type: article
+    authors:
+      - family-names: Shehper
+        given-names: Ali
+      - family-names: Medina-Mardones
+        given-names: Anibal M.
+      - family-names: Lewandowski
+        given-names: Bartłomiej
+      - family-names: Gruen
+        given-names: Angus
+      - family-names: Kucharski
+        given-names: Piotr
+      - family-names: Gukov
+        given-names: Sergei
+    title: "What makes math problems hard for reinforcement learning: a case study"
+    year: 2024
+    arxiv: "2408.15332"
 citation:
   - key: shehper2024hard
     type: article

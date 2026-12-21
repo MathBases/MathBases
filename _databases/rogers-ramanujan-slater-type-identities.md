@@ -29,7 +29,20 @@ authors:
     orcid: "https://orcid.org/0000-0002-9823-6446"
   - name: Peter Zimmer
 companion_papers:
-  - "10.37236/36"
+  - key: mclaughlin2008rogersramanujanslater
+    type: article
+    authors:
+      - family-names: Mc Laughlin
+        given-names: James
+      - family-names: Sills
+        given-names: Andrew V.
+      - family-names: Zimmer
+        given-names: Peter
+    title: "Rogers-Ramanujan-Slater Type Identities"
+    year: 2008
+    journal: "The Electronic Journal of Combinatorics"
+    doi: "10.37236/36"
+    notes: "Dynamic Surveys, #DS15: Dec 15, 2022"
 tags:
   - "q-series"
   - "Slater's list"

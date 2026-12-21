@@ -35,7 +35,25 @@ authors:
     homepage: "https://edhirst.github.io/personal-website/"
     orcid: "https://orcid.org/0000-0003-1699-4399"
 companion_papers:
-  - "2405.09610"
+  - key: costantino2025learning
+    type: article
+    authors:
+      - family-names: Costantino
+        given-names: Francesco
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+    title: "Learning 3-manifold triangulations"
+    year: 2025
+    journal: "Journal of Physics A: Mathematical and Theoretical"
+    volume: 58
+    issue: 9
+    start: "095201"
+    doi: "10.1088/1751-8121/adb5de"
+    arxiv: "2405.09610"
 citation:
   - key: costantino2025learning
     type: article

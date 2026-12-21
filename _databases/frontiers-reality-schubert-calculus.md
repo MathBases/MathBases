@@ -34,8 +34,44 @@ authors:
     orcid: "https://orcid.org/0000-0003-2579-9173"
   - name: Jacob White
 companion_papers:
-  - "1010.0665"
-  - "1109.3436"
+  - key: garciapuente2010secant
+    type: article
+    authors:
+      - family-names: Garcia-Puente
+        given-names: Luis
+      - family-names: Hein
+        given-names: Nickolas
+      - family-names: Hillar
+        given-names: Christopher J.
+      - family-names: Campo
+        given-names: Abraham Martin
+        name-particle: del
+      - family-names: Ruffo
+        given-names: James
+      - family-names: Sottile
+        given-names: Frank
+      - family-names: Teitler
+        given-names: Zach
+    title: "The Secant Conjecture in the real Schubert calculus"
+    year: 2010
+    arxiv: "1010.0665"
+  - key: hein2011monotone
+    type: article
+    authors:
+      - family-names: Hein
+        given-names: Nickolas
+      - family-names: Hillar
+        given-names: Christopher J.
+      - family-names: Campo
+        given-names: Abraham Martin
+        name-particle: del
+      - family-names: Sottile
+        given-names: Frank
+      - family-names: Teitler
+        given-names: Zach
+    title: "The monotone secant conjecture in the real Schubert calculus"
+    year: 2011
+    arxiv: "1109.3436"
 references:
   - arxiv: "0907.1847"
   - arxiv: "0906.2497"

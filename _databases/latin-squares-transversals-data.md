@@ -31,9 +31,48 @@ related:
   - id: combinatorial-data-iw
     relation: part of
 companion_papers:
-  - "10.1007/s10623-006-0012-8"
-  - "10.1002/jcd.20297"
-  - "2607.17547"
+  - key: mckay2006number
+    type: article
+    authors:
+      - family-names: McKay
+        given-names: Brendan D.
+      - family-names: McLeod
+        given-names: Jeanette C.
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "The number of transversals in a Latin square"
+    year: 2006
+    journal: "Designs, Codes and Cryptography"
+    volume: 40
+    issue: 3
+    start: 269
+    end: 284
+    doi: "10.1007/s10623-006-0012-8"
+  - key: egan2011latin
+    type: article
+    authors:
+      - family-names: Egan
+        given-names: Judith
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Latin squares with restricted transversals"
+    year: 2011
+    journal: "Journal of Combinatorial Designs"
+    volume: 20
+    issue: 2
+    start: 124
+    end: 141
+    doi: "10.1002/jcd.20297"
+  - key: ghafari2026latin
+    type: article
+    authors:
+      - family-names: Ghafari
+        given-names: Afsane
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Latin Squares whose transversals intersect in unusual ways"
+    year: 2026
+    arxiv: "2607.17547"
 tags:
   - "bachelor squares"
   - "orthogonal mates"

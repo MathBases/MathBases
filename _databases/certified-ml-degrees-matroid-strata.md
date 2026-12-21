@@ -42,7 +42,24 @@ authors:
     orcid: "https://orcid.org/0000-0002-3459-5845"
     homepage: "https://simontelen.webnode.page"
 companion_papers:
-  - "2107.10518"
+  - key: agostini2021likelihood
+    type: article
+    authors:
+      - family-names: Agostini
+        given-names: Daniele
+      - family-names: Brysiewicz
+        given-names: Taylor
+      - family-names: Fevola
+        given-names: Claudia
+      - family-names: Kühne
+        given-names: Lukas
+      - family-names: Sturmfels
+        given-names: Bernd
+      - family-names: Telen
+        given-names: Simon
+    title: "Likelihood Degenerations"
+    year: 2021
+    arxiv: "2107.10518"
 references:
   - url: "https://mathrepo.mis.mpg.de/LikelihoodDegenerations/index.html"
   - arxiv: "2011.05000"

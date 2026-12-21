@@ -32,7 +32,19 @@ authors:
   - name: Friedemann Leibfritz
     homepage: "http://www.friedemann-leibfritz.de/"
 companion_papers:
-  - "10.1137/1.9780898718935.ch3"
+  - key: leibfritz20073
+    type: conference-paper
+    authors:
+      - family-names: Leibfritz
+        given-names: Friedemann
+      - family-names: Volkwein
+        given-names: Stefan
+    title: "3. Numerical Feedback Controller Design for PDE Systems Using Model Reduction: Techniques and Case Studies"
+    year: 2007
+    collection-title: "Real-Time PDE-Constrained Optimization"
+    start: 53
+    end: 72
+    doi: "10.1137/1.9780898718935.ch3"
 references:
   - paper: "F. Leibfritz. COMPleib: COnstraint Matrix-optimization Problem library - a collection of test examples for nonlinear semidefinite programs, control system design and related problems. Tech. report, 2004."
   - url: "http://www.friedemann-leibfritz.de/COMPlib_Data/COMPlib_Main_Paper.pdf"

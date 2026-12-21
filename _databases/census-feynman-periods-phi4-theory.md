@@ -35,7 +35,16 @@ authors:
     homepage: "https://www.math.fau.de/person/oliver-schnetz/"
     orcid: "https://orcid.org/0000-0003-2557-0643"
 companion_papers:
-  - "1603.04289"
+  - key: panzer2016galois
+    type: article
+    authors:
+      - family-names: Panzer
+        given-names: Erik
+      - family-names: Schnetz
+        given-names: Oliver
+    title: "The Galois coaction on $ϕ^4$ periods"
+    year: 2016
+    arxiv: "1603.04289"
 tags:
   - "multiple zeta values"
   - "Galois coaction"

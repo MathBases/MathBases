@@ -35,8 +35,38 @@ authors:
     orcid: "https://orcid.org/0000-0001-9449-4942"
   - name: Burkhard Külshammer
 companion_papers:
-  - "10.1016/j.jalgebra.2019.05.004"
-  - "1912.03065"
+  - key: breuer2020loewy
+    type: article
+    authors:
+      - family-names: Breuer
+        given-names: T.
+      - family-names: Héthelyi
+        given-names: L.
+      - family-names: Horváth
+        given-names: E.
+      - family-names: Külshammer
+        given-names: B.
+    title: "The Loewy structure of certain fixpoint algebras, Part I"
+    year: 2020
+    journal: "Journal of Algebra"
+    volume: 558
+    start: 199
+    end: 220
+    doi: "10.1016/j.jalgebra.2019.05.004"
+  - key: breuer2019loewy
+    type: article
+    authors:
+      - family-names: Breuer
+        given-names: Thomas
+      - family-names: Héthelyi
+        given-names: László
+      - family-names: Horváth
+        given-names: Erzsébet
+      - family-names: Külshammer
+        given-names: Burkhard
+    title: "The Loewy Structure of Certain Fixpoint Algebras, Part II"
+    year: 2019
+    arxiv: "1912.03065"
 last_checked: 2026-12-19
 completeness: >
   The Singer algebras A[q,n,z] for z from 1 to 10000; questions about the classification up to

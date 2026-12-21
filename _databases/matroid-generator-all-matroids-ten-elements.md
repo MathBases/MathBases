@@ -17,7 +17,14 @@ short_description: "C++ program that generates all non-isomorphic matroids of a 
 authors:
   - name: Giorgos Mousa
 companion_papers:
-  - "2612.14521"
+  - key: mousa2026generation
+    type: article
+    authors:
+      - family-names: Mousa
+        given-names: Giorgos
+    title: "Generation of Matroids with Ten Elements"
+    year: 2026
+    arxiv: "2612.14521"
 references:
   - doi: 10.1007/s00454-011-9388-y
 tags:

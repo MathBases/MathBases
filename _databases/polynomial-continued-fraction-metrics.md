@@ -38,7 +38,24 @@ authors:
     homepage: "https://kaminer.net.technion.ac.il/"
     orcid: "https://orcid.org/0000-0003-2691-1892"
 companion_papers:
-  - "2412.16818"
+  - key: shalyt2024unsupervised
+    type: article
+    authors:
+      - family-names: Shalyt
+        given-names: Michael
+      - family-names: Seligmann
+        given-names: Uri
+      - family-names: Halachmi
+        given-names: Itay Beit
+      - family-names: David
+        given-names: Ofir
+      - family-names: Elimelech
+        given-names: Rotem
+      - family-names: Kaminer
+        given-names: Ido
+    title: "Unsupervised Discovery of Formulas for Mathematical Constants"
+    year: 2024
+    arxiv: "2412.16818"
 tags:
   - "Ramanujan Machine"
   - "irrationality measure"

@@ -31,7 +31,20 @@ related:
   - id: hadamard-maximal-determinant-problem
     relation: overlaps
 companion_papers:
-  - "math/0304410"
+  - key: orrick2003lower
+    type: article
+    authors:
+      - family-names: Orrick
+        given-names: William P.
+      - family-names: Solomon
+        given-names: Bruce
+      - family-names: Dowdeswell
+        given-names: Roland
+      - family-names: Smith
+        given-names: Warren D.
+    title: "New lower bounds for the maximal determinant problem"
+    year: 2003
+    arxiv: "math/0304410"
 tags:
   - "D-optimal designs"
   - "±1 matrices"

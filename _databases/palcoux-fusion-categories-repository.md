@@ -36,9 +36,44 @@ authors:
   - name: Fedor V. Petrov
     orcid: "https://orcid.org/0000-0003-1693-2745"
 companion_papers:
-  - "2507.07023"
-  - "2302.01613"
-  - "2510.10311"
+  - key: alekseyev2025classifying
+    type: article
+    authors:
+      - family-names: Alekseyev
+        given-names: Max A.
+      - family-names: Bruns
+        given-names: Winfried
+      - family-names: Dong
+        given-names: Jingcheng
+      - family-names: Palcoux
+        given-names: Sebastien
+    title: "Classifying integral Grothendieck rings up to rank 5 and beyond"
+    year: 2025
+    arxiv: "2507.07023"
+  - key: alekseyev2023classification
+    type: article
+    authors:
+      - family-names: Alekseyev
+        given-names: Max A.
+      - family-names: Bruns
+        given-names: Winfried
+      - family-names: Palcoux
+        given-names: Sebastien
+      - family-names: Petrov
+        given-names: Fedor V.
+    title: "Classification of integral modular data up to rank 13"
+    year: 2023
+    arxiv: "2302.01613"
+  - key: dong2025criterion
+    type: article
+    authors:
+      - family-names: Dong
+        given-names: Jingcheng
+      - family-names: Palcoux
+        given-names: Sebastien
+    title: "A new criterion for integral modular categorification"
+    year: 2025
+    arxiv: "2510.10311"
 tags:
   - "fusion rings"
   - "modular fusion categories"

@@ -39,7 +39,22 @@ related:
   - id: snappy-census-manifolds
     relation: overlaps
 companion_papers:
-  - "1502.00383"
+  - key: fominykh2015census
+    type: article
+    authors:
+      - family-names: Fominykh
+        given-names: Evgeny
+      - family-names: Garoufalidis
+        given-names: Stavros
+      - family-names: Goerner
+        given-names: Matthias
+      - family-names: Tarkaev
+        given-names: Vladimir
+      - family-names: Vesnin
+        given-names: Andrei
+    title: "A census of tetrahedral hyperbolic manifolds"
+    year: 2015
+    arxiv: "1502.00383"
 tags:
   - "3-manifolds"
   - "cusped manifolds"

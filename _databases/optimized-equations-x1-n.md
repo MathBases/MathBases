@@ -35,7 +35,14 @@ authors:
     homepage: "https://www.math.fsu.edu/~hoeij/"
     orcid: "https://orcid.org/0000-0003-0789-1523"
 companion_papers:
-  - "0811.0296"
+  - key: sutherland2008constructing
+    type: article
+    authors:
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Constructing elliptic curves over finite fields with prescribed torsion"
+    year: 2008
+    arxiv: "0811.0296"
 references:
   - arxiv: "1307.5719"
   - url: "https://math.mit.edu/~drew/X1_altcurves.html"

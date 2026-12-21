@@ -33,7 +33,18 @@ authors:
     homepage: "https://liammcallistergroup.com/"
     orcid: "https://orcid.org/0000-0001-5830-5577"
 companion_papers:
-  - "2211.03823"
+  - key: demirtas2022cytools
+    type: article
+    authors:
+      - family-names: Demirtas
+        given-names: Mehmet
+      - family-names: Rios-Tascon
+        given-names: Andres
+      - family-names: McAllister
+        given-names: Liam
+    title: "CYTools: A Software Package for Analyzing Calabi-Yau Manifolds"
+    year: 2022
+    arxiv: "2211.03823"
 tags:
   - "Calabi-Yau"
   - "Kreuzer-Skarke"

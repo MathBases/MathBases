@@ -34,7 +34,19 @@ authors:
   - name: Erling D. Andersen
     orcid: "https://orcid.org/0000-0001-6351-8761"
 companion_papers:
-  - "10.1007/s12532-015-0092-4"
+  - key: friberg2015cblib
+    type: article
+    authors:
+      - family-names: Friberg
+        given-names: Henrik A.
+    title: "CBLIB 2014: a benchmark library for conic mixed-integer and continuous optimization"
+    year: 2015
+    journal: "Mathematical Programming Computation"
+    volume: 8
+    issue: 2
+    start: 191
+    end: 214
+    doi: "10.1007/s12532-015-0092-4"
 references:
   - doi: 10.1007/s12532-015-0098-y
 tags:

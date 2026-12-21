@@ -37,7 +37,22 @@ authors:
     orcid: "https://orcid.org/0000-0001-7141-4997"
   - name: Janelle C. Williams
 companion_papers:
-  - "1404.6519"
+  - key: cohl2014digital
+    type: article
+    authors:
+      - family-names: Cohl
+        given-names: Howard S.
+      - family-names: McClain
+        given-names: Marjorie A.
+      - family-names: Saunders
+        given-names: Bonita V.
+      - family-names: Schubotz
+        given-names: Moritz
+      - family-names: Williams
+        given-names: Janelle C.
+    title: "Digital Repository of Mathematical Formulae"
+    year: 2014
+    arxiv: "1404.6519"
 references:
   - doi: 10.1007/978-3-319-20615-8_18
 tags:

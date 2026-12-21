@@ -29,7 +29,19 @@ authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
-  - "10.1002/(SICI)1520-6610(1996)4:4<295::AID-JCD6>3.0.CO;2-A"
+  - key: spence1996complete
+    type: article
+    authors:
+      - family-names: Spence
+        given-names: Edward
+    title: "The complete classification of Steiner systems S(2, 4, 25)"
+    year: 1996
+    journal: "Journal of Combinatorial Designs"
+    volume: 4
+    issue: 4
+    start: 295
+    end: 300
+    doi: "10.1002/(SICI)1520-6610(1996)4:4<295::AID-JCD6>3.0.CO;2-A"
 references:
   - doi: 10.1016/0012-365x(89)90357-9
 tags:

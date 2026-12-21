@@ -20,7 +20,16 @@ authors:
     homepage: "https://www.bimsa.cn/detail/jiewu.html"
     orcid: "https://orcid.org/0000-0003-2445-6750"
 companion_papers:
-  - "10.1515/9781400882625"
+  - key: toda1963compositional
+    type: book
+    authors:
+      - family-names: Toda
+        given-names: Hiroshi
+    title: "Compositional Methods in Homotopy Groups of Spheres. (AM-49)"
+    year: 1963
+    publisher: "Princeton University Press"
+    isbn: "9781400882625"
+    doi: "10.1515/9781400882625"
 tags:
   - "Toda"
   - "stable stems"

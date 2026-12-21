@@ -32,7 +32,16 @@ authors:
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
-  - "0808.3833"
+  - key: kirschmer2008algorithmic
+    type: article
+    authors:
+      - family-names: Kirschmer
+        given-names: Markus
+      - family-names: Voight
+        given-names: John
+    title: "Algorithmic enumeration of ideal classes for quaternion orders"
+    year: 2008
+    arxiv: "0808.3833"
 references:
   - doi: 10.1137/120866063
 tags:

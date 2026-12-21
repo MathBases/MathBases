@@ -36,7 +36,21 @@ authors:
     homepage: "https://leandrovendramin.org/"
     orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
-  - "2505.24555"
+  - key: angiono2026weylgroupoids
+    type: article
+    authors:
+      - family-names: Angiono
+        given-names: Iván
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "Computing finite Weyl groupoids"
+    year: 2026
+    journal: "Annali dell'Università di Ferrara. Sezione VII. Scienze Matematiche"
+    volume: 72
+    issue: 3
+    start: 109
+    doi: "10.1007/s11565-026-00736-y"
+    arxiv: "2505.24555"
 tags:
   - "Nichols algebras"
   - "root systems"

@@ -34,7 +34,23 @@ authors:
     orcid: "https://orcid.org/0000-0001-6279-6145"
   - name: Parikshit Upadhyaya
 companion_papers:
-  - "1811.09592"
+  - key: jarlebring2018neppack
+    type: article
+    authors:
+      - family-names: Jarlebring
+        given-names: E.
+      - family-names: Bennedich
+        given-names: M.
+      - family-names: Mele
+        given-names: G.
+      - family-names: Ringh
+        given-names: E.
+      - family-names: Upadhyaya
+        given-names: P.
+    title: "NEP-PACK: A Julia package for nonlinear eigenproblems"
+    year: 2018
+    arxiv: "1811.09592"
+    url: "https://github.com/nep-pack"
 tags:
   - "delay eigenvalue problem"
   - "polynomial eigenvalue problem"

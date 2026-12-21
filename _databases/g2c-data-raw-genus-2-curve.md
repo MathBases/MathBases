@@ -38,7 +38,28 @@ authors:
   - name: Dan Yasaki
     orcid: "https://orcid.org/0000-0001-8179-8197"
 companion_papers:
-  - "1602.03715"
+  - key: booker2016genus2database
+    type: article
+    authors:
+      - family-names: Booker
+        given-names: Andrew R.
+      - family-names: Sijsling
+        given-names: Jeroen
+      - family-names: Sutherland
+        given-names: Andrew V.
+      - family-names: Voight
+        given-names: John
+      - family-names: Yasaki
+        given-names: Dan
+    title: "A database of genus-2 curves over the rational numbers"
+    year: 2016
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 19
+    issue: A
+    start: 235
+    end: 254
+    doi: "10.1112/S146115701600019X"
+    arxiv: "1602.03715"
 tags:
   - "hyperelliptic curves"
   - "Igusa-Clebsch invariants"

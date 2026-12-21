@@ -25,7 +25,14 @@ authors:
   - name: Gabriele Balletti
     orcid: "https://orcid.org/0000-0002-0536-0027"
 companion_papers:
-  - "1811.03357"
+  - key: balletti2018enumeration
+    type: article
+    authors:
+      - family-names: Balletti
+        given-names: Gabriele
+    title: "Enumeration of lattice polytopes by their volume"
+    year: 2018
+    arxiv: "1811.03357"
 tags:
   - "lattice simplices"
   - "smooth polytopes"

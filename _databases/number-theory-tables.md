@@ -39,11 +39,76 @@ authors:
     orcid: "https://orcid.org/0000-0001-8197-2394"
   - name: David Solomon
 companion_papers:
-  - "10.1090/S0025-5718-99-01111-4"
-  - "10.1080/10586458.2000.10504650"
-  - "10.1080/10586458.2003.10504510"
-  - "0707.0772"
-  - "10.1016/j.jnt.2010.02.002"
+  - key: cohen1999computing
+    type: article
+    authors:
+      - family-names: Cohen
+        given-names: Henri
+      - family-names: Roblot
+        given-names: Xavier-François
+    title: "Computing the Hilbert class field of real quadratic fields"
+    year: 1999
+    journal: "Mathematics of Computation"
+    volume: 69
+    issue: 231
+    start: 1229
+    end: 1244
+    doi: "10.1090/S0025-5718-99-01111-4"
+  - key: roblot2000stark
+    type: article
+    authors:
+      - family-names: Roblot
+        given-names: Xavier-François
+    title: "Stark's Conjectures and Hilbert's Twelfth Problem"
+    year: 2000
+    journal: "Experimental Mathematics"
+    volume: 9
+    issue: 2
+    start: 251
+    end: 260
+    doi: "10.1080/10586458.2000.10504650"
+  - key: jehanne2003numerical
+    type: article
+    authors:
+      - family-names: Jehanne
+        given-names: Arnaud
+      - family-names: Roblot
+        given-names: Xavier-Francois
+      - family-names: Sands
+        given-names: Jonathan
+    title: "Numerical Verification of the Stark-Chinburg Conjecture for Some Icosahedral Representations"
+    year: 2003
+    journal: "Experimental Mathematics"
+    volume: 12
+    issue: 4
+    start: 419
+    end: 432
+    doi: "10.1080/10586458.2003.10504510"
+  - key: delaunay2007regulators
+    type: article
+    authors:
+      - family-names: Delaunay
+        given-names: Christophe
+      - family-names: Roblot
+        given-names: Xavier-François
+    title: "Regulators of rank one quadratic twists"
+    year: 2007
+    arxiv: "0707.0772"
+  - key: roblot2010testing
+    type: article
+    authors:
+      - family-names: Roblot
+        given-names: X.-F.
+      - family-names: Solomon
+        given-names: D.
+    title: "Testing the Congruence Conjecture for Rubin–Stark elements"
+    year: 2010
+    journal: "Journal of Number Theory"
+    volume: 130
+    issue: 6
+    start: 1374
+    end: 1398
+    doi: "10.1016/j.jnt.2010.02.002"
 tags:
   - "Stark units"
   - "Hilbert class fields"

@@ -28,7 +28,18 @@ authors:
     orcid: "https://orcid.org/0000-0002-5256-1921"
   - name: István Porupsánszki
 companion_papers:
-  - "2408.14557"
+  - key: jajcay2024vertex
+    type: article
+    authors:
+      - family-names: Jajcay
+        given-names: Robert
+      - family-names: Jooken
+        given-names: Jorik
+      - family-names: Porupsánszki
+        given-names: István
+    title: "On vertex-girth-regular graphs: (Non-)existence, bounds and enumeration"
+    year: 2024
+    arxiv: "2408.14557"
 tags:
   - "vgr graphs"
   - "cycles"

@@ -45,11 +45,62 @@ authors:
   - name: Hendrik Süß
     orcid: "https://orcid.org/0000-0001-6511-2845"
 companion_papers:
-  - "2207.14790"
-  - "2302.03095"
-  - "2308.08879"
-  - "2310.08293"
-  - "2306.03796"
+  - key: haettig2022del
+    type: article
+    authors:
+      - family-names: Haettig
+        given-names: Daniel
+      - family-names: Hafner
+        given-names: Beatrice
+      - family-names: Hausen
+        given-names: Juergen
+      - family-names: Springer
+        given-names: Justus
+    title: "Del Pezzo surfaces of Picard number one admitting a torus action"
+    year: 2022
+    arxiv: "2207.14790"
+  - key: haettig2023classifying
+    type: article
+    authors:
+      - family-names: Haettig
+        given-names: Daniel
+      - family-names: Hausen
+        given-names: Juergen
+      - family-names: Springer
+        given-names: Justus
+    title: "Classifying log del Pezzo surfaces with torus action"
+    year: 2023
+    arxiv: "2302.03095"
+  - key: springer2023picard
+    type: article
+    authors:
+      - family-names: Springer
+        given-names: Justus
+    title: "The Picard index of a surface with torus action"
+    year: 2023
+    arxiv: "2308.08879"
+  - key: hausen2023full
+    type: article
+    authors:
+      - family-names: Hausen
+        given-names: Jürgen
+      - family-names: Király
+        given-names: Katharina
+    title: "Full intrinsic quadrics of dimension two"
+    year: 2023
+    arxiv: "2310.08293"
+  - key: hattig2023log
+    type: article
+    authors:
+      - family-names: Hättig
+        given-names: Daniel
+      - family-names: Hausen
+        given-names: Jürgen
+      - family-names: Süß
+        given-names: Hendrik
+    title: "Log del Pezzo $\\mathbb{C}^*$-surfaces, Kähler-Einstein metrics, Kähler-Ricci solitons and Sasaki-Einstein metrics"
+    year: 2023
+    arxiv: "2306.03796"
 references:
   - url: "https://www.math.uni-tuebingen.de/forschung/algebra/ldp-database/"
 citation:

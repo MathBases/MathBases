@@ -41,9 +41,42 @@ authors:
     homepage: "https://sites.google.com/view/ayushkumartewari/home"
     orcid: "https://orcid.org/0000-0002-3494-2691"
 companion_papers:
-  - "1409.4395"
-  - "2002.02270"
-  - "2101.07316"
+  - key: brodsky2014moduli
+    type: article
+    authors:
+      - family-names: Brodsky
+        given-names: Sarah
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Morrison
+        given-names: Ralph
+      - family-names: Sturmfels
+        given-names: Bernd
+    title: "Moduli of Tropical Plane Curves"
+    year: 2014
+    arxiv: "1409.4395"
+  - key: joswig2020forbidden
+    type: article
+    authors:
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Tewari
+        given-names: Ayush Kumar
+    title: "Forbidden Patterns in Tropical Plane Curves"
+    year: 2020
+    arxiv: "2002.02270"
+  - key: bunnett2021stacky
+    type: article
+    authors:
+      - family-names: Bunnett
+        given-names: Dominic
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Pfeifle
+        given-names: Julian
+    title: "Stacky fans and tropical moduli in polymake"
+    year: 2021
+    arxiv: "2101.07316"
 tags:
   - "tropical plane curves"
   - "metric graphs"

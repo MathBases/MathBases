@@ -35,9 +35,46 @@ authors:
     homepage: "http://www.cmat.edu.uy/~tornaria/"
     orcid: "https://orcid.org/0000-0002-3283-9439"
 companion_papers:
-  - "2412.14289"
-  - "10.2140/obs.2020.4.353"
-  - "10.1007/s11139-020-00280-z"
+  - key: dummigan2024residual
+    type: article
+    authors:
+      - family-names: Dummigan
+        given-names: Neil
+      - family-names: Tornaría
+        given-names: Gonzalo
+    title: "Residual paramodularity of a certain Calabi-Yau threefold"
+    year: 2024
+    arxiv: "2412.14289"
+  - key: rama2020computation
+    type: article
+    authors:
+      - family-names: Rama
+        given-names: Gustavo
+      - family-names: Tornaría
+        given-names: Gonzalo
+    title: "Computation of paramodular forms"
+    year: 2020
+    journal: "Open Book Series"
+    volume: 4
+    issue: 1
+    start: 353
+    end: 370
+    doi: "10.2140/obs.2020.4.353"
+  - key: sirolli2020explicit
+    type: article
+    authors:
+      - family-names: Sirolli
+        given-names: Nicolás
+      - family-names: Tornaría
+        given-names: Gonzalo
+    title: "An explicit Waldspurger formula for Hilbert modular forms II"
+    year: 2020
+    journal: "The Ramanujan Journal"
+    volume: 55
+    issue: 3
+    start: 1189
+    end: 1212
+    doi: "10.1007/s11139-020-00280-z"
 references:
   - doi: 10.60895/redata/F6H8R9
   - doi: 10.1016/j.jnt.2006.10.011

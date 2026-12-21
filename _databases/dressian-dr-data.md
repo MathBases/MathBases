@@ -34,7 +34,18 @@ authors:
     orcid: "https://orcid.org/0000-0002-4974-9659"
   - name: David Speyer
 companion_papers:
-  - "1112.1278"
+  - key: herrmann2011dressians
+    type: article
+    authors:
+      - family-names: Herrmann
+        given-names: Sven
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Speyer
+        given-names: David
+    title: "Dressians, Tropical Grassmannians, and Their Rays"
+    year: 2011
+    arxiv: "1112.1278"
 tags:
   - "tropical geometry"
   - "tropical Grassmannian"

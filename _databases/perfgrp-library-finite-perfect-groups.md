@@ -36,7 +36,14 @@ authors:
   - name: Wilhelm Plesken
   - name: Volkmar Felsch
 companion_papers:
-  - "2104.10828"
+  - key: hulpke2021perfect
+    type: article
+    authors:
+      - family-names: Hulpke
+        given-names: Alexander
+    title: "The perfect groups of order up to two million"
+    year: 2021
+    arxiv: "2104.10828"
 citation:
   - key: perfgrp
     type: software

@@ -36,7 +36,16 @@ authors:
     orcid: "https://orcid.org/0000-0001-5028-3545"
     homepage: "https://users.fmf.uni-lj.si/potocnik/"
 companion_papers:
-  - "2512.05406"
+  - key: evans2025census
+    type: article
+    authors:
+      - family-names: Evans
+        given-names: Rhys J.
+      - family-names: Potočnik
+        given-names: Primož
+    title: "A census of Cayley graphs"
+    year: 2025
+    arxiv: "2512.05406"
 references:
   - doi: 10.5281/zenodo.15775677
   - arxiv: "1201.5317"

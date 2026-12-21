@@ -25,7 +25,16 @@ authors:
     homepage: "https://www.math.chalmers.se/~sj/"
     orcid: "https://orcid.org/0000-0001-9801-3448"
 companion_papers:
-  - "math/0302214"
+  - key: farmer2003deformations
+    type: article
+    authors:
+      - family-names: Farmer
+        given-names: David W.
+      - family-names: Lemurell
+        given-names: Stefan
+    title: "Deformations of Maass forms"
+    year: 2003
+    arxiv: "math/0302214"
 tags:
   - "Phillips-Sarnak conjecture"
   - "spectral parameter"

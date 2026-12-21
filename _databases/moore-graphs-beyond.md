@@ -23,7 +23,20 @@ authors:
   - name: Jozef Širáň
     orcid: "https://orcid.org/0000-0002-5901-7646"
 companion_papers:
-  - "10.37236/35"
+  - key: miller2005moore
+    type: article
+    authors:
+      - family-names: Miller
+        given-names: Mirka
+      - family-names: Širáň
+        given-names: Jozef
+    title: "Moore Graphs and Beyond: A survey of the Degree/Diameter Problem"
+    year: 2005
+    journal: "The Electronic Journal of Combinatorics"
+    volume: Dynamic Surveys
+    start: DS14
+    doi: "10.37236/35"
+    notes: "Version of May 16, 2013"
 related:
   - id: degree-diameter-table-graphs
     relation: overlaps

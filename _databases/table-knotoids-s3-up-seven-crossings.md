@@ -31,7 +31,16 @@ authors:
   - name: Paolo Cavicchioli
     orcid: "https://orcid.org/0000-0002-5082-146X"
 companion_papers:
-  - "2603.06335"
+  - key: gabrovsek2026table
+    type: article
+    authors:
+      - family-names: Gabrovšek
+        given-names: Boštjan
+      - family-names: Cavicchioli
+        given-names: Paolo
+    title: "A table of knotoids in $S^3$ up to seven crossings"
+    year: 2026
+    arxiv: "2603.06335"
 tags:
   - "spherical knotoids"
   - "Kauffman bracket"

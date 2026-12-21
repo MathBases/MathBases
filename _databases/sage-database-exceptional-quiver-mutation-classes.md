@@ -30,7 +30,16 @@ authors:
 mirrors:
   - "https://mirrors.mit.edu/sage/spkg/upstream/database_mutation_class/database_mutation_class-1.0.tar.gz"
 companion_papers:
-  - "1102.4844"
+  - key: musiker2011compendium
+    type: article
+    authors:
+      - family-names: Musiker
+        given-names: Gregg
+      - family-names: Stump
+        given-names: Christian
+    title: "A compendium on the cluster algebra and quiver package in sage"
+    year: 2011
+    arxiv: "1102.4844"
 tags:
   - "cluster algebras"
   - "mutation type"

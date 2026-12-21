@@ -39,7 +39,18 @@ authors:
     homepage: "https://jzoromski.github.io/"
     orcid: "https://orcid.org/0009-0000-5008-3164"
 companion_papers:
-  - "10.1016/j.jalgebra.2016.06.033"
+  - key: roos2016homological
+    type: article
+    authors:
+      - family-names: Roos
+        given-names: Jan-Erik
+    title: "Homological properties of the homology algebra of the Koszul complex of a local ring: Examples and questions"
+    year: 2016
+    journal: "Journal of Algebra"
+    volume: 465
+    start: 399
+    end: 436
+    doi: "10.1016/j.jalgebra.2016.06.033"
 tags:
   - "Poincaré series"
   - "Koszul complex"

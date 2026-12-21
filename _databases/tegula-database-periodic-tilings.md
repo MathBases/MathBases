@@ -31,7 +31,18 @@ authors:
     homepage: "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/people/daniel-huson/"
     orcid: "https://orcid.org/0000-0002-2961-604X"
 companion_papers:
-  - "2007.10625"
+  - key: zeller2020tegula
+    type: article
+    authors:
+      - family-names: Zeller
+        given-names: Rüdiger
+      - family-names: Friedrichs
+        given-names: Olaf Delgado
+      - family-names: Huson
+        given-names: Daniel H.
+    title: "Tegula – exploring a galaxy of two-dimensional periodic tilings"
+    year: 2020
+    arxiv: "2007.10625"
 tags:
   - "Delaney-Dress symbols"
   - "Dress complexity"

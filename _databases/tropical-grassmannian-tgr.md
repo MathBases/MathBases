@@ -20,7 +20,20 @@ authors:
     homepage: "https://agag-jboehm.math.rptu.de/~boehm/"
     orcid: "https://orcid.org/0000-0003-1702-5864"
 companion_papers:
-  - "2003.13752"
+  - key: bendle2020parallel
+    type: article
+    authors:
+      - family-names: Bendle
+        given-names: Dominik
+      - family-names: Boehm
+        given-names: Janko
+      - family-names: Ren
+        given-names: Yue
+      - family-names: Schröter
+        given-names: Benjamin
+    title: "Parallel Computation of tropical varieties, their positive part, and tropical Grassmannians"
+    year: 2020
+    arxiv: "2003.13752"
 tags:
   - "Dressian"
   - "positive tropical Grassmannian"

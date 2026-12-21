@@ -38,7 +38,16 @@ authors:
     homepage: "https://sites.google.com/view/oanapadurariu"
     orcid: "https://orcid.org/0000-0003-2616-4639"
 companion_papers:
-  - "2212.11635"
+  - key: bianchi2022rational
+    type: article
+    authors:
+      - family-names: Bianchi
+        given-names: Francesca
+      - family-names: Padurariu
+        given-names: Oana
+    title: "Rational points on rank 2 genus 2 bielliptic curves in the LMFDB"
+    year: 2022
+    arxiv: "2212.11635"
 tags:
   - "quadratic Chabauty"
   - "Mordell-Weil sieve"

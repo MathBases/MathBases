@@ -27,8 +27,34 @@ authors:
   - name: Wolfgang Ch. Schmid
     homepage: "https://www.plus.ac.at/mathematik/fachbereich/team/schmid-wolfgang/"
 companion_papers:
-  - "10.1007/3-540-31186-6_28"
-  - "10.1016/j.matcom.2007.09.010"
+  - key: schurer2006mint
+    type: conference-paper
+    authors:
+      - family-names: Schürer
+        given-names: Rudolf
+      - family-names: Schmid
+        given-names: Wolfgang Ch.
+    title: "MinT: A Database for Optimal Net Parameters"
+    year: 2006
+    collection-title: "Monte Carlo and Quasi-Monte Carlo Methods 2004"
+    start: 457
+    end: 469
+    doi: "10.1007/3-540-31186-6_28"
+  - key: schurer2010mint
+    type: article
+    authors:
+      - family-names: Schürer
+        given-names: Rudolf
+      - family-names: Schmid
+        given-names: Wolfgang Ch.
+    title: "MinT—Architecture and applications of the (t, m, s)-net and OOA database"
+    year: 2010
+    journal: "Mathematics and Computers in Simulation"
+    volume: 80
+    issue: 6
+    start: 1124
+    end: 1132
+    doi: "10.1016/j.matcom.2007.09.010"
 tags:
   - "(t,m,s)-nets"
   - "(t,s)-sequences"

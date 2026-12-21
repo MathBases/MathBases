@@ -22,8 +22,32 @@ authors:
     homepage: "https://cs.indstate.edu/ge/"
     orcid: "https://orcid.org/0000-0003-2023-8887"
 companion_papers:
-  - "2611.09000"
-  - "2511.07247"
+  - key: exoo2026trivalent
+    type: article
+    authors:
+      - family-names: Exoo
+        given-names: Geoffrey
+      - family-names: Kolokolnikov
+        given-names: Theodore
+    title: "A Trivalent Graph of Girth 14 and Order 372"
+    year: 2026
+    arxiv: "2611.09000"
+  - key: exoo2025small
+    type: article
+    authors:
+      - family-names: Exoo
+        given-names: Geoffrey
+      - family-names: Goedgebeur
+        given-names: Jan
+      - family-names: Jooken
+        given-names: Jorik
+      - family-names: Stubbe
+        given-names: Louis
+      - family-names: Eede
+        given-names: Tibo Van den
+    title: "New small regular graphs of given girth: the cage problem and beyond"
+    year: 2025
+    arxiv: "2511.07247"
 tags:
   - "girth"
   - "cubic graphs"

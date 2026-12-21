@@ -30,7 +30,23 @@ authors:
     homepage: "https://silvano333.github.io/"
     orcid: "https://orcid.org/0000-0001-6515-1406"
 companion_papers:
-  - "10.1007/s11590-017-1192-z"
+  - key: delorme2018bpplib
+    type: article
+    authors:
+      - family-names: Delorme
+        given-names: Maxence
+      - family-names: Iori
+        given-names: Manuel
+      - family-names: Martello
+        given-names: Silvano
+    title: "BPPLIB: a library for bin packing and cutting stock problems"
+    year: 2018
+    journal: "Optimization Letters"
+    volume: 12
+    issue: 2
+    start: 235
+    end: 250
+    doi: "10.1007/s11590-017-1192-z"
 tags:
   - "cutting stock problem"
   - "benchmark instances"

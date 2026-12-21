@@ -27,7 +27,22 @@ authors:
     orcid: "https://orcid.org/0000-0002-2850-0803"
   - name: Mucheng Zhang
 companion_papers:
-  - "10.1007/978-94-017-0215-7"
+  - key: carlson2003cohomology
+    type: book
+    authors:
+      - family-names: Carlson
+        given-names: Jon F.
+      - family-names: Townsley
+        given-names: Lisa
+      - family-names: Valeri-Elizondo
+        given-names: Luis
+      - family-names: Zhang
+        given-names: Mucheng
+    title: "Cohomology Rings of Finite Groups"
+    year: 2003
+    publisher: "Springer Netherlands"
+    isbn: "9789048163854"
+    doi: "10.1007/978-94-017-0215-7"
 tags:
   - "Hall-Senior numbers"
   - "group cohomology"

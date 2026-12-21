@@ -33,7 +33,16 @@ authors:
     orcid: "https://orcid.org/0000-0002-0249-9971"
     homepage: "https://www.uni-saarland.de/lehrstuhl/brandhorst.html"
 companion_papers:
-  - "2012.10622"
+  - key: brandhorst2020automorphism
+    type: article
+    authors:
+      - family-names: Brandhorst
+        given-names: Simon
+      - family-names: Shimada
+        given-names: Ichiro
+    title: "Automorphism groups of certain Enriques surfaces"
+    year: 2020
+    arxiv: "2012.10622"
 related:
   - id: shimada-computational-data-k3-enriques-surfaces
     relation: part of

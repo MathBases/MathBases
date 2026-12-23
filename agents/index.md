@@ -52,7 +52,7 @@ These are served as plain Markdown.  Each follows a page written for people.
 
 * <a href="/agents/add-dataset.md">Adding a dataset to the index</a>: writing an entry and submitting it as a pull request.  For people: [contributing](/contributing).
 * <a href="/agents/badges.md">Evaluating a dataset for badges</a>: what to look for at each level of each badge.  For people: [badges](/badges).
-* <a id="creating-a-database" href="/agents/create.md">Helping someone create a mathematical dataset</a>, which follows the steps of the [create page](/create), grouped by phase:
+* <a href="/agents/create.md">Helping someone create a mathematical dataset</a>, which follows the steps of the [create page](/create), grouped by phase:
   * <a href="/agents/create/planning.md">Planning</a>
   * <a href="/agents/create/building.md">Building</a>
   * <a href="/agents/create/interface.md">Interface, access and documentation</a>

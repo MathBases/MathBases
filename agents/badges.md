@@ -63,7 +63,10 @@ badges:
 ```
 
 If the entry has `completeness_guarantee` at any level, fill in `completeness` too (see
-Coverage below). `downloadable2` and `downloadable3` put the entry under the index's "download"
+Coverage below). If it has `citable` at any level, it needs a `citation` field holding what the
+site asks users to cite, and for `citable2` or `citable3` one of its items must have the type
+`data`, `database` or `software` and a `doi` ([add-dataset.md](add-dataset.md) describes the
+field). `downloadable2` and `downloadable3` put the entry under the index's "download"
 filter whether or not `access` lists `download`.
 
 Record where each badge's evidence is under `badge_evidence`, keyed by the badge without its
@@ -396,6 +399,8 @@ contributions, whatever its archived pages say.
 - Every badge listed has a URL and a sentence of evidence in your notes.
 - No badge is listed twice, and each uses a key from `_data/badges.yml`.
 - `completeness` is filled in if `completeness_guarantee` is listed.
+- `citation` is filled in if `citable` is listed, with a `doi` on a data, database or software
+  item for silver and gold.
 - `license`, `access`, `format`, `software`, `code_location`, `doi` and `mirrors` agree with
   what you found while assessing: if you award `has_license2` for CC-BY-4.0, the entry's
   `license` should say `CC-BY-4.0`.

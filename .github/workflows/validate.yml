@@ -34,6 +34,8 @@ jobs:
           bundler-cache: true
       - name: Generate sort keys
         run: ruby bin/gen_sort_keys.rb
+      - name: Label companion papers
+        run: ruby bin/gen_ref_labels.rb
       - name: Build with Jekyll
         run: bundle exec jekyll build
       - name: Check the JSON index against its schema

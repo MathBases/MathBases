@@ -17,8 +17,12 @@ Files in the root directory:
 * content: `board.md`, `create.md`, `index.md`, `info.md`, `policies.md`,
 * database entry template: `template.md`, and the history of its fields: `CHANGES.md`.
 
+Instructions for AI agents working in this repository are in `AGENTS.md`.
+
 ### Directories
 
+* `agents`: guides written for AI agents (adding an entry, evaluating badges, helping to create a dataset, reading the index), served as raw Markdown, with `llms.txt` in the root pointing to them; `agents/index.md` is the page for people working with an agent.
+* `api`: templates for the JSON view of the index at `/api/v1/databases.json`.
 * `_data`: YAML files for navigation, areas, index filters (`facets.yml`) and badges.
 * `_databases`: the contents of the MathBases database, one file for each entry.
 * `_includes` and `_layouts`: page templates.

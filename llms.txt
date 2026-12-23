@@ -1,0 +1,29 @@
+# MathBases
+
+> An index of mathematical databases (tables and enumerations of mathematical objects, record tables, knowledge bases) and a set of articles on how to create one. Maintained on GitHub at https://github.com/MathBases/MathBases; content is CC BY-SA 4.0.
+
+## For agents
+
+- [Reading the index from a program](https://mathbases.org/agents/index-api.md): the whole index as one JSON file, with field definitions and examples
+- [Adding a dataset to the index](https://mathbases.org/agents/add-dataset.md): how to write an entry and submit it as a pull request
+- [Evaluating a dataset for badges](https://mathbases.org/agents/badges.md): what earns bronze, silver and gold for each of the 17 badges, and where to look
+- [Helping someone create a mathematical dataset](https://mathbases.org/agents/create.md): what to ask, propose, build and check at each step
+  - [Planning](https://mathbases.org/agents/create/planning.md)
+  - [Building](https://mathbases.org/agents/create/building.md)
+  - [Interface, access and documentation](https://mathbases.org/agents/create/interface.md)
+  - [Maintenance](https://mathbases.org/agents/create/maintenance.md)
+
+## Data
+
+- [databases.json](https://mathbases.org/api/v1/databases.json): every entry of the index
+- [vocabulary.json](https://mathbases.org/api/v1/vocabulary.json): allowed values of the controlled fields
+- [schema.json](https://mathbases.org/api/v1/schema.json): JSON Schema for databases.json
+- [API versions](https://mathbases.org/api/index.json) and [changelog](https://mathbases.org/api/changelog.md)
+
+## For people
+
+- [Index](https://mathbases.org/): searchable table of databases
+- [Creating a database](https://mathbases.org/create): the step-by-step guide the agent guides follow
+- [Contributing](https://mathbases.org/contributing)
+- [Working with AI agents](https://mathbases.org/agents/): what to hand an agent and what to check
+- [Policies](https://mathbases.org/policies): what is in scope

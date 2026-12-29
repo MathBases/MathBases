@@ -34,18 +34,6 @@ authors:
   - name: Avi Steiner
     orcid: "https://orcid.org/0000-0003-2095-9203"
 companion_papers:
-  - key: brysiewicz2023quatroids
-    type: article
-    authors:
-      - family-names: Brysiewicz
-        given-names: Taylor
-      - family-names: Gesmundo
-        given-names: Fulvio
-      - family-names: Steiner
-        given-names: Avi
-    title: "Quatroids and Rational Plane Cubics"
-    year: 2023
-    arxiv: "2309.07357"
   - key: brysiewicz2024quatroids
     type: article
     authors:
@@ -63,6 +51,7 @@ companion_papers:
     start: 923
     end: 972
     doi: "10.1007/s13366-024-00776-5"
+    arxiv: "2309.07357"
 tags:
   - "rational cubics"
   - "point configurations"

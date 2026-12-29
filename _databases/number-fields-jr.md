@@ -16,6 +16,12 @@ companion_papers:
         given-names: David P.
     title: "A database of number fields"
     year: 2014
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 17
+    issue: 1
+    start: 595
+    end: 618
+    doi: "10.1112/S1461157014000424"
     arxiv: "1404.0266"
 area:
 - number theory

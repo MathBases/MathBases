@@ -28,7 +28,12 @@ companion_papers:
       - family-names: Nelson
         given-names: Brent D.
     title: "A Calabi-Yau Database: Threefolds Constructed from the Kreuzer-Skarke List"
-    year: 2014
+    year: 2015
+    journal: "Journal of High Energy Physics"
+    volume: 2015
+    issue: 2
+    start: 158
+    doi: "10.1007/JHEP02(2015)158"
     arxiv: "1411.1418"
   - key: altman2017large
     type: article
@@ -41,8 +46,13 @@ companion_papers:
         given-names: Vishnu
       - family-names: Nelson
         given-names: Brent D.
-    title: "New Large Volume Solutions"
-    year: 2017
+    title: "New large volume Calabi-Yau threefolds"
+    year: 2018
+    journal: "Physical Review D"
+    volume: 97
+    issue: 4
+    start: "046003"
+    doi: "10.1103/PhysRevD.97.046003"
     arxiv: "1706.09070"
   - key: altman2021orientifold
     type: article
@@ -56,7 +66,12 @@ companion_papers:
       - family-names: Nelson
         given-names: Brent
     title: "Orientifold Calabi-Yau Threefolds with Divisor Involutions and String Landscape"
-    year: 2021
+    year: 2022
+    journal: "Journal of High Energy Physics"
+    volume: 2022
+    issue: 3
+    start: 87
+    doi: "10.1007/JHEP03(2022)087"
     arxiv: "2111.03078"
 title: Toric Calabi-Yau Database
 area:
@@ -102,7 +117,12 @@ citation:
       - family-names: Nelson
         given-names: Brent D.
     title: "A Calabi-Yau Database: Threefolds Constructed from the Kreuzer-Skarke List"
-    year: 2014
+    year: 2015
+    journal: "Journal of High Energy Physics"
+    volume: 2015
+    issue: 2
+    start: 158
+    doi: "10.1007/JHEP02(2015)158"
     arxiv: "1411.1418"
   - key: altman2017large
     type: article
@@ -115,8 +135,13 @@ citation:
         given-names: Vishnu
       - family-names: Nelson
         given-names: Brent D.
-    title: New Large Volume Solutions
-    year: 2017
+    title: "New large volume Calabi-Yau threefolds"
+    year: 2018
+    journal: "Physical Review D"
+    volume: 97
+    issue: 4
+    start: "046003"
+    doi: "10.1103/PhysRevD.97.046003"
     arxiv: "1706.09070"
   - key: altman2021orientifold
     type: article
@@ -129,8 +154,13 @@ citation:
         given-names: Xin
       - family-names: Nelson
         given-names: Brent
-    title: Orientifold Calabi-Yau Threefolds with Divisor Involutions and String Landscape
-    year: 2021
+    title: "Orientifold Calabi-Yau Threefolds with Divisor Involutions and String Landscape"
+    year: 2022
+    journal: "Journal of High Energy Physics"
+    volume: 2022
+    issue: 3
+    start: 87
+    doi: "10.1007/JHEP03(2022)087"
     arxiv: "2111.03078"
 badges:
 - citable

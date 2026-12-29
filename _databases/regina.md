@@ -67,7 +67,13 @@ companion_papers:
       - family-names: Tillmann
         given-names: Stephan
     title: "The Weber-Seifert dodecahedral space is non-Haken"
-    year: 2009
+    year: 2012
+    journal: "Transactions of the American Mathematical Society"
+    volume: 364
+    issue: 2
+    start: 911
+    end: 932
+    doi: "10.1090/S0002-9947-2011-05419-X"
     arxiv: "0909.4625"
   - key: burton2011detecting
     type: article

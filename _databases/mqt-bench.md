@@ -50,19 +50,8 @@ companion_papers:
     volume: 7
     start: 1062
     doi: "10.22331/q-2023-07-20-1062"
-    notes: "MQT Bench is available at https://mqt-bench.app/"
-  - key: quetschlich2022mqt
-    type: article
-    authors:
-      - family-names: Quetschlich
-        given-names: Nils
-      - family-names: Burgholzer
-        given-names: Lukas
-      - family-names: Wille
-        given-names: Robert
-    title: "MQT Bench: Benchmarking Software and Design Automation Tools for Quantum Computing"
-    year: 2022
     arxiv: "2204.13719"
+    notes: "MQT Bench is available at https://mqt-bench.app/"
 references:
   - url: "https://www.cda.cit.tum.de/mqtbench/"
   - url: "https://pennylane.ai/datasets/single-dataset/mqt-bench"

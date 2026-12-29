@@ -31,7 +31,13 @@ companion_papers:
       - family-names: Dunfield
         given-names: Nathan M
     title: "Automorphic forms and rational homology 3–spheres"
-    year: 2005
+    year: 2006
+    journal: "Geometry & Topology"
+    volume: 10
+    issue: 1
+    start: 295
+    end: 329
+    doi: "10.2140/gt.2006.10.295"
     arxiv: "math/0508271"
 tags:
   - 3-manifolds

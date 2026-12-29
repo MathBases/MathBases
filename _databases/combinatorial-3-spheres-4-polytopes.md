@@ -44,7 +44,13 @@ companion_papers:
       - family-names: Firsching
         given-names: Moritz
     title: "Realizability and inscribability for simplicial polytopes via nonlinear optimization"
-    year: 2015
+    year: 2017
+    journal: "Mathematical Programming"
+    volume: 166
+    issue: "1-2"
+    start: 273
+    end: 295
+    doi: "10.1007/s10107-017-1120-0"
     arxiv: "1508.02531"
 tags:
   - realizability

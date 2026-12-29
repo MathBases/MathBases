@@ -32,7 +32,13 @@ companion_papers:
       - family-names: Ghadermarzi
         given-names: Amir
     title: "Mordell's equation : a classical approach"
-    year: 2013
+    year: 2015
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 18
+    issue: 1
+    start: 633
+    end: 646
+    doi: "10.1112/S1461157015000182"
     arxiv: "1311.7077"
 tags:
   - integral points

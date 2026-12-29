@@ -34,18 +34,6 @@ authors:
   - name: Jeroen Schillewaert
     orcid: "https://orcid.org/0000-0002-5234-1312"
 companion_papers:
-  - key: elzenaar2022combinatorics
-    type: article
-    authors:
-      - family-names: Elzenaar
-        given-names: Alex
-      - family-names: Martin
-        given-names: Gaven
-      - family-names: Schillewaert
-        given-names: Jeroen
-    title: "The combinatorics of Farey words and their traces"
-    year: 2022
-    arxiv: "2204.08076"
   - key: elzenaar2024combinatorics
     type: article
     authors:
@@ -56,13 +44,14 @@ companion_papers:
       - family-names: Schillewaert
         given-names: Jeroen
     title: "The combinatorics of Farey words and their traces"
-    year: 2024
+    year: 2026
     journal: "Groups, Geometry, and Dynamics"
     volume: 20
     issue: 1
     start: 215
     end: 256
     doi: "10.4171/GGD/832"
+    arxiv: "2204.08076"
 tags:
   - "Kleinian groups"
   - "Riley slice"

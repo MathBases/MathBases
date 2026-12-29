@@ -31,16 +31,6 @@ authors:
     homepage: "https://simontelen.webnode.page/"
     orcid: "https://orcid.org/0000-0002-3459-5845"
 companion_papers:
-  - key: mizera2021landau
-    type: article
-    authors:
-      - family-names: Mizera
-        given-names: Sebastian
-      - family-names: Telen
-        given-names: Simon
-    title: "Landau Discriminants"
-    year: 2021
-    arxiv: "2109.08036"
   - key: mizera2022landau
     type: article
     authors:
@@ -54,6 +44,7 @@ companion_papers:
     volume: 2022
     issue: 8
     doi: "10.1007/JHEP08(2022)200"
+    arxiv: "2109.08036"
 tags:
   - "Feynman integrals"
   - "homotopy continuation"

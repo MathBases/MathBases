@@ -1,0 +1,5 @@
+{%- assign pb = site.data.badges.badges | where: "key", include.key | first -%}
+{%- assign pb_level = include.level | default: 3 -%}
+{%- assign pb_index = pb_level | minus: 1 -%}
+{%- assign pb_tier = site.data.badges.levels[pb_index] -%}
+<a class="practice-badge" href="/?badge={{ pb.key }}{{ pb_level }}" title="Entries with the {{ pb_tier }} {{ pb.name }} badge" aria-label="Entries with the {{ pb_tier }} {{ pb.name }} badge">{%- include badge-icon.html key=pb.key state=pb_tier master="large" -%}</a>

@@ -1,0 +1,2 @@
+{%- assign license_entry = site.data.facets.vocabularies.license | where: "name", include.id | first -%}
+{%- if license_entry.url -%}{{ license_entry.url }}{%- else -%}https://spdx.org/licenses/{{ include.id }}.html{%- endif -%}

@@ -4,6 +4,7 @@ layout: single
 
 {%- if page.author != "stub" -%}
 <p>{%- if page.author_homepage -%}<a href="{{ page.author_homepage }}">{{ page.author }}</a>{%- else -%} {{ page.author }} {%- endif -%}</p>
+{%- if page.author_note -%}<p class="article-author-note">{{ page.author_note }}</p>{%- endif -%}
 {%- endif -%}
 
 {{ content }}

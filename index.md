@@ -29,7 +29,7 @@ classes: index-page
             <th>Name</th>
             <th data-dt-order="disable" data-orderable="false">Badges</th>
             <th class="col-wide">Area</th>
-            <th class="col-wide">Tags</th>
+            <th data-hide-column="true">Tags</th>
             <th data-hide-column="true">Description</th>
         </tr>
     </thead>
@@ -50,6 +50,7 @@ classes: index-page
             {%- assign successor = p.related | where: "relation", "superseded by" | first -%}
             {%- if p.accessible == false -%}{%- assign status = "offline" -%}
             {%- elsif successor -%}{%- assign status = "superseded" -%}
+            {%- elsif p.access contains "book" -%}{%- assign status = "print" -%}
             {%- elsif p.end_date -%}{%- assign status = "static" -%}
             {%- else -%}{%- assign status = "active" -%}{%- endif -%}
             {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
@@ -67,7 +68,11 @@ classes: index-page
                     {%- else -%}
                     <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
+                        {%- if p.access contains "book" %}
+                        <i class="fas fa-book-open" title="Printed book: links to a catalogue record" aria-hidden="true"></i><span class="sr-only"> (printed book)</span>
+                        {%- else %}
                         <i class="fas fa-external-link-alt"></i>
+                        {%- endif %}
                     </a>
                     {%- endif -%}
                     {%- if p.kind and p.kind != "dataset" %} <span class="kind-badge">{{ p.kind }}</span>{% endif -%}
@@ -84,15 +89,22 @@ classes: index-page
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
                     {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
                     {%- for c in p.companion_papers -%}
-                        {%- assign head = c | slice: 0, 3 -%}
-                        {%- if head == "10." -%}
-                            {%- assign key = "doi:" | append: c | downcase -%}{%- assign href = "https://doi.org/" | append: c -%}{%- assign fallback = "DOI" -%}
-                        {%- else -%}
-                            {%- assign key = "arxiv:" | append: c -%}{%- assign href = "https://arxiv.org/abs/" | append: c -%}{%- assign fallback = "arXiv" -%}
-                        {%- endif -%}
-                        {%- assign ref = site.data.ref_labels[key] -%}
+                        {%- capture href -%}{% include ref_link.html c=c %}{%- endcapture -%}
                         {%- unless forloop.first %}, {% endunless -%}
-                        <a href="{{ href }}" target="_blank"{% if ref %} title="{{ ref.cite | escape }}"{% endif %}>{{ ref.label | default: fallback }}</a>
+                        {%- if c.title -%}
+                            {%- assign people = c.authors | default: c.editors -%}
+                            {%- assign shown = people.size -%}
+                            {%- if people.size > 4 or c['et-al'] -%}{%- assign shown = 3 -%}{%- endif -%}
+                            {%- capture tip -%}
+                                {%- for n in people limit: shown -%}{% unless forloop.first %}, {% endunless %}{% if n.name %}{{ n.name }}{% else %}{{ n['given-names'] }} {{ n['name-particle'] }} {{ n['family-names'] }}{% endif %}{%- endfor -%}
+                                {%- if shown < people.size or c['et-al'] %} et al{% endif %}. {{ c.title }}{% if c.year %}. {{ c.year }}{% endif -%}
+                            {%- endcapture -%}
+                            {%- if c.doi -%}{%- assign key = "doi:" | append: c.doi | downcase -%}{%- elsif c.arxiv -%}{%- assign key = "arxiv:" | append: c.arxiv -%}{%- else -%}{%- assign key = "url:" | append: c.url -%}{%- endif -%}
+                            <a href="{{ href }}" target="_blank" title="{{ tip | normalize_whitespace | escape }}">{{ site.data.ref_labels[key] | default: "ref" }}</a>
+                        {%- else -%}
+                            {%- assign head = c | slice: 0, 3 -%}
+                            <a href="{{ href }}" target="_blank">{% if head == "10." %}DOI{% else %}arXiv{% endif %}</a>
+                        {%- endif -%}
                     {%- endfor -%}
                     ]</span>
                     {%- endif %}
@@ -115,15 +127,7 @@ classes: index-page
                        </ul>
                     {%- endif -%}
                 </td>
-                <td class="col-wide">
-                    {%- if p.tags -%}
-                        <ul class="tag-list">
-                        {%- for t in p.tags -%}
-                            <li>{{ t }}</li>
-                        {%- endfor -%}
-                        </ul>
-                    {%- endif %}
-                </td>
+                <td>{{ p.tags | join: " | " | escape }}</td>
                 <td>
                   {{ desc }}
                 </td>

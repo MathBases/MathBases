@@ -1,0 +1,7 @@
+{%- comment -%} Where a companion paper (include.c) lives: a record's doi, arXiv id or url, or a bare identifier. {%- endcomment -%}
+{%- if include.c.title -%}
+  {%- if include.c.doi -%}https://doi.org/{{ include.c.doi }}{%- elsif include.c.arxiv -%}https://arxiv.org/abs/{{ include.c.arxiv }}{%- else -%}{{ include.c.url }}{%- endif -%}
+{%- else -%}
+  {%- assign rl_head = include.c | slice: 0, 3 -%}
+  {%- if rl_head == "10." -%}https://doi.org/{{ include.c }}{%- else -%}https://arxiv.org/abs/{{ include.c }}{%- endif -%}
+{%- endif -%}

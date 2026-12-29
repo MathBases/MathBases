@@ -11,6 +11,9 @@
     var byKey = {};
     defs.badges.forEach(function (b) { byKey[b.key] = b; });
 
+    function tiers(b) { return b.tiers || defs.levels; }
+    function labels(b) { return b.tier_labels || tiers(b); }
+
     function el(tag, cls, text) {
         var node = document.createElement(tag);
         if (cls) { node.className = cls; }
@@ -24,7 +27,7 @@
         tokens.split(/\s+/).forEach(function (token) {
             if (byKey[token]) { levels[token] = 1; return; }
             var key = token.slice(0, -1), level = Number(token.slice(-1));
-            if (byKey[key] && level >= 1 && level <= defs.levels.length) { levels[key] = level; }
+            if (byKey[key] && level >= 1 && level <= tiers(byKey[key]).length) { levels[key] = level; }
         });
         return levels;
     }
@@ -36,14 +39,20 @@
             var row = el('span', 'bgrid-row');
             defs.badges.slice(start, start + n).forEach(function (b) {
                 var level = levels[b.key] || 0;
+                if (!level && b.hide_when_absent) {
+                    var slot = el('span', 'bmedal bslot--hidden');
+                    slot.setAttribute('aria-hidden', 'true');
+                    row.appendChild(slot);
+                    return;
+                }
                 var a = el('a', 'bmedal' + (level ? '' : ' bmedal--none'));
                 a.href = '/badges#' + b.key;
                 a.dataset.key = b.key;
                 a.dataset.level = level;
-                a.setAttribute('aria-label', b.name + ', ' + (level ? defs.levels[level - 1] : 'not recorded'));
+                a.setAttribute('aria-label', b.name + ', ' + (level ? labels(b)[level - 1] : 'not recorded'));
                 var svg = document.createElementNS(SVG_NS, 'svg');
                 svg.setAttribute('class', 'mb-badge');
-                svg.dataset.state = level ? defs.levels[level - 1] : 'not-recorded';
+                svg.dataset.state = level ? tiers(b)[level - 1] : 'not-recorded';
                 svg.dataset.master = 'small';
                 svg.setAttribute('viewBox', '0 0 32 32');
                 svg.setAttribute('aria-hidden', 'true');
@@ -69,8 +78,9 @@
         var b = byKey[medal.dataset.key], level = Number(medal.dataset.level);
         var head = el('p', 'bcap-head');
         head.appendChild(el('strong', null, b.name));
-        head.appendChild(el('span', 'bcap-tier' + (level ? ' bcap-tier--' + defs.levels[level - 1] : ''),
-            level ? defs.levels[level - 1] : 'not recorded'));
+        var tier = level ? tiers(b)[level - 1] : null;
+        head.appendChild(el('span', 'bcap-tier' + (tier ? ' bcap-tier--' + tier : ''),
+            tier ? labels(b)[level - 1] : 'not recorded'));
         caption.appendChild(head);
         if (!level) {
             caption.appendChild(el('p', 'bcap-desc', b.description.replace(/`/g, '')));
@@ -97,7 +107,7 @@
         function measure() {
             var tallest = 0;
             caption.style.minHeight = '';
-            host.querySelectorAll('.bmedal').forEach(function (medal) {
+            host.querySelectorAll('a.bmedal').forEach(function (medal) {
                 describe(caption, medal);
                 tallest = Math.max(tallest, caption.offsetHeight);
             });
@@ -131,7 +141,7 @@
     }
 
     function medals() {
-        return panel ? Array.prototype.slice.call(panel.querySelectorAll('.bmedal')) : [];
+        return panel ? Array.prototype.slice.call(panel.querySelectorAll('a.bmedal')) : [];
     }
 
     // The panel sits at the end of <body>, so Tab past either end of the
@@ -210,7 +220,7 @@
         open(button, true);
         // detail is 0 for a click made with Enter or Space.
         if (e.detail === 0) {
-            var held = panel.querySelector('.bmedal:not(.bmedal--none)') || panel.querySelector('.bmedal');
+            var held = panel.querySelector('a.bmedal:not(.bmedal--none)') || panel.querySelector('a.bmedal');
             held.focus({ preventScroll: true });
         }
     });

@@ -19,11 +19,15 @@
   {%- if owned contains k2 -%}{%- assign level = 2 -%}{%- endif -%}
   {%- if owned contains k3 -%}{%- assign level = 3 -%}{%- endif -%}
   {%- assign i = level | minus: 1 -%}
-  {%- assign tier = site.data.badges.levels[i] -%}
-  {%- if include.mode == "mini" -%}
+  {%- assign tiers = b.tiers | default: site.data.badges.levels -%}
+  {%- assign tier = tiers[i] -%}
+  {%- assign labels = b.tier_labels | default: tiers -%}
+  {%- if level == 0 and b.hide_when_absent -%}
+    <span class="{% if include.mode == "mini" %}bhex{% else %}bmedal{% endif %} bslot--hidden" aria-hidden="true"></span>
+  {%- elsif include.mode == "mini" -%}
     <span class="bhex{% if level > 0 %} bhex--{{ tier }}{% endif %}"></span>
   {%- else -%}
-    {%- if level > 0 -%}{%- assign state = tier -%}{%- assign state_label = tier -%}
+    {%- if level > 0 -%}{%- assign state = tier -%}{%- assign state_label = labels[i] -%}
     {%- else -%}{%- assign state = "not-recorded" -%}{%- assign state_label = "not recorded" -%}{%- endif -%}
     <a class="bmedal{% if level == 0 %} bmedal--none{% endif %}" href="/badges#{{ b.key }}" data-key="{{ b.key }}" data-level="{{ level }}" aria-label="{{ b.name }}, {{ state_label }}">{% include badge-icon.html key=b.key state=state master=include.master %}</a>
   {%- endif -%}

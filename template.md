@@ -1,7 +1,7 @@
 ---
 # Fill in the content below, move into _databases folder
 id: my-favorite-database # REQUIRED, SAME AS FILE NAME
-location: "https://my-favorite-database.org" # REQUIRED, a URL (put an ISBN, ISSN, etc. under references)
+location: "https://my-favorite-database.org" # REQUIRED, a URL, or for a printed book its ISBN without hyphens, as in "ISBN:9780198557876"
 title: "My Favorite Dataβase" # REQUIRED, the display name
 ascii_name: "My Favorite Database" # REQUIRED IFF title contains a non-standard character
 area: # REQUIRED, see _data/areas.yml for a list of valid areas
@@ -13,7 +13,7 @@ kind: dataset # OPTIONAL, one of dataset, collection, record table, knowledge ba
 compiled_by: computed # ENCOURAGED, computed, curated or community (may be a list); see _data/facets.yml
 audience: # OPTIONAL, any of research, education, recreational (defaults to research)
   - research
-access: # OPTIONAL, any of search, download, API, PDF, book (a printed book, with location a catalogue record); search is also inferred from `searchable`, download from the `downloadable2` and `downloadable3` badges
+access: # OPTIONAL, any of search, download, API, PDF, book (a printed book, with its ISBN as location); search is also inferred from `searchable`, download from the `downloadable2` and `downloadable3` badges
   - download
 software: # OPTIONAL, systems the data ships with or loads into (GAP, Magma, SageMath, ...); see _data/facets.yml
   - GAP

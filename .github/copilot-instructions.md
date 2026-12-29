@@ -117,7 +117,7 @@ bundle install
 
 Every database entry requires these fields in YAML frontmatter:
 - `id`: Unique identifier (becomes the URL slug)
-- `location`: Website or primary access URL
+- `location`: Website or primary access URL; for a printed book, its ISBN, as in `"ISBN:9780198557876"`
 - `title`: Display name of the database
 - `area`: List of mathematical areas (must match `_data/areas.yml`)
 

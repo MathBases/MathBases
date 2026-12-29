@@ -66,7 +66,7 @@ classes: index-page
                     {%- if p.accessible != null and p.accessible == false -%}
                     <span class="entry-title"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
+                    <a class="entry-title" href="{% include location-url.html location=p.location %}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
                         {%- if p.access contains "book" %}
                         <i class="fas fa-book-open" title="Printed book: links to a catalogue record" aria-hidden="true"></i><span class="sr-only"> (printed book)</span>

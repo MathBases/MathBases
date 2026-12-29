@@ -7,7 +7,7 @@ authors:
   name: David Manolopoulos
   orcid: "https://orcid.org/0000-0002-7111-0763"
 id: fullerenes
-location: https://openlibrary.org/books/OL1098372M
+location: "ISBN:9780198557876"
 end_date: 1995
 date_added: 2023-12-06
 last_checked: 2026-12-18
@@ -23,8 +23,6 @@ citation:
     publisher: "Clarendon Press"
     year: 1995
     isbn: 978-0-19-855787-6
-references:
-- isbn: 9780198557876
 title: An atlas of fullerenes
 area:
 - metric geometry

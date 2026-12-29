@@ -3,7 +3,7 @@ authors:
 - name: Ronald Read
 - name: Robin Wilson
 id: atlas-graphs
-location: https://zbmath.org/?q=an%3A1080.05001
+location: "ISBN:0198526504"
 num_objects: 10000
 citation:
   - key: read2005atlas
@@ -18,8 +18,8 @@ citation:
     year: 2005
     isbn: 978-0-19-852650-6
 references:
-- isbn: 0198526504
 - doi: 10.1093/oso/9780198532897.001.0001
+- url: "https://zbmath.org/?q=an%3A1080.05001"
 area:
 - combinatorics
 compiled_by: computed

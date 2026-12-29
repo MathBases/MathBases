@@ -14,6 +14,7 @@ class DatabaseEntryValidator
   ID_RE = /\A[a-z0-9-]+\z/
   REQUIRED_FIELDS = %w[id location title area].freeze
   STRING_FIELDS = %w[id location title].freeze
+  ISBN_LOCATION_RE = /\AISBN:(\d{9}[\dX]|97[89]\d{10})\z/
   REMOVED_FIELDS = { 'parent_dataset' => 'part of', 'superseded_by' => 'superseded by' }.freeze
   URL_RE = %r{\Ahttps?://\S+\z}
   ARXIV_RE = %r{\A(\d{4}\.\d{4,5}|[a-z-]+(\.[A-Z]{2})?/\d{7})(v[1-9]\d*)?\z}
@@ -129,6 +130,7 @@ class DatabaseEntryValidator
     check_duplicate_keys(filename, frontmatter_text)
     check_required_fields(filename, fm)
     check_string_fields(filename, fm)
+    check_location(filename, fm)
     check_id(filename, fm)
     check_area(filename, fm)
     check_facets(filename, fm)
@@ -178,6 +180,27 @@ class DatabaseEntryValidator
 
       @errors << "#{filename}: '#{field}' must be a string (quote it if it looks like a number, boolean or date)"
     end
+  end
+
+  # A printed book has its ISBN as location; the site links it to a library catalogue.
+  def check_location(filename, fm)
+    location = fm['location']
+    return unless location.is_a?(String) && location.match?(/\Aisbn/i)
+
+    isbn = location[ISBN_LOCATION_RE, 1]
+    unless isbn && isbn_checksum?(isbn)
+      @errors << "#{filename}: 'location' '#{location}' must be `ISBN:` and a valid ISBN-10 or ISBN-13, " \
+                 'without hyphens or spaces, as in ISBN:9780198557876'
+    end
+    return if Array(fm['access']).include?('book')
+
+    @errors << "#{filename}: an ISBN as 'location' needs 'access: [book]'"
+  end
+
+  def isbn_checksum?(isbn)
+    digits = isbn.chars.map { |c| c == 'X' ? 10 : c.to_i }
+    weights = digits.size == 10 ? 10.downto(1).to_a : Array.new(13) { |i| i.even? ? 1 : 3 }
+    (digits.zip(weights).sum { |d, w| d * w } % (digits.size == 10 ? 11 : 10)).zero?
   end
 
   def check_id(filename, fm)
@@ -592,7 +615,7 @@ class DatabaseEntryValidator
     end
   end
 
-  # Without a citation, the page cites the entry's location as a website, which for a book is a catalogue record.
+  # Without a citation, the page cites the entry's location as a website, which a printed book does not have.
   def check_book_citation(filename, fm)
     return unless Array(fm['access']).include?('book')
     return if fm['citation'].is_a?(Array) && fm['citation'].grep(Hash).any? { |c| c['type'] == 'book' }

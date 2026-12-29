@@ -28,7 +28,7 @@ companion_papers:
         given-names: Adalbert
       - family-names: Laue
         given-names: Reinhard
-    title: "Systematic Construction of q-Analogs of t?(v,k,?)-Designs"
+    title: "Systematic Construction of q-Analogs of $t$-$(v,k,\\lambda)$-Designs"
     year: 2005
     journal: "Designs, Codes and Cryptography"
     volume: 34

@@ -62,7 +62,7 @@ companion_papers:
     authors:
       - family-names: Pinch
         given-names: Richard G. E.
-    title: "The Pseudoprimes up to 1013"
+    title: "The Pseudoprimes up to $10^{13}$"
     year: 2000
     collection-title: "Algorithmic Number Theory"
     start: 459

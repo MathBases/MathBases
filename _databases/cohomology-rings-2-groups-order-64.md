@@ -34,11 +34,11 @@ companion_papers:
         given-names: Jon F.
       - family-names: Townsley
         given-names: Lisa
-      - family-names: Valeri-Elizondo
+      - family-names: Valero-Elizondo
         given-names: Luis
       - family-names: Zhang
         given-names: Mucheng
-    title: "Cohomology Rings of Finite Groups"
+    title: "Cohomology Rings of Finite Groups: With an Appendix: Calculations of Cohomology Rings of Groups of Order Dividing 64"
     year: 2003
     publisher: "Springer Netherlands"
     isbn: "9789048163854"

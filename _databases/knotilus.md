@@ -25,13 +25,13 @@ companion_papers:
   - key: rankin2004enumerating
     type: article
     authors:
-      - family-names: RANKIN
-        given-names: STUART
-      - family-names: FLINT
-        given-names: ORTHO
-      - family-names: SCHERMANN
-        given-names: JOHN
-    title: "ENUMERATING THE PRIME ALTERNATING KNOTS, PART I"
+      - family-names: Rankin
+        given-names: Stuart
+      - family-names: Flint
+        given-names: Ortho
+      - family-names: Schermann
+        given-names: John
+    title: "Enumerating the Prime Alternating Knots, Part I"
     year: 2004
     journal: "Journal of Knot Theory and Its Ramifications"
     volume: 13
@@ -42,13 +42,13 @@ companion_papers:
   - key: rankin2004enumeratingb
     type: article
     authors:
-      - family-names: RANKIN
-        given-names: STUART
-      - family-names: FLINT
-        given-names: ORTHO
-      - family-names: SCHERMANN
-        given-names: JOHN
-    title: "ENUMERATING THE PRIME ALTERNATING KNOTS, PART II"
+      - family-names: Rankin
+        given-names: Stuart
+      - family-names: Flint
+        given-names: Ortho
+      - family-names: Schermann
+        given-names: John
+    title: "Enumerating the Prime Alternating Knots, Part II"
     year: 2004
     journal: "Journal of Knot Theory and Its Ramifications"
     volume: 13
@@ -59,11 +59,11 @@ companion_papers:
   - key: rankin2004enumeratingc
     type: article
     authors:
-      - family-names: RANKIN
-        given-names: STUART
-      - family-names: FLINT
-        given-names: ORTHO
-    title: "ENUMERATING THE PRIME ALTERNATING LINKS"
+      - family-names: Rankin
+        given-names: Stuart
+      - family-names: Flint
+        given-names: Ortho
+    title: "Enumerating the Prime Alternating Links"
     year: 2004
     journal: "Journal of Knot Theory and Its Ramifications"
     volume: 13

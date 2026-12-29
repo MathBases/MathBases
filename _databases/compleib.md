@@ -32,14 +32,14 @@ authors:
   - name: Friedemann Leibfritz
     homepage: "http://www.friedemann-leibfritz.de/"
 companion_papers:
-  - key: leibfritz20073
+  - key: leibfritz2007numerical
     type: conference-paper
     authors:
       - family-names: Leibfritz
         given-names: Friedemann
       - family-names: Volkwein
         given-names: Stefan
-    title: "3. Numerical Feedback Controller Design for PDE Systems Using Model Reduction: Techniques and Case Studies"
+    title: "Numerical Feedback Controller Design for PDE Systems Using Model Reduction: Techniques and Case Studies"
     year: 2007
     collection-title: "Real-Time PDE-Constrained Optimization"
     start: 53

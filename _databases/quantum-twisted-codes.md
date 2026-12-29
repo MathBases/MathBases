@@ -31,7 +31,7 @@ companion_papers:
     type: article
     authors:
       - family-names: Bierbrauer
-        given-names: "J�rgen"
+        given-names: Jürgen
       - family-names: Edel
         given-names: Yves
     title: "Quantum twisted codes"

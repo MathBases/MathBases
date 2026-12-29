@@ -53,7 +53,7 @@ companion_papers:
         given-names: Christian
       - family-names: Tisseur
         given-names: Françoise
-    title: "NLEVP"
+    title: "NLEVP: A Collection of Nonlinear Eigenvalue Problems"
     year: 2013
     journal: "ACM Transactions on Mathematical Software"
     volume: 39

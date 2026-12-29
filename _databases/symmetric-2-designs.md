@@ -39,11 +39,11 @@ companion_papers:
     start: 257
     end: 266
     doi: "10.1016/S0012-365X(98)00205-2"
-  - key: pavevi1999symmetric
+  - key: pavcevic1999symmetricb
     type: article
     authors:
-      - family-names: "Pav?evi?"
-        given-names: Mario -O.
+      - family-names: Pavčević
+        given-names: Mario-Osvin
       - family-names: Spence
         given-names: Edward
     title: "Some new symmetric designs"

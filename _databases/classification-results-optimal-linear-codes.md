@@ -62,7 +62,7 @@ companion_papers:
         given-names: T.
       - family-names: Fukui
         given-names: M.
-    title: "Optimal linear codes of dimension 4 over F/sub 5/"
+    title: "Optimal linear codes of dimension 4 over $\\mathbb{F}_5$"
     year: 1997
     journal: "IEEE Transactions on Information Theory"
     volume: 43

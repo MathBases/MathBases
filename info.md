@@ -12,6 +12,6 @@ The site supersedes <a href="https://mathdb.mathhub.info/">MathDB</a>, and we we
 
 The MathBases project is part of the [code4math](https://code4math.org) community.
 
-Content on this site is licensed under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license, though individual databases have their own licenses.
+Content on this site is licensed under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license, though individual databases have their own licenses.  Text that an entry quotes or copies from the site of the database it describes is not covered by this license: it stays under that site's terms, and the entry says where it comes from.
 
 The MathBases logo is based on a design by [Amy Feaver](https://www.grace.edu/staff/amy-feaver-ph-d/).

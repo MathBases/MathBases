@@ -1,5 +1,7 @@
 ---
 id: findstat
+redirect_from:
+  - /dataset/findstat
 location: https://www.findstat.org/
 authors:
 - name: The FindStat collaboration

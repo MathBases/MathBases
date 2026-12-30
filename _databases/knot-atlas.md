@@ -1,5 +1,8 @@
 ---
 id: knot-atlas
+redirect_from:
+  - /d/knot_atlas
+  - /dataset/knot-atlas
 location: https://katlas.org/wiki/Main_Page
 authors:
 - name: Kim Morrison

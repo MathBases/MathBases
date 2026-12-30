@@ -97,13 +97,20 @@ The version is the `v1` in the path, repeated as `version` in each response.
 
 Within a version, these changes can happen at any deployment without notice:
 
-- records are added, removed or corrected, and an `id` changes when an entry is renamed;
+- records are added or corrected;
 - a field is added to the records or to the envelope;
 - a value is added to a controlled vocabulary (a new `area`, `kind`, `format`, license
   identifier or badge), or a new key appears in `references`.
 
 So ignore fields you do not know and do not fail on a vocabulary value you have not seen.
 `schema.json` allows unknown properties for the same reason.
+
+An `id` is permanent ([policies](/policies)): it stays the same when the title or `location`
+changes, it is never given to a different dataset, and records are not removed (a dataset that
+goes offline keeps its record with `status` `offline`). The exception is an id that has to be
+corrected, or two records for one dataset that are merged. The retired id then disappears from
+`databases.json`, its page `/d/<old-id>` redirects to the surviving one, and
+<https://mathbases.org/redirects.json> maps each retired page address to the current one.
 
 Within a version, these do not happen: a field is removed or renamed, its type or meaning
 changes, a field that is never `null` becomes nullable, a `status` value is added, or a URL in

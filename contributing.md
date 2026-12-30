@@ -3,7 +3,7 @@ layout: plain
 ---
 <h1 class="smallcaps">Improving Mathbases</h1>
 
-We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  By contributing, you license your own contribution under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file).  Text quoted or copied from a database's site stays under that site's terms and is not covered by this license.
+We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  By contributing, you license your own contribution under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file), and contributions of code under the [MIT](https://github.com/MathBases/MathBases/blob/main/LICENSE-CODE) license.  Text quoted or copied from a database's site stays under that site's terms and is not covered by this license.
 
 ## Adding databases to the index
 
@@ -49,7 +49,7 @@ If you know of a conference or workshop focused on mathematical databases, pleas
 
 ## Working with an AI agent
 
-If you are using an AI agent to prepare a contribution, read [Working with AI agents](/agents/), which says what agents do well here, what to keep for yourself and what to check.  Point the agent at the guide for the task: <a href="/agents/add-dataset.md">adding a dataset</a>, <a href="/agents/badges.md">evaluating badges</a> or <a href="/agents/create.md">helping to create a database</a>.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and say in the pull request that an agent drafted it.
+If you are using an AI agent to prepare a contribution, read [Working with AI agents](/agents/), which says what agents do well here, what to keep for yourself and what to check.  Point the agent at the guide for the task: <a href="/agents/add-dataset.md">adding a dataset</a>, <a href="/agents/badges.md">evaluating badges</a> or <a href="/agents/create.md">helping to create a database</a>.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and follow the [submission standards](policies#submissions), which ask you to say in the pull request which model you used and for what.
 
 ## Validation
 

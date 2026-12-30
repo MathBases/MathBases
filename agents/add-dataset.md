@@ -88,7 +88,7 @@ Copy `template.md` to `_databases/<id>.md` and fill it in.
 | Field | Notes |
 | --- | --- |
 | `id` | As above |
-| `location` | One `http(s)` URL, quoted. For a resource that has gone offline, its last address, with `accessible: false`. For a printed book, a catalogue record, with `access: book`, the ISBN under `references`, and a `citation` item of `type: book` |
+| `location` | One `http(s)` URL, quoted. For a resource that has gone offline, its last address, with `accessible: false`. For a printed book, its ISBN without hyphens, as in `"ISBN:9780198557876"`, with `access: book` and a `citation` item of `type: book` |
 | `title` | Display name, quoted |
 | `area` | A list, even for one value, from `_data/areas.yml` |
 

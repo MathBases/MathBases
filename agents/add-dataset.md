@@ -13,14 +13,22 @@ wrong one.
 
 ## 1. Decide whether to proceed
 
-Check scope against `policies.md`:
+Check scope against `policies.md`, and for a borderline case against the worked decisions in
+`SCOPE.md`:
 
-- The data must be publicly available.
+- The data must be publicly available, or have been. A dataset that is no longer online may be
+  added for its historical interest, with `accessible: false` and an archived copy under
+  `mirrors` when one exists. Look for a copy before settling for none.
 - It must be mathematical (rule of thumb: the topic would be `math.*` on arXiv).
-- The core of the index is datasets: tables or enumerations of mathematical objects. Collections
-  of datasets, record tables, knowledge bases, galleries and tools are also accepted when they
-  are organized as structured entries. Expository texts, preprint servers and formal libraries
-  are out of scope.
+- The core of the index is datasets: examples of concrete mathematical objects, or facts computed
+  about them. Related resources are accepted when they are organized around concrete objects:
+  collections of datasets, tables of records, catalogues of formulas, solutions or methods for a
+  class of objects, galleries of examples, and tools that enumerate, generate, verify or look up
+  a specific class of objects.
+- Mathematical writing is out of scope however it is organized: encyclopedias and wikis of
+  concepts or results, formal libraries, papers and bibliographies, problem sets, lists of open
+  questions, and corpora of text. A list of open cases is in scope when each case is a concrete
+  object.
 
 Check for an existing entry. Titles vary, so search by the host name of the URL as well as by
 words from the title:
@@ -45,7 +53,8 @@ for that purpose.
 
 ## 2. Collect the facts
 
-Open the `location` URL and confirm that it loads and holds the data. Then look for each of the
+Open the `location` URL and confirm that it loads and holds the data; for a resource that has
+gone offline, confirm instead what an archived copy shows. Then look for each of the
 following and note where you found it, since the pull request should say.
 
 | Field | Where to look |
@@ -78,7 +87,7 @@ Copy `template.md` to `_databases/<id>.md` and fill it in.
 | Field | Notes |
 | --- | --- |
 | `id` | As above |
-| `location` | One `http(s)` URL, quoted. For a printed book, a catalogue record, with `access: book` and the ISBN under `references` |
+| `location` | One `http(s)` URL, quoted. For a resource that has gone offline, its last address, with `accessible: false`. For a printed book, a catalogue record, with `access: book`, the ISBN under `references`, and a `citation` item of `type: book` |
 | `title` | Display name, quoted |
 | `area` | A list, even for one value, from `_data/areas.yml` |
 
@@ -88,7 +97,7 @@ Copy `template.md` to `_databases/<id>.md` and fill it in.
 
 | Field | Shape | Notes |
 | --- | --- | --- |
-| `kind` | single value | Defaults to `dataset`. Choose by what an entry of the resource *is*: an object (`dataset`), a concept or result (`knowledge base`), a record (`record table`), and so on |
+| `kind` | single value | Defaults to `dataset`. Choose by what an entry of the resource *is*: an object (`dataset`), a fact catalogued for a class of objects, such as a formula, solution or method (`knowledge base`), a best known value or open case (`record table`), and so on; the values are defined in `_data/facets.yml`. A resource whose entries are concepts or results in general is mathematical writing and is out of scope |
 | `compiled_by` | value or list | `computed`, `curated`, `community`. Encouraged |
 | `audience` | list | Defaults to `research` |
 | `access` | list | `search`, `download`, `API`, `PDF`, `book` (a printed book). `search` is also inferred from `searchable: true`, and `download` from the `downloadable2` and `downloadable3` badges |
@@ -125,7 +134,7 @@ the variant for it.
 | `related` | List of `{id, relation}`. `id` must be an existing entry. The relation reads from this entry to the other: "this entry is `part of` lmfdb" |
 | `doi` | The data's own DOI (Zenodo, Dryad), bare, preferably the one that resolves to the latest version. A paper's DOI does not go here |
 | `version`, `version_date`, `changelog` | The current release as the maintainers label it (quoted), when it came out, and the URL of the release notes |
-| `citation` | What the maintainers ask users to cite: a list of records with `CITATION.cff`'s field names (`key`, `type`, `authors`, `title`, `year`, ...), as laid out in `template.md`. Required with the `citable` badge; `citable2` and `citable3` need a `data`, `database` or `software` item with a `doi`. Copy the fields from the site's own citation; do not compose one |
+| `citation` | What the maintainers ask users to cite: a list of records with `CITATION.cff`'s field names (`key`, `type`, `authors`, `title`, `year`, ...), as laid out in `template.md`. Required with the `citable` badge, and with `access: book`, which needs an item of `type: book` whether or not a badge is claimed; `citable2` and `citable3` need a `data`, `database` or `software` item with a `doi`. Copy the fields from the site's own citation; do not compose one |
 | `companion_papers` | Papers the data was produced for. Each is a record like a `citation` item with a `doi`, `arxiv` or `url`, or just a **quoted** arXiv identifier or DOI (unquoted, `2611.26727` is read as a number), which a workflow expands into a record after the merge |
 | `references` | List of mappings, one per work, keyed by `url`, `doi`, `arxiv`, `mr`, `paper`, `issn`, `isbn` or `other`. One key is usual; add a second when it identifies the same work, such as `paper` (the citation in words) with `doi` |
 | `authors` | List of mappings, each with `name`; optional `homepage`, `email`, `orcid`. Omit for large collaborations |
@@ -242,8 +251,9 @@ This also needs the human's agreement first.
 
 ## Checklist
 
-- [ ] In scope, public, and not already listed
-- [ ] `location` loads today
+- [ ] In scope (organized around concrete objects, not mathematical writing), public now or formerly, and not already listed
+- [ ] `location` loads today, or the entry has `accessible: false` and any archived copy under `mirrors`
+- [ ] A printed book has `access: book` and a `citation` of `type: book`
 - [ ] File is `_databases/<id>.md` and `id` matches the file name
 - [ ] Every value traces to a source; nothing left from the template
 - [ ] `license` is stated by the source, or `none` if you looked and found no terms

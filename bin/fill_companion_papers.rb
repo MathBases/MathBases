@@ -8,10 +8,13 @@
 #
 # A work that another entry already spells out (under `citation` or
 # `companion_papers`) is copied from there; otherwise its metadata comes from
-# doi.org as CSL JSON, arXiv ids through their DataCite DOIs. A paper whose
+# Crossref, many DOIs to a request, or from doi.org as CSL JSON for the DOIs that
+# Crossref does not have, arXiv ids through their DataCite DOIs. A paper whose
 # metadata cannot be fetched or does not make a valid record stays a bare
-# identifier, for a person to fill in. After a merge into main,
-# .github/workflows/companion-papers.yml runs this and opens a PR with the result.
+# identifier, for a person to fill in. Names given in capitals get normal case;
+# each such change is a line on standard output. After a merge into main,
+# .github/workflows/companion-papers.yml runs this and opens a PR with the result,
+# described by bin/check_companion_papers.rb.
 
 require 'yaml'
 require 'json'
@@ -28,9 +31,10 @@ module CompanionPapers
                    publisher isbn issn version doi arxiv url notes].freeze
   PERSON_ORDER = %w[name family-names given-names name-particle name-suffix].freeze
   TYPES = {
-    'journal-article' => 'article', 'article' => 'article', 'article-journal' => 'article',
+    'journal-article' => 'article', 'article' => 'article', 'article-journal' => 'article', 'posted-content' => 'article',
     'proceedings-article' => 'conference-paper', 'paper-conference' => 'conference-paper',
-    'book-chapter' => 'conference-paper', 'chapter' => 'conference-paper',
+    'book-chapter' => 'conference-paper', 'chapter' => 'conference-paper', 'book-section' => 'conference-paper',
+    'book-part' => 'conference-paper',
     'book' => 'book', 'monograph' => 'book', 'edited-book' => 'book', 'reference-book' => 'book',
     'report' => 'report', 'dissertation' => 'thesis', 'thesis' => 'thesis',
     'dataset' => 'data', 'software' => 'software'
@@ -43,6 +47,10 @@ module CompanionPapers
               'c' => "\u0327", 'k' => "\u0328" }.freeze
   LETTERS = { 'o' => 'ø', 'O' => 'Ø', 'l' => 'ł', 'L' => 'Ł', 'ss' => 'ß', 'ae' => 'æ', 'AE' => 'Æ',
               'oe' => 'œ', 'OE' => 'Œ', 'aa' => 'å', 'AA' => 'Å', 'i' => 'ı' }.freeze
+
+  # DOIs in one request to Crossref; more would make the URL too long.
+  BATCH = 50
+  CASE_NOTE = 'Case changed: '
 
   class RecordError < StandardError; end
 
@@ -69,14 +77,31 @@ module CompanionPapers
     fetch_json(URI("https://doi.org/#{doi_path(doi)}"), 'application/vnd.citationstyles.csl+json')
   end
 
-  # doi.org's CSL gives a Crossref chapter only its series ("Lecture Notes in Computer
-  # Science"); Crossref's own record lists the series and then the book.
-  def with_book_title(id, c)
-    return c unless c.is_a?(Hash) && c['source'] == 'Crossref' && TYPES[c['type'].to_s] == 'conference-paper'
+  # Crossref's records for those of the `dois` that it has, by DOI in lower case, and
+  # the DOIs it gave no answer for. A chapter's record lists the series ("Lecture
+  # Notes in Computer Science") and then the book; doi.org's CSL has only the series.
+  def crossref(dois)
+    found = {}
+    unanswered = []
+    # A comma separates the filters of a request, so a DOI with one goes alone.
+    single, plain = dois.partition { |doi| doi.include?(',') }
+    (plain.each_slice(BATCH).to_a + single.map { |doi| [doi] }).each do |ids|
+      crossref_items(ids).each { |c| found[c['DOI'].downcase] = c }
+    rescue RecordError => e
+      warn "fill_companion_papers: Crossref: #{e.message}" unless ids.size == 1
+    rescue StandardError => e
+      warn "fill_companion_papers: Crossref: #{e.message}"
+      unanswered.concat(ids)
+    end
+    [found, unanswered]
+  end
 
-    titles = Array(fetch_json(URI("https://api.crossref.org/works/#{doi_path(id)}"), 'application/json')
-                     .dig('message', 'container-title'))
-    titles.empty? ? c : c.merge('container-title' => titles.last)
+  def crossref_items(ids)
+    base = 'https://api.crossref.org/works'
+    return [fetch_json(URI("#{base}/#{doi_path(ids[0])}"), 'application/json')['message']] if ids[0].include?(',')
+
+    query = URI.encode_www_form(filter: ids.map { |doi| "doi:#{doi}" }.join(','), rows: ids.size)
+    fetch_json(URI("#{base}?#{query}"), 'application/json').dig('message', 'items')
   end
 
   def fetch_json(uri, accept)
@@ -94,12 +119,16 @@ module CompanionPapers
           raise RecordError, "unreadable metadata: #{e.message}"
         end
       end
+      if res.is_a?(Net::HTTPTooManyRequests)
+        sleep res['retry-after'].to_i.clamp(5, 30)
+        next
+      end
       raise RecordError, "HTTP #{res.code}" if res.is_a?(Net::HTTPClientError)
       raise "HTTP #{res.code}" unless res.is_a?(Net::HTTPRedirection)
 
       uri = URI.join(uri.to_s, res['location'])
     end
-    raise 'too many redirects'
+    raise 'too many redirects or refusals'
   end
 
   # Plain Unicode with math between dollars, as validate.rb asks: markup and
@@ -127,15 +156,52 @@ module CompanionPapers
     end.join.gsub(/\s+/, ' ').strip
   end
 
-  def person(a)
-    unless a['family']
-      literal = clean(a['literal'] || a['name'])
-      # Registries sometimes give a person as one "Family, Given" string.
-      family, given = literal.split(', ')
-      return { 'name' => literal } unless given && literal.count(',') == 1
+  # Registries sometimes give a person as one "Family, Given" string.
+  def split_name(a)
+    return a if a['family']
 
-      a = { 'family' => family, 'given' => given }
+    literal = clean(a['literal'] || a['name'])
+    family, given = literal.split(', ')
+    given && literal.count(',') == 1 ? { 'family' => family, 'given' => given } : { 'name' => literal }
+  end
+
+  # Capitals to normal case: "RANKIN" becomes "Rankin", "O'NEIL-SMITH" "O'Neil-Smith".
+  # A given name of one or two letters, or without a vowel, is initials and stays.
+  def normal_case(a)
+    capitals = ->(w) { w.size > 1 && w == w.upcase && w != w.downcase }
+    fixed = a.dup
+    fixed['family'] = a['family'].gsub(/\p{L}+/) { |w| capitals[w] ? w.capitalize : w } if a['family'] && a['family'] == a['family'].upcase
+    if a['given']
+      fixed['given'] = a['given'].gsub(/\p{L}+/) do |w|
+        capitals[w] && w.size > 2 && w.unicode_normalize(:nfd).match?(/[AEIOUY]/) ? w.capitalize : w
+      end
     end
+    fixed
+  end
+
+  # `c` with its people's names in normal case, and the changes as "FAMILY, GIVEN => Family, Given".
+  def with_normal_case(c)
+    return [c, []] unless c.is_a?(Hash)
+
+    changes = []
+    fixed = %w[author editor].select { |k| c[k].is_a?(Array) }.to_h do |k|
+      [k, c[k].map do |a|
+        a = split_name(a)
+        b = normal_case(a)
+        changes << [a, b].map { |n| full_name(person(n)) }.join(' => ') if a != b
+        b
+      end]
+    end
+    [c.merge(fixed), changes]
+  end
+
+  def full_name(p)
+    p['name'] || [[p['name-particle'], p['family-names']].compact.join(' '), p['given-names']].compact.join(', ')
+  end
+
+  def person(a)
+    a = split_name(a)
+    return { 'name' => a['name'] } unless a['family']
 
     family = clean(a['family'])
     particle = [a['dropping-particle'], a['non-dropping-particle']].compact.map(&:strip).reject(&:empty?).join(' ')
@@ -149,6 +215,16 @@ module CompanionPapers
     p['name-particle'] = clean(particle) unless particle.empty?
     p['name-suffix'] = clean(a['suffix']) if a['suffix'] && !a['suffix'].strip.empty?
     p
+  end
+
+  # The title with its subtitle, and without the chapter's number.
+  def full_title(c, type)
+    title = clean(first(c['title']))
+    title = title.sub(/\A(?:chapter\s+\d+(?:\s*[.:]|(?=\s))|\d+(?:\.\d+)*\.(?=\s))\s*(?=\S)/i, '') if type == 'conference-paper'
+    subtitle = clean(Array(c['subtitle']).reject { |t| t.to_s.strip.empty? }.join(': '))
+    return title if subtitle.empty? || ascii(title).include?(ascii(subtitle))
+
+    "#{title}#{':' unless title.match?(/[:?!.]\z/)} #{subtitle}"
   end
 
   def first(v)
@@ -180,10 +256,10 @@ module CompanionPapers
     r = { 'type' => type }
     r['authors'] = Array(c['author']).map { |a| person(a) } unless Array(c['author']).empty?
     r['editors'] = Array(c['editor']).map { |a| person(a) } if r['authors'].nil? && !Array(c['editor']).empty?
-    r['title'] = clean(first(c['title']))
+    r['title'] = full_title(c, type)
     yr = year(c)
     r['year'] = yr if yr
-    container = first(c['container-title'])
+    container = type == 'conference-paper' ? Array(c['container-title']).last : first(c['container-title'])
     container = clean(container) if container
     unless arxiv
       if type == 'article'
@@ -348,6 +424,11 @@ module CompanionPapers
     filled_count = 0
     failed = []
     streak = 0
+    wanted = entries.select { |path, _, _| paths.include?(path) }
+                    .flat_map { |_, _, data| Array(data['companion_papers']).grep(String) }
+                    .select { |id| id.start_with?('10.') && !known[work(id)] }.uniq(&:downcase)
+    registered, unanswered = crossref(wanted)
+    unanswered.map!(&:downcase)
     entries.each do |path, m, data|
       next unless paths.include?(path)
 
@@ -355,6 +436,7 @@ module CompanionPapers
       next if pending.empty?
 
       filled = {}
+      notes = []
       pending.each do |id|
         w = work(id)
         if known[w]
@@ -362,12 +444,13 @@ module CompanionPapers
           next
         end
         # Three network or server failures in a row means doi.org is unreachable.
-        if streak >= 3
+        if unanswered.include?(id.downcase) || (streak >= 3 && !registered[id.downcase])
           failed << id
           next
         end
         begin
-          r = record(id, with_book_title(id, csl(id)))
+          c, changes = with_normal_case(registered[id.downcase] || csl(id))
+          r = record(id, c)
           streak = 0
           errors = validator.send(:citation_item_errors, r.merge('key' => 'placeholder')).compact
           raise RecordError, errors.join('; ') unless errors.empty?
@@ -377,6 +460,7 @@ module CompanionPapers
           k = "#{key_for(r)}#{suffix = suffix.succ}" while keys.key?(k) && keys[k] != w
           keys[k] = w
           filled[id] = known[w] = { 'key' => k }.merge(r)
+          changes.each { |change| notes << "#{CASE_NOTE}#{File.basename(path, '.md')}: #{change}" }
         rescue RecordError => e
           streak = 0
           failed << id
@@ -401,6 +485,7 @@ module CompanionPapers
       end
 
       File.write(path, m.pre_match + m[1] + fm + m[3] + m.post_match)
+      puts notes
       filled_count += filled.size
     end
     warn "fill_companion_papers: #{filled_count} papers filled in; #{failed.size} left as identifiers"

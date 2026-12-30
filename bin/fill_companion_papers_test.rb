@@ -79,16 +79,69 @@ class FillCompanionPapersTest < Minitest::Test
     assert_same by_doi, CP.reuse(by_doi, '10.1/A')
   end
 
-  def test_book_title_from_crossref
-    chapter = { 'source' => 'Crossref', 'type' => 'book-chapter', 'container-title' => 'Lecture Notes in Computer Science' }
-    reply = { 'message' => { 'container-title' => ['Lecture Notes in Computer Science', 'Algorithmic Number Theory'] } }
+  def with_replies(reply)
     CP.singleton_class.alias_method(:real_fetch_json, :fetch_json)
-    CP.define_singleton_method(:fetch_json) { |*| reply }
-    assert_equal 'Algorithmic Number Theory', CP.with_book_title('10.1007/11792086_2', chapter)['container-title']
-    article = chapter.merge('type' => 'journal-article')
-    assert_same article, CP.with_book_title('10.1/x', article)
+    CP.define_singleton_method(:fetch_json) { |uri, _| reply.call(uri) }
+    yield
   ensure
     CP.singleton_class.alias_method(:fetch_json, :real_fetch_json)
+  end
+
+  def test_crossref_asks_for_many_dois_at_once
+    requests = []
+    reply = lambda do |uri|
+      requests << uri
+      next { 'message' => { 'DOI' => '10.1/a,b' } } if uri.query.nil?
+
+      asked = URI.decode_www_form(uri.query).to_h['filter'].split(',').map { |f| f.delete_prefix('doi:') }
+      { 'message' => { 'items' => (asked - ['10.5281/zenodo.1']).map { |doi| { 'DOI' => doi.downcase } } } }
+    end
+    dois = (1..60).map { |n| "10.1/X<#{n}>" } + ['10.5281/zenodo.1', '10.1/a,b']
+    with_replies(reply) do
+      found, unanswered = CP.crossref(dois)
+      assert_equal (dois - ['10.5281/zenodo.1']).map(&:downcase).sort, found.keys.sort
+      assert_empty unanswered
+    end
+    assert_equal 3, requests.size
+  end
+
+  def test_crossref_without_an_answer
+    with_replies(->(_) { raise 'HTTP 503' }) { assert_equal [{}, ['10.1/a']], CP.crossref(['10.1/a']) }
+    # A refused request says nothing about its DOIs, which doi.org may still know.
+    with_replies(->(_) { raise CP::RecordError, 'HTTP 400' }) { assert_equal [{}, []], CP.crossref(['10.1/a']) }
+  end
+
+  def test_chapter_is_in_its_book_and_loses_its_number
+    chapter = ARTICLE.merge('type' => 'book-chapter', 'title' => ['3. Numerical Design'],
+                            'container-title' => ['Lecture Notes in Computer Science', 'Algorithmic Number Theory'])
+    r = CP.record('10.1007/11792086_2', chapter)
+    assert_equal ['Numerical Design', 'Algorithmic Number Theory'], r.values_at('title', 'collection-title')
+  end
+
+  def test_full_title
+    title = ->(t, sub = nil, type = 'conference-paper') { CP.full_title({ 'title' => [t], 'subtitle' => sub }, type) }
+    assert_equal 'Knots', title['Chapter 12: Knots']
+    assert_equal 'Knots', title['CHAPTER 2 Knots']
+    assert_equal 'Knots', title['2.4. Knots']
+    ['10 lectures on knots', '2-knots', '3.5-colorings', 'Chapters of knot theory'].each { |t| assert_equal t, title[t] }
+    assert_equal '3. Knots', title['3. Knots', nil, 'article']
+    assert_equal 'NLEVP: A Collection', title['NLEVP', ['A Collection']]
+    assert_equal 'Why knots? A Survey', title['Why knots?', ['A Survey']]
+    assert_equal 'Knots: a survey', title['Knots: a survey', ['A Survey']]
+    assert_equal 'Knots', title['Knots', ['']]
+  end
+
+  def test_names_in_capitals
+    fixed = lambda do |family, given|
+      CP.normal_case({ 'family' => family, 'given' => given }).values_at('family', 'given')
+    end
+    assert_equal %w[Rankin Stuart], fixed['RANKIN', 'STUART']
+    assert_equal ["O'Neil-Östergård", 'J. H.'], fixed["O'NEIL-ÖSTERGÅRD", 'J. H.']
+    assert_equal %w[Li JH], fixed['LI', 'JH']
+    assert_equal %w[McKay BDM], fixed['McKay', 'BDM']
+    c = { 'author' => [{ 'literal' => 'FLINT, ORTHO' }, { 'name' => 'CERN' }, { 'family' => 'Weeks', 'given' => 'J.' }] }
+    assert_equal [[{ 'family' => 'Flint', 'given' => 'Ortho' }, { 'name' => 'CERN' }, { 'family' => 'Weeks', 'given' => 'J.' }],
+                  ['FLINT, ORTHO => Flint, Ortho']], CP.with_normal_case(c).then { |fixed_c, changes| [fixed_c['author'], changes] }
   end
 
   def test_rewrite_multiline_flow_list

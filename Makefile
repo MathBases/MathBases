@@ -31,6 +31,7 @@ test:
 	ruby validate_test.rb
 	ruby bin/check_seal_test.rb
 	ruby bin/fill_companion_papers_test.rb
+	ruby bin/check_companion_papers_test.rb
 	ruby bin/gen_ref_labels_test.rb
 	ruby validate.rb
 

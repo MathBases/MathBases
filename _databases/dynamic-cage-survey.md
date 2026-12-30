@@ -24,7 +24,19 @@ authors:
     homepage: "https://fmph.uniba.sk/en/contact/emplyoees/jajcay6"
     orcid: "https://orcid.org/0000-0002-2166-2092"
 companion_papers:
-  - "10.37236/37"
+  - key: exoo2008dynamic
+    type: article
+    authors:
+      - family-names: Exoo
+        given-names: Geoffrey
+      - family-names: Jajcay
+        given-names: Robert
+    title: "Dynamic Cage Survey"
+    year: 2008
+    journal: "The Electronic Journal of Combinatorics"
+    volume: Dynamic Surveys
+    doi: "10.37236/37"
+    notes: "#DS16: Jul 26, 2013"
 related:
   - id: cages
     relation: overlaps

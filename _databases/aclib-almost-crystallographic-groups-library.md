@@ -33,7 +33,16 @@ authors:
     homepage: "https://www.iaa.tu-bs.de/beick"
     orcid: "https://orcid.org/0000-0003-2884-6545"
 companion_papers:
-  - "10.1007/BFb0094472"
+  - key: dekimpe1996almost
+    type: book
+    authors:
+      - family-names: Dekimpe
+        given-names: Karel
+    title: "Almost-Bieberbach Groups: Affine and Polynomial Structures"
+    year: 1996
+    publisher: "Springer Berlin Heidelberg"
+    isbn: "9783540618997"
+    doi: "10.1007/BFb0094472"
 references:
   - doi: 10.1080/10586458.2002.10504685
   - doi: 10.1017/cbo9780511542770.016

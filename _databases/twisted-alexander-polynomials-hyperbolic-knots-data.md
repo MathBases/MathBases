@@ -41,7 +41,18 @@ authors:
     homepage: "https://warwick.ac.uk/fac/sci/maths/people/staff/nicholas_jackson/"
     orcid: "https://orcid.org/0000-0003-1018-7588"
 companion_papers:
-  - "1108.3045"
+  - key: dunfield2011twisted
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M.
+      - family-names: Friedl
+        given-names: Stefan
+      - family-names: Jackson
+        given-names: Nicholas
+    title: "Twisted Alexander polynomials of hyperbolic knots"
+    year: 2011
+    arxiv: "1108.3045"
 tags:
   - "hyperbolic torsion polynomial"
   - "knot genus"

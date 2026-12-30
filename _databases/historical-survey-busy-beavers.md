@@ -22,7 +22,14 @@ authors:
   - name: Pascal Michel
     homepage: "https://bbchallenge.org/~pascal.michel/"
 companion_papers:
-  - "0906.3749"
+  - key: michel2009busy
+    type: article
+    authors:
+      - family-names: Michel
+        given-names: Pascal
+    title: "The Busy Beaver Competition: a historical survey"
+    year: 2009
+    arxiv: "0906.3749"
 related:
   - id: busy-beaver-challenge
     relation: overlaps

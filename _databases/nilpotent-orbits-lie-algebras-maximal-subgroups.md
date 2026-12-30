@@ -25,7 +25,14 @@ authors:
     homepage: "https://warwick.ac.uk/fac/sci/maths/people/staff/thomas/"
     orcid: "https://orcid.org/0000-0002-0620-5731"
 companion_papers:
-  - "2612.02156"
+  - key: thomas2026nilpotent
+    type: article
+    authors:
+      - family-names: Thomas
+        given-names: Adam R.
+    title: "Nilpotent orbits in the Lie algebras of maximal subgroups of exceptional algebraic groups"
+    year: 2026
+    arxiv: "2612.02156"
 tags:
   - "unipotent classes"
   - "reductive subgroups"

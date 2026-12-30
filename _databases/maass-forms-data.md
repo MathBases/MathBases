@@ -30,7 +30,19 @@ authors:
     orcid: "https://orcid.org/0000-0001-6141-4707"
   - name: Akshay Venkatesh
 companion_papers:
-  - "10.1155/IMRN/2006/71281"
+  - key: booker2006effective
+    type: article
+    authors:
+      - family-names: Booker
+        given-names: A. R.
+      - family-names: Strombergsson
+        given-names: A.
+      - family-names: Venkatesh
+        given-names: A.
+    title: "Effective computation of Maass cusp forms"
+    year: 2006
+    journal: "International Mathematics Research Notices"
+    doi: "10.1155/IMRN/2006/71281"
 references:
   - doi: 10.1090/s0025-5718-05-01746-1
 tags:

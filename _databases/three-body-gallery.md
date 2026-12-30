@@ -25,9 +25,42 @@ authors:
   - name: V. Dmitrašinović
     orcid: "https://orcid.org/0000-0001-9051-4838"
 companion_papers:
-  - "1303.0181"
-  - "1312.7002"
-  - "1705.03728"
+  - key: suvakov2013threeclasses
+    type: article
+    authors:
+      - family-names: Šuvakov
+        given-names: Milovan
+      - family-names: Dmitrašinović
+        given-names: V.
+    title: "Three Classes of Newtonian Three-Body Planar Periodic Orbits"
+    year: 2013
+    journal: "Physical Review Letters"
+    volume: 110
+    start: 114301
+    doi: "10.1103/PhysRevLett.110.114301"
+    arxiv: "1303.0181"
+  - key: suvakov2013numerical
+    type: article
+    authors:
+      - family-names: Šuvakov
+        given-names: Milovan
+    title: "Numerical Search for Periodic Solutions in the Vicinity of the Figure-Eight Orbit: Slaloming around Singularities on the Shape Sphere"
+    year: 2013
+    arxiv: "1312.7002"
+  - key: dmitrasinovic2017linear
+    type: article
+    authors:
+      - family-names: Dmitrašinović
+        given-names: V.
+      - family-names: Hudomal
+        given-names: Ana
+      - family-names: Shibayama
+        given-names: Mitsuru
+      - family-names: Sugita
+        given-names: Ayumu
+    title: "Linear stability of periodic three-body orbits with zero angular momentum and topological dependence of Kepler's third law: a numerical test"
+    year: 2017
+    arxiv: "1705.03728"
 citation:
   - key: suvakov2013threebodygallery
     type: website

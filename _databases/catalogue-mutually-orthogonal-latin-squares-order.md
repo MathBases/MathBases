@@ -33,9 +33,44 @@ related:
   - id: combinatorial-data-iw
     relation: part of
 companion_papers:
-  - "1406.3681"
-  - "2204.10996"
-  - "1703.04764"
+  - key: egan2016enumerationmols
+    type: article
+    authors:
+      - family-names: Egan
+        given-names: Judith
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Enumeration of MOLS of small order"
+    year: 2016
+    journal: "Mathematics of Computation"
+    volume: 85
+    issue: 298
+    start: 799
+    end: 824
+    doi: "10.1090/mcom/3010"
+    arxiv: "1406.3681"
+  - key: gill2022pairs
+    type: article
+    authors:
+      - family-names: Gill
+        given-names: Michael J.
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Pairs of MOLS of order ten satisfying non-trivial relations"
+    year: 2022
+    arxiv: "2204.10996"
+  - key: francetic2017parity
+    type: article
+    authors:
+      - family-names: Francetić
+        given-names: Nevena
+      - family-names: Herke
+        given-names: Sarada
+      - family-names: Wanless
+        given-names: Ian M.
+    title: "Parity of Sets of Mutually Orthogonal Latin Squares"
+    year: 2017
+    arxiv: "1703.04764"
 tags:
   - "maximal MOLS"
   - "bachelor Latin squares"

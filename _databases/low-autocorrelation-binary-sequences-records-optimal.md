@@ -32,7 +32,14 @@ related:
   - id: labs-archive-best-known-low-autocorrelation
     relation: overlaps
 companion_papers:
-  - "cond-mat/9605050"
+  - key: mertens1996exhaustive
+    type: article
+    authors:
+      - family-names: Mertens
+        given-names: S.
+    title: "Exhaustive search for low autocorrelation binary sequences"
+    year: 1996
+    arxiv: "cond-mat/9605050"
 references:
   - url: "http://web.archive.org/web/20060619233404/http://www.cecm.sfu.ca:80/~jknauer/labs/records.html"
 tags:

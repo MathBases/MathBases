@@ -28,11 +28,60 @@ related:
   - id: three-body-gallery
     relation: overlaps
 companion_papers:
-  - "1705.00527"
-  - "1709.04775"
-  - "1805.07980"
-  - "2007.10184"
-  - "2508.08568"
+  - key: li2017more
+    type: article
+    authors:
+      - family-names: Li
+        given-names: Xiaoming
+      - family-names: Liao
+        given-names: Shijun
+    title: "More than six hundreds new families of Newtonian periodic planar collisionless three-body orbits"
+    year: 2017
+    arxiv: "1705.00527"
+  - key: li20171223
+    type: article
+    authors:
+      - family-names: Li
+        given-names: Xiaoming
+      - family-names: Jing
+        given-names: Yipeng
+      - family-names: Liao
+        given-names: Shijun
+    title: "The 1223 new periodic orbits of planar three-body problem with unequal mass and zero angular momentum"
+    year: 2017
+    arxiv: "1709.04775"
+  - key: li2018collisionless
+    type: article
+    authors:
+      - family-names: Li
+        given-names: Xiaoming
+      - family-names: Liao
+        given-names: Shijun
+    title: "Collisionless periodic orbits in the free-fall three-body problem"
+    year: 2018
+    arxiv: "1805.07980"
+  - key: li2020one
+    type: article
+    authors:
+      - family-names: Li
+        given-names: Xiaoming
+      - family-names: Li
+        given-names: Xiaochen
+      - family-names: Liao
+        given-names: Shijun
+    title: "One family of 13315 stable periodic orbits of the non-hierarchical unequal-mass triple system"
+    year: 2020
+    arxiv: "2007.10184"
+  - key: li2025discovery
+    type: article
+    authors:
+      - family-names: Li
+        given-names: Xiaoming
+      - family-names: Liao
+        given-names: Shijun
+    title: "Discovery of 10,059 new three-dimensional periodic orbits of general three-body problem"
+    year: 2025
+    arxiv: "2508.08568"
 references:
   - arxiv: "2106.11010"
   - url: "https://datarepository.wolframcloud.com/resources/6ba31ad7-211d-4cfa-a89a-782c0436c253"

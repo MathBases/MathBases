@@ -39,7 +39,20 @@ authors:
     homepage: "https://ruehlef.github.io/"
     orcid: "https://orcid.org/0000-0002-8409-9823"
 companion_papers:
-  - "2304.09304"
+  - key: gukov2023searching
+    type: article
+    authors:
+      - family-names: Gukov
+        given-names: Sergei
+      - family-names: Halverson
+        given-names: James
+      - family-names: Manolescu
+        given-names: Ciprian
+      - family-names: Ruehle
+        given-names: Fabian
+    title: "Searching for ribbons with machine learning"
+    year: 2023
+    arxiv: "2304.09304"
 tags:
   - "slice knots"
   - "PD codes"

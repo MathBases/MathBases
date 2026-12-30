@@ -34,7 +34,19 @@ authors:
   - name: Ivan Marin
   - name: Sebastian Oehms
 companion_papers:
-  - "10.1016/j.jpaa.2012.04.013"
+  - key: marin2012cubic
+    type: article
+    authors:
+      - family-names: Marin
+        given-names: Ivan
+    title: "The cubic Hecke algebra on at most 5 strands"
+    year: 2012
+    journal: "Journal of Pure and Applied Algebra"
+    volume: 216
+    issue: 12
+    start: 2754
+    end: 2782
+    doi: "10.1016/j.jpaa.2012.04.013"
 references:
   - url: "http://www.lamfa.u-picardie.fr/marin/representationH4-en.html"
 tags:

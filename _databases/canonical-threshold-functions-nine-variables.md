@@ -35,7 +35,15 @@ authors:
   - name: Tejaswi Gowda
     orcid: "https://orcid.org/0000-0002-0896-6526"
 companion_papers:
-  - "2612.02719"
+  - key: gowda2026thresholdten
+    type: article
+    authors:
+      - family-names: Gowda
+        given-names: Tejaswi
+    title: "The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning"
+    year: 2026
+    month: 12
+    arxiv: "2612.02719"
 tags:
   - "linearly separable Boolean functions"
   - "threshold logic"

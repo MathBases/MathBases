@@ -35,7 +35,18 @@ authors:
     homepage: "https://sites.google.com/brown.edu/raluca-vlad"
     orcid: "https://orcid.org/0009-0009-4410-5385"
 companion_papers:
-  - "2311.08332"
+  - key: geiger2023graph
+    type: article
+    authors:
+      - family-names: Geiger
+        given-names: Alheydis
+      - family-names: Kuehn
+        given-names: Kevin
+      - family-names: Vlad
+        given-names: Raluca
+    title: "Graph Curve Matroids"
+    year: 2023
+    arxiv: "2311.08332"
 references:
   - doi: 10.1007/s13366-026-00854-w
 related:

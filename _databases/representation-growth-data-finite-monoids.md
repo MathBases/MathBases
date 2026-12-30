@@ -28,7 +28,16 @@ authors:
     homepage: "https://www.dtubbenhauer.com/"
     orcid: "https://orcid.org/0000-0001-7265-5047"
 companion_papers:
-  - "2502.02849"
+  - key: he2025growth
+    type: article
+    authors:
+      - family-names: He
+        given-names: David
+      - family-names: Tubbenhauer
+        given-names: Daniel
+    title: "Growth Problems for Representations of Finite Monoids"
+    year: 2025
+    arxiv: "2502.02849"
 tags:
   - "tensor powers"
   - "indecomposable summands"

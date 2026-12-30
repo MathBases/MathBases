@@ -37,8 +37,61 @@ authors:
   - name: Geordie Williamson
     orcid: "https://orcid.org/0000-0003-3672-5284"
 companion_papers:
-  - "2111.15161"
-  - "10.1038/s41586-021-04086-x"
+  - key: blundell2021towards
+    type: article
+    authors:
+      - family-names: Blundell
+        given-names: Charles
+      - family-names: Buesing
+        given-names: Lars
+      - family-names: Davies
+        given-names: Alex
+      - family-names: Veličković
+        given-names: Petar
+      - family-names: Williamson
+        given-names: Geordie
+    title: "Towards combinatorial invariance for Kazhdan-Lusztig polynomials"
+    year: 2021
+    arxiv: "2111.15161"
+  - key: davies2021advancing
+    type: article
+    authors:
+      - family-names: Davies
+        given-names: Alex
+      - family-names: Veličković
+        given-names: Petar
+      - family-names: Buesing
+        given-names: Lars
+      - family-names: Blackwell
+        given-names: Sam
+      - family-names: Zheng
+        given-names: Daniel
+      - family-names: Tomašev
+        given-names: Nenad
+      - family-names: Tanburn
+        given-names: Richard
+      - family-names: Battaglia
+        given-names: Peter
+      - family-names: Blundell
+        given-names: Charles
+      - family-names: Juhász
+        given-names: András
+      - family-names: Lackenby
+        given-names: Marc
+      - family-names: Williamson
+        given-names: Geordie
+      - family-names: Hassabis
+        given-names: Demis
+      - family-names: Kohli
+        given-names: Pushmeet
+    title: "Advancing mathematics by guiding human intuition with AI"
+    year: 2021
+    journal: "Nature"
+    volume: 600
+    issue: 7887
+    start: 70
+    end: 74
+    doi: "10.1038/s41586-021-04086-x"
 tags:
   - "combinatorial invariance conjecture"
   - "symmetric group"

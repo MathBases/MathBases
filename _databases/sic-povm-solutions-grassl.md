@@ -28,8 +28,26 @@ authors:
     homepage: "https://www.markus-grassl.de/"
     orcid: "https://orcid.org/0000-0002-3720-5195"
 companion_papers:
-  - "0910.5784"
-  - "1707.02944"
+  - key: scott2009sic
+    type: article
+    authors:
+      - family-names: Scott
+        given-names: A. J.
+      - family-names: Grassl
+        given-names: M.
+    title: "SIC-POVMs: A new computer study"
+    year: 2009
+    arxiv: "0910.5784"
+  - key: grassl2017fibonacci
+    type: article
+    authors:
+      - family-names: Grassl
+        given-names: Markus
+      - family-names: Scott
+        given-names: Andrew J.
+    title: "Fibonacci-Lucas SIC-POVMs"
+    year: 2017
+    arxiv: "1707.02944"
   - "2112.05552"
   - "2403.02872"
 related:

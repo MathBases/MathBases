@@ -40,7 +40,23 @@ authors:
     homepage: "https://leandrovendramin.org/"
     orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
-  - "2307.01826"
+  - key: mayorgauruburu2025psl2
+    type: article
+    authors:
+      - family-names: Mayorga Uruburu
+        given-names: Nicolás
+      - family-names: Pacetti
+        given-names: Ariel
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "On computing finite index subgroups of $PSL_2(\\mathbb{Z})$"
+    year: 2025
+    journal: "Journal of Algebra and Its Applications"
+    volume: 24
+    issue: 9
+    start: 2550215
+    doi: "10.1142/S0219498825502159"
+    arxiv: "2307.01826"
 tags:
   - "modular group"
   - "Kulkarni diagrams"

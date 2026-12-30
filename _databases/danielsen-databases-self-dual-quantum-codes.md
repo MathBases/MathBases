@@ -39,7 +39,16 @@ authors:
   - name: Lars Eirik Danielsen
     orcid: "https://orcid.org/0000-0002-5141-0531"
 companion_papers:
-  - "math/0504522"
+  - key: danielsen2005classification
+    type: article
+    authors:
+      - family-names: Danielsen
+        given-names: Lars Eirik
+      - family-names: Parker
+        given-names: Matthew G.
+    title: "On the Classification of All Self-Dual Additive Codes over GF(4) of Length up to 12"
+    year: 2005
+    arxiv: "math/0504522"
 references:
   - url: "https://www.codetables.de/larsed/mscthesis.pdf"
 tags:

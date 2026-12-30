@@ -22,9 +22,55 @@ authors:
   - name: Peter de Vries
   - name: Bruce Fontaine
 companion_papers:
-  - "10.1142/S0218216504003044"
-  - "10.1142/S0218216504003056"
-  - "10.1142/S0218216504003068"
+  - key: rankin2004enumerating
+    type: article
+    authors:
+      - family-names: Rankin
+        given-names: Stuart
+      - family-names: Flint
+        given-names: Ortho
+      - family-names: Schermann
+        given-names: John
+    title: "Enumerating the Prime Alternating Knots, Part I"
+    year: 2004
+    journal: "Journal of Knot Theory and Its Ramifications"
+    volume: 13
+    issue: 1
+    start: 57
+    end: 100
+    doi: "10.1142/S0218216504003044"
+  - key: rankin2004enumeratingb
+    type: article
+    authors:
+      - family-names: Rankin
+        given-names: Stuart
+      - family-names: Flint
+        given-names: Ortho
+      - family-names: Schermann
+        given-names: John
+    title: "Enumerating the Prime Alternating Knots, Part II"
+    year: 2004
+    journal: "Journal of Knot Theory and Its Ramifications"
+    volume: 13
+    issue: 1
+    start: 101
+    end: 149
+    doi: "10.1142/S0218216504003056"
+  - key: rankin2004enumeratingc
+    type: article
+    authors:
+      - family-names: Rankin
+        given-names: Stuart
+      - family-names: Flint
+        given-names: Ortho
+    title: "Enumerating the Prime Alternating Links"
+    year: 2004
+    journal: "Journal of Knot Theory and Its Ramifications"
+    volume: 13
+    issue: 1
+    start: 151
+    end: 173
+    doi: "10.1142/S0218216504003068"
 tags:
   - "alternating knots"
   - "Dowker code"

@@ -33,7 +33,19 @@ authors:
 last_checked: 2026-12-19
 short_description: "Character tables of the endomorphism rings of the multiplicity-free permutation modules of the sporadic simple groups and their cyclic and bicyclic extensions."
 companion_papers:
-  - "10.1016/j.jalgebra.2008.01.040"
+  - key: muller2008multiplicity
+    type: article
+    authors:
+      - family-names: Müller
+        given-names: Jürgen
+    title: "On the multiplicity-free actions of the sporadic simple groups"
+    year: 2008
+    journal: "Journal of Algebra"
+    volume: 320
+    issue: 2
+    start: 910
+    end: 926
+    doi: "10.1016/j.jalgebra.2008.01.040"
 references:
   - doi: 10.1080/00927879608825701
 tags:

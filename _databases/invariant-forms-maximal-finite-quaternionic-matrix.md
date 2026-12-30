@@ -29,7 +29,19 @@ authors:
     homepage: "https://www.math.rwth-aachen.de/~Gabriele.Nebe/"
     orcid: "https://orcid.org/0000-0002-5297-5542"
 companion_papers:
-  - "10.1090/S1088-4165-98-00011-9"
+  - key: nebe1998finite
+    type: article
+    authors:
+      - family-names: Nebe
+        given-names: Gabriele
+    title: "Finite quaternionic matrix groups"
+    year: 1998
+    journal: "Representation Theory"
+    volume: 2
+    issue: 5
+    start: 106
+    end: 223
+    doi: "10.1090/S1088-4165-98-00011-9"
 tags:
   - "quaternion algebras"
   - "Hermitian lattices"

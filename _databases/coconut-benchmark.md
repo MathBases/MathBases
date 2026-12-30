@@ -28,7 +28,25 @@ authors:
     homepage: "https://arnold-neumaier.at/"
     orcid: "https://orcid.org/0000-0002-8328-9641"
 companion_papers:
-  - "10.1007/978-3-540-39901-8_16"
+  - key: shcherbina2003benchmarking
+    type: conference-paper
+    authors:
+      - family-names: Shcherbina
+        given-names: Oleg
+      - family-names: Neumaier
+        given-names: Arnold
+      - family-names: Sam-Haroud
+        given-names: Djamila
+      - family-names: Vu
+        given-names: Xuan-Ha
+      - family-names: Nguyen
+        given-names: Tuan-Viet
+    title: "Benchmarking Global Optimization and Constraint Satisfaction Codes"
+    year: 2003
+    collection-title: "Global Optimization and Constraint Satisfaction"
+    start: 211
+    end: 222
+    doi: "10.1007/978-3-540-39901-8_16"
 tags:
   - "global optimization"
   - "constraint satisfaction"

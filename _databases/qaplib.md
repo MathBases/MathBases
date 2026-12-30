@@ -37,8 +37,40 @@ authors:
     homepage: "https://www.miguelanjos.com/"
     orcid: "https://orcid.org/0000-0002-8258-9116"
 companion_papers:
-  - "10.1023/A:1008293323270"
-  - "10.1016/0377-2217(91)90197-4"
+  - key: burkard1997qaplib
+    type: article
+    authors:
+      - family-names: Burkard
+        given-names: Rainer E.
+      - family-names: Karisch
+        given-names: Stefan E.
+      - family-names: Rendl
+        given-names: Franz
+    title: "QAPLIB – A Quadratic Assignment Problem Library"
+    year: 1997
+    journal: "Journal of Global Optimization"
+    volume: 10
+    issue: 4
+    start: 391
+    end: 403
+    doi: "10.1023/A:1008293323270"
+  - key: burkard1991qaplib
+    type: article
+    authors:
+      - family-names: Burkard
+        given-names: R.E.
+      - family-names: Karisch
+        given-names: S.
+      - family-names: Rendl
+        given-names: F.
+    title: "QAPLIB-A quadratic assignment problem library"
+    year: 1991
+    journal: "European Journal of Operational Research"
+    volume: 55
+    issue: 1
+    start: 115
+    end: 119
+    doi: "10.1016/0377-2217(91)90197-4"
 tags:
   - "QAP"
   - "lower bounds"

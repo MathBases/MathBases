@@ -32,7 +32,20 @@ authors:
     orcid: "https://orcid.org/0000-0002-0322-7855"
   - name: Timothy Salamon
 companion_papers:
-  - "2307.07308"
+  - key: exoo2023attainable
+    type: article
+    authors:
+      - family-names: Exoo
+        given-names: Geoffrey
+      - family-names: Kolokolnikov
+        given-names: Theodore
+      - family-names: Janssen
+        given-names: Jeanette
+      - family-names: Salamon
+        given-names: Timothy
+    title: "Attainable bounds for algebraic connectivity and maximally-connected regular graphs"
+    year: 2023
+    arxiv: "2307.07308"
 references:
   - doi: 10.1002/jgt.23146
 tags:

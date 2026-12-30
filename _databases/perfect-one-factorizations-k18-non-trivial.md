@@ -34,7 +34,16 @@ authors:
   - name: Leonid M. Tertitski
     orcid: "https://orcid.org/0009-0002-7556-9552"
 companion_papers:
-  - "2611.01807"
+  - key: ivanov2026perfect
+    type: article
+    authors:
+      - family-names: Ivanov
+        given-names: Andrei V.
+      - family-names: Tertitski
+        given-names: Leonid M.
+    title: "Perfect 1-factorisations of $K_{18}$ with a non-trivial automorphism group"
+    year: 2026
+    arxiv: "2611.01807"
 references:
   - doi: 10.5281/zenodo.22215011
   - doi: 10.5281/zenodo.22548329

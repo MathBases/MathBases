@@ -32,7 +32,14 @@ authors:
     homepage: "https://taboege.de"
     orcid: "https://orcid.org/0000-0001-7284-1827"
 companion_papers:
-  - "2205.07667"
+  - key: boege2022selfadhesivity
+    type: article
+    authors:
+      - family-names: Boege
+        given-names: Tobias
+    title: "Selfadhesivity in Gaussian conditional independence structures"
+    year: 2022
+    arxiv: "2205.07667"
 tags:
   - "semigraphoids"
   - "structural semimatroids"

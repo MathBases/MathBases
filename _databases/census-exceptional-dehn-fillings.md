@@ -32,7 +32,14 @@ authors:
     homepage: "https://nmd.web.illinois.edu/"
     orcid: "https://orcid.org/0000-0002-9152-6598"
 companion_papers:
-  - "1812.11940"
+  - key: dunfield2018census
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M.
+    title: "A census of exceptional Dehn fillings"
+    year: 2018
+    arxiv: "1812.11940"
 tags:
   - "hyperbolic 3-manifolds"
   - "cusped manifolds"

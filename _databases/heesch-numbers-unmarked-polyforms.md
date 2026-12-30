@@ -37,7 +37,14 @@ authors:
     homepage: "https://cs.uwaterloo.ca/~csk/"
     orcid: "https://orcid.org/0000-0002-3168-6805"
 companion_papers:
-  - "2105.09438"
+  - key: kaplan2021heesch
+    type: article
+    authors:
+      - family-names: Kaplan
+        given-names: Craig S.
+    title: "Heesch Numbers of Unmarked Polyforms"
+    year: 2021
+    arxiv: "2105.09438"
 tags:
   - "polyominoes"
   - "polyhexes"

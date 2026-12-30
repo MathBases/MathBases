@@ -34,7 +34,18 @@ authors:
     homepage: "https://www.unhyperbolic.org/"
 code_location: "https://github.com/3-manifolds/SnapPy"
 companion_papers:
-  - "1207.6711"
+  - key: garoufalidis2012gluing
+    type: article
+    authors:
+      - family-names: Garoufalidis
+        given-names: Stavros
+      - family-names: Goerner
+        given-names: Matthias
+      - family-names: Zickert
+        given-names: Christian K.
+    title: "Gluing equations for PGL(n,C)-representations of 3-manifolds"
+    year: 2012
+    arxiv: "1207.6711"
 references:
   - arxiv: "1111.2828"
   - url: "https://snappy.computop.org/ptolemy.html"

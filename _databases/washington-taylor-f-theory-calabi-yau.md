@@ -26,11 +26,56 @@ authors:
   - name: Washington Taylor
     orcid: "https://orcid.org/0000-0001-8566-6706"
 companion_papers:
-  - "1204.0283"
-  - "1504.07689"
-  - "1907.09482"
-  - "1809.05160"
-  - "1405.2074"
+  - key: morrison2012toric
+    type: article
+    authors:
+      - family-names: Morrison
+        given-names: David R.
+      - family-names: Taylor
+        given-names: Washington
+    title: "Toric bases for 6D F-theory models"
+    year: 2012
+    arxiv: "1204.0283"
+  - key: taylor2015non
+    type: article
+    authors:
+      - family-names: Taylor
+        given-names: Washington
+      - family-names: Wang
+        given-names: Yi-Nan
+    title: "Non-toric bases for elliptic Calabi-Yau threefolds and 6D F-theory vacua"
+    year: 2015
+    arxiv: "1504.07689"
+  - key: huang2019fibration
+    type: article
+    authors:
+      - family-names: Huang
+        given-names: Yu-Chien
+      - family-names: Taylor
+        given-names: Washington
+    title: "Fibration structure in toric hypersurface Calabi-Yau threefolds"
+    year: 2019
+    arxiv: "1907.09482"
+  - key: huang2018prevalence
+    type: article
+    authors:
+      - family-names: Huang
+        given-names: Yu-Chien
+      - family-names: Taylor
+        given-names: Washington
+    title: "On the prevalence of elliptic and genus one fibrations among toric hypersurface Calabi-Yau threefolds"
+    year: 2018
+    arxiv: "1809.05160"
+  - key: anderson2014geometric
+    type: article
+    authors:
+      - family-names: Anderson
+        given-names: Lara B.
+      - family-names: Taylor
+        given-names: Washington
+    title: "Geometric constraints in dual F-theory and heterotic string compactifications"
+    year: 2014
+    arxiv: "1405.2074"
 related:
   - id: toric-bases-6d-f-theory-models
     relation: overlaps

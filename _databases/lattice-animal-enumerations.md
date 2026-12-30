@@ -25,9 +25,36 @@ authors:
     orcid: "https://orcid.org/0000-0001-9620-0995"
   - name: Sebastian Luther
 companion_papers:
-  - "1106.1078"
-  - "1705.03688"
-  - "1805.02701"
+  - key: luther2011counting
+    type: article
+    authors:
+      - family-names: Luther
+        given-names: Sebastian
+      - family-names: Mertens
+        given-names: Stephan
+    title: "Counting Lattice Animals in High Dimensions"
+    year: 2011
+    arxiv: "1106.1078"
+  - key: luther2017perimeter
+    type: article
+    authors:
+      - family-names: Luther
+        given-names: Sebastian
+      - family-names: Mertens
+        given-names: Stephan
+    title: "The Perimeter of Proper Polycubes"
+    year: 2017
+    arxiv: "1705.03688"
+  - key: mertens2018series
+    type: article
+    authors:
+      - family-names: Mertens
+        given-names: Stephan
+      - family-names: Moore
+        given-names: Cristopher
+    title: "Series Expansion of the Percolation Threshold on Hypercubic Lattices"
+    year: 2018
+    arxiv: "1805.02701"
 references:
   - doi: 10.1007/BF01060088
   - doi: 10.1007/BF01026565

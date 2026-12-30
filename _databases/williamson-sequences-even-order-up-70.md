@@ -32,7 +32,18 @@ authors:
     homepage: "https://www.cc.gatech.edu/people/vijay-ganesh"
     orcid: "https://orcid.org/0000-0002-6029-2047"
 companion_papers:
-  - "1804.01172"
+  - key: bright2018applying
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "Applying Computer Algebra Systems with SAT Solvers to the Williamson Conjecture"
+    year: 2018
+    arxiv: "1804.01172"
 related:
   - id: mathcheck-data
     relation: part of

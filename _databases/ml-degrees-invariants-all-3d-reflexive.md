@@ -34,7 +34,16 @@ authors:
   - name: Janike Oldekop
     homepage: "https://oldekop.github.io/"
 companion_papers:
-  - "2311.13572"
+  - key: amendola2023likelihood
+    type: article
+    authors:
+      - family-names: Améndola
+        given-names: Carlos
+      - family-names: Oldekop
+        given-names: Janike
+    title: "Likelihood Geometry of Reflexive Polytopes"
+    year: 2023
+    arxiv: "2311.13572"
 related:
   - id: calabi-yau-data
     relation: derived from

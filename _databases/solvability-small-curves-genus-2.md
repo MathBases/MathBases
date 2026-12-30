@@ -34,7 +34,16 @@ authors:
     homepage: "https://www.mathe2.uni-bayreuth.de/stoll/"
     orcid: "https://orcid.org/0000-0001-5868-2962"
 companion_papers:
-  - "math/0604524"
+  - key: bruin2006deciding
+    type: article
+    authors:
+      - family-names: Bruin
+        given-names: Nils
+      - family-names: Stoll
+        given-names: Michael
+    title: "Deciding existence of rational points on curves: an experiment"
+    year: 2006
+    arxiv: "math/0604524"
 references:
   - arxiv: "0906.1934"
 tags:

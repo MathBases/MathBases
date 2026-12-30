@@ -30,8 +30,22 @@ authors:
     homepage: "https://mathieudutsik.github.io/"
     orcid: "https://orcid.org/0000-0001-7641-4785"
 companion_papers:
-  - "1111.1264"
-  - "1010.0486"
+  - key: allcock2011unabridged
+    type: article
+    authors:
+      - family-names: Allcock
+        given-names: Daniel
+    title: "Unabridged table of reflective lattices of rank 3"
+    year: 2011
+    arxiv: "1111.1264"
+  - key: allcock2010reflective
+    type: article
+    authors:
+      - family-names: Allcock
+        given-names: Daniel
+    title: "The reflective Lorentzian lattices of rank 3"
+    year: 2010
+    arxiv: "1010.0486"
 tags:
   - "reflection groups"
   - "Coxeter groups"

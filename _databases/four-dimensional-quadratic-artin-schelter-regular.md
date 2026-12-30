@@ -37,7 +37,20 @@ authors:
     homepage: "https://pbelmans.ncag.info"
     orcid: "https://orcid.org/0000-0002-0140-2824"
 companion_papers:
-  - "2511.08390"
+  - key: bhatoy2025components
+    type: article
+    authors:
+      - family-names: Bhatoy
+        given-names: Vishal
+      - family-names: Ingalls
+        given-names: Colin
+      - family-names: LaRoche
+        given-names: Félix
+      - family-names: Nookala
+        given-names: Ravali
+    title: "Some components of the moduli space of Koszul Artin-Schelter regular algebras of dimension four"
+    year: 2025
+    arxiv: "2511.08390"
 tags:
   - "noncommutative algebraic geometry"
   - "Koszul algebras"

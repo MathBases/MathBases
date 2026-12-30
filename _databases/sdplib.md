@@ -30,7 +30,19 @@ authors:
     homepage: "http://euler.nmt.edu/~brian/"
     orcid: "https://orcid.org/0000-0001-5370-5811"
 companion_papers:
-  - "10.1080/10556789908805769"
+  - key: borchers1999sdplib
+    type: article
+    authors:
+      - family-names: Borchers
+        given-names: Brian
+    title: "SDPLIB 1.2, A Library of Semidefinite Programming Test Problems"
+    year: 1999
+    journal: "Optimization Methods and Software"
+    volume: 11
+    issue: 1
+    start: 683
+    end: 690
+    doi: "10.1080/10556789908805769"
 tags:
   - "semidefinite programming"
   - "SDP"

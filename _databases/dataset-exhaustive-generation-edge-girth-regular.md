@@ -33,7 +33,16 @@ authors:
     orcid: "https://orcid.org/0000-0002-5256-1921"
     homepage: "https://people.cs.kuleuven.be/~jorik.jooken/"
 companion_papers:
-  - "2401.08271"
+  - key: goedgebeur2024exhaustive
+    type: article
+    authors:
+      - family-names: Goedgebeur
+        given-names: Jan
+      - family-names: Jooken
+        given-names: Jorik
+    title: "Exhaustive generation of edge-girth-regular graphs"
+    year: 2024
+    arxiv: "2401.08271"
 tags:
   - "egr graphs"
   - "extremal graphs"

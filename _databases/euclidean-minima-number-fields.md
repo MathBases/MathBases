@@ -29,7 +29,19 @@ contact_email: "Jean-Paul.CERRI@wanadoo.fr"
 authors:
   - name: Jean-Paul Cerri
 companion_papers:
-  - "10.1090/s0025-5718-07-01932-1"
+  - key: cerri2007euclidean
+    type: article
+    authors:
+      - family-names: Cerri
+        given-names: Jean-Paul
+    title: "Euclidean minima of totally real number fields: Algorithmic determination"
+    year: 2007
+    journal: "Mathematics of Computation"
+    volume: 76
+    issue: 259
+    start: 1547
+    end: 1575
+    doi: "10.1090/s0025-5718-07-01932-1"
 references:
   - doi: 10.1515/crelle.2006.022
   - arxiv: "1202.6019"

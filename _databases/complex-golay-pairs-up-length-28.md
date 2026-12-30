@@ -34,8 +34,34 @@ authors:
     homepage: "https://vganesh1.github.io/"
     orcid: "https://orcid.org/0000-0002-6029-2047"
 companion_papers:
-  - "1907.11981"
-  - "1805.05488"
+  - key: bright2019complex
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Heinle
+        given-names: Albert
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "Complex Golay Pairs up to Length 28: A Search via Computer Algebra and Programmatic SAT"
+    year: 2019
+    arxiv: "1907.11981"
+  - key: bright2018enumeration
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Heinle
+        given-names: Albert
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "Enumeration of Complex Golay Pairs via Programmatic SAT"
+    year: 2018
+    arxiv: "1805.05488"
 related:
   - id: mathcheck-data
     relation: part of

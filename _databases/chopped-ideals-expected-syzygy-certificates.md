@@ -41,8 +41,34 @@ authors:
     homepage: "https://simontelen.webnode.page/"
     orcid: "https://orcid.org/0000-0002-3459-5845"
 companion_papers:
-  - "2307.02560"
-  - "10.1016/j.jalgebra.2024.11.017"
+  - key: gesmundo2023hilbert
+    type: article
+    authors:
+      - family-names: Gesmundo
+        given-names: Fulvio
+      - family-names: Kayser
+        given-names: Leonie
+      - family-names: Telen
+        given-names: Simon
+    title: "Hilbert Functions of Chopped Ideals"
+    year: 2023
+    arxiv: "2307.02560"
+  - key: gesmundo2025hilbert
+    type: article
+    authors:
+      - family-names: Gesmundo
+        given-names: Fulvio
+      - family-names: Kayser
+        given-names: Leonie
+      - family-names: Telen
+        given-names: Simon
+    title: "Hilbert functions of chopped ideals"
+    year: 2025
+    journal: "Journal of Algebra"
+    volume: 666
+    start: 415
+    end: 445
+    doi: "10.1016/j.jalgebra.2024.11.017"
 tags:
   - "points in projective space"
   - "symmetric tensor decomposition"

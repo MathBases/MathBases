@@ -33,7 +33,20 @@ authors:
   - name: Filip Najman
     homepage: "https://web.math.pmf.unizg.hr/~fnajman/"
 companion_papers:
-  - "2608.28543"
+  - key: balakrishnan2026rational
+    type: article
+    authors:
+      - family-names: Balakrishnan
+        given-names: Jennifer S.
+      - family-names: Najman
+        given-names: Filip
+      - family-names: Shnidman
+        given-names: Ari
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Rational torsion on simple genus two Jacobians"
+    year: 2026
+    arxiv: "2608.28543"
 tags:
   - "torsion subgroup"
   - "abelian surfaces"

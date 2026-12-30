@@ -32,7 +32,25 @@ authors:
     homepage: "https://neilsloane.com/"
     orcid: "https://orcid.org/0000-0001-7386-5222"
 companion_papers:
-  - "10.1109/18.651001"
+  - key: brouwer1998bounds
+    type: article
+    authors:
+      - family-names: Brouwer
+        given-names: A.E.
+      - family-names: Hamalainen
+        given-names: H.O.
+      - family-names: Ostergard
+        given-names: P.R.J.
+      - family-names: Sloane
+        given-names: N.J.A.
+    title: "Bounds on mixed binary/ternary codes"
+    year: 1998
+    journal: "IEEE Transactions on Information Theory"
+    volume: 44
+    issue: 1
+    start: 140
+    end: 161
+    doi: "10.1109/18.651001"
 references:
   - arxiv: "1606.06930"
 tags:

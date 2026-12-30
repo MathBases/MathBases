@@ -31,7 +31,16 @@ authors:
     homepage: "https://davidzywina.github.io/"
     orcid: "https://orcid.org/0000-0001-9420-1425"
 companion_papers:
-  - "1605.03988"
+  - key: sutherland2016modular
+    type: article
+    authors:
+      - family-names: Sutherland
+        given-names: Andrew V.
+      - family-names: Zywina
+        given-names: David
+    title: "Modular curves of prime-power level with infinitely many rational points"
+    year: 2016
+    arxiv: "1605.03988"
 tags:
   - "Galois images"
   - "Hauptmoduln"

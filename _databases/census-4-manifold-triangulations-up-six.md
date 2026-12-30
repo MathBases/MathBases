@@ -27,7 +27,20 @@ authors:
   - name: Davide Lofano
     orcid: "https://orcid.org/0000-0002-9478-316X"
 companion_papers:
-  - "1405.3848"
+  - key: joswig2014frontiers
+    type: article
+    authors:
+      - family-names: Joswig
+        given-names: Michael
+      - family-names: Lofano
+        given-names: Davide
+      - family-names: Lutz
+        given-names: Frank H.
+      - family-names: Tsuruga
+        given-names: Mimi
+    title: "Frontiers of sphere recognition in practice"
+    year: 2014
+    arxiv: "1405.3848"
 references:
   - arxiv: "2412.04768"
 tags:

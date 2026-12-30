@@ -31,7 +31,17 @@ authors:
   - name: Roland van der Veen
     homepage: "http://www.rolandvdv.nl/"
 companion_papers:
-  - "2206.12298"
+  - key: barnatan2022perturbed
+    type: article
+    authors:
+      - family-names: Bar-Natan
+        given-names: Dror
+      - family-names: Veen
+        given-names: Roland
+        name-particle: van der
+    title: "A Perturbed-Alexander Invariant"
+    year: 2022
+    arxiv: "2206.12298"
 tags:
   - "perturbed Alexander invariant"
   - "Alexander polynomial"

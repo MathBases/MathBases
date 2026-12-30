@@ -34,7 +34,24 @@ authors:
     homepage: "https://khlee-math.github.io/"
     orcid: "https://orcid.org/0009-0001-2387-7089"
 companion_papers:
-  - "2411.04209"
+  - key: armstrongwilliams2025quivers
+    type: article
+    authors:
+      - family-names: Armstrong-Williams
+        given-names: Kymani T. K.
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Jackson
+        given-names: Blake
+      - family-names: Lee
+        given-names: Kyu-Hwan
+    title: "Machine Learning Mutation-Acyclicity of Quivers"
+    year: 2025
+    journal: "Journal of Computational Algebra"
+    volume: 15
+    start: 100040
+    doi: "10.1016/j.jaca.2025.100040"
+    arxiv: "2411.04209"
 references:
   - arxiv: "2610.36179"
 tags:

@@ -35,7 +35,24 @@ authors:
     orcid: "https://orcid.org/0000-0002-6544-584X"
   - name: James Weigandt
 companion_papers:
-  - "1602.01894"
+  - key: balakrishnan2016databases
+    type: article
+    authors:
+      - family-names: Balakrishnan
+        given-names: Jennifer S.
+      - family-names: Ho
+        given-names: Wei
+      - family-names: Kaplan
+        given-names: Nathan
+      - family-names: Spicer
+        given-names: Simon
+      - family-names: Stein
+        given-names: William
+      - family-names: Weigandt
+        given-names: James
+    title: "Databases of elliptic curves ordered by height and distributions of Selmer groups and ranks"
+    year: 2016
+    arxiv: "1602.01894"
 references:
   - url: "https://wstein.org/papers/2016-height/"
 tags:

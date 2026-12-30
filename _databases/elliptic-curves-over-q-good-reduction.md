@@ -41,7 +41,16 @@ authors:
     homepage: "https://www.edgarcosta.org/"
     orcid: "https://orcid.org/0000-0003-1367-7785"
 companion_papers:
-  - "2007.10535"
+  - key: best2020elliptic
+    type: article
+    authors:
+      - family-names: Best
+        given-names: Alex J.
+      - family-names: Matschke
+        given-names: Benjamin
+    title: "Elliptic curves with good reduction outside of the first six primes"
+    year: 2020
+    arxiv: "2007.10535"
 tags:
   - "Mordell curves"
   - "S-integral points"

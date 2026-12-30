@@ -29,7 +29,14 @@ authors:
   - name: Pierre Guillot
     homepage: "https://pierrepguillot.wordpress.com/"
 companion_papers:
-  - "0905.3121"
+  - key: guillot2009computation
+    type: article
+    authors:
+      - family-names: Guillot
+        given-names: Pierre
+    title: "The computation of Stiefel-Whitney classes"
+    year: 2009
+    arxiv: "0905.3121"
 tags:
   - "Stiefel-Whitney classes"
   - "Chern classes"

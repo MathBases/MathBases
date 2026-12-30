@@ -34,7 +34,29 @@ authors:
   - name: Dmitrii Riabchenko
     orcid: "https://orcid.org/0009-0005-8099-8628"
 companion_papers:
-  - "2310.00041"
+  - key: "Chen:2023whk"
+    type: article
+    authors:
+      - family-names: Chen
+        given-names: Siqi
+      - family-names: Dechant
+        given-names: Pierre-Philippe
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Heyes
+        given-names: Elli
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Riabchenko
+        given-names: Dmitrii
+    title: "Machine Learning Clifford Invariants of ADE Coxeter Elements"
+    year: 2024
+    journal: "Advances in Applied Clifford Algebras"
+    volume: 34
+    issue: 3
+    start: 20
+    doi: "10.1007/s00006-024-01325-y"
+    arxiv: "2310.00041"
 tags:
   - "Coxeter transformation"
   - "Weyl groups"

@@ -33,7 +33,16 @@ authors:
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
-  - "2203.08593"
+  - key: duquerosero2022triangular
+    type: article
+    authors:
+      - family-names: Duque-Rosero
+        given-names: Juanita
+      - family-names: Voight
+        given-names: John
+    title: "Triangular modular curves of low genus"
+    year: 2022
+    arxiv: "2203.08593"
 tags:
   - "triangle groups"
   - "Belyi maps"

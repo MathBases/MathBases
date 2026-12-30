@@ -35,7 +35,16 @@ authors:
     orcid: "https://orcid.org/0000-0002-1722-6941"
   - name: Jürgen Hausen
 companion_papers:
-  - "2108.03029"
+  - key: bauerle2021gorenstein
+    type: article
+    authors:
+      - family-names: Bäuerle
+        given-names: Andreas
+      - family-names: Hausen
+        given-names: Jürgen
+    title: "On Gorenstein Fano Threefolds with an Action of a Two-Dimensional Torus"
+    year: 2021
+    arxiv: "2108.03029"
 citation:
   - key: hausen2022gorensteinfanodata
     type: data

@@ -34,6 +34,16 @@ authors:
   - name: gexi
     orcid: "https://orcid.org/0009-0009-3316-5622"
 short_description: "An interactive research atlas of homogeneous absolutely maximally entangled states with construction proofs and reproducible certificates."
+citation:
+  - key: gexi2026ame107
+    type: software
+    authors:
+      - family-names: gexi
+    title: "Absolutely Maximally Entangled States: Explicit Constructions and Rank Bounds"
+    year: 2026
+    version: "1.0.7"
+    publisher: Zenodo
+    doi: "10.5281/zenodo.25518758"
 references:
   - doi: "10.5281/zenodo.25518758"
 tags:

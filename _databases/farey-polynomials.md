@@ -56,7 +56,7 @@ companion_papers:
       - family-names: Schillewaert
         given-names: Jeroen
     title: "The combinatorics of Farey words and their traces"
-    year: 2024
+    year: 2026
     journal: "Groups, Geometry, and Dynamics"
     volume: 20
     issue: 1

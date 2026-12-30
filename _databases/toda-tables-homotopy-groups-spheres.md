@@ -26,7 +26,7 @@ companion_papers:
       - family-names: Toda
         given-names: Hiroshi
     title: "Composition Methods in Homotopy Groups of Spheres. (AM-49)"
-    year: 1963
+    year: 1962
     publisher: "Princeton University Press"
     isbn: "9781400882625"
     doi: "10.1515/9781400882625"

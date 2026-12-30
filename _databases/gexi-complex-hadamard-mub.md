@@ -33,6 +33,16 @@ authors:
   - name: gexi
     orcid: "https://orcid.org/0009-0009-3316-5622"
 short_description: "Indexed phase-completion, rigidity and finite classification results for specified complex Hadamard and mutually unbiased basis models."
+citation:
+  - key: gexi2026chm013
+    type: software
+    authors:
+      - family-names: gexi
+    title: "Complex Hadamard Matrices and Mutually Unbiased Bases: Phase Completion, Rigidity and Classification"
+    year: 2026
+    version: "0.1.3"
+    publisher: Zenodo
+    doi: "10.5281/zenodo.25599387"
 references:
   - doi: "10.5281/zenodo.25599387"
 tags:

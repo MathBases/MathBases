@@ -10,19 +10,20 @@ layout: single
   page (rather than the bottom) if the flex styles are ever unavailable.
 {%- endcomment -%}
 
+{%- capture location_url -%}{% include location-url.html location=page.location %}{%- endcapture -%}
 <div class="ds-body">
 
 <aside class="ds-card">
   <div class="ds-access">
     {%- if page.accessible == false -%}
       <p class="ds-offline"><i class="fas fa-fw fa-circle-xmark" aria-hidden="true"></i> No longer online</p>
-      {%- if page.location -%}<p class="ds-access-note">was <a href="{{ page.location }}" rel="nofollow">{{ page.location }}</a></p>{%- endif -%}
+      {%- if page.location -%}<p class="ds-access-note">was <a href="{{ location_url }}" rel="nofollow">{{ page.location }}</a></p>{%- endif -%}
       {%- if page.mirrors.size > 0 -%}<a class="ds-visit" href="{{ page.mirrors.first }}">Visit a copy <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{%- endif -%}
     {%- elsif page.location -%}
       {%- if page.access contains "book" -%}
-      <a class="ds-visit" href="{{ page.location }}">Find the book <i class="fas fa-book-open" aria-hidden="true"></i></a>
+      <a class="ds-visit" href="{{ location_url }}">Find the book <i class="fas fa-book-open" aria-hidden="true"></i></a>
       {%- else -%}
-      <a class="ds-visit" href="{{ page.location }}">Visit database <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+      <a class="ds-visit" href="{{ location_url }}">Visit database <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
       {%- endif -%}
       {%- if page.searchable -%}<p class="ds-access-note"><i class="fas fa-fw fa-magnifying-glass" aria-hidden="true"></i> searchable online</p>{%- endif -%}
     {%- endif -%}

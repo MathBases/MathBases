@@ -1,0 +1,6 @@
+{%- comment -%}
+  The address that an entry's `location` (include.location) links to. The location is a web address, or
+  `ISBN:` and the number for a printed book, which links to its page in Open Library.
+{%- endcomment -%}
+{%- assign lu_scheme = include.location | slice: 0, 5 -%}
+{%- if lu_scheme == "ISBN:" -%}https://openlibrary.org/isbn/{{ include.location | remove_first: "ISBN:" }}{%- else -%}{{ include.location }}{%- endif -%}

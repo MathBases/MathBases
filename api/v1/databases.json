@@ -23,7 +23,7 @@ layout: null
 "id": {{ p.slug | jsonify }},
 "title": {{ p.title | jsonify }},
 "page": {{ p.url | absolute_url | jsonify }},
-"location": {{ p.location | jsonify }},
+"location": {% capture location_url %}{% include location-url.html location=p.location %}{% endcapture %}{{ location_url | jsonify }},
 "status": {{ status | jsonify }},
 "mirrors": {{ p.mirrors | default: no_items | jsonify }},
 "short_description": {{ p.short_description | jsonify }},

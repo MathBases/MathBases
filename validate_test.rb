@@ -319,6 +319,19 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert ok, out
   end
 
+  def test_isbn_location
+    book = "access: [book]\n#{citation(type: 'book', fields: "title: S\n    publisher: P\n    year: 2000")}"
+    %w[ISBN:9780198557876 ISBN:0198526504 ISBN:080442957X].each do |isbn|
+      ok, out = validate('sample.md' => entry(location: "\"#{isbn}\"", extra: book))
+      assert ok, out
+    end
+    # Wrong check digit, hyphens, lower case, no colon, and a 13-digit number that is not an ISBN.
+    ['ISBN:9780198557877', 'ISBN:978-0-19-855787-6', 'isbn:9780198557876', 'ISBN 9780198557876', 'ISBN:4006381333931'].each do |bad|
+      assert_rejected 'must be `ISBN:` and a valid ISBN-10 or ISBN-13', 'sample.md' => entry(location: "\"#{bad}\"", extra: book)
+    end
+    assert_rejected "an ISBN as 'location' needs 'access: [book]'", 'sample.md' => entry(location: '"ISBN:9780198557876"')
+  end
+
   def test_citable_badge_wants_a_citation
     assert_rejected "claims the citable badge but has no 'citation'", 'sample.md' => entry(extra: "badges: [citable]")
     assert_rejected 'claims citable2 but no citation of type data, database or software has a doi',

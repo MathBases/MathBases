@@ -10,7 +10,7 @@ are in the repository's history.
 
 ## v1
 
-### 2026-12-17
+### 2026-12-29
 
 - First release: `/api/v1/databases.json`, `/api/v1/vocabulary.json`, `/api/v1/schema.json`
   and `/api/index.json`.

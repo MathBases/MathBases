@@ -36,8 +36,8 @@ companion_papers:
     authors:
       - family-names: Zeller
         given-names: Rüdiger
-      - family-names: Friedrichs
-        given-names: Olaf Delgado
+      - family-names: Delgado-Friedrichs
+        given-names: Olaf
       - family-names: Huson
         given-names: Daniel H.
     title: "Tegula – exploring a galaxy of two-dimensional periodic tilings"

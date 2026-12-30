@@ -34,7 +34,7 @@ companion_papers:
     authors:
       - family-names: Kharaghani
         given-names: H.
-      - family-names: "Tayfeh‐Rezaie"
+      - family-names: Tayfeh-Rezaie
         given-names: B.
     title: "On the classification of Hadamard matrices of order 32"
     year: 2010
@@ -49,10 +49,10 @@ companion_papers:
     authors:
       - family-names: Kharaghani
         given-names: Hadi
-      - family-names: "Tayfeh‐Rezaie"
+      - family-names: Tayfeh-Rezaie
         given-names: Behruz
     title: "Hadamard Matrices of Order 32"
-    year: 2012
+    year: 2013
     journal: "Journal of Combinatorial Designs"
     volume: 21
     issue: 5

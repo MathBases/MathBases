@@ -36,8 +36,8 @@ companion_papers:
         given-names: Adel
       - family-names: Deza
         given-names: Michel
-      - family-names: Sikirić
-        given-names: Mathieu Dutour
+      - family-names: Dutour Sikirić
+        given-names: Mathieu
       - family-names: Solé
         given-names: Patrick
     title: "Covering aspects of the Niemeier lattices"

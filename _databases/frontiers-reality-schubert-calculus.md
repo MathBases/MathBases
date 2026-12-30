@@ -43,9 +43,8 @@ companion_papers:
         given-names: Nickolas
       - family-names: Hillar
         given-names: Christopher J.
-      - family-names: Campo
-        given-names: Abraham Martin
-        name-particle: del
+      - family-names: Martin del Campo
+        given-names: Abraham
       - family-names: Ruffo
         given-names: James
       - family-names: Sottile
@@ -62,9 +61,8 @@ companion_papers:
         given-names: Nickolas
       - family-names: Hillar
         given-names: Christopher J.
-      - family-names: Campo
-        given-names: Abraham Martin
-        name-particle: del
+      - family-names: Martin del Campo
+        given-names: Abraham
       - family-names: Sottile
         given-names: Frank
       - family-names: Teitler

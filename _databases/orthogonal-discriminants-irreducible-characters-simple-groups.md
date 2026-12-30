@@ -43,7 +43,7 @@ companion_papers:
         given-names: Gabriele
       - family-names: Parker
         given-names: Richard
-    title: "An Atlas of Orthogonal Representations"
+    title: "An Atlas of Orthogonal Representations"
     year: 2025
     collection-title: "The Computer Algebra System OSCAR"
     start: 243

@@ -24,11 +24,11 @@ authors:
     homepage: "https://mathieudutsik.github.io/"
     orcid: "https://orcid.org/0000-0001-7641-4785"
 companion_papers:
-  - key: sikiric2018periodic
+  - key: dutoursikiric2018periodic
     type: article
     authors:
-      - family-names: Sikirić
-        given-names: Mathieu Dutour
+      - family-names: Dutour Sikirić
+        given-names: Mathieu
       - family-names: Garber
         given-names: Alexey
     title: "Periodic triangulations of $\\mathbb{Z}^n$"

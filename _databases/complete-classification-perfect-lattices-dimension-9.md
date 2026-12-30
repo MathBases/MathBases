@@ -38,8 +38,8 @@ companion_papers:
   - key: sikiric2025lattice
     type: article
     authors:
-      - family-names: Sikirić
-        given-names: Mathieu Dutour
+      - family-names: Dutour Sikirić
+        given-names: Mathieu
       - family-names: Woerden
         given-names: Wessel
         name-particle: van

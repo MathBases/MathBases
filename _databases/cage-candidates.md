@@ -43,8 +43,8 @@ companion_papers:
         given-names: Jorik
       - family-names: Stubbe
         given-names: Louis
-      - family-names: Eede
-        given-names: Tibo Van den
+      - family-names: Van den Eede
+        given-names: Tibo
     title: "New small regular graphs of given girth: the cage problem and beyond"
     year: 2025
     arxiv: "2511.07247"

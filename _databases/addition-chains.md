@@ -28,7 +28,7 @@ companion_papers:
       - family-names: Clift
         given-names: Neill Michael
     title: "Calculating optimal addition chains"
-    year: 2010
+    year: 2011
     journal: "Computing"
     volume: 91
     issue: 3

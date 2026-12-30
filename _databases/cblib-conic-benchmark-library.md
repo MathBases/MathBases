@@ -40,7 +40,7 @@ companion_papers:
       - family-names: Friberg
         given-names: Henrik A.
     title: "CBLIB 2014: a benchmark library for conic mixed-integer and continuous optimization"
-    year: 2015
+    year: 2016
     journal: "Mathematical Programming Computation"
     volume: 8
     issue: 2

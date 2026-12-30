@@ -40,7 +40,7 @@ companion_papers:
         given-names: Wilhelm
       - family-names: Pohst
         given-names: Michael
-    title: "On maximal finite irreducible subgroups of 𝐺𝐿(𝑛,𝑍). I. The five and seven dimensional cases"
+    title: "On maximal finite irreducible subgroups of $GL(n,\\mathbb{Z})$. I. The five and seven dimensional cases"
     year: 1977
     journal: "Mathematics of Computation"
     volume: 31
@@ -55,7 +55,7 @@ companion_papers:
         given-names: Wilhelm
       - family-names: Pohst
         given-names: Michael
-    title: "On maximal finite irreducible subgroups of 𝐺𝐿(𝑛,𝑍). II. The six dimensional case"
+    title: "On maximal finite irreducible subgroups of $GL(n,\\mathbb{Z})$. II. The six dimensional case"
     year: 1977
     journal: "Mathematics of Computation"
     volume: 31
@@ -70,7 +70,7 @@ companion_papers:
         given-names: Wilhelm
       - family-names: Pohst
         given-names: Michael
-    title: "On maximal finite irreducible subgroups of 𝐺𝐿(𝑛,𝑍). III. The nine-dimensional case"
+    title: "On maximal finite irreducible subgroups of $GL(n,\\mathbb{Z})$. III. The nine-dimensional case"
     year: 1980
     journal: "Mathematics of Computation"
     volume: 34
@@ -122,7 +122,7 @@ companion_papers:
     authors:
       - family-names: Nebe
         given-names: Gabriele
-    title: "Finite subgroups of GLn(Q) for 25 ≤ n ≤ 31"
+    title: "Finite subgroups of $GL_n(\\mathbb{Q})$ for $25 \\le n \\le 31$"
     year: 1996
     journal: "Communications in Algebra"
     volume: 24

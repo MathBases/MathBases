@@ -38,7 +38,8 @@ companion_papers:
       - family-names: Montgomery
         given-names: Peter L.
       - family-names: Riele
-        given-names: Herman J. J. te
+        given-names: Herman J. J.
+        name-particle: te
     title: "Factorizations of Cunningham numbers with bases 13 to 99"
     year: 2010
     arxiv: "1004.3169"

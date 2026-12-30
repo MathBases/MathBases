@@ -42,7 +42,7 @@ companion_papers:
       - family-names: Toint
         given-names: Philippe L.
     title: "CUTEst: a Constrained and Unconstrained Testing Environment with safe threads for mathematical optimization"
-    year: 2014
+    year: 2015
     journal: "Computational Optimization and Applications"
     volume: 60
     issue: 3

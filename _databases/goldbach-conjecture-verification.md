@@ -39,8 +39,8 @@ companion_papers:
         given-names: Siegfried
       - family-names: Pardi
         given-names: Silvio
-    title: "Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4⋅10¹⁸"
-    year: 2013
+    title: "Empirical verification of the even Goldbach conjecture and computation of prime gaps up to $4\\cdot10^{18}$"
+    year: 2014
     journal: "Mathematics of Computation"
     volume: 83
     issue: 288

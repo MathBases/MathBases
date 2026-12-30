@@ -39,9 +39,10 @@ citation:
     year: 2015
     isbn: 978-0-12-384933-5
     doi: 10.1016/C2010-0-64839-5
-    notes: "Eighth edition, translated from the Russian"
+    notes: "Eighth edition, edited by Daniel Zwillinger and Victor Moll, translated from the Russian"
 references:
   - url: "https://zbmath.org/1300.65001"
+  - url: "https://www.mathtable.com/gr/"
 tags:
   - "definite integrals"
   - "indefinite integrals"

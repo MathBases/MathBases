@@ -17,8 +17,9 @@ access:
 date_added: 2026-12-29
 last_checked: 2026-12-29
 completeness: >
-  The nonabelian simple groups of order less than 10^9.
-short_description: "Brauer character tables of the nonabelian simple groups of order less than 10^9, for every prime dividing the group order"
+  The simple groups in the ATLAS of Finite Groups of order less than 10^9, that is, up to the McLaughlin
+  group.
+short_description: "Brauer character tables of the simple groups of order less than 10^9 in the ATLAS of Finite Groups, for every prime dividing the group order"
 related:
   - id: modular-atlas-homepage
     relation: overlaps
@@ -47,6 +48,7 @@ citation:
     notes: "London Mathematical Society Monographs, New Series, volume 11"
 references:
   - url: "https://zbmath.org/0831.20001"
+  - url: "https://www.math.rwth-aachen.de/~MOC/ABC.html"
 tags:
   - "modular representations"
   - "Brauer character tables"
@@ -55,8 +57,8 @@ tags:
   - "modular ATLAS"
 ---
 
-The modular counterpart of the ATLAS of Finite Groups, whose notation it follows. For each nonabelian
-simple group of order less than 10^9 and each prime p dividing that order, it prints the table of
+The modular counterpart of the ATLAS of Finite Groups, whose notation it follows. For each simple group
+in that ATLAS of order less than 10^9 and each prime p dividing that order, it prints the table of
 irreducible p-modular Brauer characters. An indicator records whether each representation is equivalent
 to an orthogonal one, to a symplectic one that is not orthogonal, or to neither.
 

@@ -16,9 +16,9 @@ access:
 date_added: 2026-12-29
 last_checked: 2026-12-29
 completeness: >
-  The first 52 irreducible representations in each congruence class, for all simple Lie algebras of rank at
-  most 12 (the first 104 for G2, F4 and E8).
-short_description: "Dominant weight multiplicities of irreducible representations of the simple Lie algebras of rank at most 12"
+  The first 52 irreducible representations in each congruence class, for all complex simple Lie algebras of
+  rank at most 12 (the first 104 for G2, F4 and E8).
+short_description: "Dominant weight multiplicities of irreducible representations of the complex simple Lie algebras of rank at most 12"
 authors:
   - name: Murray R. Bremner
   - name: Robert V. Moody
@@ -49,10 +49,10 @@ tags:
   - "Freudenthal formula"
 ---
 
-The book has 274 pages of tables covering the classical and exceptional simple Lie algebras of rank at
-most 12. For each congruence class of representations it treats the first 52 irreducible representations,
-ordered by the level of the highest weight. For G2, F4 and E8, which have a single congruence class, it
-treats the first 104.
+The book has 274 pages of tables covering the classical and exceptional complex simple Lie algebras of
+rank at most 12. For each congruence class of representations it treats the first 52 irreducible
+representations, ordered by the level of the highest weight. For G2, F4 and E8, which have a single
+congruence class, it treats the first 104.
 
 For each representation the tables give the multiplicities of the dominant weights, the dimension and the
 number of levels; for each dominant weight they give the size of its Weyl group orbit and its scalar

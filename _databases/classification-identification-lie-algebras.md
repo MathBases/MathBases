@@ -16,8 +16,8 @@ access:
 date_added: 2026-12-29
 last_checked: 2026-12-29
 completeness: >
-  All indecomposable Lie algebras of dimension at most 6.
-short_description: "Tables of all indecomposable Lie algebras of dimension at most 6, with methods for identifying a Lie algebra from its structure constants"
+  All indecomposable Lie algebras of dimension at most 6 over the real and the complex numbers.
+short_description: "Tables of all indecomposable real and complex Lie algebras of dimension at most 6, with methods for identifying a Lie algebra from its structure constants"
 related:
   - id: liealgdb-database-lie-algebras
     relation: overlaps
@@ -49,7 +49,8 @@ tags:
   - "structure constants"
 ---
 
-The last of the four parts consists of tables of the indecomposable Lie algebras of dimensions 1 to 6.
+The last of the four parts consists of tables of the indecomposable Lie algebras of dimensions 1 to 6
+over the real and the complex numbers.
 
 The other parts cover general theory, algorithms that take structure constants and find the radical, the
 Levi factor and a decomposition into a direct sum, and the classification of solvable extensions of

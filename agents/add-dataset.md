@@ -148,8 +148,16 @@ the variant for it.
   claims it. A reader will use this to decide whether a missing object means the object does not
   exist, so do not strengthen the source's wording.
 - Body (below the closing `---`): one or two short paragraphs or a list saying what the objects
-  are, what is recorded about them, and how to get at the data. Write it yourself. Do not paste
-  the site's own text, which may be under a license incompatible with MathBases' CC BY-SA.
+  are, what is recorded about them, and how to get at the data. Write it yourself, concisely and in
+  the plain style of the existing entries. The site is a source of facts, not of wording, and a
+  close paraphrase of its prose counts as copied. Terminology, names of objects, numbers, bounds
+  and precise statements of scope may match the source.
+- Where a rewording would lose accuracy, quote the source in quotation marks and attribute it
+  ("the authors state ..."). Text may also be copied as it stands when the wording is itself
+  the data (`title`, the fields of a `citation`, license terms quoted in `license_note`), when
+  the site publishes its text under CC0, CC BY or CC BY-SA and the entry says where the text
+  comes from and under which license, or when the human maintains the database and it is their
+  own text. Check the license of the site's text, which can differ from that of the data.
 
 ### Tags and badges
 
@@ -218,7 +226,9 @@ A pull request is public and is made from the human's GitHub account. Show them 
 file and get their agreement before you push or open it.
 
 - Fork `MathBases/MathBases` and branch from `main`. Name the branch `add-<id>`.
-- One dataset per pull request, unless several entries are pieces of one project.
+- One dataset per pull request, unless several entries are pieces of one project. Before a
+  bulk submission, whether as one pull request or spread over several, the human must talk to
+  the editorial board (<https://mathbases.org/board>); do not start one on your own.
 - Commit only `_databases/<id>.md`, plus `_data/areas.yml` or `_data/facets.yml` if the entry
   needs a value they lack (an area, license identifier, format or software name).
   `_site/` and `_data/sort_keys.yml` are generated and ignored.
@@ -227,12 +237,16 @@ file and get their agreement before you push or open it.
   - what the dataset is, with its URL;
   - where the facts in the entry came from (the pages or papers you read);
   - the submitter's relationship to the dataset (author, user, none);
-  - that the entry was drafted by an AI agent, and which fields the human confirmed.
+  - that AI was used: which model, what it was used for, and which fields the human confirmed.
+- Name the model in a `Co-authored-by` trailer on each commit you write.
 - The `Validate` check must pass. Members of the editorial board review entries; answer their
   comments by pushing further commits to the same branch.
 
-Contributions are released under CC BY-SA 4.0 (see `LICENSE`). Opening the pull request is the
-submitter's agreement to that.
+The person who opens the pull request is responsible for the entry, and editors may close a
+submission that does not meet the [submission standards](https://mathbases.org/policies#submissions)
+without a detailed review. By opening it the submitter licenses their own contribution under
+CC BY-SA 4.0 (see `LICENSE`); text quoted or copied from a database's site stays under that
+site's terms.
 
 ## 6. If you cannot open a pull request
 
@@ -261,6 +275,7 @@ This also needs the human's agreement first.
 - [ ] Every value traces to a source; nothing left from the template
 - [ ] `license` is stated by the source, or `none` if you looked and found no terms
 - [ ] `last_checked` is today
-- [ ] Body is written in your own words
+- [ ] Body is written in your own words; anything quoted or copied is marked and attributed
+- [ ] The pull request names the model and what it was used for
 - [ ] `make test` passes with no warning for the file
 - [ ] The human has seen the file and agreed to the pull request

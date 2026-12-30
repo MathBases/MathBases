@@ -44,7 +44,7 @@ You are responsible for what you submit, and a reviewer will treat it as yours.
 
 ## Saying so
 
-Say in the pull request that an agent drafted the entry or article, and which parts you checked.  The contribution is reviewed in the same way as any other.  Other projects have their own rules: some, such as mathlib and π-Base, ask contributors to declare AI assistance and to vouch personally for what they submit, so check before contributing a database's data or code elsewhere.
+The [submission standards](/policies#submissions) apply to every entry, however it was produced.  If you used AI, say so in the issue or pull request: which model, and what you used it for.  Commits that an agent wrote should name the model in a `Co-authored-by` trailer, which most coding agents add by default.  Talk to the [editorial board](/board) before a bulk submission, which an agent makes easy to produce.  Editors may close a submission that does not meet the standards without a detailed review.  Other projects have their own rules: some, such as mathlib and π-Base, ask contributors to declare AI assistance and to vouch personally for what they submit, so check before contributing a database's data or code elsewhere.
 
 ## Guides for agents
 

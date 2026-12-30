@@ -59,6 +59,10 @@ make serve    # serve at http://127.0.0.1:4000 with rebuild on change
   `template.md`, `create.md` or an article in a way that alters the advice, update the matching
   guide in the same change.
 - Links between site pages are root-relative without an extension (`/a/schema`, `/d/lmfdb`).
-- Content is licensed CC BY-SA 4.0. Do not paste text from other sites.
+- Content is licensed CC BY-SA 4.0. Write in your own words; text quoted or copied from a
+  database's site is marked, attributed and stays under that site's terms. The rules are in
+  `policies.md` under "Submission standards and use of AI".
+- Name the model in a `Co-authored-by` trailer on commits you write, and say in the pull
+  request which model was used and for what.
 - Pull requests go to `main` of `MathBases/MathBases`; the `live` branch is what is deployed.
   Opening one is the human's decision.

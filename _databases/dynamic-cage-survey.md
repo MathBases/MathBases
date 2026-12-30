@@ -38,6 +38,8 @@ companion_papers:
     doi: "10.37236/37"
     notes: "#DS16: Jul 26, 2013"
 related:
+  - id: electronic-journal-combinatorics-dynamic-surveys
+    relation: part of
   - id: cages
     relation: overlaps
 version: "3"

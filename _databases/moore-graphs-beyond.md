@@ -38,6 +38,8 @@ companion_papers:
     doi: "10.37236/35"
     notes: "Version of May 16, 2013"
 related:
+  - id: electronic-journal-combinatorics-dynamic-surveys
+    relation: part of
   - id: degree-diameter-table-graphs
     relation: overlaps
 version: "2"

@@ -36,6 +36,8 @@ companion_papers:
     doi: "10.37236/28"
     notes: "Version of Aug 14, 2009"
 related:
+  - id: electronic-journal-combinatorics-dynamic-surveys
+    relation: part of
   - id: erichs-packing-center
     relation: overlaps
 version: "5"

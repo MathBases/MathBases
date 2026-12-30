@@ -19,14 +19,16 @@ license: "none"
 num_objects: 72
 last_checked: 2026-12-19
 short_description: "The best arrangements found by Hardin and Sloane of n = 4 to 75 points in 3 dimensions minimising the Lennard-Jones potential, with coordinates."
-related:
-  - id: sloane-tables
-    relation: part of
 authors:
   - name: R. H. Hardin
   - name: N. J. A. Sloane
     homepage: "http://NeilSloane.com/"
     orcid: "https://orcid.org/0000-0001-7386-5222"
+related:
+  - id: sloane-tables
+    relation: part of
+  - id: cambridge-energy-landscape-database
+    relation: superseded by
 references:
   - doi: "10.1007/BF02570704"
 tags:

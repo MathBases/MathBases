@@ -32,6 +32,16 @@ authors:
   - name: gexi
     orcid: "https://orcid.org/0009-0009-3316-5622"
 short_description: "Indexed finite-field generalized Hadamard constructions and their Butson consequences, with proof modules and verification data."
+citation:
+  - key: gexi2026butson013
+    type: software
+    authors:
+      - family-names: gexi
+    title: "Butson and Generalized Hadamard Matrices: Existence, Constructions and Classification"
+    year: 2026
+    version: "0.1.3"
+    publisher: Zenodo
+    doi: "10.5281/zenodo.25599331"
 references:
   - doi: "10.5281/zenodo.25599331"
 tags:

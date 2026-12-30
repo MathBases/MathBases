@@ -27,7 +27,18 @@ authors:
     homepage: "http://krystalguo.com/"
     orcid: "https://orcid.org/0000-0001-8776-537X"
 companion_papers:
-  - "1201.5317"
+  - key: potocnik2012cubic
+    type: article
+    authors:
+      - family-names: Potocnik
+        given-names: Primoz
+      - family-names: Spiga
+        given-names: Pablo
+      - family-names: Verret
+        given-names: Gabriel
+    title: "Cubic vertex-transitive graphs on up to 1280 vertices"
+    year: 2012
+    arxiv: "1201.5317"
 related:
   - id: cubic-vertex-transitive-graphs-up-1280
     relation: overlaps

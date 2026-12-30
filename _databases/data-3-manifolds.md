@@ -42,8 +42,14 @@ companion_papers:
         given-names: Bruno
       - family-names: Petronio
         given-names: Carlo
-    title: "3-Manifolds with complexity at most 9"
-    year: 2000
+    title: "Three-Manifolds Having Complexity At Most 9"
+    year: 2001
+    journal: "Experimental Mathematics"
+    volume: 10
+    issue: 2
+    start: 207
+    end: 236
+    doi: "10.1080/10586458.2001.10504444"
     arxiv: "math/0005104"
   - key: frigerio2002small
     type: article
@@ -55,7 +61,13 @@ companion_papers:
       - family-names: Petronio
         given-names: Carlo
     title: "Small hyperbolic 3-manifolds with geodesic boundary"
-    year: 2002
+    year: 2004
+    journal: "Experimental Mathematics"
+    volume: 13
+    issue: 2
+    start: 171
+    end: 184
+    doi: "10.1080/10586458.2004.10504531"
     arxiv: "math/0211425"
 tags:
   - complexity

@@ -1,5 +1,7 @@
 ---
 id: polydb
+redirect_from:
+  - /dataset/polydb
 location: https://polydb.org/
 authors:
 - name: Andreas Paffenholz

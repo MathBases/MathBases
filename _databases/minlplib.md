@@ -28,7 +28,23 @@ authors:
     homepage: "https://www.gams.com/~svigerske/"
     orcid: "https://orcid.org/0009-0001-2262-0601"
 companion_papers:
-  - "10.1287/ijoc.15.1.114.15159"
+  - key: bussieck2003minlplib
+    type: article
+    authors:
+      - family-names: Bussieck
+        given-names: Michael R.
+      - family-names: Drud
+        given-names: Arne Stolbjerg
+      - family-names: Meeraus
+        given-names: Alexander
+    title: "MINLPLib—A Collection of Test Models for Mixed-Integer Nonlinear Programming"
+    year: 2003
+    journal: "INFORMS Journal on Computing"
+    volume: 15
+    issue: 1
+    start: 114
+    end: 119
+    doi: "10.1287/ijoc.15.1.114.15159"
 tags:
   - "MINLP"
   - "mixed-integer nonlinear programming"

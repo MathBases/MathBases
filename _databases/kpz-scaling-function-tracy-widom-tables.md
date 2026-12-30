@@ -28,7 +28,16 @@ authors:
   - name: Herbert Spohn
     homepage: "https://www-m5.ma.tum.de/Allgemeines/HerbertSpohn"
 companion_papers:
-  - "cond-mat/0212519"
+  - key: praehofer2002exact
+    type: article
+    authors:
+      - family-names: Praehofer
+        given-names: Michael
+      - family-names: Spohn
+        given-names: Herbert
+    title: "Exact scaling functions for one-dimensional stationary KPZ growth"
+    year: 2002
+    arxiv: "cond-mat/0212519"
 references:
   - url: "https://www-m5.ma.tum.de/KPZ/"
 tags:

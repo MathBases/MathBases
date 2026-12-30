@@ -40,9 +40,38 @@ related:
   - id: hadamard-maximal-determinant-problem-2
     relation: overlaps
 companion_papers:
-  - "1112.4160"
-  - "1112.4671"
-  - "1208.3819"
+  - key: brent2011maximal
+    type: article
+    authors:
+      - family-names: Brent
+        given-names: Richard P.
+      - family-names: Orrick
+        given-names: William
+      - family-names: Osborn
+        given-names: Judy-anne
+      - family-names: Zimmermann
+        given-names: Paul
+    title: "Maximal determinants and saturated D-optimal designs of orders 19 and 37"
+    year: 2011
+    arxiv: "1112.4160"
+  - key: brent2011finding
+    type: article
+    authors:
+      - family-names: Brent
+        given-names: Richard P.
+    title: "Finding D-optimal designs by randomised decomposition and switching"
+    year: 2011
+    arxiv: "1112.4671"
+  - key: brent2012minors
+    type: article
+    authors:
+      - family-names: Brent
+        given-names: Richard P.
+      - family-names: Osborn
+        given-names: Judy-anne H.
+    title: "On minors of maximal determinant matrices"
+    year: 2012
+    arxiv: "1208.3819"
 tags:
   - "D-optimal designs"
   - "Gram matrices"

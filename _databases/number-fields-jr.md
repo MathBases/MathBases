@@ -5,6 +5,9 @@ authors:
 - name: David P. Roberts
   homepage: https://www.davidproberts.net/
 id: number-fields-jr
+redirect_from:
+  - /d/number_fields_jr
+  - /dataset/number-fields-jr
 location: https://hobbes.la.asu.edu/NFDB/
 companion_papers:
   - key: jones2014database
@@ -16,6 +19,12 @@ companion_papers:
         given-names: David P.
     title: "A database of number fields"
     year: 2014
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 17
+    issue: 1
+    start: 595
+    end: 618
+    doi: "10.1112/S1461157014000424"
     arxiv: "1404.0266"
 area:
 - number theory

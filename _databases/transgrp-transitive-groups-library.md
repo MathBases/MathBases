@@ -36,10 +36,60 @@ authors:
     homepage: "https://www.math.colostate.edu/~hulpke"
     orcid: "https://orcid.org/0000-0002-5210-6283"
 companion_papers:
-  - "10.1112/S1461157000000115"
-  - "10.1016/j.jsc.2004.08.002"
-  - "10.1080/10586458.2008.10129046"
-  - "1811.09015"
+  - key: conway1998transitive
+    type: article
+    authors:
+      - family-names: Conway
+        given-names: John H.
+      - family-names: Hulpke
+        given-names: Alexander
+      - family-names: McKay
+        given-names: John
+    title: "On Transitive Permutation Groups"
+    year: 1998
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 1
+    start: 1
+    end: 8
+    doi: "10.1112/S1461157000000115"
+  - key: hulpke2005constructing
+    type: article
+    authors:
+      - family-names: Hulpke
+        given-names: Alexander
+    title: "Constructing transitive permutation groups"
+    year: 2005
+    journal: "Journal of Symbolic Computation"
+    volume: 39
+    issue: 1
+    start: 1
+    end: 30
+    doi: "10.1016/j.jsc.2004.08.002"
+  - key: cannon2008transitive
+    type: article
+    authors:
+      - family-names: Cannon
+        given-names: John J.
+      - family-names: Holt
+        given-names: Derek F.
+    title: "The Transitive Permutation Groups of Degree 32"
+    year: 2008
+    journal: "Experimental Mathematics"
+    volume: 17
+    issue: 3
+    start: 307
+    end: 314
+    doi: "10.1080/10586458.2008.10129046"
+  - key: holt2018census
+    type: article
+    authors:
+      - family-names: Holt
+        given-names: Derek
+      - family-names: Royle
+        given-names: Gordon
+    title: "A Census of Small Transitive Groups and Vertex-Transitive Graphs"
+    year: 2018
+    arxiv: "1811.09015"
 tags:
   - "permutation groups"
   - "TransitiveGroup"

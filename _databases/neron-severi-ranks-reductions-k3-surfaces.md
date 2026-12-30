@@ -27,7 +27,16 @@ authors:
     homepage: "https://courant.nyu.edu/~tschinke/"
     orcid: "https://orcid.org/0000-0002-8310-7107"
 companion_papers:
-  - "1405.2265"
+  - key: costa2014variation
+    type: article
+    authors:
+      - family-names: Costa
+        given-names: Edgar
+      - family-names: Tschinkel
+        given-names: Yuri
+    title: "Variation of Neron-Severi ranks of reductions of K3 surfaces"
+    year: 2014
+    arxiv: "1405.2265"
 tags:
   - "Picard rank"
   - "Picard number"

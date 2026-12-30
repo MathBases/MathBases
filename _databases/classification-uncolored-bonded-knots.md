@@ -26,7 +26,18 @@ authors:
   - name: Boštjan Gabrovšek
     orcid: "https://orcid.org/0000-0002-8272-5392"
 companion_papers:
-  - "2603.18768"
+  - key: gabrovsek2026classification
+    type: article
+    authors:
+      - family-names: Gabrovšek
+        given-names: Boštjan
+      - family-names: Simonič
+        given-names: Matic
+      - family-names: Niemyska
+        given-names: Wanda
+    title: "Classification of (uncolored) bonded knots and links"
+    year: 2026
+    arxiv: "2603.18768"
 tags:
   - "handcuff links"
   - "knotted graphs"

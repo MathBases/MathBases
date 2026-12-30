@@ -34,7 +34,18 @@ authors:
     homepage: "https://tu-dresden.de/mn/math/geometrie/kummer"
     orcid: "https://orcid.org/0000-0001-6378-4808"
 companion_papers:
-  - "2011.13860"
+  - key: brysiewicz2020nodes
+    type: article
+    authors:
+      - family-names: Brysiewicz
+        given-names: Taylor
+      - family-names: Kozhasov
+        given-names: Khazhgali
+      - family-names: Kummer
+        given-names: Mario
+    title: "Nodes on quintic spectrahedra"
+    year: 2020
+    arxiv: "2011.13860"
 contact_email: "Taylor.Brysiewicz@mis.mpg.de"
 tags:
   - "symmetroids"

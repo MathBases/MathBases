@@ -21,7 +21,14 @@ authors:
     homepage: "https://cs.indstate.edu/ge/"
     orcid: "https://orcid.org/0000-0003-2023-8887"
 companion_papers:
-  - "2310.17099"
+  - key: exoo2023lower
+    type: article
+    authors:
+      - family-names: Exoo
+        given-names: Geoffrey
+    title: "A Lower Bound for R(5,6)"
+    year: 2023
+    arxiv: "2310.17099"
 references:
   - url: "https://cs.indstate.edu/ge/SmallRamsey/index.html"
   - doi: 10.37236/21

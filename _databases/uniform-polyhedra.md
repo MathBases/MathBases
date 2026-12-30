@@ -26,7 +26,19 @@ short_description: "Eighty pages covering the 75 uniform polyhedra and the prism
 authors:
   - name: Roman E. Maeder
 companion_papers:
-  - "10.1007/BF01263494"
+  - key: harel1993uniform
+    type: article
+    authors:
+      - family-names: Har'el
+        given-names: Zvi
+    title: "Uniform solution for uniform polyhedra"
+    year: 1993
+    journal: "Geometriae Dedicata"
+    volume: 47
+    issue: 1
+    start: 57
+    end: 110
+    doi: "10.1007/BF01263494"
 references:
   - isbn: 0124649920
 tags:

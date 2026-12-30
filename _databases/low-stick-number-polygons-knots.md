@@ -38,7 +38,20 @@ authors:
     orcid: "https://orcid.org/0000-0002-4811-8409"
     homepage: "https://shonkwiler.org/"
 companion_papers:
-  - "2508.18263"
+  - key: cantarella2025upper
+    type: article
+    authors:
+      - family-names: Cantarella
+        given-names: Jason
+      - family-names: Rechnitzer
+        given-names: Andrew
+      - family-names: Schumacher
+        given-names: Henrik
+      - family-names: Shonkwiler
+        given-names: Clayton
+    title: "New Upper Bounds for Stick Numbers"
+    year: 2025
+    arxiv: "2508.18263"
 citation:
   - key: cantarella2025lowstick
     type: data

@@ -35,7 +35,15 @@ authors:
   - name: Filip Najman
     homepage: "https://web.math.pmf.unizg.hr/~fnajman/"
 companion_papers:
-  - "1202.4355"
+  - key: vanhoeij2012low
+    type: article
+    authors:
+      - family-names: Hoeij
+        given-names: Mark
+        name-particle: van
+    title: "Low Degree Places on the Modular Curve X1(N)"
+    year: 2012
+    arxiv: "1202.4355"
 references:
   - arxiv: "1808.04520"
   - arxiv: "1211.2188"

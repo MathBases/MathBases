@@ -32,7 +32,16 @@ authors:
     orcid: "https://orcid.org/0000-0003-3117-5244"
     homepage: "https://people.tamu.edu/~sgongli/"
 companion_papers:
-  - "2512.21825"
+  - key: dunfield2025ribbon
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M.
+      - family-names: Gong
+        given-names: Sherry
+    title: "Ribbon concordances and slice obstructions: experiments and examples"
+    year: 2025
+    arxiv: "2512.21825"
 citation:
   - key: dunfield2025ribbondata
     type: data

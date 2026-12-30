@@ -42,7 +42,20 @@ authors:
     orcid: "https://orcid.org/0000-0003-2340-5257"
     homepage: "https://kasprzyk.work/"
 companion_papers:
-  - "2112.00632"
+  - key: coates2022quantumperioddatabases
+    type: article
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander
+    title: "Databases of quantum periods for Fano manifolds"
+    year: 2022
+    journal: "Scientific Data"
+    volume: 9
+    start: 163
+    doi: "10.1038/s41597-022-01232-6"
+    arxiv: "2112.00632"
 citation:
   - key: coates2022quantumperioddatabases
     type: article

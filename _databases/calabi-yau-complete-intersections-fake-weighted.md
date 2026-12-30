@@ -32,7 +32,14 @@ authors:
   - name: Marco Ghirlanda
     orcid: "https://orcid.org/0009-0008-6768-735X"
 companion_papers:
-  - "2602.13057"
+  - key: ghirlanda2026calabi
+    type: article
+    authors:
+      - family-names: Ghirlanda
+        given-names: Marco
+    title: "Calabi-Yau complete intersections in fake weighted projective spaces"
+    year: 2026
+    arxiv: "2602.13057"
 references:
   - url: "https://zenodo.org/records/17296449"
 tags:

@@ -47,13 +47,7 @@ classes: index-page
         {%- for pair in sorted_pairs -%}
             {%- assign idx = pair | split: "@@@" | last | times: 1 -%}
             {%- assign p = site.databases[idx] -%}
-            {%- assign successor = p.related | where: "relation", "superseded by" | first -%}
-            {%- if p.accessible == false -%}{%- assign status = "offline" -%}
-            {%- elsif successor -%}{%- assign status = "superseded" -%}
-            {%- elsif p.access contains "book" -%}{%- assign status = "print" -%}
-            {%- elsif p.end_date -%}{%- assign status = "static" -%}
-            {%- else -%}{%- assign status = "active" -%}{%- endif -%}
-            {%- capture access -%}{{ p.access | join: "|" }}{% if p.searchable %}|search{% endif %}{% if p.badges contains "downloadable2" or p.badges contains "downloadable3" %}|download{% endif %}{%- endcapture -%}
+            {%- include entry-derived.html p=p -%}
             <tr data-kind="{{ p.kind }}" data-area="{{ p.area | join: '|' }}" data-compiled_by="{{ p.compiled_by | join: '|' }}" data-access="{{ access }}" data-software="{{ p.software | join: '|' }}" data-audience="{{ p.audience | join: '|' }}" data-status="{{ status }}" data-badges="{{ p.badges | join: ' ' }}" data-n="{{ p.num_objects }}">
                 <td>{{ site.data.sort_keys[p.slug] | default: p.title | downcase }}</td>
                 {%- comment -%} data-search keeps the word "Details" out of the search index. {%- endcomment -%}
@@ -66,7 +60,7 @@ classes: index-page
                     {%- if p.accessible != null and p.accessible == false -%}
                     <span class="entry-title"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>{{ p.title }}</span> (no longer online{% if p.mirrors.size > 0 %}; <a href="{{ p.mirrors.first }}" target="_blank">copy</a>{% endif %})
                     {%- else -%}
-                    <a class="entry-title" href="{{ p.location }}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
+                    <a class="entry-title" href="{% include location-url.html location=p.location %}" target="_blank"{% if desc != "" %} aria-describedby="desc-{{ p.slug }}"{% endif %}>
                         {{ p.title }}
                         {%- if p.access contains "book" %}
                         <i class="fas fa-book-open" title="Printed book: links to a catalogue record" aria-hidden="true"></i><span class="sr-only"> (printed book)</span>
@@ -89,7 +83,7 @@ classes: index-page
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
                     {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
                     {%- for c in p.companion_papers -%}
-                        {%- capture href -%}{% include ref_link.html c=c %}{%- endcapture -%}
+                        {%- capture href -%}{% include ref_link.html c=c prefer="arxiv" %}{%- endcapture -%}
                         {%- unless forloop.first %}, {% endunless -%}
                         {%- if c.title -%}
                             {%- assign people = c.authors | default: c.editors -%}

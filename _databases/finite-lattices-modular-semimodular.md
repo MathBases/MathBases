@@ -4,6 +4,9 @@ authors:
   orcid: "https://orcid.org/0000-0003-4859-1463"
 num_datasets: 6
 id: finite-lattices-modular-semimodular
+redirect_from:
+  - /d/finite_lattices_modular_semimodular
+  - /dataset/finite-lattices-modular-semimodular
 location: https://b2share.eudat.eu/records/f2sbs-wjc53
 num_objects: 17194000000
 size: 12300000000
@@ -24,7 +27,13 @@ companion_papers:
       - family-names: Kohonen
         given-names: Jukka
     title: "Generating modular lattices of up to 30 elements"
-    year: 2017
+    year: 2019
+    journal: "Order"
+    volume: 36
+    issue: 3
+    start: 423
+    end: 435
+    doi: "10.1007/s11083-018-9475-2"
     arxiv: "1708.03750"
 area:
 - combinatorics

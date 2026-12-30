@@ -35,7 +35,18 @@ authors:
     homepage: "https://perso.uclouvain.be/pedro.vaz/"
     orcid: "https://orcid.org/0000-0001-9422-4707"
 companion_papers:
-  - "2412.01283"
+  - key: lacabanne2024big
+    type: article
+    authors:
+      - family-names: Lacabanne
+        given-names: Abel
+      - family-names: Tubbenhauer
+        given-names: Daniel
+      - family-names: Vaz
+        given-names: Pedro
+    title: "Big data approach to Kazhdan-Lusztig polynomials"
+    year: 2024
+    arxiv: "2412.01283"
 tags:
   - "Hecke algebras"
   - "Coxeter groups"

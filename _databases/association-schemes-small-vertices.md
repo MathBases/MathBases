@@ -4,6 +4,9 @@ authors:
 - name: Akihide Hanaki
   orcid: "https://orcid.org/0000-0003-2951-4083"
 id: association-schemes-small-vertices
+redirect_from:
+  - /d/association_schemes_small_vertices
+  - /dataset/association-schemes-small-vertices
 location: http://math.shinshu-u.ac.jp/~hanaki/as/
 area:
 - combinatorics

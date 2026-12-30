@@ -27,9 +27,45 @@ authors:
   - name: Olli Pottonen
     homepage: "http://pottonen.kapsi.fi/"
 companion_papers:
-  - "0806.2513"
-  - "1104.4013"
-  - "10.1109/18.761273"
+  - key: ostergard2008perfect
+    type: article
+    authors:
+      - family-names: Östergård
+        given-names: Patric R. J.
+      - family-names: Pottonen
+        given-names: Olli
+    title: "The Perfect Binary One-Error-Correcting Codes of Length 15: Part I–Classification"
+    year: 2008
+    arxiv: "0806.2513"
+  - key: krotov2011optimal
+    type: article
+    authors:
+      - family-names: Krotov
+        given-names: Denis S.
+      - family-names: Östergård
+        given-names: Patric R. J.
+      - family-names: Pottonen
+        given-names: Olli
+    title: "On Optimal Binary One-Error-Correcting Codes of Lengths $2^m-4$ and $2^m-3$"
+    year: 2011
+    arxiv: "1104.4013"
+  - key: ostergard1999optimal
+    type: article
+    authors:
+      - family-names: Ostergard
+        given-names: P.R.J.
+      - family-names: Baicheva
+        given-names: T.
+      - family-names: Kolev
+        given-names: E.
+    title: "Optimal binary one-error-correcting codes of length 10 have 72 codewords"
+    year: 1999
+    journal: "IEEE Transactions on Information Theory"
+    volume: 45
+    issue: 4
+    start: 1229
+    end: 1231
+    doi: "10.1109/18.761273"
 references:
   - arxiv: "0903.2749"
   - arxiv: "0909.2526"

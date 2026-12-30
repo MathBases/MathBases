@@ -24,7 +24,19 @@ authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 companion_papers:
-  - "10.37236/258"
+  - key: brouwer2009cospectral
+    type: article
+    authors:
+      - family-names: Brouwer
+        given-names: A. E.
+      - family-names: Spence
+        given-names: E.
+    title: "Cospectral Graphs on 12 Vertices"
+    year: 2009
+    journal: "The Electronic Journal of Combinatorics"
+    volume: 16
+    issue: 1
+    doi: "10.37236/258"
 references:
   - doi: 10.1016/S0195-6698(03)00100-8
 tags:

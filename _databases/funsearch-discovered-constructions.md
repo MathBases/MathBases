@@ -45,7 +45,41 @@ authors:
   - name: Pushmeet Kohli
   - name: Alhussein Fawzi
 companion_papers:
-  - "10.1038/s41586-023-06924-6"
+  - key: funsearch2023
+    type: article
+    authors:
+      - family-names: Romera-Paredes
+        given-names: Bernardino
+      - family-names: Barekatain
+        given-names: Mohammadamin
+      - family-names: Novikov
+        given-names: Alexander
+      - family-names: Balog
+        given-names: Matej
+      - family-names: Kumar
+        given-names: M. Pawan
+      - family-names: Dupont
+        given-names: Emilien
+      - family-names: Ruiz
+        given-names: Francisco J. R.
+      - family-names: Ellenberg
+        given-names: Jordan
+      - family-names: Wang
+        given-names: Pengming
+      - family-names: Fawzi
+        given-names: Omar
+      - family-names: Kohli
+        given-names: Pushmeet
+      - family-names: Fawzi
+        given-names: Alhussein
+    title: "Mathematical discoveries from program search with large language models"
+    year: 2023
+    journal: "Nature"
+    volume: 625
+    issue: 7995
+    start: 468
+    end: 475
+    doi: "10.1038/s41586-023-06924-6"
 tags:
   - "cap sets"
   - "admissible sets"

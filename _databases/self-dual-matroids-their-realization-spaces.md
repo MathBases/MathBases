@@ -42,7 +42,20 @@ authors:
   - name: Raluca Vlad
     orcid: "https://orcid.org/0009-0009-4410-5385"
 companion_papers:
-  - "2212.05910"
+  - key: geiger2022self
+    type: article
+    authors:
+      - family-names: Geiger
+        given-names: Alheydis
+      - family-names: Hashimoto
+        given-names: Sachi
+      - family-names: Sturmfels
+        given-names: Bernd
+      - family-names: Vlad
+        given-names: Raluca
+    title: "Self-dual matroids from canonical curves"
+    year: 2022
+    arxiv: "2212.05910"
 references:
   - url: "https://mathrepo.mis.mpg.de/selfdual/"
 tags:

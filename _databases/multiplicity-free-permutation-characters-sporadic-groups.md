@@ -26,7 +26,21 @@ authors:
   - name: Klaus Lux
     homepage: "https://math.arizona.edu/people/klux"
 companion_papers:
-  - "10.1080/00927879608825701"
+  - key: breuer1996multiplicity
+    type: article
+    authors:
+      - family-names: Breuer
+        given-names: T.
+      - family-names: Lux
+        given-names: K.
+    title: "The multiplicity-free permutation characters of the sporadic simple groups and their automorphism groups"
+    year: 1996
+    journal: "Communications in Algebra"
+    volume: 24
+    issue: 7
+    start: 2293
+    end: 2316
+    doi: "10.1080/00927879608825701"
 last_checked: 2026-12-19
 completeness: >
   All faithful multiplicity-free permutation characters of the sporadic simple groups and their

@@ -10,6 +10,9 @@ authors:
   name: Scott Kolodziej
   orcid: "https://orcid.org/0000-0001-8340-0824"
 id: suitesparse-matrix-collection
+redirect_from:
+  - /d/suitesparse_matrix_collection
+  - /dataset/suitesparse-matrix-collection
 location: https://sparse.tamu.edu/
 num_objects: 2904
 area:
@@ -50,8 +53,33 @@ companion_papers:
     start: 1
     end: 25
     doi: "10.1145/2049662.2049663"
+  - key: kolodziej2019suitesparse
+    type: article
+    authors:
+      - family-names: Kolodziej
+        given-names: Scott
+      - family-names: Aznaveh
+        given-names: Mohsen
+      - family-names: Bullock
+        given-names: Matthew
+      - family-names: David
+        given-names: Jarrett
+      - family-names: Davis
+        given-names: Timothy
+      - family-names: Henderson
+        given-names: Matthew
+      - family-names: Hu
+        given-names: Yifan
+      - family-names: Sandstrom
+        given-names: Read
+    title: "The SuiteSparse Matrix Collection Website Interface"
+    year: 2019
+    journal: "Journal of Open Source Software"
+    volume: 4
+    issue: 35
+    start: 1244
+    doi: "10.21105/joss.01244"
 references:
-- doi: 10.21105/joss.01244
 - doi: 10.1145/62038.62043
 citation:
   - key: davis2011florida

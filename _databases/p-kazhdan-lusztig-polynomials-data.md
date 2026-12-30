@@ -32,7 +32,16 @@ authors:
     homepage: "https://www.dtubbenhauer.com/"
     orcid: "https://orcid.org/0000-0001-7265-5047"
 companion_papers:
-  - "2609.31781"
+  - key: baine2026torsion
+    type: article
+    authors:
+      - family-names: Baine
+        given-names: Joseph
+      - family-names: Tubbenhauer
+        given-names: Daniel
+    title: "Torsion proliferation"
+    year: 2026
+    arxiv: "2609.31781"
 tags:
   - "Kazhdan-Lusztig polynomials"
   - "p-Kazhdan-Lusztig polynomials"

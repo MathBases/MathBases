@@ -40,8 +40,26 @@ authors:
     homepage: "https://www.maartenderickx.nl/"
     orcid: "https://orcid.org/0000-0001-7186-2087"
 companion_papers:
-  - "1307.5719"
-  - "1202.4355"
+  - key: derickx2013gonality
+    type: article
+    authors:
+      - family-names: Derickx
+        given-names: Maarten
+      - family-names: Hoeij
+        given-names: Mark
+        name-particle: van
+    title: "Gonality of the modular curve X1(N)"
+    year: 2013
+    arxiv: "1307.5719"
+  - key: vanhoeij2012low
+    type: article
+    authors:
+      - family-names: Hoeij
+        given-names: Mark
+        name-particle: van
+    title: "Low Degree Places on the Modular Curve X1(N)"
+    year: 2012
+    arxiv: "1202.4355"
 related:
   - id: isolated-sporadic-points-modular-curves-x1
     relation: feeds

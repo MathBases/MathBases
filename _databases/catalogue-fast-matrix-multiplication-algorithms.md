@@ -32,7 +32,14 @@ references:
 last_checked: 2026-12-19
 short_description: "Table of 5426 fast matrix multiplication algorithms (tensor decompositions) for almost all formats from 2×2 up to 32×32, with ranks, sources and symmetry groups."
 companion_papers:
-  - "1712.07935"
+  - key: sedoglavic2017non
+    type: article
+    authors:
+      - family-names: Sedoglavic
+        given-names: Alexandre
+    title: "A non-commutative algorithm for multiplying (7 $\\times$ 7) matrices using 250 multiplications"
+    year: 2017
+    arxiv: "1712.07935"
 tags:
   - "tensor rank"
   - "tensor decomposition"

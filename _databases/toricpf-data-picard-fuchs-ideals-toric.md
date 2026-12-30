@@ -44,7 +44,16 @@ authors:
   - name: Sören Kotlewski
     orcid: "https://orcid.org/0009-0000-8144-2852"
 companion_papers:
-  - "2612.23426"
+  - key: stepniczka2026picardfuchsideals
+    type: article
+    authors:
+      - family-names: Stepniczka
+        given-names: Michael
+      - family-names: Kotlewski
+        given-names: Sören
+    title: "Picard-Fuchs Ideals from Mirror Symmetry: an Algorithm for Multiparameter Calabi-Yau Threefolds"
+    year: 2026
+    arxiv: "2612.23426"
 references:
   - doi: 10.5281/zenodo.25130392
 citation:

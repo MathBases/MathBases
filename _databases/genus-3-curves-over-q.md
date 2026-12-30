@@ -34,8 +34,41 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "1602.03715"
-  - "1806.06289"
+  - key: booker2016genus2database
+    type: article
+    authors:
+      - family-names: Booker
+        given-names: Andrew R.
+      - family-names: Sijsling
+        given-names: Jeroen
+      - family-names: Sutherland
+        given-names: Andrew V.
+      - family-names: Voight
+        given-names: John
+      - family-names: Yasaki
+        given-names: Dan
+    title: "A database of genus-2 curves over the rational numbers"
+    year: 2016
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 19
+    issue: A
+    start: 235
+    end: 254
+    doi: "10.1112/S146115701600019X"
+    arxiv: "1602.03715"
+  - key: sutherland2019nonhyperelliptic
+    type: article
+    authors:
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "A database of nonhyperelliptic genus-3 curves over $\\mathbb{Q}$"
+    year: 2019
+    journal: "The Open Book Series"
+    volume: 2
+    start: 443
+    end: 459
+    doi: "10.2140/obs.2019.2.443"
+    arxiv: "1806.06289"
 citation:
   - key: booker2016genus2database
     type: article

@@ -37,7 +37,16 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "2502.16007"
+  - key: paulhus2025completely
+    type: article
+    authors:
+      - family-names: Paulhus
+        given-names: Jennifer
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Completely decomposable modular Jacobians"
+    year: 2025
+    arxiv: "2502.16007"
 references:
   - arxiv: "2106.11141"
 tags:

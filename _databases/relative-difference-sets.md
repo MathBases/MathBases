@@ -36,7 +36,12 @@ companion_papers:
       - family-names: Gordon
         given-names: Daniel M.
     title: "Cyclic relative difference sets and circulant weighing matrices"
-    year: 2025
+    year: 2026
+    journal: "Journal of Algebraic Combinatorics"
+    volume: 63
+    issue: 2
+    start: 24
+    doi: "10.1007/s10801-026-01515-w"
     arxiv: "2501.14924"
 tags:
   - combinatorial designs

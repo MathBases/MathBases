@@ -27,8 +27,28 @@ last_checked: 2026-12-19
 short_description: "Fortran codes, optimal solutions and reference results for the 306 nonlinear programming test problems of the Hock-Schittkowski collection and Schittkowski's sequel."
 contact_email: "klaus@schittkowski.de"
 companion_papers:
-  - "10.1007/978-3-642-48320-2"
-  - "10.1007/978-3-642-61582-5"
+  - key: hock1981test
+    type: book
+    authors:
+      - family-names: Hock
+        given-names: Willi
+      - family-names: Schittkowski
+        given-names: Klaus
+    title: "Test Examples for Nonlinear Programming Codes"
+    year: 1981
+    publisher: "Springer Berlin Heidelberg"
+    isbn: "9783540105619"
+    doi: "10.1007/978-3-642-48320-2"
+  - key: schittkowski1987more
+    type: book
+    authors:
+      - family-names: Schittkowski
+        given-names: Klaus
+    title: "More Test Examples for Nonlinear Programming Codes"
+    year: 1987
+    publisher: "Springer Berlin Heidelberg"
+    isbn: "9783540171829"
+    doi: "10.1007/978-3-642-61582-5"
 tags:
   - "nonlinear programming"
   - "constrained optimization"

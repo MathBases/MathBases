@@ -30,7 +30,16 @@ authors:
   - name: Victor L. Zhang
     homepage: "https://dustbringer.github.io/"
 companion_papers:
-  - "2503.15810"
+  - key: tubbenhauer2025big
+    type: article
+    authors:
+      - family-names: Tubbenhauer
+        given-names: Daniel
+      - family-names: Zhang
+        given-names: Victor
+    title: "Big data comparison of quantum invariants"
+    year: 2025
+    arxiv: "2503.15810"
 references:
   - url: "https://dustbringer.github.io/web--knot-invariant-comparison"
 tags:

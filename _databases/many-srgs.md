@@ -21,8 +21,26 @@ authors:
     homepage: "https://math.ihringer.org/"
     orcid: "https://orcid.org/0000-0001-5939-5623"
 companion_papers:
-  - "2012.08390"
-  - "2107.00076"
+  - key: ihringer2020switching
+    type: article
+    authors:
+      - family-names: Ihringer
+        given-names: Ferdinand
+    title: "Switching for Small Strongly Regular Graphs"
+    year: 2020
+    arxiv: "2012.08390"
+  - key: brouwer2021strongly
+    type: article
+    authors:
+      - family-names: Brouwer
+        given-names: A. E.
+      - family-names: Ihringer
+        given-names: F.
+      - family-names: Kantor
+        given-names: W. M.
+    title: "Strongly regular graphs satisfying the 4-vertex condition"
+    year: 2021
+    arxiv: "2107.00076"
 references:
   - arxiv: "2204.04755"
 tags:

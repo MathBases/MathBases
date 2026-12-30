@@ -25,7 +25,19 @@ authors:
     homepage: "https://people.cs.kuleuven.be/~ronald.cools/"
     orcid: "https://orcid.org/0000-0002-5567-5836"
 companion_papers:
-  - "10.1016/S0885-064X(03)00011-6"
+  - key: cools2003encyclopaedia
+    type: article
+    authors:
+      - family-names: Cools
+        given-names: Ronald
+    title: "An encyclopaedia of cubature formulas"
+    year: 2003
+    journal: "Journal of Complexity"
+    volume: 19
+    issue: 3
+    start: 445
+    end: 453
+    doi: "10.1016/S0885-064X(03)00011-6"
 references:
   - doi: 10.1016/S0377-0427(99)00229-0
   - doi: 10.1016/0377-0427(93)90027-9

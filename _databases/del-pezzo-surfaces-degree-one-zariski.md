@@ -25,7 +25,14 @@ authors:
     orcid: "https://orcid.org/0000-0002-9781-6342"
     homepage: "https://home.hiroshima-u.ac.jp/ichiro-shimada/"
 companion_papers:
-  - "2507.15210"
+  - key: shimada2025del
+    type: article
+    authors:
+      - family-names: Shimada
+        given-names: Ichiro
+    title: "Del Pezzo surfaces of degree one and examples of Zariski multiples"
+    year: 2025
+    arxiv: "2507.15210"
 tags:
   - "Zariski pairs"
   - "Zariski N-tuples"

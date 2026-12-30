@@ -43,7 +43,22 @@ authors:
     orcid: "https://orcid.org/0000-0001-6848-2227"
     homepage: "https://informatik.rub.de/symcrypt/personen/rasoolzadeh/"
 companion_papers:
-  - "2508.04644"
+  - key: beierle2025millions
+    type: article
+    authors:
+      - family-names: Beierle
+        given-names: Christof
+      - family-names: Langevin
+        given-names: Philippe
+      - family-names: Leander
+        given-names: Gregor
+      - family-names: Polujan
+        given-names: Alexandr
+      - family-names: Rasoolzadeh
+        given-names: Shahram
+    title: "Millions of inequivalent quadratic APN functions in eight variables"
+    year: 2025
+    arxiv: "2508.04644"
 tags:
   - "almost perfect nonlinear"
   - "vectorial Boolean functions"

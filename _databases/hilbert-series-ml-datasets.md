@@ -44,7 +44,28 @@ authors:
   - name: Suvajit Majumder
     orcid: "https://orcid.org/0000-0001-9861-2934"
 companion_papers:
-  - "2103.13436"
+  - key: bao2022hilbert
+    type: article
+    authors:
+      - family-names: Bao
+        given-names: Jiakang
+      - family-names: He
+        given-names: Yang-Hui
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Hofscheier
+        given-names: Johannes
+      - family-names: Kasprzyk
+        given-names: Alexander
+      - family-names: Majumder
+        given-names: Suvajit
+    title: "Hilbert series, machine learning, and applications to physics"
+    year: 2022
+    journal: "Physics Letters B"
+    volume: 827
+    start: 136966
+    doi: "10.1016/j.physletb.2022.136966"
+    arxiv: "2103.13436"
 citation:
   - key: bao2022hilbert
     type: article

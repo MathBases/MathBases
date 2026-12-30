@@ -31,7 +31,18 @@ authors:
   - name: Milena Wrobel
     orcid: "https://orcid.org/0009-0001-4439-4633"
 companion_papers:
-  - "1909.06690"
+  - key: dontenbury2019towards
+    type: article
+    authors:
+      - family-names: Donten-Bury
+        given-names: Maria
+      - family-names: Görlach
+        given-names: Paul
+      - family-names: Wrobel
+        given-names: Milena
+    title: "Towards classifying toric degenerations of cubic surfaces"
+    year: 2019
+    arxiv: "1909.06690"
 tags:
   - "Khovanskii bases"
   - "tropical Grassmannian"

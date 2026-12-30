@@ -29,9 +29,30 @@ authors:
     homepage: "https://kskedlaya.org/"
     orcid: "https://orcid.org/0000-0001-8700-8758"
 companion_papers:
-  - "2202.08382"
-  - "2206.02084"
-  - "2208.11277"
+  - key: kedlaya2022relative
+    type: article
+    authors:
+      - family-names: Kedlaya
+        given-names: Kiran S.
+    title: "The relative class number one problem for function fields, I"
+    year: 2022
+    arxiv: "2202.08382"
+  - key: kedlaya2022relativeb
+    type: article
+    authors:
+      - family-names: Kedlaya
+        given-names: Kiran S.
+    title: "The relative class number one problem for function fields, II"
+    year: 2022
+    arxiv: "2206.02084"
+  - key: kedlaya2022relativec
+    type: article
+    authors:
+      - family-names: Kedlaya
+        given-names: Kiran S.
+    title: "The relative class number one problem for function fields, III"
+    year: 2022
+    arxiv: "2208.11277"
 tags:
   - "Weil polynomials"
   - "curves over finite fields"

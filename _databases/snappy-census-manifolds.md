@@ -39,9 +39,40 @@ authors:
   - name: Jeffrey Weeks
     homepage: "http://www.geometrygames.org"
 companion_papers:
-  - "1502.00383"
-  - "2512.02142"
-  - "2512.21825"
+  - key: fominykh2015census
+    type: article
+    authors:
+      - family-names: Fominykh
+        given-names: Evgeny
+      - family-names: Garoufalidis
+        given-names: Stavros
+      - family-names: Goerner
+        given-names: Matthias
+      - family-names: Tarkaev
+        given-names: Vladimir
+      - family-names: Vesnin
+        given-names: Andrei
+    title: "A census of tetrahedral hyperbolic manifolds"
+    year: 2015
+    arxiv: "1502.00383"
+  - key: li2025complete
+    type: article
+    authors:
+      - family-names: Li
+        given-names: Shana Yunsheng
+    title: "The complete $10$-tetrahedra census of orientable cusped hyperbolic $3$-manifolds"
+    year: 2025
+    arxiv: "2512.02142"
+  - key: dunfield2025ribbon
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M.
+      - family-names: Gong
+        given-names: Sherry
+    title: "Ribbon concordances and slice obstructions: experiments and examples"
+    year: 2025
+    arxiv: "2512.21825"
 related:
   - id: complete-10-tetrahedra-census-orientable-cusped
     relation: overlaps

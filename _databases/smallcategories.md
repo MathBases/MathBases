@@ -3,6 +3,8 @@ authors:
 - homepage: https://benspitz.com/
   name: Ben Spitz
 id: smallcategories
+redirect_from:
+  - /dataset/smallcategories
 location: https://smallcats.info/
 area:
 - category theory

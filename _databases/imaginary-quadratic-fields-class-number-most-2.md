@@ -44,7 +44,14 @@ authors:
     homepage: "https://researchmap.jp/iwaokimura"
     orcid: "https://orcid.org/0000-0003-3380-6433"
 companion_papers:
-  - "2610.21511"
+  - key: kimura2026imaginary
+    type: article
+    authors:
+      - family-names: Kimura
+        given-names: Iwao
+    title: "Imaginary quadratic fields of class number at most 2000"
+    year: 2026
+    arxiv: "2610.21511"
 tags:
   - "class number problem"
   - "fundamental discriminants"

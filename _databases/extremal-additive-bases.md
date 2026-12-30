@@ -25,9 +25,32 @@ short_description: "Every extremal additive 2-basis of size up to 25 (counting 0
 authors:
   - name: Jukka Kohonen
 companion_papers:
-  - "1310.7090"
-  - "1403.5945"
-  - "1503.03416"
+  - key: kohonen2013addition
+    type: article
+    authors:
+      - family-names: Kohonen
+        given-names: Jukka
+      - family-names: Corander
+        given-names: Jukka
+    title: "Addition Chains Meet Postage Stamps: Reducing the Number of Multiplications"
+    year: 2013
+    arxiv: "1310.7090"
+  - key: kohonen2014meet
+    type: article
+    authors:
+      - family-names: Kohonen
+        given-names: Jukka
+    title: "A meet-in-the-middle algorithm for finding extremal restricted additive 2-bases"
+    year: 2014
+    arxiv: "1403.5945"
+  - key: kohonen2015early
+    type: article
+    authors:
+      - family-names: Kohonen
+        given-names: Jukka
+    title: "Early Pruning in the Restricted Postage Stamp Problem"
+    year: 2015
+    arxiv: "1503.03416"
 references:
   - url: "https://github.com/OpenDreamKit/MathDataWorkshop/blob/master/provenance-sketches/additive-basis-provenance-sketch.txt"
 tags:

@@ -3,11 +3,11 @@ layout: plain
 ---
 <h1 class="smallcaps">Improving Mathbases</h1>
 
-We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  Any contributions will be released under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file).
+We welcome contributions!  When possible, please submit a [pull request](https://docs.github.com/en/pull-requests) to our [Github repository](https://github.com/MathBases/MathBases), but you are also welcome to [open an issue](https://github.com/MathBases/MathBases/issues) or [contact us](contact).  By contributing, you license your own contribution under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license (see the repository [LICENSE](https://github.com/MathBases/MathBases/blob/main/LICENSE) file), and contributions of code under the [MIT](https://github.com/MathBases/MathBases/blob/main/LICENSE-CODE) license.  Text quoted or copied from a database's site stays under that site's terms and is not covered by this license.
 
 ## Adding databases to the index
 
-To add a new dataset to the index, you just need to create a new file in the [_databases folder](https://github.com/MathBases/MathBases/tree/main/_databases) following the [template for additions](https://raw.githubusercontent.com/MathBases/MathBases/main/template.md).  If you don't feel comfortable doing so, feel free to [open an issue](https://github.com/MathBases/MathBases/labels/database%20addition) with the "Database addition" label instead.  See our [policies](policies) for more information on what kinds of databases are in our scope.
+To add a new dataset to the index, you just need to create a new file in the [_databases folder](https://github.com/MathBases/MathBases/tree/main/_databases) following the [template for additions](https://raw.githubusercontent.com/MathBases/MathBases/main/template.md).  If you don't feel comfortable doing so, feel free to [open an issue](https://github.com/MathBases/MathBases/labels/database%20addition) with the "Database addition" label instead.  See our [policies](policies) for more information on what kinds of databases are in our scope, and for the [standards a submission must meet](policies#submissions), including when you use AI tools.
 
 The index can be filtered by kind, how the data was compiled, how it can be accessed, the software it works with, and audience.  Set the `kind`, `compiled_by`, `access`, `software` and `audience` fields described in the template so that your entry shows up under the right filters; the allowed values and their meanings are listed in [_data/facets.yml](https://github.com/MathBases/MathBases/blob/main/_data/facets.yml).
 
@@ -46,6 +46,10 @@ You may have an idea for a database but lack the time or mathematical expertise 
 ## Announcing a conference
 
 If you know of a conference or workshop focused on mathematical databases, please let us know or add it to the list of [conferences](conferences) by making a pull request.
+
+## Working with an AI agent
+
+If you are using an AI agent to prepare a contribution, read [Working with AI agents](/agents/), which says what agents do well here, what to keep for yourself and what to check.  Point the agent at the guide for the task: <a href="/agents/add-dataset.md">adding a dataset</a>, <a href="/agents/badges.md">evaluating badges</a> or <a href="/agents/create.md">helping to create a database</a>.  You remain responsible for what you submit: check the entry against the database's own site before opening a pull request, and follow the [submission standards](policies#submissions), which ask you to say in the pull request which model you used and for what.
 
 ## Validation
 

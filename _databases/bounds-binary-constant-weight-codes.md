@@ -31,7 +31,25 @@ authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 companion_papers:
-  - "10.1109/18.59932"
+  - key: brouwer1990table
+    type: article
+    authors:
+      - family-names: Brouwer
+        given-names: A.E.
+      - family-names: Shearer
+        given-names: J.B.
+      - family-names: Sloane
+        given-names: N.J.A.
+      - family-names: Smith
+        given-names: W.D.
+    title: "A new table of constant weight codes"
+    year: 1990
+    journal: "IEEE Transactions on Information Theory"
+    volume: 36
+    issue: 6
+    start: 1334
+    end: 1380
+    doi: "10.1109/18.59932"
 tags:
   - "A(n,d,w)"
   - "coding theory"

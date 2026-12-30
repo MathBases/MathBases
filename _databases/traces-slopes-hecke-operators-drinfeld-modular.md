@@ -25,7 +25,15 @@ authors:
   - name: Sjoerd de Vries
     orcid: "https://orcid.org/0009-0007-7993-367X"
 companion_papers:
-  - "2407.04555"
+  - key: devries2024traces
+    type: article
+    authors:
+      - family-names: Vries
+        given-names: Sjoerd
+        name-particle: de
+    title: "Traces of Hecke operators on Drinfeld modular forms for $\\mathrm{GL}_2(\\mathbb{F}_q[T])$"
+    year: 2024
+    arxiv: "2407.04555"
 tags:
   - "trace formula"
   - "T-adic slopes"

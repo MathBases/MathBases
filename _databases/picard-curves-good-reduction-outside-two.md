@@ -25,7 +25,20 @@ authors:
     homepage: "https://jrsijsling.eu/"
     orcid: "https://orcid.org/0000-0002-0632-9910"
 companion_papers:
-  - "1902.09624"
+  - key: bouw2019conductor
+    type: article
+    authors:
+      - family-names: Bouw
+        given-names: Irene I.
+      - family-names: Koutsianas
+        given-names: Angelos
+      - family-names: Sijsling
+        given-names: Jeroen
+      - family-names: Wewers
+        given-names: Stefan
+    title: "Conductor and discriminant of Picard curves"
+    year: 2019
+    arxiv: "1902.09624"
 tags:
   - "conductor"
   - "discriminant"

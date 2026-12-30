@@ -33,7 +33,13 @@ companion_papers:
       - family-names: White
         given-names: Colin
     title: "Small dynamical heights for quadratic polynomials and rational functions"
-    year: 2013
+    year: 2014
+    journal: "Experimental Mathematics"
+    volume: 23
+    issue: 4
+    start: 433
+    end: 447
+    doi: "10.1080/10586458.2014.938203"
     arxiv: "1312.0491"
 area:
 - dynamical systems

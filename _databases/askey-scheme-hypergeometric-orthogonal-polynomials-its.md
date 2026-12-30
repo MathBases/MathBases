@@ -22,7 +22,16 @@ authors:
   - name: Roelof Koekoek
   - name: René F. Swarttouw
 companion_papers:
-  - "math/9602214"
+  - key: koekoek1996askey
+    type: article
+    authors:
+      - family-names: Koekoek
+        given-names: Roelof
+      - family-names: Swarttouw
+        given-names: René F.
+    title: "The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue"
+    year: 1996
+    arxiv: "math/9602214"
 references:
   - paper: "R. Koekoek and R. F. Swarttouw. The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. Report 98-17, Faculty of Technical Mathematics and Informatics, Delft University of Technology, 1998."
   - doi: 10.1007/978-3-642-05014-5

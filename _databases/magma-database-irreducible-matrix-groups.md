@@ -22,8 +22,34 @@ completeness: >
   conjugacy class.
 short_description: "A Magma database of all irreducible subgroups of GL_k(p) with p prime and p^k < 2500, up to conjugacy."
 companion_papers:
-  - "10.1016/s0747-7171(03)00031-2"
-  - "10.1016/j.jalgebra.2005.04.017"
+  - key: roneydougal2003affine
+    type: article
+    authors:
+      - family-names: Roney-Dougal
+        given-names: Colva M.
+      - family-names: Unger
+        given-names: William R.
+    title: "The affine primitive permutation groups of degree less than 1000"
+    year: 2003
+    journal: "Journal of Symbolic Computation"
+    volume: 35
+    issue: 4
+    start: 421
+    end: 439
+    doi: "10.1016/s0747-7171(03)00031-2"
+  - key: roneydougal2005primitive
+    type: article
+    authors:
+      - family-names: Roney-Dougal
+        given-names: Colva M.
+    title: "The primitive permutation groups of degree less than 2500"
+    year: 2005
+    journal: "Journal of Algebra"
+    volume: 292
+    issue: 1
+    start: 154
+    end: 183
+    doi: "10.1016/j.jalgebra.2005.04.017"
 tags:
   - "general linear group"
   - "finite fields"

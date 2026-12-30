@@ -31,7 +31,14 @@ authors:
     homepage: "https://tomas.rokicki.com/"
     orcid: "https://orcid.org/0009-0005-5815-7507"
 companion_papers:
-  - "2612.24883"
+  - key: rokicki2026gilbert
+    type: article
+    authors:
+      - family-names: Rokicki
+        given-names: Tomas
+    title: "The Gilbert-Howie groups H(9,4) and H(9,7) are finite"
+    year: 2026
+    arxiv: "2612.24883"
 references:
   - url: "https://oeis.org/A403614"
 tags:

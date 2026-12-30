@@ -36,7 +36,20 @@ related:
   - id: polydb
     relation: feeds
 companion_papers:
-  - "0709.1615"
+  - key: baumeister2007permutation
+    type: article
+    authors:
+      - family-names: Baumeister
+        given-names: Barbara
+      - family-names: Haase
+        given-names: Christian
+      - family-names: Nill
+        given-names: Benjamin
+      - family-names: Paffenholz
+        given-names: Andreas
+    title: "On permutation polytopes"
+    year: 2007
+    arxiv: "0709.1615"
 references:
   - arxiv: "0704.0049"
   - arxiv: "1405.1687"

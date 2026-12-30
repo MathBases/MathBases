@@ -33,7 +33,23 @@ authors:
   - name: Alfred Wassermann
     orcid: "https://orcid.org/0000-0001-5946-668X"
 companion_papers:
-  - "2509.23483"
+  - key: kiermaier2026steiner3
+    type: article
+    authors:
+      - family-names: Kiermaier
+        given-names: Michael
+      - family-names: Krčadinac
+        given-names: Vedran
+      - family-names: Wassermann
+        given-names: Alfred
+    title: "Steiner 3-designs as extensions"
+    year: 2026
+    journal: "Designs, Codes and Cryptography"
+    volume: 94
+    issue: 7
+    start: 157
+    doi: "10.1007/s10623-026-01888-w"
+    arxiv: "2509.23483"
 references:
   - doi: 10.1007/s10623-026-01888-w
   - url: "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"

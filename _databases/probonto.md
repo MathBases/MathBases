@@ -33,7 +33,23 @@ authors:
   - name: Sarala Wimalaratne
     orcid: "https://orcid.org/0000-0002-5355-2576"
 companion_papers:
-  - "10.1093/bioinformatics/btw170"
+  - key: swat2016probonto
+    type: article
+    authors:
+      - family-names: Swat
+        given-names: Maciej J.
+      - family-names: Grenon
+        given-names: Pierre
+      - family-names: Wimalaratne
+        given-names: Sarala
+    title: "ProbOnto: ontology and knowledge base of probability distributions"
+    year: 2016
+    journal: "Bioinformatics"
+    volume: 32
+    issue: 17
+    start: 2719
+    end: 2721
+    doi: "10.1093/bioinformatics/btw170"
 references:
   - url: "https://en.wikipedia.org/wiki/ProbOnto"
 tags:

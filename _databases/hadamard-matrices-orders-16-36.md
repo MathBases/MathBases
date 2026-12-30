@@ -31,8 +31,31 @@ authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
-  - "10.1016/0012-365X(93)E0169-5"
-  - "10.1016/0024-3795(95)00158-N"
+  - key: spence1995classification
+    type: article
+    authors:
+      - family-names: Spence
+        given-names: Edward
+    title: "Classification of hadamard matrices of order 24 and 28"
+    year: 1995
+    journal: "Discrete Mathematics"
+    volume: 140
+    issue: "1-3"
+    start: 185
+    end: 243
+    doi: "10.1016/0012-365X(93)E0169-5"
+  - key: spence1995regular
+    type: article
+    authors:
+      - family-names: Spence
+        given-names: Edward
+    title: "Regular two-graphs on 36 vertices"
+    year: 1995
+    journal: "Linear Algebra and its Applications"
+    volume: "226-228"
+    start: 459
+    end: 497
+    doi: "10.1016/0024-3795(95)00158-n"
 tags:
   - "Hadamard designs"
   - "2-(23,11,5) designs"

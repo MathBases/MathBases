@@ -41,7 +41,18 @@ authors:
   - name: Kevin J. McGown
   - name: Tim Trudgian
 companion_papers:
-  - "2610.38073"
+  - key: bagger2026normeuclidean
+    type: article
+    authors:
+      - family-names: Bagger
+        given-names: Gustav Kjærbye
+      - family-names: Booker
+        given-names: Andrew R.
+      - family-names: Trudgian
+        given-names: Tim
+    title: "Determining norm-Euclidean complex cubic fields"
+    year: 2026
+    arxiv: "2610.38073"
 citation:
   - key: bagger2026normeuclidean
     type: article

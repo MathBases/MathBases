@@ -62,7 +62,43 @@ authors:
     homepage: "https://www.aau.at/team/wiegele-angelika/"
     orcid: "https://orcid.org/0000-0003-1670-7951"
 companion_papers:
-  - "10.1007/s12532-018-0147-4"
+  - key: furini2019qplib
+    type: article
+    authors:
+      - family-names: Furini
+        given-names: Fabio
+      - family-names: Traversi
+        given-names: Emiliano
+      - family-names: Belotti
+        given-names: Pietro
+      - family-names: Frangioni
+        given-names: Antonio
+      - family-names: Gleixner
+        given-names: Ambros
+      - family-names: Gould
+        given-names: Nick
+      - family-names: Liberti
+        given-names: Leo
+      - family-names: Lodi
+        given-names: Andrea
+      - family-names: Misener
+        given-names: Ruth
+      - family-names: Mittelmann
+        given-names: Hans
+      - family-names: Sahinidis
+        given-names: Nikolaos
+      - family-names: Vigerske
+        given-names: Stefan
+      - family-names: Wiegele
+        given-names: Angelika
+    title: "QPLIB: a library of quadratic programming instances"
+    year: 2019
+    journal: "Mathematical Programming Computation"
+    volume: 11
+    issue: 2
+    start: 237
+    end: 265
+    doi: "10.1007/s12532-018-0147-4"
 citation:
   - key: furini2019qplib
     type: article

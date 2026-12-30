@@ -34,7 +34,18 @@ authors:
   - name: Irem Portakal
     orcid: "https://orcid.org/0000-0003-3189-5217"
 companion_papers:
-  - "2209.13938"
+  - key: brandenburg2022combinatorics
+    type: article
+    authors:
+      - family-names: Brandenburg
+        given-names: Marie-Charlotte
+      - family-names: Hollering
+        given-names: Benjamin
+      - family-names: Portakal
+        given-names: Irem
+    title: "Combinatorics of Correlated Equilibria"
+    year: 2022
+    arxiv: "2209.13938"
 tags:
   - "oriented matroids"
   - "game theory"

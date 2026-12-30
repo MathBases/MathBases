@@ -37,7 +37,23 @@ authors:
   - name: Michael Vaughan-Lee
     homepage: "http://users.ox.ac.uk/~vlee"
 companion_papers:
-  - "10.1016/j.jalgebra.2003.11.012"
+  - key: newman2004groups
+    type: article
+    authors:
+      - family-names: Newman
+        given-names: M.F
+      - family-names: O'Brien
+        given-names: E.A
+      - family-names: Vaughan-Lee
+        given-names: M.R
+    title: "Groups and nilpotent Lie rings whose order is the sixth power of a prime"
+    year: 2004
+    journal: "Journal of Algebra"
+    volume: 278
+    issue: 1
+    start: 383
+    end: 401
+    doi: "10.1016/j.jalgebra.2003.11.012"
   - "10.1016/j.jalgebra.2005.01.019"
 references:
   - doi: 10.1016/j.jalgebra.2011.11.031

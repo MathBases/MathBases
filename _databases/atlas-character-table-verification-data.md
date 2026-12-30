@@ -37,7 +37,18 @@ authors:
     homepage: "https://www.math.auckland.ac.nz/~obrien/"
     orcid: "https://orcid.org/0000-0001-9178-9040"
 companion_papers:
-  - "1603.08650"
+  - key: breuer2016reliability
+    type: article
+    authors:
+      - family-names: Breuer
+        given-names: Thomas
+      - family-names: Malle
+        given-names: Gunter
+      - family-names: O'Brien
+        given-names: E. A.
+    title: "Reliability and reproducibility of Atlas information"
+    year: 2016
+    arxiv: "1603.08650"
 related:
   - id: ctbllib-gap-character-table-library
     relation: overlaps

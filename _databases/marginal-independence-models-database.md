@@ -41,8 +41,22 @@ authors:
   - name: Bernd Sturmfels
     homepage: "https://math.berkeley.edu/~bernd/"
 companion_papers:
-  - "2112.10287"
-  - "10.1145/3476446.3536193"
+  - key: boege2022marginal
+    type: conference-paper
+    authors:
+      - family-names: Boege
+        given-names: Tobias
+      - family-names: Petrović
+        given-names: Sonja
+      - family-names: Sturmfels
+        given-names: Bernd
+    title: "Marginal Independence Models"
+    year: 2022
+    collection-title: "Proceedings of the 2022 International Symposium on Symbolic and Algebraic Computation"
+    start: 263
+    end: 271
+    doi: "10.1145/3476446.3536193"
+    arxiv: "2112.10287"
 tags:
   - "toric ideals"
   - "simplicial complexes"

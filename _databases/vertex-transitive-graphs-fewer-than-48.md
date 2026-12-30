@@ -37,7 +37,16 @@ authors:
     homepage: "https://warwick.ac.uk/fac/sci/maths/people/staff/derek_holt/"
     orcid: "https://orcid.org/0009-0008-6499-0505"
 companion_papers:
-  - "1811.09015"
+  - key: holt2018census
+    type: article
+    authors:
+      - family-names: Holt
+        given-names: Derek
+      - family-names: Royle
+        given-names: Gordon
+    title: "A Census of Small Transitive Groups and Vertex-Transitive Graphs"
+    year: 2018
+    arxiv: "1811.09015"
 tags:
   - "transitive groups"
   - "Cayley graphs"

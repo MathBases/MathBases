@@ -26,7 +26,21 @@ authors:
   - name: Ted Spence
     homepage: "https://www.maths.gla.ac.uk/~es/index.php"
 companion_papers:
-  - "10.1016/S0195-6698(03)00100-8"
+  - key: haemers2004enumeration
+    type: article
+    authors:
+      - family-names: Haemers
+        given-names: Willem H.
+      - family-names: Spence
+        given-names: Edward
+    title: "Enumeration of cospectral graphs"
+    year: 2004
+    journal: "European Journal of Combinatorics"
+    volume: 25
+    issue: 2
+    start: 199
+    end: 211
+    doi: "10.1016/S0195-6698(03)00100-8"
 tags:
   - "characteristic polynomials"
   - "adjacency matrix"

@@ -28,7 +28,17 @@ authors:
   - name: Andries Brouwer
     homepage: "https://aeb.win.tue.nl/"
 companion_papers:
-  - "10.37236/876"
+  - key: brouwer2008small
+    type: article
+    authors:
+      - family-names: Brouwer
+        given-names: A. E.
+    title: "Small Integral Trees"
+    year: 2008
+    journal: "The Electronic Journal of Combinatorics"
+    volume: 15
+    issue: 1
+    doi: "10.37236/876"
 tags:
   - "integral graphs"
   - "adjacency spectrum"

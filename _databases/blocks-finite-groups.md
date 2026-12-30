@@ -7,6 +7,9 @@ authors:
   name: Cesare G. Ardito
   orcid: "https://orcid.org/0000-0002-0989-8609"
 id: blocks-finite-groups
+redirect_from:
+  - /d/blocks_finite_groups
+  - /dataset/blocks-finite-groups
 location: https://wiki.manchester.ac.uk/blocks/index.php/Main_Page
 title: Blocks of finite groups
 area:

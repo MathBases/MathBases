@@ -4,6 +4,9 @@ authors:
   homepage: https://jasongrout.org/
   email: jason@jasongrout.org
 id: small-graph
+redirect_from:
+  - /d/small_graph
+  - /dataset/small-graph
 location: https://github.com/jasongrout/graph_database
 area:
 - combinatorics

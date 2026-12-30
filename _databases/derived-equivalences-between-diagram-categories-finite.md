@@ -36,7 +36,14 @@ authors:
   - name: Chiara Ascenzi
     orcid: "https://orcid.org/0009-0005-6520-1975"
 companion_papers:
-  - "2609.10110"
+  - key: ascenzi2026derived
+    type: article
+    authors:
+      - family-names: Ascenzi
+        given-names: Chiara
+    title: "Derived equivalences between diagram categories of finite posets"
+    year: 2026
+    arxiv: "2609.10110"
 citation:
   - key: ascenzi2026udeposets
     type: software

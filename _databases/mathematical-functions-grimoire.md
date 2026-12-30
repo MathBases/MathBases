@@ -4,6 +4,9 @@ authors:
   name: Fredrik Johansson
   orcid: "https://orcid.org/0000-0002-7368-092X"
 id: mathematical-functions-grimoire
+redirect_from:
+  - /d/mathematical_functions_grimoire
+  - /dataset/mathematical-functions-grimoire
 location: https://fungrim.org/
 title: The Mathematical Functions Grimoire
 area:

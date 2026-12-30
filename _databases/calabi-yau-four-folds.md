@@ -63,6 +63,11 @@ companion_papers:
         given-names: Andre
     title: "All Complete Intersection Calabi-Yau Four-Folds"
     year: 2013
+    journal: "Journal of High Energy Physics"
+    volume: 2013
+    issue: 7
+    start: 70
+    doi: "10.1007/JHEP07(2013)070"
     arxiv: "1303.1832"
   - key: gray2014topological
     type: article
@@ -75,6 +80,11 @@ companion_papers:
         given-names: Andre
     title: "Topological Invariants and Fibration Structure of Complete Intersection Calabi-Yau Four-Folds"
     year: 2014
+    journal: "Journal of High Energy Physics"
+    volume: 2014
+    issue: 9
+    start: 93
+    doi: "10.1007/JHEP09(2014)093"
     arxiv: "1405.2073"
 citation:
   - key: gray2013cicy
@@ -86,8 +96,13 @@ citation:
         given-names: Alexander S.
       - family-names: Lukas
         given-names: Andre
-    title: All Complete Intersection Calabi-Yau Four-Folds
+    title: "All Complete Intersection Calabi-Yau Four-Folds"
     year: 2013
+    journal: "Journal of High Energy Physics"
+    volume: 2013
+    issue: 7
+    start: 70
+    doi: "10.1007/JHEP07(2013)070"
     arxiv: "1303.1832"
   - key: gray2014topological
     type: article
@@ -98,8 +113,13 @@ citation:
         given-names: Alexander S.
       - family-names: Lukas
         given-names: Andre
-    title: Topological Invariants and Fibration Structure of Complete Intersection Calabi-Yau Four-Folds
+    title: "Topological Invariants and Fibration Structure of Complete Intersection Calabi-Yau Four-Folds"
     year: 2014
+    journal: "Journal of High Energy Physics"
+    volume: 2014
+    issue: 9
+    start: 93
+    doi: "10.1007/JHEP09(2014)093"
     arxiv: "1405.2073"
 badges:
 - citable

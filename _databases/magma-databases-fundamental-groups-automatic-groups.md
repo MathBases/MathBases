@@ -21,7 +21,22 @@ completeness: >
   automatic structures for 5,389 of them.
 short_description: "Two Magma databases: finite presentations and cover data for the fundamental groups of the 10,986 closed hyperbolic 3-manifolds of the Hodgson-Weeks census, and automatic structures for 5,389 of these groups."
 companion_papers:
-  - "math/0209214"
+  - key: dunfield2002virtual
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M
+      - family-names: Thurston
+        given-names: William P
+    title: "The virtual Haken conjecture: Experiments and examples"
+    year: 2003
+    journal: "Geometry & Topology"
+    volume: 7
+    issue: 1
+    start: 399
+    end: 441
+    doi: "10.2140/gt.2003.7.399"
+    arxiv: "math/0209214"
 references:
   - url: "https://magma.maths.usyd.edu.au/magma/handbook/text/831"
 tags:

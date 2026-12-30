@@ -19,7 +19,16 @@ authors:
   - name: Jonathan Bober
     homepage: "http://jbober.org/"
 companion_papers:
-  - "1110.0078"
+  - key: bober2011distribution
+    type: article
+    authors:
+      - family-names: Bober
+        given-names: Jonathan
+      - family-names: Goldmakher
+        given-names: Leo
+    title: "The distribution of the maximum of character sums"
+    year: 2011
+    arxiv: "1110.0078"
 tags:
   - "Dirichlet characters"
   - "quantiles"

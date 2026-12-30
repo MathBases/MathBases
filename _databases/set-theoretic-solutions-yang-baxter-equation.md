@@ -42,7 +42,23 @@ authors:
     homepage: "https://leandrovendramin.org"
     orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
-  - "2008.04483"
+  - key: akgun2022enumeration
+    type: article
+    authors:
+      - family-names: Akgün
+        given-names: Ö.
+      - family-names: Mereb
+        given-names: M.
+      - family-names: Vendramin
+        given-names: Leandro
+    title: "Enumeration of set-theoretic solutions to the Yang-Baxter equation"
+    year: 2022
+    journal: "Mathematics of Computation"
+    volume: 91
+    start: 1469
+    end: 1481
+    doi: "10.1090/mcom/3696"
+    arxiv: "2008.04483"
 tags:
   - "involutive solutions"
   - "non-degenerate solutions"

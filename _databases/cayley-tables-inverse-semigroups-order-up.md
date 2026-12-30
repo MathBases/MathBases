@@ -25,7 +25,14 @@ authors:
     homepage: "https://profiles.shsu.edu/mem037/"
     orcid: "https://orcid.org/0000-0001-9729-9157"
 companion_papers:
-  - "1312.7192"
+  - key: malandro2013enumeration
+    type: article
+    authors:
+      - family-names: Malandro
+        given-names: Martin E.
+    title: "Enumeration of finite inverse semigroups"
+    year: 2013
+    arxiv: "1312.7192"
 related:
   - id: smallsemi-library-small-semigroups
     relation: overlaps

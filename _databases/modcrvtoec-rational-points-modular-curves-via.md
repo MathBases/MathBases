@@ -39,7 +39,16 @@ authors:
     homepage: "https://users.wfu.edu/rouseja/"
     orcid: "https://orcid.org/0009-0001-0452-7411"
 companion_papers:
-  - "2601.17202"
+  - key: mayle2026rational
+    type: article
+    authors:
+      - family-names: Mayle
+        given-names: Jacob
+      - family-names: Rouse
+        given-names: Jeremy
+    title: "Rational points on modular curves via maps to elliptic curves with rank zero"
+    year: 2026
+    arxiv: "2601.17202"
 tags:
   - "j-invariants"
   - "Jacobian decomposition"

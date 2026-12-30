@@ -33,7 +33,14 @@ authors:
     homepage: "https://web.mat.upc.edu/francesc.comellas/"
     orcid: "https://orcid.org/0000-0003-4523-0240"
 companion_papers:
-  - "2406.18994"
+  - key: comellas2024table
+    type: article
+    authors:
+      - family-names: Comellas
+        given-names: Francesc
+    title: "Table of large graphs with given degree and diameter"
+    year: 2024
+    arxiv: "2406.18994"
 tags:
   - "degree-diameter problem"
   - "Moore bound"

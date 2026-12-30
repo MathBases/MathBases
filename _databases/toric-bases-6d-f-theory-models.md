@@ -35,7 +35,16 @@ related:
   - id: washington-taylor-f-theory-calabi-yau
     relation: part of
 companion_papers:
-  - "1204.0283"
+  - key: morrison2012toric
+    type: article
+    authors:
+      - family-names: Morrison
+        given-names: David R.
+      - family-names: Taylor
+        given-names: Washington
+    title: "Toric bases for 6D F-theory models"
+    year: 2012
+    arxiv: "1204.0283"
 tags:
   - "toric surfaces"
   - "Calabi-Yau threefolds"

@@ -31,8 +31,36 @@ authors:
     orcid: "https://orcid.org/0000-0003-0178-1569"
   - name: Richard Tuddenham
 companion_papers:
-  - "2610.25439"
-  - "2611.24752"
+  - key: bereandutcher2026anyonatlas
+    type: article
+    authors:
+      - family-names: Berean-Dutcher
+        given-names: Jonah
+      - family-names: Córdova
+        given-names: Clay
+      - family-names: Parra-Martinez
+        given-names: Julio
+      - family-names: Tuddenham
+        given-names: Richard
+    title: "The Anyon Atlas"
+    year: 2026
+    arxiv: "2610.25439"
+  - key: bereandutcher2026learning
+    type: article
+    authors:
+      - family-names: Berean-Dutcher
+        given-names: Jonah
+      - family-names: Córdova
+        given-names: Clay
+      - family-names: Parra-Martinez
+        given-names: Julio
+      - family-names: Tuddenham
+        given-names: Richard
+      - family-names: Zhu
+        given-names: Zekai
+    title: "Learning the Anyon Atlas"
+    year: 2026
+    arxiv: "2611.24752"
 citation:
   - key: bereandutcher2026anyonatlas
     type: article

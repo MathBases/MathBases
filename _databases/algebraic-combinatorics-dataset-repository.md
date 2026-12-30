@@ -46,7 +46,26 @@ authors:
     homepage: "https://he-jesse.github.io"
     orcid: "https://orcid.org/0009-0005-2622-6512"
 companion_papers:
-  - "2503.06366"
+  - key: chau2025machine
+    type: article
+    authors:
+      - family-names: Chau
+        given-names: Herman
+      - family-names: Jenne
+        given-names: Helen
+      - family-names: Brown
+        given-names: Davis
+      - family-names: He
+        given-names: Jesse
+      - family-names: Raugas
+        given-names: Mark
+      - family-names: Billey
+        given-names: Sara
+      - family-names: Kvinge
+        given-names: Henry
+    title: "Machine Learning meets Algebraic Combinatorics: A Suite of Datasets Capturing Research-level Conjecturing Ability in Pure Mathematics"
+    year: 2025
+    arxiv: "2503.06366"
 tags:
   - "machine learning"
   - "Kazhdan-Lusztig polynomials"

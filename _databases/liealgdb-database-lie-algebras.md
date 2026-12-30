@@ -35,11 +35,57 @@ authors:
   - name: Csaba Schneider
     homepage: "https://schcs.github.io/WP/"
 companion_papers:
-  - "1011.0361"
-  - "math/0404071"
-  - "math/0511668"
-  - "math/0406365"
-  - "10.1112/S1461157000001248"
+  - key: cicalo2010six
+    type: article
+    authors:
+      - family-names: Cicalo
+        given-names: Serena
+      - family-names: Graaf
+        given-names: Willem A
+        name-particle: de
+      - family-names: Schneider
+        given-names: Csaba
+    title: "Six-dimensional nilpotent Lie algebras"
+    year: 2010
+    arxiv: "1011.0361"
+  - key: degraaf2004classification
+    type: article
+    authors:
+      - family-names: Graaf
+        given-names: W. A.
+        name-particle: de
+    title: "Classification of solvable Lie algebras"
+    year: 2004
+    arxiv: "math/0404071"
+  - key: degraaf2005classification
+    type: article
+    authors:
+      - family-names: Graaf
+        given-names: W. A.
+        name-particle: de
+    title: "Classification of 6-dimensional nilpotent Lie algebras over fields of characteristic not 2"
+    year: 2005
+    arxiv: "math/0511668"
+  - key: schneider2004computer
+    type: article
+    authors:
+      - family-names: Schneider
+        given-names: Csaba
+    title: "A computer-based approach to the classification of nilpotent Lie algebras"
+    year: 2004
+    arxiv: "math/0406365"
+  - key: vaughanlee2006simple
+    type: article
+    authors:
+      - family-names: Vaughan-Lee
+        given-names: Michael
+    title: "Simple Lie Algebras of Low Dimension Over GF (2)"
+    year: 2006
+    journal: "LMS Journal of Computation and Mathematics"
+    volume: 9
+    start: 174
+    end: 192
+    doi: "10.1112/S1461157000001248"
 tags:
   - "nilpotent Lie algebras"
   - "solvable Lie algebras"

@@ -32,7 +32,16 @@ authors:
   - name: Ciaran Schembri
     homepage: "https://ciaran-schembri.github.io/"
 companion_papers:
-  - "2212.04553"
+  - key: padurariu2022rational
+    type: article
+    authors:
+      - family-names: Padurariu
+        given-names: Oana
+      - family-names: Schembri
+        given-names: Ciaran
+    title: "Rational points on Atkin-Lehner quotients of geometrically hyperelliptic Shimura curves"
+    year: 2022
+    arxiv: "2212.04553"
 tags:
   - "hyperelliptic curves"
   - "quaternion algebras"

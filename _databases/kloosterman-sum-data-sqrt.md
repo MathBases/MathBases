@@ -26,7 +26,19 @@ authors:
     homepage: "https://people.maths.bris.ac.uk/~maarb/"
     orcid: "https://orcid.org/0000-0002-8393-5877"
 companion_papers:
-  - "10.1080/10586458.2000.10504660"
+  - key: booker2000test
+    type: article
+    authors:
+      - family-names: Booker
+        given-names: Andrew R.
+    title: "A Test for Identifying Fourier Coefficients of Automorphic Forms and Application to Kloosterman Sums"
+    year: 2000
+    journal: "Experimental Mathematics"
+    volume: 9
+    issue: 4
+    start: 571
+    end: 581
+    doi: "10.1080/10586458.2000.10504660"
 tags:
   - "automorphic forms"
   - "Fourier coefficients"

@@ -44,7 +44,24 @@ authors:
     orcid: "https://orcid.org/0000-0002-5556-4001"
     homepage: "https://www.risc.jku.at/home/jschicho/"
 companion_papers:
-  - "1701.05500"
+  - key: capco2017number
+    type: article
+    authors:
+      - family-names: Capco
+        given-names: Jose
+      - family-names: Gallet
+        given-names: Matteo
+      - family-names: Grasegger
+        given-names: Georg
+      - family-names: Koutschan
+        given-names: Christoph
+      - family-names: Lubbes
+        given-names: Niels
+      - family-names: Schicho
+        given-names: Josef
+    title: "The number of realizations of a Laman graph"
+    year: 2017
+    arxiv: "1701.05500"
 citation:
   - key: capco2018lamandata
     type: data

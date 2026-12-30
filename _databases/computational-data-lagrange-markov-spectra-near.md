@@ -32,7 +32,18 @@ authors:
   - name: Harold Erazo
     orcid: "https://orcid.org/0009-0004-6581-116X"
 companion_papers:
-  - "2611.27731"
+  - key: erazo2026boundary
+    type: article
+    authors:
+      - family-names: Erazo
+        given-names: Harold
+      - family-names: Matheus
+        given-names: Carlos
+      - family-names: Moreira
+        given-names: Carlos Gustavo
+    title: "Boundary of the Lagrange and Markov spectra near Hall's ray"
+    year: 2026
+    arxiv: "2611.27731"
 tags:
   - "Diophantine approximation"
   - "fractal geometry"

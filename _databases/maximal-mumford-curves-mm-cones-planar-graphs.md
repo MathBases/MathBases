@@ -37,7 +37,18 @@ authors:
     homepage: "https://sites.google.com/brown.edu/raluca-vlad"
     orcid: "https://orcid.org/0009-0009-4410-5385"
 companion_papers:
-  - "2404.11838"
+  - key: kummer2024maximal
+    type: article
+    authors:
+      - family-names: Kummer
+        given-names: Mario
+      - family-names: Sturmfels
+        given-names: Bernd
+      - family-names: Vlad
+        given-names: Raluca
+    title: "Maximal Mumford Curves from Planar Graphs"
+    year: 2024
+    arxiv: "2404.11838"
 tags:
   - "maximal Mumford curves"
   - "graph curves"

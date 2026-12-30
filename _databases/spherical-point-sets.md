@@ -23,8 +23,29 @@ authors:
     homepage: "https://web.maths.unsw.edu.au/~rsw/"
     orcid: "https://orcid.org/0000-0002-1271-6001"
 companion_papers:
-  - "1709.01624"
-  - "10.1023/B:ACOM.0000016428.25905.da"
+  - key: womersley2017efficient
+    type: article
+    authors:
+      - family-names: Womersley
+        given-names: Robert S.
+    title: "Efficient Spherical Designs with Good Geometric Properties"
+    year: 2017
+    arxiv: "1709.01624"
+  - key: sloan2004extremal
+    type: article
+    authors:
+      - family-names: Sloan
+        given-names: Ian H.
+      - family-names: Womersley
+        given-names: Robert S.
+    title: "Extremal Systems of Points and Numerical Integration on the Sphere"
+    year: 2004
+    journal: "Advances in Computational Mathematics"
+    volume: 21
+    issue: "1-2"
+    start: 107
+    end: 125
+    doi: "10.1023/B:ACOM.0000016428.25905.da"
 tags:
   - "spherical t-designs"
   - "Fekete points"

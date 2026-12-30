@@ -39,7 +39,19 @@ authors:
     orcid: "https://orcid.org/0000-0003-2851-3820"
     homepage: "https://sites.google.com/view/saraveneziale/home"
 companion_papers:
-  - "2310.20458"
+  - key: coates2023terminal
+    type: conference-paper
+    authors:
+      - family-names: Coates
+        given-names: Tom
+      - family-names: Kasprzyk
+        given-names: Alexander M.
+      - family-names: Veneziale
+        given-names: Sara
+    title: "Machine learning detects terminal singularities"
+    year: 2023
+    collection-title: "Advances in Neural Information Processing Systems 36 (NeurIPS 2023)"
+    arxiv: "2310.20458"
 citation:
   - key: coates2023terminal
     type: conference-paper

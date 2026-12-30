@@ -22,7 +22,19 @@ authors:
     homepage: "https://www.math.u-bordeaux.fr/~kbelabas/"
     orcid: "https://orcid.org/0000-0002-8237-7500"
 companion_papers:
-  - "10.1090/S0025-5718-97-00846-6"
+  - key: belabas1997fast
+    type: article
+    authors:
+      - family-names: Belabas
+        given-names: K.
+    title: "A fast algorithm to compute cubic fields"
+    year: 1997
+    journal: "Mathematics of Computation"
+    volume: 66
+    issue: 219
+    start: 1213
+    end: 1237
+    doi: "10.1090/S0025-5718-97-00846-6"
 references:
   - doi: 10.1090/S0025-5718-04-01632-1
 tags:

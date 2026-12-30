@@ -108,6 +108,20 @@ class DatabaseEntryValidatorTest < Minitest::Test
     assert_rejected "related item 1 must be a mapping", 'sample.md' => entry(extra: 'related: [other]')
   end
 
+  def test_redirect_from
+    ok, out = validate('sample.md' => entry(extra: 'redirect_from: [/d/old_sample, /dataset/sample]'))
+    assert ok, out
+    assert_rejected 'redirect_from must be a list of former entry paths',
+                    'sample.md' => entry(extra: 'redirect_from: old-sample')
+    assert_rejected "sample.md: redirect_from '/d/other' is the address of other.md",
+                    'sample.md' => entry(extra: 'redirect_from: [/d/other]'), 'other.md' => entry(id: 'other')
+    assert_rejected "sample.md: redirect_from '/d/other' is the address of other-.md",
+                    'sample.md' => entry(extra: 'redirect_from: [/d/other]'), 'other-.md' => entry(id: 'other-')
+    assert_rejected "redirect_from '/d/old' is claimed by other.md, sample.md",
+                    'sample.md' => entry(extra: 'redirect_from: [/d/old]'),
+                    'other.md' => entry(id: 'other', extra: 'redirect_from: [/d/old]')
+  end
+
   def test_removed_fields
     assert_rejected "'superseded_by' was replaced by a `related` item with relation 'superseded by'",
                     'sample.md' => entry(extra: 'superseded_by: other'), 'other.md' => entry(id: 'other')

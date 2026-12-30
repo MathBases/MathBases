@@ -27,8 +27,30 @@ authors:
     orcid: "https://orcid.org/0000-0002-3123-6126"
   - name: Andreas Wisskirchen
 companion_papers:
-  - "hep-th/9812195"
-  - "hep-th/9609167"
+  - key: lynker1998landau
+    type: article
+    authors:
+      - family-names: Lynker
+        given-names: Monika
+      - family-names: Schimmrigk
+        given-names: Rolf
+      - family-names: Wisskirchen
+        given-names: Andreas
+    title: "Landau-Ginzburg Vacua of String, M- and F-Theory at c=12"
+    year: 1998
+    arxiv: "hep-th/9812195"
+  - key: blumenhagen19960
+    type: article
+    authors:
+      - family-names: Blumenhagen
+        given-names: Ralph
+      - family-names: Schimmrigk
+        given-names: Rolf
+      - family-names: Wisskirchen
+        given-names: Andreas
+    title: "(0,2) Mirror Symmetry"
+    year: 1996
+    arxiv: "hep-th/9609167"
 tags:
   - "Landau-Ginzburg models"
   - "Hodge numbers"

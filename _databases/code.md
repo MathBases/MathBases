@@ -4,6 +4,8 @@ authors:
   name: Markus Grassl
   orcid: "https://orcid.org/0000-0002-3720-5195"
 id: code
+redirect_from:
+  - /dataset/code
 location: http://www.codetables.de/
 date_added: 2023-12-06
 last_checked: 2026-12-18

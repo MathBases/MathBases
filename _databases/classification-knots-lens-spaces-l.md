@@ -26,7 +26,19 @@ authors:
   - name: Boštjan Gabrovšek
     orcid: "https://orcid.org/0000-0002-8272-5392"
 companion_papers:
-  - "1611.07006"
+  - key: gabrovsek2017lensknots
+    type: article
+    authors:
+      - family-names: Gabrovšek
+        given-names: Boštjan
+    title: "Tabulation of Prime Knots in Lens Spaces"
+    year: 2017
+    journal: "Mediterranean Journal of Mathematics"
+    volume: 14
+    issue: 2
+    start: 88
+    doi: "10.1007/s00009-016-0814-5"
+    arxiv: "1611.07006"
 tags:
   - "Kauffman bracket skein module"
   - "HOMFLYPT skein module"

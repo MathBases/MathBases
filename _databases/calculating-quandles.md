@@ -46,10 +46,60 @@ authors:
     homepage: "https://jakub-oprsal.info/"
     orcid: "https://orcid.org/0000-0003-1245-3456"
 companion_papers:
-  - "1409.2249"
-  - "1409.8396"
-  - "1505.06595"
-  - "1411.5194"
+  - key: hulpke2014connected
+    type: article
+    authors:
+      - family-names: Hulpke
+        given-names: Alexander
+      - family-names: Stanovský
+        given-names: David
+      - family-names: Vojtěchovský
+        given-names: Petr
+    title: "Connected quandles and transitive groups"
+    year: 2014
+    arxiv: "1409.2249"
+  - key: jedlicka2014structure
+    type: article
+    authors:
+      - family-names: Jedlička
+        given-names: Přemysl
+      - family-names: Pilitowska
+        given-names: Agata
+      - family-names: Stanovský
+        given-names: David
+      - family-names: Zamojska-Dzienio
+        given-names: Anna
+    title: "The structure of medial quandles"
+    year: 2014
+    arxiv: "1409.8396"
+  - key: fish2015combinatorial
+    type: article
+    authors:
+      - family-names: Fish
+        given-names: Andrew
+      - family-names: Lisitsa
+        given-names: Alexei
+      - family-names: Stanovský
+        given-names: David
+    title: "A combinatorial approach to knot recognition"
+    year: 2015
+    arxiv: "1505.06595"
+  - key: donovan2014distributive
+    type: article
+    authors:
+      - family-names: Donovan
+        given-names: Diane M.
+      - family-names: Griggs
+        given-names: Terry S.
+      - family-names: McCourt
+        given-names: Thomas A.
+      - family-names: Opršal
+        given-names: Jakub
+      - family-names: Stanovský
+        given-names: David
+    title: "Distributive and anti-distributive Mendelsohn triple systems"
+    year: 2014
+    arxiv: "1411.5194"
 last_checked: 2026-12-19
 completeness: >
   All connected quandles of order less than 36. The list of small simple quandles is conjectured,

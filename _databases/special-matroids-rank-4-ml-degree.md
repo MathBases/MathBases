@@ -33,7 +33,20 @@ authors:
   - name: Nataliia Kushnerchuk
   - name: Janike Oldekop
 companion_papers:
-  - "2312.10010"
+  - key: clarke2023matroid
+    type: article
+    authors:
+      - family-names: Clarke
+        given-names: Oliver
+      - family-names: Hoşten
+        given-names: Serkan
+      - family-names: Kushnerchuk
+        given-names: Nataliia
+      - family-names: Oldekop
+        given-names: Janike
+    title: "Matroid Stratification of ML Degrees of Independence Models"
+    year: 2023
+    arxiv: "2312.10010"
 references:
   - doi: 10.2140/astat.2024.15.199
 contact_email: "oldekop@math.tu-berlin.de"

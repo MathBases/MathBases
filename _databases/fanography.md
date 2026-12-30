@@ -4,6 +4,8 @@ authors:
   name: Pieter Belmans
   orcid: "https://orcid.org/0000-0002-0140-2824"
 id: fanography
+redirect_from:
+  - /dataset/fanography
 location: https://fanography.info/
 title: Fanography
 area:

@@ -34,7 +34,18 @@ authors:
   - name: Gordon F. Royle
     orcid: "https://orcid.org/0000-0003-2669-4437"
 companion_papers:
-  - "2102.07183"
+  - key: holt2021transitive
+    type: article
+    authors:
+      - family-names: Holt
+        given-names: Derek
+      - family-names: Royle
+        given-names: Gordon
+      - family-names: Tracey
+        given-names: Gareth
+    title: "The transitive groups of degree 48 and some applications"
+    year: 2021
+    arxiv: "2102.07183"
 citation:
   - key: lansdown2022transitive48
     type: data

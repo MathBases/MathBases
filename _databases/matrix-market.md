@@ -45,7 +45,25 @@ authors:
     homepage: "https://netlib.org/utk/people/JackDongarra/"
     orcid: "https://orcid.org/0000-0003-3247-1782"
 companion_papers:
-  - "10.1007/978-1-5041-2940-4_9"
+  - key: boisvert1997matrix
+    type: conference-paper
+    authors:
+      - family-names: Boisvert
+        given-names: Ronald F.
+      - family-names: Pozo
+        given-names: Roldan
+      - family-names: Remington
+        given-names: Karin
+      - family-names: Barrett
+        given-names: Richard F.
+      - family-names: Dongarra
+        given-names: Jack J.
+    title: "Matrix Market: a web resource for test matrix collections"
+    year: 1997
+    collection-title: "Quality of Numerical Software"
+    start: 125
+    end: 137
+    doi: "10.1007/978-1-5041-2940-4_9"
 references:
   - doi: 10.6028/NIST.IR.5935
 tags:

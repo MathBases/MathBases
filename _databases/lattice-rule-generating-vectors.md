@@ -27,7 +27,23 @@ authors:
     homepage: "https://web.maths.unsw.edu.au/~fkuo/"
     orcid: "https://orcid.org/0000-0003-2123-6971"
 companion_papers:
-  - "10.1137/06065074X"
+  - key: cools2006constructing
+    type: article
+    authors:
+      - family-names: Cools
+        given-names: Ronald
+      - family-names: Kuo
+        given-names: Frances Y.
+      - family-names: Nuyens
+        given-names: Dirk
+    title: "Constructing Embedded Lattice Rules for Multivariate Integration"
+    year: 2006
+    journal: "SIAM Journal on Scientific Computing"
+    volume: 28
+    issue: 6
+    start: 2162
+    end: 2188
+    doi: "10.1137/06065074X"
 tags:
   - "quasi-Monte Carlo"
   - "QMC"

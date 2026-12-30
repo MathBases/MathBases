@@ -27,7 +27,16 @@ authors:
     homepage: "https://math.mit.edu/~drew/"
     orcid: "https://orcid.org/0000-0001-7739-2792"
 companion_papers:
-  - "2504.12295"
+  - key: sawin2025murmurations
+    type: article
+    authors:
+      - family-names: Sawin
+        given-names: Will
+      - family-names: Sutherland
+        given-names: Andrew V.
+    title: "Murmurations for elliptic curves ordered by height"
+    year: 2025
+    arxiv: "2504.12295"
 tags:
   - "root number"
   - "L-functions"

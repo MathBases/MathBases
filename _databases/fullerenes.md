@@ -7,6 +7,8 @@ authors:
   name: David Manolopoulos
   orcid: "https://orcid.org/0000-0002-7111-0763"
 id: fullerenes
+redirect_from:
+  - /dataset/fullerenes
 location: "ISBN:9780198557876"
 end_date: 1995
 date_added: 2023-12-06

@@ -34,7 +34,21 @@ authors:
     orcid: "https://orcid.org/0000-0003-0426-9771"
 companion_papers:
   - "10.1016/j.jcta.2006.03.023"
-  - "10.1016/j.disc.2008.07.037"
+  - key: brouwer2009classification
+    type: article
+    authors:
+      - family-names: Brouwer
+        given-names: Andries E.
+      - family-names: Östergård
+        given-names: Patric R.J.
+    title: "Classification of the (0, 2)-graphs of valency 8"
+    year: 2009
+    journal: "Discrete Mathematics"
+    volume: 309
+    issue: 3
+    start: 532
+    end: 547
+    doi: "10.1016/j.disc.2008.07.037"
 tags:
   - "semibiplanes"
   - "rectagraphs"

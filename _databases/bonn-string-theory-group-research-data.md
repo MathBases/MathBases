@@ -26,7 +26,18 @@ authors:
   - name: Albrecht Klemm
     orcid: "https://orcid.org/0000-0001-5499-458X"
 companion_papers:
-  - "hep-th/0612125"
+  - key: huang2006topological
+    type: article
+    authors:
+      - family-names: Huang
+        given-names: Min-xin
+      - family-names: Klemm
+        given-names: Albrecht
+      - family-names: Quackenbush
+        given-names: Seth
+    title: "Topological String Theory on Compact Calabi-Yau: Modularity and Boundary Conditions"
+    year: 2006
+    arxiv: "hep-th/0612125"
 references:
   - arxiv: "2301.08066"
   - arxiv: "2312.12629"

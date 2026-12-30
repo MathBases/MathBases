@@ -34,7 +34,21 @@ authors:
     homepage: "https://mmikaitis.github.io/"
     orcid: "https://orcid.org/0000-0001-8706-1436"
 companion_papers:
-  - "10.1007/s11075-021-01226-2"
+  - key: higham2022anymatrix
+    type: article
+    authors:
+      - family-names: Higham
+        given-names: Nicholas J.
+      - family-names: Mikaitis
+        given-names: Mantas
+    title: "Anymatrix: an extensible MATLAB matrix collection"
+    year: 2022
+    journal: "Numerical Algorithms"
+    volume: 90
+    issue: 3
+    start: 1175
+    end: 1196
+    doi: "10.1007/s11075-021-01226-2"
 references:
   - url: "http://eprints.maths.manchester.ac.uk/2834/"
 citation:

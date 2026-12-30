@@ -3,6 +3,9 @@ authors:
 - name: Ronald Read
 - name: Robin Wilson
 id: atlas-graphs
+redirect_from:
+  - /d/atlas_graphs
+  - /dataset/atlas-graphs
 location: "ISBN:0198526504"
 num_objects: 10000
 citation:

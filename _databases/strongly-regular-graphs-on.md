@@ -6,6 +6,9 @@ authors:
 - name: Ted Spence
   homepage: https://www.maths.gla.ac.uk/~es/index.php
 id: strongly-regular-graphs-on
+redirect_from:
+  - /d/strongly_regular_graphs_on
+  - /dataset/strongly-regular-graphs-on
 location: https://www.maths.gla.ac.uk/~es/srgraphs.php
 area:
 - combinatorics

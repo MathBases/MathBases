@@ -31,7 +31,20 @@ authors:
     homepage: "https://personales.unican.es/santosf/"
     orcid: "https://orcid.org/0000-0003-2120-9068"
 companion_papers:
-  - "1607.00798"
+  - key: blanco2016finiteness
+    type: article
+    authors:
+      - family-names: Blanco
+        given-names: Mónica
+      - family-names: Haase
+        given-names: Christian
+      - family-names: Hofmann
+        given-names: Jan
+      - family-names: Santos
+        given-names: Francisco
+    title: "The Finiteness Threshold Width of Lattice Polytopes"
+    year: 2016
+    arxiv: "1607.00798"
 references:
   - arxiv: "1509.05200"
   - arxiv: "1301.6641"

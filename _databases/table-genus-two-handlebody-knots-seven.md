@@ -42,7 +42,20 @@ authors:
   - name: Yi-Sheng Wang
     orcid: "https://orcid.org/0000-0001-7006-9319"
 companion_papers:
-  - "2511.12194"
+  - key: bellettini2025table
+    type: article
+    authors:
+      - family-names: Bellettini
+        given-names: Giovanni
+      - family-names: Paolini
+        given-names: Giovanni
+      - family-names: Paolini
+        given-names: Maurizio
+      - family-names: Wang
+        given-names: Yi-Sheng
+    title: "A table of genus two handlebody-knots with seven crossings"
+    year: 2025
+    arxiv: "2511.12194"
 citation:
   - key: bellettini2026handlebodydata
     type: data

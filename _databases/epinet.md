@@ -35,8 +35,38 @@ authors:
     homepage: "https://physics.anu.edu.au/contact/people/profile.php?ID=75"
     orcid: "https://orcid.org/0000-0001-7118-8491"
 companion_papers:
-  - "10.1107/S0108767308040592"
-  - "10.1098/rsfs.2025.0087"
+  - key: ramsden2009threedimensional
+    type: article
+    authors:
+      - family-names: Ramsden
+        given-names: Stuart J.
+      - family-names: Robins
+        given-names: Vanessa
+      - family-names: Hyde
+        given-names: Stephen T.
+    title: "Three-dimensional Euclidean nets from two-dimensional hyperbolic tilings: kaleidoscopic examples"
+    year: 2009
+    journal: "Acta Crystallographica Section A"
+    volume: 65
+    issue: 2
+    start: 81
+    end: 108
+    doi: "10.1107/S0108767308040592"
+  - key: robins2026twenty
+    type: article
+    authors:
+      - family-names: Robins
+        given-names: Vanessa
+      - family-names: Ramsden
+        given-names: Stuart J.
+      - family-names: Delgado-Friedrichs
+        given-names: Olaf
+    title: "Twenty years of the EPINET database"
+    year: 2026
+    journal: "Interface Focus"
+    volume: 16
+    issue: 2
+    doi: "10.1098/rsfs.2025.0087"
 citation:
   - key: ramsden2009threedimensional
     type: article

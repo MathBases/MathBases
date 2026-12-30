@@ -1,5 +1,8 @@
 ---
 id: symbolicdata-project
+redirect_from:
+  - /d/symbolicdata_project
+  - /dataset/symbolicdata-project
 location: https://symbolicdata.github.io/
 authors:
 - name: Hans-Gert Gräbe, Albert Heinle and others

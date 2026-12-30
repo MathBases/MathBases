@@ -30,7 +30,14 @@ authors:
     orcid: "https://orcid.org/0000-0002-9152-6598"
     homepage: "https://nmd.web.illinois.edu/"
 companion_papers:
-  - "1904.04628"
+  - key: dunfield2019floer
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M.
+    title: "Floer homology, group orderability, and taut foliations of hyperbolic 3-manifolds"
+    year: 2019
+    arxiv: "1904.04628"
 tags:
   - "L-space conjecture"
   - "L-spaces"

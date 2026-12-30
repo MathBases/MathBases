@@ -45,8 +45,47 @@ authors:
     orcid: "https://orcid.org/0000-0003-3420-8048"
     homepage: "http://martin.topology.rocks/"
 companion_papers:
-  - "2410.02392"
-  - "2605.06467"
+  - key: ballester2025mantra
+    type: conference-paper
+    authors:
+      - family-names: Ballester
+        given-names: Rubén
+      - family-names: Röell
+        given-names: Ernst
+      - family-names: Schmid
+        given-names: Daniel Bīn
+      - family-names: Alain
+        given-names: Mathieu
+      - family-names: Escalera
+        given-names: Sergio
+      - family-names: Casacuberta
+        given-names: Carles
+      - family-names: Rieck
+        given-names: Bastian
+    title: "MANTRA: The Manifold Triangulations Assemblage"
+    year: 2025
+    collection-title: "International Conference on Learning Representations (ICLR 2025)"
+    arxiv: "2410.02392"
+    url: "https://openreview.net/forum?id=X6y5CC44HM"
+  - key: schmidt2026notriangulation
+    type: conference-paper
+    authors:
+      - family-names: Schmidt
+        given-names: Johannes S.
+      - family-names: Carrasco
+        given-names: Martin
+      - family-names: Röell
+        given-names: Ernst
+      - family-names: Wolf
+        given-names: Guy
+      - family-names: Blaser
+        given-names: Nello
+      - family-names: Rieck
+        given-names: Bastian
+    title: "No Triangulation Without Representation: Generalization in Topological Deep Learning"
+    year: 2026
+    collection-title: "Advances in Neural Information Processing Systems 39"
+    arxiv: "2605.06467"
 citation:
   - key: schmidt2026notriangulation
     type: conference-paper

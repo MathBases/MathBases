@@ -30,7 +30,18 @@ authors:
   - name: Abhradeep Thakurta
     homepage: "https://athakurta.squarespace.com/"
 companion_papers:
-  - "2603.09172"
+  - key: nagda2026reinforced
+    type: article
+    authors:
+      - family-names: Nagda
+        given-names: Ansh
+      - family-names: Raghavan
+        given-names: Prabhakar
+      - family-names: Thakurta
+        given-names: Abhradeep
+    title: "Reinforced Generation of Combinatorial Structures: Ramsey Numbers"
+    year: 2026
+    arxiv: "2603.09172"
 tags:
   - "LLM"
 badges:

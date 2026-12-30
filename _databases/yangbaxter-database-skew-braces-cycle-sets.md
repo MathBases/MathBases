@@ -41,7 +41,16 @@ authors:
     homepage: "https://olexandr-konovalov.github.io/"
     orcid: "https://orcid.org/0000-0001-5299-3292"
 companion_papers:
-  - "1511.03171"
+  - key: guarnieri2015skew
+    type: article
+    authors:
+      - family-names: Guarnieri
+        given-names: L.
+      - family-names: Vendramin
+        given-names: L.
+    title: "Skew braces and the Yang-Baxter equation"
+    year: 2015
+    arxiv: "1511.03171"
 tags:
   - "braces"
   - "skew braces"

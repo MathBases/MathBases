@@ -32,13 +32,110 @@ authors:
   - name: Ilias Kotsireas
     homepage: "https://wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/ilias-s-kotsireas/index.html"
 companion_papers:
-  - "1804.01172"
-  - "1907.04987"
-  - "1805.05488"
-  - "1907.11981"
-  - "1911.04032"
-  - "2001.11973"
-  - "2012.04715"
+  - key: bright2018applying
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "Applying Computer Algebra Systems with SAT Solvers to the Williamson Conjecture"
+    year: 2018
+    arxiv: "1804.01172"
+  - key: bright2019sat
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Đoković
+        given-names: Dragomir Ž.
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "The SAT+CAS Method for Combinatorial Search with Applications to Best Matrices"
+    year: 2019
+    arxiv: "1907.04987"
+  - key: bright2018enumeration
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Heinle
+        given-names: Albert
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "Enumeration of Complex Golay Pairs via Programmatic SAT"
+    year: 2018
+    arxiv: "1805.05488"
+  - key: bright2019complex
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Heinle
+        given-names: Albert
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "Complex Golay Pairs up to Length 28: A Search via Computer Algebra and Programmatic SAT"
+    year: 2019
+    arxiv: "1907.11981"
+  - key: bright2019nonexistence
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Cheung
+        given-names: Kevin
+      - family-names: Stevens
+        given-names: Brett
+      - family-names: Roy
+        given-names: Dominique
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "A Nonexistence Certificate for Projective Planes of Order Ten with Weight 15 Codewords"
+    year: 2019
+    arxiv: "1911.04032"
+  - key: bright2020unsatisfiability
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Cheung
+        given-names: Kevin K. H.
+      - family-names: Stevens
+        given-names: Brett
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "Unsatisfiability Proofs for Weight 16 Codewords in Lam's Problem"
+    year: 2020
+    arxiv: "2001.11973"
+  - key: bright2020sat
+    type: article
+    authors:
+      - family-names: Bright
+        given-names: Curtis
+      - family-names: Cheung
+        given-names: Kevin K. H.
+      - family-names: Stevens
+        given-names: Brett
+      - family-names: Kotsireas
+        given-names: Ilias
+      - family-names: Ganesh
+        given-names: Vijay
+    title: "A SAT-based Resolution of Lam's Problem"
+    year: 2020
+    arxiv: "2012.04715"
 references:
   - doi: 10.1145/3500921
   - url: "https://zenodo.org/record/2582592"

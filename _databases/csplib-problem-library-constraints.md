@@ -39,7 +39,19 @@ authors:
     homepage: "https://cgi.cse.unsw.edu.au/~tw/"
     orcid: "https://orcid.org/0000-0003-2998-8668"
 companion_papers:
-  - "10.1007/978-3-540-48085-3_36"
+  - key: gent1999csplib
+    type: conference-paper
+    authors:
+      - family-names: Gent
+        given-names: Ian P.
+      - family-names: Walsh
+        given-names: Toby
+    title: "CSPlib: A Benchmark Library for Constraints"
+    year: 1999
+    collection-title: "Principles and Practice of Constraint Programming – CP’99"
+    start: 480
+    end: 481
+    doi: "10.1007/978-3-540-48085-3_36"
 tags:
   - "constraint programming"
   - "constraint satisfaction"

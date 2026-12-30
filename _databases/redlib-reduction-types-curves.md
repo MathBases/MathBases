@@ -30,9 +30,30 @@ authors:
     homepage: "https://people.maths.bris.ac.uk/~matyd/"
     orcid: "https://orcid.org/0000-0001-8902-6458"
 companion_papers:
-  - "2512.09082"
-  - "1807.00025"
-  - "2206.10420"
+  - key: dokchitser2025classification
+    type: article
+    authors:
+      - family-names: Dokchitser
+        given-names: Tim
+    title: "A classification of reduction types of curves"
+    year: 2025
+    arxiv: "2512.09082"
+  - key: dokchitser2018models
+    type: article
+    authors:
+      - family-names: Dokchitser
+        given-names: Tim
+    title: "Models of curves over DVRs"
+    year: 2018
+    arxiv: "1807.00025"
+  - key: muselli2022regular
+    type: article
+    authors:
+      - family-names: Muselli
+        given-names: Simone
+    title: "Regular models of hyperelliptic curves"
+    year: 2022
+    arxiv: "2206.10420"
 tags:
   - "regular models"
   - "special fibre"

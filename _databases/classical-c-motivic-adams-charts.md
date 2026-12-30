@@ -31,7 +31,18 @@ authors:
     homepage: "https://sites.google.com/view/xuzhouli/"
     orcid: "https://orcid.org/0000-0001-8546-715X"
 companion_papers:
-  - "2001.04511"
+  - key: isaksen2020stable
+    type: article
+    authors:
+      - family-names: Isaksen
+        given-names: Daniel C.
+      - family-names: Wang
+        given-names: Guozhen
+      - family-names: Xu
+        given-names: Zhouli
+    title: "Stable homotopy groups of spheres: From dimension 0 to 90"
+    year: 2020
+    arxiv: "2001.04511"
 tags:
   - "stable homotopy groups of spheres"
   - "stable stems"

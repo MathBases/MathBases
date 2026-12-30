@@ -37,7 +37,18 @@ authors:
     orcid: "https://orcid.org/0000-0002-9152-6598"
     homepage: "https://nmd.web.illinois.edu/"
 companion_papers:
-  - "2007.10053"
+  - key: dunfield2020counting
+    type: article
+    authors:
+      - family-names: Dunfield
+        given-names: Nathan M.
+      - family-names: Garoufalidis
+        given-names: Stavros
+      - family-names: Rubinstein
+        given-names: J. Hyam
+    title: "Counting essential surfaces in 3-manifolds"
+    year: 2020
+    arxiv: "2007.10053"
 tags:
   - "normal surfaces"
   - "generating functions"

@@ -34,7 +34,16 @@ authors:
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
-  - "1903.10662"
+  - key: smertnig2019definite
+    type: article
+    authors:
+      - family-names: Smertnig
+        given-names: Daniel
+      - family-names: Voight
+        given-names: John
+    title: "Definite orders with locally free cancellation"
+    year: 2019
+    arxiv: "1903.10662"
 tags:
   - "locally free cancellation"
   - "Hermite rings"

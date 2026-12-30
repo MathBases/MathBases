@@ -39,8 +39,35 @@ authors:
     homepage: "https://qbio.umontpellier.fr/team/ovidiu-radulescu/"
     orcid: "https://orcid.org/0000-0001-6453-5707"
 companion_papers:
-  - "10.1093/bioadv/vbac027"
-  - "2201.08980"
+  - key: lueders2022odebase
+    type: article
+    authors:
+      - family-names: Lüders
+        given-names: Christoph
+      - family-names: Sturm
+        given-names: Thomas
+      - family-names: Radulescu
+        given-names: Ovidiu
+    title: "ODEbase: A Repository of ODE Systems for Systems Biology"
+    year: 2022
+    month: 4
+    journal: "Bioinformatics Advances"
+    volume: 2
+    issue: 1
+    start: vbac027
+    doi: "10.1093/bioadv/vbac027"
+  - key: luders2022odebase
+    type: article
+    authors:
+      - family-names: Lüders
+        given-names: Christoph
+      - family-names: Sturm
+        given-names: Thomas
+      - family-names: Radulescu
+        given-names: Ovidiu
+    title: "ODEbase: A Repository of ODE Systems for Systems Biology"
+    year: 2022
+    arxiv: "2201.08980"
 citation:
   - key: lueders2022odebase
     type: article

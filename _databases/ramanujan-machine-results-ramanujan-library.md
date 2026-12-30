@@ -30,8 +30,40 @@ authors:
   - name: Itay Beit-Halachmi
     orcid: "https://orcid.org/0009-0000-5068-4592"
 companion_papers:
-  - "1907.00205"
-  - "2412.12361"
+  - key: raayoni2019ramanujan
+    type: article
+    authors:
+      - family-names: Raayoni
+        given-names: Gal
+      - family-names: Gottlieb
+        given-names: Shahar
+      - family-names: Pisha
+        given-names: George
+      - family-names: Harris
+        given-names: Yoav
+      - family-names: Manor
+        given-names: Yahel
+      - family-names: Mendlovic
+        given-names: Uri
+      - family-names: Haviv
+        given-names: Doron
+      - family-names: Hadad
+        given-names: Yaron
+      - family-names: Kaminer
+        given-names: Ido
+    title: "The Ramanujan Machine: Automatically Generated Conjectures on Fundamental Constants"
+    year: 2019
+    arxiv: "1907.00205"
+  - key: beithalachmi2024ramanujan
+    type: article
+    authors:
+      - family-names: Beit-Halachmi
+        given-names: Itay
+      - family-names: Kaminer
+        given-names: Ido
+    title: "The Ramanujan Library – Automated Discovery on the Hypergraph of Integer Relations"
+    year: 2024
+    arxiv: "2412.12361"
 references:
   - url: "https://ramanujanmachine.com/results/"
   - url: "https://ramanujanmachine.com/ramanujan-library-the-hub-for-mathematical-constants-and-their-surprising-relations/"

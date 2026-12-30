@@ -26,7 +26,18 @@ authors:
     homepage: "https://www.uwyo.edu/mathstats/people/faculty/williford/index.html"
     orcid: "https://orcid.org/0000-0002-8697-5997"
 companion_papers:
-  - "1908.10081"
+  - key: gavrilyuk2019few
+    type: article
+    authors:
+      - family-names: Gavrilyuk
+        given-names: Alexander L.
+      - family-names: Vidali
+        given-names: Janoš
+      - family-names: Williford
+        given-names: Jason S.
+    title: "On few-class $Q$-polynomial association schemes: feasible parameters and nonexistence results"
+    year: 2019
+    arxiv: "1908.10081"
 tags:
   - "Krein array"
   - "Q-bipartite"

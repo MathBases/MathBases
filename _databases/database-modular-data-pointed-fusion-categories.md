@@ -36,7 +36,16 @@ authors:
     homepage: "https://tqft.net/"
     orcid: "https://orcid.org/0000-0003-4918-4552"
 companion_papers:
-  - "1808.05060"
+  - key: gruen2018computing
+    type: article
+    authors:
+      - family-names: Gruen
+        given-names: Angus
+      - family-names: Morrison
+        given-names: Scott
+    title: "Computing Modular Data for Pointed Fusion Categories"
+    year: 2018
+    arxiv: "1808.05060"
 references:
   - url: "https://tqft.net/web/research/students/AngusGruen/thesis.pdf"
 tags:

@@ -34,7 +34,18 @@ authors:
     homepage: "https://www.physics.ox.ac.uk/our-people/lukas"
     orcid: "https://orcid.org/0000-0003-4969-0447"
 companion_papers:
-  - "1607.01830"
+  - key: constantin2016hodge
+    type: article
+    authors:
+      - family-names: Constantin
+        given-names: Andrei
+      - family-names: Gray
+        given-names: James
+      - family-names: Lukas
+        given-names: Andre
+    title: "Hodge Numbers for All CICY Quotients"
+    year: 2016
+    arxiv: "1607.01830"
 references:
   - arxiv: "1003.3235"
   - doi: 10.1016/0550-3213(88)90352-5

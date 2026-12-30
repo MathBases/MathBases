@@ -29,7 +29,20 @@ authors:
   - name: Stefan Wewers
     orcid: "https://orcid.org/0000-0003-1667-4168"
 companion_papers:
-  - "1209.0640"
+  - key: balakrishnan2012non
+    type: article
+    authors:
+      - family-names: Balakrishnan
+        given-names: Jennifer
+      - family-names: Dan-Cohen
+        given-names: Ishai
+      - family-names: Kim
+        given-names: Minhyong
+      - family-names: Wewers
+        given-names: Stefan
+    title: "A non-abelian conjecture of Tate-Shafarevich type for hyperbolic curves"
+    year: 2012
+    arxiv: "1209.0640"
 tags:
   - "Selmer schemes"
   - "Chabauty-Kim"

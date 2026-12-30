@@ -36,7 +36,20 @@ authors:
     homepage: "https://jvoight.github.io/"
     orcid: "https://orcid.org/0000-0001-7494-8732"
 companion_papers:
-  - "1805.07751"
+  - key: musty2018database
+    type: article
+    authors:
+      - family-names: Musty
+        given-names: Michael
+      - family-names: Schiavone
+        given-names: Sam
+      - family-names: Sijsling
+        given-names: Jeroen
+      - family-names: Voight
+        given-names: John
+    title: "A Database of Belyi Maps"
+    year: 2018
+    arxiv: "1805.07751"
 related:
   - id: lmfdb
     relation: feeds

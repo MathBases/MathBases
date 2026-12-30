@@ -34,7 +34,18 @@ authors:
     homepage: "https://vendramin.github.io/"
     orcid: "https://orcid.org/0000-0003-0954-7785"
 companion_papers:
-  - "2206.04955"
+  - key: dietzel2022enumeration
+    type: article
+    authors:
+      - family-names: Dietzel
+        given-names: C.
+      - family-names: Menchón
+        given-names: P.
+      - family-names: Vendramin
+        given-names: L.
+    title: "On the enumeration of finite $L$-algebras"
+    year: 2022
+    arxiv: "2206.04955"
 tags:
   - "Hilbert algebras"
   - "discrete L-algebras"

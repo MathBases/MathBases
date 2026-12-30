@@ -33,7 +33,21 @@ authors:
   - name: Tancredi Schettini Gherardini
     orcid: "https://orcid.org/0000-0003-4067-0941"
 companion_papers:
-  - "2311.17146"
+  - key: hirst2024calabiyaupnw
+    type: article
+    authors:
+      - family-names: Hirst
+        given-names: Edward
+      - family-names: Schettini Gherardini
+        given-names: Tancredi
+    title: "Calabi-Yau four-, five-, sixfolds as $\\mathbb{P}^n_w$ hypersurfaces: Machine learning, approximation, and generation"
+    year: 2024
+    journal: "Physical Review D"
+    volume: 109
+    issue: 10
+    start: 106006
+    doi: "10.1103/PhysRevD.109.106006"
+    arxiv: "2311.17146"
 citation:
   - key: hirst2024calabiyaupnw
     type: article

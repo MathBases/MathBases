@@ -42,7 +42,27 @@ authors:
     homepage: "https://perso.ens-lyon.fr/bruno.salvy/"
     orcid: "https://orcid.org/0000-0002-4313-0679"
 companion_papers:
-  - "10.1007/978-3-642-15582-6_7"
+  - key: benoit2010dynamic
+    type: conference-paper
+    authors:
+      - family-names: Benoit
+        given-names: Alexandre
+      - family-names: Chyzak
+        given-names: Frédéric
+      - family-names: Darrasse
+        given-names: Alexis
+      - family-names: Gerhold
+        given-names: Stefan
+      - family-names: Mezzarobba
+        given-names: Marc
+      - family-names: Salvy
+        given-names: Bruno
+    title: "The Dynamic Dictionary of Mathematical Functions (DDMF)"
+    year: 2010
+    collection-title: "Mathematical Software – ICMS 2010"
+    start: 35
+    end: 41
+    doi: "10.1007/978-3-642-15582-6_7"
 tags:
   - "special functions"
   - "linear differential equations"

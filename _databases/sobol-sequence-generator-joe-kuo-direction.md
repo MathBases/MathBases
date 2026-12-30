@@ -29,8 +29,36 @@ authors:
     homepage: "https://web.maths.unsw.edu.au/~fkuo/"
     orcid: "https://orcid.org/0000-0003-2123-6971"
 companion_papers:
-  - "10.1137/070709359"
-  - "10.1145/641876.641879"
+  - key: joe2008constructing
+    type: article
+    authors:
+      - family-names: Joe
+        given-names: Stephen
+      - family-names: Kuo
+        given-names: Frances Y.
+    title: "Constructing Sobol sequences with better two-dimensional projections"
+    year: 2008
+    journal: "SIAM Journal on Scientific Computing"
+    volume: 30
+    issue: 5
+    start: 2635
+    end: 2654
+    doi: "10.1137/070709359"
+  - key: joe2003remark
+    type: article
+    authors:
+      - family-names: Joe
+        given-names: Stephen
+      - family-names: Kuo
+        given-names: Frances Y.
+    title: "Remark on Algorithm 659: Implementing Sobol's quasirandom sequence generator"
+    year: 2003
+    journal: "ACM Transactions on Mathematical Software"
+    volume: 29
+    issue: 1
+    start: 49
+    end: 57
+    doi: "10.1145/641876.641879"
 citation:
   - key: joe2003remark
     type: article

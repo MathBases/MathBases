@@ -22,7 +22,21 @@ authors:
     homepage: "http://www.doc.ic.ac.uk/~im/"
   - name: Csaba Mészáros
 companion_papers:
-  - "10.1080/10556789908805768"
+  - key: maros1999repository
+    type: article
+    authors:
+      - family-names: Maros
+        given-names: István
+      - family-names: Mészáros
+        given-names: Csaba
+    title: "A repository of convex quadratic programming problems"
+    year: 1999
+    journal: "Optimization Methods and Software"
+    volume: 11
+    issue: "1-4"
+    start: 671
+    end: 681
+    doi: "10.1080/10556789908805768"
 related:
   - id: cutest
     relation: overlaps

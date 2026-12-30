@@ -34,7 +34,22 @@ authors:
     orcid: "https://orcid.org/0000-0001-6393-5610"
   - name: Martin Leuner
 companion_papers:
-  - "1907.01073"
+  - key: barakat2019generation
+    type: article
+    authors:
+      - family-names: Barakat
+        given-names: Mohamed
+      - family-names: Behrends
+        given-names: Reimer
+      - family-names: Jefferson
+        given-names: Christopher
+      - family-names: Kühne
+        given-names: Lukas
+      - family-names: Leuner
+        given-names: Martin
+    title: "On the generation of rank 3 simple matroids with an application to Terao's freeness conjecture"
+    year: 2019
+    arxiv: "1907.01073"
 tags:
   - "Terao's freeness conjecture"
   - "hyperplane arrangements"

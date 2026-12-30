@@ -33,7 +33,20 @@ authors:
     orcid: "https://orcid.org/0000-0002-4955-5205"
   - name: Linus Sommer
 companion_papers:
-  - "2211.06876"
+  - key: breiding2022real
+    type: article
+    authors:
+      - family-names: Breiding
+        given-names: Paul
+      - family-names: Lindberg
+        given-names: Julia
+      - family-names: Ong
+        given-names: Wern Juin Gabriel
+      - family-names: Sommer
+        given-names: Linus
+    title: "Real circles tangent to 3 conics"
+    year: 2022
+    arxiv: "2211.06876"
 contact_email: "julia.lindberg@mis.mpg.de"
 tags:
   - "tritangent circles"

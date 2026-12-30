@@ -28,8 +28,28 @@ related:
   - id: series-expansions-lattice-models
     relation: overlaps
 companion_papers:
-  - "2208.06744"
-  - "2207.09731"
+  - key: guttmann2022self
+    type: article
+    authors:
+      - family-names: Guttmann
+        given-names: Anthony J
+      - family-names: Jensen
+        given-names: Iwan
+    title: "Self-avoiding walks and polygons crossing a domain on the square and hexagonal lattices"
+    year: 2022
+    arxiv: "2208.06744"
+  - key: guttmann2022selfb
+    type: article
+    authors:
+      - family-names: Guttmann
+        given-names: Anthony J
+      - family-names: Jensen
+        given-names: Iwan
+      - family-names: Owczarek
+        given-names: Aleksander L
+    title: "Self-avoiding walks contained within a square"
+    year: 2022
+    arxiv: "2207.09731"
 last_checked: 2026-12-19
 short_description: "Exact enumeration series for self-avoiding walks and polygons on the square, triangular, hexagonal and other lattices, including walks and polygons crossing a domain."
 tags:

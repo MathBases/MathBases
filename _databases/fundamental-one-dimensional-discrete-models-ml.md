@@ -33,7 +33,18 @@ authors:
   - name: Viet Duc Nguyen
   - name: Janike Oldekop
 companion_papers:
-  - "2507.18686"
+  - key: amendola2025one
+    type: article
+    authors:
+      - family-names: Améndola
+        given-names: Carlos
+      - family-names: Nguyen
+        given-names: Viet Duc
+      - family-names: Oldekop
+        given-names: Janike
+    title: "One-dimensional Discrete Models of Maximum Likelihood Degree One"
+    year: 2025
+    arxiv: "2507.18686"
 tags:
   - "rational MLE"
   - "maximum likelihood estimator"

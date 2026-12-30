@@ -29,8 +29,60 @@ authors:
   - name: Interdisciplinary Laboratory of Biological Systems Modelling, University of Warsaw
     type: organization
 companion_papers:
-  - "10.1093/nar/gky1140"
-  - "10.1093/nar/gku1059"
+  - key: dabrowskitumanski2018knotprot
+    type: article
+    authors:
+      - family-names: Dabrowski-Tumanski
+        given-names: Pawel
+      - family-names: Rubach
+        given-names: Pawel
+      - family-names: Goundaroulis
+        given-names: Dimos
+      - family-names: Dorier
+        given-names: Julien
+      - family-names: Sułkowski
+        given-names: Piotr
+      - family-names: Millett
+        given-names: Kenneth C.
+      - family-names: Rawdon
+        given-names: Eric J.
+      - family-names: Stasiak
+        given-names: Andrzej
+      - family-names: Sulkowska
+        given-names: Joanna I.
+    title: "KnotProt 2.0: a database of proteins with knots and other entangled structures"
+    year: 2018
+    journal: "Nucleic Acids Research"
+    volume: 47
+    issue: D1
+    start: D367
+    end: D375
+    doi: "10.1093/nar/gky1140"
+  - key: jamroz2014knotprot
+    type: article
+    authors:
+      - family-names: Jamroz
+        given-names: Michal
+      - family-names: Niemyska
+        given-names: Wanda
+      - family-names: Rawdon
+        given-names: Eric J.
+      - family-names: Stasiak
+        given-names: Andrzej
+      - family-names: Millett
+        given-names: Kenneth C.
+      - family-names: Sułkowski
+        given-names: Piotr
+      - family-names: Sulkowska
+        given-names: Joanna I.
+    title: "KnotProt: a database of proteins with knots and slipknots"
+    year: 2014
+    journal: "Nucleic Acids Research"
+    volume: 43
+    issue: D1
+    start: D306
+    end: D314
+    doi: "10.1093/nar/gku1059"
 references:
   - doi: 10.1073/pnas.1205918109
   - doi: 10.1093/bioinformatics/bty365

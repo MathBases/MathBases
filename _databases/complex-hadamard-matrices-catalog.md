@@ -33,7 +33,16 @@ authors:
     homepage: "https://chaos.if.uj.edu.pl/~karol/"
     orcid: "https://orcid.org/0000-0002-0653-3639"
 companion_papers:
-  - "quant-ph/0512154"
+  - key: tadej2005concise
+    type: article
+    authors:
+      - family-names: Tadej
+        given-names: Wojciech
+      - family-names: Zyczkowski
+        given-names: Karol
+    title: "A concise guide to complex Hadamard matrices"
+    year: 2005
+    arxiv: "quant-ph/0512154"
 last_checked: 2026-12-19
 short_description: "A catalogue of known families and isolated complex Hadamard matrices of orders 2 to 16 and 21, with defects, Butson types and Octave/Matlab scripts."
 tags:

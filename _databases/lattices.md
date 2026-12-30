@@ -7,6 +7,8 @@ authors:
   name: Gabriele Nebe
   orcid: "https://orcid.org/0000-0002-5297-5542"
 id: lattices
+redirect_from:
+  - /dataset/lattices
 location: http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/
 num_objects: 160000
 area:

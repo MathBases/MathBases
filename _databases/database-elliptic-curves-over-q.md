@@ -34,7 +34,28 @@ authors:
     homepage: "https://wstein.org/"
     orcid: "https://orcid.org/0000-0002-6544-584X"
 companion_papers:
-  - "1202.6612"
+  - key: bober2012database
+    type: article
+    authors:
+      - family-names: Bober
+        given-names: Jonathan
+      - family-names: Deines
+        given-names: Alyson
+      - family-names: Klages-Mundt
+        given-names: Ariah
+      - family-names: LeVeque
+        given-names: Benjamin
+      - family-names: Ohana
+        given-names: R. Andrew
+      - family-names: Rabindranath
+        given-names: Ashwath
+      - family-names: Sharaba
+        given-names: Paul
+      - family-names: Stein
+        given-names: William
+    title: "A Database of Elliptic Curves over Q(sqrt(5)) - First Report"
+    year: 2012
+    arxiv: "1202.6612"
 tags:
   - "Hilbert modular forms"
   - "conductor"

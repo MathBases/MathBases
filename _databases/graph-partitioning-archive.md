@@ -19,7 +19,23 @@ authors:
     homepage: "https://chriswalshaw.co.uk/"
     orcid: "https://orcid.org/0000-0003-0253-7779"
 companion_papers:
-  - "10.1023/B:JOGO.0000042115.44455.f3"
+  - key: soper2004combined
+    type: article
+    authors:
+      - family-names: Soper
+        given-names: A. J.
+      - family-names: Walshaw
+        given-names: C.
+      - family-names: Cross
+        given-names: M.
+    title: "A combined evolutionary search and multilevel optimisation approach to graph-partitioning"
+    year: 2004
+    journal: "Journal of Global Optimization"
+    volume: 29
+    issue: 2
+    start: 225
+    end: 241
+    doi: "10.1023/B:JOGO.0000042115.44455.f3"
 citation:
   - key: soper2004combined
     type: article

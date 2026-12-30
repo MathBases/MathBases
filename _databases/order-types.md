@@ -42,9 +42,23 @@ companion_papers:
     start: 265
     end: 281
     doi: "10.1023/A:1021231927255"
+  - key: aichholzer2007abstract
+    type: article
+    authors:
+      - family-names: Aichholzer
+        given-names: Oswin
+      - family-names: Krasser
+        given-names: Hannes
+    title: "Abstract order type extension and new results on the rectilinear crossing number"
+    year: 2007
+    journal: "Computational Geometry"
+    volume: 36
+    issue: 1
+    start: 2
+    end: 15
+    doi: "10.1016/j.comgeo.2005.07.005"
 references:
   - paper: "O. Aichholzer, H. Krasser, The point set order type data base: a collection of applications and results, Proc. 13th Canadian Conference on Computational Geometry (CCCG 2001), 17-20"
-  - doi: 10.1016/j.comgeo.2005.07.005
 tags:
   - computational geometry
   - "rectilinear crossing number"

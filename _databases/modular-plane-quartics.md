@@ -28,7 +28,13 @@ companion_papers:
       - family-names: Oyono
         given-names: Roger
     title: "Non-hyperelliptic modular curves of genus 3"
-    year: 2026
+    year: 2010
+    journal: "Journal of Number Theory"
+    volume: 130
+    issue: 4
+    start: 862
+    end: 878
+    doi: "10.1016/j.jnt.2009.12.002"
     arxiv: "2602.17167"
 tags:
   - modular curves

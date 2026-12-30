@@ -40,6 +40,7 @@ companion_papers:
     title: "On pairs of primes with small order reciprocity"
     year: 2026
     arxiv: "2608.03268"
+    url: "https://eprint.iacr.org/2025/150"
 tags:
 - "multiplicative order"
 - "primitive roots"
@@ -69,8 +70,6 @@ badges:
 - completeness_guarantee2
 - provenance2
 - collaborative
-references:
-- eprint: 2025/150
 badge_evidence:
   citable: "CITATION.cff (type dataset) gives the authors, ORCIDs and repository URL. https://github.com/gkorpal/order-reciprocity/blob/main/CITATION.cff"
   versioned: "CITATION.cff gives date-released 2025-01-30, and git revisions identify each state. https://github.com/gkorpal/order-reciprocity/blob/main/CITATION.cff"

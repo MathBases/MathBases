@@ -21,12 +21,18 @@ companion_papers:
   - key: gonzalezjimenez2001modular
     type: article
     authors:
-      - family-names: Gonzalez-Jimenez
+      - family-names: González-Jiménez
         given-names: Enrique
-      - family-names: Gonzalez
+      - family-names: González
         given-names: Josep
     title: "Modular curves of genus 2"
-    year: 2001
+    year: 2003
+    journal: "Mathematics of Computation"
+    volume: 72
+    issue: 241
+    start: 397
+    end: 418
+    doi: "10.1090/S0025-5718-02-01458-8"
     arxiv: "math/0105232"
   - key: baker2002finiteness
     type: article

@@ -29,14 +29,20 @@ companion_papers:
   - key: broker2010modular
     type: article
     authors:
-      - family-names: Broker
+      - family-names: Bröker
         given-names: Reinier
       - family-names: Lauter
         given-names: Kristin
       - family-names: Sutherland
         given-names: Andrew V.
     title: "Modular polynomials via isogeny volcanoes"
-    year: 2010
+    year: 2012
+    journal: "Mathematics of Computation"
+    volume: 81
+    issue: 278
+    start: 1201
+    end: 1231
+    doi: "10.1090/S0025-5718-2011-02508-1"
     arxiv: "1001.0402"
   - key: bruinier2013class
     type: article
@@ -48,7 +54,12 @@ companion_papers:
       - family-names: Sutherland
         given-names: Andrew V.
     title: "Class polynomials for nonholomorphic modular functions"
-    year: 2013
+    year: 2016
+    journal: "Journal of Number Theory"
+    volume: 161
+    start: 204
+    end: 229
+    doi: "10.1016/j.jnt.2015.07.002"
     arxiv: "1301.5672"
 tags:
   - elliptic curves

@@ -41,18 +41,6 @@ authors:
   - name: Bernd Sturmfels
     homepage: "https://math.berkeley.edu/~bernd/"
 companion_papers:
-  - key: boege2021marginal
-    type: article
-    authors:
-      - family-names: Boege
-        given-names: Tobias
-      - family-names: Petrović
-        given-names: Sonja
-      - family-names: Sturmfels
-        given-names: Bernd
-    title: "Marginal Independence Models"
-    year: 2021
-    arxiv: "2112.10287"
   - key: boege2022marginal
     type: conference-paper
     authors:
@@ -68,6 +56,7 @@ companion_papers:
     start: 263
     end: 271
     doi: "10.1145/3476446.3536193"
+    arxiv: "2112.10287"
 tags:
   - "toric ideals"
   - "simplicial complexes"

@@ -33,18 +33,6 @@ authors:
   - name: Jesse Selover
   - name: Maksym Zubkov
 companion_papers:
-  - key: boege2024sign
-    type: article
-    authors:
-      - family-names: Boege
-        given-names: Tobias
-      - family-names: Selover
-        given-names: Jesse
-      - family-names: Zubkov
-        given-names: Maksym
-    title: "Sign patterns of principal minors of real symmetric matrices"
-    year: 2024
-    arxiv: "2407.17826"
   - key: boege2026sign
     type: article
     authors:
@@ -61,6 +49,7 @@ companion_papers:
     start: 161
     end: 188
     doi: "10.1016/j.laa.2026.02.029"
+    arxiv: "2407.17826"
 tags:
   - "oriented Lagrangian matroids"
   - "SAT solving"

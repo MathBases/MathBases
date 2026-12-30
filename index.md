@@ -83,7 +83,7 @@ classes: index-page
                     <a class="entry-details" href="{{ p.id }}" aria-label="Details of {{ p.title | escape }}">Details</a>
                     {%- if p.companion_papers.size > 0 %} <span class="entry-refs">[
                     {%- for c in p.companion_papers -%}
-                        {%- capture href -%}{% include ref_link.html c=c %}{%- endcapture -%}
+                        {%- capture href -%}{% include ref_link.html c=c prefer="arxiv" %}{%- endcapture -%}
                         {%- unless forloop.first %}, {% endunless -%}
                         {%- if c.title -%}
                             {%- assign people = c.authors | default: c.editors -%}

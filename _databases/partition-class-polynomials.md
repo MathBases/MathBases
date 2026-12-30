@@ -39,7 +39,12 @@ companion_papers:
       - family-names: Sutherland
         given-names: Andrew V.
     title: "Class polynomials for nonholomorphic modular functions"
-    year: 2013
+    year: 2016
+    journal: "Journal of Number Theory"
+    volume: 161
+    start: 204
+    end: 229
+    doi: "10.1016/j.jnt.2015.07.002"
     arxiv: "1301.5672"
 tags:
   - modular forms

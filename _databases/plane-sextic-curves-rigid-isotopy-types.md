@@ -45,22 +45,6 @@ companion_papers:
       - family-names: Sturmfels
         given-names: Bernd
     title: "Sixty-Four Curves of Degree Six"
-    year: 2017
-    arxiv: "1703.01660"
-  - key: kaihnsa2017sixtyb
-    type: article
-    authors:
-      - family-names: Kaihnsa
-        given-names: Nidhi
-      - family-names: Kummer
-        given-names: Mario
-      - family-names: Plaumann
-        given-names: Daniel
-      - family-names: Sayyary Namin
-        given-names: Mahsa
-      - family-names: Sturmfels
-        given-names: Bernd
-    title: "Sixty-Four Curves of Degree Six"
     year: 2019
     journal: "Experimental Mathematics"
     volume: 28
@@ -68,6 +52,7 @@ companion_papers:
     start: 132
     end: 150
     doi: "10.1080/10586458.2017.1360808"
+    arxiv: "1703.01660"
 tags:
   - "Hilbert's 16th problem"
   - "real algebraic curves"

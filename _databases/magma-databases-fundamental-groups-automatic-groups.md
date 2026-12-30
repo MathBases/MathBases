@@ -29,7 +29,13 @@ companion_papers:
       - family-names: Thurston
         given-names: William P
     title: "The virtual Haken conjecture: Experiments and examples"
-    year: 2002
+    year: 2003
+    journal: "Geometry & Topology"
+    volume: 7
+    issue: 1
+    start: 399
+    end: 441
+    doi: "10.2140/gt.2003.7.399"
     arxiv: "math/0209214"
 references:
   - url: "https://magma.maths.usyd.edu.au/magma/handbook/text/831"

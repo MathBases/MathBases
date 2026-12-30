@@ -27,7 +27,13 @@ companion_papers:
       - family-names: Kohonen
         given-names: Jukka
     title: "Generating modular lattices of up to 30 elements"
-    year: 2017
+    year: 2019
+    journal: "Order"
+    volume: 36
+    issue: 3
+    start: 423
+    end: 435
+    doi: "10.1007/s11083-018-9475-2"
     arxiv: "1708.03750"
 area:
 - combinatorics

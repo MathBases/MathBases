@@ -40,12 +40,12 @@ companion_papers:
         given-names: Mario
       - family-names: Plaumann
         given-names: Daniel
-      - family-names: Namin
-        given-names: Mahsa Sayyary
+      - family-names: Sayyary Namin
+        given-names: Mahsa
       - family-names: Sturmfels
         given-names: Bernd
     title: "Sixty-Four Curves of Degree Six"
-    year: 2017
+    year: 2019
     journal: "Experimental Mathematics"
     volume: 28
     issue: 2

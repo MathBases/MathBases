@@ -3,6 +3,9 @@ authors:
 - homepage: http://bernard-gibert.fr/
   name: Bernard Gibert
 id: triangle-cubics
+redirect_from:
+  - /d/triangle_cubics
+  - /dataset/triangle-cubics
 location: http://bernard-gibert.fr/
 contact_email: bg42@orange.fr
 num_objects: 1477

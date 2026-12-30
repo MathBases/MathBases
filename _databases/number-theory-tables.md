@@ -47,7 +47,7 @@ companion_papers:
       - family-names: Roblot
         given-names: Xavier-François
     title: "Computing the Hilbert class field of real quadratic fields"
-    year: 1999
+    year: 2000
     journal: "Mathematics of Computation"
     volume: 69
     issue: 231

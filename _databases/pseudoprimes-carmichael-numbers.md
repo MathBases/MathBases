@@ -49,7 +49,7 @@ companion_papers:
     authors:
       - family-names: Pinch
         given-names: R. G. E.
-    title: "The Carmichael numbers up to 10¹⁵"
+    title: "The Carmichael numbers up to $10^{15}$"
     year: 1993
     journal: "Mathematics of Computation"
     volume: 61

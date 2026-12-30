@@ -20,13 +20,13 @@ authors:
     homepage: "https://www.bimsa.cn/detail/jiewu.html"
     orcid: "https://orcid.org/0000-0003-2445-6750"
 companion_papers:
-  - key: toda1963compositional
+  - key: toda1963composition
     type: book
     authors:
       - family-names: Toda
         given-names: Hiroshi
-    title: "Compositional Methods in Homotopy Groups of Spheres. (AM-49)"
-    year: 1963
+    title: "Composition Methods in Homotopy Groups of Spheres. (AM-49)"
+    year: 1962
     publisher: "Princeton University Press"
     isbn: "9781400882625"
     doi: "10.1515/9781400882625"

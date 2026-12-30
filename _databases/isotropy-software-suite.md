@@ -47,7 +47,7 @@ companion_papers:
         given-names: Sander
         name-particle: van
     title: "Generation of (3 + d )-dimensional superspace groups for describing the symmetry of modulated crystalline structures"
-    year: 2010
+    year: 2011
     journal: "Acta Crystallographica Section A Foundations of Crystallography"
     volume: 67
     issue: 1

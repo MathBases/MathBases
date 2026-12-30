@@ -42,7 +42,7 @@ companion_papers:
         given-names: Erik
       - family-names: Schnetz
         given-names: Oliver
-    title: "The Galois coaction on $ϕ^4$ periods"
+    title: "The Galois coaction on $\\phi^4$ periods"
     year: 2016
     arxiv: "1603.04289"
 tags:

@@ -34,7 +34,7 @@ companion_papers:
         given-names: Yves
       - family-names: Schmid
         given-names: Wolfgang Ch.
-    title: "Coding‐theoretic constructions for (t,m,s)‐nets and ordered orthogonal arrays"
+    title: "Coding-theoretic constructions for $(t,m,s)$-nets and ordered orthogonal arrays"
     year: 2002
     journal: "Journal of Combinatorial Designs"
     volume: 10

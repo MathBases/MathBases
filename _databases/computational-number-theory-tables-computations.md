@@ -68,7 +68,7 @@ companion_papers:
       - family-names: Tornaría
         given-names: Gonzalo
     title: "An explicit Waldspurger formula for Hilbert modular forms II"
-    year: 2020
+    year: 2021
     journal: "The Ramanujan Journal"
     volume: 55
     issue: 3

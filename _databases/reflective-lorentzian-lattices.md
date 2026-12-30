@@ -34,13 +34,13 @@ authors:
   - name: I. Turkalj
 companion_papers:
   - key: turkalj2017reflective
-    type: article
+    type: thesis
     authors:
       - family-names: Turkalj
         given-names: Ivica
     title: "Reflective Lorentzian lattices of signature (5, 1)"
     year: 2017
-    journal: "Technische Universität Dortmund"
+    publisher: "Technische Universität Dortmund"
     doi: "10.17877/DE290R-18103"
 tags:
   - "Vinberg's algorithm"

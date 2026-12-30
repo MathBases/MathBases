@@ -56,7 +56,7 @@ companion_papers:
       - family-names: Wanless
         given-names: Ian M.
     title: "Latin squares with restricted transversals"
-    year: 2011
+    year: 2012
     journal: "Journal of Combinatorial Designs"
     volume: 20
     issue: 2

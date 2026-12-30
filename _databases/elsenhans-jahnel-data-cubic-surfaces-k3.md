@@ -40,7 +40,7 @@ companion_papers:
       - family-names: Jahnel
         given-names: Jörg
     title: "New sums of three cubes"
-    year: 2008
+    year: 2009
     journal: "Mathematics of Computation"
     volume: 78
     issue: 266

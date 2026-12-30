@@ -31,7 +31,7 @@ companion_papers:
       - family-names: Verner
         given-names: J. H.
     title: "Numerically optimal Runge–Kutta pairs with interpolants"
-    year: 2009
+    year: 2010
     journal: "Numerical Algorithms"
     volume: 53
     issue: "2-3"

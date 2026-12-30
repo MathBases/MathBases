@@ -31,7 +31,7 @@ companion_papers:
         given-names: Sebastian
       - family-names: Sinclair
         given-names: Brian
-    title: "Enumerating Extensions of $(π)$-Adic Fields with Given Invariants"
+    title: "Enumerating Extensions of $(\\pi)$-Adic Fields with Given Invariants"
     year: 2015
     arxiv: "1504.06671"
 references:

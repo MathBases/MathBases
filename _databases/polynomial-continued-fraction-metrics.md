@@ -45,8 +45,8 @@ companion_papers:
         given-names: Michael
       - family-names: Seligmann
         given-names: Uri
-      - family-names: Halachmi
-        given-names: Itay Beit
+      - family-names: Beit Halachmi
+        given-names: Itay
       - family-names: David
         given-names: Ofir
       - family-names: Elimelech

@@ -48,7 +48,7 @@ companion_papers:
       - family-names: Rao
         given-names: Michaël
     title: "On the number of prime factors of an odd perfect number"
-    year: 2013
+    year: 2014
     journal: "Mathematics of Computation"
     volume: 83
     issue: 289

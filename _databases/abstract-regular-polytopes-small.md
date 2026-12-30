@@ -5,6 +5,9 @@ authors:
   name: Dimitri Leemans
   orcid: "https://orcid.org/0000-0002-4439-502X"
 id: abstract-regular-polytopes-small
+redirect_from:
+  - /d/abstract_regular_polytopes_small
+  - /dataset/abstract-regular-polytopes-small
 location: "https://leemans.dimitri.web.ulb.be/polytopes/index.html"
 num_objects: 70255
 companion_papers:

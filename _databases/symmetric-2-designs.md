@@ -31,7 +31,7 @@ companion_papers:
         given-names: Mario-Osvin
       - family-names: Spence
         given-names: Edward
-    title: "Some new symmetric designs with λ = 10 having an automorphism of order 5"
+    title: "Some new symmetric designs with $\\lambda = 10$ having an automorphism of order 5"
     year: 1999
     journal: "Discrete Mathematics"
     volume: 196

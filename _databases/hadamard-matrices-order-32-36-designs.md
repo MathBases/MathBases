@@ -33,7 +33,7 @@ companion_papers:
       - family-names: Winne
         given-names: Joost
     title: "2-(31,15,7), 2-(35,17,8) and 2-(36,15,6) designs with automorphisms of odd prime order, and their related Hadamard matrices and codes"
-    year: 2008
+    year: 2009
     journal: "Designs, Codes and Cryptography"
     volume: 51
     issue: 2

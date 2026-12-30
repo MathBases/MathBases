@@ -80,7 +80,8 @@ companion_papers:
       - family-names: Grassl
         given-names: Markus
       - family-names: Hoz
-        given-names: Pablo de la
+        given-names: Pablo
+        name-particle: de la
       - family-names: Leuchs
         given-names: Gerd
       - family-names: Sánchez-Soto
